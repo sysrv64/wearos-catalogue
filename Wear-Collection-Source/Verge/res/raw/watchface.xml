@@ -489,24 +489,24 @@
       </Group>
       <Group name="WaveLeft" x="0" y="0" width="480" height="480">
         <Transform target="angle" value="[REFERENCE.verge_left]" />
-        <Transform target="alpha" value="255*(clamp(([SECOND_MILLISECOND]-0.85)/0.32,0,1)*clamp(([SECOND_MILLISECOND]-0.85)/0.32,0,1)*(3-2*clamp(([SECOND_MILLISECOND]-0.85)/0.32,0,1)))" />
         <PartImage x="221" y="10" width="38" height="38">
           <Image resource="verge_bead" />
+          <Transform target="alpha" value="255*(clamp(([SECOND_MILLISECOND]-0.85)/0.32,0,1)*clamp(([SECOND_MILLISECOND]-0.85)/0.32,0,1)*(3-2*clamp(([SECOND_MILLISECOND]-0.85)/0.32,0,1)))" />
         </PartImage>
       </Group>
       <Group name="WaveRight" x="0" y="0" width="480" height="480">
         <Transform target="angle" value="[REFERENCE.verge_right]" />
-        <Transform target="alpha" value="255*(clamp(([SECOND_MILLISECOND]-0.85)/0.32,0,1)*clamp(([SECOND_MILLISECOND]-0.85)/0.32,0,1)*(3-2*clamp(([SECOND_MILLISECOND]-0.85)/0.32,0,1)))" />
         <PartImage x="221" y="10" width="38" height="38">
           <Image resource="verge_bead" />
+          <Transform target="alpha" value="255*(clamp(([SECOND_MILLISECOND]-0.85)/0.32,0,1)*clamp(([SECOND_MILLISECOND]-0.85)/0.32,0,1)*(3-2*clamp(([SECOND_MILLISECOND]-0.85)/0.32,0,1)))" />
         </PartImage>
       </Group>
       <Group name="HubPulse" x="0" y="0" width="480" height="480">
         <Transform target="angle" value="[MINUTE]*6" />
-        <Transform target="alpha" value="255*(1-(clamp(([SECOND_MILLISECOND]-0.98)/0.26,0,1)*clamp(([SECOND_MILLISECOND]-0.98)/0.26,0,1)*(3-2*clamp(([SECOND_MILLISECOND]-0.98)/0.26,0,1))))" />
         <PartImage x="192" y="-19" width="96" height="96">
           <Image resource="verge_flash" />
           <Transform target="y" value="-19+422*(clamp(([SECOND_MILLISECOND]-0.04)/1.02,0,1)*clamp(([SECOND_MILLISECOND]-0.04)/1.02,0,1)*(3-2*clamp(([SECOND_MILLISECOND]-0.04)/1.02,0,1)))" />
+          <Transform target="alpha" value="255*(1-(clamp(([SECOND_MILLISECOND]-0.98)/0.26,0,1)*clamp(([SECOND_MILLISECOND]-0.98)/0.26,0,1)*(3-2*clamp(([SECOND_MILLISECOND]-0.98)/0.26,0,1))))" />
         </PartImage>
       </Group>
       <Group name="ClockReadout" x="0" y="0" width="480" height="480">
@@ -1675,7 +1675,7 @@
         </PartImage>
       </Group>
       <Group name="HourHand" x="0" y="0" width="480" height="480">
-        <Transform target="angle" value="[HOUR_0_11]*30+[MINUTE]*0.5+[SECOND_MILLISECOND]/120" />
+        <Transform target="angle" value="[HOUR_0_11]*30+[MINUTE]*0.5+[SECOND]/120" />
         <PartImage x="216" y="5" width="48" height="255">
           <Image resource="verge_hour" />
         </PartImage>

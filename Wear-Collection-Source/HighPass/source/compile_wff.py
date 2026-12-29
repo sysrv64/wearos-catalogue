@@ -38,7 +38,8 @@ def ellipse(p,x,y,d,color):
 def bead(p,i):
  x,y=SAMPLE[i*20];r=5.4 if i==3 else 3.8;r2=3.8 if i==3 else 2.5
  d=el(p,'PartDraw',x=0,y=0,width=480,height=480);ellipse(d,f(x-r),f(y-r),f(r*2),'#131916');ellipse(d,f(x-r2),f(y-r2),f(r2*2),'#f7f7f3')
- g=group(p,f'bead_{i}');tx(g,'alpha',f'(({direction} && {phase} >= {i*10}) || (!{direction} && {phase} <= {i*10})) ? 255 : 0')
+ # Beads flip only every 10 seconds; drive them from 1 Hz [SECOND], not MILLISECOND.
+ g=group(p,f'bead_{i}');tx(g,'alpha',f'(({direction} && [SECOND] >= {i*10}) || (!{direction} && 60-[SECOND] <= {i*10})) ? 255 : 0')
  d=el(g,'PartDraw',x=0,y=0,width=480,height=480);ellipse(d,f(x-r2),f(y-r2),f(r2*2),accent)
 def register(p):
  c=el(p,'Condition');e=el(c,'Expressions')
@@ -51,7 +52,8 @@ def register(p):
  a=group(cb,'reverseArrow',x=0,y=260,w=480,h=220);tx(a,'angle','180')
  x,y,r,b=BOUNDS['hp_arrow'];q=el(a,'PartImage',x=x,y=y-260,width=r-x,height=b-y,tintColor=arrow);el(q,'Image',resource='hp_arrow')
 def clockhands(p,label,ambient):
- sec='0' if ambient else '[SECOND_MILLISECOND]'
+ # Hour/minute hands and 8 shadow layers move ~0.005 px/frame; run at 1 Hz.
+ sec='0' if ambient else '[SECOND]'
  for n,a in [('hour',f'[HOUR_0_11]*30+[MINUTE]*.5+({sec})/120'),('minute',f'[MINUTE]*6+({sec})/10')]:
   if not ambient:
    for i in range(4):
@@ -87,10 +89,13 @@ def compile():
  ]:el(c,'ColorOption',id=i,displayName=i,colors=col)
  s=el(root,'Scene',backgroundColor='#000000')
  active=mode(s,'activeDial',False);pic(active,'hp_plate')
- ref(active,'hp_phase',f'{direction} ? [SECOND_MILLISECOND] : 60-[SECOND_MILLISECOND]')
+ # Drive the 239 RidgeProgress route layers at 2 Hz (matches the 0.5s segment grid)
+ # while keeping the moving red Marker dot silky-smooth at 60 FPS below.
+ ref(active,'hp_phase',f'floor(({direction} ? [SECOND_MILLISECOND] : 60-[SECOND_MILLISECOND])*2)/2')
  route=group(active,'RidgeProgress');interval(route,0,120)
  for i in range(7):bead(active,i)
- g=group(active,'PreviousTrail');p='clamp([SECOND_MILLISECOND]/.8,0,1)';tx(g,'alpha',f'255*(1-{p}*{p}*(3-2*{p}))');pic(g,'hp_previous',accent)
+ prev_c=condition(active,'[SECOND]==0','prev_fade')
+ g=group(prev_c,'PreviousTrail');p='clamp([SECOND_MILLISECOND]/.8,0,1)';tx(g,'alpha',f'255*(1-{p}*{p}*(3-2*{p}))');pic(g,'hp_previous',accent)
  register(active)
  ambient=mode(s,'ambientDial',True);pic(ambient,'hp_ambient')
  complication(s)

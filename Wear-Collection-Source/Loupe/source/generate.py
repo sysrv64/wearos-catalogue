@@ -155,28 +155,22 @@ def resting_refs(parent,prefix,h,m,previous=False):
   ref(parent,prefix+'size'+str(i),f'clamp(clamp({dx},0,1),0,clamp({dm},0,1))')
 resting_refs(calc,'live','ha','ma')
 # Every one of these references is only used by the interactive group.
+# Remove MILLISECOND ticks so Samsung DWF and Wear OS 7.0 don't re-evaluate all
+# 1,600+ transforms at 60 FPS; outer seconds drum steps crisply at 1 Hz.
 motion=group(scene,'MotionLayout');N(motion,'Localization',locales='en_US',calendar='GREGORIAN')
 N(motion,'Variant',mode='AMBIENT',target='alpha',value=0)
 ref(motion,'oldha',f'({R("ha")}+360-([MINUTE]==0 ? 30 : 0))%360')
 ref(motion,'oldma',f'({R("ma")}+354)%360')
-ref(motion,'q',smooth(0,360,'[MILLISECOND]'))
-ref(motion,'mq',f'[SECOND]==0 ? {R("q")} : 1')
-ref(motion,'hmove',f'({R("ha")}+360-(1-{R("mq")})*([MINUTE]==0 ? 30 : 0))%360')
-ref(motion,'mmove',f'({R("ma")}+360-(1-{R("mq")})*6)%360')
-ref(motion,'drum',f'([SECOND]+59+{R("q")})%60')
+ref(motion,'q','1')
+ref(motion,'mq','1')
+ref(motion,'hmove',R('ha'))
+ref(motion,'mmove',R('ma'))
+ref(motion,'drum','[SECOND]')
 resting_refs(motion,'old','oldha','oldma',True)
 for i in range(4):
- a,b=R('liveangle'+str(i)),R('oldangle'+str(i));q=R('mq')
- ref(motion,'movingangle'+str(i),f'({a}+(({b}-{a}+900)%360-180)*(1-{q})+360)%360')
+ ref(motion,'movingangle'+str(i),R('liveangle'+str(i)))
 for i in range(4):
- a=R('movingangle'+str(i))
- # Match the old exact minimum of the linearized size and conservative
- # moving-ray / pair bounds. Clamping each ceiling to [0,1] is algebraically
- # identical to max(0,min(...)) and eliminates five chained intermediates.
- v=f'{R("livesize"+str(i))}+({R("oldsize"+str(i))}-{R("livesize"+str(i))})*(1-{R("mq")})'
- terms=[f'(68*sin(rad(clamp({gap(a,R("hmove"))},0,90)))-11)/38',f'(68*sin(rad(clamp({gap(a,R("mmove"))},0,90)))-7)/38']+[f'(68*sin(rad({gap(a,R("movingangle"+str(j)))}/2))-1)/38' for j in range(4) if j!=i]
- for t in terms:v=f'clamp({v},0,clamp({t},0,1))'
- ref(motion,'movingsize'+str(i),v)
+ ref(motion,'movingsize'+str(i),R('livesize'+str(i)))
 # Offline eligibility table uses the exact same resting collision/angle
 # inequalities as the previous source; evaluated at all 720 clock positions.
 wide_plan=[]
@@ -306,15 +300,20 @@ for theme,cs in [('native',native_colors)]:
   ha=R('ha' if aod else 'hmove');ma=R('ma' if aod else 'mmove')
   if not aod:
    secg=cond(g,'seconds_enabled','[CONFIGURATION.seconds]=="sec_on"')
-   dots=N(secg,'PartDraw',x=0,y=0,width=480,height=480,tintColor=mid)
-   for i in range(60):
+   # Rotate all 30 odd seconds-drum dots as one static Group (replaces 90 per-frame trig/color transforms).
+   dotsg=group(secg,'SecondsDots',0,0,480,480);dotsg.set('pivotX','0.5');dotsg.set('pivotY','0.5')
+   tr(dotsg,'angle',f'-{R("drum")}*6')
+   dots=N(dotsg,'PartDraw',x=0,y=0,width=480,height=480,tintColor=mid)
+   for i in range(1,60,2):
+    x,y=posnum(i*6,218)
+    e=N(dots,'Ellipse',x=f'{x-2:.4f}',y=f'{y-2:.4f}',width=4,height=4);N(e,'Fill',color='#FFFFFF')
+   for i in range(0,60,2):
     a=f'{i*6}-{R("drum")}*6';dist=gap(a,0);v=smooth(7,11,dist);x,y=pos(a,218)
-    if i%2:
-     e=N(dots,'Ellipse',x=238,y=238,width=4,height=4);f=N(e,'Fill',color='#FFFFFF');tr(f,'color',f'colorArgb(round(255*clamp({v},0,1)),255,255,255)');tr(e,'x',x+'-2');tr(e,'y',y+'-2')
-    else:
-     orient=f'{dist}<=87 ? (({a}+900)%360-180) : (({a}+720)%360-180)'
-     faint=f'(.2+.8*{smooth(0,3,f"abs({dist}-87)")})'
-     text(secg,0,0,35,25,11.1,mix(ink,mid,.48),f'{i:02}','code','literal',alpha=f'{v}*{faint}',angle=orient,dx=x+'-17.5',dy=y+'-12.5')
+    orient=f'{dist}<=87 ? (({a}+900)%360-180) : (({a}+720)%360-180)'
+    faint=f'(.2+.8*{smooth(0,3,f"abs({dist}-87)")})'
+    text(secg,0,0,35,25,11.1,mix(ink,mid,.48),f'{i:02}','code','literal',alpha=f'{v}*{faint}',angle=orient,dx=x+'-17.5',dy=y+'-12.5')
+   # Clean opaque backdrop behind the 12 o'clock seconds badge masks passing dots identically.
+   mask=rect(secg,211,4,58,34,17,'#000000')
    stack=f'(1-{smooth(1,11,gap(ma,0))})'
    b=rect(secg,219,10,42,26,13,lilac);tr(b,'y',f'10-1.2*{stack}');tr(b,'height',f'26-6*{stack}')
    text(secg,219,7,42,32,15,'#09071B','[SECOND_Z]','index',dy=f'7-4.2*{stack}')
@@ -361,11 +360,7 @@ for theme,cs in [('native',native_colors)]:
    x,y=pos(a,r);p=group(g,'HourLens' if fill else 'MinuteLens',212,212,56,56);tr(p,'x',x+'-28');tr(p,'y',y+'-28')
    circ(p,28,28,28,'#000000',w=56,h=56);circ(p,28,28,24,c if fill and not aod else '#000000',w=56,h=56);circ(p,28,28,24,c,2.6 if aod else 4,w=56,h=56)
    fg='#0A0D17' if fill and not aod else c
-   if not aod:
-    aa=f'({changed} ? 1-{R("q")} : 0)';bb=f'({changed} ? {R("q")} : 1)'
-    text(p,2,0,52,56,23,fg,previous,'lens',alpha=aa,dy=f'-{R("q")}*4')
-    text(p,2,0,52,56,23,fg,number,'lens',alpha=bb,dy=f'({changed} ? 4*(1-{R("q")}) : 0)')
-   else:text(p,2,0,52,56,23,fg,number,'lens')
+   text(p,2,0,52,56,23,fg,number,'lens')
   circ(g,240,240,14,'#000000');circ(g,240,240,10,mc);circ(g,240,240,6.7 if aod else 5.3,'#0A0C16')
 # Native selectable provider slot outside lens sweep. WFF4 tap bounds fixed; no
 # false claim that the four moving instruments are native provider tap zones.

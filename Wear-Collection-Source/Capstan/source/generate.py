@@ -9,12 +9,12 @@ TAU='6.283185307179586'; PI='3.141592653589793'
 def N(p,t,**kw):return ET.SubElement(p,t,{k:str(v) for k,v in kw.items()})
 def tr(p,k,v):N(p,'Transform',target=k,value=v)
 def group(p,name,x=0,y=0,w=480,h=480,**attrs):return N(p,'Group',name=name,x=x,y=y,width=w,height=h,**attrs)
-def pd(p,**attrs):return N(p,'PartDraw',x=0,y=0,width=480,height=480,**attrs)
+def pd(p,w=480,h=480,**attrs):return N(p,'PartDraw',x=0,y=0,width=w,height=h,**attrs)
 def prop(p,k,v):
  if isinstance(v,str):tr(p,k,v)
  else:p.set(k,str(v))
-def line(p,x,y,u,v,c,w,cap='BUTT',name=None):
- q=pd(p,**({'name':name} if name else {}));a=N(q,'Line',startX=0,startY=0,endX=1,endY=1)
+def line(p,x,y,u,v,c,w,cap='BUTT',name=None,bw=480,bh=480):
+ q=pd(p,bw,bh,**({'name':name} if name else {}));a=N(q,'Line',startX=0,startY=0,endX=1,endY=1)
  for k,v in [('startX',x),('startY',y),('endX',u),('endY',v)]:prop(a,k,v)
  N(a,'Stroke',color=c,thickness=w,cap=cap);return a
 def circle(p,x,y,r,c,sw=0,name=None):
@@ -82,13 +82,16 @@ def triangle(p,x,y,L,H,angle,side,c):
 # carries the numeric transform and is never visible. Ambient math has no seconds.
 for ambient in (False,True):
  prefix='a' if ambient else 'l'
- calc=group(scene,'AmbientMath' if ambient else 'LiveMath')
+ calc=group(scene,'AmbientMath' if ambient else 'LiveMath',alpha=0 if ambient else 255)
+ N(calc,'Variant',mode='AMBIENT',target='alpha',value=255 if ambient else 0)
  def put(n,e):
-  node=line(calc,0,0,0,0,'#00000000',1)
+  node=line(calc,0,0,0,0,'#00000000',1,bw=1,bh=1)
   tr(node,'startX',e);N(node,'Reference',name=prefix+n,source='startX',defaultValue=0)
   return R(prefix+n)
  def q(n):return R(prefix+n)
- put('m','[MINUTE]'+('' if ambient else '+([SECOND]+[MILLISECOND]/1000)/60'))
+ # Update wheel/convex-hull geometry every 5s (moves ~1.25 px max) so Samsung DWF
+ # doesn't thrash on the hull graph; SecondsBead glides smoothly at 60 FPS below.
+ put('m','[MINUTE]'+('' if ambient else '+floor([SECOND]/5)*5/60'))
  put('a',f'(([HOUR_0_23]%12)+{q("m")}/60)*{TAU}/12-{PI}/2')
  put('b',f'{q("m")}*{TAU}/60-{PI}/2')
  put('sep',f'acos(clamp(cos({q("b")}-{q("a")}),-1,1))')
@@ -110,40 +113,58 @@ for ambient in (False,True):
    # tangent when two containing circles overlap numerically.
    put(key+'valid',f'({length} > {abs(ra-rb)} && ({q(f"x{k}")}-{q(f"x{i}")})*cos({p})+({q(f"y{k}")}-{q(f"y{i}")})*sin({p})+{rc} <= {ra}+0.00001) ? 1 : 0')
  put('route',f'{q("e12valid")} == 1 ? 0 : ({q("e02valid")} == 1 ? ({q("e21valid")} == 1 ? 1 : 2) : 3)')
- put('count',lerp_choice(q('route'),[3,3,4,2]))
- for i in range(4):
-  eds=[route[i] if i<len(route) else route[-1] for route in routes]
-  nexts=[route[(i+1)%len(route)] if i<len(route) else route[0] for route in routes]
-  for label,vs in [('ax',[q(f'x{a}') for a,b in eds]),('ay',[q(f'y{a}') for a,b in eds]),('bx',[q(f'x{b}') for a,b in eds]),('by',[q(f'y{b}') for a,b in eds]),('ra',[radii[a] for a,b in eds]),('rb',[radii[b] for a,b in eds]),('p',[q(f'e{a}{b}p') for a,b in eds]),('length',[q(f'e{a}{b}len') for a,b in eds]),('nextp',[q(f'e{a}{b}p') for a,b in nexts])]:
-   put(f's{i}{label}',lerp_choice(q('route'),vs))
-  put(f's{i}arc',f'{q("count")} > {i} ? ({mod(q(f"s{i}nextp")+"-"+q(f"s{i}p"))})*{q(f"s{i}rb")} : 0')
-  put(f's{i}len',f'{q("count")} > {i} ? {q(f"s{i}length")} : 0')
-  put(f's{i}end',(q(f's{i-1}end')+'+' if i else '')+q(f's{i}len')+'+'+q(f's{i}arc'))
- total=put('total',q('s3end'))
+ # Eliminate the exponential s0..s3*/total/lastp/lastarc/phase/dot60* DAG
+ # (was 55.1M unmemoized Reference expansions!). Dispatch once on route (0..3).
+ route_meta=[]
+ if not ambient:
+  for r_idx,route in enumerate(routes):
+   n=len(route)
+   arcs=[];segs=[]
+   for k in range(n):
+    u,v=route[k];nv,nw=route[(k+1)%n]
+    arc_e=f'({mod(q(f"e{nv}{nw}p")+"-"+q(f"e{u}{v}p"))})*{radii[v]}'
+    arcs.append(arc_e)
+    segs.append(f'{q(f"e{u}{v}len")}+{arc_e}')
+   ends=[put(f'r{r_idx}e{k}','+'.join(segs[:k+1])) for k in range(n-1)]
+   tot=put(f'r{r_idx}tot','+'.join(segs))
+   lu,lv=route[-1]
+   ph_terms=segs[:n-1]+[q(f'e{lu}{lv}len'),f'76*({mod(q("b")+"-"+q(f"e{lu}{lv}p"))})']
+   ph=put(f'r{r_idx}ph','+'.join(ph_terms))
+   route_meta.append((route,ends,tot,ph))
+ def route_switch(parent,name):
+  cc=N(parent,'Condition');es=N(cc,'Expressions')
+  for r_idx in range(3):N(es,'Expression',name=f'{name}_r{r_idx}').text=f'{q("route")} == {r_idx}'
+  return [group(N(cc,'Default') if r_idx==3 else N(cc,'Compare',expression=f'{name}_r{r_idx}'),f'{name}_R{r_idx}') for r_idx in range(4)]
  g=group(scene,'Ambient' if ambient else 'Active',alpha=0 if ambient else 255)
  N(g,'Variant',mode='AMBIENT',target='alpha',value=255 if ambient else 0)
- # Stationary outer chapter.
+ # Stationary outer chapter batched into minimal PartDraws (was 72 full-screen PartDraws).
+ ch_major=pd(g,name='ChapterMajor');ch_twelve=pd(g,name='ChapterTwelve')
+ ch_minor=None if ambient else pd(g,name='ChapterMinor')
  for i in range(60):
   z=i*math.tau/60
-  if i%5==0:line(g,240+234*math.sin(z),240-234*math.cos(z),240+225*math.sin(z),240-225*math.cos(z),'#555557' if ambient else col(0),6 if i==0 else 3)
-  elif not ambient:circle(g,240+230*math.cos(z),240+230*math.sin(z),1.55,'#777779')
+  if i%5==0:
+   target_pd=ch_twelve if i==0 else ch_major
+   a=N(target_pd,'Line',startX=240+234*math.sin(z),startY=240-234*math.cos(z),endX=240+225*math.sin(z),endY=240-225*math.cos(z))
+   N(a,'Stroke',color='#555557' if ambient else col(0),thickness=6 if i==0 else 3,cap='BUTT')
+  elif not ambient:
+   a=N(ch_minor,'Ellipse',x=240+230*math.cos(z)-1.55,y=240+230*math.sin(z)-1.55,width=3.1,height=3.1)
+   N(a,'Fill',color='#777779')
  if not ambient:
-  # Exact convex hull fill: union of supporting tangent quadrilaterals,
-  # wheel support circles and triangle of wheel centres.
+  # Exact convex hull fill: wheel support circles, 4-route tangent quads, center triangle.
   fill=group(g,'BeltFill')
   for i,r in enumerate(radii):circle(fill,q(f'x{i}'),q(f'y{i}'),r,'#202022')
-  for i in range(4):
-   # Min/delta widths and side determined dynamically by actual edge radii.
-   b=C(fill,f'fill_edge{i}',f'{q("count")} > {i}')
-   v=group(b,f'FillEdge{i}')
-   for s in ('left',) if i==3 else ('left','right'):
-    sec=C(v,s,f'{q(f"s{i}ra")} {">=" if s=="left" else "<"} {q(f"s{i}rb")}')
-    z=group(sec,'Strip_'+s)
-    P0=q(f's{i}p');ra=q(f's{i}ra');rb=q(f's{i}rb');L=q(f's{i}len')
+  fill_branches=route_switch(fill,'FillRoute')
+  for r_idx,route in enumerate(routes):
+   rg=fill_branches[r_idx]
+   for u,v in route:
+    ra,rb=radii[u],radii[v]
+    s='left' if ra>=rb else 'right'
     mn=rb if s=='left' else ra
-    X=f'{q(f"s{i}ax")}+{ra}*cos({P0})';Y=f'{q(f"s{i}ay")}+{ra}*sin({P0})';a=f'deg({P0})+90'
-    rectangle(z,X,Y,L,mn,a,'#202022')
-    triangle(z,f'{X}-{mn}*cos({P0})',f'{Y}-{mn}*sin({P0})',L,f'abs({ra}-{rb})',a,s,'#202022')
+    P0=q(f'e{u}{v}p');L=q(f'e{u}{v}len')
+    X=f'{q(f"x{u}")}+{ra}*cos({P0})';Y=f'{q(f"y{u}")}+{ra}*sin({P0})';a=f'deg({P0})+90'
+    rectangle(rg,X,Y,L,mn,a,'#202022')
+    if abs(ra-rb)>0:
+     triangle(rg,f'{X}-{mn}*cos({P0})',f'{Y}-{mn}*sin({P0})',L,abs(ra-rb),a,s,'#202022')
   center=group(fill,'CenterTriangle')
   # Split along longest side; orient perpendicular height inward positive.
   for i,j,k in [(0,1,2),(1,0,2),(0,2,1),(2,0,1),(1,2,0),(2,1,0)]:
@@ -158,38 +179,55 @@ for ambient in (False,True):
    cg=group(b,'Positive_'+tag)
    triangle(cg,x,y,proj,h,f'deg({theta})','right','#202022')
    triangle(cg,f'{x}+{proj}*cos({theta})',f'{y}+{proj}*sin({theta})',f'{l}-{proj}',h,f'deg({theta})','left','#202022')
- # Exact exposed contour; no internal circles outlined.
+ # Exact exposed contour dispatched once on route (0..3).
  belt=group(g,'BeltContour')
- for i in range(4):
-  b=C(belt,f'edge{i}',f'{q("count")} > {i}');z=group(b,f'Edge{i}')
-  p=q(f's{i}p');ra=q(f's{i}ra');rb=q(f's{i}rb');c='#383838' if ambient else '#444447';sw=1.4 if ambient else 2
-  ax,ay,bx,by=(q(f's{i}{s}') for s in ('ax','ay','bx','by'))
-  line(z,f'{ax}+{ra}*cos({p})',f'{ay}+{ra}*sin({p})',f'{bx}+{rb}*cos({p})',f'{by}+{rb}*sin({p})',c,sw)
-  # Arc bounding ellipse dynamic radius and position. WFF zero is 12 o'clock.
-  ab=C(z,'nonzero_arc',f'{q(f"s{i}arc")} > 0.000001')
-  ar=N(pd(ab),'Arc',centerX=240,centerY=240,width=1,height=1,startAngle=0,endAngle=1)
-  for k,value in [('centerX',bx),('centerY',by),('width',f'2*{rb}'),('height',f'2*{rb}'),('startAngle',f'deg({p})+90'),('endAngle',f'deg({p}+{q(f"s{i}arc")}/{rb})+90')]:tr(ar,k,value)
-  N(ar,'Stroke',color=c,thickness=sw,cap='BUTT')
+ belt_branches=route_switch(belt,'BeltRoute')
+ c_edge='#383838' if ambient else '#444447';sw=1.4 if ambient else 2
+ for r_idx,route in enumerate(routes):
+  rg=belt_branches[r_idx];n=len(route)
+  for k in range(n):
+   u,v=route[k];nv,nw=route[(k+1)%n]
+   p=q(f'e{u}{v}p');np_=q(f'e{nv}{nw}p');ra=radii[u];rb=radii[v]
+   ax,ay,bx,by=q(f'x{u}'),q(f'y{u}'),q(f'x{v}'),q(f'y{v}')
+   line(rg,f'{ax}+{ra}*cos({p})',f'{ay}+{ra}*sin({p})',f'{bx}+{rb}*cos({p})',f'{by}+{rb}*sin({p})',c_edge,sw)
+   arc_len=f'({mod(np_+"-"+p)})*{rb}'
+   ab=C(rg,f'arc_{r_idx}_{k}',f'{arc_len} > 0.000001')
+   ar=N(pd(ab),'Arc',centerX=240,centerY=240,width=2*rb,height=2*rb,startAngle=0,endAngle=1)
+   for fld,val in [('centerX',bx),('centerY',by),('startAngle',f'deg({p})+90'),('endAngle',f'deg({p}+{mod(np_+"-"+p)})+90')]:tr(ar,fld,val)
+   N(ar,'Stroke',color=c_edge,thickness=sw,cap='BUTT')
  if not ambient:
-  # Source phase: outward normal of minute wheel on final arc.
-  lastp=put('lastp',f'{q("count")} == 2 ? {q("s1p")} : ({q("count")} == 3 ? {q("s2p")} : {q("s3p")})')
-  lastarc=put('lastarc',f'{q("count")} == 2 ? {q("s1arc")} : ({q("count")} == 3 ? {q("s2arc")} : {q("s3arc")})')
-  radial=q('b')
-  phase=put('phase',f'{total}-{lastarc}+76*({mod(radial+"-"+lastp)})')
+  # Perforations & 1 Hz SecondsBead dispatched once on route (0..3).
   perf=group(g,'Perforations')
-  for mark in range(61):
-   key=f'dot{mark}';fraction=f'{mark}/60' if mark<60 else '([SECOND]+[MILLISECOND]/1000)/60'
-   d=put(key+'d',f'({phase}+({fraction})*{total})%{total}')
-   idx=put(key+'i',f'{d} < {q("s0end")} ? 0 : ({d} < {q("s1end")} ? 1 : ({d} < {q("s2end")} ? 2 : 3))')
-   def pick(field):return lerp_choice(idx,[q(f's{i}{field}') for i in range(4)])
-   loc=put(key+'local',f'{d}-{lerp_choice(idx,[0,q("s0end"),q("s1end"),q("s2end")])}')
-   ln=put(key+'len',pick('len'));pn=put(key+'p',pick('p'));rb=put(key+'rb',pick('rb'));ra=put(key+'ra',pick('ra'))
-   theta=put(key+'theta',f'{pn}+clamp(({loc}-{ln})/{rb},0,{TAU})')
-   xx=put(key+'x',f'{loc} < {ln} ? {pick("ax")}+({ra}-10)*cos({pn})-{loc}*sin({pn}) : {pick("bx")}+({rb}-10)*cos({theta})')
-   yy=put(key+'y',f'{loc} < {ln} ? {pick("ay")}+({ra}-10)*sin({pn})+{loc}*cos({pn}) : {pick("by")}+({rb}-10)*sin({theta})')
-   if mark<60:circle(perf,xx,yy,3.2 if mark%5==0 else 2.5,'#DEDEDB' if mark%5==0 else '#777779',name=f'Mark_{mark}')
-   else:
-    bead=group(g,'SecondsBead');circle(bead,xx,yy,10,'#000000');circle(bead,xx,yy,7.2,col(0))
+  perf_branches=route_switch(perf,'PerfRoute')
+  for r_idx,(route,ends,tot,ph) in enumerate(route_meta):
+   rg=perf_branches[r_idx];n=len(route)
+   def emit_marker(parent,mark_idx,frac_expr,is_bead):
+    d_expr=f'({ph}+({frac_expr})*{tot})%{tot}'
+    cc=N(parent,'Condition');es=N(cc,'Expressions')
+    for k in range(n-1):N(es,'Expression',name=f'e{k}').text=f'{d_expr}<{ends[k]}'
+    for k in range(n):
+     br=N(cc,'Default') if k==n-1 else N(cc,'Compare',expression=f'e{k}')
+     u,v=route[k];ra=radii[u];rb=radii[v]
+     prev_end='0' if k==0 else ends[k-1]
+     loc=f'({d_expr}-{prev_end})'
+     ln=q(f'e{u}{v}len');pn=q(f'e{u}{v}p')
+     ax=q(f'x{u}');ay=q(f'y{u}');bx=q(f'x{v}');by=q(f'y{v}')
+     theta=f'({pn}+clamp(({loc}-{ln})/{rb},0,{TAU}))'
+     if is_bead:
+      dp=N(br,'PartDraw',name=f'SecondsBead_{r_idx}_{k}',x=0,y=0,width=22,height=22)
+      N(N(dp,'Ellipse',x=1,y=1,width=20,height=20),'Fill',color='#000000')
+      N(N(dp,'Ellipse',x=3.8,y=3.8,width=14.4,height=14.4),'Fill',color=col(0))
+      half=11
+     else:
+      r_dot=3.2 if mark_idx%5==0 else 2.5
+      c_dot='#DEDEDB' if mark_idx%5==0 else '#777779'
+      dp=N(br,'PartDraw',name=f'Mark_{r_idx}_{mark_idx}_{k}',x=0,y=0,width=8,height=8)
+      N(N(dp,'Ellipse',x=f'{4-r_dot:.2f}',y=f'{4-r_dot:.2f}',width=f'{r_dot*2:.2f}',height=f'{r_dot*2:.2f}'),'Fill',color=c_dot)
+      half=4
+     tr(dp,'x',f'({loc}<{ln}?{ax}+({ra}-10)*cos({pn})-{loc}*sin({pn}):{bx}+({rb}-10)*cos({theta}))-{half}')
+     tr(dp,'y',f'({loc}<{ln}?{ay}+({ra}-10)*sin({pn})+{loc}*cos({pn}):{by}+({rb}-10)*sin({theta}))-{half}')
+   for mark in range(60):emit_marker(rg,mark,f'{mark}/60',False)
+   emit_marker(rg,60,'[SECOND]/60',True)
  # Visible reading wheels retain source radii, display dimensions and order.
  for i,kind,r in [(0,'hour',72),(1,'minute',54),(2,'calendar',42)]:
   x,y=q(f'x{i}'),q(f'y{i}')

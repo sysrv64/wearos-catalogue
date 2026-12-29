@@ -18,9 +18,16 @@ def when(p,n,expr):
  c=N(p,'Condition');N(N(c,'Expressions'),'Expression',name=n).text=expr
  return N(c,'Compare',expression=n)
 def select(p,expr,values,prefix,x,y,w,h,tint=None):
- c=N(p,'Condition');ex=N(c,'Expressions')
- for i in values:N(ex,'Expression',name=f'v{i}').text=f'({expr})=={i}'
- for i in values:image(N(c,'Compare',expression=f'v{i}'),prefix+str(i),prefix+str(i),x,y,w,h,tint)
+ vals=list(values)
+ def tree(parent,lo,hi):
+  if hi-lo==1:
+   v=vals[lo];image(parent,prefix+str(v),prefix+str(v),x,y,w,h,tint);return
+  mid=(lo+hi)//2
+  c=N(parent,'Condition');ex=N(c,'Expressions')
+  N(ex,'Expression',name='lt').text=f'({expr})<{vals[mid]}'
+  tree(N(c,'Compare',expression='lt'),lo,mid)
+  tree(N(c,'Default'),mid,hi)
+ tree(p,0,len(vals))
 def fill(p,n,x,y,w,h,color,stroke=None):
  e=N(pd(p,n),'Ellipse',x=x,y=y,width=w,height=h)
  if stroke is None:N(e,'Fill',color=color)
@@ -33,7 +40,7 @@ def ramp(t,a,b):
 def deg(e):return f'({e})*{F(180/math.pi)}'
 def rgba(i):return f'[CONFIGURATION.palette.{i}]'
 def ref(p,n,expr):
- q=N(pd(p,'Math_'+n),'Line',startX=0,startY=0,endX=0,endY=0)
+ q=N(pd(p,'Math_'+n,0,0,1,1),'Line',startX=0,startY=0,endX=0,endY=0)
  N(q,'Stroke',color='#00000000',thickness=1,cap='BUTT')
  tr(q,'startX',expr)
  N(q,'Reference',name='pip'+n,source='startX',defaultValue=0)
@@ -46,8 +53,10 @@ def sprite(p,n,res,w,h,px,py,ox=None,oy=None,angle=None,scale=None,alpha=None):
  tr(q,'x',f'({px})-{F(ox)}');tr(q,'y',f'({py})-{F(oy)}')
  if angle is not None:tr(q,'angle',deg(angle))
  if scale is not None:tr(q,'scaleX',scale);tr(q,'scaleY',scale)
- if alpha is not None:tr(q,'alpha',alpha)
- image(q,n+'Image',res,0,0,w,h);return q
+ im=image(q,n+'Image',res,0,0,w,h)
+ # Apply alpha on the leaf PartImage instead of the Group to avoid saveLayer overhead.
+ if alpha is not None:tr(im,'alpha',alpha)
+ return q
 def digits(p,aod):
  pref='Ambient' if aod else 'Active'
  clock=g(p,pref+'Clock')
@@ -106,10 +115,13 @@ waveidx=ref(calc,'waveidx',f'(({T}%{F(10*math.pi)})*40/{F(10*math.pi)})')
 image(active,'Water','pip_water',0,0,480,480)
 for j in range(5):
  a=f'({j}+{phase})/5'
- q=g(active,'Ripple'+str(j),-68,43,600,600,angle=F(-.22*180/math.pi))
- tr(q,'alpha',f'255*sin({F(math.pi)}*({a}))')
- e=N(pd(q,'RippleStroke',0,0,600,600),'Ellipse',x=168,y=221,width=264,height=158)
- for target,value in [('x',f'300-(132+({a})*119)'),('y',f'300-(79+({a})*115)'),('width',f'264+({a})*238'),('height',f'158+({a})*230')]:tr(e,target,value)
+ # Scale a fixed Ellipse inside a single rotated PartDraw instead of mutating path
+ # geometry or allocating a 600x600 Group saveLayer on every frame.
+ rp=pd(active,'RippleStroke'+str(j),-21,147,506,392,pivotX='0.5',pivotY='0.5',angle=F(-.22*180/math.pi))
+ tr(rp,'scaleX',f'(264+({a})*238)/502')
+ tr(rp,'scaleY',f'(158+({a})*230)/388')
+ tr(rp,'alpha',f'255*sin({F(math.pi)}*({a}))')
+ e=N(rp,'Ellipse',x=2,y=2,width=502,height=388)
  N(e,'Stroke',color='#38A3FBD9',thickness='1.8')
 for j in range(22):
  fx=f'{F(240+math.cos(j*5.6+.18)*201)}+sin(0.9*{T}+{j})*4'
@@ -143,10 +155,10 @@ for side in [-1,1]:
 # Crossfade the two source-derived neighbouring wave strips. At exact wrap
 # 39→0, the fractional weight falls back to zero without a discontinuity.
 for j in [0,1]:
- q=g(active,'WaterFront'+str(j))
+ q=g(active,'WaterFront'+str(j),0,400,480,80)
  frac=f'({waveidx}-floor({waveidx}))'
  tr(q,'alpha',f'255*{frac}' if j else f'255*(1-{frac})')
- select(q,f'(floor({waveidx})+{j})%40',range(40),'pip_wave_',0,400,480,80)
+ select(q,f'(floor({waveidx})+{j})%40',range(40),'pip_wave_',0,0,480,80)
 ambient=g(scene,'Ambient',alpha=0);N(ambient,'Variant',mode='AMBIENT',target='alpha',value=255)
 digits(ambient,True)
 image(ambient,'SleepingOtter','pip_ambient_otter',105,150,270,170)

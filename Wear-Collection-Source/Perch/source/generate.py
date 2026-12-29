@@ -8,7 +8,6 @@ from pathlib import Path
 from collections import defaultdict
 import argparse, json, math, hashlib, os, re, tempfile, subprocess, shutil
 from xml.etree import ElementTree as E
-from PIL import Image
 
 ROOT=Path(__file__).resolve().parents[1]
 M=json.loads(subprocess.check_output(['node',str(ROOT/'source/model.cjs')],text=True))
@@ -78,6 +77,7 @@ def raster(svg,dst,tmp):
  src=tmp/(dst.stem+'.svg');src.write_text(svg)
  subprocess.run(['inkscape',str(src),f'--export-filename={dst}'],check=True,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
 def assetgen(out):
+ from PIL import Image
  out.mkdir(parents=True,exist_ok=True)
  with tempfile.TemporaryDirectory(prefix='perch-vectors-') as t:
   tmp=Path(t)
@@ -101,10 +101,11 @@ def static_asset(p,name,x,y,col,offset=(0,0),**kwargs):
 
 SEC='[SECOND_MILLISECOND]'
 MID='([HOUR_0_11]*60+[MINUTE])'
-MA=f'([MINUTE]*6+{SEC}/10.0)'
+# Hands move ~0.005 px/frame; run them at 1 Hz instead of 60 Hz.
+MA='([MINUTE]*6+[SECOND]/10.0)'
 OLDMIN='(([MINUTE]+59)%60)'
 OMA=f'({OLDMIN}*6+5.999999)'
-HA=f'([HOUR_0_11]*30+[MINUTE]*0.5+{SEC}/120.0)'
+HA='([HOUR_0_11]*30+[MINUTE]*0.5+[SECOND]/120.0)'
 PH=f'({SEC}%10.0)'
 def add(a,b):return f'({a})+({b})'
 def sub(a,b):return f'({a})-({b})'

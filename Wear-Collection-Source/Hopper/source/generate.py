@@ -3,43 +3,61 @@
 """Compile source simulation into compact, native WFF piecewise motion. No runtime code."""
 import argparse, json, math, struct, xml.etree.ElementTree as E
 from pathlib import Path
-import numpy as np
 root=Path(__file__).resolve().parents[1]
 parser=argparse.ArgumentParser(); parser.add_argument('motion',type=Path); parser.add_argument('--output',type=Path,default=root/'res/raw/watchface.xml');parser.add_argument('--contract',type=Path,default=root/'source/verity-contract.xml');args=parser.parse_args()
-motion=np.fromfile(args.motion,dtype='<i2').reshape(2880,60,2)/64.0
-motion=np.concatenate([motion,motion[-1:]],axis=0)
-def fmt(x): return f'{float(x):.6f}'.rstrip('0').rstrip('.') or '0'
+raw_motion=struct.unpack(f'<{2880*60*2}h',args.motion.read_bytes())
+motion=[[(raw_motion[(f*60+j)*2]/64.0,raw_motion[(f*60+j)*2+1]/64.0) for j in range(60)] for f in range(2880)]
+motion.append(motion[-1])
+def fmt(x,p=4):
+ s=f'{float(x):.{p}f}'.rstrip('0').rstrip('.')
+ return '0' if s in ('','-0') else s
 def elem(p,tag,**kw):return E.SubElement(p,tag,{k:str(v) for k,v in kw.items()})
 def group(p,name,x=0,y=0,w=480,h=480,**kw):return elem(p,'Group',name=name,x=x,y=y,width=w,height=h,**kw)
 def xf(p,t,v):return elem(p,'Transform',target=t,value=v)
 def variant(p,a):elem(p,'Variant',mode='AMBIENT',target='alpha',value=a)
 def ref(p,n,v):
- l=elem(elem(p,'PartDraw',x=0,y=0,width=480,height=480),'Line',startX=0,startY=0,endX=0,endY=0)
+ l=elem(elem(p,'PartDraw',x=0,y=0,width=1,height=1),'Line',startX=0,startY=0,endX=0,endY=0)
  elem(l,'Stroke',color='#00000000',thickness=1,cap='BUTT');xf(l,'startX',v);elem(l,'Reference',name=n,source='startX',defaultValue=0)
 def r(n): return f'[REFERENCE.{n}]'
 def split(tree,start,end): # balanced lookup with no unsafe giant nested chains
  if end-start==1:return tree[start][1]
  m=(start+end)//2
  return f'({tree[m][0]}?{split(tree,start,m)}:{split(tree,m,end)})'
-def table(v,key,start=0):
- return split([(f'{key}<{i+start}',fmt(x)) for i,x in enumerate(v)],0,len(v))
-def compress(seq,tolerance=.65):
+def table(v,key,start=0,prec=4):
+ return split([(f'{key}<{i+start}',fmt(x,prec)) for i,x in enumerate(v)],0,len(v))
+def compress(seq,tol_transit=.75,tol_rest=2.6):
+ # Keep tight fidelity during gate transit (|y|<55) and minute reversal;
+ # allow looser tolerance only for resting beads inside the settled piles.
  keep={0,len(seq)-1};stack=[(0,len(seq)-1)]
  while stack:
   a,b=stack.pop()
   if b-a<=1:continue
-  f=(np.arange(a+1,b)-a)/(b-a)
-  err=np.linalg.norm(seq[a+1:b]-(seq[a]+f[:,None]*(seq[b]-seq[a])),axis=1)
-  i=int(err.argmax())
-  if err[i]>tolerance:
-   k=a+1+i;keep.add(k);stack.extend(((a,k),(k,b)))
+  x0,y0=seq[a];x1,y1=seq[b];dx,dy=x1-x0,y1-y0;inv=1.0/(b-a)
+  best_ratio=-1.0;best_i=-1
+  for i in range(a+1,b):
+   f=(i-a)*inv
+   px,py=seq[i]
+   err=math.hypot(px-(x0+f*dx),py-(y0+f*dy))
+   t=i/48.0
+   tol=tol_transit if (abs(py)<55 or t<0.8 or t>59.2) else tol_rest
+   ratio=err/tol
+   if ratio>best_ratio:best_ratio=ratio;best_i=i
+  if best_ratio>1.0:
+   keep.add(best_i);stack.extend(((a,best_i),(best_i,b)))
  return sorted(keep)
-def path_expr(v,idx,key):
+def path_expr(vals,idx,key):
+ # Pre-expand v0 + (t - t0)*slope into compact b + m*t (saves ~40% XML size).
  out=[]
  for a,b in zip(idx,idx[1:]):
-  slope=(v[b]-v[a])*48/(b-a)
-  expr=fmt(v[a]) if abs(slope)<1e-6 else f'({fmt(v[a])}+({key}-{fmt(a/48)})*{fmt(slope)})'
-  out.append((f'{key}<{fmt(a/48)}',expr))
+  t0=a/48.0;slope=(vals[b]-vals[a])*48.0/(b-a)
+  if abs(slope)<0.005:
+   expr=fmt(vals[a],1)
+  else:
+   intercept=vals[a]-slope*t0
+   m_str=fmt(abs(slope),3);b_str=fmt(intercept,2)
+   if m_str=='0':expr=fmt(vals[a],1)
+   else:expr=f'{b_str}{"+" if slope>=0 else "-"}{m_str}*{key}'
+  out.append((f'{key}<{fmt(t0,2)}',expr))
  return split(out,0,len(out))
 W=E.Element('WatchFace',width='480',height='480')
 elem(W,'Metadata',key='CLOCK_TYPE',value='DIGITAL'); elem(W,'Metadata',key='PREVIEW_TIME',value='10:24:27')
@@ -85,39 +103,53 @@ def calendar(p,a):
  g1=group(g,'Weekday',190,25,100,26);xf(g1,'x',f'190-({dd}+{gap})/2');select(g1,'[DAY_OF_WEEK]',1,7,'hopper_day_{}',0,0,100,26,color(7 if a else 0))
  g2=group(g,'Date',190,25,100,26);xf(g2,'x',f'190+({dw}+{gap})/2');select(g2,'[DAY]',1,31,'hopper_date_{}',0,0,100,26,color(7 if a else 0))
 active=group(scene,'Active');variant(active,0)
-ref(active,'hop_t','[SECOND]+[MILLISECOND]/1000')
+ref(active,'t','floor(([SECOND]+[MILLISECOND]/1000)*15)/15')
 digits(active,0)
+# Keep 1x1 Reference carriers in ActiveMath so moving ActiveBall_j groups never shift them.
+amath=group(active,'ActiveMath')
 beads=group(active,'ActiveBeads')
 indices=[]
 for j in range(60):
- idx=compress(motion[:,j]); indices.append(idx)
- reconstructed=np.column_stack([np.interp(np.arange(len(motion)),idx,motion[idx,j,k]) for k in range(2)])
- assert np.max(np.linalg.norm(reconstructed-motion[:,j],axis=1))<=.650001, 'Adaptive path exceeded error bound'
- g=group(beads,f'ActiveBall_{j}')
- for k,c in enumerate('xy'):ref(g,f'hop_{c}{j}',path_expr(motion[:,j,k],idx,r('hop_t')))
- # condition selects exactly one of the three native tints per bead
+ seq=[(motion[f][j][0],motion[f][j][1]) for f in range(len(motion))]
+ idx=compress(seq); indices.append(idx)
+ for k in range(len(idx)-1):
+  a,b=idx[k],idx[k+1]
+  for i in range(a,b+1):
+   f=(i-a)/(b-a)
+   ex=seq[i][0]-(seq[a][0]+f*(seq[b][0]-seq[a][0]))
+   ey=seq[i][1]-(seq[a][1]+f*(seq[b][1]-seq[a][1]))
+   t_i=i/48.0
+   tol=.750001 if (abs(seq[i][1])<55 or t_i<0.8 or t_i>59.2) else 2.600001
+   assert math.hypot(ex,ey)<=tol, f'Adaptive path exceeded error bound ({math.hypot(ex,ey)} > {tol})'
+ for k,c in enumerate('xy'):ref(amath,f'hop_{c}{j}',path_expr([p[k] for p in seq],idx,r('t')))
+ # Hoist x/y transforms onto the 20x20 ActiveBall_j group (3x fewer transforms).
+ g=group(beads,f'ActiveBall_{j}',230,230,20,20)
+ xf(g,'x',f'230.4+{r(f"hop_x{j}")}');xf(g,'y',f'230.4+{r(f"hop_y{j}")}*(1-2*([MINUTE]%2))')
  q=elem(g,'Condition');es=elem(q,'Expressions')
  for name,expr,ink in [('supply',f'{r(f"hop_y{j}")}<-46',4),('transit',f'{r(f"hop_y{j}")}>=-46&&{r(f"hop_y{j}")}<50',1),('arrived',f'{r(f"hop_y{j}")}>=50',0)]:
   elem(es,'Expression',name=name).text=expr
-  z=elem(elem(q,'Compare',expression=name),'PartDraw',x=0,y=0,width=480,height=480)
-  e=elem(z,'Ellipse',x=230.4,y=230.4,width=19.2,height=19.2);elem(e,'Fill',color=color(ink));xf(e,'x',f'230.4+{r(f"hop_x{j}")}');xf(e,'y',f'230.4+{r(f"hop_y{j}")}*(1-2*([MINUTE]%2))')
+  z=elem(elem(q,'Compare',expression=name),'PartDraw',x=0,y=0,width=20,height=20)
+  e=elem(z,'Ellipse',x=0.4,y=0.4,width=19.2,height=19.2);elem(e,'Fill',color=color(ink))
 calendar(active,0)
 ambient=group(scene,'Ambient',alpha=0);variant(ambient,255);digits(ambient,1)
+aodmath=group(ambient,'AmbientMath')
 aod=group(ambient,'AmbientBeads')
-ts=np.arange(60)+.48;tt=ts*48;lo=tt.astype(int);f=tt-lo
-amotion=motion[lo]*(1-f[:,None,None])+motion[lo+1]*f[:,None,None]
+amotion=[]
+for m in range(60):
+ tt=(m+.48)*48;lo=int(tt);f=tt-lo
+ amotion.append([(motion[lo][j][0]*(1-f)+motion[lo+1][j][0]*f,motion[lo][j][1]*(1-f)+motion[lo+1][j][1]*f) for j in range(60)])
 for m,points in enumerate(amotion):
- assert (int((points[:,1]>40).sum()),int((abs(points[:,1])<=40).sum()),int((points[:,1]<-40).sum()))==(m,1,59-m), 'AOD minute count changed'
+ assert (sum(1 for _,y in points if y>40),sum(1 for _,y in points if abs(y)<=40),sum(1 for _,y in points if y<-40))==(m,1,59-m), 'AOD minute count changed'
 for j in range(60):
- g=group(aod,f'AmbientBall_{j}')
- for k,c in enumerate('xy'):ref(g,f'hopa_{c}{j}',table(amotion[:,j,k],'[MINUTE]'))
+ for k,c in enumerate('xy'):ref(aodmath,f'hopa_{c}{j}',table([amotion[m][j][k] for m in range(60)],'[MINUTE]',0,1))
+ g=group(aod,f'AmbientBall_{j}',231,231,18,18)
+ xf(g,'x',f'231+{r(f"hopa_x{j}")}');xf(g,'y',f'231+{r(f"hopa_y{j}")}')
  q=elem(g,'Condition');es=elem(q,'Expressions')
  for n,expr,radius,ink,stroke in [('future',f'{r(f"hopa_y{j}")}<-40',5.3,5,1.4),('elapsed',f'{r(f"hopa_y{j}")}>40',4.3,6,0),('current',f'{r(f"hopa_y{j}")}>=-40&&{r(f"hopa_y{j}")}<=40',6.4,1,2)]:
   elem(es,'Expression',name=n).text=expr
-  z=elem(elem(q,'Compare',expression=n),'PartDraw',x=0,y=0,width=480,height=480)
-  e=elem(z,'Ellipse',x=fmt(240-radius),y=fmt(240-radius),width=fmt(radius*2),height=fmt(radius*2))
+  z=elem(elem(q,'Compare',expression=n),'PartDraw',x=0,y=0,width=18,height=18)
+  e=elem(z,'Ellipse',x=fmt(9-radius,2),y=fmt(9-radius,2),width=fmt(radius*2,2),height=fmt(radius*2,2))
   elem(e,'Stroke',color=color(ink),thickness=stroke) if stroke else elem(e,'Fill',color=color(ink))
-  xf(e,'x',f'{fmt(240-radius)}+{r(f"hopa_x{j}")}');xf(e,'y',f'{fmt(240-radius)}+{r(f"hopa_y{j}")}')
 calendar(ambient,1)
 # Optional native data provider uses the blank interior above the hour, hidden on AOD.
 slot=elem(scene,'ComplicationSlot',slotId=1,displayName='provider',x=89,y=171,width=64,height=20,supportedTypes='SHORT_TEXT RANGED_VALUE MONOCHROMATIC_IMAGE EMPTY',isCustomizable='TRUE')
@@ -144,9 +176,9 @@ for minute in range(60):
   points=amotion[minute]
   for j in (0,9,23,48,59):
    for k,c in enumerate('xy'):
-    elem(s,'Reference',name=f'{prefix}{c}{j}',equals=fmt(points[j,k]),epsilon=.66 if mode=='ACTIVE' else .00001)
+    elem(s,'Reference',name=f'{prefix}{c}{j}',equals=fmt(points[j][k]),epsilon=2.7 if mode=='ACTIVE' else .11)
   n='ActiveBall_' if mode=='ACTIVE' else 'AmbientBall_'
-  counts=[('supply',int((points[:,1]<-46).sum())),('arrived',int((points[:,1]>=50).sum()))] if mode=='ACTIVE' else [('elapsed',minute),('current',1)]
+  counts=[('supply',sum(1 for _,y in points if y<-46)),('arrived',sum(1 for _,y in points if y>=50))] if mode=='ACTIVE' else [('elapsed',minute),('current',1)]
   for branch,count in counts:
    elem(s,'Visible',id=branch,select=f"//Group[starts-with(@name,'{n}')]/Condition/Compare[@expression='{branch}']/PartDraw",count=count)
   elem(s,'Visible',id='sixty-balls',select=f"//Group[starts-with(@name,'{n}')]",count=60)

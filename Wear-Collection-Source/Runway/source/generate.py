@@ -21,11 +21,22 @@ def canonical_frame(f):return f-90 if 95<=f<=117 else f
 def ramp(e,a,b):
     q=f"clamp(({e}-{a})/({b-a}),0,1)"
     return f"({q}*{q}*(3-2*{q}))"
-def select(p,name,key,values,x,y,w,h,tint=None):
-    g=G(p,name);c=N(g,'Condition');e=N(c,'Expressions')
-    for i,res in values:N(e,'Expression',name='v'+str(i)).text=f'({key}) == {i}'
-    for i,res in values:img(N(c,'Compare',expression='v'+str(i)),'Mask',res,x,y,w,h,tint)
+def select_tree(p,name,key,values,x,y,w,h,tint=None):
+    # Balanced binary dispatch avoids linear sibling scans on every tick.
+    g=G(p,name)
+    def build(parent,lo,hi):
+        if hi-lo==1:
+            _,res=values[lo]
+            img(parent,'Mask',res,x,y,w,h,tint);return
+        mid=(lo+hi)//2
+        c=N(parent,'Condition');e=N(c,'Expressions')
+        N(e,'Expression',name='lt').text=f'({key}) < {values[mid][0]}'
+        build(N(c,'Compare',expression='lt'),lo,mid)
+        build(N(c,'Default'),mid,hi)
+    build(g,0,len(values))
     return g
+def select(p,name,key,values,x,y,w,h,tint=None):
+    return select_tree(p,name,key,values,x,y,w,h,tint)
 def color(i):return f'[CONFIGURATION.palette.{i}]'
 def dots(p,tint):
     for i,y in enumerate([173,217]):N(N(N(p,'PartDraw',name='Colon'+str(i),x=233,y=y,width=14,height=14),'Ellipse',x=0,y=0,width=14,height=14),'Fill',color=tint)
@@ -46,20 +57,29 @@ for name,colors in palettes:N(cfg,'ColorOption',id=name,displayName=name,colors=
 scene=N(w,'Scene',backgroundColor='#000000')
 active=G(scene,'Active');variant(active,0)
 math_container=active
+# Integer 1 Hz 90-second phase for discrete state (run/walk, countdown, sky, road).
+sec90='(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%90)'
 ref(math_container,'runway_phase','([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%90')
-p=R('runway_phase');ref(math_container,'runway_run',f'{p}<60?1:0');go=R('runway_run')
+p=R('runway_phase');ref(math_container,'runway_run',f'{sec90}<60?1:0');go=R('runway_run')
 ref(math_container,'runway_age',f'{go}==1?{p}:{p}-60');age=R('runway_age')
-ref(math_container,'runway_remain',f'{go}==1?60-{p}:90-{p}');rem=R('runway_remain')
-ref(math_container,'runway_count',f'ceil({rem})');count=R('runway_count')
+ref(math_container,'runway_remain',f'{go}==1?60-{sec90}:90-{sec90}');rem=R('runway_remain')
+ref(math_container,'runway_count',rem);count=R('runway_count')
 ref(math_container,'runway_frame',f'floor({p}*3)');fr=R('runway_frame')
 ref(math_container,'runway_blend',f'clamp({age}/0.72,0,1)');blend=R('runway_blend')
 sky=G(active,'Sky')
+# Gate the 0.72s sky crossfade to the two transition seconds (sec90 == 0 or 60).
+sky_c=N(sky,'Condition');sky_es=N(sky_c,'Expressions')
+N(sky_es,'Expression',name='xfade').text=f'{sec90}==0 || {sec90}==60'
+sky_anim=G(N(sky_c,'Compare',expression='xfade'),'SkyXfade')
+sky_stat=G(N(sky_c,'Default'),'SkyStatic')
 for g in [0,1]:
-    prev=img(sky,'SkyPrevious'+str(g),'runway_sky_'+str(g),0,0,480,480)
+    prev=img(sky_anim,'SkyPrevious'+str(g),'runway_sky_'+str(g),0,0,480,480)
     X(prev,'alpha',f'{go}!={g} && {age}<0.72 ? 255 : 0')
 for g in [0,1]:
-    curr=img(sky,'SkyCurrent'+str(g),'runway_sky_'+str(g),0,0,480,480)
+    curr=img(sky_anim,'SkyCurrent'+str(g),'runway_sky_'+str(g),0,0,480,480)
     X(curr,'alpha',f'{go}=={g}?round(255*{blend}*{blend}*(3-2*{blend})):0')
+    curr_s=img(sky_stat,'SkyStatic'+str(g),'runway_sky_'+str(g),0,0,480,480)
+    X(curr_s,'alpha',f'{go}=={g}?255:0')
 # Retain 3Hz exact road ribbons. Reuse terrain, phase-dependent haze, horizon glow,
 # and foreground as independent native layers; Push counts drawn bounds, not just bitmap pixels.
 sample=f'({fr}/3)'
@@ -71,16 +91,25 @@ terrain=img(active,'Terrain','runway_terrain',-100,240,680,240);X(terrain,'x',f'
 for g in [0,1]:
     halo=img(active,'Halo'+str(g),'runway_halo_'+str(g),78,152,324,324)
     X(halo,'x',f'78+{shift}');X(halo,'alpha',f'{go}=={g}?255:0')
-road=G(active,'Road');cc=N(road,'Condition');es=N(cc,'Expressions')
-# The already pixel-identical aliased frames use the same physical resource and
-# placement. Match their disjoint time states in a single native Compare branch.
-frame_states={}
-for i in range(270):frame_states.setdefault(canonical_frame(i),[]).append(i)
-for cf,states in frame_states.items():
-    N(es,'Expression',name=f'v{cf}').text=' || '.join(f'({fr}) == {i}' for i in states)
-for cf in frame_states:
-    x,y,wi,he=bounds[str(cf)]
-    img(N(cc,'Compare',expression=f'v{cf}'),'Mask',f'runway_road_{cf}',x,y,wi,he)
+# Invert Road dispatch: only 2 [MILLISECOND] checks (picking sub-frame 0, 1, 2
+# within the second), then pure 1 Hz balanced binary trees on sec90 (0..89)!
+road=G(active,'Road')
+def road_sec_tree(parent,lo,hi,sub):
+    if hi-lo==1:
+        cf=canonical_frame(lo*3+sub)
+        x,y,wi,he=bounds[str(cf)]
+        img(parent,'Mask',f'runway_road_{cf}',x,y,wi,he);return
+    mid=(lo+hi)//2
+    c=N(parent,'Condition');e=N(c,'Expressions')
+    N(e,'Expression',name='lt').text=f'{sec90}<{mid}'
+    road_sec_tree(N(c,'Compare',expression='lt'),lo,mid,sub)
+    road_sec_tree(N(c,'Default'),mid,hi,sub)
+rc=N(road,'Condition');re_=N(rc,'Expressions')
+N(re_,'Expression',name='sub0').text='[MILLISECOND]*3<1000'
+N(re_,'Expression',name='sub1').text='[MILLISECOND]*3>=1000 && [MILLISECOND]*3<2000'
+road_sec_tree(N(rc,'Compare',expression='sub0'),0,90,0)
+road_sec_tree(N(rc,'Compare',expression='sub1'),0,90,1)
+road_sec_tree(N(rc,'Default'),0,90,2)
 # Shared 9 hue states correspond to the exact source smoothstep.
 progress=ramp(sample_rem,10,21)
 hue=f'round(({go}==1?1-{progress}:{progress})*8)'
@@ -88,10 +117,13 @@ select(active,'HorizonBand',hue,[(i,'runway_band_'+str(i)) for i in range(9)],0,
 horizon=G(active,'Horizon')
 X(horizon,'x',shift)
 select(horizon,'Glow',hue,[(i,'runway_horizon_'+str(i)) for i in range(9)],129,239,222,150)
+pulse_c=N(active,'Condition');pulse_es=N(pulse_c,'Expressions')
+N(pulse_es,'Expression',name='pulsing').text=f'{sec90}==0 || {sec90}==60'
+pulse_g=G(N(pulse_c,'Compare',expression='pulsing'),'PulseGroup')
 for g in [0,1]:
     foreground=img(active,'Foreground'+str(g),'runway_foreground_'+str(g),0,410,480,70)
     X(foreground,'alpha',f'{go}=={g}?255:0')
-    pulse=img(active,'Pulse'+str(g),'runway_pulse_'+str(g),80,270,320,210)
+    pulse=img(pulse_g,'Pulse'+str(g),'runway_pulse_'+str(g),80,270,320,210)
     X(pulse,'alpha',f'{go}=={g}?round((1-{ramp(sample_age,0,.68)})*255):0')
 for g,ink,name in [(1,'#D6FF42','Run'),(0,'#62F6EF','Walk')]:
     q=G(active,name);X(q,'alpha',f'{go}=={g}?255:0')

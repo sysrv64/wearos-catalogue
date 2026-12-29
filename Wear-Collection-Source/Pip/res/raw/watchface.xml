@@ -21,168 +21,168 @@
     <Group name="Active" x="0" y="0" width="480" height="480" alpha="255">
       <Variant mode="AMBIENT" target="alpha" value="0" />
       <Group name="LiveMath" x="0" y="0" width="480" height="480">
-        <PartDraw name="Math_time" x="0" y="0" width="480" height="480">
+        <PartDraw name="Math_time" x="0" y="0" width="1" height="1">
           <Line startX="0" startY="0" endX="0" endY="0">
             <Stroke color="#00000000" thickness="1" cap="BUTT" />
             <Transform target="startX" value="[CONFIGURATION.motion]==&quot;animated&quot;?([SECONDS_IN_DAY]+[MILLISECOND]/1000):30" />
             <Reference name="piptime" source="startX" defaultValue="0" />
           </Line>
         </PartDraw>
-        <PartDraw name="Math_sec" x="0" y="0" width="480" height="480">
+        <PartDraw name="Math_sec" x="0" y="0" width="1" height="1">
           <Line startX="0" startY="0" endX="0" endY="0">
             <Stroke color="#00000000" thickness="1" cap="BUTT" />
             <Transform target="startX" value="[REFERENCE.piptime]%60" />
             <Reference name="pipsec" source="startX" defaultValue="0" />
           </Line>
         </PartDraw>
-        <PartDraw name="Math_rise" x="0" y="0" width="480" height="480">
+        <PartDraw name="Math_rise" x="0" y="0" width="1" height="1">
           <Line startX="0" startY="0" endX="0" endY="0">
             <Stroke color="#00000000" thickness="1" cap="BUTT" />
             <Transform target="startX" value="(clamp((([REFERENCE.pipsec])-(57.3))/((60)-(57.3)),0,1)*clamp((([REFERENCE.pipsec])-(57.3))/((60)-(57.3)),0,1)*(3-2*clamp((([REFERENCE.pipsec])-(57.3))/((60)-(57.3)),0,1)))" />
             <Reference name="piprise" source="startX" defaultValue="0" />
           </Line>
         </PartDraw>
-        <PartDraw name="Math_drop" x="0" y="0" width="480" height="480">
+        <PartDraw name="Math_drop" x="0" y="0" width="1" height="1">
           <Line startX="0" startY="0" endX="0" endY="0">
             <Stroke color="#00000000" thickness="1" cap="BUTT" />
             <Transform target="startX" value="(clamp((([REFERENCE.pipsec])-(0))/((2.7)-(0)),0,1)*clamp((([REFERENCE.pipsec])-(0))/((2.7)-(0)),0,1)*(3-2*clamp((([REFERENCE.pipsec])-(0))/((2.7)-(0)),0,1)))" />
             <Reference name="pipdrop" source="startX" defaultValue="0" />
           </Line>
         </PartDraw>
-        <PartDraw name="Math_up" x="0" y="0" width="480" height="480">
+        <PartDraw name="Math_up" x="0" y="0" width="1" height="1">
           <Line startX="0" startY="0" endX="0" endY="0">
             <Stroke color="#00000000" thickness="1" cap="BUTT" />
             <Transform target="startX" value="[REFERENCE.piprise]+1-[REFERENCE.pipdrop]" />
             <Reference name="pipup" source="startX" defaultValue="0" />
           </Line>
         </PartDraw>
-        <PartDraw name="Math_flight" x="0" y="0" width="480" height="480">
+        <PartDraw name="Math_flight" x="0" y="0" width="1" height="1">
           <Line startX="0" startY="0" endX="0" endY="0">
             <Stroke color="#00000000" thickness="1" cap="BUTT" />
             <Transform target="startX" value="[REFERENCE.piprise]&gt;0?1:([REFERENCE.pipdrop]&lt;1?-1:0)" />
             <Reference name="pipflight" source="startX" defaultValue="0" />
           </Line>
         </PartDraw>
-        <PartDraw name="Math_reach" x="0" y="0" width="480" height="480">
+        <PartDraw name="Math_reach" x="0" y="0" width="1" height="1">
           <Line startX="0" startY="0" endX="0" endY="0">
             <Stroke color="#00000000" thickness="1" cap="BUTT" />
             <Transform target="startX" value="sin(3.14159265359*[REFERENCE.pipup])" />
             <Reference name="pipreach" source="startX" defaultValue="0" />
           </Line>
         </PartDraw>
-        <PartDraw name="Math_edge" x="0" y="0" width="480" height="480">
+        <PartDraw name="Math_edge" x="0" y="0" width="1" height="1">
           <Line startX="0" startY="0" endX="0" endY="0">
             <Stroke color="#00000000" thickness="1" cap="BUTT" />
             <Transform target="startX" value="[REFERENCE.pipsec]&lt;30?[REFERENCE.pipsec]:60-[REFERENCE.pipsec]" />
             <Reference name="pipedge" source="startX" defaultValue="0" />
           </Line>
         </PartDraw>
-        <PartDraw name="Math_blinkone" x="0" y="0" width="480" height="480">
+        <PartDraw name="Math_blinkone" x="0" y="0" width="1" height="1">
           <Line startX="0" startY="0" endX="0" endY="0">
             <Stroke color="#00000000" thickness="1" cap="BUTT" />
             <Transform target="startX" value="1-(clamp(((abs([REFERENCE.pipsec]%5-3))-(0.035))/((0.16)-(0.035)),0,1)*clamp(((abs([REFERENCE.pipsec]%5-3))-(0.035))/((0.16)-(0.035)),0,1)*(3-2*clamp(((abs([REFERENCE.pipsec]%5-3))-(0.035))/((0.16)-(0.035)),0,1)))" />
             <Reference name="pipblinkone" source="startX" defaultValue="0" />
           </Line>
         </PartDraw>
-        <PartDraw name="Math_blinktwo" x="0" y="0" width="480" height="480">
+        <PartDraw name="Math_blinktwo" x="0" y="0" width="1" height="1">
           <Line startX="0" startY="0" endX="0" endY="0">
             <Stroke color="#00000000" thickness="1" cap="BUTT" />
             <Transform target="startX" value="1-(clamp((([REFERENCE.pipedge])-(0.24))/((0.52)-(0.24)),0,1)*clamp((([REFERENCE.pipedge])-(0.24))/((0.52)-(0.24)),0,1)*(3-2*clamp((([REFERENCE.pipedge])-(0.24))/((0.52)-(0.24)),0,1)))" />
             <Reference name="pipblinktwo" source="startX" defaultValue="0" />
           </Line>
         </PartDraw>
-        <PartDraw name="Math_blink" x="0" y="0" width="480" height="480">
+        <PartDraw name="Math_blink" x="0" y="0" width="1" height="1">
           <Line startX="0" startY="0" endX="0" endY="0">
             <Stroke color="#00000000" thickness="1" cap="BUTT" />
             <Transform target="startX" value="[REFERENCE.pipblinkone]&gt;[REFERENCE.pipblinktwo]?[REFERENCE.pipblinkone]:[REFERENCE.pipblinktwo]" />
             <Reference name="pipblink" source="startX" defaultValue="0" />
           </Line>
         </PartDraw>
-        <PartDraw name="Math_rock" x="0" y="0" width="480" height="480">
+        <PartDraw name="Math_rock" x="0" y="0" width="1" height="1">
           <Line startX="0" startY="0" endX="0" endY="0">
             <Stroke color="#00000000" thickness="1" cap="BUTT" />
             <Transform target="startX" value="0.06*sin([REFERENCE.piptime]*6.28318530718/5)" />
             <Reference name="piprock" source="startX" defaultValue="0" />
           </Line>
         </PartDraw>
-        <PartDraw name="Math_bob" x="0" y="0" width="480" height="480">
+        <PartDraw name="Math_bob" x="0" y="0" width="1" height="1">
           <Line startX="0" startY="0" endX="0" endY="0">
             <Stroke color="#00000000" thickness="1" cap="BUTT" />
             <Transform target="startX" value="4*sin([REFERENCE.piptime]*6.28318530718/4)" />
             <Reference name="pipbob" source="startX" defaultValue="0" />
           </Line>
         </PartDraw>
-        <PartDraw name="Math_x" x="0" y="0" width="480" height="480">
+        <PartDraw name="Math_x" x="0" y="0" width="1" height="1">
           <Line startX="0" startY="0" endX="0" endY="0">
             <Stroke color="#00000000" thickness="1" cap="BUTT" />
             <Transform target="startX" value="241+sin([REFERENCE.piptime]*6.28318530718/6)*5" />
             <Reference name="pipx" source="startX" defaultValue="0" />
           </Line>
         </PartDraw>
-        <PartDraw name="Math_hx" x="0" y="0" width="480" height="480">
+        <PartDraw name="Math_hx" x="0" y="0" width="1" height="1">
           <Line startX="0" startY="0" endX="0" endY="0">
             <Stroke color="#00000000" thickness="1" cap="BUTT" />
             <Transform target="startX" value="[REFERENCE.pipx]-6+6*[REFERENCE.pipflight]*[REFERENCE.pipreach]" />
             <Reference name="piphx" source="startX" defaultValue="0" />
           </Line>
         </PartDraw>
-        <PartDraw name="Math_hy" x="0" y="0" width="480" height="480">
+        <PartDraw name="Math_hy" x="0" y="0" width="1" height="1">
           <Line startX="0" startY="0" endX="0" endY="0">
             <Stroke color="#00000000" thickness="1" cap="BUTT" />
             <Transform target="startX" value="249+[REFERENCE.pipbob]+20*[REFERENCE.pipup]" />
             <Reference name="piphy" source="startX" defaultValue="0" />
           </Line>
         </PartDraw>
-        <PartDraw name="Math_by" x="0" y="0" width="480" height="480">
+        <PartDraw name="Math_by" x="0" y="0" width="1" height="1">
           <Line startX="0" startY="0" endX="0" endY="0">
             <Stroke color="#00000000" thickness="1" cap="BUTT" />
             <Transform target="startX" value="374+[REFERENCE.pipbob]" />
             <Reference name="pipby" source="startX" defaultValue="0" />
           </Line>
         </PartDraw>
-        <PartDraw name="Math_px" x="0" y="0" width="480" height="480">
+        <PartDraw name="Math_px" x="0" y="0" width="1" height="1">
           <Line startX="0" startY="0" endX="0" endY="0">
             <Stroke color="#00000000" thickness="1" cap="BUTT" />
             <Transform target="startX" value="[REFERENCE.pipx]+(240-[REFERENCE.pipx])*[REFERENCE.pipup]+[REFERENCE.pipflight]*(160*[REFERENCE.pipreach]+22*sin(6.28318530718*[REFERENCE.pipup]))" />
             <Reference name="pippx" source="startX" defaultValue="0" />
           </Line>
         </PartDraw>
-        <PartDraw name="Math_py" x="0" y="0" width="480" height="480">
+        <PartDraw name="Math_py" x="0" y="0" width="1" height="1">
           <Line startX="0" startY="0" endX="0" endY="0">
             <Stroke color="#00000000" thickness="1" cap="BUTT" />
             <Transform target="startX" value="[REFERENCE.pipby]+(82-[REFERENCE.pipby])*[REFERENCE.pipup]-12*[REFERENCE.pipreach]-14*sin(([REFERENCE.pipup]-0.55)*3.14159265359)*[REFERENCE.pipreach]+24*(clamp((([REFERENCE.pipup])-(0.65))/((0.85)-(0.65)),0,1)*clamp((([REFERENCE.pipup])-(0.65))/((0.85)-(0.65)),0,1)*(3-2*clamp((([REFERENCE.pipup])-(0.65))/((0.85)-(0.65)),0,1)))*(1-(clamp((([REFERENCE.pipup])-(0.85))/((1)-(0.85)),0,1)*clamp((([REFERENCE.pipup])-(0.85))/((1)-(0.85)),0,1)*(3-2*clamp((([REFERENCE.pipup])-(0.85))/((1)-(0.85)),0,1))))" />
             <Reference name="pippy" source="startX" defaultValue="0" />
           </Line>
         </PartDraw>
-        <PartDraw name="Math_radius" x="0" y="0" width="480" height="480">
+        <PartDraw name="Math_radius" x="0" y="0" width="1" height="1">
           <Line startX="0" startY="0" endX="0" endY="0">
             <Stroke color="#00000000" thickness="1" cap="BUTT" />
             <Transform target="startX" value="33+(8.8-33)*(clamp((([REFERENCE.pipup])-(0))/((0.82)-(0)),0,1)*clamp((([REFERENCE.pipup])-(0))/((0.82)-(0)),0,1)*(3-2*clamp((([REFERENCE.pipup])-(0))/((0.82)-(0)),0,1)))" />
             <Reference name="pipradius" source="startX" defaultValue="0" />
           </Line>
         </PartDraw>
-        <PartDraw name="Math_rollover" x="0" y="0" width="480" height="480">
+        <PartDraw name="Math_rollover" x="0" y="0" width="1" height="1">
           <Line startX="0" startY="0" endX="0" endY="0">
             <Stroke color="#00000000" thickness="1" cap="BUTT" />
             <Transform target="startX" value="[REFERENCE.pipedge]*5" />
             <Reference name="piprollover" source="startX" defaultValue="0" />
           </Line>
         </PartDraw>
-        <PartDraw name="Math_flare" x="0" y="0" width="480" height="480">
+        <PartDraw name="Math_flare" x="0" y="0" width="1" height="1">
           <Line startX="0" startY="0" endX="0" endY="0">
             <Stroke color="#00000000" thickness="1" cap="BUTT" />
             <Transform target="startX" value="exp(-[REFERENCE.piprollover]*[REFERENCE.piprollover])" />
             <Reference name="pipflare" source="startX" defaultValue="0" />
           </Line>
         </PartDraw>
-        <PartDraw name="Math_wavephase" x="0" y="0" width="480" height="480">
+        <PartDraw name="Math_wavephase" x="0" y="0" width="1" height="1">
           <Line startX="0" startY="0" endX="0" endY="0">
             <Stroke color="#00000000" thickness="1" cap="BUTT" />
             <Transform target="startX" value="(([REFERENCE.piptime]/3)%1)" />
             <Reference name="pipwavephase" source="startX" defaultValue="0" />
           </Line>
         </PartDraw>
-        <PartDraw name="Math_waveidx" x="0" y="0" width="480" height="480">
+        <PartDraw name="Math_waveidx" x="0" y="0" width="1" height="1">
           <Line startX="0" startY="0" endX="0" endY="0">
             <Stroke color="#00000000" thickness="1" cap="BUTT" />
             <Transform target="startX" value="(([REFERENCE.piptime]%31.415926535898)*40/31.415926535898)" />
@@ -193,74 +193,54 @@
       <PartImage name="Water" x="0" y="0" width="480" height="480">
         <Image resource="pip_water" />
       </PartImage>
-      <Group name="Ripple0" x="-68" y="43" width="600" height="600" angle="-12.605071492878">
+      <PartDraw name="RippleStroke0" x="-21" y="147" width="506" height="392" pivotX="0.5" pivotY="0.5" angle="-12.605071492878">
+        <Transform target="scaleX" value="(264+((0+[REFERENCE.pipwavephase])/5)*238)/502" />
+        <Transform target="scaleY" value="(158+((0+[REFERENCE.pipwavephase])/5)*230)/388" />
         <Transform target="alpha" value="255*sin(3.14159265359*((0+[REFERENCE.pipwavephase])/5))" />
-        <PartDraw name="RippleStroke" x="0" y="0" width="600" height="600">
-          <Ellipse x="168" y="221" width="264" height="158">
-            <Transform target="x" value="300-(132+((0+[REFERENCE.pipwavephase])/5)*119)" />
-            <Transform target="y" value="300-(79+((0+[REFERENCE.pipwavephase])/5)*115)" />
-            <Transform target="width" value="264+((0+[REFERENCE.pipwavephase])/5)*238" />
-            <Transform target="height" value="158+((0+[REFERENCE.pipwavephase])/5)*230" />
-            <Stroke color="#38A3FBD9" thickness="1.8" />
-          </Ellipse>
-        </PartDraw>
-      </Group>
-      <Group name="Ripple1" x="-68" y="43" width="600" height="600" angle="-12.605071492878">
+        <Ellipse x="2" y="2" width="502" height="388">
+          <Stroke color="#38A3FBD9" thickness="1.8" />
+        </Ellipse>
+      </PartDraw>
+      <PartDraw name="RippleStroke1" x="-21" y="147" width="506" height="392" pivotX="0.5" pivotY="0.5" angle="-12.605071492878">
+        <Transform target="scaleX" value="(264+((1+[REFERENCE.pipwavephase])/5)*238)/502" />
+        <Transform target="scaleY" value="(158+((1+[REFERENCE.pipwavephase])/5)*230)/388" />
         <Transform target="alpha" value="255*sin(3.14159265359*((1+[REFERENCE.pipwavephase])/5))" />
-        <PartDraw name="RippleStroke" x="0" y="0" width="600" height="600">
-          <Ellipse x="168" y="221" width="264" height="158">
-            <Transform target="x" value="300-(132+((1+[REFERENCE.pipwavephase])/5)*119)" />
-            <Transform target="y" value="300-(79+((1+[REFERENCE.pipwavephase])/5)*115)" />
-            <Transform target="width" value="264+((1+[REFERENCE.pipwavephase])/5)*238" />
-            <Transform target="height" value="158+((1+[REFERENCE.pipwavephase])/5)*230" />
-            <Stroke color="#38A3FBD9" thickness="1.8" />
-          </Ellipse>
-        </PartDraw>
-      </Group>
-      <Group name="Ripple2" x="-68" y="43" width="600" height="600" angle="-12.605071492878">
+        <Ellipse x="2" y="2" width="502" height="388">
+          <Stroke color="#38A3FBD9" thickness="1.8" />
+        </Ellipse>
+      </PartDraw>
+      <PartDraw name="RippleStroke2" x="-21" y="147" width="506" height="392" pivotX="0.5" pivotY="0.5" angle="-12.605071492878">
+        <Transform target="scaleX" value="(264+((2+[REFERENCE.pipwavephase])/5)*238)/502" />
+        <Transform target="scaleY" value="(158+((2+[REFERENCE.pipwavephase])/5)*230)/388" />
         <Transform target="alpha" value="255*sin(3.14159265359*((2+[REFERENCE.pipwavephase])/5))" />
-        <PartDraw name="RippleStroke" x="0" y="0" width="600" height="600">
-          <Ellipse x="168" y="221" width="264" height="158">
-            <Transform target="x" value="300-(132+((2+[REFERENCE.pipwavephase])/5)*119)" />
-            <Transform target="y" value="300-(79+((2+[REFERENCE.pipwavephase])/5)*115)" />
-            <Transform target="width" value="264+((2+[REFERENCE.pipwavephase])/5)*238" />
-            <Transform target="height" value="158+((2+[REFERENCE.pipwavephase])/5)*230" />
-            <Stroke color="#38A3FBD9" thickness="1.8" />
-          </Ellipse>
-        </PartDraw>
-      </Group>
-      <Group name="Ripple3" x="-68" y="43" width="600" height="600" angle="-12.605071492878">
+        <Ellipse x="2" y="2" width="502" height="388">
+          <Stroke color="#38A3FBD9" thickness="1.8" />
+        </Ellipse>
+      </PartDraw>
+      <PartDraw name="RippleStroke3" x="-21" y="147" width="506" height="392" pivotX="0.5" pivotY="0.5" angle="-12.605071492878">
+        <Transform target="scaleX" value="(264+((3+[REFERENCE.pipwavephase])/5)*238)/502" />
+        <Transform target="scaleY" value="(158+((3+[REFERENCE.pipwavephase])/5)*230)/388" />
         <Transform target="alpha" value="255*sin(3.14159265359*((3+[REFERENCE.pipwavephase])/5))" />
-        <PartDraw name="RippleStroke" x="0" y="0" width="600" height="600">
-          <Ellipse x="168" y="221" width="264" height="158">
-            <Transform target="x" value="300-(132+((3+[REFERENCE.pipwavephase])/5)*119)" />
-            <Transform target="y" value="300-(79+((3+[REFERENCE.pipwavephase])/5)*115)" />
-            <Transform target="width" value="264+((3+[REFERENCE.pipwavephase])/5)*238" />
-            <Transform target="height" value="158+((3+[REFERENCE.pipwavephase])/5)*230" />
-            <Stroke color="#38A3FBD9" thickness="1.8" />
-          </Ellipse>
-        </PartDraw>
-      </Group>
-      <Group name="Ripple4" x="-68" y="43" width="600" height="600" angle="-12.605071492878">
+        <Ellipse x="2" y="2" width="502" height="388">
+          <Stroke color="#38A3FBD9" thickness="1.8" />
+        </Ellipse>
+      </PartDraw>
+      <PartDraw name="RippleStroke4" x="-21" y="147" width="506" height="392" pivotX="0.5" pivotY="0.5" angle="-12.605071492878">
+        <Transform target="scaleX" value="(264+((4+[REFERENCE.pipwavephase])/5)*238)/502" />
+        <Transform target="scaleY" value="(158+((4+[REFERENCE.pipwavephase])/5)*230)/388" />
         <Transform target="alpha" value="255*sin(3.14159265359*((4+[REFERENCE.pipwavephase])/5))" />
-        <PartDraw name="RippleStroke" x="0" y="0" width="600" height="600">
-          <Ellipse x="168" y="221" width="264" height="158">
-            <Transform target="x" value="300-(132+((4+[REFERENCE.pipwavephase])/5)*119)" />
-            <Transform target="y" value="300-(79+((4+[REFERENCE.pipwavephase])/5)*115)" />
-            <Transform target="width" value="264+((4+[REFERENCE.pipwavephase])/5)*238" />
-            <Transform target="height" value="158+((4+[REFERENCE.pipwavephase])/5)*230" />
-            <Stroke color="#38A3FBD9" thickness="1.8" />
-          </Ellipse>
-        </PartDraw>
-      </Group>
+        <Ellipse x="2" y="2" width="502" height="388">
+          <Stroke color="#38A3FBD9" thickness="1.8" />
+        </Ellipse>
+      </PartDraw>
       <Group name="Firefly0" x="0" y="0" width="32" height="32" pivotX="0.5" pivotY="0.5">
         <Transform target="x" value="(437.752582250412+sin(0.9*[REFERENCE.piptime]+0)*4)-16" />
         <Transform target="y" value="(282+4*cos(0+1.2*[REFERENCE.piptime]))-16" />
         <Transform target="scaleX" value="(3+cos(0+1.7*[REFERENCE.piptime]))/4" />
         <Transform target="scaleY" value="(3+cos(0+1.7*[REFERENCE.piptime]))/4" />
-        <Transform target="alpha" value="255*(0.65+0.35*cos([REFERENCE.piptime]*2+0))" />
         <PartImage name="Firefly0Image" x="0" y="0" width="32" height="32">
           <Image resource="pip_firefly" />
+          <Transform target="alpha" value="255*(0.65+0.35*cos([REFERENCE.piptime]*2+0))" />
         </PartImage>
       </Group>
       <Group name="Firefly1" x="0" y="0" width="32" height="32" pivotX="0.5" pivotY="0.5">
@@ -268,9 +248,9 @@
         <Transform target="y" value="(186.047471043407+4*cos(1+1.2*[REFERENCE.piptime]))-16" />
         <Transform target="scaleX" value="(3+cos(1+1.7*[REFERENCE.piptime]))/4" />
         <Transform target="scaleY" value="(3+cos(1+1.7*[REFERENCE.piptime]))/4" />
-        <Transform target="alpha" value="255*(0.65+0.35*cos([REFERENCE.piptime]*2+1))" />
         <PartImage name="Firefly1Image" x="0" y="0" width="32" height="32">
           <Image resource="pip_firefly" />
+          <Transform target="alpha" value="255*(0.65+0.35*cos([REFERENCE.piptime]*2+1))" />
         </PartImage>
       </Group>
       <Group name="Firefly2" x="0" y="0" width="32" height="32" pivotX="0.5" pivotY="0.5">
@@ -278,9 +258,9 @@
         <Transform target="y" value="(133.164985169+4*cos(2+1.2*[REFERENCE.piptime]))-16" />
         <Transform target="scaleX" value="(3+cos(2+1.7*[REFERENCE.piptime]))/4" />
         <Transform target="scaleY" value="(3+cos(2+1.7*[REFERENCE.piptime]))/4" />
-        <Transform target="alpha" value="255*(0.65+0.35*cos([REFERENCE.piptime]*2+2))" />
         <PartImage name="Firefly2Image" x="0" y="0" width="32" height="32">
           <Image resource="pip_firefly" />
+          <Transform target="alpha" value="255*(0.65+0.35*cos([REFERENCE.piptime]*2+2))" />
         </PartImage>
       </Group>
       <Group name="Firefly3" x="0" y="0" width="32" height="32" pivotX="0.5" pivotY="0.5">
@@ -288,9 +268,9 @@
         <Transform target="y" value="(147.089810895612+4*cos(3+1.2*[REFERENCE.piptime]))-16" />
         <Transform target="scaleX" value="(3+cos(3+1.7*[REFERENCE.piptime]))/4" />
         <Transform target="scaleY" value="(3+cos(3+1.7*[REFERENCE.piptime]))/4" />
-        <Transform target="alpha" value="255*(0.65+0.35*cos([REFERENCE.piptime]*2+3))" />
         <PartImage name="Firefly3Image" x="0" y="0" width="32" height="32">
           <Image resource="pip_firefly" />
+          <Transform target="alpha" value="255*(0.65+0.35*cos([REFERENCE.piptime]*2+3))" />
         </PartImage>
       </Group>
       <Group name="Firefly4" x="0" y="0" width="32" height="32" pivotX="0.5" pivotY="0.5">
@@ -298,9 +278,9 @@
         <Transform target="y" value="(221.571536165542+4*cos(4+1.2*[REFERENCE.piptime]))-16" />
         <Transform target="scaleX" value="(3+cos(4+1.7*[REFERENCE.piptime]))/4" />
         <Transform target="scaleY" value="(3+cos(4+1.7*[REFERENCE.piptime]))/4" />
-        <Transform target="alpha" value="255*(0.65+0.35*cos([REFERENCE.piptime]*2+4))" />
         <PartImage name="Firefly4Image" x="0" y="0" width="32" height="32">
           <Image resource="pip_firefly" />
+          <Transform target="alpha" value="255*(0.65+0.35*cos([REFERENCE.piptime]*2+4))" />
         </PartImage>
       </Group>
       <Group name="Firefly5" x="0" y="0" width="32" height="32" pivotX="0.5" pivotY="0.5">
@@ -308,9 +288,9 @@
         <Transform target="y" value="(323.177679822796+4*cos(5+1.2*[REFERENCE.piptime]))-16" />
         <Transform target="scaleX" value="(3+cos(5+1.7*[REFERENCE.piptime]))/4" />
         <Transform target="scaleY" value="(3+cos(5+1.7*[REFERENCE.piptime]))/4" />
-        <Transform target="alpha" value="255*(0.65+0.35*cos([REFERENCE.piptime]*2+5))" />
         <PartImage name="Firefly5Image" x="0" y="0" width="32" height="32">
           <Image resource="pip_firefly" />
+          <Transform target="alpha" value="255*(0.65+0.35*cos([REFERENCE.piptime]*2+5))" />
         </PartImage>
       </Group>
       <Group name="Firefly6" x="0" y="0" width="32" height="32" pivotX="0.5" pivotY="0.5">
@@ -318,9 +298,9 @@
         <Transform target="y" value="(406.30047068802+4*cos(6+1.2*[REFERENCE.piptime]))-16" />
         <Transform target="scaleX" value="(3+cos(6+1.7*[REFERENCE.piptime]))/4" />
         <Transform target="scaleY" value="(3+cos(6+1.7*[REFERENCE.piptime]))/4" />
-        <Transform target="alpha" value="255*(0.65+0.35*cos([REFERENCE.piptime]*2+6))" />
         <PartImage name="Firefly6Image" x="0" y="0" width="32" height="32">
           <Image resource="pip_firefly" />
+          <Transform target="alpha" value="255*(0.65+0.35*cos([REFERENCE.piptime]*2+6))" />
         </PartImage>
       </Group>
       <Group name="Firefly7" x="0" y="0" width="32" height="32" pivotX="0.5" pivotY="0.5">
@@ -328,9 +308,9 @@
         <Transform target="y" value="(433.628727673986+4*cos(7+1.2*[REFERENCE.piptime]))-16" />
         <Transform target="scaleX" value="(3+cos(7+1.7*[REFERENCE.piptime]))/4" />
         <Transform target="scaleY" value="(3+cos(7+1.7*[REFERENCE.piptime]))/4" />
-        <Transform target="alpha" value="255*(0.65+0.35*cos([REFERENCE.piptime]*2+7))" />
         <PartImage name="Firefly7Image" x="0" y="0" width="32" height="32">
           <Image resource="pip_firefly" />
+          <Transform target="alpha" value="255*(0.65+0.35*cos([REFERENCE.piptime]*2+7))" />
         </PartImage>
       </Group>
       <Group name="Firefly8" x="0" y="0" width="32" height="32" pivotX="0.5" pivotY="0.5">
@@ -338,9 +318,9 @@
         <Transform target="y" value="(392.895664083714+4*cos(8+1.2*[REFERENCE.piptime]))-16" />
         <Transform target="scaleX" value="(3+cos(8+1.7*[REFERENCE.piptime]))/4" />
         <Transform target="scaleY" value="(3+cos(8+1.7*[REFERENCE.piptime]))/4" />
-        <Transform target="alpha" value="255*(0.65+0.35*cos([REFERENCE.piptime]*2+8))" />
         <PartImage name="Firefly8Image" x="0" y="0" width="32" height="32">
           <Image resource="pip_firefly" />
+          <Transform target="alpha" value="255*(0.65+0.35*cos([REFERENCE.piptime]*2+8))" />
         </PartImage>
       </Group>
       <Group name="Firefly9" x="0" y="0" width="32" height="32" pivotX="0.5" pivotY="0.5">
@@ -348,9 +328,9 @@
         <Transform target="y" value="(302.38505860214+4*cos(9+1.2*[REFERENCE.piptime]))-16" />
         <Transform target="scaleX" value="(3+cos(9+1.7*[REFERENCE.piptime]))/4" />
         <Transform target="scaleY" value="(3+cos(9+1.7*[REFERENCE.piptime]))/4" />
-        <Transform target="alpha" value="255*(0.65+0.35*cos([REFERENCE.piptime]*2+9))" />
         <PartImage name="Firefly9Image" x="0" y="0" width="32" height="32">
           <Image resource="pip_firefly" />
+          <Transform target="alpha" value="255*(0.65+0.35*cos([REFERENCE.piptime]*2+9))" />
         </PartImage>
       </Group>
       <Group name="Firefly10" x="0" y="0" width="32" height="32" pivotX="0.5" pivotY="0.5">
@@ -358,9 +338,9 @@
         <Transform target="y" value="(202.724247682789+4*cos(10+1.2*[REFERENCE.piptime]))-16" />
         <Transform target="scaleX" value="(3+cos(10+1.7*[REFERENCE.piptime]))/4" />
         <Transform target="scaleY" value="(3+cos(10+1.7*[REFERENCE.piptime]))/4" />
-        <Transform target="alpha" value="255*(0.65+0.35*cos([REFERENCE.piptime]*2+10))" />
         <PartImage name="Firefly10Image" x="0" y="0" width="32" height="32">
           <Image resource="pip_firefly" />
+          <Transform target="alpha" value="255*(0.65+0.35*cos([REFERENCE.piptime]*2+10))" />
         </PartImage>
       </Group>
       <Group name="Firefly11" x="0" y="0" width="32" height="32" pivotX="0.5" pivotY="0.5">
@@ -368,9 +348,9 @@
         <Transform target="y" value="(138.647804416943+4*cos(11+1.2*[REFERENCE.piptime]))-16" />
         <Transform target="scaleX" value="(3+cos(11+1.7*[REFERENCE.piptime]))/4" />
         <Transform target="scaleY" value="(3+cos(11+1.7*[REFERENCE.piptime]))/4" />
-        <Transform target="alpha" value="255*(0.65+0.35*cos([REFERENCE.piptime]*2+11))" />
         <PartImage name="Firefly11Image" x="0" y="0" width="32" height="32">
           <Image resource="pip_firefly" />
+          <Transform target="alpha" value="255*(0.65+0.35*cos([REFERENCE.piptime]*2+11))" />
         </PartImage>
       </Group>
       <Group name="Firefly12" x="0" y="0" width="32" height="32" pivotX="0.5" pivotY="0.5">
@@ -378,9 +358,9 @@
         <Transform target="y" value="(138.917609309718+4*cos(12+1.2*[REFERENCE.piptime]))-16" />
         <Transform target="scaleX" value="(3+cos(12+1.7*[REFERENCE.piptime]))/4" />
         <Transform target="scaleY" value="(3+cos(12+1.7*[REFERENCE.piptime]))/4" />
-        <Transform target="alpha" value="255*(0.65+0.35*cos([REFERENCE.piptime]*2+12))" />
         <PartImage name="Firefly12Image" x="0" y="0" width="32" height="32">
           <Image resource="pip_firefly" />
+          <Transform target="alpha" value="255*(0.65+0.35*cos([REFERENCE.piptime]*2+12))" />
         </PartImage>
       </Group>
       <Group name="Firefly13" x="0" y="0" width="32" height="32" pivotX="0.5" pivotY="0.5">
@@ -388,9 +368,9 @@
         <Transform target="y" value="(203.412555512945+4*cos(13+1.2*[REFERENCE.piptime]))-16" />
         <Transform target="scaleX" value="(3+cos(13+1.7*[REFERENCE.piptime]))/4" />
         <Transform target="scaleY" value="(3+cos(13+1.7*[REFERENCE.piptime]))/4" />
-        <Transform target="alpha" value="255*(0.65+0.35*cos([REFERENCE.piptime]*2+13))" />
         <PartImage name="Firefly13Image" x="0" y="0" width="32" height="32">
           <Image resource="pip_firefly" />
+          <Transform target="alpha" value="255*(0.65+0.35*cos([REFERENCE.piptime]*2+13))" />
         </PartImage>
       </Group>
       <Group name="Firefly14" x="0" y="0" width="32" height="32" pivotX="0.5" pivotY="0.5">
@@ -398,9 +378,9 @@
         <Transform target="y" value="(303.182909843327+4*cos(14+1.2*[REFERENCE.piptime]))-16" />
         <Transform target="scaleX" value="(3+cos(14+1.7*[REFERENCE.piptime]))/4" />
         <Transform target="scaleY" value="(3+cos(14+1.7*[REFERENCE.piptime]))/4" />
-        <Transform target="alpha" value="255*(0.65+0.35*cos([REFERENCE.piptime]*2+14))" />
         <PartImage name="Firefly14Image" x="0" y="0" width="32" height="32">
           <Image resource="pip_firefly" />
+          <Transform target="alpha" value="255*(0.65+0.35*cos([REFERENCE.piptime]*2+14))" />
         </PartImage>
       </Group>
       <Group name="Firefly15" x="0" y="0" width="32" height="32" pivotX="0.5" pivotY="0.5">
@@ -408,9 +388,9 @@
         <Transform target="y" value="(393.44492865114+4*cos(15+1.2*[REFERENCE.piptime]))-16" />
         <Transform target="scaleX" value="(3+cos(15+1.7*[REFERENCE.piptime]))/4" />
         <Transform target="scaleY" value="(3+cos(15+1.7*[REFERENCE.piptime]))/4" />
-        <Transform target="alpha" value="255*(0.65+0.35*cos([REFERENCE.piptime]*2+15))" />
         <PartImage name="Firefly15Image" x="0" y="0" width="32" height="32">
           <Image resource="pip_firefly" />
+          <Transform target="alpha" value="255*(0.65+0.35*cos([REFERENCE.piptime]*2+15))" />
         </PartImage>
       </Group>
       <Group name="Firefly16" x="0" y="0" width="32" height="32" pivotX="0.5" pivotY="0.5">
@@ -418,9 +398,9 @@
         <Transform target="y" value="(433.682858146341+4*cos(16+1.2*[REFERENCE.piptime]))-16" />
         <Transform target="scaleX" value="(3+cos(16+1.7*[REFERENCE.piptime]))/4" />
         <Transform target="scaleY" value="(3+cos(16+1.7*[REFERENCE.piptime]))/4" />
-        <Transform target="alpha" value="255*(0.65+0.35*cos([REFERENCE.piptime]*2+16))" />
         <PartImage name="Firefly16Image" x="0" y="0" width="32" height="32">
           <Image resource="pip_firefly" />
+          <Transform target="alpha" value="255*(0.65+0.35*cos([REFERENCE.piptime]*2+16))" />
         </PartImage>
       </Group>
       <Group name="Firefly17" x="0" y="0" width="32" height="32" pivotX="0.5" pivotY="0.5">
@@ -428,9 +408,9 @@
         <Transform target="y" value="(405.835169615284+4*cos(17+1.2*[REFERENCE.piptime]))-16" />
         <Transform target="scaleX" value="(3+cos(17+1.7*[REFERENCE.piptime]))/4" />
         <Transform target="scaleY" value="(3+cos(17+1.7*[REFERENCE.piptime]))/4" />
-        <Transform target="alpha" value="255*(0.65+0.35*cos([REFERENCE.piptime]*2+17))" />
         <PartImage name="Firefly17Image" x="0" y="0" width="32" height="32">
           <Image resource="pip_firefly" />
+          <Transform target="alpha" value="255*(0.65+0.35*cos([REFERENCE.piptime]*2+17))" />
         </PartImage>
       </Group>
       <Group name="Firefly18" x="0" y="0" width="32" height="32" pivotX="0.5" pivotY="0.5">
@@ -438,9 +418,9 @@
         <Transform target="y" value="(322.401806079947+4*cos(18+1.2*[REFERENCE.piptime]))-16" />
         <Transform target="scaleX" value="(3+cos(18+1.7*[REFERENCE.piptime]))/4" />
         <Transform target="scaleY" value="(3+cos(18+1.7*[REFERENCE.piptime]))/4" />
-        <Transform target="alpha" value="255*(0.65+0.35*cos([REFERENCE.piptime]*2+18))" />
         <PartImage name="Firefly18Image" x="0" y="0" width="32" height="32">
           <Image resource="pip_firefly" />
+          <Transform target="alpha" value="255*(0.65+0.35*cos([REFERENCE.piptime]*2+18))" />
         </PartImage>
       </Group>
       <Group name="Firefly19" x="0" y="0" width="32" height="32" pivotX="0.5" pivotY="0.5">
@@ -448,9 +428,9 @@
         <Transform target="y" value="(220.833354836304+4*cos(19+1.2*[REFERENCE.piptime]))-16" />
         <Transform target="scaleX" value="(3+cos(19+1.7*[REFERENCE.piptime]))/4" />
         <Transform target="scaleY" value="(3+cos(19+1.7*[REFERENCE.piptime]))/4" />
-        <Transform target="alpha" value="255*(0.65+0.35*cos([REFERENCE.piptime]*2+19))" />
         <PartImage name="Firefly19Image" x="0" y="0" width="32" height="32">
           <Image resource="pip_firefly" />
+          <Transform target="alpha" value="255*(0.65+0.35*cos([REFERENCE.piptime]*2+19))" />
         </PartImage>
       </Group>
       <Group name="Firefly20" x="0" y="0" width="32" height="32" pivotX="0.5" pivotY="0.5">
@@ -458,9 +438,9 @@
         <Transform target="y" value="(146.720668136241+4*cos(20+1.2*[REFERENCE.piptime]))-16" />
         <Transform target="scaleX" value="(3+cos(20+1.7*[REFERENCE.piptime]))/4" />
         <Transform target="scaleY" value="(3+cos(20+1.7*[REFERENCE.piptime]))/4" />
-        <Transform target="alpha" value="255*(0.65+0.35*cos([REFERENCE.piptime]*2+20))" />
         <PartImage name="Firefly20Image" x="0" y="0" width="32" height="32">
           <Image resource="pip_firefly" />
+          <Transform target="alpha" value="255*(0.65+0.35*cos([REFERENCE.piptime]*2+20))" />
         </PartImage>
       </Group>
       <Group name="Firefly21" x="0" y="0" width="32" height="32" pivotX="0.5" pivotY="0.5">
@@ -468,9 +448,9 @@
         <Transform target="y" value="(133.330577441303+4*cos(21+1.2*[REFERENCE.piptime]))-16" />
         <Transform target="scaleX" value="(3+cos(21+1.7*[REFERENCE.piptime]))/4" />
         <Transform target="scaleY" value="(3+cos(21+1.7*[REFERENCE.piptime]))/4" />
-        <Transform target="alpha" value="255*(0.65+0.35*cos([REFERENCE.piptime]*2+21))" />
         <PartImage name="Firefly21Image" x="0" y="0" width="32" height="32">
           <Image resource="pip_firefly" />
+          <Transform target="alpha" value="255*(0.65+0.35*cos([REFERENCE.piptime]*2+21))" />
         </PartImage>
       </Group>
       <PartImage name="Vignette" x="0" y="0" width="480" height="480">
@@ -483,25 +463,30 @@
           <Transform target="angle" value="(((-0.776+(floor([HOUR_0_23]/10)==1?0.067:0)))*0.85)*57.295779513082" />
           <Condition>
             <Expressions>
-              <Expression name="v0">(floor([HOUR_0_23]/10))==0</Expression>
-              <Expression name="v1">(floor([HOUR_0_23]/10))==1</Expression>
-              <Expression name="v2">(floor([HOUR_0_23]/10))==2</Expression>
+              <Expression name="lt">(floor([HOUR_0_23]/10))&lt;1</Expression>
             </Expressions>
-            <Compare expression="v0">
+            <Compare expression="lt">
               <PartImage name="pip_digit_0_0" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
                 <Image resource="pip_digit_0_0" />
               </PartImage>
             </Compare>
-            <Compare expression="v1">
-              <PartImage name="pip_digit_0_1" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
-                <Image resource="pip_digit_0_1" />
-              </PartImage>
-            </Compare>
-            <Compare expression="v2">
-              <PartImage name="pip_digit_0_2" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
-                <Image resource="pip_digit_0_2" />
-              </PartImage>
-            </Compare>
+            <Default>
+              <Condition>
+                <Expressions>
+                  <Expression name="lt">(floor([HOUR_0_23]/10))&lt;2</Expression>
+                </Expressions>
+                <Compare expression="lt">
+                  <PartImage name="pip_digit_0_1" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
+                    <Image resource="pip_digit_0_1" />
+                  </PartImage>
+                </Compare>
+                <Default>
+                  <PartImage name="pip_digit_0_2" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
+                    <Image resource="pip_digit_0_2" />
+                  </PartImage>
+                </Default>
+              </Condition>
+            </Default>
           </Condition>
         </Group>
         <Group name="ActiveDigit1" x="0" y="0" width="76" height="82" pivotX="0.5" pivotY="0.5">
@@ -510,67 +495,114 @@
           <Transform target="angle" value="((-0.273)*0.85)*57.295779513082" />
           <Condition>
             <Expressions>
-              <Expression name="v0">([HOUR_0_23]%10)==0</Expression>
-              <Expression name="v1">([HOUR_0_23]%10)==1</Expression>
-              <Expression name="v2">([HOUR_0_23]%10)==2</Expression>
-              <Expression name="v3">([HOUR_0_23]%10)==3</Expression>
-              <Expression name="v4">([HOUR_0_23]%10)==4</Expression>
-              <Expression name="v5">([HOUR_0_23]%10)==5</Expression>
-              <Expression name="v6">([HOUR_0_23]%10)==6</Expression>
-              <Expression name="v7">([HOUR_0_23]%10)==7</Expression>
-              <Expression name="v8">([HOUR_0_23]%10)==8</Expression>
-              <Expression name="v9">([HOUR_0_23]%10)==9</Expression>
+              <Expression name="lt">([HOUR_0_23]%10)&lt;5</Expression>
             </Expressions>
-            <Compare expression="v0">
-              <PartImage name="pip_digit_0_0" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
-                <Image resource="pip_digit_0_0" />
-              </PartImage>
+            <Compare expression="lt">
+              <Condition>
+                <Expressions>
+                  <Expression name="lt">([HOUR_0_23]%10)&lt;2</Expression>
+                </Expressions>
+                <Compare expression="lt">
+                  <Condition>
+                    <Expressions>
+                      <Expression name="lt">([HOUR_0_23]%10)&lt;1</Expression>
+                    </Expressions>
+                    <Compare expression="lt">
+                      <PartImage name="pip_digit_0_0" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
+                        <Image resource="pip_digit_0_0" />
+                      </PartImage>
+                    </Compare>
+                    <Default>
+                      <PartImage name="pip_digit_0_1" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
+                        <Image resource="pip_digit_0_1" />
+                      </PartImage>
+                    </Default>
+                  </Condition>
+                </Compare>
+                <Default>
+                  <Condition>
+                    <Expressions>
+                      <Expression name="lt">([HOUR_0_23]%10)&lt;3</Expression>
+                    </Expressions>
+                    <Compare expression="lt">
+                      <PartImage name="pip_digit_0_2" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
+                        <Image resource="pip_digit_0_2" />
+                      </PartImage>
+                    </Compare>
+                    <Default>
+                      <Condition>
+                        <Expressions>
+                          <Expression name="lt">([HOUR_0_23]%10)&lt;4</Expression>
+                        </Expressions>
+                        <Compare expression="lt">
+                          <PartImage name="pip_digit_0_3" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
+                            <Image resource="pip_digit_0_3" />
+                          </PartImage>
+                        </Compare>
+                        <Default>
+                          <PartImage name="pip_digit_0_4" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
+                            <Image resource="pip_digit_0_4" />
+                          </PartImage>
+                        </Default>
+                      </Condition>
+                    </Default>
+                  </Condition>
+                </Default>
+              </Condition>
             </Compare>
-            <Compare expression="v1">
-              <PartImage name="pip_digit_0_1" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
-                <Image resource="pip_digit_0_1" />
-              </PartImage>
-            </Compare>
-            <Compare expression="v2">
-              <PartImage name="pip_digit_0_2" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
-                <Image resource="pip_digit_0_2" />
-              </PartImage>
-            </Compare>
-            <Compare expression="v3">
-              <PartImage name="pip_digit_0_3" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
-                <Image resource="pip_digit_0_3" />
-              </PartImage>
-            </Compare>
-            <Compare expression="v4">
-              <PartImage name="pip_digit_0_4" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
-                <Image resource="pip_digit_0_4" />
-              </PartImage>
-            </Compare>
-            <Compare expression="v5">
-              <PartImage name="pip_digit_0_5" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
-                <Image resource="pip_digit_0_5" />
-              </PartImage>
-            </Compare>
-            <Compare expression="v6">
-              <PartImage name="pip_digit_0_6" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
-                <Image resource="pip_digit_0_6" />
-              </PartImage>
-            </Compare>
-            <Compare expression="v7">
-              <PartImage name="pip_digit_0_7" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
-                <Image resource="pip_digit_0_7" />
-              </PartImage>
-            </Compare>
-            <Compare expression="v8">
-              <PartImage name="pip_digit_0_8" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
-                <Image resource="pip_digit_0_8" />
-              </PartImage>
-            </Compare>
-            <Compare expression="v9">
-              <PartImage name="pip_digit_0_9" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
-                <Image resource="pip_digit_0_9" />
-              </PartImage>
-            </Compare>
+            <Default>
+              <Condition>
+                <Expressions>
+                  <Expression name="lt">([HOUR_0_23]%10)&lt;7</Expression>
+                </Expressions>
+                <Compare expression="lt">
+                  <Condition>
+                    <Expressions>
+                      <Expression name="lt">([HOUR_0_23]%10)&lt;6</Expression>
+                    </Expressions>
+                    <Compare expression="lt">
+                      <PartImage name="pip_digit_0_5" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
+                        <Image resource="pip_digit_0_5" />
+                      </PartImage>
+                    </Compare>
+                    <Default>
+                      <PartImage name="pip_digit_0_6" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
+                        <Image resource="pip_digit_0_6" />
+                      </PartImage>
+                    </Default>
+                  </Condition>
+                </Compare>
+                <Default>
+                  <Condition>
+                    <Expressions>
+                      <Expression name="lt">([HOUR_0_23]%10)&lt;8</Expression>
+                    </Expressions>
+                    <Compare expression="lt">
+                      <PartImage name="pip_digit_0_7" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
+                        <Image resource="pip_digit_0_7" />
+                      </PartImage>
+                    </Compare>
+                    <Default>
+                      <Condition>
+                        <Expressions>
+                          <Expression name="lt">([HOUR_0_23]%10)&lt;9</Expression>
+                        </Expressions>
+                        <Compare expression="lt">
+                          <PartImage name="pip_digit_0_8" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
+                            <Image resource="pip_digit_0_8" />
+                          </PartImage>
+                        </Compare>
+                        <Default>
+                          <PartImage name="pip_digit_0_9" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
+                            <Image resource="pip_digit_0_9" />
+                          </PartImage>
+                        </Default>
+                      </Condition>
+                    </Default>
+                  </Condition>
+                </Default>
+              </Condition>
+            </Default>
           </Condition>
         </Group>
         <Group name="ActiveDigit2" x="0" y="0" width="76" height="82" pivotX="0.5" pivotY="0.5">
@@ -579,43 +611,66 @@
           <Transform target="angle" value="((0.273)*0.85)*57.295779513082" />
           <Condition>
             <Expressions>
-              <Expression name="v0">(floor([MINUTE]/10))==0</Expression>
-              <Expression name="v1">(floor([MINUTE]/10))==1</Expression>
-              <Expression name="v2">(floor([MINUTE]/10))==2</Expression>
-              <Expression name="v3">(floor([MINUTE]/10))==3</Expression>
-              <Expression name="v4">(floor([MINUTE]/10))==4</Expression>
-              <Expression name="v5">(floor([MINUTE]/10))==5</Expression>
+              <Expression name="lt">(floor([MINUTE]/10))&lt;3</Expression>
             </Expressions>
-            <Compare expression="v0">
-              <PartImage name="pip_digit_0_0" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
-                <Image resource="pip_digit_0_0" />
-              </PartImage>
+            <Compare expression="lt">
+              <Condition>
+                <Expressions>
+                  <Expression name="lt">(floor([MINUTE]/10))&lt;1</Expression>
+                </Expressions>
+                <Compare expression="lt">
+                  <PartImage name="pip_digit_0_0" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
+                    <Image resource="pip_digit_0_0" />
+                  </PartImage>
+                </Compare>
+                <Default>
+                  <Condition>
+                    <Expressions>
+                      <Expression name="lt">(floor([MINUTE]/10))&lt;2</Expression>
+                    </Expressions>
+                    <Compare expression="lt">
+                      <PartImage name="pip_digit_0_1" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
+                        <Image resource="pip_digit_0_1" />
+                      </PartImage>
+                    </Compare>
+                    <Default>
+                      <PartImage name="pip_digit_0_2" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
+                        <Image resource="pip_digit_0_2" />
+                      </PartImage>
+                    </Default>
+                  </Condition>
+                </Default>
+              </Condition>
             </Compare>
-            <Compare expression="v1">
-              <PartImage name="pip_digit_0_1" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
-                <Image resource="pip_digit_0_1" />
-              </PartImage>
-            </Compare>
-            <Compare expression="v2">
-              <PartImage name="pip_digit_0_2" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
-                <Image resource="pip_digit_0_2" />
-              </PartImage>
-            </Compare>
-            <Compare expression="v3">
-              <PartImage name="pip_digit_0_3" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
-                <Image resource="pip_digit_0_3" />
-              </PartImage>
-            </Compare>
-            <Compare expression="v4">
-              <PartImage name="pip_digit_0_4" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
-                <Image resource="pip_digit_0_4" />
-              </PartImage>
-            </Compare>
-            <Compare expression="v5">
-              <PartImage name="pip_digit_0_5" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
-                <Image resource="pip_digit_0_5" />
-              </PartImage>
-            </Compare>
+            <Default>
+              <Condition>
+                <Expressions>
+                  <Expression name="lt">(floor([MINUTE]/10))&lt;4</Expression>
+                </Expressions>
+                <Compare expression="lt">
+                  <PartImage name="pip_digit_0_3" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
+                    <Image resource="pip_digit_0_3" />
+                  </PartImage>
+                </Compare>
+                <Default>
+                  <Condition>
+                    <Expressions>
+                      <Expression name="lt">(floor([MINUTE]/10))&lt;5</Expression>
+                    </Expressions>
+                    <Compare expression="lt">
+                      <PartImage name="pip_digit_0_4" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
+                        <Image resource="pip_digit_0_4" />
+                      </PartImage>
+                    </Compare>
+                    <Default>
+                      <PartImage name="pip_digit_0_5" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
+                        <Image resource="pip_digit_0_5" />
+                      </PartImage>
+                    </Default>
+                  </Condition>
+                </Default>
+              </Condition>
+            </Default>
           </Condition>
         </Group>
         <Group name="ActiveDigit3" x="0" y="0" width="76" height="82" pivotX="0.5" pivotY="0.5">
@@ -624,67 +679,114 @@
           <Transform target="angle" value="((0.776)*0.85)*57.295779513082" />
           <Condition>
             <Expressions>
-              <Expression name="v0">([MINUTE]%10)==0</Expression>
-              <Expression name="v1">([MINUTE]%10)==1</Expression>
-              <Expression name="v2">([MINUTE]%10)==2</Expression>
-              <Expression name="v3">([MINUTE]%10)==3</Expression>
-              <Expression name="v4">([MINUTE]%10)==4</Expression>
-              <Expression name="v5">([MINUTE]%10)==5</Expression>
-              <Expression name="v6">([MINUTE]%10)==6</Expression>
-              <Expression name="v7">([MINUTE]%10)==7</Expression>
-              <Expression name="v8">([MINUTE]%10)==8</Expression>
-              <Expression name="v9">([MINUTE]%10)==9</Expression>
+              <Expression name="lt">([MINUTE]%10)&lt;5</Expression>
             </Expressions>
-            <Compare expression="v0">
-              <PartImage name="pip_digit_0_0" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
-                <Image resource="pip_digit_0_0" />
-              </PartImage>
+            <Compare expression="lt">
+              <Condition>
+                <Expressions>
+                  <Expression name="lt">([MINUTE]%10)&lt;2</Expression>
+                </Expressions>
+                <Compare expression="lt">
+                  <Condition>
+                    <Expressions>
+                      <Expression name="lt">([MINUTE]%10)&lt;1</Expression>
+                    </Expressions>
+                    <Compare expression="lt">
+                      <PartImage name="pip_digit_0_0" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
+                        <Image resource="pip_digit_0_0" />
+                      </PartImage>
+                    </Compare>
+                    <Default>
+                      <PartImage name="pip_digit_0_1" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
+                        <Image resource="pip_digit_0_1" />
+                      </PartImage>
+                    </Default>
+                  </Condition>
+                </Compare>
+                <Default>
+                  <Condition>
+                    <Expressions>
+                      <Expression name="lt">([MINUTE]%10)&lt;3</Expression>
+                    </Expressions>
+                    <Compare expression="lt">
+                      <PartImage name="pip_digit_0_2" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
+                        <Image resource="pip_digit_0_2" />
+                      </PartImage>
+                    </Compare>
+                    <Default>
+                      <Condition>
+                        <Expressions>
+                          <Expression name="lt">([MINUTE]%10)&lt;4</Expression>
+                        </Expressions>
+                        <Compare expression="lt">
+                          <PartImage name="pip_digit_0_3" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
+                            <Image resource="pip_digit_0_3" />
+                          </PartImage>
+                        </Compare>
+                        <Default>
+                          <PartImage name="pip_digit_0_4" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
+                            <Image resource="pip_digit_0_4" />
+                          </PartImage>
+                        </Default>
+                      </Condition>
+                    </Default>
+                  </Condition>
+                </Default>
+              </Condition>
             </Compare>
-            <Compare expression="v1">
-              <PartImage name="pip_digit_0_1" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
-                <Image resource="pip_digit_0_1" />
-              </PartImage>
-            </Compare>
-            <Compare expression="v2">
-              <PartImage name="pip_digit_0_2" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
-                <Image resource="pip_digit_0_2" />
-              </PartImage>
-            </Compare>
-            <Compare expression="v3">
-              <PartImage name="pip_digit_0_3" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
-                <Image resource="pip_digit_0_3" />
-              </PartImage>
-            </Compare>
-            <Compare expression="v4">
-              <PartImage name="pip_digit_0_4" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
-                <Image resource="pip_digit_0_4" />
-              </PartImage>
-            </Compare>
-            <Compare expression="v5">
-              <PartImage name="pip_digit_0_5" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
-                <Image resource="pip_digit_0_5" />
-              </PartImage>
-            </Compare>
-            <Compare expression="v6">
-              <PartImage name="pip_digit_0_6" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
-                <Image resource="pip_digit_0_6" />
-              </PartImage>
-            </Compare>
-            <Compare expression="v7">
-              <PartImage name="pip_digit_0_7" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
-                <Image resource="pip_digit_0_7" />
-              </PartImage>
-            </Compare>
-            <Compare expression="v8">
-              <PartImage name="pip_digit_0_8" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
-                <Image resource="pip_digit_0_8" />
-              </PartImage>
-            </Compare>
-            <Compare expression="v9">
-              <PartImage name="pip_digit_0_9" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
-                <Image resource="pip_digit_0_9" />
-              </PartImage>
-            </Compare>
+            <Default>
+              <Condition>
+                <Expressions>
+                  <Expression name="lt">([MINUTE]%10)&lt;7</Expression>
+                </Expressions>
+                <Compare expression="lt">
+                  <Condition>
+                    <Expressions>
+                      <Expression name="lt">([MINUTE]%10)&lt;6</Expression>
+                    </Expressions>
+                    <Compare expression="lt">
+                      <PartImage name="pip_digit_0_5" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
+                        <Image resource="pip_digit_0_5" />
+                      </PartImage>
+                    </Compare>
+                    <Default>
+                      <PartImage name="pip_digit_0_6" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
+                        <Image resource="pip_digit_0_6" />
+                      </PartImage>
+                    </Default>
+                  </Condition>
+                </Compare>
+                <Default>
+                  <Condition>
+                    <Expressions>
+                      <Expression name="lt">([MINUTE]%10)&lt;8</Expression>
+                    </Expressions>
+                    <Compare expression="lt">
+                      <PartImage name="pip_digit_0_7" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
+                        <Image resource="pip_digit_0_7" />
+                      </PartImage>
+                    </Compare>
+                    <Default>
+                      <Condition>
+                        <Expressions>
+                          <Expression name="lt">([MINUTE]%10)&lt;9</Expression>
+                        </Expressions>
+                        <Compare expression="lt">
+                          <PartImage name="pip_digit_0_8" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
+                            <Image resource="pip_digit_0_8" />
+                          </PartImage>
+                        </Compare>
+                        <Default>
+                          <PartImage name="pip_digit_0_9" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.0]">
+                            <Image resource="pip_digit_0_9" />
+                          </PartImage>
+                        </Default>
+                      </Condition>
+                    </Default>
+                  </Condition>
+                </Default>
+              </Condition>
+            </Default>
           </Condition>
         </Group>
         <PartDraw name="ActiveColon0" x="0" y="0" width="480" height="480">
@@ -801,9 +903,9 @@
       <Group name="MinuteFlash" x="0" y="0" width="136" height="136" pivotX="0.5" pivotY="0.5">
         <Transform target="x" value="(240)-68" />
         <Transform target="y" value="(82)-68" />
-        <Transform target="alpha" value="255*[REFERENCE.pipflare]" />
         <PartImage name="MinuteFlashImage" x="0" y="0" width="136" height="136">
           <Image resource="pip_flare" />
+          <Transform target="alpha" value="255*[REFERENCE.pipflare]" />
         </PartImage>
       </Group>
       <Group name="Pearl" x="0" y="0" width="174" height="174" pivotX="0.5" pivotY="0.5">
@@ -838,498 +940,952 @@
           <Image resource="pip_paw" />
         </PartImage>
       </Group>
-      <Group name="WaterFront0" x="0" y="0" width="480" height="480">
+      <Group name="WaterFront0" x="0" y="400" width="480" height="80">
         <Transform target="alpha" value="255*(1-([REFERENCE.pipwaveidx]-floor([REFERENCE.pipwaveidx])))" />
         <Condition>
           <Expressions>
-            <Expression name="v0">((floor([REFERENCE.pipwaveidx])+0)%40)==0</Expression>
-            <Expression name="v1">((floor([REFERENCE.pipwaveidx])+0)%40)==1</Expression>
-            <Expression name="v2">((floor([REFERENCE.pipwaveidx])+0)%40)==2</Expression>
-            <Expression name="v3">((floor([REFERENCE.pipwaveidx])+0)%40)==3</Expression>
-            <Expression name="v4">((floor([REFERENCE.pipwaveidx])+0)%40)==4</Expression>
-            <Expression name="v5">((floor([REFERENCE.pipwaveidx])+0)%40)==5</Expression>
-            <Expression name="v6">((floor([REFERENCE.pipwaveidx])+0)%40)==6</Expression>
-            <Expression name="v7">((floor([REFERENCE.pipwaveidx])+0)%40)==7</Expression>
-            <Expression name="v8">((floor([REFERENCE.pipwaveidx])+0)%40)==8</Expression>
-            <Expression name="v9">((floor([REFERENCE.pipwaveidx])+0)%40)==9</Expression>
-            <Expression name="v10">((floor([REFERENCE.pipwaveidx])+0)%40)==10</Expression>
-            <Expression name="v11">((floor([REFERENCE.pipwaveidx])+0)%40)==11</Expression>
-            <Expression name="v12">((floor([REFERENCE.pipwaveidx])+0)%40)==12</Expression>
-            <Expression name="v13">((floor([REFERENCE.pipwaveidx])+0)%40)==13</Expression>
-            <Expression name="v14">((floor([REFERENCE.pipwaveidx])+0)%40)==14</Expression>
-            <Expression name="v15">((floor([REFERENCE.pipwaveidx])+0)%40)==15</Expression>
-            <Expression name="v16">((floor([REFERENCE.pipwaveidx])+0)%40)==16</Expression>
-            <Expression name="v17">((floor([REFERENCE.pipwaveidx])+0)%40)==17</Expression>
-            <Expression name="v18">((floor([REFERENCE.pipwaveidx])+0)%40)==18</Expression>
-            <Expression name="v19">((floor([REFERENCE.pipwaveidx])+0)%40)==19</Expression>
-            <Expression name="v20">((floor([REFERENCE.pipwaveidx])+0)%40)==20</Expression>
-            <Expression name="v21">((floor([REFERENCE.pipwaveidx])+0)%40)==21</Expression>
-            <Expression name="v22">((floor([REFERENCE.pipwaveidx])+0)%40)==22</Expression>
-            <Expression name="v23">((floor([REFERENCE.pipwaveidx])+0)%40)==23</Expression>
-            <Expression name="v24">((floor([REFERENCE.pipwaveidx])+0)%40)==24</Expression>
-            <Expression name="v25">((floor([REFERENCE.pipwaveidx])+0)%40)==25</Expression>
-            <Expression name="v26">((floor([REFERENCE.pipwaveidx])+0)%40)==26</Expression>
-            <Expression name="v27">((floor([REFERENCE.pipwaveidx])+0)%40)==27</Expression>
-            <Expression name="v28">((floor([REFERENCE.pipwaveidx])+0)%40)==28</Expression>
-            <Expression name="v29">((floor([REFERENCE.pipwaveidx])+0)%40)==29</Expression>
-            <Expression name="v30">((floor([REFERENCE.pipwaveidx])+0)%40)==30</Expression>
-            <Expression name="v31">((floor([REFERENCE.pipwaveidx])+0)%40)==31</Expression>
-            <Expression name="v32">((floor([REFERENCE.pipwaveidx])+0)%40)==32</Expression>
-            <Expression name="v33">((floor([REFERENCE.pipwaveidx])+0)%40)==33</Expression>
-            <Expression name="v34">((floor([REFERENCE.pipwaveidx])+0)%40)==34</Expression>
-            <Expression name="v35">((floor([REFERENCE.pipwaveidx])+0)%40)==35</Expression>
-            <Expression name="v36">((floor([REFERENCE.pipwaveidx])+0)%40)==36</Expression>
-            <Expression name="v37">((floor([REFERENCE.pipwaveidx])+0)%40)==37</Expression>
-            <Expression name="v38">((floor([REFERENCE.pipwaveidx])+0)%40)==38</Expression>
-            <Expression name="v39">((floor([REFERENCE.pipwaveidx])+0)%40)==39</Expression>
+            <Expression name="lt">((floor([REFERENCE.pipwaveidx])+0)%40)&lt;20</Expression>
           </Expressions>
-          <Compare expression="v0">
-            <PartImage name="pip_wave_0" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_0" />
-            </PartImage>
+          <Compare expression="lt">
+            <Condition>
+              <Expressions>
+                <Expression name="lt">((floor([REFERENCE.pipwaveidx])+0)%40)&lt;10</Expression>
+              </Expressions>
+              <Compare expression="lt">
+                <Condition>
+                  <Expressions>
+                    <Expression name="lt">((floor([REFERENCE.pipwaveidx])+0)%40)&lt;5</Expression>
+                  </Expressions>
+                  <Compare expression="lt">
+                    <Condition>
+                      <Expressions>
+                        <Expression name="lt">((floor([REFERENCE.pipwaveidx])+0)%40)&lt;2</Expression>
+                      </Expressions>
+                      <Compare expression="lt">
+                        <Condition>
+                          <Expressions>
+                            <Expression name="lt">((floor([REFERENCE.pipwaveidx])+0)%40)&lt;1</Expression>
+                          </Expressions>
+                          <Compare expression="lt">
+                            <PartImage name="pip_wave_0" x="0" y="0" width="480" height="80">
+                              <Image resource="pip_wave_0" />
+                            </PartImage>
+                          </Compare>
+                          <Default>
+                            <PartImage name="pip_wave_1" x="0" y="0" width="480" height="80">
+                              <Image resource="pip_wave_1" />
+                            </PartImage>
+                          </Default>
+                        </Condition>
+                      </Compare>
+                      <Default>
+                        <Condition>
+                          <Expressions>
+                            <Expression name="lt">((floor([REFERENCE.pipwaveidx])+0)%40)&lt;3</Expression>
+                          </Expressions>
+                          <Compare expression="lt">
+                            <PartImage name="pip_wave_2" x="0" y="0" width="480" height="80">
+                              <Image resource="pip_wave_2" />
+                            </PartImage>
+                          </Compare>
+                          <Default>
+                            <Condition>
+                              <Expressions>
+                                <Expression name="lt">((floor([REFERENCE.pipwaveidx])+0)%40)&lt;4</Expression>
+                              </Expressions>
+                              <Compare expression="lt">
+                                <PartImage name="pip_wave_3" x="0" y="0" width="480" height="80">
+                                  <Image resource="pip_wave_3" />
+                                </PartImage>
+                              </Compare>
+                              <Default>
+                                <PartImage name="pip_wave_4" x="0" y="0" width="480" height="80">
+                                  <Image resource="pip_wave_4" />
+                                </PartImage>
+                              </Default>
+                            </Condition>
+                          </Default>
+                        </Condition>
+                      </Default>
+                    </Condition>
+                  </Compare>
+                  <Default>
+                    <Condition>
+                      <Expressions>
+                        <Expression name="lt">((floor([REFERENCE.pipwaveidx])+0)%40)&lt;7</Expression>
+                      </Expressions>
+                      <Compare expression="lt">
+                        <Condition>
+                          <Expressions>
+                            <Expression name="lt">((floor([REFERENCE.pipwaveidx])+0)%40)&lt;6</Expression>
+                          </Expressions>
+                          <Compare expression="lt">
+                            <PartImage name="pip_wave_5" x="0" y="0" width="480" height="80">
+                              <Image resource="pip_wave_5" />
+                            </PartImage>
+                          </Compare>
+                          <Default>
+                            <PartImage name="pip_wave_6" x="0" y="0" width="480" height="80">
+                              <Image resource="pip_wave_6" />
+                            </PartImage>
+                          </Default>
+                        </Condition>
+                      </Compare>
+                      <Default>
+                        <Condition>
+                          <Expressions>
+                            <Expression name="lt">((floor([REFERENCE.pipwaveidx])+0)%40)&lt;8</Expression>
+                          </Expressions>
+                          <Compare expression="lt">
+                            <PartImage name="pip_wave_7" x="0" y="0" width="480" height="80">
+                              <Image resource="pip_wave_7" />
+                            </PartImage>
+                          </Compare>
+                          <Default>
+                            <Condition>
+                              <Expressions>
+                                <Expression name="lt">((floor([REFERENCE.pipwaveidx])+0)%40)&lt;9</Expression>
+                              </Expressions>
+                              <Compare expression="lt">
+                                <PartImage name="pip_wave_8" x="0" y="0" width="480" height="80">
+                                  <Image resource="pip_wave_8" />
+                                </PartImage>
+                              </Compare>
+                              <Default>
+                                <PartImage name="pip_wave_9" x="0" y="0" width="480" height="80">
+                                  <Image resource="pip_wave_9" />
+                                </PartImage>
+                              </Default>
+                            </Condition>
+                          </Default>
+                        </Condition>
+                      </Default>
+                    </Condition>
+                  </Default>
+                </Condition>
+              </Compare>
+              <Default>
+                <Condition>
+                  <Expressions>
+                    <Expression name="lt">((floor([REFERENCE.pipwaveidx])+0)%40)&lt;15</Expression>
+                  </Expressions>
+                  <Compare expression="lt">
+                    <Condition>
+                      <Expressions>
+                        <Expression name="lt">((floor([REFERENCE.pipwaveidx])+0)%40)&lt;12</Expression>
+                      </Expressions>
+                      <Compare expression="lt">
+                        <Condition>
+                          <Expressions>
+                            <Expression name="lt">((floor([REFERENCE.pipwaveidx])+0)%40)&lt;11</Expression>
+                          </Expressions>
+                          <Compare expression="lt">
+                            <PartImage name="pip_wave_10" x="0" y="0" width="480" height="80">
+                              <Image resource="pip_wave_10" />
+                            </PartImage>
+                          </Compare>
+                          <Default>
+                            <PartImage name="pip_wave_11" x="0" y="0" width="480" height="80">
+                              <Image resource="pip_wave_11" />
+                            </PartImage>
+                          </Default>
+                        </Condition>
+                      </Compare>
+                      <Default>
+                        <Condition>
+                          <Expressions>
+                            <Expression name="lt">((floor([REFERENCE.pipwaveidx])+0)%40)&lt;13</Expression>
+                          </Expressions>
+                          <Compare expression="lt">
+                            <PartImage name="pip_wave_12" x="0" y="0" width="480" height="80">
+                              <Image resource="pip_wave_12" />
+                            </PartImage>
+                          </Compare>
+                          <Default>
+                            <Condition>
+                              <Expressions>
+                                <Expression name="lt">((floor([REFERENCE.pipwaveidx])+0)%40)&lt;14</Expression>
+                              </Expressions>
+                              <Compare expression="lt">
+                                <PartImage name="pip_wave_13" x="0" y="0" width="480" height="80">
+                                  <Image resource="pip_wave_13" />
+                                </PartImage>
+                              </Compare>
+                              <Default>
+                                <PartImage name="pip_wave_14" x="0" y="0" width="480" height="80">
+                                  <Image resource="pip_wave_14" />
+                                </PartImage>
+                              </Default>
+                            </Condition>
+                          </Default>
+                        </Condition>
+                      </Default>
+                    </Condition>
+                  </Compare>
+                  <Default>
+                    <Condition>
+                      <Expressions>
+                        <Expression name="lt">((floor([REFERENCE.pipwaveidx])+0)%40)&lt;17</Expression>
+                      </Expressions>
+                      <Compare expression="lt">
+                        <Condition>
+                          <Expressions>
+                            <Expression name="lt">((floor([REFERENCE.pipwaveidx])+0)%40)&lt;16</Expression>
+                          </Expressions>
+                          <Compare expression="lt">
+                            <PartImage name="pip_wave_15" x="0" y="0" width="480" height="80">
+                              <Image resource="pip_wave_15" />
+                            </PartImage>
+                          </Compare>
+                          <Default>
+                            <PartImage name="pip_wave_16" x="0" y="0" width="480" height="80">
+                              <Image resource="pip_wave_16" />
+                            </PartImage>
+                          </Default>
+                        </Condition>
+                      </Compare>
+                      <Default>
+                        <Condition>
+                          <Expressions>
+                            <Expression name="lt">((floor([REFERENCE.pipwaveidx])+0)%40)&lt;18</Expression>
+                          </Expressions>
+                          <Compare expression="lt">
+                            <PartImage name="pip_wave_17" x="0" y="0" width="480" height="80">
+                              <Image resource="pip_wave_17" />
+                            </PartImage>
+                          </Compare>
+                          <Default>
+                            <Condition>
+                              <Expressions>
+                                <Expression name="lt">((floor([REFERENCE.pipwaveidx])+0)%40)&lt;19</Expression>
+                              </Expressions>
+                              <Compare expression="lt">
+                                <PartImage name="pip_wave_18" x="0" y="0" width="480" height="80">
+                                  <Image resource="pip_wave_18" />
+                                </PartImage>
+                              </Compare>
+                              <Default>
+                                <PartImage name="pip_wave_19" x="0" y="0" width="480" height="80">
+                                  <Image resource="pip_wave_19" />
+                                </PartImage>
+                              </Default>
+                            </Condition>
+                          </Default>
+                        </Condition>
+                      </Default>
+                    </Condition>
+                  </Default>
+                </Condition>
+              </Default>
+            </Condition>
           </Compare>
-          <Compare expression="v1">
-            <PartImage name="pip_wave_1" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_1" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v2">
-            <PartImage name="pip_wave_2" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_2" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v3">
-            <PartImage name="pip_wave_3" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_3" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v4">
-            <PartImage name="pip_wave_4" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_4" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v5">
-            <PartImage name="pip_wave_5" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_5" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v6">
-            <PartImage name="pip_wave_6" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_6" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v7">
-            <PartImage name="pip_wave_7" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_7" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v8">
-            <PartImage name="pip_wave_8" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_8" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v9">
-            <PartImage name="pip_wave_9" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_9" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v10">
-            <PartImage name="pip_wave_10" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_10" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v11">
-            <PartImage name="pip_wave_11" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_11" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v12">
-            <PartImage name="pip_wave_12" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_12" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v13">
-            <PartImage name="pip_wave_13" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_13" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v14">
-            <PartImage name="pip_wave_14" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_14" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v15">
-            <PartImage name="pip_wave_15" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_15" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v16">
-            <PartImage name="pip_wave_16" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_16" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v17">
-            <PartImage name="pip_wave_17" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_17" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v18">
-            <PartImage name="pip_wave_18" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_18" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v19">
-            <PartImage name="pip_wave_19" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_19" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v20">
-            <PartImage name="pip_wave_20" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_20" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v21">
-            <PartImage name="pip_wave_21" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_21" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v22">
-            <PartImage name="pip_wave_22" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_22" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v23">
-            <PartImage name="pip_wave_23" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_23" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v24">
-            <PartImage name="pip_wave_24" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_24" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v25">
-            <PartImage name="pip_wave_25" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_25" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v26">
-            <PartImage name="pip_wave_26" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_26" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v27">
-            <PartImage name="pip_wave_27" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_27" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v28">
-            <PartImage name="pip_wave_28" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_28" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v29">
-            <PartImage name="pip_wave_29" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_29" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v30">
-            <PartImage name="pip_wave_30" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_30" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v31">
-            <PartImage name="pip_wave_31" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_31" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v32">
-            <PartImage name="pip_wave_32" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_32" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v33">
-            <PartImage name="pip_wave_33" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_33" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v34">
-            <PartImage name="pip_wave_34" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_34" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v35">
-            <PartImage name="pip_wave_35" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_35" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v36">
-            <PartImage name="pip_wave_36" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_36" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v37">
-            <PartImage name="pip_wave_37" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_37" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v38">
-            <PartImage name="pip_wave_38" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_38" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v39">
-            <PartImage name="pip_wave_39" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_39" />
-            </PartImage>
-          </Compare>
+          <Default>
+            <Condition>
+              <Expressions>
+                <Expression name="lt">((floor([REFERENCE.pipwaveidx])+0)%40)&lt;30</Expression>
+              </Expressions>
+              <Compare expression="lt">
+                <Condition>
+                  <Expressions>
+                    <Expression name="lt">((floor([REFERENCE.pipwaveidx])+0)%40)&lt;25</Expression>
+                  </Expressions>
+                  <Compare expression="lt">
+                    <Condition>
+                      <Expressions>
+                        <Expression name="lt">((floor([REFERENCE.pipwaveidx])+0)%40)&lt;22</Expression>
+                      </Expressions>
+                      <Compare expression="lt">
+                        <Condition>
+                          <Expressions>
+                            <Expression name="lt">((floor([REFERENCE.pipwaveidx])+0)%40)&lt;21</Expression>
+                          </Expressions>
+                          <Compare expression="lt">
+                            <PartImage name="pip_wave_20" x="0" y="0" width="480" height="80">
+                              <Image resource="pip_wave_20" />
+                            </PartImage>
+                          </Compare>
+                          <Default>
+                            <PartImage name="pip_wave_21" x="0" y="0" width="480" height="80">
+                              <Image resource="pip_wave_21" />
+                            </PartImage>
+                          </Default>
+                        </Condition>
+                      </Compare>
+                      <Default>
+                        <Condition>
+                          <Expressions>
+                            <Expression name="lt">((floor([REFERENCE.pipwaveidx])+0)%40)&lt;23</Expression>
+                          </Expressions>
+                          <Compare expression="lt">
+                            <PartImage name="pip_wave_22" x="0" y="0" width="480" height="80">
+                              <Image resource="pip_wave_22" />
+                            </PartImage>
+                          </Compare>
+                          <Default>
+                            <Condition>
+                              <Expressions>
+                                <Expression name="lt">((floor([REFERENCE.pipwaveidx])+0)%40)&lt;24</Expression>
+                              </Expressions>
+                              <Compare expression="lt">
+                                <PartImage name="pip_wave_23" x="0" y="0" width="480" height="80">
+                                  <Image resource="pip_wave_23" />
+                                </PartImage>
+                              </Compare>
+                              <Default>
+                                <PartImage name="pip_wave_24" x="0" y="0" width="480" height="80">
+                                  <Image resource="pip_wave_24" />
+                                </PartImage>
+                              </Default>
+                            </Condition>
+                          </Default>
+                        </Condition>
+                      </Default>
+                    </Condition>
+                  </Compare>
+                  <Default>
+                    <Condition>
+                      <Expressions>
+                        <Expression name="lt">((floor([REFERENCE.pipwaveidx])+0)%40)&lt;27</Expression>
+                      </Expressions>
+                      <Compare expression="lt">
+                        <Condition>
+                          <Expressions>
+                            <Expression name="lt">((floor([REFERENCE.pipwaveidx])+0)%40)&lt;26</Expression>
+                          </Expressions>
+                          <Compare expression="lt">
+                            <PartImage name="pip_wave_25" x="0" y="0" width="480" height="80">
+                              <Image resource="pip_wave_25" />
+                            </PartImage>
+                          </Compare>
+                          <Default>
+                            <PartImage name="pip_wave_26" x="0" y="0" width="480" height="80">
+                              <Image resource="pip_wave_26" />
+                            </PartImage>
+                          </Default>
+                        </Condition>
+                      </Compare>
+                      <Default>
+                        <Condition>
+                          <Expressions>
+                            <Expression name="lt">((floor([REFERENCE.pipwaveidx])+0)%40)&lt;28</Expression>
+                          </Expressions>
+                          <Compare expression="lt">
+                            <PartImage name="pip_wave_27" x="0" y="0" width="480" height="80">
+                              <Image resource="pip_wave_27" />
+                            </PartImage>
+                          </Compare>
+                          <Default>
+                            <Condition>
+                              <Expressions>
+                                <Expression name="lt">((floor([REFERENCE.pipwaveidx])+0)%40)&lt;29</Expression>
+                              </Expressions>
+                              <Compare expression="lt">
+                                <PartImage name="pip_wave_28" x="0" y="0" width="480" height="80">
+                                  <Image resource="pip_wave_28" />
+                                </PartImage>
+                              </Compare>
+                              <Default>
+                                <PartImage name="pip_wave_29" x="0" y="0" width="480" height="80">
+                                  <Image resource="pip_wave_29" />
+                                </PartImage>
+                              </Default>
+                            </Condition>
+                          </Default>
+                        </Condition>
+                      </Default>
+                    </Condition>
+                  </Default>
+                </Condition>
+              </Compare>
+              <Default>
+                <Condition>
+                  <Expressions>
+                    <Expression name="lt">((floor([REFERENCE.pipwaveidx])+0)%40)&lt;35</Expression>
+                  </Expressions>
+                  <Compare expression="lt">
+                    <Condition>
+                      <Expressions>
+                        <Expression name="lt">((floor([REFERENCE.pipwaveidx])+0)%40)&lt;32</Expression>
+                      </Expressions>
+                      <Compare expression="lt">
+                        <Condition>
+                          <Expressions>
+                            <Expression name="lt">((floor([REFERENCE.pipwaveidx])+0)%40)&lt;31</Expression>
+                          </Expressions>
+                          <Compare expression="lt">
+                            <PartImage name="pip_wave_30" x="0" y="0" width="480" height="80">
+                              <Image resource="pip_wave_30" />
+                            </PartImage>
+                          </Compare>
+                          <Default>
+                            <PartImage name="pip_wave_31" x="0" y="0" width="480" height="80">
+                              <Image resource="pip_wave_31" />
+                            </PartImage>
+                          </Default>
+                        </Condition>
+                      </Compare>
+                      <Default>
+                        <Condition>
+                          <Expressions>
+                            <Expression name="lt">((floor([REFERENCE.pipwaveidx])+0)%40)&lt;33</Expression>
+                          </Expressions>
+                          <Compare expression="lt">
+                            <PartImage name="pip_wave_32" x="0" y="0" width="480" height="80">
+                              <Image resource="pip_wave_32" />
+                            </PartImage>
+                          </Compare>
+                          <Default>
+                            <Condition>
+                              <Expressions>
+                                <Expression name="lt">((floor([REFERENCE.pipwaveidx])+0)%40)&lt;34</Expression>
+                              </Expressions>
+                              <Compare expression="lt">
+                                <PartImage name="pip_wave_33" x="0" y="0" width="480" height="80">
+                                  <Image resource="pip_wave_33" />
+                                </PartImage>
+                              </Compare>
+                              <Default>
+                                <PartImage name="pip_wave_34" x="0" y="0" width="480" height="80">
+                                  <Image resource="pip_wave_34" />
+                                </PartImage>
+                              </Default>
+                            </Condition>
+                          </Default>
+                        </Condition>
+                      </Default>
+                    </Condition>
+                  </Compare>
+                  <Default>
+                    <Condition>
+                      <Expressions>
+                        <Expression name="lt">((floor([REFERENCE.pipwaveidx])+0)%40)&lt;37</Expression>
+                      </Expressions>
+                      <Compare expression="lt">
+                        <Condition>
+                          <Expressions>
+                            <Expression name="lt">((floor([REFERENCE.pipwaveidx])+0)%40)&lt;36</Expression>
+                          </Expressions>
+                          <Compare expression="lt">
+                            <PartImage name="pip_wave_35" x="0" y="0" width="480" height="80">
+                              <Image resource="pip_wave_35" />
+                            </PartImage>
+                          </Compare>
+                          <Default>
+                            <PartImage name="pip_wave_36" x="0" y="0" width="480" height="80">
+                              <Image resource="pip_wave_36" />
+                            </PartImage>
+                          </Default>
+                        </Condition>
+                      </Compare>
+                      <Default>
+                        <Condition>
+                          <Expressions>
+                            <Expression name="lt">((floor([REFERENCE.pipwaveidx])+0)%40)&lt;38</Expression>
+                          </Expressions>
+                          <Compare expression="lt">
+                            <PartImage name="pip_wave_37" x="0" y="0" width="480" height="80">
+                              <Image resource="pip_wave_37" />
+                            </PartImage>
+                          </Compare>
+                          <Default>
+                            <Condition>
+                              <Expressions>
+                                <Expression name="lt">((floor([REFERENCE.pipwaveidx])+0)%40)&lt;39</Expression>
+                              </Expressions>
+                              <Compare expression="lt">
+                                <PartImage name="pip_wave_38" x="0" y="0" width="480" height="80">
+                                  <Image resource="pip_wave_38" />
+                                </PartImage>
+                              </Compare>
+                              <Default>
+                                <PartImage name="pip_wave_39" x="0" y="0" width="480" height="80">
+                                  <Image resource="pip_wave_39" />
+                                </PartImage>
+                              </Default>
+                            </Condition>
+                          </Default>
+                        </Condition>
+                      </Default>
+                    </Condition>
+                  </Default>
+                </Condition>
+              </Default>
+            </Condition>
+          </Default>
         </Condition>
       </Group>
-      <Group name="WaterFront1" x="0" y="0" width="480" height="480">
+      <Group name="WaterFront1" x="0" y="400" width="480" height="80">
         <Transform target="alpha" value="255*([REFERENCE.pipwaveidx]-floor([REFERENCE.pipwaveidx]))" />
         <Condition>
           <Expressions>
-            <Expression name="v0">((floor([REFERENCE.pipwaveidx])+1)%40)==0</Expression>
-            <Expression name="v1">((floor([REFERENCE.pipwaveidx])+1)%40)==1</Expression>
-            <Expression name="v2">((floor([REFERENCE.pipwaveidx])+1)%40)==2</Expression>
-            <Expression name="v3">((floor([REFERENCE.pipwaveidx])+1)%40)==3</Expression>
-            <Expression name="v4">((floor([REFERENCE.pipwaveidx])+1)%40)==4</Expression>
-            <Expression name="v5">((floor([REFERENCE.pipwaveidx])+1)%40)==5</Expression>
-            <Expression name="v6">((floor([REFERENCE.pipwaveidx])+1)%40)==6</Expression>
-            <Expression name="v7">((floor([REFERENCE.pipwaveidx])+1)%40)==7</Expression>
-            <Expression name="v8">((floor([REFERENCE.pipwaveidx])+1)%40)==8</Expression>
-            <Expression name="v9">((floor([REFERENCE.pipwaveidx])+1)%40)==9</Expression>
-            <Expression name="v10">((floor([REFERENCE.pipwaveidx])+1)%40)==10</Expression>
-            <Expression name="v11">((floor([REFERENCE.pipwaveidx])+1)%40)==11</Expression>
-            <Expression name="v12">((floor([REFERENCE.pipwaveidx])+1)%40)==12</Expression>
-            <Expression name="v13">((floor([REFERENCE.pipwaveidx])+1)%40)==13</Expression>
-            <Expression name="v14">((floor([REFERENCE.pipwaveidx])+1)%40)==14</Expression>
-            <Expression name="v15">((floor([REFERENCE.pipwaveidx])+1)%40)==15</Expression>
-            <Expression name="v16">((floor([REFERENCE.pipwaveidx])+1)%40)==16</Expression>
-            <Expression name="v17">((floor([REFERENCE.pipwaveidx])+1)%40)==17</Expression>
-            <Expression name="v18">((floor([REFERENCE.pipwaveidx])+1)%40)==18</Expression>
-            <Expression name="v19">((floor([REFERENCE.pipwaveidx])+1)%40)==19</Expression>
-            <Expression name="v20">((floor([REFERENCE.pipwaveidx])+1)%40)==20</Expression>
-            <Expression name="v21">((floor([REFERENCE.pipwaveidx])+1)%40)==21</Expression>
-            <Expression name="v22">((floor([REFERENCE.pipwaveidx])+1)%40)==22</Expression>
-            <Expression name="v23">((floor([REFERENCE.pipwaveidx])+1)%40)==23</Expression>
-            <Expression name="v24">((floor([REFERENCE.pipwaveidx])+1)%40)==24</Expression>
-            <Expression name="v25">((floor([REFERENCE.pipwaveidx])+1)%40)==25</Expression>
-            <Expression name="v26">((floor([REFERENCE.pipwaveidx])+1)%40)==26</Expression>
-            <Expression name="v27">((floor([REFERENCE.pipwaveidx])+1)%40)==27</Expression>
-            <Expression name="v28">((floor([REFERENCE.pipwaveidx])+1)%40)==28</Expression>
-            <Expression name="v29">((floor([REFERENCE.pipwaveidx])+1)%40)==29</Expression>
-            <Expression name="v30">((floor([REFERENCE.pipwaveidx])+1)%40)==30</Expression>
-            <Expression name="v31">((floor([REFERENCE.pipwaveidx])+1)%40)==31</Expression>
-            <Expression name="v32">((floor([REFERENCE.pipwaveidx])+1)%40)==32</Expression>
-            <Expression name="v33">((floor([REFERENCE.pipwaveidx])+1)%40)==33</Expression>
-            <Expression name="v34">((floor([REFERENCE.pipwaveidx])+1)%40)==34</Expression>
-            <Expression name="v35">((floor([REFERENCE.pipwaveidx])+1)%40)==35</Expression>
-            <Expression name="v36">((floor([REFERENCE.pipwaveidx])+1)%40)==36</Expression>
-            <Expression name="v37">((floor([REFERENCE.pipwaveidx])+1)%40)==37</Expression>
-            <Expression name="v38">((floor([REFERENCE.pipwaveidx])+1)%40)==38</Expression>
-            <Expression name="v39">((floor([REFERENCE.pipwaveidx])+1)%40)==39</Expression>
+            <Expression name="lt">((floor([REFERENCE.pipwaveidx])+1)%40)&lt;20</Expression>
           </Expressions>
-          <Compare expression="v0">
-            <PartImage name="pip_wave_0" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_0" />
-            </PartImage>
+          <Compare expression="lt">
+            <Condition>
+              <Expressions>
+                <Expression name="lt">((floor([REFERENCE.pipwaveidx])+1)%40)&lt;10</Expression>
+              </Expressions>
+              <Compare expression="lt">
+                <Condition>
+                  <Expressions>
+                    <Expression name="lt">((floor([REFERENCE.pipwaveidx])+1)%40)&lt;5</Expression>
+                  </Expressions>
+                  <Compare expression="lt">
+                    <Condition>
+                      <Expressions>
+                        <Expression name="lt">((floor([REFERENCE.pipwaveidx])+1)%40)&lt;2</Expression>
+                      </Expressions>
+                      <Compare expression="lt">
+                        <Condition>
+                          <Expressions>
+                            <Expression name="lt">((floor([REFERENCE.pipwaveidx])+1)%40)&lt;1</Expression>
+                          </Expressions>
+                          <Compare expression="lt">
+                            <PartImage name="pip_wave_0" x="0" y="0" width="480" height="80">
+                              <Image resource="pip_wave_0" />
+                            </PartImage>
+                          </Compare>
+                          <Default>
+                            <PartImage name="pip_wave_1" x="0" y="0" width="480" height="80">
+                              <Image resource="pip_wave_1" />
+                            </PartImage>
+                          </Default>
+                        </Condition>
+                      </Compare>
+                      <Default>
+                        <Condition>
+                          <Expressions>
+                            <Expression name="lt">((floor([REFERENCE.pipwaveidx])+1)%40)&lt;3</Expression>
+                          </Expressions>
+                          <Compare expression="lt">
+                            <PartImage name="pip_wave_2" x="0" y="0" width="480" height="80">
+                              <Image resource="pip_wave_2" />
+                            </PartImage>
+                          </Compare>
+                          <Default>
+                            <Condition>
+                              <Expressions>
+                                <Expression name="lt">((floor([REFERENCE.pipwaveidx])+1)%40)&lt;4</Expression>
+                              </Expressions>
+                              <Compare expression="lt">
+                                <PartImage name="pip_wave_3" x="0" y="0" width="480" height="80">
+                                  <Image resource="pip_wave_3" />
+                                </PartImage>
+                              </Compare>
+                              <Default>
+                                <PartImage name="pip_wave_4" x="0" y="0" width="480" height="80">
+                                  <Image resource="pip_wave_4" />
+                                </PartImage>
+                              </Default>
+                            </Condition>
+                          </Default>
+                        </Condition>
+                      </Default>
+                    </Condition>
+                  </Compare>
+                  <Default>
+                    <Condition>
+                      <Expressions>
+                        <Expression name="lt">((floor([REFERENCE.pipwaveidx])+1)%40)&lt;7</Expression>
+                      </Expressions>
+                      <Compare expression="lt">
+                        <Condition>
+                          <Expressions>
+                            <Expression name="lt">((floor([REFERENCE.pipwaveidx])+1)%40)&lt;6</Expression>
+                          </Expressions>
+                          <Compare expression="lt">
+                            <PartImage name="pip_wave_5" x="0" y="0" width="480" height="80">
+                              <Image resource="pip_wave_5" />
+                            </PartImage>
+                          </Compare>
+                          <Default>
+                            <PartImage name="pip_wave_6" x="0" y="0" width="480" height="80">
+                              <Image resource="pip_wave_6" />
+                            </PartImage>
+                          </Default>
+                        </Condition>
+                      </Compare>
+                      <Default>
+                        <Condition>
+                          <Expressions>
+                            <Expression name="lt">((floor([REFERENCE.pipwaveidx])+1)%40)&lt;8</Expression>
+                          </Expressions>
+                          <Compare expression="lt">
+                            <PartImage name="pip_wave_7" x="0" y="0" width="480" height="80">
+                              <Image resource="pip_wave_7" />
+                            </PartImage>
+                          </Compare>
+                          <Default>
+                            <Condition>
+                              <Expressions>
+                                <Expression name="lt">((floor([REFERENCE.pipwaveidx])+1)%40)&lt;9</Expression>
+                              </Expressions>
+                              <Compare expression="lt">
+                                <PartImage name="pip_wave_8" x="0" y="0" width="480" height="80">
+                                  <Image resource="pip_wave_8" />
+                                </PartImage>
+                              </Compare>
+                              <Default>
+                                <PartImage name="pip_wave_9" x="0" y="0" width="480" height="80">
+                                  <Image resource="pip_wave_9" />
+                                </PartImage>
+                              </Default>
+                            </Condition>
+                          </Default>
+                        </Condition>
+                      </Default>
+                    </Condition>
+                  </Default>
+                </Condition>
+              </Compare>
+              <Default>
+                <Condition>
+                  <Expressions>
+                    <Expression name="lt">((floor([REFERENCE.pipwaveidx])+1)%40)&lt;15</Expression>
+                  </Expressions>
+                  <Compare expression="lt">
+                    <Condition>
+                      <Expressions>
+                        <Expression name="lt">((floor([REFERENCE.pipwaveidx])+1)%40)&lt;12</Expression>
+                      </Expressions>
+                      <Compare expression="lt">
+                        <Condition>
+                          <Expressions>
+                            <Expression name="lt">((floor([REFERENCE.pipwaveidx])+1)%40)&lt;11</Expression>
+                          </Expressions>
+                          <Compare expression="lt">
+                            <PartImage name="pip_wave_10" x="0" y="0" width="480" height="80">
+                              <Image resource="pip_wave_10" />
+                            </PartImage>
+                          </Compare>
+                          <Default>
+                            <PartImage name="pip_wave_11" x="0" y="0" width="480" height="80">
+                              <Image resource="pip_wave_11" />
+                            </PartImage>
+                          </Default>
+                        </Condition>
+                      </Compare>
+                      <Default>
+                        <Condition>
+                          <Expressions>
+                            <Expression name="lt">((floor([REFERENCE.pipwaveidx])+1)%40)&lt;13</Expression>
+                          </Expressions>
+                          <Compare expression="lt">
+                            <PartImage name="pip_wave_12" x="0" y="0" width="480" height="80">
+                              <Image resource="pip_wave_12" />
+                            </PartImage>
+                          </Compare>
+                          <Default>
+                            <Condition>
+                              <Expressions>
+                                <Expression name="lt">((floor([REFERENCE.pipwaveidx])+1)%40)&lt;14</Expression>
+                              </Expressions>
+                              <Compare expression="lt">
+                                <PartImage name="pip_wave_13" x="0" y="0" width="480" height="80">
+                                  <Image resource="pip_wave_13" />
+                                </PartImage>
+                              </Compare>
+                              <Default>
+                                <PartImage name="pip_wave_14" x="0" y="0" width="480" height="80">
+                                  <Image resource="pip_wave_14" />
+                                </PartImage>
+                              </Default>
+                            </Condition>
+                          </Default>
+                        </Condition>
+                      </Default>
+                    </Condition>
+                  </Compare>
+                  <Default>
+                    <Condition>
+                      <Expressions>
+                        <Expression name="lt">((floor([REFERENCE.pipwaveidx])+1)%40)&lt;17</Expression>
+                      </Expressions>
+                      <Compare expression="lt">
+                        <Condition>
+                          <Expressions>
+                            <Expression name="lt">((floor([REFERENCE.pipwaveidx])+1)%40)&lt;16</Expression>
+                          </Expressions>
+                          <Compare expression="lt">
+                            <PartImage name="pip_wave_15" x="0" y="0" width="480" height="80">
+                              <Image resource="pip_wave_15" />
+                            </PartImage>
+                          </Compare>
+                          <Default>
+                            <PartImage name="pip_wave_16" x="0" y="0" width="480" height="80">
+                              <Image resource="pip_wave_16" />
+                            </PartImage>
+                          </Default>
+                        </Condition>
+                      </Compare>
+                      <Default>
+                        <Condition>
+                          <Expressions>
+                            <Expression name="lt">((floor([REFERENCE.pipwaveidx])+1)%40)&lt;18</Expression>
+                          </Expressions>
+                          <Compare expression="lt">
+                            <PartImage name="pip_wave_17" x="0" y="0" width="480" height="80">
+                              <Image resource="pip_wave_17" />
+                            </PartImage>
+                          </Compare>
+                          <Default>
+                            <Condition>
+                              <Expressions>
+                                <Expression name="lt">((floor([REFERENCE.pipwaveidx])+1)%40)&lt;19</Expression>
+                              </Expressions>
+                              <Compare expression="lt">
+                                <PartImage name="pip_wave_18" x="0" y="0" width="480" height="80">
+                                  <Image resource="pip_wave_18" />
+                                </PartImage>
+                              </Compare>
+                              <Default>
+                                <PartImage name="pip_wave_19" x="0" y="0" width="480" height="80">
+                                  <Image resource="pip_wave_19" />
+                                </PartImage>
+                              </Default>
+                            </Condition>
+                          </Default>
+                        </Condition>
+                      </Default>
+                    </Condition>
+                  </Default>
+                </Condition>
+              </Default>
+            </Condition>
           </Compare>
-          <Compare expression="v1">
-            <PartImage name="pip_wave_1" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_1" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v2">
-            <PartImage name="pip_wave_2" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_2" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v3">
-            <PartImage name="pip_wave_3" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_3" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v4">
-            <PartImage name="pip_wave_4" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_4" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v5">
-            <PartImage name="pip_wave_5" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_5" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v6">
-            <PartImage name="pip_wave_6" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_6" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v7">
-            <PartImage name="pip_wave_7" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_7" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v8">
-            <PartImage name="pip_wave_8" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_8" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v9">
-            <PartImage name="pip_wave_9" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_9" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v10">
-            <PartImage name="pip_wave_10" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_10" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v11">
-            <PartImage name="pip_wave_11" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_11" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v12">
-            <PartImage name="pip_wave_12" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_12" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v13">
-            <PartImage name="pip_wave_13" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_13" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v14">
-            <PartImage name="pip_wave_14" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_14" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v15">
-            <PartImage name="pip_wave_15" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_15" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v16">
-            <PartImage name="pip_wave_16" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_16" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v17">
-            <PartImage name="pip_wave_17" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_17" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v18">
-            <PartImage name="pip_wave_18" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_18" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v19">
-            <PartImage name="pip_wave_19" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_19" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v20">
-            <PartImage name="pip_wave_20" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_20" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v21">
-            <PartImage name="pip_wave_21" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_21" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v22">
-            <PartImage name="pip_wave_22" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_22" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v23">
-            <PartImage name="pip_wave_23" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_23" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v24">
-            <PartImage name="pip_wave_24" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_24" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v25">
-            <PartImage name="pip_wave_25" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_25" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v26">
-            <PartImage name="pip_wave_26" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_26" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v27">
-            <PartImage name="pip_wave_27" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_27" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v28">
-            <PartImage name="pip_wave_28" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_28" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v29">
-            <PartImage name="pip_wave_29" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_29" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v30">
-            <PartImage name="pip_wave_30" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_30" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v31">
-            <PartImage name="pip_wave_31" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_31" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v32">
-            <PartImage name="pip_wave_32" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_32" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v33">
-            <PartImage name="pip_wave_33" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_33" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v34">
-            <PartImage name="pip_wave_34" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_34" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v35">
-            <PartImage name="pip_wave_35" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_35" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v36">
-            <PartImage name="pip_wave_36" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_36" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v37">
-            <PartImage name="pip_wave_37" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_37" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v38">
-            <PartImage name="pip_wave_38" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_38" />
-            </PartImage>
-          </Compare>
-          <Compare expression="v39">
-            <PartImage name="pip_wave_39" x="0" y="400" width="480" height="80">
-              <Image resource="pip_wave_39" />
-            </PartImage>
-          </Compare>
+          <Default>
+            <Condition>
+              <Expressions>
+                <Expression name="lt">((floor([REFERENCE.pipwaveidx])+1)%40)&lt;30</Expression>
+              </Expressions>
+              <Compare expression="lt">
+                <Condition>
+                  <Expressions>
+                    <Expression name="lt">((floor([REFERENCE.pipwaveidx])+1)%40)&lt;25</Expression>
+                  </Expressions>
+                  <Compare expression="lt">
+                    <Condition>
+                      <Expressions>
+                        <Expression name="lt">((floor([REFERENCE.pipwaveidx])+1)%40)&lt;22</Expression>
+                      </Expressions>
+                      <Compare expression="lt">
+                        <Condition>
+                          <Expressions>
+                            <Expression name="lt">((floor([REFERENCE.pipwaveidx])+1)%40)&lt;21</Expression>
+                          </Expressions>
+                          <Compare expression="lt">
+                            <PartImage name="pip_wave_20" x="0" y="0" width="480" height="80">
+                              <Image resource="pip_wave_20" />
+                            </PartImage>
+                          </Compare>
+                          <Default>
+                            <PartImage name="pip_wave_21" x="0" y="0" width="480" height="80">
+                              <Image resource="pip_wave_21" />
+                            </PartImage>
+                          </Default>
+                        </Condition>
+                      </Compare>
+                      <Default>
+                        <Condition>
+                          <Expressions>
+                            <Expression name="lt">((floor([REFERENCE.pipwaveidx])+1)%40)&lt;23</Expression>
+                          </Expressions>
+                          <Compare expression="lt">
+                            <PartImage name="pip_wave_22" x="0" y="0" width="480" height="80">
+                              <Image resource="pip_wave_22" />
+                            </PartImage>
+                          </Compare>
+                          <Default>
+                            <Condition>
+                              <Expressions>
+                                <Expression name="lt">((floor([REFERENCE.pipwaveidx])+1)%40)&lt;24</Expression>
+                              </Expressions>
+                              <Compare expression="lt">
+                                <PartImage name="pip_wave_23" x="0" y="0" width="480" height="80">
+                                  <Image resource="pip_wave_23" />
+                                </PartImage>
+                              </Compare>
+                              <Default>
+                                <PartImage name="pip_wave_24" x="0" y="0" width="480" height="80">
+                                  <Image resource="pip_wave_24" />
+                                </PartImage>
+                              </Default>
+                            </Condition>
+                          </Default>
+                        </Condition>
+                      </Default>
+                    </Condition>
+                  </Compare>
+                  <Default>
+                    <Condition>
+                      <Expressions>
+                        <Expression name="lt">((floor([REFERENCE.pipwaveidx])+1)%40)&lt;27</Expression>
+                      </Expressions>
+                      <Compare expression="lt">
+                        <Condition>
+                          <Expressions>
+                            <Expression name="lt">((floor([REFERENCE.pipwaveidx])+1)%40)&lt;26</Expression>
+                          </Expressions>
+                          <Compare expression="lt">
+                            <PartImage name="pip_wave_25" x="0" y="0" width="480" height="80">
+                              <Image resource="pip_wave_25" />
+                            </PartImage>
+                          </Compare>
+                          <Default>
+                            <PartImage name="pip_wave_26" x="0" y="0" width="480" height="80">
+                              <Image resource="pip_wave_26" />
+                            </PartImage>
+                          </Default>
+                        </Condition>
+                      </Compare>
+                      <Default>
+                        <Condition>
+                          <Expressions>
+                            <Expression name="lt">((floor([REFERENCE.pipwaveidx])+1)%40)&lt;28</Expression>
+                          </Expressions>
+                          <Compare expression="lt">
+                            <PartImage name="pip_wave_27" x="0" y="0" width="480" height="80">
+                              <Image resource="pip_wave_27" />
+                            </PartImage>
+                          </Compare>
+                          <Default>
+                            <Condition>
+                              <Expressions>
+                                <Expression name="lt">((floor([REFERENCE.pipwaveidx])+1)%40)&lt;29</Expression>
+                              </Expressions>
+                              <Compare expression="lt">
+                                <PartImage name="pip_wave_28" x="0" y="0" width="480" height="80">
+                                  <Image resource="pip_wave_28" />
+                                </PartImage>
+                              </Compare>
+                              <Default>
+                                <PartImage name="pip_wave_29" x="0" y="0" width="480" height="80">
+                                  <Image resource="pip_wave_29" />
+                                </PartImage>
+                              </Default>
+                            </Condition>
+                          </Default>
+                        </Condition>
+                      </Default>
+                    </Condition>
+                  </Default>
+                </Condition>
+              </Compare>
+              <Default>
+                <Condition>
+                  <Expressions>
+                    <Expression name="lt">((floor([REFERENCE.pipwaveidx])+1)%40)&lt;35</Expression>
+                  </Expressions>
+                  <Compare expression="lt">
+                    <Condition>
+                      <Expressions>
+                        <Expression name="lt">((floor([REFERENCE.pipwaveidx])+1)%40)&lt;32</Expression>
+                      </Expressions>
+                      <Compare expression="lt">
+                        <Condition>
+                          <Expressions>
+                            <Expression name="lt">((floor([REFERENCE.pipwaveidx])+1)%40)&lt;31</Expression>
+                          </Expressions>
+                          <Compare expression="lt">
+                            <PartImage name="pip_wave_30" x="0" y="0" width="480" height="80">
+                              <Image resource="pip_wave_30" />
+                            </PartImage>
+                          </Compare>
+                          <Default>
+                            <PartImage name="pip_wave_31" x="0" y="0" width="480" height="80">
+                              <Image resource="pip_wave_31" />
+                            </PartImage>
+                          </Default>
+                        </Condition>
+                      </Compare>
+                      <Default>
+                        <Condition>
+                          <Expressions>
+                            <Expression name="lt">((floor([REFERENCE.pipwaveidx])+1)%40)&lt;33</Expression>
+                          </Expressions>
+                          <Compare expression="lt">
+                            <PartImage name="pip_wave_32" x="0" y="0" width="480" height="80">
+                              <Image resource="pip_wave_32" />
+                            </PartImage>
+                          </Compare>
+                          <Default>
+                            <Condition>
+                              <Expressions>
+                                <Expression name="lt">((floor([REFERENCE.pipwaveidx])+1)%40)&lt;34</Expression>
+                              </Expressions>
+                              <Compare expression="lt">
+                                <PartImage name="pip_wave_33" x="0" y="0" width="480" height="80">
+                                  <Image resource="pip_wave_33" />
+                                </PartImage>
+                              </Compare>
+                              <Default>
+                                <PartImage name="pip_wave_34" x="0" y="0" width="480" height="80">
+                                  <Image resource="pip_wave_34" />
+                                </PartImage>
+                              </Default>
+                            </Condition>
+                          </Default>
+                        </Condition>
+                      </Default>
+                    </Condition>
+                  </Compare>
+                  <Default>
+                    <Condition>
+                      <Expressions>
+                        <Expression name="lt">((floor([REFERENCE.pipwaveidx])+1)%40)&lt;37</Expression>
+                      </Expressions>
+                      <Compare expression="lt">
+                        <Condition>
+                          <Expressions>
+                            <Expression name="lt">((floor([REFERENCE.pipwaveidx])+1)%40)&lt;36</Expression>
+                          </Expressions>
+                          <Compare expression="lt">
+                            <PartImage name="pip_wave_35" x="0" y="0" width="480" height="80">
+                              <Image resource="pip_wave_35" />
+                            </PartImage>
+                          </Compare>
+                          <Default>
+                            <PartImage name="pip_wave_36" x="0" y="0" width="480" height="80">
+                              <Image resource="pip_wave_36" />
+                            </PartImage>
+                          </Default>
+                        </Condition>
+                      </Compare>
+                      <Default>
+                        <Condition>
+                          <Expressions>
+                            <Expression name="lt">((floor([REFERENCE.pipwaveidx])+1)%40)&lt;38</Expression>
+                          </Expressions>
+                          <Compare expression="lt">
+                            <PartImage name="pip_wave_37" x="0" y="0" width="480" height="80">
+                              <Image resource="pip_wave_37" />
+                            </PartImage>
+                          </Compare>
+                          <Default>
+                            <Condition>
+                              <Expressions>
+                                <Expression name="lt">((floor([REFERENCE.pipwaveidx])+1)%40)&lt;39</Expression>
+                              </Expressions>
+                              <Compare expression="lt">
+                                <PartImage name="pip_wave_38" x="0" y="0" width="480" height="80">
+                                  <Image resource="pip_wave_38" />
+                                </PartImage>
+                              </Compare>
+                              <Default>
+                                <PartImage name="pip_wave_39" x="0" y="0" width="480" height="80">
+                                  <Image resource="pip_wave_39" />
+                                </PartImage>
+                              </Default>
+                            </Condition>
+                          </Default>
+                        </Condition>
+                      </Default>
+                    </Condition>
+                  </Default>
+                </Condition>
+              </Default>
+            </Condition>
+          </Default>
         </Condition>
       </Group>
     </Group>
@@ -1342,25 +1898,30 @@
           <Transform target="angle" value="(((-0.776+(floor([HOUR_0_23]/10)==1?0.067:0)))*0.85)*57.295779513082" />
           <Condition>
             <Expressions>
-              <Expression name="v0">(floor([HOUR_0_23]/10))==0</Expression>
-              <Expression name="v1">(floor([HOUR_0_23]/10))==1</Expression>
-              <Expression name="v2">(floor([HOUR_0_23]/10))==2</Expression>
+              <Expression name="lt">(floor([HOUR_0_23]/10))&lt;1</Expression>
             </Expressions>
-            <Compare expression="v0">
+            <Compare expression="lt">
               <PartImage name="pip_digit_1_0" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
                 <Image resource="pip_digit_1_0" />
               </PartImage>
             </Compare>
-            <Compare expression="v1">
-              <PartImage name="pip_digit_1_1" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
-                <Image resource="pip_digit_1_1" />
-              </PartImage>
-            </Compare>
-            <Compare expression="v2">
-              <PartImage name="pip_digit_1_2" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
-                <Image resource="pip_digit_1_2" />
-              </PartImage>
-            </Compare>
+            <Default>
+              <Condition>
+                <Expressions>
+                  <Expression name="lt">(floor([HOUR_0_23]/10))&lt;2</Expression>
+                </Expressions>
+                <Compare expression="lt">
+                  <PartImage name="pip_digit_1_1" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
+                    <Image resource="pip_digit_1_1" />
+                  </PartImage>
+                </Compare>
+                <Default>
+                  <PartImage name="pip_digit_1_2" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
+                    <Image resource="pip_digit_1_2" />
+                  </PartImage>
+                </Default>
+              </Condition>
+            </Default>
           </Condition>
         </Group>
         <Group name="AmbientDigit1" x="0" y="0" width="76" height="82" pivotX="0.5" pivotY="0.5">
@@ -1369,67 +1930,114 @@
           <Transform target="angle" value="((-0.273)*0.85)*57.295779513082" />
           <Condition>
             <Expressions>
-              <Expression name="v0">([HOUR_0_23]%10)==0</Expression>
-              <Expression name="v1">([HOUR_0_23]%10)==1</Expression>
-              <Expression name="v2">([HOUR_0_23]%10)==2</Expression>
-              <Expression name="v3">([HOUR_0_23]%10)==3</Expression>
-              <Expression name="v4">([HOUR_0_23]%10)==4</Expression>
-              <Expression name="v5">([HOUR_0_23]%10)==5</Expression>
-              <Expression name="v6">([HOUR_0_23]%10)==6</Expression>
-              <Expression name="v7">([HOUR_0_23]%10)==7</Expression>
-              <Expression name="v8">([HOUR_0_23]%10)==8</Expression>
-              <Expression name="v9">([HOUR_0_23]%10)==9</Expression>
+              <Expression name="lt">([HOUR_0_23]%10)&lt;5</Expression>
             </Expressions>
-            <Compare expression="v0">
-              <PartImage name="pip_digit_1_0" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
-                <Image resource="pip_digit_1_0" />
-              </PartImage>
+            <Compare expression="lt">
+              <Condition>
+                <Expressions>
+                  <Expression name="lt">([HOUR_0_23]%10)&lt;2</Expression>
+                </Expressions>
+                <Compare expression="lt">
+                  <Condition>
+                    <Expressions>
+                      <Expression name="lt">([HOUR_0_23]%10)&lt;1</Expression>
+                    </Expressions>
+                    <Compare expression="lt">
+                      <PartImage name="pip_digit_1_0" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
+                        <Image resource="pip_digit_1_0" />
+                      </PartImage>
+                    </Compare>
+                    <Default>
+                      <PartImage name="pip_digit_1_1" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
+                        <Image resource="pip_digit_1_1" />
+                      </PartImage>
+                    </Default>
+                  </Condition>
+                </Compare>
+                <Default>
+                  <Condition>
+                    <Expressions>
+                      <Expression name="lt">([HOUR_0_23]%10)&lt;3</Expression>
+                    </Expressions>
+                    <Compare expression="lt">
+                      <PartImage name="pip_digit_1_2" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
+                        <Image resource="pip_digit_1_2" />
+                      </PartImage>
+                    </Compare>
+                    <Default>
+                      <Condition>
+                        <Expressions>
+                          <Expression name="lt">([HOUR_0_23]%10)&lt;4</Expression>
+                        </Expressions>
+                        <Compare expression="lt">
+                          <PartImage name="pip_digit_1_3" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
+                            <Image resource="pip_digit_1_3" />
+                          </PartImage>
+                        </Compare>
+                        <Default>
+                          <PartImage name="pip_digit_1_4" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
+                            <Image resource="pip_digit_1_4" />
+                          </PartImage>
+                        </Default>
+                      </Condition>
+                    </Default>
+                  </Condition>
+                </Default>
+              </Condition>
             </Compare>
-            <Compare expression="v1">
-              <PartImage name="pip_digit_1_1" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
-                <Image resource="pip_digit_1_1" />
-              </PartImage>
-            </Compare>
-            <Compare expression="v2">
-              <PartImage name="pip_digit_1_2" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
-                <Image resource="pip_digit_1_2" />
-              </PartImage>
-            </Compare>
-            <Compare expression="v3">
-              <PartImage name="pip_digit_1_3" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
-                <Image resource="pip_digit_1_3" />
-              </PartImage>
-            </Compare>
-            <Compare expression="v4">
-              <PartImage name="pip_digit_1_4" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
-                <Image resource="pip_digit_1_4" />
-              </PartImage>
-            </Compare>
-            <Compare expression="v5">
-              <PartImage name="pip_digit_1_5" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
-                <Image resource="pip_digit_1_5" />
-              </PartImage>
-            </Compare>
-            <Compare expression="v6">
-              <PartImage name="pip_digit_1_6" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
-                <Image resource="pip_digit_1_6" />
-              </PartImage>
-            </Compare>
-            <Compare expression="v7">
-              <PartImage name="pip_digit_1_7" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
-                <Image resource="pip_digit_1_7" />
-              </PartImage>
-            </Compare>
-            <Compare expression="v8">
-              <PartImage name="pip_digit_1_8" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
-                <Image resource="pip_digit_1_8" />
-              </PartImage>
-            </Compare>
-            <Compare expression="v9">
-              <PartImage name="pip_digit_1_9" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
-                <Image resource="pip_digit_1_9" />
-              </PartImage>
-            </Compare>
+            <Default>
+              <Condition>
+                <Expressions>
+                  <Expression name="lt">([HOUR_0_23]%10)&lt;7</Expression>
+                </Expressions>
+                <Compare expression="lt">
+                  <Condition>
+                    <Expressions>
+                      <Expression name="lt">([HOUR_0_23]%10)&lt;6</Expression>
+                    </Expressions>
+                    <Compare expression="lt">
+                      <PartImage name="pip_digit_1_5" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
+                        <Image resource="pip_digit_1_5" />
+                      </PartImage>
+                    </Compare>
+                    <Default>
+                      <PartImage name="pip_digit_1_6" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
+                        <Image resource="pip_digit_1_6" />
+                      </PartImage>
+                    </Default>
+                  </Condition>
+                </Compare>
+                <Default>
+                  <Condition>
+                    <Expressions>
+                      <Expression name="lt">([HOUR_0_23]%10)&lt;8</Expression>
+                    </Expressions>
+                    <Compare expression="lt">
+                      <PartImage name="pip_digit_1_7" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
+                        <Image resource="pip_digit_1_7" />
+                      </PartImage>
+                    </Compare>
+                    <Default>
+                      <Condition>
+                        <Expressions>
+                          <Expression name="lt">([HOUR_0_23]%10)&lt;9</Expression>
+                        </Expressions>
+                        <Compare expression="lt">
+                          <PartImage name="pip_digit_1_8" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
+                            <Image resource="pip_digit_1_8" />
+                          </PartImage>
+                        </Compare>
+                        <Default>
+                          <PartImage name="pip_digit_1_9" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
+                            <Image resource="pip_digit_1_9" />
+                          </PartImage>
+                        </Default>
+                      </Condition>
+                    </Default>
+                  </Condition>
+                </Default>
+              </Condition>
+            </Default>
           </Condition>
         </Group>
         <Group name="AmbientDigit2" x="0" y="0" width="76" height="82" pivotX="0.5" pivotY="0.5">
@@ -1438,43 +2046,66 @@
           <Transform target="angle" value="((0.273)*0.85)*57.295779513082" />
           <Condition>
             <Expressions>
-              <Expression name="v0">(floor([MINUTE]/10))==0</Expression>
-              <Expression name="v1">(floor([MINUTE]/10))==1</Expression>
-              <Expression name="v2">(floor([MINUTE]/10))==2</Expression>
-              <Expression name="v3">(floor([MINUTE]/10))==3</Expression>
-              <Expression name="v4">(floor([MINUTE]/10))==4</Expression>
-              <Expression name="v5">(floor([MINUTE]/10))==5</Expression>
+              <Expression name="lt">(floor([MINUTE]/10))&lt;3</Expression>
             </Expressions>
-            <Compare expression="v0">
-              <PartImage name="pip_digit_1_0" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
-                <Image resource="pip_digit_1_0" />
-              </PartImage>
+            <Compare expression="lt">
+              <Condition>
+                <Expressions>
+                  <Expression name="lt">(floor([MINUTE]/10))&lt;1</Expression>
+                </Expressions>
+                <Compare expression="lt">
+                  <PartImage name="pip_digit_1_0" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
+                    <Image resource="pip_digit_1_0" />
+                  </PartImage>
+                </Compare>
+                <Default>
+                  <Condition>
+                    <Expressions>
+                      <Expression name="lt">(floor([MINUTE]/10))&lt;2</Expression>
+                    </Expressions>
+                    <Compare expression="lt">
+                      <PartImage name="pip_digit_1_1" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
+                        <Image resource="pip_digit_1_1" />
+                      </PartImage>
+                    </Compare>
+                    <Default>
+                      <PartImage name="pip_digit_1_2" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
+                        <Image resource="pip_digit_1_2" />
+                      </PartImage>
+                    </Default>
+                  </Condition>
+                </Default>
+              </Condition>
             </Compare>
-            <Compare expression="v1">
-              <PartImage name="pip_digit_1_1" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
-                <Image resource="pip_digit_1_1" />
-              </PartImage>
-            </Compare>
-            <Compare expression="v2">
-              <PartImage name="pip_digit_1_2" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
-                <Image resource="pip_digit_1_2" />
-              </PartImage>
-            </Compare>
-            <Compare expression="v3">
-              <PartImage name="pip_digit_1_3" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
-                <Image resource="pip_digit_1_3" />
-              </PartImage>
-            </Compare>
-            <Compare expression="v4">
-              <PartImage name="pip_digit_1_4" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
-                <Image resource="pip_digit_1_4" />
-              </PartImage>
-            </Compare>
-            <Compare expression="v5">
-              <PartImage name="pip_digit_1_5" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
-                <Image resource="pip_digit_1_5" />
-              </PartImage>
-            </Compare>
+            <Default>
+              <Condition>
+                <Expressions>
+                  <Expression name="lt">(floor([MINUTE]/10))&lt;4</Expression>
+                </Expressions>
+                <Compare expression="lt">
+                  <PartImage name="pip_digit_1_3" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
+                    <Image resource="pip_digit_1_3" />
+                  </PartImage>
+                </Compare>
+                <Default>
+                  <Condition>
+                    <Expressions>
+                      <Expression name="lt">(floor([MINUTE]/10))&lt;5</Expression>
+                    </Expressions>
+                    <Compare expression="lt">
+                      <PartImage name="pip_digit_1_4" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
+                        <Image resource="pip_digit_1_4" />
+                      </PartImage>
+                    </Compare>
+                    <Default>
+                      <PartImage name="pip_digit_1_5" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
+                        <Image resource="pip_digit_1_5" />
+                      </PartImage>
+                    </Default>
+                  </Condition>
+                </Default>
+              </Condition>
+            </Default>
           </Condition>
         </Group>
         <Group name="AmbientDigit3" x="0" y="0" width="76" height="82" pivotX="0.5" pivotY="0.5">
@@ -1483,67 +2114,114 @@
           <Transform target="angle" value="((0.776)*0.85)*57.295779513082" />
           <Condition>
             <Expressions>
-              <Expression name="v0">([MINUTE]%10)==0</Expression>
-              <Expression name="v1">([MINUTE]%10)==1</Expression>
-              <Expression name="v2">([MINUTE]%10)==2</Expression>
-              <Expression name="v3">([MINUTE]%10)==3</Expression>
-              <Expression name="v4">([MINUTE]%10)==4</Expression>
-              <Expression name="v5">([MINUTE]%10)==5</Expression>
-              <Expression name="v6">([MINUTE]%10)==6</Expression>
-              <Expression name="v7">([MINUTE]%10)==7</Expression>
-              <Expression name="v8">([MINUTE]%10)==8</Expression>
-              <Expression name="v9">([MINUTE]%10)==9</Expression>
+              <Expression name="lt">([MINUTE]%10)&lt;5</Expression>
             </Expressions>
-            <Compare expression="v0">
-              <PartImage name="pip_digit_1_0" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
-                <Image resource="pip_digit_1_0" />
-              </PartImage>
+            <Compare expression="lt">
+              <Condition>
+                <Expressions>
+                  <Expression name="lt">([MINUTE]%10)&lt;2</Expression>
+                </Expressions>
+                <Compare expression="lt">
+                  <Condition>
+                    <Expressions>
+                      <Expression name="lt">([MINUTE]%10)&lt;1</Expression>
+                    </Expressions>
+                    <Compare expression="lt">
+                      <PartImage name="pip_digit_1_0" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
+                        <Image resource="pip_digit_1_0" />
+                      </PartImage>
+                    </Compare>
+                    <Default>
+                      <PartImage name="pip_digit_1_1" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
+                        <Image resource="pip_digit_1_1" />
+                      </PartImage>
+                    </Default>
+                  </Condition>
+                </Compare>
+                <Default>
+                  <Condition>
+                    <Expressions>
+                      <Expression name="lt">([MINUTE]%10)&lt;3</Expression>
+                    </Expressions>
+                    <Compare expression="lt">
+                      <PartImage name="pip_digit_1_2" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
+                        <Image resource="pip_digit_1_2" />
+                      </PartImage>
+                    </Compare>
+                    <Default>
+                      <Condition>
+                        <Expressions>
+                          <Expression name="lt">([MINUTE]%10)&lt;4</Expression>
+                        </Expressions>
+                        <Compare expression="lt">
+                          <PartImage name="pip_digit_1_3" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
+                            <Image resource="pip_digit_1_3" />
+                          </PartImage>
+                        </Compare>
+                        <Default>
+                          <PartImage name="pip_digit_1_4" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
+                            <Image resource="pip_digit_1_4" />
+                          </PartImage>
+                        </Default>
+                      </Condition>
+                    </Default>
+                  </Condition>
+                </Default>
+              </Condition>
             </Compare>
-            <Compare expression="v1">
-              <PartImage name="pip_digit_1_1" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
-                <Image resource="pip_digit_1_1" />
-              </PartImage>
-            </Compare>
-            <Compare expression="v2">
-              <PartImage name="pip_digit_1_2" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
-                <Image resource="pip_digit_1_2" />
-              </PartImage>
-            </Compare>
-            <Compare expression="v3">
-              <PartImage name="pip_digit_1_3" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
-                <Image resource="pip_digit_1_3" />
-              </PartImage>
-            </Compare>
-            <Compare expression="v4">
-              <PartImage name="pip_digit_1_4" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
-                <Image resource="pip_digit_1_4" />
-              </PartImage>
-            </Compare>
-            <Compare expression="v5">
-              <PartImage name="pip_digit_1_5" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
-                <Image resource="pip_digit_1_5" />
-              </PartImage>
-            </Compare>
-            <Compare expression="v6">
-              <PartImage name="pip_digit_1_6" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
-                <Image resource="pip_digit_1_6" />
-              </PartImage>
-            </Compare>
-            <Compare expression="v7">
-              <PartImage name="pip_digit_1_7" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
-                <Image resource="pip_digit_1_7" />
-              </PartImage>
-            </Compare>
-            <Compare expression="v8">
-              <PartImage name="pip_digit_1_8" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
-                <Image resource="pip_digit_1_8" />
-              </PartImage>
-            </Compare>
-            <Compare expression="v9">
-              <PartImage name="pip_digit_1_9" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
-                <Image resource="pip_digit_1_9" />
-              </PartImage>
-            </Compare>
+            <Default>
+              <Condition>
+                <Expressions>
+                  <Expression name="lt">([MINUTE]%10)&lt;7</Expression>
+                </Expressions>
+                <Compare expression="lt">
+                  <Condition>
+                    <Expressions>
+                      <Expression name="lt">([MINUTE]%10)&lt;6</Expression>
+                    </Expressions>
+                    <Compare expression="lt">
+                      <PartImage name="pip_digit_1_5" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
+                        <Image resource="pip_digit_1_5" />
+                      </PartImage>
+                    </Compare>
+                    <Default>
+                      <PartImage name="pip_digit_1_6" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
+                        <Image resource="pip_digit_1_6" />
+                      </PartImage>
+                    </Default>
+                  </Condition>
+                </Compare>
+                <Default>
+                  <Condition>
+                    <Expressions>
+                      <Expression name="lt">([MINUTE]%10)&lt;8</Expression>
+                    </Expressions>
+                    <Compare expression="lt">
+                      <PartImage name="pip_digit_1_7" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
+                        <Image resource="pip_digit_1_7" />
+                      </PartImage>
+                    </Compare>
+                    <Default>
+                      <Condition>
+                        <Expressions>
+                          <Expression name="lt">([MINUTE]%10)&lt;9</Expression>
+                        </Expressions>
+                        <Compare expression="lt">
+                          <PartImage name="pip_digit_1_8" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
+                            <Image resource="pip_digit_1_8" />
+                          </PartImage>
+                        </Compare>
+                        <Default>
+                          <PartImage name="pip_digit_1_9" x="0" y="0" width="76" height="82" tintColor="[CONFIGURATION.palette.2]">
+                            <Image resource="pip_digit_1_9" />
+                          </PartImage>
+                        </Default>
+                      </Condition>
+                    </Default>
+                  </Condition>
+                </Default>
+              </Condition>
+            </Default>
           </Condition>
         </Group>
         <PartDraw name="AmbientColon0" x="0" y="0" width="480" height="480">

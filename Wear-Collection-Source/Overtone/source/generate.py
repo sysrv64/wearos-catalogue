@@ -133,12 +133,12 @@ def active_core(parent,theme,m):
     pal=m['palettes'][theme]
     colors=[argb('#fff8cf',.71),argb(pal[5],.71),argb(pal[2],.71*50/255),argb(pal[2],0)]
     for curve in curves:
-        for j in range(24):
+        for j in range(12):
             line=el(layer,'Line',startX=0,startY=0,endX=0,endY=0)
             st=el(line,'Stroke',color='#FFFFFFFF',thickness='1.15',cap='ROUND')
             grad=el(st,'RadialGradient',centerX=345,centerY=338,radius=121,colors=' '.join(colors),positions='0 0.37 0.65 1')
             tr(grad,'centerX',X);tr(grad,'centerY',Y)
-            for target,t,dim in [('startX',j/24,0),('startY',j/24,1),('endX',(j+1)/24,0),('endY',(j+1)/24,1)]:
+            for target,t,dim in [('startX',j/12,0),('startY',j/12,1),('endX',(j+1)/12,0),('endY',(j+1)/12,1)]:
                 tr(line,target,coeff(curve,t,dim))
 def digits(parent,theme,ambient):
     for i in range(4):

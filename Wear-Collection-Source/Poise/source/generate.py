@@ -17,7 +17,7 @@ def xf(p,t,v):node(p,'Transform',target=t,value=v)
 def r(n):return f'[REFERENCE.{n}]'
 def config(n):return f'[CONFIGURATION.{n}]'
 def ref(p,n,expr,default=0):
-    q=box(p,'PartDraw',n)
+    q=box(p,'PartDraw',n,width=1,height=1)
     ln=node(q,'Line',startX=0,startY=0,endX=0,endY=0)
     node(ln,'Stroke',color='#00000000',thickness=1,cap='BUTT')
     xf(ln,'startX',expr)
@@ -68,13 +68,16 @@ def render_digit(row,ident,d,k,sx,sy,x,y,top,ambient,echo,first,last):
         n=ident+suffix
         if ambient:
             glyph_text(container,n+'Ambient','a',k,d,col);return
+        # Gate Echo2/Echo1/FrontStroke so inactive half of minute skips 12 PartText layouts.
+        ec=cond(container,[('echo_on',f'{echo} > 0')])
+        ec_g=box(compare(ec,'echo_on'),name=n+'EchoWrap',width=WW,height=HH)
         for j in (2,1):
-            h=box(container,name=n+f'Echo{j}',width=WW,height=HH,alpha=0)
+            h=box(ec_g,name=n+f'Echo{j}',width=WW,height=HH,alpha=0)
             xf(h,'x',f'{-8*j if top else 8*j}*{echo}/{sx}')
             xf(h,'alpha',f'255*clamp(2*{echo},0,1)')
             glyph_text(h,n+f'EchoFill{j}','f',k,d,'#000000')
             glyph_text(h,n+f'EchoLine{j}','e',k,d,col)
-        front=glyph_text(container,n+'FrontStroke','b',k,d,'#000000')
+        front=glyph_text(ec_g,n+'FrontStroke','b',k,d,'#000000')
         xf(front,'alpha',f'255*clamp(2*{echo},0,1)')
         glyph_text(container,n+'Fill','f',k,d,col)
     role=3 if ambient else 0

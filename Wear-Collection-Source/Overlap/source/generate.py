@@ -22,7 +22,8 @@ def C(p,name,expr):
  c=N(p,'Condition'); es=N(c,'Expressions');N(es,'Expression',name=name).text=expr;return group(N(c,'Compare',expression=name),'Branch_'+name)
 def R(n):return f'[REFERENCE.{n}]'
 def put(p,n,e,d=0):
- _,node=line(p,0,0,0,0,'#00000000',1)
+ q=N(p,'PartDraw',x=0,y=0,width=1,height=1);node=N(q,'Line',startX=0,startY=0,endX=0,endY=0)
+ N(node,'Stroke',color='#00000000',thickness=1)
  tr(node,'startX',e);N(node,'Reference',name=n,source='startX',defaultValue=d);return R(n)
 def local(p,zone):N(p,'Localization',timeZone=zone,locales='en_US')
 def col(n):return f'[CONFIGURATION.palette.{n}]' if n<3 else ('#FBFCFF' if n==3 else '[CONFIGURATION.palette.3]' if n==8 else '[CONFIGURATION.palette.4]' if n==9 else '[CONFIGURATION.palette.2]' if n==10 else ['#6494BA','#C6875C','#599F83','#B1BECF'][n-4])
@@ -113,13 +114,21 @@ for a in (0,1):
  blue,warm,mint,ink=[col(i) for i in ([4,5,6,7] if a else [0,1,2,3])]
  image(p,f'overlap_bezel_{a}',0,0,480,480)
  if not a:
-  # Active only seconds trail. Overlay the exact radial tick coordinates.
-  for i in range(120):
-   t=i*pi/60; sx,sy=sin(t),-cos(t);major=i%10==0;r=230;base=13 if major else 7
-   elapsed=f'(([SECOND]+[MILLISECOND]/1000-{i/2})+60)%60'
-   glow=f'pow(clamp(1-({elapsed})/12,0,1),1.25)'
-   q,l=line(p,240+sx*r,240+sy*r,f'240+({sx})*({r-base}-6*{glow})',f'240+({sy})*({r-base}-6*{glow})',blue,3.6 if major else 2.9,'ROUND',f'Trail_{i}')
-   tr(q,'alpha',f'round(255*{glow})')
+  # Active-only seconds trail: draw only the 24 visible fading ticks using tiny
+  # 12x30 PartDraws with alpha on the PartDraw (zero 480x480 Group saveLayers!).
+  t_idx=put(p,'trailIdx','floor(([SECOND]+[MILLISECOND]/1000)*2)',0)
+  t_sub=put(p,'trailSub','(([SECOND]+[MILLISECOND]/1000)*2)%1',0)
+  for k in range(24):
+   slot=f'(({t_idx}-{k}+120)%120)'
+   glow=f'pow(clamp(1-({t_sub}+{k})/24,0,1),1.25)'
+   tg=group(p,f'Trail_{k}',0,0,480,480,pivotX=.5,pivotY=.5)
+   tr(tg,'angle',f'{slot}*3')
+   tpd=N(tg,'PartDraw',name=f'TrailTick_{k}',x=234,y=6,width=12,height=30)
+   tr(tpd,'alpha',f'round(255*{glow})')
+   ln=N(tpd,'Line',startX=6,startY=4,endX=6,endY=17)
+   tr(ln,'endY',f'({slot}%10==0?17:11)+6*{glow}')
+   st=N(ln,'Stroke',color=blue,thickness=2.9,cap='ROUND')
+   tr(st,'thickness',f'{slot}%10==0?3.6:2.9')
   marker=group(p,'SecondsCursor',0,0,480,480,pivotX=.5,pivotY=.5)
   tr(marker,'angle','([SECOND]+[MILLISECOND]/1000)*6')
   line(marker,240,9,240,29,'#000000',7,'ROUND')

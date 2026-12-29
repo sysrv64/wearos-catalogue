@@ -3,20 +3,20 @@
   "faces": [
     {
       "id": "capstan",
-      "source_sha256": "09b0d0a1d9031d7e16f1765973ce371eca4f5b2bf58bca3f039ec55d2ba14206",
+      "source_sha256": "6fff90a111297d572f3e3202d29db895714422027408fa860938e397f5d92a9a",
       "versions": [
         {
           "wff_version": 2,
           "api_level": 34,
           "status": "unsupported",
-          "reason": "Inlining 'ls0nextp' would exceed 262144 characters in one expression; a bounded compatibility profile is required.",
+          "reason": "Reference 'lx0' may use its default outside the owner's visible branch. Lowering cannot preserve that conditional dependency.",
           "diagnostics": [
             {
               "severity": "ERROR",
-              "code": "REFERENCE_EXPANSION_LIMIT",
-              "message": "Inlining 'ls0nextp' would exceed 262144 characters in one expression; a bounded compatibility profile is required.",
+              "code": "REFERENCE_VISIBILITY",
+              "message": "Reference 'lx0' may use its default outside the owner's visible branch. Lowering cannot preserve that conditional dependency.",
               "count": 1,
-              "location": "WatchFace/Scene/Group[LiveMath]/PartDraw/Line"
+              "location": "WatchFace/Scene/Group[Active]/Group[BeltFill]/PartDraw/Ellipse/Transform"
             }
           ]
         },
@@ -24,14 +24,14 @@
           "wff_version": 3,
           "api_level": 35,
           "status": "unsupported",
-          "reason": "Inlining 'ls0nextp' would exceed 262144 characters in one expression; a bounded compatibility profile is required.",
+          "reason": "Reference 'lx0' may use its default outside the owner's visible branch. Lowering cannot preserve that conditional dependency.",
           "diagnostics": [
             {
               "severity": "ERROR",
-              "code": "REFERENCE_EXPANSION_LIMIT",
-              "message": "Inlining 'ls0nextp' would exceed 262144 characters in one expression; a bounded compatibility profile is required.",
+              "code": "REFERENCE_VISIBILITY",
+              "message": "Reference 'lx0' may use its default outside the owner's visible branch. Lowering cannot preserve that conditional dependency.",
               "count": 1,
-              "location": "WatchFace/Scene/Group[LiveMath]/PartDraw/Line"
+              "location": "WatchFace/Scene/Group[Active]/Group[BeltFill]/PartDraw/Ellipse/Transform"
             }
           ]
         },
@@ -41,7 +41,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "09b0d0a1d9031d7e16f1765973ce371eca4f5b2bf58bca3f039ec55d2ba14206"
+          "output_sha256": "6fff90a111297d572f3e3202d29db895714422027408fa860938e397f5d92a9a"
         },
         {
           "wff_version": 5,
@@ -49,13 +49,13 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "09b0d0a1d9031d7e16f1765973ce371eca4f5b2bf58bca3f039ec55d2ba14206"
+          "output_sha256": "6fff90a111297d572f3e3202d29db895714422027408fa860938e397f5d92a9a"
         }
       ]
     },
     {
       "id": "carry",
-      "source_sha256": "02d4a94bfadfb7da32eac5ff13684e49de03c888dbcc14ff9a42a9b26a442155",
+      "source_sha256": "5d5288ce2bee4bf9efd90c4c2ed25718457ea4058251d47961dbf14023cee826",
       "versions": [
         {
           "wff_version": 2,
@@ -71,7 +71,7 @@
               "location": null
             }
           ],
-          "output_sha256": "a6c1fdcc64190f63d41c498da47e5f36a78d903c745d102ce139656ab7fc249e"
+          "output_sha256": "645a15831f7448e450b9fbdb7725c718cb1a5c3678b5da2ddafdf5ff053920ba"
         },
         {
           "wff_version": 3,
@@ -87,7 +87,7 @@
               "location": null
             }
           ],
-          "output_sha256": "a6c1fdcc64190f63d41c498da47e5f36a78d903c745d102ce139656ab7fc249e"
+          "output_sha256": "645a15831f7448e450b9fbdb7725c718cb1a5c3678b5da2ddafdf5ff053920ba"
         },
         {
           "wff_version": 4,
@@ -95,7 +95,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "02d4a94bfadfb7da32eac5ff13684e49de03c888dbcc14ff9a42a9b26a442155"
+          "output_sha256": "5d5288ce2bee4bf9efd90c4c2ed25718457ea4058251d47961dbf14023cee826"
         },
         {
           "wff_version": 5,
@@ -103,7 +103,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "02d4a94bfadfb7da32eac5ff13684e49de03c888dbcc14ff9a42a9b26a442155"
+          "output_sha256": "5d5288ce2bee4bf9efd90c4c2ed25718457ea4058251d47961dbf14023cee826"
         }
       ]
     },
@@ -887,7 +887,7 @@
     },
     {
       "id": "high-pass",
-      "source_sha256": "46394dc664945d3322652fd72b400cd66d08be613c1ea37d7db5777d9b5a931b",
+      "source_sha256": "ba3d8493a4837a5bcae90d8c6241f07a129b4df310cd9a4430b41f4333590d61",
       "versions": [
         {
           "wff_version": 2,
@@ -898,7 +898,7 @@
             {
               "severity": "INFO",
               "code": "REFERENCE_INLINED",
-              "message": "Inlined 4 reference definitions into 250 expressions using guarded localization/visibility and expansion limits.",
+              "message": "Inlined 4 reference definitions into 243 expressions using guarded localization/visibility and expansion limits.",
               "count": 4,
               "location": null
             },
@@ -917,7 +917,7 @@
               "location": null
             }
           ],
-          "output_sha256": "28b233db93b76bb806b8bf7dd8dce41843308bb47421afa17161a3a9b28c6b81"
+          "output_sha256": "f72eb57ecb70311bacbd6587e8b940fef31f505a70f9dd3ceef92f984d4b70a3"
         },
         {
           "wff_version": 3,
@@ -928,7 +928,7 @@
             {
               "severity": "INFO",
               "code": "REFERENCE_INLINED",
-              "message": "Inlined 4 reference definitions into 250 expressions using guarded localization/visibility and expansion limits.",
+              "message": "Inlined 4 reference definitions into 243 expressions using guarded localization/visibility and expansion limits.",
               "count": 4,
               "location": null
             },
@@ -940,7 +940,7 @@
               "location": null
             }
           ],
-          "output_sha256": "b0d72e39d910dc60e7dfb2d6d0e6da8583576526e7702d9ab350064bcdf574f6"
+          "output_sha256": "3ce10f12ecbc47257ac597a6ab25820c20f9a53c121ad701587985e864108186"
         },
         {
           "wff_version": 4,
@@ -948,7 +948,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "46394dc664945d3322652fd72b400cd66d08be613c1ea37d7db5777d9b5a931b"
+          "output_sha256": "ba3d8493a4837a5bcae90d8c6241f07a129b4df310cd9a4430b41f4333590d61"
         },
         {
           "wff_version": 5,
@@ -956,47 +956,26 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "46394dc664945d3322652fd72b400cd66d08be613c1ea37d7db5777d9b5a931b"
+          "output_sha256": "ba3d8493a4837a5bcae90d8c6241f07a129b4df310cd9a4430b41f4333590d61"
         }
       ]
     },
     {
       "id": "hopper",
-      "source_sha256": "27c7d2d1c7cce445a4b944cefe7fed906b5feded05a8eb567cb97fd622d79123",
+      "source_sha256": "e38dbe62469d1215a4743b0d3b510f50043b6dacfb212db3e55036ee33ac9afc",
       "versions": [
         {
           "wff_version": 2,
           "api_level": 34,
           "status": "unsupported",
-          "reason": "Lowered XML 22776009 bytes exceeds 16 MiB verified-scene bound; exact runtime evidence unavailable.",
+          "reason": "Undefined Reference 'hop_t'",
           "diagnostics": [
             {
-              "severity": "INFO",
-              "code": "REFERENCE_INLINED",
-              "message": "Inlined 241 reference definitions into 1201 expressions using guarded localization/visibility and expansion limits.",
-              "count": 241,
-              "location": null
-            },
-            {
-              "severity": "INFO",
-              "code": "AMBIENT_ENDPOINTS",
-              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
-              "count": 3,
-              "location": null
-            },
-            {
-              "severity": "WARNING",
-              "code": "AUTOSIZE_FALLBACK",
-              "message": "Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
-              "count": 2,
-              "location": null
-            },
-            {
               "severity": "ERROR",
-              "code": "VERITY_XML_LIMIT",
-              "message": "Lowered XML 22776009 bytes exceeds 16 MiB verified-scene bound; exact runtime evidence unavailable.",
+              "code": "REFERENCE_UNDEFINED",
+              "message": "Undefined Reference 'hop_t'",
               "count": 1,
-              "location": null
+              "location": "WatchFace/Scene/Group[Active]/Group[Calendar]/Transform"
             }
           ]
         },
@@ -1004,28 +983,14 @@
           "wff_version": 3,
           "api_level": 35,
           "status": "unsupported",
-          "reason": "Lowered XML 22776013 bytes exceeds 16 MiB verified-scene bound; exact runtime evidence unavailable.",
+          "reason": "Undefined Reference 'hop_t'",
           "diagnostics": [
             {
-              "severity": "INFO",
-              "code": "REFERENCE_INLINED",
-              "message": "Inlined 241 reference definitions into 1201 expressions using guarded localization/visibility and expansion limits.",
-              "count": 241,
-              "location": null
-            },
-            {
-              "severity": "INFO",
-              "code": "AMBIENT_ENDPOINTS",
-              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
-              "count": 3,
-              "location": null
-            },
-            {
               "severity": "ERROR",
-              "code": "VERITY_XML_LIMIT",
-              "message": "Lowered XML 22776013 bytes exceeds 16 MiB verified-scene bound; exact runtime evidence unavailable.",
+              "code": "REFERENCE_UNDEFINED",
+              "message": "Undefined Reference 'hop_t'",
               "count": 1,
-              "location": null
+              "location": "WatchFace/Scene/Group[Active]/Group[Calendar]/Transform"
             }
           ]
         },
@@ -1035,7 +1000,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "27c7d2d1c7cce445a4b944cefe7fed906b5feded05a8eb567cb97fd622d79123"
+          "output_sha256": "e38dbe62469d1215a4743b0d3b510f50043b6dacfb212db3e55036ee33ac9afc"
         },
         {
           "wff_version": 5,
@@ -1043,13 +1008,13 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "27c7d2d1c7cce445a4b944cefe7fed906b5feded05a8eb567cb97fd622d79123"
+          "output_sha256": "e38dbe62469d1215a4743b0d3b510f50043b6dacfb212db3e55036ee33ac9afc"
         }
       ]
     },
     {
       "id": "ink",
-      "source_sha256": "5515d97ae43b42cf997976bf31c60cf579962f930e2a6bdeb7960e8aa5a52ff2",
+      "source_sha256": "1e128aa91e007b4d7bac75e5932fddc933ccb3b21082a2fe0b4b57cce9a0e755",
       "versions": [
         {
           "wff_version": 2,
@@ -1065,7 +1030,7 @@
               "location": null
             }
           ],
-          "output_sha256": "d486f69a8c9cad02393c559e2ab31f9008b5c99d1c7ec6f6823f4010dc25dafb"
+          "output_sha256": "2b1ec9dbea5fae67de8d45a3de0b4c3a6a1ca0a077093b2d31a7051edfdb258b"
         },
         {
           "wff_version": 3,
@@ -1081,7 +1046,7 @@
               "location": null
             }
           ],
-          "output_sha256": "d486f69a8c9cad02393c559e2ab31f9008b5c99d1c7ec6f6823f4010dc25dafb"
+          "output_sha256": "2b1ec9dbea5fae67de8d45a3de0b4c3a6a1ca0a077093b2d31a7051edfdb258b"
         },
         {
           "wff_version": 4,
@@ -1089,7 +1054,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "5515d97ae43b42cf997976bf31c60cf579962f930e2a6bdeb7960e8aa5a52ff2"
+          "output_sha256": "1e128aa91e007b4d7bac75e5932fddc933ccb3b21082a2fe0b4b57cce9a0e755"
         },
         {
           "wff_version": 5,
@@ -1097,7 +1062,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "5515d97ae43b42cf997976bf31c60cf579962f930e2a6bdeb7960e8aa5a52ff2"
+          "output_sha256": "1e128aa91e007b4d7bac75e5932fddc933ccb3b21082a2fe0b4b57cce9a0e755"
         }
       ]
     },
@@ -1155,7 +1120,7 @@
     },
     {
       "id": "loupe",
-      "source_sha256": "6e54f3d3b0c6096b3a05bd9cacd242a6da34b3d9d0bcaff3c0e669c76c4558e9",
+      "source_sha256": "5060162616ce7627c38443cb27db0b17711919f533279f436c54834f05459269",
       "versions": [
         {
           "wff_version": 2,
@@ -1168,7 +1133,7 @@
               "code": "REFERENCE_VISIBILITY",
               "message": "Reference 'drum' may use its default outside the owner's visible branch. Lowering cannot preserve that conditional dependency.",
               "count": 1,
-              "location": "WatchFace/Scene/Group[native_active]/Condition/Compare/Group[NormalizedBranch_0001]/Condition/Compare/PartDraw/Ellipse/Fill/Transform"
+              "location": "WatchFace/Scene/Group[native_active]/Condition/Compare/Group[NormalizedBranch_0001]/Group[SecondsDots]/Transform"
             }
           ]
         },
@@ -1183,7 +1148,7 @@
               "code": "REFERENCE_VISIBILITY",
               "message": "Reference 'drum' may use its default outside the owner's visible branch. Lowering cannot preserve that conditional dependency.",
               "count": 1,
-              "location": "WatchFace/Scene/Group[native_active]/Condition/Compare/Group[NormalizedBranch_0001]/Condition/Compare/PartDraw/Ellipse/Fill/Transform"
+              "location": "WatchFace/Scene/Group[native_active]/Condition/Compare/Group[NormalizedBranch_0001]/Group[SecondsDots]/Transform"
             }
           ]
         },
@@ -1193,7 +1158,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "6e54f3d3b0c6096b3a05bd9cacd242a6da34b3d9d0bcaff3c0e669c76c4558e9"
+          "output_sha256": "5060162616ce7627c38443cb27db0b17711919f533279f436c54834f05459269"
         },
         {
           "wff_version": 5,
@@ -1201,7 +1166,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "6e54f3d3b0c6096b3a05bd9cacd242a6da34b3d9d0bcaff3c0e669c76c4558e9"
+          "output_sha256": "5060162616ce7627c38443cb27db0b17711919f533279f436c54834f05459269"
         }
       ]
     },
@@ -1535,7 +1500,7 @@
     },
     {
       "id": "overlap",
-      "source_sha256": "1f144c5e43b8fb5e7dcf76b4630a0270134841032824e1ecc9edd561303e3dda",
+      "source_sha256": "16bb7310f077d2c99ae3171a7f313a3198d7052c7d850b94e0285d6dbe367fd8",
       "versions": [
         {
           "wff_version": 2,
@@ -1573,7 +1538,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "1f144c5e43b8fb5e7dcf76b4630a0270134841032824e1ecc9edd561303e3dda"
+          "output_sha256": "16bb7310f077d2c99ae3171a7f313a3198d7052c7d850b94e0285d6dbe367fd8"
         },
         {
           "wff_version": 5,
@@ -1581,13 +1546,13 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "1f144c5e43b8fb5e7dcf76b4630a0270134841032824e1ecc9edd561303e3dda"
+          "output_sha256": "16bb7310f077d2c99ae3171a7f313a3198d7052c7d850b94e0285d6dbe367fd8"
         }
       ]
     },
     {
       "id": "overtone",
-      "source_sha256": "3a48fcee1895de3fa71dbfa3f7be68ebf35831b0892e3bb964062d6c3f6fe362",
+      "source_sha256": "9b4e762ca898d64a5de13396bc4e1478f4c5c4af8c7cb9640ed33b9a90ce1114",
       "versions": [
         {
           "wff_version": 2,
@@ -1646,7 +1611,7 @@
               "location": null
             }
           ],
-          "output_sha256": "e1b2c95856cc1abb258f80605d519b726ad3b905c8767107c08ec98e039e8d58"
+          "output_sha256": "6c189004fb536c5e01cc03d73522babe46fadad8c822bd6f27b300ba5571ef2a"
         },
         {
           "wff_version": 4,
@@ -1654,7 +1619,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "3a48fcee1895de3fa71dbfa3f7be68ebf35831b0892e3bb964062d6c3f6fe362"
+          "output_sha256": "9b4e762ca898d64a5de13396bc4e1478f4c5c4af8c7cb9640ed33b9a90ce1114"
         },
         {
           "wff_version": 5,
@@ -1662,7 +1627,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "3a48fcee1895de3fa71dbfa3f7be68ebf35831b0892e3bb964062d6c3f6fe362"
+          "output_sha256": "9b4e762ca898d64a5de13396bc4e1478f4c5c4af8c7cb9640ed33b9a90ce1114"
         }
       ]
     },
@@ -1804,7 +1769,7 @@
     },
     {
       "id": "perch",
-      "source_sha256": "57fad1b654a4504e47f14a732cd4fc29400806cc7c518b82a14b72d587465ffe",
+      "source_sha256": "2bdc10b32f5324827c0230c8d494798c1902830aa494ec83064cb9afc69238b3",
       "versions": [
         {
           "wff_version": 2,
@@ -1834,7 +1799,7 @@
               "location": null
             }
           ],
-          "output_sha256": "64712d8285c30dcb062a318a434b72f643c13668bff8ef12845c3ec1725db999"
+          "output_sha256": "3c6c4409eacdbe3fe7bb5e087b7f321cb10807b55f84f7e9242738a54efdcd9c"
         },
         {
           "wff_version": 3,
@@ -1857,7 +1822,7 @@
               "location": null
             }
           ],
-          "output_sha256": "7784fba118baa8f509bf604a780029ecc1781fe375e778f1fd06f55daa497b8d"
+          "output_sha256": "0e367280cd05a2c86d156644fa684fd6ac13ba3cf4f171aeb32e403f3b146e1d"
         },
         {
           "wff_version": 4,
@@ -1865,7 +1830,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "57fad1b654a4504e47f14a732cd4fc29400806cc7c518b82a14b72d587465ffe"
+          "output_sha256": "2bdc10b32f5324827c0230c8d494798c1902830aa494ec83064cb9afc69238b3"
         },
         {
           "wff_version": 5,
@@ -1873,13 +1838,13 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "57fad1b654a4504e47f14a732cd4fc29400806cc7c518b82a14b72d587465ffe"
+          "output_sha256": "2bdc10b32f5324827c0230c8d494798c1902830aa494ec83064cb9afc69238b3"
         }
       ]
     },
     {
       "id": "pip",
-      "source_sha256": "a8545edb9cc74888160cb29c7d9bdf9897d8b199a0c41044af21cfb59daf85be",
+      "source_sha256": "ccbcce9c89fa26378d0abc7ee1b2e166989c40de52e28377febb92caa40a7ca4",
       "versions": [
         {
           "wff_version": 2,
@@ -1890,7 +1855,7 @@
             {
               "severity": "INFO",
               "code": "REFERENCE_INLINED",
-              "message": "Inlined 24 reference definitions into 272 expressions using guarded localization/visibility and expansion limits.",
+              "message": "Inlined 24 reference definitions into 260 expressions using guarded localization/visibility and expansion limits.",
               "count": 24,
               "location": null
             },
@@ -1909,7 +1874,7 @@
               "location": null
             }
           ],
-          "output_sha256": "282a5765252a16cf56334f4c56afb9030ba33b6c04b00fca055f6e4dca77fff8"
+          "output_sha256": "dd0adc952b11f23f10054003fa99be074e3c5dc83a1547b052a3c58316a2aa01"
         },
         {
           "wff_version": 3,
@@ -1920,7 +1885,7 @@
             {
               "severity": "INFO",
               "code": "REFERENCE_INLINED",
-              "message": "Inlined 24 reference definitions into 272 expressions using guarded localization/visibility and expansion limits.",
+              "message": "Inlined 24 reference definitions into 260 expressions using guarded localization/visibility and expansion limits.",
               "count": 24,
               "location": null
             },
@@ -1932,7 +1897,7 @@
               "location": null
             }
           ],
-          "output_sha256": "f5c4e0ae5902035a76544c0adffe5a69a2363e2d4b4b7e08a0870377e8cc3211"
+          "output_sha256": "85e332a21a131457c74593960fcc029d6542c7b888a268af5f4e89f60cd15715"
         },
         {
           "wff_version": 4,
@@ -1940,7 +1905,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "a8545edb9cc74888160cb29c7d9bdf9897d8b199a0c41044af21cfb59daf85be"
+          "output_sha256": "ccbcce9c89fa26378d0abc7ee1b2e166989c40de52e28377febb92caa40a7ca4"
         },
         {
           "wff_version": 5,
@@ -1948,7 +1913,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "a8545edb9cc74888160cb29c7d9bdf9897d8b199a0c41044af21cfb59daf85be"
+          "output_sha256": "ccbcce9c89fa26378d0abc7ee1b2e166989c40de52e28377febb92caa40a7ca4"
         }
       ]
     },
@@ -2090,19 +2055,19 @@
     },
     {
       "id": "pluck",
-      "source_sha256": "cf74eb2b5e5dfdf9526dac0623d57d1abe065313dbcdb4faba267aebd6657155",
+      "source_sha256": "5bc2643a4a9f606c08537af89cc99680ae0ef62abdc54a1556d3e36cd63d0809",
       "versions": [
         {
           "wff_version": 2,
           "api_level": 34,
-          "status": "unsupported",
-          "reason": "Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.; Lowered XML exceeds 33554432 bytes",
+          "status": "verified_degraded",
+          "reason": "Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
           "diagnostics": [
             {
               "severity": "INFO",
               "code": "REFERENCE_INLINED",
-              "message": "Inlined 450 reference definitions into 2370 expressions using guarded localization/visibility and expansion limits.",
-              "count": 450,
+              "message": "Inlined 152 reference definitions into 567 expressions using guarded localization/visibility and expansion limits.",
+              "count": 152,
               "location": null
             },
             {
@@ -2118,27 +2083,21 @@
               "message": "Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
               "count": 2,
               "location": null
-            },
-            {
-              "severity": "ERROR",
-              "code": "OUTPUT_LIMIT",
-              "message": "Lowered XML exceeds 33554432 bytes",
-              "count": 1,
-              "location": null
             }
-          ]
+          ],
+          "output_sha256": "5ccd56c6c9cf7cb7d1785358333f976c43c825df55f60ac737b07fdb230f755d"
         },
         {
           "wff_version": 3,
           "api_level": 35,
-          "status": "unsupported",
-          "reason": "Lowered XML exceeds 33554432 bytes",
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [
             {
               "severity": "INFO",
               "code": "REFERENCE_INLINED",
-              "message": "Inlined 450 reference definitions into 2370 expressions using guarded localization/visibility and expansion limits.",
-              "count": 450,
+              "message": "Inlined 152 reference definitions into 567 expressions using guarded localization/visibility and expansion limits.",
+              "count": 152,
               "location": null
             },
             {
@@ -2147,15 +2106,9 @@
               "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
               "count": 3,
               "location": null
-            },
-            {
-              "severity": "ERROR",
-              "code": "OUTPUT_LIMIT",
-              "message": "Lowered XML exceeds 33554432 bytes",
-              "count": 1,
-              "location": null
             }
-          ]
+          ],
+          "output_sha256": "178732d02807d3dbaddbd2ae733f3d42c167cb526b6008d7ab812c5c906b4bea"
         },
         {
           "wff_version": 4,
@@ -2163,7 +2116,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "cf74eb2b5e5dfdf9526dac0623d57d1abe065313dbcdb4faba267aebd6657155"
+          "output_sha256": "5bc2643a4a9f606c08537af89cc99680ae0ef62abdc54a1556d3e36cd63d0809"
         },
         {
           "wff_version": 5,
@@ -2171,13 +2124,13 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "cf74eb2b5e5dfdf9526dac0623d57d1abe065313dbcdb4faba267aebd6657155"
+          "output_sha256": "5bc2643a4a9f606c08537af89cc99680ae0ef62abdc54a1556d3e36cd63d0809"
         }
       ]
     },
     {
       "id": "poise",
-      "source_sha256": "b1e55b3803534186f237e86c9be24c69a8ae22384479c7d63c56cd383add5607",
+      "source_sha256": "f0532f6d66a545f0b52154918d34e154de30672b9d2658d5230d4deb6c2f7a68",
       "versions": [
         {
           "wff_version": 2,
@@ -2215,7 +2168,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "b1e55b3803534186f237e86c9be24c69a8ae22384479c7d63c56cd383add5607"
+          "output_sha256": "f0532f6d66a545f0b52154918d34e154de30672b9d2658d5230d4deb6c2f7a68"
         },
         {
           "wff_version": 5,
@@ -2223,7 +2176,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "b1e55b3803534186f237e86c9be24c69a8ae22384479c7d63c56cd383add5607"
+          "output_sha256": "f0532f6d66a545f0b52154918d34e154de30672b9d2658d5230d4deb6c2f7a68"
         }
       ]
     },
@@ -2283,7 +2236,7 @@
     },
     {
       "id": "runway",
-      "source_sha256": "94af0d52566bc763841558a093c339e93926f94d5669eaec9c3a10801b8ee25c",
+      "source_sha256": "78e6d1637edf201d676a23627ab013325a2ea835a5e5d818d4aacf645cdae83b",
       "versions": [
         {
           "wff_version": 2,
@@ -2299,7 +2252,7 @@
               "location": null
             }
           ],
-          "output_sha256": "9a5b182ecf3828760e0a2215c2272877ab89836e4762b755f89e2a8fdd3e1126"
+          "output_sha256": "4611ec0ee0378ae154f03f434343d1014ae43f591b45e72735b873c085632dad"
         },
         {
           "wff_version": 3,
@@ -2315,7 +2268,7 @@
               "location": null
             }
           ],
-          "output_sha256": "9a5b182ecf3828760e0a2215c2272877ab89836e4762b755f89e2a8fdd3e1126"
+          "output_sha256": "4611ec0ee0378ae154f03f434343d1014ae43f591b45e72735b873c085632dad"
         },
         {
           "wff_version": 4,
@@ -2323,7 +2276,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "94af0d52566bc763841558a093c339e93926f94d5669eaec9c3a10801b8ee25c"
+          "output_sha256": "78e6d1637edf201d676a23627ab013325a2ea835a5e5d818d4aacf645cdae83b"
         },
         {
           "wff_version": 5,
@@ -2331,7 +2284,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "94af0d52566bc763841558a093c339e93926f94d5669eaec9c3a10801b8ee25c"
+          "output_sha256": "78e6d1637edf201d676a23627ab013325a2ea835a5e5d818d4aacf645cdae83b"
         }
       ]
     },
@@ -2628,7 +2581,7 @@
     },
     {
       "id": "turnpoint",
-      "source_sha256": "245930bdd25951093d3d55bff3d83d29b4847d0197c79f3eacba028ad86eb691",
+      "source_sha256": "2e3ab3dcabade19ff058d7daca34691f2a7862075b3ee8da8dfbf8fcd48ca9a3",
       "versions": [
         {
           "wff_version": 2,
@@ -2658,7 +2611,7 @@
               "location": null
             }
           ],
-          "output_sha256": "5266d003a47c7df79c47e92d255368fb56f03b06880759af7428ce508fd12a8b"
+          "output_sha256": "fdc59c01f7c080906f1ef9feb6af48b42d7fab1545f36161d634e716307111f2"
         },
         {
           "wff_version": 3,
@@ -2681,7 +2634,7 @@
               "location": null
             }
           ],
-          "output_sha256": "64ce198b2f62691f98cd679e2775ea233283e1333452df4f4e14fd4b0cfcfc51"
+          "output_sha256": "8b2c94bca4d4830772efbc58b2d84b89e5c90df9426dfd97929f2e7ca7374eda"
         },
         {
           "wff_version": 4,
@@ -2689,7 +2642,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "245930bdd25951093d3d55bff3d83d29b4847d0197c79f3eacba028ad86eb691"
+          "output_sha256": "2e3ab3dcabade19ff058d7daca34691f2a7862075b3ee8da8dfbf8fcd48ca9a3"
         },
         {
           "wff_version": 5,
@@ -2697,13 +2650,13 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "245930bdd25951093d3d55bff3d83d29b4847d0197c79f3eacba028ad86eb691"
+          "output_sha256": "2e3ab3dcabade19ff058d7daca34691f2a7862075b3ee8da8dfbf8fcd48ca9a3"
         }
       ]
     },
     {
       "id": "verge",
-      "source_sha256": "babfd7f18821f9fa18057ac105aec387a86ef6bd6c1b01a371319c01df5ec10e",
+      "source_sha256": "5c0d1e00ba18bf1fb1884c59ef11455364110d59d173faa01fc199b5149aea2b",
       "versions": [
         {
           "wff_version": 2,
@@ -2733,7 +2686,7 @@
               "location": null
             }
           ],
-          "output_sha256": "cb9f11138587ba6bd193e667ee4fd2722e0dc5293fd2c12d5c61445bd17ee2e0"
+          "output_sha256": "43f2e141903bf55b53bd4ce28df4be1701cc37e26927eb356dab063b792666ee"
         },
         {
           "wff_version": 3,
@@ -2756,7 +2709,7 @@
               "location": null
             }
           ],
-          "output_sha256": "bc4648dfc2fd5b928e2dca9ad02b618ebba9415597249dee7cb77c9d12c827df"
+          "output_sha256": "2f398d61af7fab9ad9675d9b3f88a7adf806a4124cee4fabcc46f0a4d9300552"
         },
         {
           "wff_version": 4,
@@ -2764,7 +2717,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "babfd7f18821f9fa18057ac105aec387a86ef6bd6c1b01a371319c01df5ec10e"
+          "output_sha256": "5c0d1e00ba18bf1fb1884c59ef11455364110d59d173faa01fc199b5149aea2b"
         },
         {
           "wff_version": 5,
@@ -2772,7 +2725,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "babfd7f18821f9fa18057ac105aec387a86ef6bd6c1b01a371319c01df5ec10e"
+          "output_sha256": "5c0d1e00ba18bf1fb1884c59ef11455364110d59d173faa01fc199b5149aea2b"
         }
       ]
     },

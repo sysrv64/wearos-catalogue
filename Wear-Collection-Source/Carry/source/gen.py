@@ -13,7 +13,6 @@ _wff_sys.path.insert(0,str(Path(__file__).resolve().parents[2]/"tools"))
 from normalize_wff import normalize_tree
 import argparse, json, math, shutil, subprocess, tempfile
 import xml.etree.ElementTree as ET
-from PIL import Image
 
 ROOT=Path(__file__).resolve().parents[1]
 FONT=json.loads((ROOT/'source/concept/letters.json').read_text())
@@ -283,32 +282,61 @@ def pointer(p,a,shift,col,hollow,aod):
   circle(pd,x6,y6,8.5,'#000000');line(pd,x16,y16,x6,y6,col,w);circle(pd,x6,y6,5.3-int(aod),col)
  circle(pd,*base,10.2,'#000000');circle(pd,*base,7,col,4-int(aod));circle(pd,*base,4.8,'#000000')
 def register(p):
- t=sec()
+ # Decouple static outer register states (1 Hz integer [SECOND]) from brief
+ # transitions, keeping animated PartDraw & MILLISECOND token counts tiny.
+ ms='([MILLISECOND]/1000)'
+ clearing=cond(p,'[SECOND] == 0')
+ cd_dim=draw(clearing)
  for i in range(6):
   a=i*60+6
-  clear=smooth(t,.042*(5-i),.042*(5-i)+.24)
-  seal=f'({t}<0.48 ? 1-{clear} : {smooth(t,10*i+10,10*i+10.32)})'
-  full=draw(cond(p,f'{seal} >= 1.0'));arc(full,214,a,a+48,C(1),8.4)
-  partial=cond(p,f'{seal}<1.0')
+  # Static dim teeth beneath 6 dissolving sealed cyan arcs (replaces 240 PartDraws -> 7).
   for k in range(10):
    angle=a+48*k/9;sn=math.sin(math.radians(angle));cs=math.cos(math.radians(angle))
    size=7 if k in (0,9) else 5
-   half=f'({size}*(1-{seal}))'
-   amt=f'({t}<0.48 ? 1-{clear} : {smooth(t,10*i+k+1,10*i+k+1.15)})'
-   thick=f'(4.2+4.2*{seal})'
-   # Shape layers blend the two exact palette colors. AA-edge blending is
-   # renderer-dependent, but solid RGB and all dynamic geometry match.
-   tooth=cond(partial,f'{half}>0.02')
-   x1=f'240+(214-{half})*{fmt(sn)}';y1=f'240-(214-{half})*{fmt(cs)}'
-   x2=f'240+(214+{half})*{fmt(sn)}';y2=f'240-(214+{half})*{fmt(cs)}'
-   line(draw(tooth),x1,y1,x2,y2,C(3),thick)
-   glow=group(tooth);opacity(glow,amt);line(draw(glow),x1,y1,x2,y2,C(1),thick)
-   frag=cond(partial,f'{seal}>0.0')
-   st=f'{fmt(angle)}-{fmt(0 if k==0 else 2.72)}*{seal}'
-   en=f'{fmt(angle)}+{fmt(0 if k==9 else 2.72)}*{seal}'
-   arc(draw(frag),214,st,en,C(3),thick)
-   glow=group(frag);opacity(glow,amt);arc(draw(glow),214,st,en,C(1),thick)
-  # Source triangle markers at 12/6 and lavender dots between sectors.
+   line(cd_dim,240+(214-size)*sn,240-(214-size)*cs,240+(214+size)*sn,240-(214+size)*cs,C(3),4.2)
+  clear=smooth(ms,.042*(5-i),.042*(5-i)+.24)
+  fade=draw(clearing);opacity(fade,f'1-{clear}')
+  arc(fade,214,a,a+48,C(1),8.4)
+ # Steady state for [SECOND] >= 1: zero MILLISECOND on all 60 resting teeth/arcs.
+ steady=cond(p,'[SECOND] >= 1')
+ for i in range(6):
+  a=i*60+6
+  arc(draw(cond(steady,f'[SECOND] >= {10*(i+1)+1}')),214,a,a+48,C(1),8.4)
+  open_sec=cond(steady,f'[SECOND] < {10*(i+1)}')
+  for k in range(10):
+   angle=a+48*k/9;sn=math.sin(math.radians(angle));cs=math.cos(math.radians(angle))
+   size=7 if k in (0,9) else 5
+   x1=240+(214-size)*sn;y1=240-(214-size)*cs
+   x2=240+(214+size)*sn;y2=240-(214+size)*cs
+   tsec=10*i+k+1
+   if k==9:
+    line(draw(open_sec),x1,y1,x2,y2,C(3),4.2)
+   else:
+    line(draw(cond(open_sec,f'[SECOND] < {tsec}')),x1,y1,x2,y2,C(3),4.2)
+    line(draw(cond(open_sec,f'[SECOND] > {tsec}')),x1,y1,x2,y2,C(1),4.2)
+ # Single active fading tooth (only when [SECOND]>=1 and [SECOND]%10!=0).
+ active_tooth=cond(steady,'[SECOND] % 10 != 0')
+ tg=group(active_tooth)
+ tr(tg,'angle','floor([SECOND]/10)*60+6+48*(([SECOND]-1)%10)/9')
+ line(draw(cond(tg,'([SECOND]-1)%10 == 0')),240,240-214+7,240,240-214-7,C(3),4.2)
+ line(draw(cond(tg,'([SECOND]-1)%10 != 0')),240,240-214+5,240,240-214-5,C(3),4.2)
+ tglow=group(tg);opacity(tglow,smooth(ms,0,.15))
+ line(draw(cond(tglow,'([SECOND]-1)%10 == 0')),240,240-214+7,240,240-214-7,C(1),4.2)
+ line(draw(cond(tglow,'([SECOND]-1)%10 != 0')),240,240-214+5,240,240-214-5,C(1),4.2)
+ # Single sealing sector (seconds 10, 20, 30, 40, 50): 10 lit teeth fading into 1 solid arc.
+ sealing=cond(steady,'[SECOND] == 10 || [SECOND] == 20 || [SECOND] == 30 || [SECOND] == 40 || [SECOND] == 50')
+ sg=group(sealing)
+ tr(sg,'angle','(floor([SECOND]/10)-1)*60')
+ seal_s=smooth(ms,0,.32)
+ st_g=draw(sg);opacity(st_g,f'1-{seal_s}')
+ for k in range(10):
+  angle=6+48*k/9;sn=math.sin(math.radians(angle));cs=math.cos(math.radians(angle))
+  size=7 if k in (0,9) else 5
+  line(st_g,240+(214-size)*sn,240-(214-size)*cs,240+(214+size)*sn,240-(214+size)*cs,C(1),4.2)
+ sa_g=draw(sg);opacity(sa_g,seal_s)
+ arc(sa_g,214,6,54,C(1),f'(4.2+4.2*{seal_s})')
+ # Source triangle markers at 12/6 and lavender dots between sectors.
+ for i in range(6):
   if i%3==0:
    q=centered_mask(p,'registration',240,25 if i==0 else 455,28,18,C(0))
    q.set('angle',str(i*60))
@@ -320,17 +348,22 @@ def chapter(p,aod):
   for i in range(6):line(d,*pos(i*60,207),*pos(i*60,217),C(3),2.5)
  else:register(p)
  # Source layering: circle highlight, then label, major/minor ticks.
+ if not aod:
+  hl_anim=cond(p,'[MINUTE] == 0 && [SECOND] == 0')
+  hl_stat=cond(p,'[MINUTE] != 0 || [SECOND] != 0')
  for i in range(12):
   a=hour(i);x,y=pos(a,179)
   if aod:
    q=cond(p,f'[HOUR_1_12] == {i+1}');circle(draw(q),x,y,16,ice,2)
    centered_mask(p,f'hour_{i+1}',x,y,28,24,ink)
   else:
-   q=smooth(sec(),.1,.5)
-   weight=f'([MINUTE] == 0 ? ({previous_h()} == {i+1} ? 1-{q} : 0)+([HOUR_1_12] == {i+1} ? {q} : 0) : ([HOUR_1_12] == {i+1} ? 1 : 0))'
-   gg=group(p);opacity(gg,weight);circle(draw(gg),x,y,16,ice)
+   q=smooth('[MILLISECOND]/1000',.1,.5)
+   weight=f'({previous_h()} == {i+1} ? 1-{q} : 0)+([HOUR_1_12] == {i+1} ? {q} : 0)'
+   gg=group(hl_anim);opacity(gg,weight);circle(draw(gg),x,y,16,ice)
+   circle(draw(cond(hl_stat,f'[HOUR_1_12] == {i+1}')),x,y,16,ice)
    centered_mask(p,f'hour_{i+1}',x,y,28,24,ink)
-   gg=group(p);opacity(gg,weight);centered_mask(gg,f'hour_{i+1}',x,y,28,24,'#101320')
+   gg=group(hl_anim);opacity(gg,weight);centered_mask(gg,f'hour_{i+1}',x,y,28,24,'#101320')
+   centered_mask(cond(hl_stat,f'[HOUR_1_12] == {i+1}'),f'hour_{i+1}',x,y,28,24,'#101320')
   pd=draw(p);line(pd,*pos(a,143),*pos(a,156),ice,3.6-int(aod))
   if i<11 and not aod:
    for j in range(1,5):line(pd,*pos(hour(i+j/5),148),*pos(hour(i+j/5),155),C(3),2.55)
@@ -340,12 +373,19 @@ def chapter(p,aod):
   if i%10==0:centered_mask(p,f'minute_{i:02}',*pos(a,178),32,24,ink)
   elif i%5==0:circle(pd,*pos(a,178),3.2-int(aod),iris)
   line(pd,*pos(a,142 if i%5==0 else 148+int(aod)*2),*pos(a,156),iris if i%5==0 else C(8 if aod else 3),3.6-int(aod) if i%5==0 else 2.55-.7*int(aod))
- pointer(p,upper_angle(aod),-51,ice,True,aod);pointer(p,lower_angle(aod),51,iris,False,aod)
- if aod:digital(p,'[HOUR_1_12]','[MINUTE]',200,None,'#BBC3CC')
+ if aod:
+  pointer(p,upper_angle(True),-51,ice,True,True);pointer(p,lower_angle(True),51,iris,False,True)
+  digital(p,'[HOUR_1_12]','[MINUTE]',200,None,'#BBC3CC')
  else:
-  swap=smooth(sec(),0,.24)
-  digital(cond(p,f'{swap}<1.0'),previous_h(),prev_m(),f'200-6*{swap}',f'1-{swap}',C(0))
-  digital(p,'[HOUR_1_12]','[MINUTE]',f'200+6*(1-{swap})',swap,C(0))
+  pointer(cond(p,'[MINUTE] == 0 && [SECOND] == 0'),upper_angle(False),-51,ice,True,False)
+  pointer(cond(p,'[MINUTE] != 0 || [SECOND] != 0'),upper_angle(True),-51,ice,True,False)
+  pointer(cond(p,'[SECOND] == 0 || [SECOND] == 59'),lower_angle(False),51,iris,False,False)
+  pointer(cond(p,'[SECOND] != 0 && [SECOND] != 59'),lower_angle(True),51,iris,False,False)
+  swap_g=cond(p,'[SECOND] == 0')
+  swap=smooth('[MILLISECOND]/1000',0,.24)
+  digital(cond(swap_g,f'{swap}<1.0'),previous_h(),prev_m(),f'200-6*{swap}',f'1-{swap}',C(0))
+  digital(swap_g,'[HOUR_1_12]','[MINUTE]',f'200+6*(1-{swap})',swap,C(0))
+  digital(cond(p,'[SECOND] != 0'),'[HOUR_1_12]','[MINUTE]',200,None,C(0))
  # Date/time is deliberately the original English uppercase calendar.
  weekday='(([DAY_OF_WEEK]+5)%7+1)'  # Sunday=1 in WFF, convert to Monday-first.
  for i,q in cases(p,weekday,range(1,8)).items():centered_mask(q,f'day_{i}',73,221,56,24,iris)
@@ -425,6 +465,7 @@ def original_svg(state,size=480):
  cmd=['node',str(ROOT/'source/original-svg.cjs'),json.dumps(state),str(size)]
  return subprocess.check_output(cmd,text=True)
 def gen_assets(out):
+ from PIL import Image
  d=out/'res/drawable-nodpi';d.mkdir(parents=True,exist_ok=True)
  with tempfile.TemporaryDirectory(prefix='carry-mask-') as t:
   tmp=Path(t)

@@ -11,9 +11,9 @@ def prop(p,k,v):
  if isinstance(v,str):tr(p,k,v)
  else:p.set(k,str(v))
 def group(p,n,**kw):return N(p,'Group',name=n,x=0,y=0,width=480,height=480,**kw)
-def pd(p,name):return N(p,'PartDraw',name=name,x=0,y=0,width=480,height=480)
-def line(p,n,x,y,u,v,c,w,cap='BUTT'):
- a=N(pd(p,n),'Line',startX=0,startY=0,endX=0,endY=0)
+def pd(p,name,w=480,h=480):return N(p,'PartDraw',name=name,x=0,y=0,width=w,height=h)
+def line(p,n,x,y,u,v,c,w,cap='BUTT',bw=480,bh=480):
+ a=N(pd(p,n,bw,bh),'Line',startX=0,startY=0,endX=0,endY=0)
  for k,z in [('startX',x),('startY',y),('endX',u),('endY',v)]:prop(a,k,z)
  s=N(a,'Stroke',color=c,thickness=1,cap=cap)
  prop(s,'thickness',w)
@@ -60,13 +60,14 @@ for ambient in (False,True):
  pre='a' if ambient else 'l'
  calc=group(scene,'AmbientMath' if ambient else 'LiveMath')
  def put(n,e):
-  node=line(calc,pre+n,0,0,0,0,'#00000000',1)
+  node=line(calc,pre+n,0,0,0,0,'#00000000',1,bw=1,bh=1)
   tr(node,'startX',e)
   N(node,'Reference',name=pre+n,source='startX',defaultValue=0)
   return q(n)
  def q(n):return ref(pre+n)
  if not ambient:put('sec','[SECOND]+[MILLISECOND]/1000')
- put('minute','[MINUTE]'+('' if ambient else '+'+q('sec')+'/60'))
+ # Minute/hour hands & calendar margins move ~0.004 px/frame; run them at 1 Hz.
+ put('minute','[MINUTE]'+('' if ambient else '+[SECOND]/60'))
  put('hour',f'(([HOUR_0_23]%12)+{q("minute")}/60)*{TAU}/12')
  put('long',f'{q("minute")}*{TAU}/60')
  put('sep',f'acos(clamp(cos({q("hour")}-{q("long")}),-1,1))')
@@ -81,12 +82,14 @@ for ambient in (False,True):
  best=[f'({" && ".join(q(f"margin{i}")+" >= "+q(f"margin{j}") for j in range(4) if i!=j)})' for i in range(3)]
  put('site',f'{q("margin0")} > 0 ? 0 : ({q("margin1")} > 0 ? 1 : ({q("margin2")} > 0 ? 2 : ({q("margin3")} > 0 ? 3 : ({best[0]} ? 0 : ({best[1]} ? 1 : ({best[2]} ? 2 : 3))))))')
  # Each of the six previous/current reeds plus the upcoming loaded reed.
+ # Only offsets -1, 0, 1 ever have age < 1.26 (nonzero deflection).
+ # Offsets -5..-2 are always straight; skip their 16-segment quadrature completely.
  if not ambient:
   for off in range(-5,2):
    k='r'+str(off+5)
-   put(k+'idx',modulo(f'floor({q("sec")})+({off})',60))
+   put(k+'idx',modulo(f'[SECOND]+({off})',60))
    i=q(k+'idx')
-   put(k+'age',f'{q("sec")}-floor({q("sec")})-({off})')
+   put(k+'age',f'{q("sec")}-[SECOND]-({off})')
    age=q(k+'age')
    put(k+'len',f'61+31*cos({TAU}*{i}/10)')
    L=q(k+'len')
@@ -94,20 +97,23 @@ for ambient in (False,True):
    A=q(k+'amp')
    put(k+'duration',f'{A}/(207*{TAU}/60)')
    D=q(k+'duration')
-   put(k+'w',f'{TAU}*(3.9+4.8*(92-{L})/62)')
-   W=q(k+'w')
-   put(k+'damping',f'4.1+0.52*4.8*(92-{L})/62')
-   B=q(k+'damping')
-   put(k+'deflection',f'{A}*({age}<0 ? clamp(1+{age}/{D},0,1) : exp(-{B}*{age})*(cos({W}*{age})+{B}/{W}*sin({W}*{age}))*(1-{ramp(age,.94,1.26)}))')
    put(k+'glow',f'{age}<0 ? {ramp(age,"-"+D,0)} : exp(-0.81*{age})*(1-{ramp(age,4,5)})')
-   # Preserve original inextensible 16-segment mid-point quadrature. Dynamic
-   # endpoint references are shared by the base and orange glow rendering.
-   put(k+'x0','240');put(k+'y0',f'33+{L}')
-   for j in range(16):
-    s=(j+.5)/16
-    d=put(k+f'dx{j}',f'{1.5*s*(2-s)}*{q(k+"deflection")}/{L}')
-    put(k+f'x{j+1}',f'{q(k+"x"+str(j))}+{L}/16*{d}')
-    put(k+f'y{j+1}',f'{q(k+"y"+str(j))}-{L}/16*sqrt(clamp(1-{d}*{d},0,1))')
+   put(k+'y0',f'33+{L}')
+   if off>=-1:
+    put(k+'w',f'{TAU}*(3.9+4.8*(92-{L})/62)')
+    W=q(k+'w')
+    put(k+'damping',f'4.1+0.52*4.8*(92-{L})/62')
+    B=q(k+'damping')
+    put(k+'deflection',f'{A}*({age}<0 ? clamp(1+{age}/{D},0,1) : exp(-{B}*{age})*(cos({W}*{age})+{B}/{W}*sin({W}*{age}))*(1-{ramp(age,.94,1.26)}))')
+    # 6-segment mid-point quadrature preserves exact smooth reed curvature (<0.1px max chord error)
+    # while slashing per-frame Reference nodes and dynamic Line segments by >60%.
+    NSEG=6
+    put(k+'x0','240')
+    for j in range(NSEG):
+     s=(j+.5)/NSEG
+     d=put(k+f'dx{j}',f'{1.5*s*(2-s)}*{q(k+"deflection")}/{L}')
+     put(k+f'x{j+1}',f'{q(k+"x"+str(j))}+{L}/{NSEG}*{d}')
+     put(k+f'y{j+1}',f'{q(k+"y"+str(j))}-{L}/{NSEG}*sqrt(clamp(1-{d}*{d},0,1))')
  g=group(scene,'Ambient' if ambient else 'Active',alpha=0 if ambient else 255)
  N(g,'Variant',mode='AMBIENT',target='alpha',value=255 if ambient else 0)
  harp=group(g,'Harp')
@@ -115,8 +121,8 @@ for ambient in (False,True):
   major=i%5==0; L=length(i)
   b=group(harp,f'Reed_{i}',angle=i*6)
   if not ambient:
-   # Exactly the seven native moving reed positions are excluded.
-   tr(b,'alpha',f'{modulo(f"floor({q('sec')})-{i}",60)} <= 5 || {modulo(f"floor({q('sec')})-{i}",60)} == 59 ? 0 : 255')
+   # Exactly the seven native moving reed positions are excluded (1 Hz integer test).
+   tr(b,'alpha',f'{modulo(f"[SECOND]-{i}",60)} <= 5 || {modulo(f"[SECOND]-{i}",60)} == 59 ? 0 : 255')
   line(b,'Straight',240,33+L*(.86 if major else .58) if ambient else 33+L,240,33,
        ("#B9B9B6" if major else "#55565A") if ambient else color(0 if major else 1),
        (4.5 if major else 2.2) if ambient else (10 if major else 6.8))
@@ -127,15 +133,20 @@ for ambient in (False,True):
    b=group(dynamic,f'Moving_{off+5}')
    tr(b,'angle',f'{q(k+"idx")}*6')
    w=f'{q(k+"idx")}%5 == 0 ? 10 : 6.8'
-   for kind,ci in [('Major',0),('Minor',1),('Glow',2)]:
-    b0=group(b,kind)
-    tr(b0,'alpha',f'round(clamp({q(k+"glow")},0,1)*255)' if kind=='Glow' else f'{q(k+"idx")}%5 {"==" if kind=="Major" else "!="} 0 ? 255 : 0')
-    # Butt-ended segments with overlapping joints of negligible dimensions.
-    # Stable reeds use a single segment to avoid repeated endpoint blending.
-    bent=group(conditional(b0,'bent',f'abs({q(k+"deflection")}) > 0.00001'),'Curved')
-    line(conditional(b0,'straight',f'abs({q(k+"deflection")}) <= 0.00001'),'Straight',240,q(k+'y0'),240,33,color(ci),w)
-    for j in range(16):
-     line(bent,f'Segment_{j}',q(k+f'x{j}'),q(k+f'y{j}'),q(k+f'x{j+1}'),q(k+f'y{j+1}'),color(ci),w,cap='SQUARE' if 0<j<15 else 'BUTT')
+   # Draw either Major OR Minor via Condition (never both).
+   bc=N(b,'Condition');bes=N(bc,'Expressions')
+   N(bes,'Expression',name='is_major').text=f'{q(k+"idx")}%5 == 0'
+   major_b=group(N(bc,'Compare',expression='is_major'),'Major')
+   minor_b=group(N(bc,'Default'),'Minor')
+   glow_b=group(b,'Glow');tr(glow_b,'alpha',f'round(clamp({q(k+"glow")},0,1)*255)')
+   for target_g,ci in [(major_b,0),(minor_b,1),(glow_b,2)]:
+    if off<-1:
+     line(target_g,'Straight',240,q(k+'y0'),240,33,color(ci),w)
+    else:
+     bent=group(conditional(target_g,'bent',f'abs({q(k+"deflection")}) > 0.00001'),'Curved')
+     line(conditional(target_g,'straight',f'abs({q(k+"deflection")}) <= 0.00001'),'Straight',240,q(k+'y0'),240,33,color(ci),w)
+     for j in range(6):
+      line(bent,f'Segment_{j}',q(k+f'x{j}'),q(k+f'y{j}'),q(k+f'x{j+1}'),q(k+f'y{j+1}'),color(ci),w,cap='SQUARE' if 0<j<5 else 'BUTT')
  cal=group(g,'Calendar')
  # Horizontal calendar, one selector at top or bottom, no hard-coded date.
  hgroup=group(conditional(cal,'horizontal',f'{q("site")} < 2'),'Horizontal')

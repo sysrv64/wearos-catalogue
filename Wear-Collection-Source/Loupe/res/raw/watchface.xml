@@ -171,35 +171,35 @@
         <Ellipse x="0" y="0" width="2" height="2">
           <Fill color="#000000" />
         </Ellipse>
-        <Transform target="angle" value="(clamp((([MILLISECOND])-0)/(360),0,1)*clamp((([MILLISECOND])-0)/(360),0,1)*(3-2*clamp((([MILLISECOND])-0)/(360),0,1)))" />
+        <Transform target="angle" value="1" />
         <Reference name="q" source="angle" defaultValue="0" />
       </PartDraw>
       <PartDraw x="239" y="239" width="2" height="2">
         <Ellipse x="0" y="0" width="2" height="2">
           <Fill color="#000000" />
         </Ellipse>
-        <Transform target="angle" value="[SECOND]==0 ? [REFERENCE.q] : 1" />
+        <Transform target="angle" value="1" />
         <Reference name="mq" source="angle" defaultValue="0" />
       </PartDraw>
       <PartDraw x="239" y="239" width="2" height="2">
         <Ellipse x="0" y="0" width="2" height="2">
           <Fill color="#000000" />
         </Ellipse>
-        <Transform target="angle" value="([REFERENCE.ha]+360-(1-[REFERENCE.mq])*([MINUTE]==0 ? 30 : 0))%360" />
+        <Transform target="angle" value="[REFERENCE.ha]" />
         <Reference name="hmove" source="angle" defaultValue="0" />
       </PartDraw>
       <PartDraw x="239" y="239" width="2" height="2">
         <Ellipse x="0" y="0" width="2" height="2">
           <Fill color="#000000" />
         </Ellipse>
-        <Transform target="angle" value="([REFERENCE.ma]+360-(1-[REFERENCE.mq])*6)%360" />
+        <Transform target="angle" value="[REFERENCE.ma]" />
         <Reference name="mmove" source="angle" defaultValue="0" />
       </PartDraw>
       <PartDraw x="239" y="239" width="2" height="2">
         <Ellipse x="0" y="0" width="2" height="2">
           <Fill color="#000000" />
         </Ellipse>
-        <Transform target="angle" value="([SECOND]+59+[REFERENCE.q])%60" />
+        <Transform target="angle" value="[SECOND]" />
         <Reference name="drum" source="angle" defaultValue="0" />
       </PartDraw>
       <PartDraw x="239" y="239" width="2" height="2">
@@ -283,56 +283,56 @@
         <Ellipse x="0" y="0" width="2" height="2">
           <Fill color="#000000" />
         </Ellipse>
-        <Transform target="angle" value="([REFERENCE.liveangle0]+(([REFERENCE.oldangle0]-[REFERENCE.liveangle0]+900)%360-180)*(1-[REFERENCE.mq])+360)%360" />
+        <Transform target="angle" value="[REFERENCE.liveangle0]" />
         <Reference name="movingangle0" source="angle" defaultValue="0" />
       </PartDraw>
       <PartDraw x="239" y="239" width="2" height="2">
         <Ellipse x="0" y="0" width="2" height="2">
           <Fill color="#000000" />
         </Ellipse>
-        <Transform target="angle" value="([REFERENCE.liveangle1]+(([REFERENCE.oldangle1]-[REFERENCE.liveangle1]+900)%360-180)*(1-[REFERENCE.mq])+360)%360" />
+        <Transform target="angle" value="[REFERENCE.liveangle1]" />
         <Reference name="movingangle1" source="angle" defaultValue="0" />
       </PartDraw>
       <PartDraw x="239" y="239" width="2" height="2">
         <Ellipse x="0" y="0" width="2" height="2">
           <Fill color="#000000" />
         </Ellipse>
-        <Transform target="angle" value="([REFERENCE.liveangle2]+(([REFERENCE.oldangle2]-[REFERENCE.liveangle2]+900)%360-180)*(1-[REFERENCE.mq])+360)%360" />
+        <Transform target="angle" value="[REFERENCE.liveangle2]" />
         <Reference name="movingangle2" source="angle" defaultValue="0" />
       </PartDraw>
       <PartDraw x="239" y="239" width="2" height="2">
         <Ellipse x="0" y="0" width="2" height="2">
           <Fill color="#000000" />
         </Ellipse>
-        <Transform target="angle" value="([REFERENCE.liveangle3]+(([REFERENCE.oldangle3]-[REFERENCE.liveangle3]+900)%360-180)*(1-[REFERENCE.mq])+360)%360" />
+        <Transform target="angle" value="[REFERENCE.liveangle3]" />
         <Reference name="movingangle3" source="angle" defaultValue="0" />
       </PartDraw>
       <PartDraw x="239" y="239" width="2" height="2">
         <Ellipse x="0" y="0" width="2" height="2">
           <Fill color="#000000" />
         </Ellipse>
-        <Transform target="angle" value="clamp(clamp(clamp(clamp(clamp([REFERENCE.livesize0]+([REFERENCE.oldsize0]-[REFERENCE.livesize0])*(1-[REFERENCE.mq]),0,clamp((68*sin(rad(clamp(abs((([REFERENCE.movingangle0])-([REFERENCE.hmove])+900)%360-180),0,90)))-11)/38,0,1)),0,clamp((68*sin(rad(clamp(abs((([REFERENCE.movingangle0])-([REFERENCE.mmove])+900)%360-180),0,90)))-7)/38,0,1)),0,clamp((68*sin(rad(abs((([REFERENCE.movingangle0])-([REFERENCE.movingangle1])+900)%360-180)/2))-1)/38,0,1)),0,clamp((68*sin(rad(abs((([REFERENCE.movingangle0])-([REFERENCE.movingangle2])+900)%360-180)/2))-1)/38,0,1)),0,clamp((68*sin(rad(abs((([REFERENCE.movingangle0])-([REFERENCE.movingangle3])+900)%360-180)/2))-1)/38,0,1))" />
+        <Transform target="angle" value="[REFERENCE.livesize0]" />
         <Reference name="movingsize0" source="angle" defaultValue="0" />
       </PartDraw>
       <PartDraw x="239" y="239" width="2" height="2">
         <Ellipse x="0" y="0" width="2" height="2">
           <Fill color="#000000" />
         </Ellipse>
-        <Transform target="angle" value="clamp(clamp(clamp(clamp(clamp([REFERENCE.livesize1]+([REFERENCE.oldsize1]-[REFERENCE.livesize1])*(1-[REFERENCE.mq]),0,clamp((68*sin(rad(clamp(abs((([REFERENCE.movingangle1])-([REFERENCE.hmove])+900)%360-180),0,90)))-11)/38,0,1)),0,clamp((68*sin(rad(clamp(abs((([REFERENCE.movingangle1])-([REFERENCE.mmove])+900)%360-180),0,90)))-7)/38,0,1)),0,clamp((68*sin(rad(abs((([REFERENCE.movingangle1])-([REFERENCE.movingangle0])+900)%360-180)/2))-1)/38,0,1)),0,clamp((68*sin(rad(abs((([REFERENCE.movingangle1])-([REFERENCE.movingangle2])+900)%360-180)/2))-1)/38,0,1)),0,clamp((68*sin(rad(abs((([REFERENCE.movingangle1])-([REFERENCE.movingangle3])+900)%360-180)/2))-1)/38,0,1))" />
+        <Transform target="angle" value="[REFERENCE.livesize1]" />
         <Reference name="movingsize1" source="angle" defaultValue="0" />
       </PartDraw>
       <PartDraw x="239" y="239" width="2" height="2">
         <Ellipse x="0" y="0" width="2" height="2">
           <Fill color="#000000" />
         </Ellipse>
-        <Transform target="angle" value="clamp(clamp(clamp(clamp(clamp([REFERENCE.livesize2]+([REFERENCE.oldsize2]-[REFERENCE.livesize2])*(1-[REFERENCE.mq]),0,clamp((68*sin(rad(clamp(abs((([REFERENCE.movingangle2])-([REFERENCE.hmove])+900)%360-180),0,90)))-11)/38,0,1)),0,clamp((68*sin(rad(clamp(abs((([REFERENCE.movingangle2])-([REFERENCE.mmove])+900)%360-180),0,90)))-7)/38,0,1)),0,clamp((68*sin(rad(abs((([REFERENCE.movingangle2])-([REFERENCE.movingangle0])+900)%360-180)/2))-1)/38,0,1)),0,clamp((68*sin(rad(abs((([REFERENCE.movingangle2])-([REFERENCE.movingangle1])+900)%360-180)/2))-1)/38,0,1)),0,clamp((68*sin(rad(abs((([REFERENCE.movingangle2])-([REFERENCE.movingangle3])+900)%360-180)/2))-1)/38,0,1))" />
+        <Transform target="angle" value="[REFERENCE.livesize2]" />
         <Reference name="movingsize2" source="angle" defaultValue="0" />
       </PartDraw>
       <PartDraw x="239" y="239" width="2" height="2">
         <Ellipse x="0" y="0" width="2" height="2">
           <Fill color="#000000" />
         </Ellipse>
-        <Transform target="angle" value="clamp(clamp(clamp(clamp(clamp([REFERENCE.livesize3]+([REFERENCE.oldsize3]-[REFERENCE.livesize3])*(1-[REFERENCE.mq]),0,clamp((68*sin(rad(clamp(abs((([REFERENCE.movingangle3])-([REFERENCE.hmove])+900)%360-180),0,90)))-11)/38,0,1)),0,clamp((68*sin(rad(clamp(abs((([REFERENCE.movingangle3])-([REFERENCE.mmove])+900)%360-180),0,90)))-7)/38,0,1)),0,clamp((68*sin(rad(abs((([REFERENCE.movingangle3])-([REFERENCE.movingangle0])+900)%360-180)/2))-1)/38,0,1)),0,clamp((68*sin(rad(abs((([REFERENCE.movingangle3])-([REFERENCE.movingangle1])+900)%360-180)/2))-1)/38,0,1)),0,clamp((68*sin(rad(abs((([REFERENCE.movingangle3])-([REFERENCE.movingangle2])+900)%360-180)/2))-1)/38,0,1))" />
+        <Transform target="angle" value="[REFERENCE.livesize3]" />
         <Reference name="movingsize3" source="angle" defaultValue="0" />
       </PartDraw>
     </Group>
@@ -345,440 +345,203 @@
         </Expressions>
         <Compare expression="seconds_enabled">
           <Group name="NormalizedBranch_0001" x="0" y="0" width="480" height="480">
-            <Condition>
-              <Expressions>
-                <Expression name="native">[CONFIGURATION.palette] == "custom_accents"</Expression>
-              </Expressions>
-              <Compare expression="native">
-                <PartDraw x="0" y="0" width="480" height="480" tintColor="[CONFIGURATION.accent_palette.2]">
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((6-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((6-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((6-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(6-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(6-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((18-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((18-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((18-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(18-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(18-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((30-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((30-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((30-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(30-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(30-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((42-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((42-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((42-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(42-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(42-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((54-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((54-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((54-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(54-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(54-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((66-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((66-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((66-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(66-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(66-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((78-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((78-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((78-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(78-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(78-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((90-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((90-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((90-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(90-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(90-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((102-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((102-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((102-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(102-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(102-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((114-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((114-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((114-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(114-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(114-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((126-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((126-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((126-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(126-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(126-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((138-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((138-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((138-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(138-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(138-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((150-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((150-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((150-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(150-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(150-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((162-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((162-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((162-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(162-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(162-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((174-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((174-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((174-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(174-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(174-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((186-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((186-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((186-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(186-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(186-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((198-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((198-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((198-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(198-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(198-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((210-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((210-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((210-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(210-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(210-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((222-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((222-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((222-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(222-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(222-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((234-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((234-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((234-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(234-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(234-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((246-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((246-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((246-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(246-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(246-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((258-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((258-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((258-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(258-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(258-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((270-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((270-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((270-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(270-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(270-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((282-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((282-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((282-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(282-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(282-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((294-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((294-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((294-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(294-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(294-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((306-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((306-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((306-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(306-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(306-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((318-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((318-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((318-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(318-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(318-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((330-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((330-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((330-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(330-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(330-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((342-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((342-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((342-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(342-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(342-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((354-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((354-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((354-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(354-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(354-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                </PartDraw>
-              </Compare>
-              <Default>
-                <PartDraw x="0" y="0" width="480" height="480" tintColor="#8394CC">
-                  <Transform target="tintColor" value="([CONFIGURATION.palette] == &quot;rose&quot; ? colorRgb(131,204,163) : [CONFIGURATION.palette] == &quot;petrol&quot; ? colorRgb(187,131,204) : [CONFIGURATION.palette]==&quot;ivory&quot; ? colorRgb(166,159,185) : [CONFIGURATION.palette]==&quot;mono&quot; ? colorRgb(155,163,180) : colorRgb(131,148,204))" />
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((6-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((6-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((6-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(6-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(6-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((18-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((18-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((18-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(18-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(18-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((30-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((30-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((30-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(30-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(30-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((42-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((42-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((42-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(42-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(42-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((54-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((54-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((54-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(54-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(54-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((66-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((66-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((66-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(66-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(66-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((78-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((78-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((78-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(78-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(78-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((90-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((90-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((90-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(90-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(90-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((102-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((102-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((102-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(102-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(102-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((114-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((114-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((114-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(114-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(114-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((126-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((126-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((126-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(126-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(126-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((138-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((138-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((138-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(138-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(138-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((150-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((150-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((150-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(150-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(150-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((162-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((162-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((162-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(162-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(162-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((174-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((174-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((174-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(174-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(174-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((186-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((186-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((186-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(186-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(186-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((198-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((198-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((198-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(198-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(198-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((210-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((210-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((210-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(210-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(210-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((222-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((222-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((222-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(222-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(222-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((234-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((234-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((234-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(234-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(234-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((246-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((246-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((246-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(246-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(246-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((258-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((258-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((258-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(258-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(258-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((270-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((270-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((270-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(270-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(270-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((282-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((282-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((282-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(282-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(282-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((294-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((294-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((294-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(294-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(294-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((306-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((306-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((306-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(306-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(306-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((318-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((318-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((318-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(318-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(318-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((330-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((330-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((330-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(330-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(330-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((342-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((342-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((342-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(342-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(342-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                  <Ellipse x="238" y="238" width="4" height="4">
-                    <Fill color="#FFFFFF">
-                      <Transform target="color" value="colorArgb(round(255*clamp((clamp(((abs(((354-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*clamp(((abs(((354-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1)*(3-2*clamp(((abs(((354-[REFERENCE.drum]*6)-(0)+900)%360-180))-7)/(4),0,1))),0,1)),255,255,255)" />
-                    </Fill>
-                    <Transform target="x" value="240+218*sin(rad(354-[REFERENCE.drum]*6))-2" />
-                    <Transform target="y" value="240-218*cos(rad(354-[REFERENCE.drum]*6))-2" />
-                  </Ellipse>
-                </PartDraw>
-              </Default>
-            </Condition>
+            <Group name="SecondsDots" x="0" y="0" width="480" height="480" pivotX="0.5" pivotY="0.5">
+              <Transform target="angle" value="-[REFERENCE.drum]*6" />
+              <Condition>
+                <Expressions>
+                  <Expression name="native">[CONFIGURATION.palette] == "custom_accents"</Expression>
+                </Expressions>
+                <Compare expression="native">
+                  <PartDraw x="0" y="0" width="480" height="480" tintColor="[CONFIGURATION.accent_palette.2]">
+                    <Ellipse x="260.7872" y="21.1942" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="305.3657" y="30.6697" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="347.0000" y="49.2065" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="383.8705" y="75.9944" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="414.3657" y="109.8628" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="437.1529" y="149.3314" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="451.2362" y="192.6753" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="456.0000" y="238.0000" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="451.2362" y="283.3247" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="437.1529" y="326.6686" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="414.3657" y="366.1372" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="383.8705" y="400.0056" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="347.0000" y="426.7935" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="305.3657" y="445.3303" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="260.7872" y="454.8058" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="215.2128" y="454.8058" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="170.6343" y="445.3303" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="129.0000" y="426.7935" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="92.1295" y="400.0056" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="61.6343" y="366.1372" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="38.8471" y="326.6686" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="24.7638" y="283.3247" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="20.0000" y="238.0000" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="24.7638" y="192.6753" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="38.8471" y="149.3314" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="61.6343" y="109.8628" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="92.1295" y="75.9944" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="129.0000" y="49.2065" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="170.6343" y="30.6697" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="215.2128" y="21.1942" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                  </PartDraw>
+                </Compare>
+                <Default>
+                  <PartDraw x="0" y="0" width="480" height="480" tintColor="#8394CC">
+                    <Transform target="tintColor" value="([CONFIGURATION.palette] == &quot;rose&quot; ? colorRgb(131,204,163) : [CONFIGURATION.palette] == &quot;petrol&quot; ? colorRgb(187,131,204) : [CONFIGURATION.palette]==&quot;ivory&quot; ? colorRgb(166,159,185) : [CONFIGURATION.palette]==&quot;mono&quot; ? colorRgb(155,163,180) : colorRgb(131,148,204))" />
+                    <Ellipse x="260.7872" y="21.1942" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="305.3657" y="30.6697" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="347.0000" y="49.2065" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="383.8705" y="75.9944" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="414.3657" y="109.8628" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="437.1529" y="149.3314" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="451.2362" y="192.6753" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="456.0000" y="238.0000" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="451.2362" y="283.3247" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="437.1529" y="326.6686" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="414.3657" y="366.1372" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="383.8705" y="400.0056" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="347.0000" y="426.7935" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="305.3657" y="445.3303" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="260.7872" y="454.8058" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="215.2128" y="454.8058" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="170.6343" y="445.3303" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="129.0000" y="426.7935" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="92.1295" y="400.0056" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="61.6343" y="366.1372" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="38.8471" y="326.6686" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="24.7638" y="283.3247" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="20.0000" y="238.0000" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="24.7638" y="192.6753" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="38.8471" y="149.3314" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="61.6343" y="109.8628" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="92.1295" y="75.9944" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="129.0000" y="49.2065" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="170.6343" y="30.6697" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                    <Ellipse x="215.2128" y="21.1942" width="4" height="4">
+                      <Fill color="#FFFFFF" />
+                    </Ellipse>
+                  </PartDraw>
+                </Default>
+              </Condition>
+            </Group>
             <Condition>
               <Expressions>
                 <Expression name="native">[CONFIGURATION.palette] == "custom_accents"</Expression>
@@ -1799,6 +1562,11 @@
                 </PartText>
               </Default>
             </Condition>
+            <PartDraw x="0" y="0" width="480" height="480">
+              <RoundRectangle x="211" y="4" width="58" height="34" cornerRadiusX="17" cornerRadiusY="17">
+                <Fill color="#000000" />
+              </RoundRectangle>
+            </PartDraw>
             <Condition>
               <Expressions>
                 <Expression name="native">[CONFIGURATION.palette] == "custom_accents"</Expression>
@@ -1807,7 +1575,7 @@
                 <PartDraw x="0" y="0" width="480" height="480">
                   <RoundRectangle x="219" y="10" width="42" height="26" cornerRadiusX="13" cornerRadiusY="13">
                     <Fill color="[CONFIGURATION.accent_palette.3]">
-                </Fill>
+                  </Fill>
                     <Transform target="y" value="10-1.2*(1-(clamp(((abs((([REFERENCE.mmove])-(0)+900)%360-180))-1)/(10),0,1)*clamp(((abs((([REFERENCE.mmove])-(0)+900)%360-180))-1)/(10),0,1)*(3-2*clamp(((abs((([REFERENCE.mmove])-(0)+900)%360-180))-1)/(10),0,1))))" />
                     <Transform target="height" value="26-6*(1-(clamp(((abs((([REFERENCE.mmove])-(0)+900)%360-180))-1)/(10),0,1)*clamp(((abs((([REFERENCE.mmove])-(0)+900)%360-180))-1)/(10),0,1)*(3-2*clamp(((abs((([REFERENCE.mmove])-(0)+900)%360-180))-1)/(10),0,1))))" />
                   </RoundRectangle>
@@ -3943,7 +3711,7 @@
                   <PartDraw x="0" y="0" width="480" height="480">
                     <Arc centerX="240" centerY="240" width="184" height="184" startAngle="-30" endAngle="-30">
                       <Stroke color="[CONFIGURATION.accent_palette.3]" thickness="4" cap="ROUND">
-                  </Stroke>
+                    </Stroke>
                       <Transform target="endAngle" value="-30+60*clamp(([WEATHER.TEMPERATURE]-[WEATHER.DAY_TEMPERATURE_LOW])/clamp([WEATHER.DAY_TEMPERATURE_HIGH]-[WEATHER.DAY_TEMPERATURE_LOW],1,1000),0,1)" />
                     </Arc>
                   </PartDraw>
@@ -3974,7 +3742,7 @@
                   <PartDraw x="0" y="0" width="480" height="480">
                     <Ellipse x="235.4" y="235.4" width="9.2" height="9.2">
                       <Fill color="[CONFIGURATION.accent_palette.4]">
-                  </Fill>
+                    </Fill>
                       <Transform target="x" value="240+92*sin(rad(-30+60*clamp(([WEATHER.TEMPERATURE]-[WEATHER.DAY_TEMPERATURE_LOW])/clamp([WEATHER.DAY_TEMPERATURE_HIGH]-[WEATHER.DAY_TEMPERATURE_LOW],1,1000),0,1)))-4.6" />
                       <Transform target="y" value="240-92*cos(rad(-30+60*clamp(([WEATHER.TEMPERATURE]-[WEATHER.DAY_TEMPERATURE_LOW])/clamp([WEATHER.DAY_TEMPERATURE_HIGH]-[WEATHER.DAY_TEMPERATURE_LOW],1,1000),0,1)))-4.6" />
                     </Ellipse>
@@ -4307,7 +4075,7 @@
                       <PartDraw x="0" y="0" width="76" height="76">
                         <Arc centerX="38" centerY="38" width="66" height="66" startAngle="222" endAngle="222">
                           <Stroke color="[CONFIGURATION.accent_palette.4]" thickness="5" cap="ROUND">
-                      </Stroke>
+                        </Stroke>
                           <Transform target="endAngle" value="222+276*(clamp([BATTERY_PERCENT]/100,0,1))" />
                         </Arc>
                         <Transform target="alpha" value="round(255*clamp(1,0,1))" />
@@ -4341,7 +4109,7 @@
                       <PartDraw x="0" y="0" width="76" height="76">
                         <Ellipse x="33.2" y="33.2" width="9.6" height="9.6">
                           <Fill color="[CONFIGURATION.accent_palette.4]">
-                      </Fill>
+                        </Fill>
                           <Transform target="x" value="38+33*sin(rad(222+276*(clamp([BATTERY_PERCENT]/100,0,1))))-4.8" />
                           <Transform target="y" value="38-33*cos(rad(222+276*(clamp([BATTERY_PERCENT]/100,0,1))))-4.8" />
                         </Ellipse>
@@ -4451,7 +4219,7 @@
                       <PartDraw x="0" y="0" width="76" height="76">
                         <RoundRectangle x="15" y="37" width="46" height="30" cornerRadiusX="15" cornerRadiusY="15">
                           <Fill color="[CONFIGURATION.accent_palette.3]">
-                      </Fill>
+                        </Fill>
                         </RoundRectangle>
                       </PartDraw>
                     </Compare>
@@ -4655,7 +4423,7 @@
                       <PartDraw x="0" y="0" width="76" height="76">
                         <Ellipse x="33.2" y="33.2" width="9.6" height="9.6">
                           <Fill color="[CONFIGURATION.accent_palette.3]">
-                      </Fill>
+                        </Fill>
                           <Transform target="x" value="38+33*sin(rad(222+276*(clamp((clamp([HEART_RATE],0,240))/120,0,1))))-4.8" />
                           <Transform target="y" value="38-33*cos(rad(222+276*(clamp((clamp([HEART_RATE],0,240))/120,0,1))))-4.8" />
                         </Ellipse>
@@ -4743,7 +4511,7 @@
                       <PartDraw x="0" y="0" width="76" height="76">
                         <Arc centerX="38" centerY="38" width="66" height="66" startAngle="222" endAngle="222">
                           <Stroke color="[CONFIGURATION.accent_palette.4]" thickness="5" cap="ROUND">
-                      </Stroke>
+                        </Stroke>
                           <Transform target="endAngle" value="222+276*(clamp([STEP_COUNT]/clamp([STEP_GOAL],1,2147483647),0,1))" />
                         </Arc>
                         <Transform target="alpha" value="round(255*clamp(1,0,1))" />
@@ -4777,7 +4545,7 @@
                       <PartDraw x="0" y="0" width="76" height="76">
                         <Ellipse x="33.2" y="33.2" width="9.6" height="9.6">
                           <Fill color="[CONFIGURATION.accent_palette.4]">
-                      </Fill>
+                        </Fill>
                           <Transform target="x" value="38+33*sin(rad(222+276*(clamp([STEP_COUNT]/clamp([STEP_GOAL],1,2147483647),0,1))))-4.8" />
                           <Transform target="y" value="38-33*cos(rad(222+276*(clamp([STEP_COUNT]/clamp([STEP_GOAL],1,2147483647),0,1))))-4.8" />
                         </Ellipse>
@@ -4857,7 +4625,7 @@
                   <PartDraw x="0" y="0" width="480" height="480">
                     <Arc centerX="240" centerY="240" width="184" height="184" startAngle="-30" endAngle="-30">
                       <Stroke color="[CONFIGURATION.accent_palette.3]" thickness="4" cap="ROUND">
-                  </Stroke>
+                    </Stroke>
                       <Transform target="endAngle" value="-30+60*clamp(([WEATHER.TEMPERATURE]-[WEATHER.DAY_TEMPERATURE_LOW])/clamp([WEATHER.DAY_TEMPERATURE_HIGH]-[WEATHER.DAY_TEMPERATURE_LOW],1,1000),0,1)" />
                     </Arc>
                   </PartDraw>
@@ -4888,7 +4656,7 @@
                   <PartDraw x="0" y="0" width="480" height="480">
                     <Ellipse x="235.4" y="235.4" width="9.2" height="9.2">
                       <Fill color="[CONFIGURATION.accent_palette.4]">
-                  </Fill>
+                    </Fill>
                       <Transform target="x" value="240+92*sin(rad(-30+60*clamp(([WEATHER.TEMPERATURE]-[WEATHER.DAY_TEMPERATURE_LOW])/clamp([WEATHER.DAY_TEMPERATURE_HIGH]-[WEATHER.DAY_TEMPERATURE_LOW],1,1000),0,1)))-4.6" />
                       <Transform target="y" value="240-92*cos(rad(-30+60*clamp(([WEATHER.TEMPERATURE]-[WEATHER.DAY_TEMPERATURE_LOW])/clamp([WEATHER.DAY_TEMPERATURE_HIGH]-[WEATHER.DAY_TEMPERATURE_LOW],1,1000),0,1)))-4.6" />
                     </Ellipse>
@@ -5221,7 +4989,7 @@
                       <PartDraw x="0" y="0" width="76" height="76">
                         <Arc centerX="38" centerY="38" width="66" height="66" startAngle="222" endAngle="222">
                           <Stroke color="[CONFIGURATION.accent_palette.4]" thickness="5" cap="ROUND">
-                      </Stroke>
+                        </Stroke>
                           <Transform target="endAngle" value="222+276*(clamp([BATTERY_PERCENT]/100,0,1))" />
                         </Arc>
                         <Transform target="alpha" value="round(255*clamp(1,0,1))" />
@@ -5255,7 +5023,7 @@
                       <PartDraw x="0" y="0" width="76" height="76">
                         <Ellipse x="33.2" y="33.2" width="9.6" height="9.6">
                           <Fill color="[CONFIGURATION.accent_palette.4]">
-                      </Fill>
+                        </Fill>
                           <Transform target="x" value="38+33*sin(rad(222+276*(clamp([BATTERY_PERCENT]/100,0,1))))-4.8" />
                           <Transform target="y" value="38-33*cos(rad(222+276*(clamp([BATTERY_PERCENT]/100,0,1))))-4.8" />
                         </Ellipse>
@@ -5365,7 +5133,7 @@
                       <PartDraw x="0" y="0" width="76" height="76">
                         <RoundRectangle x="15" y="37" width="46" height="30" cornerRadiusX="15" cornerRadiusY="15">
                           <Fill color="[CONFIGURATION.accent_palette.3]">
-                      </Fill>
+                        </Fill>
                         </RoundRectangle>
                       </PartDraw>
                     </Compare>
@@ -5569,7 +5337,7 @@
                       <PartDraw x="0" y="0" width="76" height="76">
                         <Ellipse x="33.2" y="33.2" width="9.6" height="9.6">
                           <Fill color="[CONFIGURATION.accent_palette.3]">
-                      </Fill>
+                        </Fill>
                           <Transform target="x" value="38+33*sin(rad(222+276*(clamp((clamp([HEART_RATE],0,240))/120,0,1))))-4.8" />
                           <Transform target="y" value="38-33*cos(rad(222+276*(clamp((clamp([HEART_RATE],0,240))/120,0,1))))-4.8" />
                         </Ellipse>
@@ -5657,7 +5425,7 @@
                       <PartDraw x="0" y="0" width="76" height="76">
                         <Arc centerX="38" centerY="38" width="66" height="66" startAngle="222" endAngle="222">
                           <Stroke color="[CONFIGURATION.accent_palette.4]" thickness="5" cap="ROUND">
-                      </Stroke>
+                        </Stroke>
                           <Transform target="endAngle" value="222+276*(clamp([STEP_COUNT]/clamp([STEP_GOAL],1,2147483647),0,1))" />
                         </Arc>
                         <Transform target="alpha" value="round(255*clamp(1,0,1))" />
@@ -5691,7 +5459,7 @@
                       <PartDraw x="0" y="0" width="76" height="76">
                         <Ellipse x="33.2" y="33.2" width="9.6" height="9.6">
                           <Fill color="[CONFIGURATION.accent_palette.4]">
-                      </Fill>
+                        </Fill>
                           <Transform target="x" value="38+33*sin(rad(222+276*(clamp([STEP_COUNT]/clamp([STEP_GOAL],1,2147483647),0,1))))-4.8" />
                           <Transform target="y" value="38-33*cos(rad(222+276*(clamp([STEP_COUNT]/clamp([STEP_GOAL],1,2147483647),0,1))))-4.8" />
                         </Ellipse>
@@ -5771,7 +5539,7 @@
                   <PartDraw x="0" y="0" width="480" height="480">
                     <Arc centerX="240" centerY="240" width="184" height="184" startAngle="-30" endAngle="-30">
                       <Stroke color="[CONFIGURATION.accent_palette.3]" thickness="4" cap="ROUND">
-                  </Stroke>
+                    </Stroke>
                       <Transform target="endAngle" value="-30+60*clamp(([WEATHER.TEMPERATURE]-[WEATHER.DAY_TEMPERATURE_LOW])/clamp([WEATHER.DAY_TEMPERATURE_HIGH]-[WEATHER.DAY_TEMPERATURE_LOW],1,1000),0,1)" />
                     </Arc>
                   </PartDraw>
@@ -5802,7 +5570,7 @@
                   <PartDraw x="0" y="0" width="480" height="480">
                     <Ellipse x="235.4" y="235.4" width="9.2" height="9.2">
                       <Fill color="[CONFIGURATION.accent_palette.4]">
-                  </Fill>
+                    </Fill>
                       <Transform target="x" value="240+92*sin(rad(-30+60*clamp(([WEATHER.TEMPERATURE]-[WEATHER.DAY_TEMPERATURE_LOW])/clamp([WEATHER.DAY_TEMPERATURE_HIGH]-[WEATHER.DAY_TEMPERATURE_LOW],1,1000),0,1)))-4.6" />
                       <Transform target="y" value="240-92*cos(rad(-30+60*clamp(([WEATHER.TEMPERATURE]-[WEATHER.DAY_TEMPERATURE_LOW])/clamp([WEATHER.DAY_TEMPERATURE_HIGH]-[WEATHER.DAY_TEMPERATURE_LOW],1,1000),0,1)))-4.6" />
                     </Ellipse>
@@ -6135,7 +5903,7 @@
                       <PartDraw x="0" y="0" width="76" height="76">
                         <Arc centerX="38" centerY="38" width="66" height="66" startAngle="222" endAngle="222">
                           <Stroke color="[CONFIGURATION.accent_palette.4]" thickness="5" cap="ROUND">
-                      </Stroke>
+                        </Stroke>
                           <Transform target="endAngle" value="222+276*(clamp([BATTERY_PERCENT]/100,0,1))" />
                         </Arc>
                         <Transform target="alpha" value="round(255*clamp(1,0,1))" />
@@ -6169,7 +5937,7 @@
                       <PartDraw x="0" y="0" width="76" height="76">
                         <Ellipse x="33.2" y="33.2" width="9.6" height="9.6">
                           <Fill color="[CONFIGURATION.accent_palette.4]">
-                      </Fill>
+                        </Fill>
                           <Transform target="x" value="38+33*sin(rad(222+276*(clamp([BATTERY_PERCENT]/100,0,1))))-4.8" />
                           <Transform target="y" value="38-33*cos(rad(222+276*(clamp([BATTERY_PERCENT]/100,0,1))))-4.8" />
                         </Ellipse>
@@ -6279,7 +6047,7 @@
                       <PartDraw x="0" y="0" width="76" height="76">
                         <RoundRectangle x="15" y="37" width="46" height="30" cornerRadiusX="15" cornerRadiusY="15">
                           <Fill color="[CONFIGURATION.accent_palette.3]">
-                      </Fill>
+                        </Fill>
                         </RoundRectangle>
                       </PartDraw>
                     </Compare>
@@ -6483,7 +6251,7 @@
                       <PartDraw x="0" y="0" width="76" height="76">
                         <Ellipse x="33.2" y="33.2" width="9.6" height="9.6">
                           <Fill color="[CONFIGURATION.accent_palette.3]">
-                      </Fill>
+                        </Fill>
                           <Transform target="x" value="38+33*sin(rad(222+276*(clamp((clamp([HEART_RATE],0,240))/120,0,1))))-4.8" />
                           <Transform target="y" value="38-33*cos(rad(222+276*(clamp((clamp([HEART_RATE],0,240))/120,0,1))))-4.8" />
                         </Ellipse>
@@ -6571,7 +6339,7 @@
                       <PartDraw x="0" y="0" width="76" height="76">
                         <Arc centerX="38" centerY="38" width="66" height="66" startAngle="222" endAngle="222">
                           <Stroke color="[CONFIGURATION.accent_palette.4]" thickness="5" cap="ROUND">
-                      </Stroke>
+                        </Stroke>
                           <Transform target="endAngle" value="222+276*(clamp([STEP_COUNT]/clamp([STEP_GOAL],1,2147483647),0,1))" />
                         </Arc>
                         <Transform target="alpha" value="round(255*clamp(1,0,1))" />
@@ -6605,7 +6373,7 @@
                       <PartDraw x="0" y="0" width="76" height="76">
                         <Ellipse x="33.2" y="33.2" width="9.6" height="9.6">
                           <Fill color="[CONFIGURATION.accent_palette.4]">
-                      </Fill>
+                        </Fill>
                           <Transform target="x" value="38+33*sin(rad(222+276*(clamp([STEP_COUNT]/clamp([STEP_GOAL],1,2147483647),0,1))))-4.8" />
                           <Transform target="y" value="38-33*cos(rad(222+276*(clamp([STEP_COUNT]/clamp([STEP_GOAL],1,2147483647),0,1))))-4.8" />
                         </Ellipse>
@@ -6685,7 +6453,7 @@
                   <PartDraw x="0" y="0" width="480" height="480">
                     <Arc centerX="240" centerY="240" width="184" height="184" startAngle="-30" endAngle="-30">
                       <Stroke color="[CONFIGURATION.accent_palette.3]" thickness="4" cap="ROUND">
-                  </Stroke>
+                    </Stroke>
                       <Transform target="endAngle" value="-30+60*clamp(([WEATHER.TEMPERATURE]-[WEATHER.DAY_TEMPERATURE_LOW])/clamp([WEATHER.DAY_TEMPERATURE_HIGH]-[WEATHER.DAY_TEMPERATURE_LOW],1,1000),0,1)" />
                     </Arc>
                   </PartDraw>
@@ -6716,7 +6484,7 @@
                   <PartDraw x="0" y="0" width="480" height="480">
                     <Ellipse x="235.4" y="235.4" width="9.2" height="9.2">
                       <Fill color="[CONFIGURATION.accent_palette.4]">
-                  </Fill>
+                    </Fill>
                       <Transform target="x" value="240+92*sin(rad(-30+60*clamp(([WEATHER.TEMPERATURE]-[WEATHER.DAY_TEMPERATURE_LOW])/clamp([WEATHER.DAY_TEMPERATURE_HIGH]-[WEATHER.DAY_TEMPERATURE_LOW],1,1000),0,1)))-4.6" />
                       <Transform target="y" value="240-92*cos(rad(-30+60*clamp(([WEATHER.TEMPERATURE]-[WEATHER.DAY_TEMPERATURE_LOW])/clamp([WEATHER.DAY_TEMPERATURE_HIGH]-[WEATHER.DAY_TEMPERATURE_LOW],1,1000),0,1)))-4.6" />
                     </Ellipse>
@@ -7049,7 +6817,7 @@
                       <PartDraw x="0" y="0" width="76" height="76">
                         <Arc centerX="38" centerY="38" width="66" height="66" startAngle="222" endAngle="222">
                           <Stroke color="[CONFIGURATION.accent_palette.4]" thickness="5" cap="ROUND">
-                      </Stroke>
+                        </Stroke>
                           <Transform target="endAngle" value="222+276*(clamp([BATTERY_PERCENT]/100,0,1))" />
                         </Arc>
                         <Transform target="alpha" value="round(255*clamp(1,0,1))" />
@@ -7083,7 +6851,7 @@
                       <PartDraw x="0" y="0" width="76" height="76">
                         <Ellipse x="33.2" y="33.2" width="9.6" height="9.6">
                           <Fill color="[CONFIGURATION.accent_palette.4]">
-                      </Fill>
+                        </Fill>
                           <Transform target="x" value="38+33*sin(rad(222+276*(clamp([BATTERY_PERCENT]/100,0,1))))-4.8" />
                           <Transform target="y" value="38-33*cos(rad(222+276*(clamp([BATTERY_PERCENT]/100,0,1))))-4.8" />
                         </Ellipse>
@@ -7193,7 +6961,7 @@
                       <PartDraw x="0" y="0" width="76" height="76">
                         <RoundRectangle x="15" y="37" width="46" height="30" cornerRadiusX="15" cornerRadiusY="15">
                           <Fill color="[CONFIGURATION.accent_palette.3]">
-                      </Fill>
+                        </Fill>
                         </RoundRectangle>
                       </PartDraw>
                     </Compare>
@@ -7397,7 +7165,7 @@
                       <PartDraw x="0" y="0" width="76" height="76">
                         <Ellipse x="33.2" y="33.2" width="9.6" height="9.6">
                           <Fill color="[CONFIGURATION.accent_palette.3]">
-                      </Fill>
+                        </Fill>
                           <Transform target="x" value="38+33*sin(rad(222+276*(clamp((clamp([HEART_RATE],0,240))/120,0,1))))-4.8" />
                           <Transform target="y" value="38-33*cos(rad(222+276*(clamp((clamp([HEART_RATE],0,240))/120,0,1))))-4.8" />
                         </Ellipse>
@@ -7485,7 +7253,7 @@
                       <PartDraw x="0" y="0" width="76" height="76">
                         <Arc centerX="38" centerY="38" width="66" height="66" startAngle="222" endAngle="222">
                           <Stroke color="[CONFIGURATION.accent_palette.4]" thickness="5" cap="ROUND">
-                      </Stroke>
+                        </Stroke>
                           <Transform target="endAngle" value="222+276*(clamp([STEP_COUNT]/clamp([STEP_GOAL],1,2147483647),0,1))" />
                         </Arc>
                         <Transform target="alpha" value="round(255*clamp(1,0,1))" />
@@ -7519,7 +7287,7 @@
                       <PartDraw x="0" y="0" width="76" height="76">
                         <Ellipse x="33.2" y="33.2" width="9.6" height="9.6">
                           <Fill color="[CONFIGURATION.accent_palette.4]">
-                      </Fill>
+                        </Fill>
                           <Transform target="x" value="38+33*sin(rad(222+276*(clamp([STEP_COUNT]/clamp([STEP_GOAL],1,2147483647),0,1))))-4.8" />
                           <Transform target="y" value="38-33*cos(rad(222+276*(clamp([STEP_COUNT]/clamp([STEP_GOAL],1,2147483647),0,1))))-4.8" />
                         </Ellipse>
@@ -7718,22 +7486,10 @@
         <PartText x="2" y="0" width="52" height="56">
           <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
             <Font family="loupe_lens" size="32.89" color="#0A0D17">
-              <Template>%s<Parameter expression="([HOUR_1_12]+10)%12+1" />
-              </Template>
-            </Font>
-          </Text>
-          <Transform target="alpha" value="round(255*clamp((([SECOND]==0 &amp;&amp; [MINUTE]==0) ? 1-[REFERENCE.q] : 0),0,1))" />
-          <Transform target="y" value="-[REFERENCE.q]*4" />
-        </PartText>
-        <PartText x="2" y="0" width="52" height="56">
-          <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
-            <Font family="loupe_lens" size="32.89" color="#0A0D17">
               <Template>%s<Parameter expression="[HOUR_1_12]" />
               </Template>
             </Font>
           </Text>
-          <Transform target="alpha" value="round(255*clamp((([SECOND]==0 &amp;&amp; [MINUTE]==0) ? [REFERENCE.q] : 1),0,1))" />
-          <Transform target="y" value="(([SECOND]==0 &amp;&amp; [MINUTE]==0) ? 4*(1-[REFERENCE.q]) : 0)" />
         </PartText>
       </Group>
       <Group name="MinuteLens" x="212" y="212" width="56" height="56">
@@ -7779,42 +7535,10 @@
             <PartText x="2" y="0" width="52" height="56">
               <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
                 <Font family="loupe_lens" size="32.89" color="[CONFIGURATION.accent_palette.4]">
-                  <Template>%s<Parameter expression="numberFormat(&quot;00&quot;,([MINUTE]+59)%60)" />
-                  </Template>
-                </Font>
-              </Text>
-              <Transform target="alpha" value="round(255*clamp(([SECOND]==0 ? 1-[REFERENCE.q] : 0),0,1))" />
-              <Transform target="y" value="-[REFERENCE.q]*4" />
-            </PartText>
-          </Compare>
-          <Default>
-            <PartText x="2" y="0" width="52" height="56">
-              <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
-                <Font family="loupe_lens" size="32.89" color="#B6E7FF">
-                  <Transform target="color" value="([CONFIGURATION.palette] == &quot;rose&quot; ? colorRgb(182,255,182) : [CONFIGURATION.palette] == &quot;petrol&quot; ? colorRgb(206,182,255) : [CONFIGURATION.palette]==&quot;ivory&quot; ? colorRgb(255,228,172) : [CONFIGURATION.palette]==&quot;mono&quot; ? colorRgb(241,245,255) : colorRgb(182,231,255))" />
-                  <Template>%s<Parameter expression="numberFormat(&quot;00&quot;,([MINUTE]+59)%60)" />
-                  </Template>
-                </Font>
-              </Text>
-              <Transform target="alpha" value="round(255*clamp(([SECOND]==0 ? 1-[REFERENCE.q] : 0),0,1))" />
-              <Transform target="y" value="-[REFERENCE.q]*4" />
-            </PartText>
-          </Default>
-        </Condition>
-        <Condition>
-          <Expressions>
-            <Expression name="native">[CONFIGURATION.palette] == "custom_accents"</Expression>
-          </Expressions>
-          <Compare expression="native">
-            <PartText x="2" y="0" width="52" height="56">
-              <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
-                <Font family="loupe_lens" size="32.89" color="[CONFIGURATION.accent_palette.4]">
                   <Template>%s<Parameter expression="[MINUTE_Z]" />
                   </Template>
                 </Font>
               </Text>
-              <Transform target="alpha" value="round(255*clamp(([SECOND]==0 ? [REFERENCE.q] : 1),0,1))" />
-              <Transform target="y" value="([SECOND]==0 ? 4*(1-[REFERENCE.q]) : 0)" />
             </PartText>
           </Compare>
           <Default>
@@ -7826,8 +7550,6 @@
                   </Template>
                 </Font>
               </Text>
-              <Transform target="alpha" value="round(255*clamp(([SECOND]==0 ? [REFERENCE.q] : 1),0,1))" />
-              <Transform target="y" value="([SECOND]==0 ? 4*(1-[REFERENCE.q]) : 0)" />
             </PartText>
           </Default>
         </Condition>

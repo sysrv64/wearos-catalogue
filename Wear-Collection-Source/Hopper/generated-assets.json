@@ -383,11 +383,11 @@
   "source_outputs": [
     {
       "path": "res/raw/watchface.xml",
-      "sha256": "27c7d2d1c7cce445a4b944cefe7fed906b5feded05a8eb567cb97fd622d79123"
+      "sha256": "e38dbe62469d1215a4743b0d3b510f50043b6dacfb212db3e55036ee33ac9afc"
     },
     {
       "path": "source/verity-contract.xml",
-      "sha256": "9299c21b4a8612102e2162106cb0d7b9bd44c8b9d8c86b3e098cce72a690297c"
+      "sha256": "124cf2da5209b000bb7178fb6c782e06ebeba91aa48d008f8e0dd8cbd5048a69"
     }
   ]
 }

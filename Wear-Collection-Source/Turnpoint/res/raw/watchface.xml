@@ -73,7 +73,7 @@
             <Localization locales="en_US" calendar="GREGORIAN" />
             <Variant mode="AMBIENT" target="alpha" value="0" />
             <Group name="Wall_ticks" x="0" y="0" width="480" height="480">
-              <Transform target="angle" value="(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)" />
+              <Transform target="angle" value="(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)" />
               <PartDraw x="0" y="0" width="480" height="480">
                 <Line startX="259.1287087779806" startY="58.002493147605975" endX="260.06946494738946" endY="49.05179608929154">
                   <Stroke color="#8394CC" thickness="4.2" cap="ROUND" />
@@ -916,85 +916,85 @@
               </PartDraw>
             </Group>
             <Group name="Minute_0" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(0+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(0+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(0+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(0+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#F0F4FF">
                 <Image resource="minute_0" />
               </PartImage>
             </Group>
             <Group name="Minute_5" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(30+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(30+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(30+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(30+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#F0F4FF">
                 <Image resource="minute_5" />
               </PartImage>
             </Group>
             <Group name="Minute_10" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(60+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(60+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(60+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(60+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#F0F4FF">
                 <Image resource="minute_10" />
               </PartImage>
             </Group>
             <Group name="Minute_15" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(90+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(90+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(90+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(90+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#F0F4FF">
                 <Image resource="minute_15" />
               </PartImage>
             </Group>
             <Group name="Minute_20" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(120+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(120+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(120+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(120+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#F0F4FF">
                 <Image resource="minute_20" />
               </PartImage>
             </Group>
             <Group name="Minute_25" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(150+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(150+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(150+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(150+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#F0F4FF">
                 <Image resource="minute_25" />
               </PartImage>
             </Group>
             <Group name="Minute_30" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(180+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(180+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(180+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(180+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#F0F4FF">
                 <Image resource="minute_30" />
               </PartImage>
             </Group>
             <Group name="Minute_35" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(210+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(210+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(210+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(210+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#F0F4FF">
                 <Image resource="minute_35" />
               </PartImage>
             </Group>
             <Group name="Minute_40" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(240+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(240+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(240+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(240+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#F0F4FF">
                 <Image resource="minute_40" />
               </PartImage>
             </Group>
             <Group name="Minute_45" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(270+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(270+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(270+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(270+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#F0F4FF">
                 <Image resource="minute_45" />
               </PartImage>
             </Group>
             <Group name="Minute_50" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(300+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(300+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(300+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(300+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#F0F4FF">
                 <Image resource="minute_50" />
               </PartImage>
             </Group>
             <Group name="Minute_55" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(330+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(330+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(330+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(330+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#F0F4FF">
                 <Image resource="minute_55" />
               </PartImage>
@@ -3077,7 +3077,7 @@
             <Localization locales="en_US" calendar="GREGORIAN" />
             <Variant mode="AMBIENT" target="alpha" value="0" />
             <Group name="Wall_ticks_forest" x="0" y="0" width="480" height="480">
-              <Transform target="angle" value="(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)" />
+              <Transform target="angle" value="(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)" />
               <PartDraw x="0" y="0" width="480" height="480">
                 <Line startX="259.1287087779806" startY="58.002493147605975" endX="260.06946494738946" endY="49.05179608929154">
                   <Stroke color="#83CC84" thickness="4.2" cap="ROUND" />
@@ -3920,85 +3920,85 @@
               </PartDraw>
             </Group>
             <Group name="Minute_0_forest" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(0+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(0+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(0+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(0+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#F0FFF0">
                 <Image resource="minute_0" />
               </PartImage>
             </Group>
             <Group name="Minute_5_forest" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(30+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(30+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(30+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(30+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#F0FFF0">
                 <Image resource="minute_5" />
               </PartImage>
             </Group>
             <Group name="Minute_10_forest" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(60+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(60+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(60+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(60+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#F0FFF0">
                 <Image resource="minute_10" />
               </PartImage>
             </Group>
             <Group name="Minute_15_forest" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(90+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(90+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(90+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(90+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#F0FFF0">
                 <Image resource="minute_15" />
               </PartImage>
             </Group>
             <Group name="Minute_20_forest" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(120+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(120+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(120+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(120+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#F0FFF0">
                 <Image resource="minute_20" />
               </PartImage>
             </Group>
             <Group name="Minute_25_forest" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(150+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(150+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(150+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(150+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#F0FFF0">
                 <Image resource="minute_25" />
               </PartImage>
             </Group>
             <Group name="Minute_30_forest" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(180+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(180+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(180+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(180+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#F0FFF0">
                 <Image resource="minute_30" />
               </PartImage>
             </Group>
             <Group name="Minute_35_forest" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(210+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(210+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(210+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(210+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#F0FFF0">
                 <Image resource="minute_35" />
               </PartImage>
             </Group>
             <Group name="Minute_40_forest" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(240+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(240+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(240+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(240+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#F0FFF0">
                 <Image resource="minute_40" />
               </PartImage>
             </Group>
             <Group name="Minute_45_forest" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(270+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(270+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(270+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(270+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#F0FFF0">
                 <Image resource="minute_45" />
               </PartImage>
             </Group>
             <Group name="Minute_50_forest" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(300+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(300+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(300+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(300+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#F0FFF0">
                 <Image resource="minute_50" />
               </PartImage>
             </Group>
             <Group name="Minute_55_forest" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(330+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(330+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(330+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(330+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#F0FFF0">
                 <Image resource="minute_55" />
               </PartImage>
@@ -6081,7 +6081,7 @@
             <Localization locales="en_US" calendar="GREGORIAN" />
             <Variant mode="AMBIENT" target="alpha" value="0" />
             <Group name="Wall_ticks_copper" x="0" y="0" width="480" height="480">
-              <Transform target="angle" value="(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)" />
+              <Transform target="angle" value="(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)" />
               <PartDraw x="0" y="0" width="480" height="480">
                 <Line startX="259.1287087779806" startY="58.002493147605975" endX="260.06946494738946" endY="49.05179608929154">
                   <Stroke color="#CC83AC" thickness="4.2" cap="ROUND" />
@@ -6924,85 +6924,85 @@
               </PartDraw>
             </Group>
             <Group name="Minute_0_copper" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(0+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(0+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(0+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(0+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#FFF0F9">
                 <Image resource="minute_0" />
               </PartImage>
             </Group>
             <Group name="Minute_5_copper" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(30+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(30+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(30+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(30+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#FFF0F9">
                 <Image resource="minute_5" />
               </PartImage>
             </Group>
             <Group name="Minute_10_copper" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(60+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(60+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(60+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(60+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#FFF0F9">
                 <Image resource="minute_10" />
               </PartImage>
             </Group>
             <Group name="Minute_15_copper" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(90+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(90+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(90+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(90+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#FFF0F9">
                 <Image resource="minute_15" />
               </PartImage>
             </Group>
             <Group name="Minute_20_copper" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(120+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(120+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(120+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(120+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#FFF0F9">
                 <Image resource="minute_20" />
               </PartImage>
             </Group>
             <Group name="Minute_25_copper" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(150+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(150+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(150+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(150+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#FFF0F9">
                 <Image resource="minute_25" />
               </PartImage>
             </Group>
             <Group name="Minute_30_copper" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(180+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(180+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(180+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(180+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#FFF0F9">
                 <Image resource="minute_30" />
               </PartImage>
             </Group>
             <Group name="Minute_35_copper" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(210+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(210+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(210+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(210+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#FFF0F9">
                 <Image resource="minute_35" />
               </PartImage>
             </Group>
             <Group name="Minute_40_copper" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(240+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(240+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(240+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(240+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#FFF0F9">
                 <Image resource="minute_40" />
               </PartImage>
             </Group>
             <Group name="Minute_45_copper" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(270+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(270+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(270+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(270+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#FFF0F9">
                 <Image resource="minute_45" />
               </PartImage>
             </Group>
             <Group name="Minute_50_copper" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(300+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(300+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(300+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(300+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#FFF0F9">
                 <Image resource="minute_50" />
               </PartImage>
             </Group>
             <Group name="Minute_55_copper" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(330+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(330+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(330+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(330+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#FFF0F9">
                 <Image resource="minute_55" />
               </PartImage>
@@ -9085,7 +9085,7 @@
             <Localization locales="en_US" calendar="GREGORIAN" />
             <Variant mode="AMBIENT" target="alpha" value="0" />
             <Group name="Wall_ticks_custom_accents" x="0" y="0" width="480" height="480">
-              <Transform target="angle" value="(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)" />
+              <Transform target="angle" value="(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)" />
               <PartDraw x="0" y="0" width="480" height="480">
                 <Line startX="259.1287087779806" startY="58.002493147605975" endX="260.06946494738946" endY="49.05179608929154">
                   <Stroke color="[CONFIGURATION.accent_palette.3]" thickness="4.2" cap="ROUND" />
@@ -9928,85 +9928,85 @@
               </PartDraw>
             </Group>
             <Group name="Minute_0_custom_accents" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(0+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(0+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(0+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(0+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="[CONFIGURATION.accent_palette.0]">
                 <Image resource="minute_0" />
               </PartImage>
             </Group>
             <Group name="Minute_5_custom_accents" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(30+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(30+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(30+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(30+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="[CONFIGURATION.accent_palette.0]">
                 <Image resource="minute_5" />
               </PartImage>
             </Group>
             <Group name="Minute_10_custom_accents" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(60+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(60+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(60+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(60+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="[CONFIGURATION.accent_palette.0]">
                 <Image resource="minute_10" />
               </PartImage>
             </Group>
             <Group name="Minute_15_custom_accents" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(90+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(90+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(90+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(90+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="[CONFIGURATION.accent_palette.0]">
                 <Image resource="minute_15" />
               </PartImage>
             </Group>
             <Group name="Minute_20_custom_accents" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(120+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(120+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(120+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(120+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="[CONFIGURATION.accent_palette.0]">
                 <Image resource="minute_20" />
               </PartImage>
             </Group>
             <Group name="Minute_25_custom_accents" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(150+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(150+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(150+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(150+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="[CONFIGURATION.accent_palette.0]">
                 <Image resource="minute_25" />
               </PartImage>
             </Group>
             <Group name="Minute_30_custom_accents" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(180+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(180+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(180+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(180+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="[CONFIGURATION.accent_palette.0]">
                 <Image resource="minute_30" />
               </PartImage>
             </Group>
             <Group name="Minute_35_custom_accents" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(210+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(210+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(210+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(210+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="[CONFIGURATION.accent_palette.0]">
                 <Image resource="minute_35" />
               </PartImage>
             </Group>
             <Group name="Minute_40_custom_accents" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(240+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(240+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(240+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(240+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="[CONFIGURATION.accent_palette.0]">
                 <Image resource="minute_40" />
               </PartImage>
             </Group>
             <Group name="Minute_45_custom_accents" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(270+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(270+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(270+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(270+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="[CONFIGURATION.accent_palette.0]">
                 <Image resource="minute_45" />
               </PartImage>
             </Group>
             <Group name="Minute_50_custom_accents" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(300+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(300+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(300+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(300+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="[CONFIGURATION.accent_palette.0]">
                 <Image resource="minute_50" />
               </PartImage>
             </Group>
             <Group name="Minute_55_custom_accents" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(330+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(330+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(330+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(330+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="[CONFIGURATION.accent_palette.0]">
                 <Image resource="minute_55" />
               </PartImage>
@@ -12094,7 +12094,7 @@
             <Localization locales="en_US" calendar="GREGORIAN" />
             <Variant mode="AMBIENT" target="alpha" value="0" />
             <Group name="Wall_ticks" x="0" y="0" width="480" height="480">
-              <Transform target="angle" value="(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)" />
+              <Transform target="angle" value="(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)" />
               <PartDraw x="0" y="0" width="480" height="480">
                 <Line startX="259.1287087779806" startY="58.002493147605975" endX="260.06946494738946" endY="49.05179608929154">
                   <Stroke color="#A69FB9" thickness="4.2" cap="ROUND" />
@@ -12937,85 +12937,85 @@
               </PartDraw>
             </Group>
             <Group name="Minute_0" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(0+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(0+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(0+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(0+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#FFF6E4">
                 <Image resource="minute_0" />
               </PartImage>
             </Group>
             <Group name="Minute_5" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(30+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(30+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(30+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(30+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#FFF6E4">
                 <Image resource="minute_5" />
               </PartImage>
             </Group>
             <Group name="Minute_10" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(60+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(60+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(60+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(60+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#FFF6E4">
                 <Image resource="minute_10" />
               </PartImage>
             </Group>
             <Group name="Minute_15" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(90+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(90+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(90+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(90+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#FFF6E4">
                 <Image resource="minute_15" />
               </PartImage>
             </Group>
             <Group name="Minute_20" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(120+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(120+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(120+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(120+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#FFF6E4">
                 <Image resource="minute_20" />
               </PartImage>
             </Group>
             <Group name="Minute_25" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(150+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(150+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(150+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(150+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#FFF6E4">
                 <Image resource="minute_25" />
               </PartImage>
             </Group>
             <Group name="Minute_30" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(180+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(180+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(180+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(180+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#FFF6E4">
                 <Image resource="minute_30" />
               </PartImage>
             </Group>
             <Group name="Minute_35" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(210+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(210+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(210+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(210+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#FFF6E4">
                 <Image resource="minute_35" />
               </PartImage>
             </Group>
             <Group name="Minute_40" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(240+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(240+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(240+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(240+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#FFF6E4">
                 <Image resource="minute_40" />
               </PartImage>
             </Group>
             <Group name="Minute_45" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(270+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(270+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(270+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(270+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#FFF6E4">
                 <Image resource="minute_45" />
               </PartImage>
             </Group>
             <Group name="Minute_50" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(300+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(300+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(300+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(300+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#FFF6E4">
                 <Image resource="minute_50" />
               </PartImage>
             </Group>
             <Group name="Minute_55" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(330+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(330+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(330+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(330+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#FFF6E4">
                 <Image resource="minute_55" />
               </PartImage>
@@ -15103,7 +15103,7 @@
             <Localization locales="en_US" calendar="GREGORIAN" />
             <Variant mode="AMBIENT" target="alpha" value="0" />
             <Group name="Wall_ticks" x="0" y="0" width="480" height="480">
-              <Transform target="angle" value="(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)" />
+              <Transform target="angle" value="(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)" />
               <PartDraw x="0" y="0" width="480" height="480">
                 <Line startX="259.1287087779806" startY="58.002493147605975" endX="260.06946494738946" endY="49.05179608929154">
                   <Stroke color="#9BA3B4" thickness="4.2" cap="ROUND" />
@@ -15946,85 +15946,85 @@
               </PartDraw>
             </Group>
             <Group name="Minute_0" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(0+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(0+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(0+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(0+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#FFFFFF">
                 <Image resource="minute_0" />
               </PartImage>
             </Group>
             <Group name="Minute_5" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(30+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(30+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(30+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(30+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#FFFFFF">
                 <Image resource="minute_5" />
               </PartImage>
             </Group>
             <Group name="Minute_10" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(60+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(60+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(60+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(60+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#FFFFFF">
                 <Image resource="minute_10" />
               </PartImage>
             </Group>
             <Group name="Minute_15" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(90+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(90+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(90+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(90+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#FFFFFF">
                 <Image resource="minute_15" />
               </PartImage>
             </Group>
             <Group name="Minute_20" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(120+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(120+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(120+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(120+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#FFFFFF">
                 <Image resource="minute_20" />
               </PartImage>
             </Group>
             <Group name="Minute_25" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(150+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(150+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(150+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(150+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#FFFFFF">
                 <Image resource="minute_25" />
               </PartImage>
             </Group>
             <Group name="Minute_30" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(180+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(180+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(180+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(180+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#FFFFFF">
                 <Image resource="minute_30" />
               </PartImage>
             </Group>
             <Group name="Minute_35" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(210+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(210+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(210+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(210+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#FFFFFF">
                 <Image resource="minute_35" />
               </PartImage>
             </Group>
             <Group name="Minute_40" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(240+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(240+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(240+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(240+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#FFFFFF">
                 <Image resource="minute_40" />
               </PartImage>
             </Group>
             <Group name="Minute_45" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(270+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(270+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(270+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(270+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#FFFFFF">
                 <Image resource="minute_45" />
               </PartImage>
             </Group>
             <Group name="Minute_50" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(300+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(300+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(300+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(300+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#FFFFFF">
                 <Image resource="minute_50" />
               </PartImage>
             </Group>
             <Group name="Minute_55" x="0" y="0" width="46" height="30">
-              <Transform target="x" value="240+187*sin(rad(330+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-23" />
-              <Transform target="y" value="240-187*cos(rad(330+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+[MILLISECOND]/1000)%3600)/10)))-15" />
+              <Transform target="x" value="240+187*sin(rad(330+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-23" />
+              <Transform target="y" value="240-187*cos(rad(330+(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND])%3600)/10)))-15" />
               <PartImage x="0" y="0" width="46" height="30" tintColor="#FFFFFF">
                 <Image resource="minute_55" />
               </PartImage>

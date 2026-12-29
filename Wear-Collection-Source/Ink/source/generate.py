@@ -50,32 +50,37 @@ for i in range(4):
  glyph=group(active,f'Glyph{i}')
  start=i*15;end=(i+1)*15
  full=f'({phase}==0&&[SECOND]>={end})||({phase}==1&&[SECOND]<{start})'
- current=f'[SECOND]>={start}&&[SECOND]<{end}'
- branches=cond(glyph,[('full',full),('partial',current)])
- img(branches['full'],f'Full{i}',f'ink_full_{i}',color(0))
- partial=group(branches['partial'],f'Partial{i}')
- # Balanced interval dispatch avoids a 120-predicate linear sibling scan
- # in the currently visible quarter. Only the chosen leaf is rendered.
- def frame_tree(parent,lo,hi):
-  if hi-lo==1:
-   k=lo
-   g=group(parent,f'Frame{i}_{k}')
-   write=f'ink_write_{i}_{k}';erase=f'ink_full_{i}' if k==0 else f'ink_erase_{i}_{k}'
-   pairs=[]
-   if write in layout:pairs.append(('write',f'{phase}==0'))
-   if erase in layout:pairs.append(('erase',f'{phase}==1'))
-   if pairs:
-    b=cond(g,pairs)
-    for name,_ in pairs:img(b[name],f'{name}_{i}_{k}',write if name=='write' else erase,color(0))
-   img(g,f'Nib{i}_{k}',f'ink_nib_{i}_{k}',color(2))
-   return
-  mid=(lo+hi)//2
-  q=elem(parent,'Condition');es=elem(q,'Expressions')
-  # A direct time boundary is equivalent to floor((sec-start)*8).
-  elem(es,'Expression',name='first').text=f'{sec}<{start+mid/8}'
-  frame_tree(elem(q,'Compare',expression='first'),lo,mid)
-  frame_tree(elem(q,'Default'),mid,hi)
- frame_tree(partial,0,N)
+ img(cond(glyph,[('full',full)])['full'],f'Full{i}',f'ink_full_{i}',color(0))
+# Invert dispatch: only 7 [MILLISECOND] checks across the whole watch face
+# (picking sub-second slot 0..7), then pure 1 Hz [SECOND] binary trees inside.
+def emit_frame_leaf(parent,s,sub):
+ i=s//15;k=(s%15)*8+sub
+ g=group(parent,f'Frame{i}_{k}')
+ write=f'ink_write_{i}_{k}';erase=f'ink_full_{i}' if k==0 else f'ink_erase_{i}_{k}'
+ pairs=[]
+ if write in layout:pairs.append(('write',f'{phase}==0'))
+ if erase in layout:pairs.append(('erase',f'{phase}==1'))
+ if pairs:
+  b=cond(g,pairs)
+  for name,_ in pairs:img(b[name],f'{name}_{i}_{k}',write if name=='write' else erase,color(0))
+ img(g,f'Nib{i}_{k}',f'ink_nib_{i}_{k}',color(2))
+def sec_tree(parent,lo,hi,sub):
+ if hi-lo==1:
+  emit_frame_leaf(parent,lo,sub);return
+ mid=(lo+hi)//2
+ q=elem(parent,'Condition');es=elem(q,'Expressions')
+ elem(es,'Expression',name='first').text=f'[SECOND]<{mid}'
+ sec_tree(elem(q,'Compare',expression='first'),lo,mid,sub)
+ sec_tree(elem(q,'Default'),mid,hi,sub)
+def ms_tree(parent,lo,hi):
+ if hi-lo==1:
+  sec_tree(parent,0,60,lo);return
+ mid=(lo+hi)//2
+ q=elem(parent,'Condition');es=elem(q,'Expressions')
+ elem(es,'Expression',name='first').text=f'[MILLISECOND]<{mid*125}'
+ ms_tree(elem(q,'Compare',expression='first'),lo,mid)
+ ms_tree(elem(q,'Default'),mid,hi)
+ms_tree(group(active,'ActiveFrames'),0,8)
 
 t=group(cond(active,[('visible','[CONFIGURATION.minute_scale]=="visible"')])['visible'],'MinuteScale')
 img(t,'MinorTicks','ink_ticks_minor','#929699');img(t,'MajorTicks','ink_ticks_major',color(3))
@@ -115,7 +120,7 @@ provider_slot(4,'provider_bottom_right',310,342)
 for mode in ('Live','Aod'):
  is_aod=mode=='Aod'
  g=group(scene,mode+'Hands',alpha=0 if is_aod else 255);ambient(g,255 if is_aod else 0)
- minute='[MINUTE]' if is_aod else f'([MINUTE]+{sec}/60)'
+ minute='[MINUTE]' if is_aod else '([MINUTE]+[SECOND]/60)'
  for hand,angle,ink in [('min',f'{minute}*6','#D6DADE' if is_aod else color(3)),('hour',f'(([HOUR_0_23]%12)+{minute}/60)*30',color(4 if is_aod else 2))]:
   o=group(g,mode+'_'+hand,pivotX=.5,pivotY=.5);transform(o,'angle',angle)
   img(o,'Halo',f'ink_hand_{hand}_halo')

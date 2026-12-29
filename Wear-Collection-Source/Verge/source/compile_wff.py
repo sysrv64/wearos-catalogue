@@ -80,9 +80,9 @@ field=group(active,'OpticalRibs');trans(field,'angle',minute)
 idx=f'({s} < 2 ? floor({s}*4) : [SECOND]+6)'
 choose(field,'FieldSample',[(i,'verge_field_'+str(i)) for i in range(66)],idx,0,0,480,480)
 for n,ang in [('WaveLeft',left),('WaveRight',right)]:
-    g=group(active,n);trans(g,'angle',ang);trans(g,'alpha','255*'+ramp(s,.85,1.17));subimg(g,'verge_bead',221,10,38,38)
-flash=group(active,'HubPulse');trans(flash,'angle',minute);trans(flash,'alpha','255*(1-'+ramp(s,.98,1.24)+')')
-f=subimg(flash,'verge_flash',192,-19,96,96);trans(f,'y','-19+422*'+ramp(s,.04,1.06))
+    g=group(active,n);trans(g,'angle',ang);im=subimg(g,'verge_bead',221,10,38,38);trans(im,'alpha','255*'+ramp(s,.85,1.17))
+flash=group(active,'HubPulse');trans(flash,'angle',minute)
+f=subimg(flash,'verge_flash',192,-19,96,96);trans(f,'y','-19+422*'+ramp(s,.04,1.06));trans(f,'alpha','255*(1-'+ramp(s,.98,1.24)+')')
 def slot_render(parent,which,aod=False):
     origin=106 if aod and which==0 else 117 if which==0 else 342
     g=group(parent,'AmbientClock' if aod else 'ClockReadout' if which==0 else 'CounterReadout')
@@ -124,7 +124,7 @@ def hands(p,aod):
     if not aod:subimg(p,'verge_hub_haze',170,170,140,140)
     minuteG=group(p,'AmbientMinute' if aod else 'MinuteHand')
     trans(minuteG,'angle',minute if aod else minute+'+6*'+ramp(s,59.84,60));subimg(minuteG,'verge_aod_minute' if aod else 'verge_minute',216,5,48,255)
-    hourG=group(p,'AmbientHour' if aod else 'HourHand');trans(hourG,'angle',hour if aod else hour+f'+{s}/120');subimg(hourG,'verge_aod_hour' if aod else 'verge_hour',216,5,48,255)
+    hourG=group(p,'AmbientHour' if aod else 'HourHand');trans(hourG,'angle',hour if aod else hour+'+[SECOND]/120');subimg(hourG,'verge_aod_hour' if aod else 'verge_hour',216,5,48,255)
     subimg(p,'verge_hub_aod' if aod else 'verge_hub',226,226,28,28)
 hands(active,False)
 aod=group(scene,'Ambient',alpha=0);variant(aod,255)
