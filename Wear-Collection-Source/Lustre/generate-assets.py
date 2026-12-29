@@ -1,10 +1,27 @@
 #!/usr/bin/env python3
 """Build and verify the exact authoring assets in a disposable stage."""
-import argparse,hashlib,json,os,shutil,subprocess,sys,tempfile
+import argparse,hashlib,importlib.util,json,os,shutil,subprocess,sys,tempfile,xml.etree.ElementTree as ET
 from pathlib import Path
 from PIL import Image
 R=Path(__file__).resolve().parent
 M=R/'generated-assets.json'
+def apply_palette_expansion(stage):
+    policy_path=stage/'source/palette-expansion.json'
+    if not policy_path.is_file():return
+    spec=importlib.util.spec_from_file_location('palette_expansion',R.parent/'tools/palette-expansion.py')
+    pe=importlib.util.module_from_spec(spec);spec.loader.exec_module(pe)
+    policy=json.loads(policy_path.read_text())
+    xmlpath=stage/'res/raw/watchface.xml'
+    xml=ET.parse(xmlpath);root=xml.getroot();cfgs=root.find('UserConfigurations')
+    for settings in policy['settings']:
+        key=settings['id']
+        cfg=next(x for x in cfgs if x.get('id')==key)
+        options=[tuple(x) for x in settings['options']]
+        for opt_id,_label,_hue in options:
+            ET.SubElement(cfg,'ListOption',{'id':opt_id,'displayName':f'palette_extra_{key}_{opt_id}'})
+        pe.expand_conditions(root,key,cfg.get('defaultValue'),options,{},settings.get('filter_art',False))
+    ET.indent(xml,space='  ')
+    xml.write(xmlpath,encoding='utf-8',xml_declaration=True)
 def record(path,root):
     with Image.open(path) as image:
         rgba=image.convert('RGBA')
@@ -23,6 +40,7 @@ def main():
         (stage/'res/raw').mkdir(parents=True)
         subprocess.run([sys.executable,stage/'source/generate.py'],check=True)
         subprocess.run([sys.executable,stage/'source/compile_wff.py'],check=True)
+        apply_palette_expansion(stage)
         if (stage/'res/raw/watchface.xml').read_bytes()!=(R/'res/raw/watchface.xml').read_bytes():raise RuntimeError('Canonical WFF source out of sync')
         verify(stage,manifest)
         for r in manifest['files']:
