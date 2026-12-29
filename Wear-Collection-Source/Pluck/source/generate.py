@@ -105,15 +105,12 @@ for ambient in (False,True):
     put(k+'damping',f'4.1+0.52*4.8*(92-{L})/62')
     B=q(k+'damping')
     put(k+'deflection',f'{A}*({age}<0 ? clamp(1+{age}/{D},0,1) : exp(-{B}*{age})*(cos({W}*{age})+{B}/{W}*sin({W}*{age}))*(1-{ramp(age,.94,1.26)}))')
-    # 6-segment mid-point quadrature preserves exact smooth reed curvature (<0.1px max chord error)
-    # while slashing per-frame Reference nodes and dynamic Line segments by >60%.
-    NSEG=6
-    put(k+'x0','240')
-    for j in range(NSEG):
-     s=(j+.5)/NSEG
-     d=put(k+f'dx{j}',f'{1.5*s*(2-s)}*{q(k+"deflection")}/{L}')
-     put(k+f'x{j+1}',f'{q(k+"x"+str(j))}+{L}/{NSEG}*{d}')
-     put(k+f'y{j+1}',f'{q(k+"y"+str(j))}-{L}/{NSEG}*sqrt(clamp(1-{d}*{d},0,1))')
+    # Flat closed-form midpoint integral (max error 0.000px x, 0.028px y vs 6-seg quadrature).
+    put(k+'d2',f'{q(k+"deflection")}*{q(k+"deflection")}/{L}')
+    put(k+'d4',f'{q(k+"d2")}*{q(k+"d2")}/{L}')
+  # Hoist Plectrum lift selector index once per tick (was re-evaluated 57 times).
+  pf=f'({q("sec")}%1)'
+  put('pick_idx',f'round(56*{ramp(pf,0,.055)}*(1-{ramp(pf,.23,.47)}))')
  g=group(scene,'Ambient' if ambient else 'Active',alpha=0 if ambient else 255)
  N(g,'Variant',mode='AMBIENT',target='alpha',value=255 if ambient else 0)
  harp=group(g,'Harp')
@@ -127,26 +124,41 @@ for ambient in (False,True):
        ("#B9B9B6" if major else "#55565A") if ambient else color(0 if major else 1),
        (4.5 if major else 2.2) if ambient else (10 if major else 6.8))
  if not ambient:
+  NSEG=6
+  c1=[sum(1.5*((m+.5)/NSEG)*(2-(m+.5)/NSEG) for m in range(j))/NSEG for j in range(NSEG+1)]
+  c2=[sum((1.5*((m+.5)/NSEG)*(2-(m+.5)/NSEG))**2 for m in range(j))/(2*NSEG) for j in range(NSEG+1)]
+  c4=[sum((1.5*((m+.5)/NSEG)*(2-(m+.5)/NSEG))**4 for m in range(j))/(8*NSEG) for j in range(NSEG+1)]
   dynamic=group(harp,'DynamicReeds')
   for off in range(-5,2):
    k='r'+str(off+5)
    b=group(dynamic,f'Moving_{off+5}')
    tr(b,'angle',f'{q(k+"idx")}*6')
    w=f'{q(k+"idx")}%5 == 0 ? 10 : 6.8'
+   # Tight bounding boxes avoid 480x480 saveLayers on Glow alpha transforms.
+   bx,by,bw,bh=(230,28,20,104) if off<-1 else (218,28,44,104)
+   lx0=240-bx
    # Draw either Major OR Minor via Condition (never both).
    bc=N(b,'Condition');bes=N(bc,'Expressions')
    N(bes,'Expression',name='is_major').text=f'{q(k+"idx")}%5 == 0'
-   major_b=group(N(bc,'Compare',expression='is_major'),'Major')
-   minor_b=group(N(bc,'Default'),'Minor')
-   glow_b=group(b,'Glow');tr(glow_b,'alpha',f'round(clamp({q(k+"glow")},0,1)*255)')
+   major_b=N(N(bc,'Compare',expression='is_major'),'Group',name='Major',x=bx,y=by,width=bw,height=bh)
+   minor_b=N(N(bc,'Default'),'Group',name='Minor',x=bx,y=by,width=bw,height=bh)
+   glow_b=N(b,'Group',name='Glow',x=bx,y=by,width=bw,height=bh);tr(glow_b,'alpha',f'round(clamp({q(k+"glow")},0,1)*255)')
+   L=q(k+'len');defl=q(k+'deflection');d2=q(k+'d2');d4=q(k+'d4')
+   ly0=f'{q(k+"y0")}-{by}'
    for target_g,ci in [(major_b,0),(minor_b,1),(glow_b,2)]:
     if off<-1:
-     line(target_g,'Straight',240,q(k+'y0'),240,33,color(ci),w)
+     line(target_g,'Straight',lx0,ly0,lx0,33-by,color(ci),w,bw=bw,bh=bh)
     else:
-     bent=group(conditional(target_g,'bent',f'abs({q(k+"deflection")}) > 0.00001'),'Curved')
-     line(conditional(target_g,'straight',f'abs({q(k+"deflection")}) <= 0.00001'),'Straight',240,q(k+'y0'),240,33,color(ci),w)
-     for j in range(6):
-      line(bent,f'Segment_{j}',q(k+f'x{j}'),q(k+f'y{j}'),q(k+f'x{j+1}'),q(k+f'y{j+1}'),color(ci),w,cap='SQUARE' if 0<j<5 else 'BUTT')
+     bent=N(conditional(target_g,'bent',f'abs({defl}) > 0.00001'),'Group',name='Curved',x=0,y=0,width=bw,height=bh)
+     line(conditional(target_g,'straight',f'abs({defl}) <= 0.00001'),'Straight',lx0,ly0,lx0,33-by,color(ci),w,bw=bw,bh=bh)
+     for j in range(NSEG):
+      def pt(idx):
+       x_e=f'{lx0}+{c1[idx]:.6f}*{defl}' if idx>0 else lx0
+       f_y=1.0-idx/NSEG
+       y_e=f'5+{f_y:.6f}*{L}+{c2[idx]:.6f}*{d2}+{c4[idx]:.6f}*{d4}' if idx>0 else ly0
+       return x_e,y_e
+      xs0,ys0=pt(j);xs1,ys1=pt(j+1)
+      line(bent,f'Segment_{j}',xs0,ys0,xs1,ys1,color(ci),w,cap='SQUARE' if 0<j<NSEG-1 else 'BUTT',bw=bw,bh=bh)
  cal=group(g,'Calendar')
  # Horizontal calendar, one selector at top or bottom, no hard-coded date.
  hgroup=group(conditional(cal,'horizontal',f'{q("site")} < 2'),'Horizontal')
@@ -176,9 +188,7 @@ for ambient in (False,True):
  if not ambient:
   pick=group(g,'Plectrum')
   tr(pick,'angle',f'{q("sec")}*6')
-  f=f'({q("sec")}%1)'
-  lift=f'{ramp(f,0,.055)}*(1-{ramp(f,.23,.47)})'
-  select(pick,'PickNose',f'round(56*{lift})',[(i,f'pluck_pick_{i}') for i in range(57)],219,4,42,48,color(2))
+  select(pick,'PickNose',q('pick_idx'),[(i,f'pluck_pick_{i}') for i in range(57)],219,4,42,48,color(2))
   disc(pick,'PickHole',240,18.5,5.2,'#000000')
 # A deliberately default-empty, quiet optional provider in the upper-left
 # interior; never occupies original calendar or reeds, is hidden near hands.

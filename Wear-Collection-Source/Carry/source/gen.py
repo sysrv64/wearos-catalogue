@@ -13,6 +13,10 @@ _wff_sys.path.insert(0,str(Path(__file__).resolve().parents[2]/"tools"))
 from normalize_wff import normalize_tree
 import argparse, json, math, shutil, subprocess, tempfile
 import xml.etree.ElementTree as ET
+try:
+ from PIL import Image
+except ImportError:
+ Image = None
 
 ROOT=Path(__file__).resolve().parents[1]
 FONT=json.loads((ROOT/'source/concept/letters.json').read_text())
@@ -465,7 +469,6 @@ def original_svg(state,size=480):
  cmd=['node',str(ROOT/'source/original-svg.cjs'),json.dumps(state),str(size)]
  return subprocess.check_output(cmd,text=True)
 def gen_assets(out):
- from PIL import Image
  d=out/'res/drawable-nodpi';d.mkdir(parents=True,exist_ok=True)
  with tempfile.TemporaryDirectory(prefix='carry-mask-') as t:
   tmp=Path(t)

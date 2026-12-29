@@ -413,137 +413,18 @@
           <Reference name="lr4deflection" source="startX" defaultValue="0" />
         </Line>
       </PartDraw>
-      <PartDraw name="lr4x0" x="0" y="0" width="1" height="1">
+      <PartDraw name="lr4d2" x="0" y="0" width="1" height="1">
         <Line startX="0" startY="0" endX="0" endY="0">
           <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="240" />
-          <Reference name="lr4x0" source="startX" defaultValue="0" />
+          <Transform target="startX" value="[REFERENCE.lr4deflection]*[REFERENCE.lr4deflection]/[REFERENCE.lr4len]" />
+          <Reference name="lr4d2" source="startX" defaultValue="0" />
         </Line>
       </PartDraw>
-      <PartDraw name="lr4dx0" x="0" y="0" width="1" height="1">
+      <PartDraw name="lr4d4" x="0" y="0" width="1" height="1">
         <Line startX="0" startY="0" endX="0" endY="0">
           <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="0.23958333333333334*[REFERENCE.lr4deflection]/[REFERENCE.lr4len]" />
-          <Reference name="lr4dx0" source="startX" defaultValue="0" />
-        </Line>
-      </PartDraw>
-      <PartDraw name="lr4x1" x="0" y="0" width="1" height="1">
-        <Line startX="0" startY="0" endX="0" endY="0">
-          <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="[REFERENCE.lr4x0]+[REFERENCE.lr4len]/6*[REFERENCE.lr4dx0]" />
-          <Reference name="lr4x1" source="startX" defaultValue="0" />
-        </Line>
-      </PartDraw>
-      <PartDraw name="lr4y1" x="0" y="0" width="1" height="1">
-        <Line startX="0" startY="0" endX="0" endY="0">
-          <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="[REFERENCE.lr4y0]-[REFERENCE.lr4len]/6*sqrt(clamp(1-[REFERENCE.lr4dx0]*[REFERENCE.lr4dx0],0,1))" />
-          <Reference name="lr4y1" source="startX" defaultValue="0" />
-        </Line>
-      </PartDraw>
-      <PartDraw name="lr4dx1" x="0" y="0" width="1" height="1">
-        <Line startX="0" startY="0" endX="0" endY="0">
-          <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="0.65625*[REFERENCE.lr4deflection]/[REFERENCE.lr4len]" />
-          <Reference name="lr4dx1" source="startX" defaultValue="0" />
-        </Line>
-      </PartDraw>
-      <PartDraw name="lr4x2" x="0" y="0" width="1" height="1">
-        <Line startX="0" startY="0" endX="0" endY="0">
-          <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="[REFERENCE.lr4x1]+[REFERENCE.lr4len]/6*[REFERENCE.lr4dx1]" />
-          <Reference name="lr4x2" source="startX" defaultValue="0" />
-        </Line>
-      </PartDraw>
-      <PartDraw name="lr4y2" x="0" y="0" width="1" height="1">
-        <Line startX="0" startY="0" endX="0" endY="0">
-          <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="[REFERENCE.lr4y1]-[REFERENCE.lr4len]/6*sqrt(clamp(1-[REFERENCE.lr4dx1]*[REFERENCE.lr4dx1],0,1))" />
-          <Reference name="lr4y2" source="startX" defaultValue="0" />
-        </Line>
-      </PartDraw>
-      <PartDraw name="lr4dx2" x="0" y="0" width="1" height="1">
-        <Line startX="0" startY="0" endX="0" endY="0">
-          <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="0.9895833333333333*[REFERENCE.lr4deflection]/[REFERENCE.lr4len]" />
-          <Reference name="lr4dx2" source="startX" defaultValue="0" />
-        </Line>
-      </PartDraw>
-      <PartDraw name="lr4x3" x="0" y="0" width="1" height="1">
-        <Line startX="0" startY="0" endX="0" endY="0">
-          <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="[REFERENCE.lr4x2]+[REFERENCE.lr4len]/6*[REFERENCE.lr4dx2]" />
-          <Reference name="lr4x3" source="startX" defaultValue="0" />
-        </Line>
-      </PartDraw>
-      <PartDraw name="lr4y3" x="0" y="0" width="1" height="1">
-        <Line startX="0" startY="0" endX="0" endY="0">
-          <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="[REFERENCE.lr4y2]-[REFERENCE.lr4len]/6*sqrt(clamp(1-[REFERENCE.lr4dx2]*[REFERENCE.lr4dx2],0,1))" />
-          <Reference name="lr4y3" source="startX" defaultValue="0" />
-        </Line>
-      </PartDraw>
-      <PartDraw name="lr4dx3" x="0" y="0" width="1" height="1">
-        <Line startX="0" startY="0" endX="0" endY="0">
-          <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="1.2395833333333333*[REFERENCE.lr4deflection]/[REFERENCE.lr4len]" />
-          <Reference name="lr4dx3" source="startX" defaultValue="0" />
-        </Line>
-      </PartDraw>
-      <PartDraw name="lr4x4" x="0" y="0" width="1" height="1">
-        <Line startX="0" startY="0" endX="0" endY="0">
-          <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="[REFERENCE.lr4x3]+[REFERENCE.lr4len]/6*[REFERENCE.lr4dx3]" />
-          <Reference name="lr4x4" source="startX" defaultValue="0" />
-        </Line>
-      </PartDraw>
-      <PartDraw name="lr4y4" x="0" y="0" width="1" height="1">
-        <Line startX="0" startY="0" endX="0" endY="0">
-          <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="[REFERENCE.lr4y3]-[REFERENCE.lr4len]/6*sqrt(clamp(1-[REFERENCE.lr4dx3]*[REFERENCE.lr4dx3],0,1))" />
-          <Reference name="lr4y4" source="startX" defaultValue="0" />
-        </Line>
-      </PartDraw>
-      <PartDraw name="lr4dx4" x="0" y="0" width="1" height="1">
-        <Line startX="0" startY="0" endX="0" endY="0">
-          <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="1.40625*[REFERENCE.lr4deflection]/[REFERENCE.lr4len]" />
-          <Reference name="lr4dx4" source="startX" defaultValue="0" />
-        </Line>
-      </PartDraw>
-      <PartDraw name="lr4x5" x="0" y="0" width="1" height="1">
-        <Line startX="0" startY="0" endX="0" endY="0">
-          <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="[REFERENCE.lr4x4]+[REFERENCE.lr4len]/6*[REFERENCE.lr4dx4]" />
-          <Reference name="lr4x5" source="startX" defaultValue="0" />
-        </Line>
-      </PartDraw>
-      <PartDraw name="lr4y5" x="0" y="0" width="1" height="1">
-        <Line startX="0" startY="0" endX="0" endY="0">
-          <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="[REFERENCE.lr4y4]-[REFERENCE.lr4len]/6*sqrt(clamp(1-[REFERENCE.lr4dx4]*[REFERENCE.lr4dx4],0,1))" />
-          <Reference name="lr4y5" source="startX" defaultValue="0" />
-        </Line>
-      </PartDraw>
-      <PartDraw name="lr4dx5" x="0" y="0" width="1" height="1">
-        <Line startX="0" startY="0" endX="0" endY="0">
-          <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="1.4895833333333335*[REFERENCE.lr4deflection]/[REFERENCE.lr4len]" />
-          <Reference name="lr4dx5" source="startX" defaultValue="0" />
-        </Line>
-      </PartDraw>
-      <PartDraw name="lr4x6" x="0" y="0" width="1" height="1">
-        <Line startX="0" startY="0" endX="0" endY="0">
-          <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="[REFERENCE.lr4x5]+[REFERENCE.lr4len]/6*[REFERENCE.lr4dx5]" />
-          <Reference name="lr4x6" source="startX" defaultValue="0" />
-        </Line>
-      </PartDraw>
-      <PartDraw name="lr4y6" x="0" y="0" width="1" height="1">
-        <Line startX="0" startY="0" endX="0" endY="0">
-          <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="[REFERENCE.lr4y5]-[REFERENCE.lr4len]/6*sqrt(clamp(1-[REFERENCE.lr4dx5]*[REFERENCE.lr4dx5],0,1))" />
-          <Reference name="lr4y6" source="startX" defaultValue="0" />
+          <Transform target="startX" value="[REFERENCE.lr4d2]*[REFERENCE.lr4d2]/[REFERENCE.lr4len]" />
+          <Reference name="lr4d4" source="startX" defaultValue="0" />
         </Line>
       </PartDraw>
       <PartDraw name="lr5idx" x="0" y="0" width="1" height="1">
@@ -616,137 +497,18 @@
           <Reference name="lr5deflection" source="startX" defaultValue="0" />
         </Line>
       </PartDraw>
-      <PartDraw name="lr5x0" x="0" y="0" width="1" height="1">
+      <PartDraw name="lr5d2" x="0" y="0" width="1" height="1">
         <Line startX="0" startY="0" endX="0" endY="0">
           <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="240" />
-          <Reference name="lr5x0" source="startX" defaultValue="0" />
+          <Transform target="startX" value="[REFERENCE.lr5deflection]*[REFERENCE.lr5deflection]/[REFERENCE.lr5len]" />
+          <Reference name="lr5d2" source="startX" defaultValue="0" />
         </Line>
       </PartDraw>
-      <PartDraw name="lr5dx0" x="0" y="0" width="1" height="1">
+      <PartDraw name="lr5d4" x="0" y="0" width="1" height="1">
         <Line startX="0" startY="0" endX="0" endY="0">
           <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="0.23958333333333334*[REFERENCE.lr5deflection]/[REFERENCE.lr5len]" />
-          <Reference name="lr5dx0" source="startX" defaultValue="0" />
-        </Line>
-      </PartDraw>
-      <PartDraw name="lr5x1" x="0" y="0" width="1" height="1">
-        <Line startX="0" startY="0" endX="0" endY="0">
-          <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="[REFERENCE.lr5x0]+[REFERENCE.lr5len]/6*[REFERENCE.lr5dx0]" />
-          <Reference name="lr5x1" source="startX" defaultValue="0" />
-        </Line>
-      </PartDraw>
-      <PartDraw name="lr5y1" x="0" y="0" width="1" height="1">
-        <Line startX="0" startY="0" endX="0" endY="0">
-          <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="[REFERENCE.lr5y0]-[REFERENCE.lr5len]/6*sqrt(clamp(1-[REFERENCE.lr5dx0]*[REFERENCE.lr5dx0],0,1))" />
-          <Reference name="lr5y1" source="startX" defaultValue="0" />
-        </Line>
-      </PartDraw>
-      <PartDraw name="lr5dx1" x="0" y="0" width="1" height="1">
-        <Line startX="0" startY="0" endX="0" endY="0">
-          <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="0.65625*[REFERENCE.lr5deflection]/[REFERENCE.lr5len]" />
-          <Reference name="lr5dx1" source="startX" defaultValue="0" />
-        </Line>
-      </PartDraw>
-      <PartDraw name="lr5x2" x="0" y="0" width="1" height="1">
-        <Line startX="0" startY="0" endX="0" endY="0">
-          <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="[REFERENCE.lr5x1]+[REFERENCE.lr5len]/6*[REFERENCE.lr5dx1]" />
-          <Reference name="lr5x2" source="startX" defaultValue="0" />
-        </Line>
-      </PartDraw>
-      <PartDraw name="lr5y2" x="0" y="0" width="1" height="1">
-        <Line startX="0" startY="0" endX="0" endY="0">
-          <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="[REFERENCE.lr5y1]-[REFERENCE.lr5len]/6*sqrt(clamp(1-[REFERENCE.lr5dx1]*[REFERENCE.lr5dx1],0,1))" />
-          <Reference name="lr5y2" source="startX" defaultValue="0" />
-        </Line>
-      </PartDraw>
-      <PartDraw name="lr5dx2" x="0" y="0" width="1" height="1">
-        <Line startX="0" startY="0" endX="0" endY="0">
-          <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="0.9895833333333333*[REFERENCE.lr5deflection]/[REFERENCE.lr5len]" />
-          <Reference name="lr5dx2" source="startX" defaultValue="0" />
-        </Line>
-      </PartDraw>
-      <PartDraw name="lr5x3" x="0" y="0" width="1" height="1">
-        <Line startX="0" startY="0" endX="0" endY="0">
-          <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="[REFERENCE.lr5x2]+[REFERENCE.lr5len]/6*[REFERENCE.lr5dx2]" />
-          <Reference name="lr5x3" source="startX" defaultValue="0" />
-        </Line>
-      </PartDraw>
-      <PartDraw name="lr5y3" x="0" y="0" width="1" height="1">
-        <Line startX="0" startY="0" endX="0" endY="0">
-          <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="[REFERENCE.lr5y2]-[REFERENCE.lr5len]/6*sqrt(clamp(1-[REFERENCE.lr5dx2]*[REFERENCE.lr5dx2],0,1))" />
-          <Reference name="lr5y3" source="startX" defaultValue="0" />
-        </Line>
-      </PartDraw>
-      <PartDraw name="lr5dx3" x="0" y="0" width="1" height="1">
-        <Line startX="0" startY="0" endX="0" endY="0">
-          <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="1.2395833333333333*[REFERENCE.lr5deflection]/[REFERENCE.lr5len]" />
-          <Reference name="lr5dx3" source="startX" defaultValue="0" />
-        </Line>
-      </PartDraw>
-      <PartDraw name="lr5x4" x="0" y="0" width="1" height="1">
-        <Line startX="0" startY="0" endX="0" endY="0">
-          <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="[REFERENCE.lr5x3]+[REFERENCE.lr5len]/6*[REFERENCE.lr5dx3]" />
-          <Reference name="lr5x4" source="startX" defaultValue="0" />
-        </Line>
-      </PartDraw>
-      <PartDraw name="lr5y4" x="0" y="0" width="1" height="1">
-        <Line startX="0" startY="0" endX="0" endY="0">
-          <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="[REFERENCE.lr5y3]-[REFERENCE.lr5len]/6*sqrt(clamp(1-[REFERENCE.lr5dx3]*[REFERENCE.lr5dx3],0,1))" />
-          <Reference name="lr5y4" source="startX" defaultValue="0" />
-        </Line>
-      </PartDraw>
-      <PartDraw name="lr5dx4" x="0" y="0" width="1" height="1">
-        <Line startX="0" startY="0" endX="0" endY="0">
-          <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="1.40625*[REFERENCE.lr5deflection]/[REFERENCE.lr5len]" />
-          <Reference name="lr5dx4" source="startX" defaultValue="0" />
-        </Line>
-      </PartDraw>
-      <PartDraw name="lr5x5" x="0" y="0" width="1" height="1">
-        <Line startX="0" startY="0" endX="0" endY="0">
-          <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="[REFERENCE.lr5x4]+[REFERENCE.lr5len]/6*[REFERENCE.lr5dx4]" />
-          <Reference name="lr5x5" source="startX" defaultValue="0" />
-        </Line>
-      </PartDraw>
-      <PartDraw name="lr5y5" x="0" y="0" width="1" height="1">
-        <Line startX="0" startY="0" endX="0" endY="0">
-          <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="[REFERENCE.lr5y4]-[REFERENCE.lr5len]/6*sqrt(clamp(1-[REFERENCE.lr5dx4]*[REFERENCE.lr5dx4],0,1))" />
-          <Reference name="lr5y5" source="startX" defaultValue="0" />
-        </Line>
-      </PartDraw>
-      <PartDraw name="lr5dx5" x="0" y="0" width="1" height="1">
-        <Line startX="0" startY="0" endX="0" endY="0">
-          <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="1.4895833333333335*[REFERENCE.lr5deflection]/[REFERENCE.lr5len]" />
-          <Reference name="lr5dx5" source="startX" defaultValue="0" />
-        </Line>
-      </PartDraw>
-      <PartDraw name="lr5x6" x="0" y="0" width="1" height="1">
-        <Line startX="0" startY="0" endX="0" endY="0">
-          <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="[REFERENCE.lr5x5]+[REFERENCE.lr5len]/6*[REFERENCE.lr5dx5]" />
-          <Reference name="lr5x6" source="startX" defaultValue="0" />
-        </Line>
-      </PartDraw>
-      <PartDraw name="lr5y6" x="0" y="0" width="1" height="1">
-        <Line startX="0" startY="0" endX="0" endY="0">
-          <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="[REFERENCE.lr5y5]-[REFERENCE.lr5len]/6*sqrt(clamp(1-[REFERENCE.lr5dx5]*[REFERENCE.lr5dx5],0,1))" />
-          <Reference name="lr5y6" source="startX" defaultValue="0" />
+          <Transform target="startX" value="[REFERENCE.lr5d2]*[REFERENCE.lr5d2]/[REFERENCE.lr5len]" />
+          <Reference name="lr5d4" source="startX" defaultValue="0" />
         </Line>
       </PartDraw>
       <PartDraw name="lr6idx" x="0" y="0" width="1" height="1">
@@ -819,137 +581,25 @@
           <Reference name="lr6deflection" source="startX" defaultValue="0" />
         </Line>
       </PartDraw>
-      <PartDraw name="lr6x0" x="0" y="0" width="1" height="1">
+      <PartDraw name="lr6d2" x="0" y="0" width="1" height="1">
         <Line startX="0" startY="0" endX="0" endY="0">
           <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="240" />
-          <Reference name="lr6x0" source="startX" defaultValue="0" />
+          <Transform target="startX" value="[REFERENCE.lr6deflection]*[REFERENCE.lr6deflection]/[REFERENCE.lr6len]" />
+          <Reference name="lr6d2" source="startX" defaultValue="0" />
         </Line>
       </PartDraw>
-      <PartDraw name="lr6dx0" x="0" y="0" width="1" height="1">
+      <PartDraw name="lr6d4" x="0" y="0" width="1" height="1">
         <Line startX="0" startY="0" endX="0" endY="0">
           <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="0.23958333333333334*[REFERENCE.lr6deflection]/[REFERENCE.lr6len]" />
-          <Reference name="lr6dx0" source="startX" defaultValue="0" />
+          <Transform target="startX" value="[REFERENCE.lr6d2]*[REFERENCE.lr6d2]/[REFERENCE.lr6len]" />
+          <Reference name="lr6d4" source="startX" defaultValue="0" />
         </Line>
       </PartDraw>
-      <PartDraw name="lr6x1" x="0" y="0" width="1" height="1">
+      <PartDraw name="lpick_idx" x="0" y="0" width="1" height="1">
         <Line startX="0" startY="0" endX="0" endY="0">
           <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="[REFERENCE.lr6x0]+[REFERENCE.lr6len]/6*[REFERENCE.lr6dx0]" />
-          <Reference name="lr6x1" source="startX" defaultValue="0" />
-        </Line>
-      </PartDraw>
-      <PartDraw name="lr6y1" x="0" y="0" width="1" height="1">
-        <Line startX="0" startY="0" endX="0" endY="0">
-          <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="[REFERENCE.lr6y0]-[REFERENCE.lr6len]/6*sqrt(clamp(1-[REFERENCE.lr6dx0]*[REFERENCE.lr6dx0],0,1))" />
-          <Reference name="lr6y1" source="startX" defaultValue="0" />
-        </Line>
-      </PartDraw>
-      <PartDraw name="lr6dx1" x="0" y="0" width="1" height="1">
-        <Line startX="0" startY="0" endX="0" endY="0">
-          <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="0.65625*[REFERENCE.lr6deflection]/[REFERENCE.lr6len]" />
-          <Reference name="lr6dx1" source="startX" defaultValue="0" />
-        </Line>
-      </PartDraw>
-      <PartDraw name="lr6x2" x="0" y="0" width="1" height="1">
-        <Line startX="0" startY="0" endX="0" endY="0">
-          <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="[REFERENCE.lr6x1]+[REFERENCE.lr6len]/6*[REFERENCE.lr6dx1]" />
-          <Reference name="lr6x2" source="startX" defaultValue="0" />
-        </Line>
-      </PartDraw>
-      <PartDraw name="lr6y2" x="0" y="0" width="1" height="1">
-        <Line startX="0" startY="0" endX="0" endY="0">
-          <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="[REFERENCE.lr6y1]-[REFERENCE.lr6len]/6*sqrt(clamp(1-[REFERENCE.lr6dx1]*[REFERENCE.lr6dx1],0,1))" />
-          <Reference name="lr6y2" source="startX" defaultValue="0" />
-        </Line>
-      </PartDraw>
-      <PartDraw name="lr6dx2" x="0" y="0" width="1" height="1">
-        <Line startX="0" startY="0" endX="0" endY="0">
-          <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="0.9895833333333333*[REFERENCE.lr6deflection]/[REFERENCE.lr6len]" />
-          <Reference name="lr6dx2" source="startX" defaultValue="0" />
-        </Line>
-      </PartDraw>
-      <PartDraw name="lr6x3" x="0" y="0" width="1" height="1">
-        <Line startX="0" startY="0" endX="0" endY="0">
-          <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="[REFERENCE.lr6x2]+[REFERENCE.lr6len]/6*[REFERENCE.lr6dx2]" />
-          <Reference name="lr6x3" source="startX" defaultValue="0" />
-        </Line>
-      </PartDraw>
-      <PartDraw name="lr6y3" x="0" y="0" width="1" height="1">
-        <Line startX="0" startY="0" endX="0" endY="0">
-          <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="[REFERENCE.lr6y2]-[REFERENCE.lr6len]/6*sqrt(clamp(1-[REFERENCE.lr6dx2]*[REFERENCE.lr6dx2],0,1))" />
-          <Reference name="lr6y3" source="startX" defaultValue="0" />
-        </Line>
-      </PartDraw>
-      <PartDraw name="lr6dx3" x="0" y="0" width="1" height="1">
-        <Line startX="0" startY="0" endX="0" endY="0">
-          <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="1.2395833333333333*[REFERENCE.lr6deflection]/[REFERENCE.lr6len]" />
-          <Reference name="lr6dx3" source="startX" defaultValue="0" />
-        </Line>
-      </PartDraw>
-      <PartDraw name="lr6x4" x="0" y="0" width="1" height="1">
-        <Line startX="0" startY="0" endX="0" endY="0">
-          <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="[REFERENCE.lr6x3]+[REFERENCE.lr6len]/6*[REFERENCE.lr6dx3]" />
-          <Reference name="lr6x4" source="startX" defaultValue="0" />
-        </Line>
-      </PartDraw>
-      <PartDraw name="lr6y4" x="0" y="0" width="1" height="1">
-        <Line startX="0" startY="0" endX="0" endY="0">
-          <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="[REFERENCE.lr6y3]-[REFERENCE.lr6len]/6*sqrt(clamp(1-[REFERENCE.lr6dx3]*[REFERENCE.lr6dx3],0,1))" />
-          <Reference name="lr6y4" source="startX" defaultValue="0" />
-        </Line>
-      </PartDraw>
-      <PartDraw name="lr6dx4" x="0" y="0" width="1" height="1">
-        <Line startX="0" startY="0" endX="0" endY="0">
-          <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="1.40625*[REFERENCE.lr6deflection]/[REFERENCE.lr6len]" />
-          <Reference name="lr6dx4" source="startX" defaultValue="0" />
-        </Line>
-      </PartDraw>
-      <PartDraw name="lr6x5" x="0" y="0" width="1" height="1">
-        <Line startX="0" startY="0" endX="0" endY="0">
-          <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="[REFERENCE.lr6x4]+[REFERENCE.lr6len]/6*[REFERENCE.lr6dx4]" />
-          <Reference name="lr6x5" source="startX" defaultValue="0" />
-        </Line>
-      </PartDraw>
-      <PartDraw name="lr6y5" x="0" y="0" width="1" height="1">
-        <Line startX="0" startY="0" endX="0" endY="0">
-          <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="[REFERENCE.lr6y4]-[REFERENCE.lr6len]/6*sqrt(clamp(1-[REFERENCE.lr6dx4]*[REFERENCE.lr6dx4],0,1))" />
-          <Reference name="lr6y5" source="startX" defaultValue="0" />
-        </Line>
-      </PartDraw>
-      <PartDraw name="lr6dx5" x="0" y="0" width="1" height="1">
-        <Line startX="0" startY="0" endX="0" endY="0">
-          <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="1.4895833333333335*[REFERENCE.lr6deflection]/[REFERENCE.lr6len]" />
-          <Reference name="lr6dx5" source="startX" defaultValue="0" />
-        </Line>
-      </PartDraw>
-      <PartDraw name="lr6x6" x="0" y="0" width="1" height="1">
-        <Line startX="0" startY="0" endX="0" endY="0">
-          <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="[REFERENCE.lr6x5]+[REFERENCE.lr6len]/6*[REFERENCE.lr6dx5]" />
-          <Reference name="lr6x6" source="startX" defaultValue="0" />
-        </Line>
-      </PartDraw>
-      <PartDraw name="lr6y6" x="0" y="0" width="1" height="1">
-        <Line startX="0" startY="0" endX="0" endY="0">
-          <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="[REFERENCE.lr6y5]-[REFERENCE.lr6len]/6*sqrt(clamp(1-[REFERENCE.lr6dx5]*[REFERENCE.lr6dx5],0,1))" />
-          <Reference name="lr6y6" source="startX" defaultValue="0" />
+          <Transform target="startX" value="round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))" />
+          <Reference name="lpick_idx" source="startX" defaultValue="0" />
         </Line>
       </PartDraw>
     </Group>
@@ -1444,10 +1094,10 @@
                 <Expression name="is_major">[REFERENCE.lr0idx]%5 == 0</Expression>
               </Expressions>
               <Compare expression="is_major">
-                <Group name="Major" x="0" y="0" width="480" height="480">
-                  <PartDraw name="Straight" x="0" y="0" width="480" height="480">
-                    <Line startX="240" startY="0" endX="240" endY="33">
-                      <Transform target="startY" value="[REFERENCE.lr0y0]" />
+                <Group name="Major" x="230" y="28" width="20" height="104">
+                  <PartDraw name="Straight" x="0" y="0" width="20" height="104">
+                    <Line startX="10" startY="0" endX="10" endY="5">
+                      <Transform target="startY" value="[REFERENCE.lr0y0]-28" />
                       <Stroke color="[CONFIGURATION.palette.0]" thickness="1" cap="BUTT">
                         <Transform target="thickness" value="[REFERENCE.lr0idx]%5 == 0 ? 10 : 6.8" />
                       </Stroke>
@@ -1456,10 +1106,10 @@
                 </Group>
               </Compare>
               <Default>
-                <Group name="Minor" x="0" y="0" width="480" height="480">
-                  <PartDraw name="Straight" x="0" y="0" width="480" height="480">
-                    <Line startX="240" startY="0" endX="240" endY="33">
-                      <Transform target="startY" value="[REFERENCE.lr0y0]" />
+                <Group name="Minor" x="230" y="28" width="20" height="104">
+                  <PartDraw name="Straight" x="0" y="0" width="20" height="104">
+                    <Line startX="10" startY="0" endX="10" endY="5">
+                      <Transform target="startY" value="[REFERENCE.lr0y0]-28" />
                       <Stroke color="[CONFIGURATION.palette.1]" thickness="1" cap="BUTT">
                         <Transform target="thickness" value="[REFERENCE.lr0idx]%5 == 0 ? 10 : 6.8" />
                       </Stroke>
@@ -1468,11 +1118,11 @@
                 </Group>
               </Default>
             </Condition>
-            <Group name="Glow" x="0" y="0" width="480" height="480">
+            <Group name="Glow" x="230" y="28" width="20" height="104">
               <Transform target="alpha" value="round(clamp([REFERENCE.lr0glow],0,1)*255)" />
-              <PartDraw name="Straight" x="0" y="0" width="480" height="480">
-                <Line startX="240" startY="0" endX="240" endY="33">
-                  <Transform target="startY" value="[REFERENCE.lr0y0]" />
+              <PartDraw name="Straight" x="0" y="0" width="20" height="104">
+                <Line startX="10" startY="0" endX="10" endY="5">
+                  <Transform target="startY" value="[REFERENCE.lr0y0]-28" />
                   <Stroke color="[CONFIGURATION.palette.2]" thickness="1" cap="BUTT">
                     <Transform target="thickness" value="[REFERENCE.lr0idx]%5 == 0 ? 10 : 6.8" />
                   </Stroke>
@@ -1487,10 +1137,10 @@
                 <Expression name="is_major">[REFERENCE.lr1idx]%5 == 0</Expression>
               </Expressions>
               <Compare expression="is_major">
-                <Group name="Major" x="0" y="0" width="480" height="480">
-                  <PartDraw name="Straight" x="0" y="0" width="480" height="480">
-                    <Line startX="240" startY="0" endX="240" endY="33">
-                      <Transform target="startY" value="[REFERENCE.lr1y0]" />
+                <Group name="Major" x="230" y="28" width="20" height="104">
+                  <PartDraw name="Straight" x="0" y="0" width="20" height="104">
+                    <Line startX="10" startY="0" endX="10" endY="5">
+                      <Transform target="startY" value="[REFERENCE.lr1y0]-28" />
                       <Stroke color="[CONFIGURATION.palette.0]" thickness="1" cap="BUTT">
                         <Transform target="thickness" value="[REFERENCE.lr1idx]%5 == 0 ? 10 : 6.8" />
                       </Stroke>
@@ -1499,10 +1149,10 @@
                 </Group>
               </Compare>
               <Default>
-                <Group name="Minor" x="0" y="0" width="480" height="480">
-                  <PartDraw name="Straight" x="0" y="0" width="480" height="480">
-                    <Line startX="240" startY="0" endX="240" endY="33">
-                      <Transform target="startY" value="[REFERENCE.lr1y0]" />
+                <Group name="Minor" x="230" y="28" width="20" height="104">
+                  <PartDraw name="Straight" x="0" y="0" width="20" height="104">
+                    <Line startX="10" startY="0" endX="10" endY="5">
+                      <Transform target="startY" value="[REFERENCE.lr1y0]-28" />
                       <Stroke color="[CONFIGURATION.palette.1]" thickness="1" cap="BUTT">
                         <Transform target="thickness" value="[REFERENCE.lr1idx]%5 == 0 ? 10 : 6.8" />
                       </Stroke>
@@ -1511,11 +1161,11 @@
                 </Group>
               </Default>
             </Condition>
-            <Group name="Glow" x="0" y="0" width="480" height="480">
+            <Group name="Glow" x="230" y="28" width="20" height="104">
               <Transform target="alpha" value="round(clamp([REFERENCE.lr1glow],0,1)*255)" />
-              <PartDraw name="Straight" x="0" y="0" width="480" height="480">
-                <Line startX="240" startY="0" endX="240" endY="33">
-                  <Transform target="startY" value="[REFERENCE.lr1y0]" />
+              <PartDraw name="Straight" x="0" y="0" width="20" height="104">
+                <Line startX="10" startY="0" endX="10" endY="5">
+                  <Transform target="startY" value="[REFERENCE.lr1y0]-28" />
                   <Stroke color="[CONFIGURATION.palette.2]" thickness="1" cap="BUTT">
                     <Transform target="thickness" value="[REFERENCE.lr1idx]%5 == 0 ? 10 : 6.8" />
                   </Stroke>
@@ -1530,10 +1180,10 @@
                 <Expression name="is_major">[REFERENCE.lr2idx]%5 == 0</Expression>
               </Expressions>
               <Compare expression="is_major">
-                <Group name="Major" x="0" y="0" width="480" height="480">
-                  <PartDraw name="Straight" x="0" y="0" width="480" height="480">
-                    <Line startX="240" startY="0" endX="240" endY="33">
-                      <Transform target="startY" value="[REFERENCE.lr2y0]" />
+                <Group name="Major" x="230" y="28" width="20" height="104">
+                  <PartDraw name="Straight" x="0" y="0" width="20" height="104">
+                    <Line startX="10" startY="0" endX="10" endY="5">
+                      <Transform target="startY" value="[REFERENCE.lr2y0]-28" />
                       <Stroke color="[CONFIGURATION.palette.0]" thickness="1" cap="BUTT">
                         <Transform target="thickness" value="[REFERENCE.lr2idx]%5 == 0 ? 10 : 6.8" />
                       </Stroke>
@@ -1542,10 +1192,10 @@
                 </Group>
               </Compare>
               <Default>
-                <Group name="Minor" x="0" y="0" width="480" height="480">
-                  <PartDraw name="Straight" x="0" y="0" width="480" height="480">
-                    <Line startX="240" startY="0" endX="240" endY="33">
-                      <Transform target="startY" value="[REFERENCE.lr2y0]" />
+                <Group name="Minor" x="230" y="28" width="20" height="104">
+                  <PartDraw name="Straight" x="0" y="0" width="20" height="104">
+                    <Line startX="10" startY="0" endX="10" endY="5">
+                      <Transform target="startY" value="[REFERENCE.lr2y0]-28" />
                       <Stroke color="[CONFIGURATION.palette.1]" thickness="1" cap="BUTT">
                         <Transform target="thickness" value="[REFERENCE.lr2idx]%5 == 0 ? 10 : 6.8" />
                       </Stroke>
@@ -1554,11 +1204,11 @@
                 </Group>
               </Default>
             </Condition>
-            <Group name="Glow" x="0" y="0" width="480" height="480">
+            <Group name="Glow" x="230" y="28" width="20" height="104">
               <Transform target="alpha" value="round(clamp([REFERENCE.lr2glow],0,1)*255)" />
-              <PartDraw name="Straight" x="0" y="0" width="480" height="480">
-                <Line startX="240" startY="0" endX="240" endY="33">
-                  <Transform target="startY" value="[REFERENCE.lr2y0]" />
+              <PartDraw name="Straight" x="0" y="0" width="20" height="104">
+                <Line startX="10" startY="0" endX="10" endY="5">
+                  <Transform target="startY" value="[REFERENCE.lr2y0]-28" />
                   <Stroke color="[CONFIGURATION.palette.2]" thickness="1" cap="BUTT">
                     <Transform target="thickness" value="[REFERENCE.lr2idx]%5 == 0 ? 10 : 6.8" />
                   </Stroke>
@@ -1573,10 +1223,10 @@
                 <Expression name="is_major">[REFERENCE.lr3idx]%5 == 0</Expression>
               </Expressions>
               <Compare expression="is_major">
-                <Group name="Major" x="0" y="0" width="480" height="480">
-                  <PartDraw name="Straight" x="0" y="0" width="480" height="480">
-                    <Line startX="240" startY="0" endX="240" endY="33">
-                      <Transform target="startY" value="[REFERENCE.lr3y0]" />
+                <Group name="Major" x="230" y="28" width="20" height="104">
+                  <PartDraw name="Straight" x="0" y="0" width="20" height="104">
+                    <Line startX="10" startY="0" endX="10" endY="5">
+                      <Transform target="startY" value="[REFERENCE.lr3y0]-28" />
                       <Stroke color="[CONFIGURATION.palette.0]" thickness="1" cap="BUTT">
                         <Transform target="thickness" value="[REFERENCE.lr3idx]%5 == 0 ? 10 : 6.8" />
                       </Stroke>
@@ -1585,10 +1235,10 @@
                 </Group>
               </Compare>
               <Default>
-                <Group name="Minor" x="0" y="0" width="480" height="480">
-                  <PartDraw name="Straight" x="0" y="0" width="480" height="480">
-                    <Line startX="240" startY="0" endX="240" endY="33">
-                      <Transform target="startY" value="[REFERENCE.lr3y0]" />
+                <Group name="Minor" x="230" y="28" width="20" height="104">
+                  <PartDraw name="Straight" x="0" y="0" width="20" height="104">
+                    <Line startX="10" startY="0" endX="10" endY="5">
+                      <Transform target="startY" value="[REFERENCE.lr3y0]-28" />
                       <Stroke color="[CONFIGURATION.palette.1]" thickness="1" cap="BUTT">
                         <Transform target="thickness" value="[REFERENCE.lr3idx]%5 == 0 ? 10 : 6.8" />
                       </Stroke>
@@ -1597,11 +1247,11 @@
                 </Group>
               </Default>
             </Condition>
-            <Group name="Glow" x="0" y="0" width="480" height="480">
+            <Group name="Glow" x="230" y="28" width="20" height="104">
               <Transform target="alpha" value="round(clamp([REFERENCE.lr3glow],0,1)*255)" />
-              <PartDraw name="Straight" x="0" y="0" width="480" height="480">
-                <Line startX="240" startY="0" endX="240" endY="33">
-                  <Transform target="startY" value="[REFERENCE.lr3y0]" />
+              <PartDraw name="Straight" x="0" y="0" width="20" height="104">
+                <Line startX="10" startY="0" endX="10" endY="5">
+                  <Transform target="startY" value="[REFERENCE.lr3y0]-28" />
                   <Stroke color="[CONFIGURATION.palette.2]" thickness="1" cap="BUTT">
                     <Transform target="thickness" value="[REFERENCE.lr3idx]%5 == 0 ? 10 : 6.8" />
                   </Stroke>
@@ -1616,74 +1266,73 @@
                 <Expression name="is_major">[REFERENCE.lr4idx]%5 == 0</Expression>
               </Expressions>
               <Compare expression="is_major">
-                <Group name="Major" x="0" y="0" width="480" height="480">
+                <Group name="Major" x="218" y="28" width="44" height="104">
                   <Condition>
                     <Expressions>
                       <Expression name="bent">abs([REFERENCE.lr4deflection]) &gt; 0.00001</Expression>
                     </Expressions>
                     <Compare expression="bent">
-                      <Group name="Curved" x="0" y="0" width="480" height="480">
-                        <PartDraw name="Segment_0" x="0" y="0" width="480" height="480">
-                          <Line startX="0" startY="0" endX="0" endY="0">
-                            <Transform target="startX" value="[REFERENCE.lr4x0]" />
-                            <Transform target="startY" value="[REFERENCE.lr4y0]" />
-                            <Transform target="endX" value="[REFERENCE.lr4x1]" />
-                            <Transform target="endY" value="[REFERENCE.lr4y1]" />
+                      <Group name="Curved" x="0" y="0" width="44" height="104">
+                        <PartDraw name="Segment_0" x="0" y="0" width="44" height="104">
+                          <Line startX="22" startY="0" endX="0" endY="0">
+                            <Transform target="startY" value="[REFERENCE.lr4y0]-28" />
+                            <Transform target="endX" value="22+0.039931*[REFERENCE.lr4deflection]" />
+                            <Transform target="endY" value="5+0.833333*[REFERENCE.lr4len]+0.004783*[REFERENCE.lr4d2]+0.000069*[REFERENCE.lr4d4]" />
                             <Stroke color="[CONFIGURATION.palette.0]" thickness="1" cap="BUTT">
                               <Transform target="thickness" value="[REFERENCE.lr4idx]%5 == 0 ? 10 : 6.8" />
                             </Stroke>
                           </Line>
                         </PartDraw>
-                        <PartDraw name="Segment_1" x="0" y="0" width="480" height="480">
+                        <PartDraw name="Segment_1" x="0" y="0" width="44" height="104">
                           <Line startX="0" startY="0" endX="0" endY="0">
-                            <Transform target="startX" value="[REFERENCE.lr4x1]" />
-                            <Transform target="startY" value="[REFERENCE.lr4y1]" />
-                            <Transform target="endX" value="[REFERENCE.lr4x2]" />
-                            <Transform target="endY" value="[REFERENCE.lr4y2]" />
+                            <Transform target="startX" value="22+0.039931*[REFERENCE.lr4deflection]" />
+                            <Transform target="startY" value="5+0.833333*[REFERENCE.lr4len]+0.004783*[REFERENCE.lr4d2]+0.000069*[REFERENCE.lr4d4]" />
+                            <Transform target="endX" value="22+0.149306*[REFERENCE.lr4deflection]" />
+                            <Transform target="endY" value="5+0.666667*[REFERENCE.lr4len]+0.040672*[REFERENCE.lr4d2]+0.003933*[REFERENCE.lr4d4]" />
                             <Stroke color="[CONFIGURATION.palette.0]" thickness="1" cap="SQUARE">
                               <Transform target="thickness" value="[REFERENCE.lr4idx]%5 == 0 ? 10 : 6.8" />
                             </Stroke>
                           </Line>
                         </PartDraw>
-                        <PartDraw name="Segment_2" x="0" y="0" width="480" height="480">
+                        <PartDraw name="Segment_2" x="0" y="0" width="44" height="104">
                           <Line startX="0" startY="0" endX="0" endY="0">
-                            <Transform target="startX" value="[REFERENCE.lr4x2]" />
-                            <Transform target="startY" value="[REFERENCE.lr4y2]" />
-                            <Transform target="endX" value="[REFERENCE.lr4x3]" />
-                            <Transform target="endY" value="[REFERENCE.lr4y3]" />
+                            <Transform target="startX" value="22+0.149306*[REFERENCE.lr4deflection]" />
+                            <Transform target="startY" value="5+0.666667*[REFERENCE.lr4len]+0.040672*[REFERENCE.lr4d2]+0.003933*[REFERENCE.lr4d4]" />
+                            <Transform target="endX" value="22+0.314236*[REFERENCE.lr4deflection]" />
+                            <Transform target="endY" value="5+0.500000*[REFERENCE.lr4len]+0.122278*[REFERENCE.lr4d2]+0.023911*[REFERENCE.lr4d4]" />
                             <Stroke color="[CONFIGURATION.palette.0]" thickness="1" cap="SQUARE">
                               <Transform target="thickness" value="[REFERENCE.lr4idx]%5 == 0 ? 10 : 6.8" />
                             </Stroke>
                           </Line>
                         </PartDraw>
-                        <PartDraw name="Segment_3" x="0" y="0" width="480" height="480">
+                        <PartDraw name="Segment_3" x="0" y="0" width="44" height="104">
                           <Line startX="0" startY="0" endX="0" endY="0">
-                            <Transform target="startX" value="[REFERENCE.lr4x3]" />
-                            <Transform target="startY" value="[REFERENCE.lr4y3]" />
-                            <Transform target="endX" value="[REFERENCE.lr4x4]" />
-                            <Transform target="endY" value="[REFERENCE.lr4y4]" />
+                            <Transform target="startX" value="22+0.314236*[REFERENCE.lr4deflection]" />
+                            <Transform target="startY" value="5+0.500000*[REFERENCE.lr4len]+0.122278*[REFERENCE.lr4d2]+0.023911*[REFERENCE.lr4d4]" />
+                            <Transform target="endX" value="22+0.520833*[REFERENCE.lr4deflection]" />
+                            <Transform target="endY" value="5+0.333333*[REFERENCE.lr4len]+0.250326*[REFERENCE.lr4d2]+0.073100*[REFERENCE.lr4d4]" />
                             <Stroke color="[CONFIGURATION.palette.0]" thickness="1" cap="SQUARE">
                               <Transform target="thickness" value="[REFERENCE.lr4idx]%5 == 0 ? 10 : 6.8" />
                             </Stroke>
                           </Line>
                         </PartDraw>
-                        <PartDraw name="Segment_4" x="0" y="0" width="480" height="480">
+                        <PartDraw name="Segment_4" x="0" y="0" width="44" height="104">
                           <Line startX="0" startY="0" endX="0" endY="0">
-                            <Transform target="startX" value="[REFERENCE.lr4x4]" />
-                            <Transform target="startY" value="[REFERENCE.lr4y4]" />
-                            <Transform target="endX" value="[REFERENCE.lr4x5]" />
-                            <Transform target="endY" value="[REFERENCE.lr4y5]" />
+                            <Transform target="startX" value="22+0.520833*[REFERENCE.lr4deflection]" />
+                            <Transform target="startY" value="5+0.333333*[REFERENCE.lr4len]+0.250326*[REFERENCE.lr4d2]+0.073100*[REFERENCE.lr4d4]" />
+                            <Transform target="endX" value="22+0.755208*[REFERENCE.lr4deflection]" />
+                            <Transform target="endY" value="5+0.166667*[REFERENCE.lr4len]+0.415120*[REFERENCE.lr4d2]+0.154572*[REFERENCE.lr4d4]" />
                             <Stroke color="[CONFIGURATION.palette.0]" thickness="1" cap="SQUARE">
                               <Transform target="thickness" value="[REFERENCE.lr4idx]%5 == 0 ? 10 : 6.8" />
                             </Stroke>
                           </Line>
                         </PartDraw>
-                        <PartDraw name="Segment_5" x="0" y="0" width="480" height="480">
+                        <PartDraw name="Segment_5" x="0" y="0" width="44" height="104">
                           <Line startX="0" startY="0" endX="0" endY="0">
-                            <Transform target="startX" value="[REFERENCE.lr4x5]" />
-                            <Transform target="startY" value="[REFERENCE.lr4y5]" />
-                            <Transform target="endX" value="[REFERENCE.lr4x6]" />
-                            <Transform target="endY" value="[REFERENCE.lr4y6]" />
+                            <Transform target="startX" value="22+0.755208*[REFERENCE.lr4deflection]" />
+                            <Transform target="startY" value="5+0.166667*[REFERENCE.lr4len]+0.415120*[REFERENCE.lr4d2]+0.154572*[REFERENCE.lr4d4]" />
+                            <Transform target="endX" value="22+1.003472*[REFERENCE.lr4deflection]" />
+                            <Transform target="endY" value="5+0.000000*[REFERENCE.lr4len]+0.600025*[REFERENCE.lr4d2]+0.257141*[REFERENCE.lr4d4]" />
                             <Stroke color="[CONFIGURATION.palette.0]" thickness="1" cap="BUTT">
                               <Transform target="thickness" value="[REFERENCE.lr4idx]%5 == 0 ? 10 : 6.8" />
                             </Stroke>
@@ -1697,9 +1346,9 @@
                       <Expression name="straight">abs([REFERENCE.lr4deflection]) &lt;= 0.00001</Expression>
                     </Expressions>
                     <Compare expression="straight">
-                      <PartDraw name="Straight" x="0" y="0" width="480" height="480">
-                        <Line startX="240" startY="0" endX="240" endY="33">
-                          <Transform target="startY" value="[REFERENCE.lr4y0]" />
+                      <PartDraw name="Straight" x="0" y="0" width="44" height="104">
+                        <Line startX="22" startY="0" endX="22" endY="5">
+                          <Transform target="startY" value="[REFERENCE.lr4y0]-28" />
                           <Stroke color="[CONFIGURATION.palette.0]" thickness="1" cap="BUTT">
                             <Transform target="thickness" value="[REFERENCE.lr4idx]%5 == 0 ? 10 : 6.8" />
                           </Stroke>
@@ -1710,74 +1359,73 @@
                 </Group>
               </Compare>
               <Default>
-                <Group name="Minor" x="0" y="0" width="480" height="480">
+                <Group name="Minor" x="218" y="28" width="44" height="104">
                   <Condition>
                     <Expressions>
                       <Expression name="bent">abs([REFERENCE.lr4deflection]) &gt; 0.00001</Expression>
                     </Expressions>
                     <Compare expression="bent">
-                      <Group name="Curved" x="0" y="0" width="480" height="480">
-                        <PartDraw name="Segment_0" x="0" y="0" width="480" height="480">
-                          <Line startX="0" startY="0" endX="0" endY="0">
-                            <Transform target="startX" value="[REFERENCE.lr4x0]" />
-                            <Transform target="startY" value="[REFERENCE.lr4y0]" />
-                            <Transform target="endX" value="[REFERENCE.lr4x1]" />
-                            <Transform target="endY" value="[REFERENCE.lr4y1]" />
+                      <Group name="Curved" x="0" y="0" width="44" height="104">
+                        <PartDraw name="Segment_0" x="0" y="0" width="44" height="104">
+                          <Line startX="22" startY="0" endX="0" endY="0">
+                            <Transform target="startY" value="[REFERENCE.lr4y0]-28" />
+                            <Transform target="endX" value="22+0.039931*[REFERENCE.lr4deflection]" />
+                            <Transform target="endY" value="5+0.833333*[REFERENCE.lr4len]+0.004783*[REFERENCE.lr4d2]+0.000069*[REFERENCE.lr4d4]" />
                             <Stroke color="[CONFIGURATION.palette.1]" thickness="1" cap="BUTT">
                               <Transform target="thickness" value="[REFERENCE.lr4idx]%5 == 0 ? 10 : 6.8" />
                             </Stroke>
                           </Line>
                         </PartDraw>
-                        <PartDraw name="Segment_1" x="0" y="0" width="480" height="480">
+                        <PartDraw name="Segment_1" x="0" y="0" width="44" height="104">
                           <Line startX="0" startY="0" endX="0" endY="0">
-                            <Transform target="startX" value="[REFERENCE.lr4x1]" />
-                            <Transform target="startY" value="[REFERENCE.lr4y1]" />
-                            <Transform target="endX" value="[REFERENCE.lr4x2]" />
-                            <Transform target="endY" value="[REFERENCE.lr4y2]" />
+                            <Transform target="startX" value="22+0.039931*[REFERENCE.lr4deflection]" />
+                            <Transform target="startY" value="5+0.833333*[REFERENCE.lr4len]+0.004783*[REFERENCE.lr4d2]+0.000069*[REFERENCE.lr4d4]" />
+                            <Transform target="endX" value="22+0.149306*[REFERENCE.lr4deflection]" />
+                            <Transform target="endY" value="5+0.666667*[REFERENCE.lr4len]+0.040672*[REFERENCE.lr4d2]+0.003933*[REFERENCE.lr4d4]" />
                             <Stroke color="[CONFIGURATION.palette.1]" thickness="1" cap="SQUARE">
                               <Transform target="thickness" value="[REFERENCE.lr4idx]%5 == 0 ? 10 : 6.8" />
                             </Stroke>
                           </Line>
                         </PartDraw>
-                        <PartDraw name="Segment_2" x="0" y="0" width="480" height="480">
+                        <PartDraw name="Segment_2" x="0" y="0" width="44" height="104">
                           <Line startX="0" startY="0" endX="0" endY="0">
-                            <Transform target="startX" value="[REFERENCE.lr4x2]" />
-                            <Transform target="startY" value="[REFERENCE.lr4y2]" />
-                            <Transform target="endX" value="[REFERENCE.lr4x3]" />
-                            <Transform target="endY" value="[REFERENCE.lr4y3]" />
+                            <Transform target="startX" value="22+0.149306*[REFERENCE.lr4deflection]" />
+                            <Transform target="startY" value="5+0.666667*[REFERENCE.lr4len]+0.040672*[REFERENCE.lr4d2]+0.003933*[REFERENCE.lr4d4]" />
+                            <Transform target="endX" value="22+0.314236*[REFERENCE.lr4deflection]" />
+                            <Transform target="endY" value="5+0.500000*[REFERENCE.lr4len]+0.122278*[REFERENCE.lr4d2]+0.023911*[REFERENCE.lr4d4]" />
                             <Stroke color="[CONFIGURATION.palette.1]" thickness="1" cap="SQUARE">
                               <Transform target="thickness" value="[REFERENCE.lr4idx]%5 == 0 ? 10 : 6.8" />
                             </Stroke>
                           </Line>
                         </PartDraw>
-                        <PartDraw name="Segment_3" x="0" y="0" width="480" height="480">
+                        <PartDraw name="Segment_3" x="0" y="0" width="44" height="104">
                           <Line startX="0" startY="0" endX="0" endY="0">
-                            <Transform target="startX" value="[REFERENCE.lr4x3]" />
-                            <Transform target="startY" value="[REFERENCE.lr4y3]" />
-                            <Transform target="endX" value="[REFERENCE.lr4x4]" />
-                            <Transform target="endY" value="[REFERENCE.lr4y4]" />
+                            <Transform target="startX" value="22+0.314236*[REFERENCE.lr4deflection]" />
+                            <Transform target="startY" value="5+0.500000*[REFERENCE.lr4len]+0.122278*[REFERENCE.lr4d2]+0.023911*[REFERENCE.lr4d4]" />
+                            <Transform target="endX" value="22+0.520833*[REFERENCE.lr4deflection]" />
+                            <Transform target="endY" value="5+0.333333*[REFERENCE.lr4len]+0.250326*[REFERENCE.lr4d2]+0.073100*[REFERENCE.lr4d4]" />
                             <Stroke color="[CONFIGURATION.palette.1]" thickness="1" cap="SQUARE">
                               <Transform target="thickness" value="[REFERENCE.lr4idx]%5 == 0 ? 10 : 6.8" />
                             </Stroke>
                           </Line>
                         </PartDraw>
-                        <PartDraw name="Segment_4" x="0" y="0" width="480" height="480">
+                        <PartDraw name="Segment_4" x="0" y="0" width="44" height="104">
                           <Line startX="0" startY="0" endX="0" endY="0">
-                            <Transform target="startX" value="[REFERENCE.lr4x4]" />
-                            <Transform target="startY" value="[REFERENCE.lr4y4]" />
-                            <Transform target="endX" value="[REFERENCE.lr4x5]" />
-                            <Transform target="endY" value="[REFERENCE.lr4y5]" />
+                            <Transform target="startX" value="22+0.520833*[REFERENCE.lr4deflection]" />
+                            <Transform target="startY" value="5+0.333333*[REFERENCE.lr4len]+0.250326*[REFERENCE.lr4d2]+0.073100*[REFERENCE.lr4d4]" />
+                            <Transform target="endX" value="22+0.755208*[REFERENCE.lr4deflection]" />
+                            <Transform target="endY" value="5+0.166667*[REFERENCE.lr4len]+0.415120*[REFERENCE.lr4d2]+0.154572*[REFERENCE.lr4d4]" />
                             <Stroke color="[CONFIGURATION.palette.1]" thickness="1" cap="SQUARE">
                               <Transform target="thickness" value="[REFERENCE.lr4idx]%5 == 0 ? 10 : 6.8" />
                             </Stroke>
                           </Line>
                         </PartDraw>
-                        <PartDraw name="Segment_5" x="0" y="0" width="480" height="480">
+                        <PartDraw name="Segment_5" x="0" y="0" width="44" height="104">
                           <Line startX="0" startY="0" endX="0" endY="0">
-                            <Transform target="startX" value="[REFERENCE.lr4x5]" />
-                            <Transform target="startY" value="[REFERENCE.lr4y5]" />
-                            <Transform target="endX" value="[REFERENCE.lr4x6]" />
-                            <Transform target="endY" value="[REFERENCE.lr4y6]" />
+                            <Transform target="startX" value="22+0.755208*[REFERENCE.lr4deflection]" />
+                            <Transform target="startY" value="5+0.166667*[REFERENCE.lr4len]+0.415120*[REFERENCE.lr4d2]+0.154572*[REFERENCE.lr4d4]" />
+                            <Transform target="endX" value="22+1.003472*[REFERENCE.lr4deflection]" />
+                            <Transform target="endY" value="5+0.000000*[REFERENCE.lr4len]+0.600025*[REFERENCE.lr4d2]+0.257141*[REFERENCE.lr4d4]" />
                             <Stroke color="[CONFIGURATION.palette.1]" thickness="1" cap="BUTT">
                               <Transform target="thickness" value="[REFERENCE.lr4idx]%5 == 0 ? 10 : 6.8" />
                             </Stroke>
@@ -1791,9 +1439,9 @@
                       <Expression name="straight">abs([REFERENCE.lr4deflection]) &lt;= 0.00001</Expression>
                     </Expressions>
                     <Compare expression="straight">
-                      <PartDraw name="Straight" x="0" y="0" width="480" height="480">
-                        <Line startX="240" startY="0" endX="240" endY="33">
-                          <Transform target="startY" value="[REFERENCE.lr4y0]" />
+                      <PartDraw name="Straight" x="0" y="0" width="44" height="104">
+                        <Line startX="22" startY="0" endX="22" endY="5">
+                          <Transform target="startY" value="[REFERENCE.lr4y0]-28" />
                           <Stroke color="[CONFIGURATION.palette.1]" thickness="1" cap="BUTT">
                             <Transform target="thickness" value="[REFERENCE.lr4idx]%5 == 0 ? 10 : 6.8" />
                           </Stroke>
@@ -1804,75 +1452,74 @@
                 </Group>
               </Default>
             </Condition>
-            <Group name="Glow" x="0" y="0" width="480" height="480">
+            <Group name="Glow" x="218" y="28" width="44" height="104">
               <Transform target="alpha" value="round(clamp([REFERENCE.lr4glow],0,1)*255)" />
               <Condition>
                 <Expressions>
                   <Expression name="bent">abs([REFERENCE.lr4deflection]) &gt; 0.00001</Expression>
                 </Expressions>
                 <Compare expression="bent">
-                  <Group name="Curved" x="0" y="0" width="480" height="480">
-                    <PartDraw name="Segment_0" x="0" y="0" width="480" height="480">
-                      <Line startX="0" startY="0" endX="0" endY="0">
-                        <Transform target="startX" value="[REFERENCE.lr4x0]" />
-                        <Transform target="startY" value="[REFERENCE.lr4y0]" />
-                        <Transform target="endX" value="[REFERENCE.lr4x1]" />
-                        <Transform target="endY" value="[REFERENCE.lr4y1]" />
+                  <Group name="Curved" x="0" y="0" width="44" height="104">
+                    <PartDraw name="Segment_0" x="0" y="0" width="44" height="104">
+                      <Line startX="22" startY="0" endX="0" endY="0">
+                        <Transform target="startY" value="[REFERENCE.lr4y0]-28" />
+                        <Transform target="endX" value="22+0.039931*[REFERENCE.lr4deflection]" />
+                        <Transform target="endY" value="5+0.833333*[REFERENCE.lr4len]+0.004783*[REFERENCE.lr4d2]+0.000069*[REFERENCE.lr4d4]" />
                         <Stroke color="[CONFIGURATION.palette.2]" thickness="1" cap="BUTT">
                           <Transform target="thickness" value="[REFERENCE.lr4idx]%5 == 0 ? 10 : 6.8" />
                         </Stroke>
                       </Line>
                     </PartDraw>
-                    <PartDraw name="Segment_1" x="0" y="0" width="480" height="480">
+                    <PartDraw name="Segment_1" x="0" y="0" width="44" height="104">
                       <Line startX="0" startY="0" endX="0" endY="0">
-                        <Transform target="startX" value="[REFERENCE.lr4x1]" />
-                        <Transform target="startY" value="[REFERENCE.lr4y1]" />
-                        <Transform target="endX" value="[REFERENCE.lr4x2]" />
-                        <Transform target="endY" value="[REFERENCE.lr4y2]" />
+                        <Transform target="startX" value="22+0.039931*[REFERENCE.lr4deflection]" />
+                        <Transform target="startY" value="5+0.833333*[REFERENCE.lr4len]+0.004783*[REFERENCE.lr4d2]+0.000069*[REFERENCE.lr4d4]" />
+                        <Transform target="endX" value="22+0.149306*[REFERENCE.lr4deflection]" />
+                        <Transform target="endY" value="5+0.666667*[REFERENCE.lr4len]+0.040672*[REFERENCE.lr4d2]+0.003933*[REFERENCE.lr4d4]" />
                         <Stroke color="[CONFIGURATION.palette.2]" thickness="1" cap="SQUARE">
                           <Transform target="thickness" value="[REFERENCE.lr4idx]%5 == 0 ? 10 : 6.8" />
                         </Stroke>
                       </Line>
                     </PartDraw>
-                    <PartDraw name="Segment_2" x="0" y="0" width="480" height="480">
+                    <PartDraw name="Segment_2" x="0" y="0" width="44" height="104">
                       <Line startX="0" startY="0" endX="0" endY="0">
-                        <Transform target="startX" value="[REFERENCE.lr4x2]" />
-                        <Transform target="startY" value="[REFERENCE.lr4y2]" />
-                        <Transform target="endX" value="[REFERENCE.lr4x3]" />
-                        <Transform target="endY" value="[REFERENCE.lr4y3]" />
+                        <Transform target="startX" value="22+0.149306*[REFERENCE.lr4deflection]" />
+                        <Transform target="startY" value="5+0.666667*[REFERENCE.lr4len]+0.040672*[REFERENCE.lr4d2]+0.003933*[REFERENCE.lr4d4]" />
+                        <Transform target="endX" value="22+0.314236*[REFERENCE.lr4deflection]" />
+                        <Transform target="endY" value="5+0.500000*[REFERENCE.lr4len]+0.122278*[REFERENCE.lr4d2]+0.023911*[REFERENCE.lr4d4]" />
                         <Stroke color="[CONFIGURATION.palette.2]" thickness="1" cap="SQUARE">
                           <Transform target="thickness" value="[REFERENCE.lr4idx]%5 == 0 ? 10 : 6.8" />
                         </Stroke>
                       </Line>
                     </PartDraw>
-                    <PartDraw name="Segment_3" x="0" y="0" width="480" height="480">
+                    <PartDraw name="Segment_3" x="0" y="0" width="44" height="104">
                       <Line startX="0" startY="0" endX="0" endY="0">
-                        <Transform target="startX" value="[REFERENCE.lr4x3]" />
-                        <Transform target="startY" value="[REFERENCE.lr4y3]" />
-                        <Transform target="endX" value="[REFERENCE.lr4x4]" />
-                        <Transform target="endY" value="[REFERENCE.lr4y4]" />
+                        <Transform target="startX" value="22+0.314236*[REFERENCE.lr4deflection]" />
+                        <Transform target="startY" value="5+0.500000*[REFERENCE.lr4len]+0.122278*[REFERENCE.lr4d2]+0.023911*[REFERENCE.lr4d4]" />
+                        <Transform target="endX" value="22+0.520833*[REFERENCE.lr4deflection]" />
+                        <Transform target="endY" value="5+0.333333*[REFERENCE.lr4len]+0.250326*[REFERENCE.lr4d2]+0.073100*[REFERENCE.lr4d4]" />
                         <Stroke color="[CONFIGURATION.palette.2]" thickness="1" cap="SQUARE">
                           <Transform target="thickness" value="[REFERENCE.lr4idx]%5 == 0 ? 10 : 6.8" />
                         </Stroke>
                       </Line>
                     </PartDraw>
-                    <PartDraw name="Segment_4" x="0" y="0" width="480" height="480">
+                    <PartDraw name="Segment_4" x="0" y="0" width="44" height="104">
                       <Line startX="0" startY="0" endX="0" endY="0">
-                        <Transform target="startX" value="[REFERENCE.lr4x4]" />
-                        <Transform target="startY" value="[REFERENCE.lr4y4]" />
-                        <Transform target="endX" value="[REFERENCE.lr4x5]" />
-                        <Transform target="endY" value="[REFERENCE.lr4y5]" />
+                        <Transform target="startX" value="22+0.520833*[REFERENCE.lr4deflection]" />
+                        <Transform target="startY" value="5+0.333333*[REFERENCE.lr4len]+0.250326*[REFERENCE.lr4d2]+0.073100*[REFERENCE.lr4d4]" />
+                        <Transform target="endX" value="22+0.755208*[REFERENCE.lr4deflection]" />
+                        <Transform target="endY" value="5+0.166667*[REFERENCE.lr4len]+0.415120*[REFERENCE.lr4d2]+0.154572*[REFERENCE.lr4d4]" />
                         <Stroke color="[CONFIGURATION.palette.2]" thickness="1" cap="SQUARE">
                           <Transform target="thickness" value="[REFERENCE.lr4idx]%5 == 0 ? 10 : 6.8" />
                         </Stroke>
                       </Line>
                     </PartDraw>
-                    <PartDraw name="Segment_5" x="0" y="0" width="480" height="480">
+                    <PartDraw name="Segment_5" x="0" y="0" width="44" height="104">
                       <Line startX="0" startY="0" endX="0" endY="0">
-                        <Transform target="startX" value="[REFERENCE.lr4x5]" />
-                        <Transform target="startY" value="[REFERENCE.lr4y5]" />
-                        <Transform target="endX" value="[REFERENCE.lr4x6]" />
-                        <Transform target="endY" value="[REFERENCE.lr4y6]" />
+                        <Transform target="startX" value="22+0.755208*[REFERENCE.lr4deflection]" />
+                        <Transform target="startY" value="5+0.166667*[REFERENCE.lr4len]+0.415120*[REFERENCE.lr4d2]+0.154572*[REFERENCE.lr4d4]" />
+                        <Transform target="endX" value="22+1.003472*[REFERENCE.lr4deflection]" />
+                        <Transform target="endY" value="5+0.000000*[REFERENCE.lr4len]+0.600025*[REFERENCE.lr4d2]+0.257141*[REFERENCE.lr4d4]" />
                         <Stroke color="[CONFIGURATION.palette.2]" thickness="1" cap="BUTT">
                           <Transform target="thickness" value="[REFERENCE.lr4idx]%5 == 0 ? 10 : 6.8" />
                         </Stroke>
@@ -1886,9 +1533,9 @@
                   <Expression name="straight">abs([REFERENCE.lr4deflection]) &lt;= 0.00001</Expression>
                 </Expressions>
                 <Compare expression="straight">
-                  <PartDraw name="Straight" x="0" y="0" width="480" height="480">
-                    <Line startX="240" startY="0" endX="240" endY="33">
-                      <Transform target="startY" value="[REFERENCE.lr4y0]" />
+                  <PartDraw name="Straight" x="0" y="0" width="44" height="104">
+                    <Line startX="22" startY="0" endX="22" endY="5">
+                      <Transform target="startY" value="[REFERENCE.lr4y0]-28" />
                       <Stroke color="[CONFIGURATION.palette.2]" thickness="1" cap="BUTT">
                         <Transform target="thickness" value="[REFERENCE.lr4idx]%5 == 0 ? 10 : 6.8" />
                       </Stroke>
@@ -1905,74 +1552,73 @@
                 <Expression name="is_major">[REFERENCE.lr5idx]%5 == 0</Expression>
               </Expressions>
               <Compare expression="is_major">
-                <Group name="Major" x="0" y="0" width="480" height="480">
+                <Group name="Major" x="218" y="28" width="44" height="104">
                   <Condition>
                     <Expressions>
                       <Expression name="bent">abs([REFERENCE.lr5deflection]) &gt; 0.00001</Expression>
                     </Expressions>
                     <Compare expression="bent">
-                      <Group name="Curved" x="0" y="0" width="480" height="480">
-                        <PartDraw name="Segment_0" x="0" y="0" width="480" height="480">
-                          <Line startX="0" startY="0" endX="0" endY="0">
-                            <Transform target="startX" value="[REFERENCE.lr5x0]" />
-                            <Transform target="startY" value="[REFERENCE.lr5y0]" />
-                            <Transform target="endX" value="[REFERENCE.lr5x1]" />
-                            <Transform target="endY" value="[REFERENCE.lr5y1]" />
+                      <Group name="Curved" x="0" y="0" width="44" height="104">
+                        <PartDraw name="Segment_0" x="0" y="0" width="44" height="104">
+                          <Line startX="22" startY="0" endX="0" endY="0">
+                            <Transform target="startY" value="[REFERENCE.lr5y0]-28" />
+                            <Transform target="endX" value="22+0.039931*[REFERENCE.lr5deflection]" />
+                            <Transform target="endY" value="5+0.833333*[REFERENCE.lr5len]+0.004783*[REFERENCE.lr5d2]+0.000069*[REFERENCE.lr5d4]" />
                             <Stroke color="[CONFIGURATION.palette.0]" thickness="1" cap="BUTT">
                               <Transform target="thickness" value="[REFERENCE.lr5idx]%5 == 0 ? 10 : 6.8" />
                             </Stroke>
                           </Line>
                         </PartDraw>
-                        <PartDraw name="Segment_1" x="0" y="0" width="480" height="480">
+                        <PartDraw name="Segment_1" x="0" y="0" width="44" height="104">
                           <Line startX="0" startY="0" endX="0" endY="0">
-                            <Transform target="startX" value="[REFERENCE.lr5x1]" />
-                            <Transform target="startY" value="[REFERENCE.lr5y1]" />
-                            <Transform target="endX" value="[REFERENCE.lr5x2]" />
-                            <Transform target="endY" value="[REFERENCE.lr5y2]" />
+                            <Transform target="startX" value="22+0.039931*[REFERENCE.lr5deflection]" />
+                            <Transform target="startY" value="5+0.833333*[REFERENCE.lr5len]+0.004783*[REFERENCE.lr5d2]+0.000069*[REFERENCE.lr5d4]" />
+                            <Transform target="endX" value="22+0.149306*[REFERENCE.lr5deflection]" />
+                            <Transform target="endY" value="5+0.666667*[REFERENCE.lr5len]+0.040672*[REFERENCE.lr5d2]+0.003933*[REFERENCE.lr5d4]" />
                             <Stroke color="[CONFIGURATION.palette.0]" thickness="1" cap="SQUARE">
                               <Transform target="thickness" value="[REFERENCE.lr5idx]%5 == 0 ? 10 : 6.8" />
                             </Stroke>
                           </Line>
                         </PartDraw>
-                        <PartDraw name="Segment_2" x="0" y="0" width="480" height="480">
+                        <PartDraw name="Segment_2" x="0" y="0" width="44" height="104">
                           <Line startX="0" startY="0" endX="0" endY="0">
-                            <Transform target="startX" value="[REFERENCE.lr5x2]" />
-                            <Transform target="startY" value="[REFERENCE.lr5y2]" />
-                            <Transform target="endX" value="[REFERENCE.lr5x3]" />
-                            <Transform target="endY" value="[REFERENCE.lr5y3]" />
+                            <Transform target="startX" value="22+0.149306*[REFERENCE.lr5deflection]" />
+                            <Transform target="startY" value="5+0.666667*[REFERENCE.lr5len]+0.040672*[REFERENCE.lr5d2]+0.003933*[REFERENCE.lr5d4]" />
+                            <Transform target="endX" value="22+0.314236*[REFERENCE.lr5deflection]" />
+                            <Transform target="endY" value="5+0.500000*[REFERENCE.lr5len]+0.122278*[REFERENCE.lr5d2]+0.023911*[REFERENCE.lr5d4]" />
                             <Stroke color="[CONFIGURATION.palette.0]" thickness="1" cap="SQUARE">
                               <Transform target="thickness" value="[REFERENCE.lr5idx]%5 == 0 ? 10 : 6.8" />
                             </Stroke>
                           </Line>
                         </PartDraw>
-                        <PartDraw name="Segment_3" x="0" y="0" width="480" height="480">
+                        <PartDraw name="Segment_3" x="0" y="0" width="44" height="104">
                           <Line startX="0" startY="0" endX="0" endY="0">
-                            <Transform target="startX" value="[REFERENCE.lr5x3]" />
-                            <Transform target="startY" value="[REFERENCE.lr5y3]" />
-                            <Transform target="endX" value="[REFERENCE.lr5x4]" />
-                            <Transform target="endY" value="[REFERENCE.lr5y4]" />
+                            <Transform target="startX" value="22+0.314236*[REFERENCE.lr5deflection]" />
+                            <Transform target="startY" value="5+0.500000*[REFERENCE.lr5len]+0.122278*[REFERENCE.lr5d2]+0.023911*[REFERENCE.lr5d4]" />
+                            <Transform target="endX" value="22+0.520833*[REFERENCE.lr5deflection]" />
+                            <Transform target="endY" value="5+0.333333*[REFERENCE.lr5len]+0.250326*[REFERENCE.lr5d2]+0.073100*[REFERENCE.lr5d4]" />
                             <Stroke color="[CONFIGURATION.palette.0]" thickness="1" cap="SQUARE">
                               <Transform target="thickness" value="[REFERENCE.lr5idx]%5 == 0 ? 10 : 6.8" />
                             </Stroke>
                           </Line>
                         </PartDraw>
-                        <PartDraw name="Segment_4" x="0" y="0" width="480" height="480">
+                        <PartDraw name="Segment_4" x="0" y="0" width="44" height="104">
                           <Line startX="0" startY="0" endX="0" endY="0">
-                            <Transform target="startX" value="[REFERENCE.lr5x4]" />
-                            <Transform target="startY" value="[REFERENCE.lr5y4]" />
-                            <Transform target="endX" value="[REFERENCE.lr5x5]" />
-                            <Transform target="endY" value="[REFERENCE.lr5y5]" />
+                            <Transform target="startX" value="22+0.520833*[REFERENCE.lr5deflection]" />
+                            <Transform target="startY" value="5+0.333333*[REFERENCE.lr5len]+0.250326*[REFERENCE.lr5d2]+0.073100*[REFERENCE.lr5d4]" />
+                            <Transform target="endX" value="22+0.755208*[REFERENCE.lr5deflection]" />
+                            <Transform target="endY" value="5+0.166667*[REFERENCE.lr5len]+0.415120*[REFERENCE.lr5d2]+0.154572*[REFERENCE.lr5d4]" />
                             <Stroke color="[CONFIGURATION.palette.0]" thickness="1" cap="SQUARE">
                               <Transform target="thickness" value="[REFERENCE.lr5idx]%5 == 0 ? 10 : 6.8" />
                             </Stroke>
                           </Line>
                         </PartDraw>
-                        <PartDraw name="Segment_5" x="0" y="0" width="480" height="480">
+                        <PartDraw name="Segment_5" x="0" y="0" width="44" height="104">
                           <Line startX="0" startY="0" endX="0" endY="0">
-                            <Transform target="startX" value="[REFERENCE.lr5x5]" />
-                            <Transform target="startY" value="[REFERENCE.lr5y5]" />
-                            <Transform target="endX" value="[REFERENCE.lr5x6]" />
-                            <Transform target="endY" value="[REFERENCE.lr5y6]" />
+                            <Transform target="startX" value="22+0.755208*[REFERENCE.lr5deflection]" />
+                            <Transform target="startY" value="5+0.166667*[REFERENCE.lr5len]+0.415120*[REFERENCE.lr5d2]+0.154572*[REFERENCE.lr5d4]" />
+                            <Transform target="endX" value="22+1.003472*[REFERENCE.lr5deflection]" />
+                            <Transform target="endY" value="5+0.000000*[REFERENCE.lr5len]+0.600025*[REFERENCE.lr5d2]+0.257141*[REFERENCE.lr5d4]" />
                             <Stroke color="[CONFIGURATION.palette.0]" thickness="1" cap="BUTT">
                               <Transform target="thickness" value="[REFERENCE.lr5idx]%5 == 0 ? 10 : 6.8" />
                             </Stroke>
@@ -1986,9 +1632,9 @@
                       <Expression name="straight">abs([REFERENCE.lr5deflection]) &lt;= 0.00001</Expression>
                     </Expressions>
                     <Compare expression="straight">
-                      <PartDraw name="Straight" x="0" y="0" width="480" height="480">
-                        <Line startX="240" startY="0" endX="240" endY="33">
-                          <Transform target="startY" value="[REFERENCE.lr5y0]" />
+                      <PartDraw name="Straight" x="0" y="0" width="44" height="104">
+                        <Line startX="22" startY="0" endX="22" endY="5">
+                          <Transform target="startY" value="[REFERENCE.lr5y0]-28" />
                           <Stroke color="[CONFIGURATION.palette.0]" thickness="1" cap="BUTT">
                             <Transform target="thickness" value="[REFERENCE.lr5idx]%5 == 0 ? 10 : 6.8" />
                           </Stroke>
@@ -1999,74 +1645,73 @@
                 </Group>
               </Compare>
               <Default>
-                <Group name="Minor" x="0" y="0" width="480" height="480">
+                <Group name="Minor" x="218" y="28" width="44" height="104">
                   <Condition>
                     <Expressions>
                       <Expression name="bent">abs([REFERENCE.lr5deflection]) &gt; 0.00001</Expression>
                     </Expressions>
                     <Compare expression="bent">
-                      <Group name="Curved" x="0" y="0" width="480" height="480">
-                        <PartDraw name="Segment_0" x="0" y="0" width="480" height="480">
-                          <Line startX="0" startY="0" endX="0" endY="0">
-                            <Transform target="startX" value="[REFERENCE.lr5x0]" />
-                            <Transform target="startY" value="[REFERENCE.lr5y0]" />
-                            <Transform target="endX" value="[REFERENCE.lr5x1]" />
-                            <Transform target="endY" value="[REFERENCE.lr5y1]" />
+                      <Group name="Curved" x="0" y="0" width="44" height="104">
+                        <PartDraw name="Segment_0" x="0" y="0" width="44" height="104">
+                          <Line startX="22" startY="0" endX="0" endY="0">
+                            <Transform target="startY" value="[REFERENCE.lr5y0]-28" />
+                            <Transform target="endX" value="22+0.039931*[REFERENCE.lr5deflection]" />
+                            <Transform target="endY" value="5+0.833333*[REFERENCE.lr5len]+0.004783*[REFERENCE.lr5d2]+0.000069*[REFERENCE.lr5d4]" />
                             <Stroke color="[CONFIGURATION.palette.1]" thickness="1" cap="BUTT">
                               <Transform target="thickness" value="[REFERENCE.lr5idx]%5 == 0 ? 10 : 6.8" />
                             </Stroke>
                           </Line>
                         </PartDraw>
-                        <PartDraw name="Segment_1" x="0" y="0" width="480" height="480">
+                        <PartDraw name="Segment_1" x="0" y="0" width="44" height="104">
                           <Line startX="0" startY="0" endX="0" endY="0">
-                            <Transform target="startX" value="[REFERENCE.lr5x1]" />
-                            <Transform target="startY" value="[REFERENCE.lr5y1]" />
-                            <Transform target="endX" value="[REFERENCE.lr5x2]" />
-                            <Transform target="endY" value="[REFERENCE.lr5y2]" />
+                            <Transform target="startX" value="22+0.039931*[REFERENCE.lr5deflection]" />
+                            <Transform target="startY" value="5+0.833333*[REFERENCE.lr5len]+0.004783*[REFERENCE.lr5d2]+0.000069*[REFERENCE.lr5d4]" />
+                            <Transform target="endX" value="22+0.149306*[REFERENCE.lr5deflection]" />
+                            <Transform target="endY" value="5+0.666667*[REFERENCE.lr5len]+0.040672*[REFERENCE.lr5d2]+0.003933*[REFERENCE.lr5d4]" />
                             <Stroke color="[CONFIGURATION.palette.1]" thickness="1" cap="SQUARE">
                               <Transform target="thickness" value="[REFERENCE.lr5idx]%5 == 0 ? 10 : 6.8" />
                             </Stroke>
                           </Line>
                         </PartDraw>
-                        <PartDraw name="Segment_2" x="0" y="0" width="480" height="480">
+                        <PartDraw name="Segment_2" x="0" y="0" width="44" height="104">
                           <Line startX="0" startY="0" endX="0" endY="0">
-                            <Transform target="startX" value="[REFERENCE.lr5x2]" />
-                            <Transform target="startY" value="[REFERENCE.lr5y2]" />
-                            <Transform target="endX" value="[REFERENCE.lr5x3]" />
-                            <Transform target="endY" value="[REFERENCE.lr5y3]" />
+                            <Transform target="startX" value="22+0.149306*[REFERENCE.lr5deflection]" />
+                            <Transform target="startY" value="5+0.666667*[REFERENCE.lr5len]+0.040672*[REFERENCE.lr5d2]+0.003933*[REFERENCE.lr5d4]" />
+                            <Transform target="endX" value="22+0.314236*[REFERENCE.lr5deflection]" />
+                            <Transform target="endY" value="5+0.500000*[REFERENCE.lr5len]+0.122278*[REFERENCE.lr5d2]+0.023911*[REFERENCE.lr5d4]" />
                             <Stroke color="[CONFIGURATION.palette.1]" thickness="1" cap="SQUARE">
                               <Transform target="thickness" value="[REFERENCE.lr5idx]%5 == 0 ? 10 : 6.8" />
                             </Stroke>
                           </Line>
                         </PartDraw>
-                        <PartDraw name="Segment_3" x="0" y="0" width="480" height="480">
+                        <PartDraw name="Segment_3" x="0" y="0" width="44" height="104">
                           <Line startX="0" startY="0" endX="0" endY="0">
-                            <Transform target="startX" value="[REFERENCE.lr5x3]" />
-                            <Transform target="startY" value="[REFERENCE.lr5y3]" />
-                            <Transform target="endX" value="[REFERENCE.lr5x4]" />
-                            <Transform target="endY" value="[REFERENCE.lr5y4]" />
+                            <Transform target="startX" value="22+0.314236*[REFERENCE.lr5deflection]" />
+                            <Transform target="startY" value="5+0.500000*[REFERENCE.lr5len]+0.122278*[REFERENCE.lr5d2]+0.023911*[REFERENCE.lr5d4]" />
+                            <Transform target="endX" value="22+0.520833*[REFERENCE.lr5deflection]" />
+                            <Transform target="endY" value="5+0.333333*[REFERENCE.lr5len]+0.250326*[REFERENCE.lr5d2]+0.073100*[REFERENCE.lr5d4]" />
                             <Stroke color="[CONFIGURATION.palette.1]" thickness="1" cap="SQUARE">
                               <Transform target="thickness" value="[REFERENCE.lr5idx]%5 == 0 ? 10 : 6.8" />
                             </Stroke>
                           </Line>
                         </PartDraw>
-                        <PartDraw name="Segment_4" x="0" y="0" width="480" height="480">
+                        <PartDraw name="Segment_4" x="0" y="0" width="44" height="104">
                           <Line startX="0" startY="0" endX="0" endY="0">
-                            <Transform target="startX" value="[REFERENCE.lr5x4]" />
-                            <Transform target="startY" value="[REFERENCE.lr5y4]" />
-                            <Transform target="endX" value="[REFERENCE.lr5x5]" />
-                            <Transform target="endY" value="[REFERENCE.lr5y5]" />
+                            <Transform target="startX" value="22+0.520833*[REFERENCE.lr5deflection]" />
+                            <Transform target="startY" value="5+0.333333*[REFERENCE.lr5len]+0.250326*[REFERENCE.lr5d2]+0.073100*[REFERENCE.lr5d4]" />
+                            <Transform target="endX" value="22+0.755208*[REFERENCE.lr5deflection]" />
+                            <Transform target="endY" value="5+0.166667*[REFERENCE.lr5len]+0.415120*[REFERENCE.lr5d2]+0.154572*[REFERENCE.lr5d4]" />
                             <Stroke color="[CONFIGURATION.palette.1]" thickness="1" cap="SQUARE">
                               <Transform target="thickness" value="[REFERENCE.lr5idx]%5 == 0 ? 10 : 6.8" />
                             </Stroke>
                           </Line>
                         </PartDraw>
-                        <PartDraw name="Segment_5" x="0" y="0" width="480" height="480">
+                        <PartDraw name="Segment_5" x="0" y="0" width="44" height="104">
                           <Line startX="0" startY="0" endX="0" endY="0">
-                            <Transform target="startX" value="[REFERENCE.lr5x5]" />
-                            <Transform target="startY" value="[REFERENCE.lr5y5]" />
-                            <Transform target="endX" value="[REFERENCE.lr5x6]" />
-                            <Transform target="endY" value="[REFERENCE.lr5y6]" />
+                            <Transform target="startX" value="22+0.755208*[REFERENCE.lr5deflection]" />
+                            <Transform target="startY" value="5+0.166667*[REFERENCE.lr5len]+0.415120*[REFERENCE.lr5d2]+0.154572*[REFERENCE.lr5d4]" />
+                            <Transform target="endX" value="22+1.003472*[REFERENCE.lr5deflection]" />
+                            <Transform target="endY" value="5+0.000000*[REFERENCE.lr5len]+0.600025*[REFERENCE.lr5d2]+0.257141*[REFERENCE.lr5d4]" />
                             <Stroke color="[CONFIGURATION.palette.1]" thickness="1" cap="BUTT">
                               <Transform target="thickness" value="[REFERENCE.lr5idx]%5 == 0 ? 10 : 6.8" />
                             </Stroke>
@@ -2080,9 +1725,9 @@
                       <Expression name="straight">abs([REFERENCE.lr5deflection]) &lt;= 0.00001</Expression>
                     </Expressions>
                     <Compare expression="straight">
-                      <PartDraw name="Straight" x="0" y="0" width="480" height="480">
-                        <Line startX="240" startY="0" endX="240" endY="33">
-                          <Transform target="startY" value="[REFERENCE.lr5y0]" />
+                      <PartDraw name="Straight" x="0" y="0" width="44" height="104">
+                        <Line startX="22" startY="0" endX="22" endY="5">
+                          <Transform target="startY" value="[REFERENCE.lr5y0]-28" />
                           <Stroke color="[CONFIGURATION.palette.1]" thickness="1" cap="BUTT">
                             <Transform target="thickness" value="[REFERENCE.lr5idx]%5 == 0 ? 10 : 6.8" />
                           </Stroke>
@@ -2093,75 +1738,74 @@
                 </Group>
               </Default>
             </Condition>
-            <Group name="Glow" x="0" y="0" width="480" height="480">
+            <Group name="Glow" x="218" y="28" width="44" height="104">
               <Transform target="alpha" value="round(clamp([REFERENCE.lr5glow],0,1)*255)" />
               <Condition>
                 <Expressions>
                   <Expression name="bent">abs([REFERENCE.lr5deflection]) &gt; 0.00001</Expression>
                 </Expressions>
                 <Compare expression="bent">
-                  <Group name="Curved" x="0" y="0" width="480" height="480">
-                    <PartDraw name="Segment_0" x="0" y="0" width="480" height="480">
-                      <Line startX="0" startY="0" endX="0" endY="0">
-                        <Transform target="startX" value="[REFERENCE.lr5x0]" />
-                        <Transform target="startY" value="[REFERENCE.lr5y0]" />
-                        <Transform target="endX" value="[REFERENCE.lr5x1]" />
-                        <Transform target="endY" value="[REFERENCE.lr5y1]" />
+                  <Group name="Curved" x="0" y="0" width="44" height="104">
+                    <PartDraw name="Segment_0" x="0" y="0" width="44" height="104">
+                      <Line startX="22" startY="0" endX="0" endY="0">
+                        <Transform target="startY" value="[REFERENCE.lr5y0]-28" />
+                        <Transform target="endX" value="22+0.039931*[REFERENCE.lr5deflection]" />
+                        <Transform target="endY" value="5+0.833333*[REFERENCE.lr5len]+0.004783*[REFERENCE.lr5d2]+0.000069*[REFERENCE.lr5d4]" />
                         <Stroke color="[CONFIGURATION.palette.2]" thickness="1" cap="BUTT">
                           <Transform target="thickness" value="[REFERENCE.lr5idx]%5 == 0 ? 10 : 6.8" />
                         </Stroke>
                       </Line>
                     </PartDraw>
-                    <PartDraw name="Segment_1" x="0" y="0" width="480" height="480">
+                    <PartDraw name="Segment_1" x="0" y="0" width="44" height="104">
                       <Line startX="0" startY="0" endX="0" endY="0">
-                        <Transform target="startX" value="[REFERENCE.lr5x1]" />
-                        <Transform target="startY" value="[REFERENCE.lr5y1]" />
-                        <Transform target="endX" value="[REFERENCE.lr5x2]" />
-                        <Transform target="endY" value="[REFERENCE.lr5y2]" />
+                        <Transform target="startX" value="22+0.039931*[REFERENCE.lr5deflection]" />
+                        <Transform target="startY" value="5+0.833333*[REFERENCE.lr5len]+0.004783*[REFERENCE.lr5d2]+0.000069*[REFERENCE.lr5d4]" />
+                        <Transform target="endX" value="22+0.149306*[REFERENCE.lr5deflection]" />
+                        <Transform target="endY" value="5+0.666667*[REFERENCE.lr5len]+0.040672*[REFERENCE.lr5d2]+0.003933*[REFERENCE.lr5d4]" />
                         <Stroke color="[CONFIGURATION.palette.2]" thickness="1" cap="SQUARE">
                           <Transform target="thickness" value="[REFERENCE.lr5idx]%5 == 0 ? 10 : 6.8" />
                         </Stroke>
                       </Line>
                     </PartDraw>
-                    <PartDraw name="Segment_2" x="0" y="0" width="480" height="480">
+                    <PartDraw name="Segment_2" x="0" y="0" width="44" height="104">
                       <Line startX="0" startY="0" endX="0" endY="0">
-                        <Transform target="startX" value="[REFERENCE.lr5x2]" />
-                        <Transform target="startY" value="[REFERENCE.lr5y2]" />
-                        <Transform target="endX" value="[REFERENCE.lr5x3]" />
-                        <Transform target="endY" value="[REFERENCE.lr5y3]" />
+                        <Transform target="startX" value="22+0.149306*[REFERENCE.lr5deflection]" />
+                        <Transform target="startY" value="5+0.666667*[REFERENCE.lr5len]+0.040672*[REFERENCE.lr5d2]+0.003933*[REFERENCE.lr5d4]" />
+                        <Transform target="endX" value="22+0.314236*[REFERENCE.lr5deflection]" />
+                        <Transform target="endY" value="5+0.500000*[REFERENCE.lr5len]+0.122278*[REFERENCE.lr5d2]+0.023911*[REFERENCE.lr5d4]" />
                         <Stroke color="[CONFIGURATION.palette.2]" thickness="1" cap="SQUARE">
                           <Transform target="thickness" value="[REFERENCE.lr5idx]%5 == 0 ? 10 : 6.8" />
                         </Stroke>
                       </Line>
                     </PartDraw>
-                    <PartDraw name="Segment_3" x="0" y="0" width="480" height="480">
+                    <PartDraw name="Segment_3" x="0" y="0" width="44" height="104">
                       <Line startX="0" startY="0" endX="0" endY="0">
-                        <Transform target="startX" value="[REFERENCE.lr5x3]" />
-                        <Transform target="startY" value="[REFERENCE.lr5y3]" />
-                        <Transform target="endX" value="[REFERENCE.lr5x4]" />
-                        <Transform target="endY" value="[REFERENCE.lr5y4]" />
+                        <Transform target="startX" value="22+0.314236*[REFERENCE.lr5deflection]" />
+                        <Transform target="startY" value="5+0.500000*[REFERENCE.lr5len]+0.122278*[REFERENCE.lr5d2]+0.023911*[REFERENCE.lr5d4]" />
+                        <Transform target="endX" value="22+0.520833*[REFERENCE.lr5deflection]" />
+                        <Transform target="endY" value="5+0.333333*[REFERENCE.lr5len]+0.250326*[REFERENCE.lr5d2]+0.073100*[REFERENCE.lr5d4]" />
                         <Stroke color="[CONFIGURATION.palette.2]" thickness="1" cap="SQUARE">
                           <Transform target="thickness" value="[REFERENCE.lr5idx]%5 == 0 ? 10 : 6.8" />
                         </Stroke>
                       </Line>
                     </PartDraw>
-                    <PartDraw name="Segment_4" x="0" y="0" width="480" height="480">
+                    <PartDraw name="Segment_4" x="0" y="0" width="44" height="104">
                       <Line startX="0" startY="0" endX="0" endY="0">
-                        <Transform target="startX" value="[REFERENCE.lr5x4]" />
-                        <Transform target="startY" value="[REFERENCE.lr5y4]" />
-                        <Transform target="endX" value="[REFERENCE.lr5x5]" />
-                        <Transform target="endY" value="[REFERENCE.lr5y5]" />
+                        <Transform target="startX" value="22+0.520833*[REFERENCE.lr5deflection]" />
+                        <Transform target="startY" value="5+0.333333*[REFERENCE.lr5len]+0.250326*[REFERENCE.lr5d2]+0.073100*[REFERENCE.lr5d4]" />
+                        <Transform target="endX" value="22+0.755208*[REFERENCE.lr5deflection]" />
+                        <Transform target="endY" value="5+0.166667*[REFERENCE.lr5len]+0.415120*[REFERENCE.lr5d2]+0.154572*[REFERENCE.lr5d4]" />
                         <Stroke color="[CONFIGURATION.palette.2]" thickness="1" cap="SQUARE">
                           <Transform target="thickness" value="[REFERENCE.lr5idx]%5 == 0 ? 10 : 6.8" />
                         </Stroke>
                       </Line>
                     </PartDraw>
-                    <PartDraw name="Segment_5" x="0" y="0" width="480" height="480">
+                    <PartDraw name="Segment_5" x="0" y="0" width="44" height="104">
                       <Line startX="0" startY="0" endX="0" endY="0">
-                        <Transform target="startX" value="[REFERENCE.lr5x5]" />
-                        <Transform target="startY" value="[REFERENCE.lr5y5]" />
-                        <Transform target="endX" value="[REFERENCE.lr5x6]" />
-                        <Transform target="endY" value="[REFERENCE.lr5y6]" />
+                        <Transform target="startX" value="22+0.755208*[REFERENCE.lr5deflection]" />
+                        <Transform target="startY" value="5+0.166667*[REFERENCE.lr5len]+0.415120*[REFERENCE.lr5d2]+0.154572*[REFERENCE.lr5d4]" />
+                        <Transform target="endX" value="22+1.003472*[REFERENCE.lr5deflection]" />
+                        <Transform target="endY" value="5+0.000000*[REFERENCE.lr5len]+0.600025*[REFERENCE.lr5d2]+0.257141*[REFERENCE.lr5d4]" />
                         <Stroke color="[CONFIGURATION.palette.2]" thickness="1" cap="BUTT">
                           <Transform target="thickness" value="[REFERENCE.lr5idx]%5 == 0 ? 10 : 6.8" />
                         </Stroke>
@@ -2175,9 +1819,9 @@
                   <Expression name="straight">abs([REFERENCE.lr5deflection]) &lt;= 0.00001</Expression>
                 </Expressions>
                 <Compare expression="straight">
-                  <PartDraw name="Straight" x="0" y="0" width="480" height="480">
-                    <Line startX="240" startY="0" endX="240" endY="33">
-                      <Transform target="startY" value="[REFERENCE.lr5y0]" />
+                  <PartDraw name="Straight" x="0" y="0" width="44" height="104">
+                    <Line startX="22" startY="0" endX="22" endY="5">
+                      <Transform target="startY" value="[REFERENCE.lr5y0]-28" />
                       <Stroke color="[CONFIGURATION.palette.2]" thickness="1" cap="BUTT">
                         <Transform target="thickness" value="[REFERENCE.lr5idx]%5 == 0 ? 10 : 6.8" />
                       </Stroke>
@@ -2194,74 +1838,73 @@
                 <Expression name="is_major">[REFERENCE.lr6idx]%5 == 0</Expression>
               </Expressions>
               <Compare expression="is_major">
-                <Group name="Major" x="0" y="0" width="480" height="480">
+                <Group name="Major" x="218" y="28" width="44" height="104">
                   <Condition>
                     <Expressions>
                       <Expression name="bent">abs([REFERENCE.lr6deflection]) &gt; 0.00001</Expression>
                     </Expressions>
                     <Compare expression="bent">
-                      <Group name="Curved" x="0" y="0" width="480" height="480">
-                        <PartDraw name="Segment_0" x="0" y="0" width="480" height="480">
-                          <Line startX="0" startY="0" endX="0" endY="0">
-                            <Transform target="startX" value="[REFERENCE.lr6x0]" />
-                            <Transform target="startY" value="[REFERENCE.lr6y0]" />
-                            <Transform target="endX" value="[REFERENCE.lr6x1]" />
-                            <Transform target="endY" value="[REFERENCE.lr6y1]" />
+                      <Group name="Curved" x="0" y="0" width="44" height="104">
+                        <PartDraw name="Segment_0" x="0" y="0" width="44" height="104">
+                          <Line startX="22" startY="0" endX="0" endY="0">
+                            <Transform target="startY" value="[REFERENCE.lr6y0]-28" />
+                            <Transform target="endX" value="22+0.039931*[REFERENCE.lr6deflection]" />
+                            <Transform target="endY" value="5+0.833333*[REFERENCE.lr6len]+0.004783*[REFERENCE.lr6d2]+0.000069*[REFERENCE.lr6d4]" />
                             <Stroke color="[CONFIGURATION.palette.0]" thickness="1" cap="BUTT">
                               <Transform target="thickness" value="[REFERENCE.lr6idx]%5 == 0 ? 10 : 6.8" />
                             </Stroke>
                           </Line>
                         </PartDraw>
-                        <PartDraw name="Segment_1" x="0" y="0" width="480" height="480">
+                        <PartDraw name="Segment_1" x="0" y="0" width="44" height="104">
                           <Line startX="0" startY="0" endX="0" endY="0">
-                            <Transform target="startX" value="[REFERENCE.lr6x1]" />
-                            <Transform target="startY" value="[REFERENCE.lr6y1]" />
-                            <Transform target="endX" value="[REFERENCE.lr6x2]" />
-                            <Transform target="endY" value="[REFERENCE.lr6y2]" />
+                            <Transform target="startX" value="22+0.039931*[REFERENCE.lr6deflection]" />
+                            <Transform target="startY" value="5+0.833333*[REFERENCE.lr6len]+0.004783*[REFERENCE.lr6d2]+0.000069*[REFERENCE.lr6d4]" />
+                            <Transform target="endX" value="22+0.149306*[REFERENCE.lr6deflection]" />
+                            <Transform target="endY" value="5+0.666667*[REFERENCE.lr6len]+0.040672*[REFERENCE.lr6d2]+0.003933*[REFERENCE.lr6d4]" />
                             <Stroke color="[CONFIGURATION.palette.0]" thickness="1" cap="SQUARE">
                               <Transform target="thickness" value="[REFERENCE.lr6idx]%5 == 0 ? 10 : 6.8" />
                             </Stroke>
                           </Line>
                         </PartDraw>
-                        <PartDraw name="Segment_2" x="0" y="0" width="480" height="480">
+                        <PartDraw name="Segment_2" x="0" y="0" width="44" height="104">
                           <Line startX="0" startY="0" endX="0" endY="0">
-                            <Transform target="startX" value="[REFERENCE.lr6x2]" />
-                            <Transform target="startY" value="[REFERENCE.lr6y2]" />
-                            <Transform target="endX" value="[REFERENCE.lr6x3]" />
-                            <Transform target="endY" value="[REFERENCE.lr6y3]" />
+                            <Transform target="startX" value="22+0.149306*[REFERENCE.lr6deflection]" />
+                            <Transform target="startY" value="5+0.666667*[REFERENCE.lr6len]+0.040672*[REFERENCE.lr6d2]+0.003933*[REFERENCE.lr6d4]" />
+                            <Transform target="endX" value="22+0.314236*[REFERENCE.lr6deflection]" />
+                            <Transform target="endY" value="5+0.500000*[REFERENCE.lr6len]+0.122278*[REFERENCE.lr6d2]+0.023911*[REFERENCE.lr6d4]" />
                             <Stroke color="[CONFIGURATION.palette.0]" thickness="1" cap="SQUARE">
                               <Transform target="thickness" value="[REFERENCE.lr6idx]%5 == 0 ? 10 : 6.8" />
                             </Stroke>
                           </Line>
                         </PartDraw>
-                        <PartDraw name="Segment_3" x="0" y="0" width="480" height="480">
+                        <PartDraw name="Segment_3" x="0" y="0" width="44" height="104">
                           <Line startX="0" startY="0" endX="0" endY="0">
-                            <Transform target="startX" value="[REFERENCE.lr6x3]" />
-                            <Transform target="startY" value="[REFERENCE.lr6y3]" />
-                            <Transform target="endX" value="[REFERENCE.lr6x4]" />
-                            <Transform target="endY" value="[REFERENCE.lr6y4]" />
+                            <Transform target="startX" value="22+0.314236*[REFERENCE.lr6deflection]" />
+                            <Transform target="startY" value="5+0.500000*[REFERENCE.lr6len]+0.122278*[REFERENCE.lr6d2]+0.023911*[REFERENCE.lr6d4]" />
+                            <Transform target="endX" value="22+0.520833*[REFERENCE.lr6deflection]" />
+                            <Transform target="endY" value="5+0.333333*[REFERENCE.lr6len]+0.250326*[REFERENCE.lr6d2]+0.073100*[REFERENCE.lr6d4]" />
                             <Stroke color="[CONFIGURATION.palette.0]" thickness="1" cap="SQUARE">
                               <Transform target="thickness" value="[REFERENCE.lr6idx]%5 == 0 ? 10 : 6.8" />
                             </Stroke>
                           </Line>
                         </PartDraw>
-                        <PartDraw name="Segment_4" x="0" y="0" width="480" height="480">
+                        <PartDraw name="Segment_4" x="0" y="0" width="44" height="104">
                           <Line startX="0" startY="0" endX="0" endY="0">
-                            <Transform target="startX" value="[REFERENCE.lr6x4]" />
-                            <Transform target="startY" value="[REFERENCE.lr6y4]" />
-                            <Transform target="endX" value="[REFERENCE.lr6x5]" />
-                            <Transform target="endY" value="[REFERENCE.lr6y5]" />
+                            <Transform target="startX" value="22+0.520833*[REFERENCE.lr6deflection]" />
+                            <Transform target="startY" value="5+0.333333*[REFERENCE.lr6len]+0.250326*[REFERENCE.lr6d2]+0.073100*[REFERENCE.lr6d4]" />
+                            <Transform target="endX" value="22+0.755208*[REFERENCE.lr6deflection]" />
+                            <Transform target="endY" value="5+0.166667*[REFERENCE.lr6len]+0.415120*[REFERENCE.lr6d2]+0.154572*[REFERENCE.lr6d4]" />
                             <Stroke color="[CONFIGURATION.palette.0]" thickness="1" cap="SQUARE">
                               <Transform target="thickness" value="[REFERENCE.lr6idx]%5 == 0 ? 10 : 6.8" />
                             </Stroke>
                           </Line>
                         </PartDraw>
-                        <PartDraw name="Segment_5" x="0" y="0" width="480" height="480">
+                        <PartDraw name="Segment_5" x="0" y="0" width="44" height="104">
                           <Line startX="0" startY="0" endX="0" endY="0">
-                            <Transform target="startX" value="[REFERENCE.lr6x5]" />
-                            <Transform target="startY" value="[REFERENCE.lr6y5]" />
-                            <Transform target="endX" value="[REFERENCE.lr6x6]" />
-                            <Transform target="endY" value="[REFERENCE.lr6y6]" />
+                            <Transform target="startX" value="22+0.755208*[REFERENCE.lr6deflection]" />
+                            <Transform target="startY" value="5+0.166667*[REFERENCE.lr6len]+0.415120*[REFERENCE.lr6d2]+0.154572*[REFERENCE.lr6d4]" />
+                            <Transform target="endX" value="22+1.003472*[REFERENCE.lr6deflection]" />
+                            <Transform target="endY" value="5+0.000000*[REFERENCE.lr6len]+0.600025*[REFERENCE.lr6d2]+0.257141*[REFERENCE.lr6d4]" />
                             <Stroke color="[CONFIGURATION.palette.0]" thickness="1" cap="BUTT">
                               <Transform target="thickness" value="[REFERENCE.lr6idx]%5 == 0 ? 10 : 6.8" />
                             </Stroke>
@@ -2275,9 +1918,9 @@
                       <Expression name="straight">abs([REFERENCE.lr6deflection]) &lt;= 0.00001</Expression>
                     </Expressions>
                     <Compare expression="straight">
-                      <PartDraw name="Straight" x="0" y="0" width="480" height="480">
-                        <Line startX="240" startY="0" endX="240" endY="33">
-                          <Transform target="startY" value="[REFERENCE.lr6y0]" />
+                      <PartDraw name="Straight" x="0" y="0" width="44" height="104">
+                        <Line startX="22" startY="0" endX="22" endY="5">
+                          <Transform target="startY" value="[REFERENCE.lr6y0]-28" />
                           <Stroke color="[CONFIGURATION.palette.0]" thickness="1" cap="BUTT">
                             <Transform target="thickness" value="[REFERENCE.lr6idx]%5 == 0 ? 10 : 6.8" />
                           </Stroke>
@@ -2288,74 +1931,73 @@
                 </Group>
               </Compare>
               <Default>
-                <Group name="Minor" x="0" y="0" width="480" height="480">
+                <Group name="Minor" x="218" y="28" width="44" height="104">
                   <Condition>
                     <Expressions>
                       <Expression name="bent">abs([REFERENCE.lr6deflection]) &gt; 0.00001</Expression>
                     </Expressions>
                     <Compare expression="bent">
-                      <Group name="Curved" x="0" y="0" width="480" height="480">
-                        <PartDraw name="Segment_0" x="0" y="0" width="480" height="480">
-                          <Line startX="0" startY="0" endX="0" endY="0">
-                            <Transform target="startX" value="[REFERENCE.lr6x0]" />
-                            <Transform target="startY" value="[REFERENCE.lr6y0]" />
-                            <Transform target="endX" value="[REFERENCE.lr6x1]" />
-                            <Transform target="endY" value="[REFERENCE.lr6y1]" />
+                      <Group name="Curved" x="0" y="0" width="44" height="104">
+                        <PartDraw name="Segment_0" x="0" y="0" width="44" height="104">
+                          <Line startX="22" startY="0" endX="0" endY="0">
+                            <Transform target="startY" value="[REFERENCE.lr6y0]-28" />
+                            <Transform target="endX" value="22+0.039931*[REFERENCE.lr6deflection]" />
+                            <Transform target="endY" value="5+0.833333*[REFERENCE.lr6len]+0.004783*[REFERENCE.lr6d2]+0.000069*[REFERENCE.lr6d4]" />
                             <Stroke color="[CONFIGURATION.palette.1]" thickness="1" cap="BUTT">
                               <Transform target="thickness" value="[REFERENCE.lr6idx]%5 == 0 ? 10 : 6.8" />
                             </Stroke>
                           </Line>
                         </PartDraw>
-                        <PartDraw name="Segment_1" x="0" y="0" width="480" height="480">
+                        <PartDraw name="Segment_1" x="0" y="0" width="44" height="104">
                           <Line startX="0" startY="0" endX="0" endY="0">
-                            <Transform target="startX" value="[REFERENCE.lr6x1]" />
-                            <Transform target="startY" value="[REFERENCE.lr6y1]" />
-                            <Transform target="endX" value="[REFERENCE.lr6x2]" />
-                            <Transform target="endY" value="[REFERENCE.lr6y2]" />
+                            <Transform target="startX" value="22+0.039931*[REFERENCE.lr6deflection]" />
+                            <Transform target="startY" value="5+0.833333*[REFERENCE.lr6len]+0.004783*[REFERENCE.lr6d2]+0.000069*[REFERENCE.lr6d4]" />
+                            <Transform target="endX" value="22+0.149306*[REFERENCE.lr6deflection]" />
+                            <Transform target="endY" value="5+0.666667*[REFERENCE.lr6len]+0.040672*[REFERENCE.lr6d2]+0.003933*[REFERENCE.lr6d4]" />
                             <Stroke color="[CONFIGURATION.palette.1]" thickness="1" cap="SQUARE">
                               <Transform target="thickness" value="[REFERENCE.lr6idx]%5 == 0 ? 10 : 6.8" />
                             </Stroke>
                           </Line>
                         </PartDraw>
-                        <PartDraw name="Segment_2" x="0" y="0" width="480" height="480">
+                        <PartDraw name="Segment_2" x="0" y="0" width="44" height="104">
                           <Line startX="0" startY="0" endX="0" endY="0">
-                            <Transform target="startX" value="[REFERENCE.lr6x2]" />
-                            <Transform target="startY" value="[REFERENCE.lr6y2]" />
-                            <Transform target="endX" value="[REFERENCE.lr6x3]" />
-                            <Transform target="endY" value="[REFERENCE.lr6y3]" />
+                            <Transform target="startX" value="22+0.149306*[REFERENCE.lr6deflection]" />
+                            <Transform target="startY" value="5+0.666667*[REFERENCE.lr6len]+0.040672*[REFERENCE.lr6d2]+0.003933*[REFERENCE.lr6d4]" />
+                            <Transform target="endX" value="22+0.314236*[REFERENCE.lr6deflection]" />
+                            <Transform target="endY" value="5+0.500000*[REFERENCE.lr6len]+0.122278*[REFERENCE.lr6d2]+0.023911*[REFERENCE.lr6d4]" />
                             <Stroke color="[CONFIGURATION.palette.1]" thickness="1" cap="SQUARE">
                               <Transform target="thickness" value="[REFERENCE.lr6idx]%5 == 0 ? 10 : 6.8" />
                             </Stroke>
                           </Line>
                         </PartDraw>
-                        <PartDraw name="Segment_3" x="0" y="0" width="480" height="480">
+                        <PartDraw name="Segment_3" x="0" y="0" width="44" height="104">
                           <Line startX="0" startY="0" endX="0" endY="0">
-                            <Transform target="startX" value="[REFERENCE.lr6x3]" />
-                            <Transform target="startY" value="[REFERENCE.lr6y3]" />
-                            <Transform target="endX" value="[REFERENCE.lr6x4]" />
-                            <Transform target="endY" value="[REFERENCE.lr6y4]" />
+                            <Transform target="startX" value="22+0.314236*[REFERENCE.lr6deflection]" />
+                            <Transform target="startY" value="5+0.500000*[REFERENCE.lr6len]+0.122278*[REFERENCE.lr6d2]+0.023911*[REFERENCE.lr6d4]" />
+                            <Transform target="endX" value="22+0.520833*[REFERENCE.lr6deflection]" />
+                            <Transform target="endY" value="5+0.333333*[REFERENCE.lr6len]+0.250326*[REFERENCE.lr6d2]+0.073100*[REFERENCE.lr6d4]" />
                             <Stroke color="[CONFIGURATION.palette.1]" thickness="1" cap="SQUARE">
                               <Transform target="thickness" value="[REFERENCE.lr6idx]%5 == 0 ? 10 : 6.8" />
                             </Stroke>
                           </Line>
                         </PartDraw>
-                        <PartDraw name="Segment_4" x="0" y="0" width="480" height="480">
+                        <PartDraw name="Segment_4" x="0" y="0" width="44" height="104">
                           <Line startX="0" startY="0" endX="0" endY="0">
-                            <Transform target="startX" value="[REFERENCE.lr6x4]" />
-                            <Transform target="startY" value="[REFERENCE.lr6y4]" />
-                            <Transform target="endX" value="[REFERENCE.lr6x5]" />
-                            <Transform target="endY" value="[REFERENCE.lr6y5]" />
+                            <Transform target="startX" value="22+0.520833*[REFERENCE.lr6deflection]" />
+                            <Transform target="startY" value="5+0.333333*[REFERENCE.lr6len]+0.250326*[REFERENCE.lr6d2]+0.073100*[REFERENCE.lr6d4]" />
+                            <Transform target="endX" value="22+0.755208*[REFERENCE.lr6deflection]" />
+                            <Transform target="endY" value="5+0.166667*[REFERENCE.lr6len]+0.415120*[REFERENCE.lr6d2]+0.154572*[REFERENCE.lr6d4]" />
                             <Stroke color="[CONFIGURATION.palette.1]" thickness="1" cap="SQUARE">
                               <Transform target="thickness" value="[REFERENCE.lr6idx]%5 == 0 ? 10 : 6.8" />
                             </Stroke>
                           </Line>
                         </PartDraw>
-                        <PartDraw name="Segment_5" x="0" y="0" width="480" height="480">
+                        <PartDraw name="Segment_5" x="0" y="0" width="44" height="104">
                           <Line startX="0" startY="0" endX="0" endY="0">
-                            <Transform target="startX" value="[REFERENCE.lr6x5]" />
-                            <Transform target="startY" value="[REFERENCE.lr6y5]" />
-                            <Transform target="endX" value="[REFERENCE.lr6x6]" />
-                            <Transform target="endY" value="[REFERENCE.lr6y6]" />
+                            <Transform target="startX" value="22+0.755208*[REFERENCE.lr6deflection]" />
+                            <Transform target="startY" value="5+0.166667*[REFERENCE.lr6len]+0.415120*[REFERENCE.lr6d2]+0.154572*[REFERENCE.lr6d4]" />
+                            <Transform target="endX" value="22+1.003472*[REFERENCE.lr6deflection]" />
+                            <Transform target="endY" value="5+0.000000*[REFERENCE.lr6len]+0.600025*[REFERENCE.lr6d2]+0.257141*[REFERENCE.lr6d4]" />
                             <Stroke color="[CONFIGURATION.palette.1]" thickness="1" cap="BUTT">
                               <Transform target="thickness" value="[REFERENCE.lr6idx]%5 == 0 ? 10 : 6.8" />
                             </Stroke>
@@ -2369,9 +2011,9 @@
                       <Expression name="straight">abs([REFERENCE.lr6deflection]) &lt;= 0.00001</Expression>
                     </Expressions>
                     <Compare expression="straight">
-                      <PartDraw name="Straight" x="0" y="0" width="480" height="480">
-                        <Line startX="240" startY="0" endX="240" endY="33">
-                          <Transform target="startY" value="[REFERENCE.lr6y0]" />
+                      <PartDraw name="Straight" x="0" y="0" width="44" height="104">
+                        <Line startX="22" startY="0" endX="22" endY="5">
+                          <Transform target="startY" value="[REFERENCE.lr6y0]-28" />
                           <Stroke color="[CONFIGURATION.palette.1]" thickness="1" cap="BUTT">
                             <Transform target="thickness" value="[REFERENCE.lr6idx]%5 == 0 ? 10 : 6.8" />
                           </Stroke>
@@ -2382,75 +2024,74 @@
                 </Group>
               </Default>
             </Condition>
-            <Group name="Glow" x="0" y="0" width="480" height="480">
+            <Group name="Glow" x="218" y="28" width="44" height="104">
               <Transform target="alpha" value="round(clamp([REFERENCE.lr6glow],0,1)*255)" />
               <Condition>
                 <Expressions>
                   <Expression name="bent">abs([REFERENCE.lr6deflection]) &gt; 0.00001</Expression>
                 </Expressions>
                 <Compare expression="bent">
-                  <Group name="Curved" x="0" y="0" width="480" height="480">
-                    <PartDraw name="Segment_0" x="0" y="0" width="480" height="480">
-                      <Line startX="0" startY="0" endX="0" endY="0">
-                        <Transform target="startX" value="[REFERENCE.lr6x0]" />
-                        <Transform target="startY" value="[REFERENCE.lr6y0]" />
-                        <Transform target="endX" value="[REFERENCE.lr6x1]" />
-                        <Transform target="endY" value="[REFERENCE.lr6y1]" />
+                  <Group name="Curved" x="0" y="0" width="44" height="104">
+                    <PartDraw name="Segment_0" x="0" y="0" width="44" height="104">
+                      <Line startX="22" startY="0" endX="0" endY="0">
+                        <Transform target="startY" value="[REFERENCE.lr6y0]-28" />
+                        <Transform target="endX" value="22+0.039931*[REFERENCE.lr6deflection]" />
+                        <Transform target="endY" value="5+0.833333*[REFERENCE.lr6len]+0.004783*[REFERENCE.lr6d2]+0.000069*[REFERENCE.lr6d4]" />
                         <Stroke color="[CONFIGURATION.palette.2]" thickness="1" cap="BUTT">
                           <Transform target="thickness" value="[REFERENCE.lr6idx]%5 == 0 ? 10 : 6.8" />
                         </Stroke>
                       </Line>
                     </PartDraw>
-                    <PartDraw name="Segment_1" x="0" y="0" width="480" height="480">
+                    <PartDraw name="Segment_1" x="0" y="0" width="44" height="104">
                       <Line startX="0" startY="0" endX="0" endY="0">
-                        <Transform target="startX" value="[REFERENCE.lr6x1]" />
-                        <Transform target="startY" value="[REFERENCE.lr6y1]" />
-                        <Transform target="endX" value="[REFERENCE.lr6x2]" />
-                        <Transform target="endY" value="[REFERENCE.lr6y2]" />
+                        <Transform target="startX" value="22+0.039931*[REFERENCE.lr6deflection]" />
+                        <Transform target="startY" value="5+0.833333*[REFERENCE.lr6len]+0.004783*[REFERENCE.lr6d2]+0.000069*[REFERENCE.lr6d4]" />
+                        <Transform target="endX" value="22+0.149306*[REFERENCE.lr6deflection]" />
+                        <Transform target="endY" value="5+0.666667*[REFERENCE.lr6len]+0.040672*[REFERENCE.lr6d2]+0.003933*[REFERENCE.lr6d4]" />
                         <Stroke color="[CONFIGURATION.palette.2]" thickness="1" cap="SQUARE">
                           <Transform target="thickness" value="[REFERENCE.lr6idx]%5 == 0 ? 10 : 6.8" />
                         </Stroke>
                       </Line>
                     </PartDraw>
-                    <PartDraw name="Segment_2" x="0" y="0" width="480" height="480">
+                    <PartDraw name="Segment_2" x="0" y="0" width="44" height="104">
                       <Line startX="0" startY="0" endX="0" endY="0">
-                        <Transform target="startX" value="[REFERENCE.lr6x2]" />
-                        <Transform target="startY" value="[REFERENCE.lr6y2]" />
-                        <Transform target="endX" value="[REFERENCE.lr6x3]" />
-                        <Transform target="endY" value="[REFERENCE.lr6y3]" />
+                        <Transform target="startX" value="22+0.149306*[REFERENCE.lr6deflection]" />
+                        <Transform target="startY" value="5+0.666667*[REFERENCE.lr6len]+0.040672*[REFERENCE.lr6d2]+0.003933*[REFERENCE.lr6d4]" />
+                        <Transform target="endX" value="22+0.314236*[REFERENCE.lr6deflection]" />
+                        <Transform target="endY" value="5+0.500000*[REFERENCE.lr6len]+0.122278*[REFERENCE.lr6d2]+0.023911*[REFERENCE.lr6d4]" />
                         <Stroke color="[CONFIGURATION.palette.2]" thickness="1" cap="SQUARE">
                           <Transform target="thickness" value="[REFERENCE.lr6idx]%5 == 0 ? 10 : 6.8" />
                         </Stroke>
                       </Line>
                     </PartDraw>
-                    <PartDraw name="Segment_3" x="0" y="0" width="480" height="480">
+                    <PartDraw name="Segment_3" x="0" y="0" width="44" height="104">
                       <Line startX="0" startY="0" endX="0" endY="0">
-                        <Transform target="startX" value="[REFERENCE.lr6x3]" />
-                        <Transform target="startY" value="[REFERENCE.lr6y3]" />
-                        <Transform target="endX" value="[REFERENCE.lr6x4]" />
-                        <Transform target="endY" value="[REFERENCE.lr6y4]" />
+                        <Transform target="startX" value="22+0.314236*[REFERENCE.lr6deflection]" />
+                        <Transform target="startY" value="5+0.500000*[REFERENCE.lr6len]+0.122278*[REFERENCE.lr6d2]+0.023911*[REFERENCE.lr6d4]" />
+                        <Transform target="endX" value="22+0.520833*[REFERENCE.lr6deflection]" />
+                        <Transform target="endY" value="5+0.333333*[REFERENCE.lr6len]+0.250326*[REFERENCE.lr6d2]+0.073100*[REFERENCE.lr6d4]" />
                         <Stroke color="[CONFIGURATION.palette.2]" thickness="1" cap="SQUARE">
                           <Transform target="thickness" value="[REFERENCE.lr6idx]%5 == 0 ? 10 : 6.8" />
                         </Stroke>
                       </Line>
                     </PartDraw>
-                    <PartDraw name="Segment_4" x="0" y="0" width="480" height="480">
+                    <PartDraw name="Segment_4" x="0" y="0" width="44" height="104">
                       <Line startX="0" startY="0" endX="0" endY="0">
-                        <Transform target="startX" value="[REFERENCE.lr6x4]" />
-                        <Transform target="startY" value="[REFERENCE.lr6y4]" />
-                        <Transform target="endX" value="[REFERENCE.lr6x5]" />
-                        <Transform target="endY" value="[REFERENCE.lr6y5]" />
+                        <Transform target="startX" value="22+0.520833*[REFERENCE.lr6deflection]" />
+                        <Transform target="startY" value="5+0.333333*[REFERENCE.lr6len]+0.250326*[REFERENCE.lr6d2]+0.073100*[REFERENCE.lr6d4]" />
+                        <Transform target="endX" value="22+0.755208*[REFERENCE.lr6deflection]" />
+                        <Transform target="endY" value="5+0.166667*[REFERENCE.lr6len]+0.415120*[REFERENCE.lr6d2]+0.154572*[REFERENCE.lr6d4]" />
                         <Stroke color="[CONFIGURATION.palette.2]" thickness="1" cap="SQUARE">
                           <Transform target="thickness" value="[REFERENCE.lr6idx]%5 == 0 ? 10 : 6.8" />
                         </Stroke>
                       </Line>
                     </PartDraw>
-                    <PartDraw name="Segment_5" x="0" y="0" width="480" height="480">
+                    <PartDraw name="Segment_5" x="0" y="0" width="44" height="104">
                       <Line startX="0" startY="0" endX="0" endY="0">
-                        <Transform target="startX" value="[REFERENCE.lr6x5]" />
-                        <Transform target="startY" value="[REFERENCE.lr6y5]" />
-                        <Transform target="endX" value="[REFERENCE.lr6x6]" />
-                        <Transform target="endY" value="[REFERENCE.lr6y6]" />
+                        <Transform target="startX" value="22+0.755208*[REFERENCE.lr6deflection]" />
+                        <Transform target="startY" value="5+0.166667*[REFERENCE.lr6len]+0.415120*[REFERENCE.lr6d2]+0.154572*[REFERENCE.lr6d4]" />
+                        <Transform target="endX" value="22+1.003472*[REFERENCE.lr6deflection]" />
+                        <Transform target="endY" value="5+0.000000*[REFERENCE.lr6len]+0.600025*[REFERENCE.lr6d2]+0.257141*[REFERENCE.lr6d4]" />
                         <Stroke color="[CONFIGURATION.palette.2]" thickness="1" cap="BUTT">
                           <Transform target="thickness" value="[REFERENCE.lr6idx]%5 == 0 ? 10 : 6.8" />
                         </Stroke>
@@ -2464,9 +2105,9 @@
                   <Expression name="straight">abs([REFERENCE.lr6deflection]) &lt;= 0.00001</Expression>
                 </Expressions>
                 <Compare expression="straight">
-                  <PartDraw name="Straight" x="0" y="0" width="480" height="480">
-                    <Line startX="240" startY="0" endX="240" endY="33">
-                      <Transform target="startY" value="[REFERENCE.lr6y0]" />
+                  <PartDraw name="Straight" x="0" y="0" width="44" height="104">
+                    <Line startX="22" startY="0" endX="22" endY="5">
+                      <Transform target="startY" value="[REFERENCE.lr6y0]-28" />
                       <Stroke color="[CONFIGURATION.palette.2]" thickness="1" cap="BUTT">
                         <Transform target="thickness" value="[REFERENCE.lr6idx]%5 == 0 ? 10 : 6.8" />
                       </Stroke>
@@ -4178,63 +3819,63 @@
         <Group name="PickNose" x="0" y="0" width="480" height="480">
           <Condition>
             <Expressions>
-              <Expression name="f0">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 0</Expression>
-              <Expression name="f1">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 1</Expression>
-              <Expression name="f2">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 2</Expression>
-              <Expression name="f3">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 3</Expression>
-              <Expression name="f4">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 4</Expression>
-              <Expression name="f5">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 5</Expression>
-              <Expression name="f6">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 6</Expression>
-              <Expression name="f7">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 7</Expression>
-              <Expression name="f8">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 8</Expression>
-              <Expression name="f9">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 9</Expression>
-              <Expression name="f10">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 10</Expression>
-              <Expression name="f11">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 11</Expression>
-              <Expression name="f12">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 12</Expression>
-              <Expression name="f13">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 13</Expression>
-              <Expression name="f14">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 14</Expression>
-              <Expression name="f15">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 15</Expression>
-              <Expression name="f16">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 16</Expression>
-              <Expression name="f17">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 17</Expression>
-              <Expression name="f18">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 18</Expression>
-              <Expression name="f19">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 19</Expression>
-              <Expression name="f20">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 20</Expression>
-              <Expression name="f21">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 21</Expression>
-              <Expression name="f22">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 22</Expression>
-              <Expression name="f23">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 23</Expression>
-              <Expression name="f24">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 24</Expression>
-              <Expression name="f25">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 25</Expression>
-              <Expression name="f26">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 26</Expression>
-              <Expression name="f27">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 27</Expression>
-              <Expression name="f28">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 28</Expression>
-              <Expression name="f29">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 29</Expression>
-              <Expression name="f30">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 30</Expression>
-              <Expression name="f31">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 31</Expression>
-              <Expression name="f32">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 32</Expression>
-              <Expression name="f33">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 33</Expression>
-              <Expression name="f34">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 34</Expression>
-              <Expression name="f35">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 35</Expression>
-              <Expression name="f36">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 36</Expression>
-              <Expression name="f37">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 37</Expression>
-              <Expression name="f38">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 38</Expression>
-              <Expression name="f39">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 39</Expression>
-              <Expression name="f40">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 40</Expression>
-              <Expression name="f41">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 41</Expression>
-              <Expression name="f42">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 42</Expression>
-              <Expression name="f43">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 43</Expression>
-              <Expression name="f44">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 44</Expression>
-              <Expression name="f45">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 45</Expression>
-              <Expression name="f46">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 46</Expression>
-              <Expression name="f47">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 47</Expression>
-              <Expression name="f48">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 48</Expression>
-              <Expression name="f49">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 49</Expression>
-              <Expression name="f50">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 50</Expression>
-              <Expression name="f51">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 51</Expression>
-              <Expression name="f52">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 52</Expression>
-              <Expression name="f53">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 53</Expression>
-              <Expression name="f54">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 54</Expression>
-              <Expression name="f55">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 55</Expression>
-              <Expression name="f56">(round(56*(clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0))/((0.055)-(0)),0,1)))*(1-(clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)*(3-2*clamp(((([REFERENCE.lsec]%1))-(0.23))/((0.47)-(0.23)),0,1)))))) == 56</Expression>
+              <Expression name="f0">([REFERENCE.lpick_idx]) == 0</Expression>
+              <Expression name="f1">([REFERENCE.lpick_idx]) == 1</Expression>
+              <Expression name="f2">([REFERENCE.lpick_idx]) == 2</Expression>
+              <Expression name="f3">([REFERENCE.lpick_idx]) == 3</Expression>
+              <Expression name="f4">([REFERENCE.lpick_idx]) == 4</Expression>
+              <Expression name="f5">([REFERENCE.lpick_idx]) == 5</Expression>
+              <Expression name="f6">([REFERENCE.lpick_idx]) == 6</Expression>
+              <Expression name="f7">([REFERENCE.lpick_idx]) == 7</Expression>
+              <Expression name="f8">([REFERENCE.lpick_idx]) == 8</Expression>
+              <Expression name="f9">([REFERENCE.lpick_idx]) == 9</Expression>
+              <Expression name="f10">([REFERENCE.lpick_idx]) == 10</Expression>
+              <Expression name="f11">([REFERENCE.lpick_idx]) == 11</Expression>
+              <Expression name="f12">([REFERENCE.lpick_idx]) == 12</Expression>
+              <Expression name="f13">([REFERENCE.lpick_idx]) == 13</Expression>
+              <Expression name="f14">([REFERENCE.lpick_idx]) == 14</Expression>
+              <Expression name="f15">([REFERENCE.lpick_idx]) == 15</Expression>
+              <Expression name="f16">([REFERENCE.lpick_idx]) == 16</Expression>
+              <Expression name="f17">([REFERENCE.lpick_idx]) == 17</Expression>
+              <Expression name="f18">([REFERENCE.lpick_idx]) == 18</Expression>
+              <Expression name="f19">([REFERENCE.lpick_idx]) == 19</Expression>
+              <Expression name="f20">([REFERENCE.lpick_idx]) == 20</Expression>
+              <Expression name="f21">([REFERENCE.lpick_idx]) == 21</Expression>
+              <Expression name="f22">([REFERENCE.lpick_idx]) == 22</Expression>
+              <Expression name="f23">([REFERENCE.lpick_idx]) == 23</Expression>
+              <Expression name="f24">([REFERENCE.lpick_idx]) == 24</Expression>
+              <Expression name="f25">([REFERENCE.lpick_idx]) == 25</Expression>
+              <Expression name="f26">([REFERENCE.lpick_idx]) == 26</Expression>
+              <Expression name="f27">([REFERENCE.lpick_idx]) == 27</Expression>
+              <Expression name="f28">([REFERENCE.lpick_idx]) == 28</Expression>
+              <Expression name="f29">([REFERENCE.lpick_idx]) == 29</Expression>
+              <Expression name="f30">([REFERENCE.lpick_idx]) == 30</Expression>
+              <Expression name="f31">([REFERENCE.lpick_idx]) == 31</Expression>
+              <Expression name="f32">([REFERENCE.lpick_idx]) == 32</Expression>
+              <Expression name="f33">([REFERENCE.lpick_idx]) == 33</Expression>
+              <Expression name="f34">([REFERENCE.lpick_idx]) == 34</Expression>
+              <Expression name="f35">([REFERENCE.lpick_idx]) == 35</Expression>
+              <Expression name="f36">([REFERENCE.lpick_idx]) == 36</Expression>
+              <Expression name="f37">([REFERENCE.lpick_idx]) == 37</Expression>
+              <Expression name="f38">([REFERENCE.lpick_idx]) == 38</Expression>
+              <Expression name="f39">([REFERENCE.lpick_idx]) == 39</Expression>
+              <Expression name="f40">([REFERENCE.lpick_idx]) == 40</Expression>
+              <Expression name="f41">([REFERENCE.lpick_idx]) == 41</Expression>
+              <Expression name="f42">([REFERENCE.lpick_idx]) == 42</Expression>
+              <Expression name="f43">([REFERENCE.lpick_idx]) == 43</Expression>
+              <Expression name="f44">([REFERENCE.lpick_idx]) == 44</Expression>
+              <Expression name="f45">([REFERENCE.lpick_idx]) == 45</Expression>
+              <Expression name="f46">([REFERENCE.lpick_idx]) == 46</Expression>
+              <Expression name="f47">([REFERENCE.lpick_idx]) == 47</Expression>
+              <Expression name="f48">([REFERENCE.lpick_idx]) == 48</Expression>
+              <Expression name="f49">([REFERENCE.lpick_idx]) == 49</Expression>
+              <Expression name="f50">([REFERENCE.lpick_idx]) == 50</Expression>
+              <Expression name="f51">([REFERENCE.lpick_idx]) == 51</Expression>
+              <Expression name="f52">([REFERENCE.lpick_idx]) == 52</Expression>
+              <Expression name="f53">([REFERENCE.lpick_idx]) == 53</Expression>
+              <Expression name="f54">([REFERENCE.lpick_idx]) == 54</Expression>
+              <Expression name="f55">([REFERENCE.lpick_idx]) == 55</Expression>
+              <Expression name="f56">([REFERENCE.lpick_idx]) == 56</Expression>
             </Expressions>
             <Compare expression="f0">
               <PartImage name="Mask" x="219" y="4" width="42" height="48" tintColor="[CONFIGURATION.palette.2]">

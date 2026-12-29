@@ -3,20 +3,20 @@
   "faces": [
     {
       "id": "capstan",
-      "source_sha256": "6fff90a111297d572f3e3202d29db895714422027408fa860938e397f5d92a9a",
+      "source_sha256": "e5ffd455b9afcc15ec1a8973b382087c82b8a50aeb074520125ed0f1ba66d4b0",
       "versions": [
         {
           "wff_version": 2,
           "api_level": 34,
           "status": "unsupported",
-          "reason": "Reference 'lx0' may use its default outside the owner's visible branch. Lowering cannot preserve that conditional dependency.",
+          "reason": "Reference 'la' may use its default outside the owner's visible branch. Lowering cannot preserve that conditional dependency.",
           "diagnostics": [
             {
               "severity": "ERROR",
               "code": "REFERENCE_VISIBILITY",
-              "message": "Reference 'lx0' may use its default outside the owner's visible branch. Lowering cannot preserve that conditional dependency.",
+              "message": "Reference 'la' may use its default outside the owner's visible branch. Lowering cannot preserve that conditional dependency.",
               "count": 1,
-              "location": "WatchFace/Scene/Group[Active]/Group[BeltFill]/PartDraw/Ellipse/Transform"
+              "location": "WatchFace/Scene/Group[Active]/Group[BeltFrame]/Transform"
             }
           ]
         },
@@ -24,14 +24,14 @@
           "wff_version": 3,
           "api_level": 35,
           "status": "unsupported",
-          "reason": "Reference 'lx0' may use its default outside the owner's visible branch. Lowering cannot preserve that conditional dependency.",
+          "reason": "Reference 'la' may use its default outside the owner's visible branch. Lowering cannot preserve that conditional dependency.",
           "diagnostics": [
             {
               "severity": "ERROR",
               "code": "REFERENCE_VISIBILITY",
-              "message": "Reference 'lx0' may use its default outside the owner's visible branch. Lowering cannot preserve that conditional dependency.",
+              "message": "Reference 'la' may use its default outside the owner's visible branch. Lowering cannot preserve that conditional dependency.",
               "count": 1,
-              "location": "WatchFace/Scene/Group[Active]/Group[BeltFill]/PartDraw/Ellipse/Transform"
+              "location": "WatchFace/Scene/Group[Active]/Group[BeltFrame]/Transform"
             }
           ]
         },
@@ -41,7 +41,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "6fff90a111297d572f3e3202d29db895714422027408fa860938e397f5d92a9a"
+          "output_sha256": "e5ffd455b9afcc15ec1a8973b382087c82b8a50aeb074520125ed0f1ba66d4b0"
         },
         {
           "wff_version": 5,
@@ -49,7 +49,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "6fff90a111297d572f3e3202d29db895714422027408fa860938e397f5d92a9a"
+          "output_sha256": "e5ffd455b9afcc15ec1a8973b382087c82b8a50aeb074520125ed0f1ba66d4b0"
         }
       ]
     },
@@ -962,37 +962,60 @@
     },
     {
       "id": "hopper",
-      "source_sha256": "e38dbe62469d1215a4743b0d3b510f50043b6dacfb212db3e55036ee33ac9afc",
+      "source_sha256": "a411b5f79dfd5c08279067779c161da233b82f099d40fadcc6e2ca40ccf33399",
       "versions": [
         {
           "wff_version": 2,
           "api_level": 34,
-          "status": "unsupported",
-          "reason": "Undefined Reference 'hop_t'",
+          "status": "verified_degraded",
+          "reason": "Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
           "diagnostics": [
             {
-              "severity": "ERROR",
-              "code": "REFERENCE_UNDEFINED",
-              "message": "Undefined Reference 'hop_t'",
-              "count": 1,
-              "location": "WatchFace/Scene/Group[Active]/Group[Calendar]/Transform"
+              "severity": "INFO",
+              "code": "REFERENCE_INLINED",
+              "message": "Inlined 121 reference definitions into 601 expressions using guarded localization/visibility and expansion limits.",
+              "count": 121,
+              "location": null
+            },
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 3,
+              "location": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "AUTOSIZE_FALLBACK",
+              "message": "Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+              "count": 2,
+              "location": null
             }
-          ]
+          ],
+          "output_sha256": "59c3daaef0f1680e55e03f5b4c9c82a8b6842601dd104b43a116e0f88e8b2bf1"
         },
         {
           "wff_version": 3,
           "api_level": 35,
-          "status": "unsupported",
-          "reason": "Undefined Reference 'hop_t'",
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [
             {
-              "severity": "ERROR",
-              "code": "REFERENCE_UNDEFINED",
-              "message": "Undefined Reference 'hop_t'",
-              "count": 1,
-              "location": "WatchFace/Scene/Group[Active]/Group[Calendar]/Transform"
+              "severity": "INFO",
+              "code": "REFERENCE_INLINED",
+              "message": "Inlined 121 reference definitions into 601 expressions using guarded localization/visibility and expansion limits.",
+              "count": 121,
+              "location": null
+            },
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 3,
+              "location": null
             }
-          ]
+          ],
+          "output_sha256": "4a568c60e62e950187d4feb9613b3094e99cb23097114ad252cb8a976cc94113"
         },
         {
           "wff_version": 4,
@@ -1000,7 +1023,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "e38dbe62469d1215a4743b0d3b510f50043b6dacfb212db3e55036ee33ac9afc"
+          "output_sha256": "a411b5f79dfd5c08279067779c161da233b82f099d40fadcc6e2ca40ccf33399"
         },
         {
           "wff_version": 5,
@@ -1008,7 +1031,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "e38dbe62469d1215a4743b0d3b510f50043b6dacfb212db3e55036ee33ac9afc"
+          "output_sha256": "a411b5f79dfd5c08279067779c161da233b82f099d40fadcc6e2ca40ccf33399"
         }
       ]
     },
@@ -2055,7 +2078,7 @@
     },
     {
       "id": "pluck",
-      "source_sha256": "5bc2643a4a9f606c08537af89cc99680ae0ef62abdc54a1556d3e36cd63d0809",
+      "source_sha256": "fa8e0a2e8d1978273ba93eea0933b371e1f7689dc08f89e0566942833cb81580",
       "versions": [
         {
           "wff_version": 2,
@@ -2066,8 +2089,8 @@
             {
               "severity": "INFO",
               "code": "REFERENCE_INLINED",
-              "message": "Inlined 152 reference definitions into 567 expressions using guarded localization/visibility and expansion limits.",
-              "count": 152,
+              "message": "Inlined 102 reference definitions into 511 expressions using guarded localization/visibility and expansion limits.",
+              "count": 102,
               "location": null
             },
             {
@@ -2085,7 +2108,7 @@
               "location": null
             }
           ],
-          "output_sha256": "5ccd56c6c9cf7cb7d1785358333f976c43c825df55f60ac737b07fdb230f755d"
+          "output_sha256": "7a097d43134718020713c858d37a301734a8f3f9cfe82506813fc28ff9e23f6f"
         },
         {
           "wff_version": 3,
@@ -2096,8 +2119,8 @@
             {
               "severity": "INFO",
               "code": "REFERENCE_INLINED",
-              "message": "Inlined 152 reference definitions into 567 expressions using guarded localization/visibility and expansion limits.",
-              "count": 152,
+              "message": "Inlined 102 reference definitions into 511 expressions using guarded localization/visibility and expansion limits.",
+              "count": 102,
               "location": null
             },
             {
@@ -2108,7 +2131,7 @@
               "location": null
             }
           ],
-          "output_sha256": "178732d02807d3dbaddbd2ae733f3d42c167cb526b6008d7ab812c5c906b4bea"
+          "output_sha256": "e10c635f4d8067eb2a7a5675ab260bde394b79bac11b8d186ea333d718a6274a"
         },
         {
           "wff_version": 4,
@@ -2116,7 +2139,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "5bc2643a4a9f606c08537af89cc99680ae0ef62abdc54a1556d3e36cd63d0809"
+          "output_sha256": "fa8e0a2e8d1978273ba93eea0933b371e1f7689dc08f89e0566942833cb81580"
         },
         {
           "wff_version": 5,
@@ -2124,7 +2147,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "5bc2643a4a9f606c08537af89cc99680ae0ef62abdc54a1556d3e36cd63d0809"
+          "output_sha256": "fa8e0a2e8d1978273ba93eea0933b371e1f7689dc08f89e0566942833cb81580"
         }
       ]
     },

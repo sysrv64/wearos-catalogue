@@ -88,11 +88,11 @@ letters=json.loads((root/'source/concept/letters.json').read_text())['dot'];scal
 week=['SUN','MON','TUE','WED','THU','FRI','SAT']
 def stringwidth(s):return (sum(letters[c][2]+42 for c in s)-42-letters[s[0]][1][0]-letters[s[-1]][2]+letters[s[-1]][1][2])*scale
 def calendar(p,a):
- g=group(p,'Calendar',0,0,480,480)
+ g=group(p,'Calendar',110,20,260,36)
  if not a:
-  xf(g,'y','([MINUTE]%2)*404')
+  xf(g,'y','20+([MINUTE]%2)*404')
   # exact source smoothstep around opening/reversal
-  t=r('hop_t');u=f'clamp(({t}-0.29)/0.22,0,1)';v=f'clamp(({t}-59.72)/0.28,0,1)'
+  t=r('t');u=f'clamp(({t}-0.29)/0.22,0,1)';v=f'clamp(({t}-59.72)/0.28,0,1)'
   xf(g,'alpha',f'255*{u}*{u}*(3-2*{u})*(1-{v}*{v}*(3-2*{v}))')
  # complete text center: half of opposite width and inter-word gap
  dw=table([stringwidth(s) for s in week],'[DAY_OF_WEEK]',1)
@@ -100,15 +100,14 @@ def calendar(p,a):
  gapw=table([(letters[s[-1]][2]-letters[s[-1]][1][2])*scale for s in week],'[DAY_OF_WEEK]',1)
  gapd=table([letters[f'{d:02}'[0]][1][0]*scale for d in range(1,32)],'[DAY]',1)
  gap=f'({gapw}+{gapd}+{fmt((letters[" "][2]+84)*scale)})'
- g1=group(g,'Weekday',190,25,100,26);xf(g1,'x',f'190-({dd}+{gap})/2');select(g1,'[DAY_OF_WEEK]',1,7,'hopper_day_{}',0,0,100,26,color(7 if a else 0))
- g2=group(g,'Date',190,25,100,26);xf(g2,'x',f'190+({dw}+{gap})/2');select(g2,'[DAY]',1,31,'hopper_date_{}',0,0,100,26,color(7 if a else 0))
+ g1=group(g,'Weekday',80,5,100,26);xf(g1,'x',f'80-({dd}+{gap})/2');select(g1,'[DAY_OF_WEEK]',1,7,'hopper_day_{}',0,0,100,26,color(7 if a else 0))
+ g2=group(g,'Date',80,5,100,26);xf(g2,'x',f'80+({dw}+{gap})/2');select(g2,'[DAY]',1,31,'hopper_date_{}',0,0,100,26,color(7 if a else 0))
 active=group(scene,'Active');variant(active,0)
 ref(active,'t','floor(([SECOND]+[MILLISECOND]/1000)*15)/15')
 digits(active,0)
-# Keep 1x1 Reference carriers in ActiveMath so moving ActiveBall_j groups never shift them.
-amath=group(active,'ActiveMath')
 beads=group(active,'ActiveBeads')
 indices=[]
+t_ref=r('t')
 for j in range(60):
  seq=[(motion[f][j][0],motion[f][j][1]) for f in range(len(motion))]
  idx=compress(seq); indices.append(idx)
@@ -121,12 +120,20 @@ for j in range(60):
    t_i=i/48.0
    tol=.750001 if (abs(seq[i][1])<55 or t_i<0.8 or t_i>59.2) else 2.600001
    assert math.hypot(ex,ey)<=tol, f'Adaptive path exceeded error bound ({math.hypot(ex,ey)} > {tol})'
- for k,c in enumerate('xy'):ref(amath,f'hop_{c}{j}',path_expr([p[k] for p in seq],idx,r('t')))
- # Hoist x/y transforms onto the 20x20 ActiveBall_j group (3x fewer transforms).
+ # Compute exact monotonic state transitions (supply -> transit -> arrived) to avoid
+ # re-evaluating the piecewise y-tree 3 extra times per ball per tick.
+ ys=[p[1] for p in seq]
+ states=[0 if y<-46 else (1 if y<50 else 2) for y in ys]
+ trans=[(f/48.0,states[f]) for f in range(1,len(states)) if states[f]!=states[f-1]]
+ assert len(trans)==2 and [s for _,s in trans]==[1,2], f'Ball {j} non-monotonic: {trans}'
+ t_enter=fmt(trans[0][0],3);t_arrive=fmt(trans[1][0],3)
+ x_expr=path_expr([p[0] for p in seq],idx,t_ref)
+ y_expr=path_expr(ys,idx,t_ref)
+ # Hoist x/y transforms directly onto the 20x20 ActiveBall_j group (no hop_x/hop_y refs).
  g=group(beads,f'ActiveBall_{j}',230,230,20,20)
- xf(g,'x',f'230.4+{r(f"hop_x{j}")}');xf(g,'y',f'230.4+{r(f"hop_y{j}")}*(1-2*([MINUTE]%2))')
+ xf(g,'x',f'230.4+({x_expr})');xf(g,'y',f'230.4+({y_expr})*(1-2*([MINUTE]%2))')
  q=elem(g,'Condition');es=elem(q,'Expressions')
- for name,expr,ink in [('supply',f'{r(f"hop_y{j}")}<-46',4),('transit',f'{r(f"hop_y{j}")}>=-46&&{r(f"hop_y{j}")}<50',1),('arrived',f'{r(f"hop_y{j}")}>=50',0)]:
+ for name,expr,ink in [('supply',f'{t_ref}<{t_enter}',4),('transit',f'{t_ref}>={t_enter}&&{t_ref}<{t_arrive}',1),('arrived',f'{t_ref}>={t_arrive}',0)]:
   elem(es,'Expression',name=name).text=expr
   z=elem(elem(q,'Compare',expression=name),'PartDraw',x=0,y=0,width=20,height=20)
   e=elem(z,'Ellipse',x=0.4,y=0.4,width=19.2,height=19.2);elem(e,'Fill',color=color(ink))
@@ -172,11 +179,12 @@ for minute in range(60):
   elem(s,'Set',name='DAY_OF_WEEK',type='number',value=3);elem(s,'Set',name='DAY',type='number',value=29)
   for name in ['Active','Ambient']:
    elem(s,'Visible',id=name,select=f"//Group[@name='{name}']",count=int(name.upper()==mode))
-  prefix='hop_' if mode=='ACTIVE' else 'hopa_'
+  prefix='hopa_'
   points=amotion[minute]
-  for j in (0,9,23,48,59):
-   for k,c in enumerate('xy'):
-    elem(s,'Reference',name=f'{prefix}{c}{j}',equals=fmt(points[j][k]),epsilon=2.7 if mode=='ACTIVE' else .11)
+  if mode=='AMBIENT':
+   for j in (0,9,23,48,59):
+    for k,c in enumerate('xy'):
+     elem(s,'Reference',name=f'{prefix}{c}{j}',equals=fmt(points[j][k]),epsilon=.11)
   n='ActiveBall_' if mode=='ACTIVE' else 'AmbientBall_'
   counts=[('supply',sum(1 for _,y in points if y<-46)),('arrived',sum(1 for _,y in points if y>=50))] if mode=='ACTIVE' else [('elapsed',minute),('current',1)]
   for branch,count in counts:

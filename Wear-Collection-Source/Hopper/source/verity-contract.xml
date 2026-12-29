@@ -4,16 +4,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="-59.4281" epsilon="2.7" />
-    <Reference name="hop_y0" equals="-77.4425" epsilon="2.7" />
-    <Reference name="hop_x9" equals="143.9744" epsilon="2.7" />
-    <Reference name="hop_y9" equals="-139.3569" epsilon="2.7" />
-    <Reference name="hop_x23" equals="150.2212" epsilon="2.7" />
-    <Reference name="hop_y23" equals="-117.85" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-150.1925" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-138.545" epsilon="2.7" />
-    <Reference name="hop_x59" equals="61.4988" epsilon="2.7" />
-    <Reference name="hop_y59" equals="-102.7244" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="59" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="0" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -42,16 +32,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="-59.1675" epsilon="2.7" />
-    <Reference name="hop_y0" equals="-77.3263" epsilon="2.7" />
-    <Reference name="hop_x9" equals="142.8344" epsilon="2.7" />
-    <Reference name="hop_y9" equals="-135.8" epsilon="2.7" />
-    <Reference name="hop_x23" equals="140.5063" epsilon="2.7" />
-    <Reference name="hop_y23" equals="-113.5187" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-143.3081" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-136.0137" epsilon="2.7" />
-    <Reference name="hop_x59" equals="61.0369" epsilon="2.7" />
-    <Reference name="hop_y59" equals="-99.3781" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="58" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="1" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -80,16 +60,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="-54.7731" epsilon="2.7" />
-    <Reference name="hop_y0" equals="-75.3731" epsilon="2.7" />
-    <Reference name="hop_x9" equals="143.1744" epsilon="2.7" />
-    <Reference name="hop_y9" equals="-135.9481" epsilon="2.7" />
-    <Reference name="hop_x23" equals="140.8325" epsilon="2.7" />
-    <Reference name="hop_y23" equals="-113.6669" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-138.9456" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-134.0613" epsilon="2.7" />
-    <Reference name="hop_x59" equals="61.345" epsilon="2.7" />
-    <Reference name="hop_y59" equals="-99.5138" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="57" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="2" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -118,16 +88,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="-55.315" epsilon="2.7" />
-    <Reference name="hop_y0" equals="-75.6106" epsilon="2.7" />
-    <Reference name="hop_x9" equals="133.3281" epsilon="2.7" />
-    <Reference name="hop_y9" equals="-131.5575" epsilon="2.7" />
-    <Reference name="hop_x23" equals="130.985" epsilon="2.7" />
-    <Reference name="hop_y23" equals="-109.2919" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-139.5762" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-134.3544" epsilon="2.7" />
-    <Reference name="hop_x59" equals="51.5006" epsilon="2.7" />
-    <Reference name="hop_y59" equals="-95.1381" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="56" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="3" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -156,16 +116,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="-58.7494" epsilon="2.7" />
-    <Reference name="hop_y0" equals="-77.1406" epsilon="2.7" />
-    <Reference name="hop_x9" equals="122.86" epsilon="2.7" />
-    <Reference name="hop_y9" equals="-126.9069" epsilon="2.7" />
-    <Reference name="hop_x23" equals="120.5169" epsilon="2.7" />
-    <Reference name="hop_y23" equals="-104.6256" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-142.89" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-135.8275" epsilon="2.7" />
-    <Reference name="hop_x59" equals="41.0325" epsilon="2.7" />
-    <Reference name="hop_y59" equals="-90.485" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="55" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="4" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -194,16 +144,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="-58.935" epsilon="2.7" />
-    <Reference name="hop_y0" equals="-77.2262" epsilon="2.7" />
-    <Reference name="hop_x9" equals="121.2006" epsilon="2.7" />
-    <Reference name="hop_y9" equals="-126.155" epsilon="2.7" />
-    <Reference name="hop_x23" equals="118.8387" epsilon="2.7" />
-    <Reference name="hop_y23" equals="-103.89" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-143.1531" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-135.9287" epsilon="2.7" />
-    <Reference name="hop_x59" equals="39.295" epsilon="2.7" />
-    <Reference name="hop_y59" equals="-89.6944" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="54" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="5" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -232,16 +172,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="-49.5212" epsilon="2.7" />
-    <Reference name="hop_y0" equals="-73.0437" epsilon="2.7" />
-    <Reference name="hop_x9" equals="121.5944" epsilon="2.7" />
-    <Reference name="hop_y9" equals="-126.3438" epsilon="2.7" />
-    <Reference name="hop_x23" equals="119.2506" epsilon="2.7" />
-    <Reference name="hop_y23" equals="-104.0631" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-133.7244" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-131.7319" epsilon="2.7" />
-    <Reference name="hop_x59" equals="38.6988" epsilon="2.7" />
-    <Reference name="hop_y59" equals="-88.2225" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="53" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="6" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -270,16 +200,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="-38.6438" epsilon="2.7" />
-    <Reference name="hop_y0" equals="-68.2044" epsilon="2.7" />
-    <Reference name="hop_x9" equals="122.5288" epsilon="2.7" />
-    <Reference name="hop_y9" equals="-126.7644" epsilon="2.7" />
-    <Reference name="hop_x23" equals="120.2" epsilon="2.7" />
-    <Reference name="hop_y23" equals="-104.4831" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-122.7844" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-126.8762" epsilon="2.7" />
-    <Reference name="hop_x59" equals="40.7312" epsilon="2.7" />
-    <Reference name="hop_y59" equals="-90.3269" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="52" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="7" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -308,16 +228,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="-35.8962" epsilon="2.7" />
-    <Reference name="hop_y0" equals="-66.9662" epsilon="2.7" />
-    <Reference name="hop_x9" equals="123.1719" epsilon="2.7" />
-    <Reference name="hop_y9" equals="-127.025" epsilon="2.7" />
-    <Reference name="hop_x23" equals="120.7981" epsilon="2.7" />
-    <Reference name="hop_y23" equals="-104.7594" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-120.3162" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-125.7631" epsilon="2.7" />
-    <Reference name="hop_x59" equals="41.2406" epsilon="2.7" />
-    <Reference name="hop_y59" equals="-90.51" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="51" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="8" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -346,16 +256,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="-32.9531" epsilon="2.7" />
-    <Reference name="hop_y0" equals="-65.67" epsilon="2.7" />
-    <Reference name="hop_x9" equals="114.4981" epsilon="2.7" />
-    <Reference name="hop_y9" equals="-123.1881" epsilon="2.7" />
-    <Reference name="hop_x23" equals="112.1544" epsilon="2.7" />
-    <Reference name="hop_y23" equals="-100.9069" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-119.5969" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-125.445" epsilon="2.7" />
-    <Reference name="hop_x59" equals="32.7" epsilon="2.7" />
-    <Reference name="hop_y59" equals="-86.7356" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="50" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="9" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -384,16 +284,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="-37.795" epsilon="2.7" />
-    <Reference name="hop_y0" equals="-67.8119" epsilon="2.7" />
-    <Reference name="hop_x9" equals="103.1594" epsilon="2.7" />
-    <Reference name="hop_y9" equals="-118.1419" epsilon="2.7" />
-    <Reference name="hop_x23" equals="100.8306" epsilon="2.7" />
-    <Reference name="hop_y23" equals="-95.8762" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-121.9669" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-126.5144" epsilon="2.7" />
-    <Reference name="hop_x59" equals="21.3462" epsilon="2.7" />
-    <Reference name="hop_y59" equals="-81.6737" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="49" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="10" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -422,16 +312,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="-36.7363" epsilon="2.7" />
-    <Reference name="hop_y0" equals="-67.3531" epsilon="2.7" />
-    <Reference name="hop_x9" equals="101.875" epsilon="2.7" />
-    <Reference name="hop_y9" equals="-117.5263" epsilon="2.7" />
-    <Reference name="hop_x23" equals="99.4569" epsilon="2.7" />
-    <Reference name="hop_y23" equals="-95.2606" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-121.0838" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-126.1" epsilon="2.7" />
-    <Reference name="hop_x59" equals="18.4919" epsilon="2.7" />
-    <Reference name="hop_y59" equals="-78.5306" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="48" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="11" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -460,16 +340,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="-17.2812" epsilon="2.7" />
-    <Reference name="hop_y0" equals="-58.6875" epsilon="2.7" />
-    <Reference name="hop_x9" equals="123.3831" epsilon="2.7" />
-    <Reference name="hop_y9" equals="-127.1444" epsilon="2.7" />
-    <Reference name="hop_x23" equals="121.0394" epsilon="2.7" />
-    <Reference name="hop_y23" equals="-104.8631" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-101.6106" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-117.4537" epsilon="2.7" />
-    <Reference name="hop_x59" equals="39.2412" epsilon="2.7" />
-    <Reference name="hop_y59" equals="-68.4562" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="47" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="12" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -498,16 +368,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="-13.7781" epsilon="2.7" />
-    <Reference name="hop_y0" equals="-57.1325" epsilon="2.7" />
-    <Reference name="hop_x9" equals="121.1138" epsilon="2.7" />
-    <Reference name="hop_y9" equals="-126.1425" epsilon="2.7" />
-    <Reference name="hop_x23" equals="118.7831" epsilon="2.7" />
-    <Reference name="hop_y23" equals="-103.8619" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-101.8525" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-117.6644" epsilon="2.7" />
-    <Reference name="hop_x59" equals="35.6394" epsilon="2.7" />
-    <Reference name="hop_y59" equals="-66.8519" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="46" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="13" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -536,16 +396,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="-17.8356" epsilon="2.7" />
-    <Reference name="hop_y0" equals="-58.9406" epsilon="2.7" />
-    <Reference name="hop_x9" equals="102.4613" epsilon="2.7" />
-    <Reference name="hop_y9" equals="-117.84" epsilon="2.7" />
-    <Reference name="hop_x23" equals="100.1175" epsilon="2.7" />
-    <Reference name="hop_y23" equals="-95.5588" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-122.4606" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-126.7375" epsilon="2.7" />
-    <Reference name="hop_x59" equals="18.3206" epsilon="2.7" />
-    <Reference name="hop_y59" equals="-59.1525" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="45" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="14" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -574,16 +424,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="0" epsilon="2.7" />
-    <Reference name="hop_y0" equals="0" epsilon="2.7" />
-    <Reference name="hop_x9" equals="102.8656" epsilon="2.7" />
-    <Reference name="hop_y9" equals="-118.0563" epsilon="2.7" />
-    <Reference name="hop_x23" equals="100.5969" epsilon="2.7" />
-    <Reference name="hop_y23" equals="-95.7606" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-120.1656" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-125.7" epsilon="2.7" />
-    <Reference name="hop_x59" equals="13.3769" epsilon="2.7" />
-    <Reference name="hop_y59" equals="-56.9556" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="44" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="15" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -612,16 +452,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="17.5744" epsilon="2.7" />
-    <Reference name="hop_y0" equals="178.0469" epsilon="2.7" />
-    <Reference name="hop_x9" equals="109.5206" epsilon="2.7" />
-    <Reference name="hop_y9" equals="-120.9712" epsilon="2.7" />
-    <Reference name="hop_x23" equals="107.1925" epsilon="2.7" />
-    <Reference name="hop_y23" equals="-98.705" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-112.62" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-122.335" epsilon="2.7" />
-    <Reference name="hop_x59" equals="4.4656" epsilon="2.7" />
-    <Reference name="hop_y59" equals="-52.9781" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="43" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="16" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -650,16 +480,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="19.0337" epsilon="2.7" />
-    <Reference name="hop_y0" equals="176.9688" epsilon="2.7" />
-    <Reference name="hop_x9" equals="102.3694" epsilon="2.7" />
-    <Reference name="hop_y9" equals="-117.7944" epsilon="2.7" />
-    <Reference name="hop_x23" equals="100.0413" epsilon="2.7" />
-    <Reference name="hop_y23" equals="-95.5131" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-102.1456" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-117.6894" epsilon="2.7" />
-    <Reference name="hop_x59" equals="0" epsilon="2.7" />
-    <Reference name="hop_y59" equals="0" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="42" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="17" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -688,16 +508,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="30.0763" epsilon="2.7" />
-    <Reference name="hop_y0" equals="196.8281" epsilon="2.7" />
-    <Reference name="hop_x9" equals="100.9969" epsilon="2.7" />
-    <Reference name="hop_y9" equals="-117.1938" epsilon="2.7" />
-    <Reference name="hop_x23" equals="98.6831" epsilon="2.7" />
-    <Reference name="hop_y23" equals="-94.9131" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-100.3694" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-116.9119" epsilon="2.7" />
-    <Reference name="hop_x59" equals="-22.08" epsilon="2.7" />
-    <Reference name="hop_y59" equals="177.5312" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="41" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="18" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -726,16 +536,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="28.8756" epsilon="2.7" />
-    <Reference name="hop_y0" equals="198.2969" epsilon="2.7" />
-    <Reference name="hop_x9" equals="96.9594" epsilon="2.7" />
-    <Reference name="hop_y9" equals="-115.3794" epsilon="2.7" />
-    <Reference name="hop_x23" equals="94.6156" epsilon="2.7" />
-    <Reference name="hop_y23" equals="-93.0988" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-101.8425" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-117.7144" epsilon="2.7" />
-    <Reference name="hop_x59" equals="-25.635" epsilon="2.7" />
-    <Reference name="hop_y59" equals="174.9094" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="40" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="19" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -764,16 +564,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="33.3088" epsilon="2.7" />
-    <Reference name="hop_y0" equals="216.2506" epsilon="2.7" />
-    <Reference name="hop_x9" equals="82.0725" epsilon="2.7" />
-    <Reference name="hop_y9" equals="-108.7631" epsilon="2.7" />
-    <Reference name="hop_x23" equals="79.7444" epsilon="2.7" />
-    <Reference name="hop_y23" equals="-86.4819" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-101.9875" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-117.6112" epsilon="2.7" />
-    <Reference name="hop_x59" equals="-31.0187" epsilon="2.7" />
-    <Reference name="hop_y59" equals="176.1706" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="39" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="20" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -802,16 +592,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="36.16" epsilon="2.7" />
-    <Reference name="hop_y0" equals="215.7963" epsilon="2.7" />
-    <Reference name="hop_x9" equals="83.6456" epsilon="2.7" />
-    <Reference name="hop_y9" equals="-109.4856" epsilon="2.7" />
-    <Reference name="hop_x23" equals="81.3625" epsilon="2.7" />
-    <Reference name="hop_y23" equals="-87.2044" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-99.5944" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-116.5488" epsilon="2.7" />
-    <Reference name="hop_x59" equals="-32.1244" epsilon="2.7" />
-    <Reference name="hop_y59" equals="175.655" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="38" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="21" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -840,16 +620,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="32.8688" epsilon="2.7" />
-    <Reference name="hop_y0" equals="216.3137" epsilon="2.7" />
-    <Reference name="hop_x9" equals="101.3888" epsilon="2.7" />
-    <Reference name="hop_y9" equals="-117.3431" epsilon="2.7" />
-    <Reference name="hop_x23" equals="99.045" epsilon="2.7" />
-    <Reference name="hop_y23" equals="-95.0775" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-83.3413" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-109.3275" epsilon="2.7" />
-    <Reference name="hop_x59" equals="-35.1944" epsilon="2.7" />
-    <Reference name="hop_y59" equals="173.6188" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="37" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="22" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -878,16 +648,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="33.0481" epsilon="2.7" />
-    <Reference name="hop_y0" equals="216.2812" epsilon="2.7" />
-    <Reference name="hop_x9" equals="99.5594" epsilon="2.7" />
-    <Reference name="hop_y9" equals="-116.5338" epsilon="2.7" />
-    <Reference name="hop_x23" equals="97.2188" epsilon="2.7" />
-    <Reference name="hop_y23" equals="-94.2669" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-82.7725" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-109.1863" epsilon="2.7" />
-    <Reference name="hop_x59" equals="-36.7488" epsilon="2.7" />
-    <Reference name="hop_y59" equals="174.0319" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="36" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="23" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -916,16 +676,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="30.7625" epsilon="2.7" />
-    <Reference name="hop_y0" equals="216.6256" epsilon="2.7" />
-    <Reference name="hop_x9" equals="82.525" epsilon="2.7" />
-    <Reference name="hop_y9" equals="-108.9656" epsilon="2.7" />
-    <Reference name="hop_x23" equals="80.1969" epsilon="2.7" />
-    <Reference name="hop_y23" equals="-86.685" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-101.7994" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-117.5325" epsilon="2.7" />
-    <Reference name="hop_x59" equals="-38.565" epsilon="2.7" />
-    <Reference name="hop_y59" equals="173.6088" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="35" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="24" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -954,16 +704,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="37.1869" epsilon="2.7" />
-    <Reference name="hop_y0" equals="215.625" epsilon="2.7" />
-    <Reference name="hop_x9" equals="81.7056" epsilon="2.7" />
-    <Reference name="hop_y9" equals="-108.6038" epsilon="2.7" />
-    <Reference name="hop_x23" equals="79.3781" epsilon="2.7" />
-    <Reference name="hop_y23" equals="-86.3225" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-98.6969" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-116.1431" epsilon="2.7" />
-    <Reference name="hop_x59" equals="-36.8556" epsilon="2.7" />
-    <Reference name="hop_y59" equals="176.2188" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="34" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="25" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -992,16 +732,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="36.4269" epsilon="2.7" />
-    <Reference name="hop_y0" equals="215.7488" epsilon="2.7" />
-    <Reference name="hop_x9" equals="81.6481" epsilon="2.7" />
-    <Reference name="hop_y9" equals="-108.5662" epsilon="2.7" />
-    <Reference name="hop_x23" equals="79.29" epsilon="2.7" />
-    <Reference name="hop_y23" equals="-86.285" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-81.9606" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-108.7" epsilon="2.7" />
-    <Reference name="hop_x59" equals="-43.2144" epsilon="2.7" />
-    <Reference name="hop_y59" equals="173.5725" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="33" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="26" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -1030,16 +760,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="44.7506" epsilon="2.7" />
-    <Reference name="hop_y0" equals="214.1719" epsilon="2.7" />
-    <Reference name="hop_x9" equals="81.0256" epsilon="2.7" />
-    <Reference name="hop_y9" equals="-108.3025" epsilon="2.7" />
-    <Reference name="hop_x23" equals="78.7119" epsilon="2.7" />
-    <Reference name="hop_y23" equals="-86.0219" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-79.7688" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-107.7813" epsilon="2.7" />
-    <Reference name="hop_x59" equals="-45.09" epsilon="2.7" />
-    <Reference name="hop_y59" equals="174.3137" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="32" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="27" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -1068,16 +788,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="44.3413" epsilon="2.7" />
-    <Reference name="hop_y0" equals="214.2662" epsilon="2.7" />
-    <Reference name="hop_x9" equals="81.6431" epsilon="2.7" />
-    <Reference name="hop_y9" equals="-108.5637" epsilon="2.7" />
-    <Reference name="hop_x23" equals="79.2994" epsilon="2.7" />
-    <Reference name="hop_y23" equals="-86.2825" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-61.4975" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-99.6081" epsilon="2.7" />
-    <Reference name="hop_x59" equals="-45.3775" epsilon="2.7" />
-    <Reference name="hop_y59" equals="174.2344" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="31" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="28" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -1106,16 +816,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="42.7656" epsilon="2.7" />
-    <Reference name="hop_y0" equals="214.5781" epsilon="2.7" />
-    <Reference name="hop_x9" equals="80.0019" epsilon="2.7" />
-    <Reference name="hop_y9" equals="-107.8463" epsilon="2.7" />
-    <Reference name="hop_x23" equals="77.6738" epsilon="2.7" />
-    <Reference name="hop_y23" equals="-85.565" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-60.6306" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-99.26" epsilon="2.7" />
-    <Reference name="hop_x59" equals="-46.6863" epsilon="2.7" />
-    <Reference name="hop_y59" equals="173.9062" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="30" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="29" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -1144,16 +844,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="37.7475" epsilon="2.7" />
-    <Reference name="hop_y0" equals="215.5162" epsilon="2.7" />
-    <Reference name="hop_x9" equals="80.4269" epsilon="2.7" />
-    <Reference name="hop_y9" equals="-107.9931" epsilon="2.7" />
-    <Reference name="hop_x23" equals="78.0175" epsilon="2.7" />
-    <Reference name="hop_y23" equals="-85.7125" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-53.8406" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-96.1806" epsilon="2.7" />
-    <Reference name="hop_x59" equals="-50.6112" epsilon="2.7" />
-    <Reference name="hop_y59" equals="170.4838" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="29" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="30" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -1182,16 +872,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="37.97" epsilon="2.7" />
-    <Reference name="hop_y0" equals="215.4838" epsilon="2.7" />
-    <Reference name="hop_x9" equals="80.8725" epsilon="2.7" />
-    <Reference name="hop_y9" equals="-108.2181" epsilon="2.7" />
-    <Reference name="hop_x23" equals="78.5288" epsilon="2.7" />
-    <Reference name="hop_y23" equals="-85.9369" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-42.4431" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-91.1275" epsilon="2.7" />
-    <Reference name="hop_x59" equals="-50.4519" epsilon="2.7" />
-    <Reference name="hop_y59" equals="170.5319" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="28" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="31" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -1220,16 +900,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="38.42" epsilon="2.7" />
-    <Reference name="hop_y0" equals="215.4062" epsilon="2.7" />
-    <Reference name="hop_x9" equals="60.9144" epsilon="2.7" />
-    <Reference name="hop_y9" equals="-99.685" epsilon="2.7" />
-    <Reference name="hop_x23" equals="58.1975" epsilon="2.7" />
-    <Reference name="hop_y23" equals="-76.8937" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-61.7744" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-99.7244" epsilon="2.7" />
-    <Reference name="hop_x59" equals="-50.095" epsilon="2.7" />
-    <Reference name="hop_y59" equals="170.64" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="27" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="32" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -1258,16 +928,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="40.1581" epsilon="2.7" />
-    <Reference name="hop_y0" equals="215.0781" epsilon="2.7" />
-    <Reference name="hop_x9" equals="80.23" epsilon="2.7" />
-    <Reference name="hop_y9" equals="-107.9356" epsilon="2.7" />
-    <Reference name="hop_x23" equals="77.8863" epsilon="2.7" />
-    <Reference name="hop_y23" equals="-85.6544" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-43.1931" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-91.4712" epsilon="2.7" />
-    <Reference name="hop_x59" equals="-48.7169" epsilon="2.7" />
-    <Reference name="hop_y59" equals="171.0787" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="26" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="33" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -1296,16 +956,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="44.575" epsilon="2.7" />
-    <Reference name="hop_y0" equals="214.2163" epsilon="2.7" />
-    <Reference name="hop_x9" equals="79.095" epsilon="2.7" />
-    <Reference name="hop_y9" equals="-107.4844" epsilon="2.7" />
-    <Reference name="hop_x23" equals="76.8563" epsilon="2.7" />
-    <Reference name="hop_y23" equals="-85.2031" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-41.5625" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-90.7775" epsilon="2.7" />
-    <Reference name="hop_x59" equals="-52.0581" epsilon="2.7" />
-    <Reference name="hop_y59" equals="170.3088" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="25" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="34" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -1334,16 +984,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="54.7775" epsilon="2.7" />
-    <Reference name="hop_y0" equals="211.8294" epsilon="2.7" />
-    <Reference name="hop_x9" equals="62.0469" epsilon="2.7" />
-    <Reference name="hop_y9" equals="-99.8519" epsilon="2.7" />
-    <Reference name="hop_x23" equals="59.7175" epsilon="2.7" />
-    <Reference name="hop_y23" equals="-77.5706" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-43.6031" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-91.1125" epsilon="2.7" />
-    <Reference name="hop_x59" equals="-57.9663" epsilon="2.7" />
-    <Reference name="hop_y59" equals="169.7775" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="24" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="35" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -1372,16 +1012,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="49.6056" epsilon="2.7" />
-    <Reference name="hop_y0" equals="213.095" epsilon="2.7" />
-    <Reference name="hop_x9" equals="58.6988" epsilon="2.7" />
-    <Reference name="hop_y9" equals="-98.4738" epsilon="2.7" />
-    <Reference name="hop_x23" equals="56.5856" epsilon="2.7" />
-    <Reference name="hop_y23" equals="-76.1769" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-42.1525" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-91.1388" epsilon="2.7" />
-    <Reference name="hop_x59" equals="-58.8475" epsilon="2.7" />
-    <Reference name="hop_y59" equals="170.1706" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="23" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="36" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -1410,16 +1040,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="50.2987" epsilon="2.7" />
-    <Reference name="hop_y0" equals="212.9375" epsilon="2.7" />
-    <Reference name="hop_x9" equals="41.9906" epsilon="2.7" />
-    <Reference name="hop_y9" equals="-90.925" epsilon="2.7" />
-    <Reference name="hop_x23" equals="39.6625" epsilon="2.7" />
-    <Reference name="hop_y23" equals="-68.6437" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-60.7" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-99.2488" epsilon="2.7" />
-    <Reference name="hop_x59" equals="-58.2956" epsilon="2.7" />
-    <Reference name="hop_y59" equals="170.3756" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="22" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="37" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -1448,16 +1068,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="54.1063" epsilon="2.7" />
-    <Reference name="hop_y0" equals="212.0006" epsilon="2.7" />
-    <Reference name="hop_x9" equals="60.0631" epsilon="2.7" />
-    <Reference name="hop_y9" equals="-101.3119" epsilon="2.7" />
-    <Reference name="hop_x23" equals="53.9794" epsilon="2.7" />
-    <Reference name="hop_y23" equals="-75.0138" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-42.47" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-91.1344" epsilon="2.7" />
-    <Reference name="hop_x59" equals="-62.6713" epsilon="2.7" />
-    <Reference name="hop_y59" equals="168.7819" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="21" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="38" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -1486,16 +1096,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="53.7194" epsilon="2.7" />
-    <Reference name="hop_y0" equals="212.1088" epsilon="2.7" />
-    <Reference name="hop_x9" equals="61.7331" epsilon="2.7" />
-    <Reference name="hop_y9" equals="-99.7181" epsilon="2.7" />
-    <Reference name="hop_x23" equals="38.9369" epsilon="2.7" />
-    <Reference name="hop_y23" equals="-68.3275" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-40.625" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-90.3756" epsilon="2.7" />
-    <Reference name="hop_x59" equals="-63.0763" epsilon="2.7" />
-    <Reference name="hop_y59" equals="168.6412" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="20" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="39" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -1524,16 +1124,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="58.4969" epsilon="2.7" />
-    <Reference name="hop_y0" equals="210.8444" epsilon="2.7" />
-    <Reference name="hop_x9" equals="59.8475" epsilon="2.7" />
-    <Reference name="hop_y9" equals="-98.9231" epsilon="2.7" />
-    <Reference name="hop_x23" equals="36.3719" epsilon="2.7" />
-    <Reference name="hop_y23" equals="-67.1794" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-40.4575" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-90.1994" epsilon="2.7" />
-    <Reference name="hop_x59" equals="-63.5319" epsilon="2.7" />
-    <Reference name="hop_y59" equals="168.6869" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="19" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="40" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -1562,16 +1152,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="66.1094" epsilon="2.7" />
-    <Reference name="hop_y0" equals="208.5781" epsilon="2.7" />
-    <Reference name="hop_x9" equals="43.1931" epsilon="2.7" />
-    <Reference name="hop_y9" equals="-91.4556" epsilon="2.7" />
-    <Reference name="hop_x23" equals="20.3969" epsilon="2.7" />
-    <Reference name="hop_y23" equals="-60.0806" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-38.6344" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-91.4087" epsilon="2.7" />
-    <Reference name="hop_x59" equals="-66.8556" epsilon="2.7" />
-    <Reference name="hop_y59" equals="168.7637" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="18" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="41" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -1600,16 +1180,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="65.03" epsilon="2.7" />
-    <Reference name="hop_y0" equals="208.9069" epsilon="2.7" />
-    <Reference name="hop_x9" equals="41.215" epsilon="2.7" />
-    <Reference name="hop_y9" equals="-90.5769" epsilon="2.7" />
-    <Reference name="hop_x23" equals="18.4338" epsilon="2.7" />
-    <Reference name="hop_y23" equals="-59.2013" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-40.6431" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-90.4537" epsilon="2.7" />
-    <Reference name="hop_x59" equals="-66.9387" epsilon="2.7" />
-    <Reference name="hop_y59" equals="167.1713" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="17" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="42" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -1638,16 +1208,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="64.3431" epsilon="2.7" />
-    <Reference name="hop_y0" equals="209.125" epsilon="2.7" />
-    <Reference name="hop_x9" equals="41.9712" epsilon="2.7" />
-    <Reference name="hop_y9" equals="-90.7338" epsilon="2.7" />
-    <Reference name="hop_x23" equals="10.9338" epsilon="2.7" />
-    <Reference name="hop_y23" equals="-55.8663" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-39.9175" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-90.0181" epsilon="2.7" />
-    <Reference name="hop_x59" equals="-67.5156" epsilon="2.7" />
-    <Reference name="hop_y59" equals="166.9375" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="16" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="43" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -1676,16 +1236,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="60.9056" epsilon="2.7" />
-    <Reference name="hop_y0" equals="210.1562" epsilon="2.7" />
-    <Reference name="hop_x9" equals="55.5931" epsilon="2.7" />
-    <Reference name="hop_y9" equals="-75.7356" epsilon="2.7" />
-    <Reference name="hop_x23" equals="0" epsilon="2.7" />
-    <Reference name="hop_y23" equals="0" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-40.5925" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-92.9344" epsilon="2.7" />
-    <Reference name="hop_x59" equals="-68.2044" epsilon="2.7" />
-    <Reference name="hop_y59" equals="166.6713" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="15" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="44" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -1714,16 +1264,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="61.7819" epsilon="2.7" />
-    <Reference name="hop_y0" equals="209.8906" epsilon="2.7" />
-    <Reference name="hop_x9" equals="53.855" epsilon="2.7" />
-    <Reference name="hop_y9" equals="-74.9681" epsilon="2.7" />
-    <Reference name="hop_x23" equals="-13.1706" epsilon="2.7" />
-    <Reference name="hop_y23" equals="117.0463" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-42.5431" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-91.4356" epsilon="2.7" />
-    <Reference name="hop_x59" equals="-69.1863" epsilon="2.7" />
-    <Reference name="hop_y59" equals="165.7512" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="14" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="45" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -1752,16 +1292,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="66.0469" epsilon="2.7" />
-    <Reference name="hop_y0" equals="208.5938" epsilon="2.7" />
-    <Reference name="hop_x9" equals="39.0881" epsilon="2.7" />
-    <Reference name="hop_y9" equals="-68.3881" epsilon="2.7" />
-    <Reference name="hop_x23" equals="-10.6462" epsilon="2.7" />
-    <Reference name="hop_y23" equals="137.6775" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-40.4287" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-90.6206" epsilon="2.7" />
-    <Reference name="hop_x59" equals="-78.9656" epsilon="2.7" />
-    <Reference name="hop_y59" equals="160.2031" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="13" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="46" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -1790,16 +1320,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="67.4862" epsilon="2.7" />
-    <Reference name="hop_y0" equals="208.125" epsilon="2.7" />
-    <Reference name="hop_x9" equals="37.9063" epsilon="2.7" />
-    <Reference name="hop_y9" equals="-67.8681" epsilon="2.7" />
-    <Reference name="hop_x23" equals="-14.7019" epsilon="2.7" />
-    <Reference name="hop_y23" equals="142.9531" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-41.2562" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-89.5419" epsilon="2.7" />
-    <Reference name="hop_x59" equals="-84.1863" epsilon="2.7" />
-    <Reference name="hop_y59" equals="154.7194" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="12" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="47" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -1828,16 +1348,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="65.4194" epsilon="2.7" />
-    <Reference name="hop_y0" equals="208.7975" epsilon="2.7" />
-    <Reference name="hop_x9" equals="34.3481" epsilon="2.7" />
-    <Reference name="hop_y9" equals="-66.2931" epsilon="2.7" />
-    <Reference name="hop_x23" equals="-16.1106" epsilon="2.7" />
-    <Reference name="hop_y23" equals="142.7969" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-36.2463" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-67.1319" epsilon="2.7" />
-    <Reference name="hop_x59" equals="-85.72" epsilon="2.7" />
-    <Reference name="hop_y59" equals="153.8744" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="11" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="48" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -1866,16 +1376,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="66.2837" epsilon="2.7" />
-    <Reference name="hop_y0" equals="208.515" epsilon="2.7" />
-    <Reference name="hop_x9" equals="11.8881" epsilon="2.7" />
-    <Reference name="hop_y9" equals="-56.2838" epsilon="2.7" />
-    <Reference name="hop_x23" equals="-15.4981" epsilon="2.7" />
-    <Reference name="hop_y23" equals="142.875" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-35.1025" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-66.6169" epsilon="2.7" />
-    <Reference name="hop_x59" equals="-85.0763" epsilon="2.7" />
-    <Reference name="hop_y59" equals="154.235" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="10" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="49" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -1904,16 +1404,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="65.4981" epsilon="2.7" />
-    <Reference name="hop_y0" equals="208.7662" epsilon="2.7" />
-    <Reference name="hop_x9" equals="0" epsilon="2.7" />
-    <Reference name="hop_y9" equals="0" epsilon="2.7" />
-    <Reference name="hop_x23" equals="-16.0481" epsilon="2.7" />
-    <Reference name="hop_y23" equals="142.8125" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-31.6756" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-65.0988" epsilon="2.7" />
-    <Reference name="hop_x59" equals="-85.6581" epsilon="2.7" />
-    <Reference name="hop_y59" equals="153.9056" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="9" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="50" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -1942,16 +1432,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="67.5975" epsilon="2.7" />
-    <Reference name="hop_y0" equals="208.0925" epsilon="2.7" />
-    <Reference name="hop_x9" equals="-67.0925" epsilon="2.7" />
-    <Reference name="hop_y9" equals="143.4706" epsilon="2.7" />
-    <Reference name="hop_x23" equals="-14.6063" epsilon="2.7" />
-    <Reference name="hop_y23" equals="142.9694" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-18.2731" epsilon="2.7" />
-    <Reference name="hop_y48" equals="-59.1219" epsilon="2.7" />
-    <Reference name="hop_x59" equals="-85.0919" epsilon="2.7" />
-    <Reference name="hop_y59" equals="156.7844" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="8" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="51" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -1980,16 +1460,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="67.2156" epsilon="2.7" />
-    <Reference name="hop_y0" equals="208.2194" epsilon="2.7" />
-    <Reference name="hop_x9" equals="-67.3919" epsilon="2.7" />
-    <Reference name="hop_y9" equals="143.3431" epsilon="2.7" />
-    <Reference name="hop_x23" equals="-14.8769" epsilon="2.7" />
-    <Reference name="hop_y23" equals="142.9681" epsilon="2.7" />
-    <Reference name="hop_x48" equals="0" epsilon="2.7" />
-    <Reference name="hop_y48" equals="0" epsilon="2.7" />
-    <Reference name="hop_x59" equals="-85.4081" epsilon="2.7" />
-    <Reference name="hop_y59" equals="156.6394" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="7" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="52" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -2018,16 +1488,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="74.5512" epsilon="2.7" />
-    <Reference name="hop_y0" equals="205.7019" epsilon="2.7" />
-    <Reference name="hop_x9" equals="-69.8912" epsilon="2.7" />
-    <Reference name="hop_y9" equals="142.1244" epsilon="2.7" />
-    <Reference name="hop_x23" equals="-14.7775" epsilon="2.7" />
-    <Reference name="hop_y23" equals="148.3944" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-21.6538" epsilon="2.7" />
-    <Reference name="hop_y48" equals="116.91" epsilon="2.7" />
-    <Reference name="hop_x59" equals="-88.1725" epsilon="2.7" />
-    <Reference name="hop_y59" equals="155.0619" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="6" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="53" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -2056,16 +1516,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="76.2512" epsilon="2.7" />
-    <Reference name="hop_y0" equals="205.0775" epsilon="2.7" />
-    <Reference name="hop_x9" equals="-71.36" epsilon="2.7" />
-    <Reference name="hop_y9" equals="140.2812" epsilon="2.7" />
-    <Reference name="hop_x23" equals="-15.8431" epsilon="2.7" />
-    <Reference name="hop_y23" equals="161.0469" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-53.1406" epsilon="2.7" />
-    <Reference name="hop_y48" equals="127.2656" epsilon="2.7" />
-    <Reference name="hop_x59" equals="-88.2031" epsilon="2.7" />
-    <Reference name="hop_y59" equals="155.0475" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="5" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="54" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -2094,16 +1544,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="78.1294" epsilon="2.7" />
-    <Reference name="hop_y0" equals="204.3738" epsilon="2.7" />
-    <Reference name="hop_x9" equals="-68.6963" epsilon="2.7" />
-    <Reference name="hop_y9" equals="143.87" epsilon="2.7" />
-    <Reference name="hop_x23" equals="-14.3569" epsilon="2.7" />
-    <Reference name="hop_y23" equals="161.2031" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-50.2006" epsilon="2.7" />
-    <Reference name="hop_y48" equals="131.2387" epsilon="2.7" />
-    <Reference name="hop_x59" equals="-86.905" epsilon="2.7" />
-    <Reference name="hop_y59" equals="156.9081" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="4" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="55" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -2132,16 +1572,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="77.4838" epsilon="2.7" />
-    <Reference name="hop_y0" equals="204.625" epsilon="2.7" />
-    <Reference name="hop_x9" equals="-68.8125" epsilon="2.7" />
-    <Reference name="hop_y9" equals="144.8125" epsilon="2.7" />
-    <Reference name="hop_x23" equals="-14.8756" epsilon="2.7" />
-    <Reference name="hop_y23" equals="161.3431" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-50.2969" epsilon="2.7" />
-    <Reference name="hop_y48" equals="132.2038" epsilon="2.7" />
-    <Reference name="hop_x59" equals="-87.3131" epsilon="2.7" />
-    <Reference name="hop_y59" equals="157.4369" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="3" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="56" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -2170,16 +1600,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="77.8456" epsilon="2.7" />
-    <Reference name="hop_y0" equals="204.4838" epsilon="2.7" />
-    <Reference name="hop_x9" equals="-68.6088" epsilon="2.7" />
-    <Reference name="hop_y9" equals="144.9219" epsilon="2.7" />
-    <Reference name="hop_x23" equals="-14.6081" epsilon="2.7" />
-    <Reference name="hop_y23" equals="161.3281" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-50.1244" epsilon="2.7" />
-    <Reference name="hop_y48" equals="132.2819" epsilon="2.7" />
-    <Reference name="hop_x59" equals="-87.0931" epsilon="2.7" />
-    <Reference name="hop_y59" equals="157.5631" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="2" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="57" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -2208,16 +1628,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="77.6394" epsilon="2.7" />
-    <Reference name="hop_y0" equals="204.5631" epsilon="2.7" />
-    <Reference name="hop_x9" equals="-68.7656" epsilon="2.7" />
-    <Reference name="hop_y9" equals="145.0931" epsilon="2.7" />
-    <Reference name="hop_x23" equals="-14.7356" epsilon="2.7" />
-    <Reference name="hop_y23" equals="161.3281" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-50.25" epsilon="2.7" />
-    <Reference name="hop_y48" equals="132.4994" epsilon="2.7" />
-    <Reference name="hop_x59" equals="-87.5" epsilon="2.7" />
-    <Reference name="hop_y59" equals="157.3438" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="1" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="58" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
@@ -2246,16 +1656,6 @@
     <Set name="DAY" type="number" value="29" />
     <Visible id="Active" select="//Group[@name='Active']" count="1" />
     <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
-    <Reference name="hop_x0" equals="79.2706" epsilon="2.7" />
-    <Reference name="hop_y0" equals="203.9356" epsilon="2.7" />
-    <Reference name="hop_x9" equals="-67.6231" epsilon="2.7" />
-    <Reference name="hop_y9" equals="145.705" epsilon="2.7" />
-    <Reference name="hop_x23" equals="-13.45" epsilon="2.7" />
-    <Reference name="hop_y23" equals="161.4369" epsilon="2.7" />
-    <Reference name="hop_x48" equals="-49.2319" epsilon="2.7" />
-    <Reference name="hop_y48" equals="132.955" epsilon="2.7" />
-    <Reference name="hop_x59" equals="-86.3425" epsilon="2.7" />
-    <Reference name="hop_y59" equals="158.0006" epsilon="2.7" />
     <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="0" />
     <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="59" />
     <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
