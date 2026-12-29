@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="app_name">Sunshift</string>
+  <string name="palette">Palette</string>
+  <string name="dark">Midnight blue</string>
+  <string name="light">Ice</string>
+  <string name="graphite">Graphite</string>
+  <string name="sandstone">Sandstone</string>
+  <string name="orientation">Dial orientation</string>
+  <string name="south">North at bottom</string>
+  <string name="north">North at top</string>
+  <string name="seconds">Seconds hand</string>
+  <string name="seconds_on">Show seconds</string>
+  <string name="seconds_off">Hide seconds</string>
+  <string name="solar_readouts">Solar readouts</string>
+  <string name="readouts_on">Show altitude and sunset</string>
+  <string name="readouts_off">Hide altitude and sunset</string>
+  <string name="optional_data">Optional data</string>
+  <string name="palette_extra_palette_violet">Violet dusk</string>
+  <string name="palette_extra_palette_forest">Forest dawn</string>
+  <string name="region_solar_location">Solar reference city</string>
+  <string name="region_solar_location_auto">Automatic reference city</string>
+  <string name="region_solar_location_none">No solar location</string>
+  <string name="region_solar_location_london">London</string>
+  <string name="region_solar_location_berlin">Berlin</string>
+  <string name="region_solar_location_new_york">New York</string>
+  <string name="region_solar_location_los_angeles">Los Angeles</string>
+  <string name="region_solar_location_almaty">Almaty</string>
+  <string name="region_solar_location_dubai">Dubai</string>
+  <string name="region_solar_location_delhi">Delhi</string>
+  <string name="region_solar_location_tokyo">Tokyo</string>
+  <string name="region_solar_location_sydney">Sydney</string>
+  <string name="region_solar_location_cape_town">Cape Town</string>
+  <string name="region_solar_location_sao_paulo">São Paulo</string>
+  <string name="region_solar_location_reykjavik">Reykjavik</string>
+</resources>

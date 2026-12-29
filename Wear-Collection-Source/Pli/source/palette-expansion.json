@@ -1,0 +1,43 @@
+{
+  "settings": [
+    {
+      "id": "pigment",
+      "options": [
+        [
+          "violet",
+          "Violet ink",
+          -82
+        ],
+        [
+          "ochre",
+          "Ochre ink",
+          57
+        ]
+      ],
+      "mode": "branch",
+      "filter_art": true,
+      "custom_mode": false
+    },
+    {
+      "id": "paper",
+      "mode": "branch",
+      "options": [
+        [
+          "rose_paper",
+          "Rose paper",
+          -38
+        ],
+        [
+          "mint_paper",
+          "Mint paper",
+          70
+        ]
+      ],
+      "filter_art": true
+    }
+  ],
+  "roles": [],
+  "independent": false,
+  "role_labels": [],
+  "native_presets": []
+}

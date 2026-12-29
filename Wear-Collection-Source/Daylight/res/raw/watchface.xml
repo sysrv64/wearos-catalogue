@@ -1,0 +1,2259 @@
+<WatchFace width="480" height="480">
+  <Metadata key="CLOCK_TYPE" value="DIGITAL" />
+  <Metadata key="PREVIEW_TIME" value="10:09:30" />
+  <UserConfigurations>
+    <ColorConfiguration id="palette" displayName="palette" defaultValue="c0">
+      <ColorOption id="c0" displayName="tone_0" colors="#FFF2DC #FFAD7B #FFE6A1 #F59A8C #30151B" />
+      <ColorOption id="c1" displayName="tone_1" colors="#E1F6FF #83C9FF #BCFFED #BAADFF #112432" />
+      <ColorOption id="c2" displayName="tone_2" colors="#FFF1FB #FC9FC9 #FFD1DE #CAA7FF #321529" />
+      <ColorOption id="c3" displayName="tone_3" colors="#F3FFDD #B0D989 #E6FFA1 #7EDAB3 #162717" />
+      <ColorOption id="c4" displayName="tone_4" colors="#F8E9FF #BFA5F2 #FFDBA8 #F6AECD #2B203B" />
+      <ColorOption id="c5" displayName="tone_5" colors="#FFF5D9 #F5C465 #FFAA8C #B9D7F1 #392620" />
+      <ColorOption id="c6" displayName="tone_6" colors="#E7FFF5 #69DDC6 #DBFBC4 #95BDF6 #183235" />
+    </ColorConfiguration>
+    <ListConfiguration id="city" displayName="city" defaultValue="auto">
+      <ListOption id="auto" displayName="city_auto" />
+      <ListOption id="p0" displayName="city_p0" />
+      <ListOption id="p1" displayName="city_p1" />
+      <ListOption id="p2" displayName="city_p2" />
+      <ListOption id="p3" displayName="city_p3" />
+      <ListOption id="p4" displayName="city_p4" />
+      <ListOption id="p5" displayName="city_p5" />
+      <ListOption id="p6" displayName="city_p6" />
+      <ListOption id="p7" displayName="city_p7" />
+      <ListOption id="p8" displayName="city_p8" />
+      <ListOption id="p9" displayName="city_p9" />
+      <ListOption id="p10" displayName="city_p10" />
+      <ListOption id="p11" displayName="city_p11" />
+      <ListOption id="p12" displayName="city_p12" />
+      <ListOption id="p13" displayName="city_p13" />
+      <ListOption id="p14" displayName="city_p14" />
+      <ListOption id="p15" displayName="city_p15" />
+      <ListOption id="p16" displayName="city_p16" />
+      <ListOption id="p17" displayName="city_p17" />
+      <ListOption id="p18" displayName="city_p18" />
+      <ListOption id="p19" displayName="city_p19" />
+      <ListOption id="p20" displayName="city_p20" />
+      <ListOption id="p21" displayName="city_p21" />
+      <ListOption id="p22" displayName="city_p22" />
+      <ListOption id="p23" displayName="city_p23" />
+      <ListOption id="p24" displayName="city_p24" />
+      <ListOption id="p25" displayName="city_p25" />
+      <ListOption id="p26" displayName="city_p26" />
+      <ListOption id="p27" displayName="city_p27" />
+      <ListOption id="p28" displayName="city_p28" />
+      <ListOption id="p29" displayName="city_p29" />
+      <ListOption id="p30" displayName="city_p30" />
+      <ListOption id="p31" displayName="city_p31" />
+      <ListOption id="p32" displayName="city_p32" />
+      <ListOption id="p33" displayName="city_p33" />
+      <ListOption id="p34" displayName="city_p34" />
+      <ListOption id="p35" displayName="city_p35" />
+      <ListOption id="p36" displayName="city_p36" />
+      <ListOption id="p37" displayName="city_p37" />
+      <ListOption id="p38" displayName="city_p38" />
+      <ListOption id="p39" displayName="city_p39" />
+      <ListOption id="p40" displayName="city_p40" />
+      <ListOption id="p41" displayName="city_p41" />
+    </ListConfiguration>
+    <ListConfiguration id="plot" displayName="plot" defaultValue="bars">
+      <ListOption id="bars" displayName="plot_bars" />
+      <ListOption id="points" displayName="plot_points" />
+    </ListConfiguration>
+    <ListConfiguration id="calendar" displayName="calendar" defaultValue="yes">
+      <ListOption id="yes" displayName="calendar_yes" />
+      <ListOption id="no" displayName="calendar_no" />
+    </ListConfiguration>
+    <ListConfiguration id="data_panel" displayName="data_panel" defaultValue="original">
+      <ListOption id="original" displayName="data_panel_original" />
+      <ListOption id="weather" displayName="data_panel_weather" />
+      <ListOption id="heart" displayName="data_panel_heart" />
+      <ListOption id="steps" displayName="data_panel_steps" />
+      <ListOption id="battery" displayName="data_panel_battery" />
+      <ListOption id="provider" displayName="data_panel_provider" />
+    </ListConfiguration>
+  </UserConfigurations>
+  <Scene backgroundColor="#000000">
+    <PartDraw x="0" y="0" width="480" height="480">
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="[CONFIGURATION.city] == &quot;p0&quot; ? 0 : [CONFIGURATION.city] == &quot;p1&quot; ? 1 : [CONFIGURATION.city] == &quot;p2&quot; ? 2 : [CONFIGURATION.city] == &quot;p3&quot; ? 3 : [CONFIGURATION.city] == &quot;p4&quot; ? 4 : [CONFIGURATION.city] == &quot;p5&quot; ? 5 : [CONFIGURATION.city] == &quot;p6&quot; ? 6 : [CONFIGURATION.city] == &quot;p7&quot; ? 7 : [CONFIGURATION.city] == &quot;p8&quot; ? 8 : [CONFIGURATION.city] == &quot;p9&quot; ? 9 : [CONFIGURATION.city] == &quot;p10&quot; ? 10 : [CONFIGURATION.city] == &quot;p11&quot; ? 11 : [CONFIGURATION.city] == &quot;p12&quot; ? 12 : [CONFIGURATION.city] == &quot;p13&quot; ? 13 : [CONFIGURATION.city] == &quot;p14&quot; ? 14 : [CONFIGURATION.city] == &quot;p15&quot; ? 15 : [CONFIGURATION.city] == &quot;p16&quot; ? 16 : [CONFIGURATION.city] == &quot;p17&quot; ? 17 : [CONFIGURATION.city] == &quot;p18&quot; ? 18 : [CONFIGURATION.city] == &quot;p19&quot; ? 19 : [CONFIGURATION.city] == &quot;p20&quot; ? 20 : [CONFIGURATION.city] == &quot;p21&quot; ? 21 : [CONFIGURATION.city] == &quot;p22&quot; ? 22 : [CONFIGURATION.city] == &quot;p23&quot; ? 23 : [CONFIGURATION.city] == &quot;p24&quot; ? 24 : [CONFIGURATION.city] == &quot;p25&quot; ? 25 : [CONFIGURATION.city] == &quot;p26&quot; ? 26 : [CONFIGURATION.city] == &quot;p27&quot; ? 27 : [CONFIGURATION.city] == &quot;p28&quot; ? 28 : [CONFIGURATION.city] == &quot;p29&quot; ? 29 : [CONFIGURATION.city] == &quot;p30&quot; ? 30 : [CONFIGURATION.city] == &quot;p31&quot; ? 31 : [CONFIGURATION.city] == &quot;p32&quot; ? 32 : [CONFIGURATION.city] == &quot;p33&quot; ? 33 : [CONFIGURATION.city] == &quot;p34&quot; ? 34 : [CONFIGURATION.city] == &quot;p35&quot; ? 35 : [CONFIGURATION.city] == &quot;p36&quot; ? 36 : [CONFIGURATION.city] == &quot;p37&quot; ? 37 : [CONFIGURATION.city] == &quot;p38&quot; ? 38 : [CONFIGURATION.city] == &quot;p39&quot; ? 39 : [CONFIGURATION.city] == &quot;p40&quot; ? 40 : [CONFIGURATION.city] == &quot;p41&quot; ? 41 : [TIMEZONE_ID] == &quot;Asia/Almaty&quot; ? 0 : [TIMEZONE_ID] == &quot;Asia/Aqtobe&quot; ? 3 : [TIMEZONE_ID] == &quot;Asia/Atyrau&quot; ? 4 : [TIMEZONE_ID] == &quot;Asia/Bishkek&quot; ? 5 : [TIMEZONE_ID] == &quot;Asia/Tashkent&quot; ? 6 : [TIMEZONE_ID] == &quot;Europe/Moscow&quot; ? 7 : [TIMEZONE_ID] == &quot;Asia/Yekaterinburg&quot; ? 9 : [TIMEZONE_ID] == &quot;Asia/Novosibirsk&quot; ? 10 : [TIMEZONE_ID] == &quot;Europe/Berlin&quot; ? 11 : [TIMEZONE_ID] == &quot;Europe/London&quot; ? 12 : [TIMEZONE_ID] == &quot;Europe/Paris&quot; ? 13 : [TIMEZONE_ID] == &quot;Europe/Madrid&quot; ? 14 : [TIMEZONE_ID] == &quot;Europe/Rome&quot; ? 15 : [TIMEZONE_ID] == &quot;Europe/Kyiv&quot; ? 16 : [TIMEZONE_ID] == &quot;Europe/Warsaw&quot; ? 17 : [TIMEZONE_ID] == &quot;Europe/Helsinki&quot; ? 18 : [TIMEZONE_ID] == &quot;Europe/Istanbul&quot; ? 20 : [TIMEZONE_ID] == &quot;Asia/Dubai&quot; ? 21 : [TIMEZONE_ID] == &quot;Asia/Kolkata&quot; ? 22 : [TIMEZONE_ID] == &quot;Asia/Bangkok&quot; ? 23 : [TIMEZONE_ID] == &quot;Asia/Singapore&quot; ? 24 : [TIMEZONE_ID] == &quot;Asia/Shanghai&quot; ? 26 : [TIMEZONE_ID] == &quot;Asia/Tokyo&quot; ? 27 : [TIMEZONE_ID] == &quot;Asia/Seoul&quot; ? 28 : [TIMEZONE_ID] == &quot;Australia/Sydney&quot; ? 29 : [TIMEZONE_ID] == &quot;Pacific/Auckland&quot; ? 30 : [TIMEZONE_ID] == &quot;America/New_York&quot; ? 31 : [TIMEZONE_ID] == &quot;America/Chicago&quot; ? 32 : [TIMEZONE_ID] == &quot;America/Denver&quot; ? 33 : [TIMEZONE_ID] == &quot;America/Los_Angeles&quot; ? 34 : [TIMEZONE_ID] == &quot;America/Toronto&quot; ? 36 : [TIMEZONE_ID] == &quot;America/Mexico_City&quot; ? 37 : [TIMEZONE_ID] == &quot;America/Sao_Paulo&quot; ? 38 : [TIMEZONE_ID] == &quot;Africa/Cairo&quot; ? 39 : [TIMEZONE_ID] == &quot;Africa/Johannesburg&quot; ? 41 : -1" />
+        <Reference name="site" source="startX" defaultValue="0" />
+      </Line>
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="rad([REFERENCE.site] == 0 ? 43.24 : [REFERENCE.site] == 1 ? 51.17 : [REFERENCE.site] == 2 ? 42.32 : [REFERENCE.site] == 3 ? 50.28 : [REFERENCE.site] == 4 ? 47.11 : [REFERENCE.site] == 5 ? 42.87 : [REFERENCE.site] == 6 ? 41.3 : [REFERENCE.site] == 7 ? 55.75 : [REFERENCE.site] == 8 ? 59.94 : [REFERENCE.site] == 9 ? 56.84 : [REFERENCE.site] == 10 ? 55.03 : [REFERENCE.site] == 11 ? 52.52 : [REFERENCE.site] == 12 ? 51.51 : [REFERENCE.site] == 13 ? 48.86 : [REFERENCE.site] == 14 ? 40.42 : [REFERENCE.site] == 15 ? 41.9 : [REFERENCE.site] == 16 ? 50.45 : [REFERENCE.site] == 17 ? 52.23 : [REFERENCE.site] == 18 ? 60.17 : [REFERENCE.site] == 19 ? 69.65 : [REFERENCE.site] == 20 ? 41.01 : [REFERENCE.site] == 21 ? 25.2 : [REFERENCE.site] == 22 ? 28.61 : [REFERENCE.site] == 23 ? 13.76 : [REFERENCE.site] == 24 ? 1.35 : [REFERENCE.site] == 25 ? 39.9 : [REFERENCE.site] == 26 ? 31.23 : [REFERENCE.site] == 27 ? 35.68 : [REFERENCE.site] == 28 ? 37.57 : [REFERENCE.site] == 29 ? -33.87 : [REFERENCE.site] == 30 ? -36.85 : [REFERENCE.site] == 31 ? 40.71 : [REFERENCE.site] == 32 ? 41.88 : [REFERENCE.site] == 33 ? 39.74 : [REFERENCE.site] == 34 ? 34.05 : [REFERENCE.site] == 35 ? 37.77 : [REFERENCE.site] == 36 ? 43.65 : [REFERENCE.site] == 37 ? 19.43 : [REFERENCE.site] == 38 ? -23.55 : [REFERENCE.site] == 39 ? 30.04 : [REFERENCE.site] == 40 ? -33.92 : [REFERENCE.site] == 41 ? -26.2 : 0)" />
+        <Reference name="lat" source="startX" defaultValue="0" />
+      </Line>
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="[REFERENCE.site] == 0 ? 76.89 : [REFERENCE.site] == 1 ? 71.43 : [REFERENCE.site] == 2 ? 69.59 : [REFERENCE.site] == 3 ? 57.17 : [REFERENCE.site] == 4 ? 51.91 : [REFERENCE.site] == 5 ? 74.57 : [REFERENCE.site] == 6 ? 69.24 : [REFERENCE.site] == 7 ? 37.62 : [REFERENCE.site] == 8 ? 30.32 : [REFERENCE.site] == 9 ? 60.6 : [REFERENCE.site] == 10 ? 82.92 : [REFERENCE.site] == 11 ? 13.4 : [REFERENCE.site] == 12 ? -0.13 : [REFERENCE.site] == 13 ? 2.35 : [REFERENCE.site] == 14 ? -3.7 : [REFERENCE.site] == 15 ? 12.5 : [REFERENCE.site] == 16 ? 30.52 : [REFERENCE.site] == 17 ? 21.01 : [REFERENCE.site] == 18 ? 24.94 : [REFERENCE.site] == 19 ? 18.96 : [REFERENCE.site] == 20 ? 28.98 : [REFERENCE.site] == 21 ? 55.27 : [REFERENCE.site] == 22 ? 77.21 : [REFERENCE.site] == 23 ? 100.5 : [REFERENCE.site] == 24 ? 103.82 : [REFERENCE.site] == 25 ? 116.41 : [REFERENCE.site] == 26 ? 121.47 : [REFERENCE.site] == 27 ? 139.69 : [REFERENCE.site] == 28 ? 126.98 : [REFERENCE.site] == 29 ? 151.21 : [REFERENCE.site] == 30 ? 174.76 : [REFERENCE.site] == 31 ? -74.01 : [REFERENCE.site] == 32 ? -87.63 : [REFERENCE.site] == 33 ? -104.99 : [REFERENCE.site] == 34 ? -118.24 : [REFERENCE.site] == 35 ? -122.42 : [REFERENCE.site] == 36 ? -79.38 : [REFERENCE.site] == 37 ? -99.13 : [REFERENCE.site] == 38 ? -46.63 : [REFERENCE.site] == 39 ? 31.24 : [REFERENCE.site] == 40 ? 18.42 : [REFERENCE.site] == 41 ? 28.05 : 0" />
+        <Reference name="lon" source="startX" defaultValue="0" />
+      </Line>
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="6.283185307 * ([DAY_OF_YEAR] - 1) / ((([YEAR] % 4 == 0 &amp;&amp; [YEAR] % 100 != 0) || [YEAR] % 400 == 0) ? 366.0 : 365.0)" />
+        <Reference name="gamma" source="startX" defaultValue="0" />
+      </Line>
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="229.18 * (0.000075 + 0.001868*cos([REFERENCE.gamma]) - 0.032077*sin([REFERENCE.gamma]) - 0.014615*cos(2*[REFERENCE.gamma]) - 0.040849*sin(2*[REFERENCE.gamma]))" />
+        <Reference name="equation" source="startX" defaultValue="0" />
+      </Line>
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="0.006918 - 0.399912*cos([REFERENCE.gamma]) + 0.070257*sin([REFERENCE.gamma]) - 0.006758*cos(2*[REFERENCE.gamma]) + 0.000907*sin(2*[REFERENCE.gamma]) - 0.002697*cos(3*[REFERENCE.gamma]) + 0.00148*sin(3*[REFERENCE.gamma])" />
+        <Reference name="declination" source="startX" defaultValue="0" />
+      </Line>
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="720 - 4*[REFERENCE.lon] - [REFERENCE.equation] + [TIMEZONE_OFFSET_MINUTES_DST]" />
+        <Reference name="noon" source="startX" defaultValue="0" />
+      </Line>
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="(cos(rad(90.833)) - sin([REFERENCE.lat]) * sin([REFERENCE.declination])) / (cos([REFERENCE.lat]) * cos([REFERENCE.declination]))" />
+        <Reference name="zenith" source="startX" defaultValue="0" />
+      </Line>
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="4 * deg(acos(clamp([REFERENCE.zenith], -1, 1)))" />
+        <Reference name="halfday" source="startX" defaultValue="0" />
+      </Line>
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="(round([REFERENCE.noon] - [REFERENCE.halfday]) + 2880) % 1440" />
+        <Reference name="sunrise" source="startX" defaultValue="0" />
+      </Line>
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="(round([REFERENCE.noon] + [REFERENCE.halfday]) + 2880) % 1440" />
+        <Reference name="sunset" source="startX" defaultValue="0" />
+      </Line>
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="([HOUR_0_23] * 60 + [MINUTE] - [REFERENCE.sunrise] + 1440) % 1440" />
+        <Reference name="elapsed" source="startX" defaultValue="0" />
+      </Line>
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="([REFERENCE.sunset] - [REFERENCE.sunrise] + 1440) % 1440" />
+        <Reference name="duration" source="startX" defaultValue="0" />
+      </Line>
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="[REFERENCE.zenith] &lt;= -1 ? 1 : ([REFERENCE.zenith] &gt;= 1 ? 0 : ([REFERENCE.elapsed] &lt; [REFERENCE.duration] ? 1 : 0))" />
+        <Reference name="daylight" source="startX" defaultValue="0" />
+      </Line>
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="abs([REFERENCE.zenith]) &gt;= 1 ? ([HOUR_0_23] * 60 + [MINUTE])/1440.0 : ([REFERENCE.daylight] == 1 ? [REFERENCE.elapsed]/clamp([REFERENCE.duration],1,1440) : ([REFERENCE.elapsed] - [REFERENCE.duration]) / clamp(1440.0 - [REFERENCE.duration],1,1440))" />
+        <Reference name="progress" source="startX" defaultValue="0" />
+      </Line>
+    </PartDraw>
+    <Group name="Active" x="0" y="0" width="480" height="480" alpha="255">
+      <Localization locales="en_US" calendar="GREGORIAN" />
+      <Variant mode="AMBIENT" target="alpha" value="0" duration="0.4" interpolation="EASE_IN_OUT" />
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="117">
+            <Line startX="66.45" startY="152.5" endX="66.45" endY="156.5">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")) &amp;&amp; ([REFERENCE.progress] &gt;= 0)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0001" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="66.45" startY="152.5" endX="66.45" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="0">
+              <Line startX="66.45" startY="152.5" endX="66.45" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="117">
+            <Line startX="66.45" startY="152.5" endX="66.45" endY="152.6">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")) &amp;&amp; ([REFERENCE.progress] &gt;= 0)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0002" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="66.45" startY="152.5" endX="66.45" endY="152.6">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="0">
+              <Line startX="66.45" startY="152.5" endX="66.45" endY="152.6">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="115">
+            <Line startX="79.8" startY="143.7242" endX="79.8" endY="156.5">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")) &amp;&amp; ([REFERENCE.progress] &gt;= 0.0385)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0003" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="79.8" startY="143.7242" endX="79.8" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="10">
+              <Line startX="79.8" startY="143.7242" endX="79.8" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="115">
+            <Line startX="79.8" startY="143.7242" endX="79.8" endY="143.8242">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")) &amp;&amp; ([REFERENCE.progress] &gt;= 0.0385)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0004" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="79.8" startY="143.7242" endX="79.8" endY="143.8242">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="10">
+              <Line startX="79.8" startY="143.7242" endX="79.8" endY="143.8242">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="113">
+            <Line startX="93.15" startY="133.1885" endX="93.15" endY="156.5">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")) &amp;&amp; ([REFERENCE.progress] &gt;= 0.0769)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0005" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="93.15" startY="133.1885" endX="93.15" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="19">
+              <Line startX="93.15" startY="133.1885" endX="93.15" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="113">
+            <Line startX="93.15" startY="133.1885" endX="93.15" endY="133.2885">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")) &amp;&amp; ([REFERENCE.progress] &gt;= 0.0769)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0006" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="93.15" startY="133.1885" endX="93.15" endY="133.2885">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="19">
+              <Line startX="93.15" startY="133.1885" endX="93.15" endY="133.2885">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="111">
+            <Line startX="106.5" startY="122.1467" endX="106.5" endY="156.5">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")) &amp;&amp; ([REFERENCE.progress] &gt;= 0.1154)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0007" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="106.5" startY="122.1467" endX="106.5" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="29">
+              <Line startX="106.5" startY="122.1467" endX="106.5" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="111">
+            <Line startX="106.5" startY="122.1467" endX="106.5" endY="122.24669999999999">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")) &amp;&amp; ([REFERENCE.progress] &gt;= 0.1154)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0008" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="106.5" startY="122.1467" endX="106.5" endY="122.24669999999999">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="29">
+              <Line startX="106.5" startY="122.1467" endX="106.5" endY="122.24669999999999">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="109">
+            <Line startX="119.85" startY="111.074" endX="119.85" endY="156.5">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")) &amp;&amp; ([REFERENCE.progress] &gt;= 0.1538)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0009" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="119.85" startY="111.074" endX="119.85" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="39">
+              <Line startX="119.85" startY="111.074" endX="119.85" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="109">
+            <Line startX="119.85" startY="111.074" endX="119.85" endY="111.17399999999999">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")) &amp;&amp; ([REFERENCE.progress] &gt;= 0.1538)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0010" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="119.85" startY="111.074" endX="119.85" endY="111.17399999999999">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="39">
+              <Line startX="119.85" startY="111.074" endX="119.85" endY="111.17399999999999">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="107">
+            <Line startX="133.2" startY="100.3136" endX="133.2" endY="156.5">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")) &amp;&amp; ([REFERENCE.progress] &gt;= 0.1923)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0011" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="133.2" startY="100.3136" endX="133.2" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="48">
+              <Line startX="133.2" startY="100.3136" endX="133.2" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="107">
+            <Line startX="133.2" startY="100.3136" endX="133.2" endY="100.41359999999999">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")) &amp;&amp; ([REFERENCE.progress] &gt;= 0.1923)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0012" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="133.2" startY="100.3136" endX="133.2" endY="100.41359999999999">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="48">
+              <Line startX="133.2" startY="100.3136" endX="133.2" endY="100.41359999999999">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="105">
+            <Line startX="146.55" startY="90.1505" endX="146.55" endY="156.5">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")) &amp;&amp; ([REFERENCE.progress] &gt;= 0.2308)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0013" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="146.55" startY="90.1505" endX="146.55" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="58">
+              <Line startX="146.55" startY="90.1505" endX="146.55" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="105">
+            <Line startX="146.55" startY="90.1505" endX="146.55" endY="90.25049999999999">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")) &amp;&amp; ([REFERENCE.progress] &gt;= 0.2308)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0014" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="146.55" startY="90.1505" endX="146.55" endY="90.25049999999999">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="58">
+              <Line startX="146.55" startY="90.1505" endX="146.55" endY="90.25049999999999">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="103">
+            <Line startX="159.9" startY="80.8316" endX="159.9" endY="156.5">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")) &amp;&amp; ([REFERENCE.progress] &gt;= 0.2692)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0015" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="159.9" startY="80.8316" endX="159.9" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="68">
+              <Line startX="159.9" startY="80.8316" endX="159.9" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="103">
+            <Line startX="159.9" startY="80.8316" endX="159.9" endY="80.93159999999999">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")) &amp;&amp; ([REFERENCE.progress] &gt;= 0.2692)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0016" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="159.9" startY="80.8316" endX="159.9" endY="80.93159999999999">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="68">
+              <Line startX="159.9" startY="80.8316" endX="159.9" endY="80.93159999999999">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="101">
+            <Line startX="173.25" startY="72.5718" endX="173.25" endY="156.5">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")) &amp;&amp; ([REFERENCE.progress] &gt;= 0.3077)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0017" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="173.25" startY="72.5718" endX="173.25" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="78">
+              <Line startX="173.25" startY="72.5718" endX="173.25" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="101">
+            <Line startX="173.25" startY="72.5718" endX="173.25" endY="72.67179999999999">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")) &amp;&amp; ([REFERENCE.progress] &gt;= 0.3077)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0018" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="173.25" startY="72.5718" endX="173.25" endY="72.67179999999999">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="78">
+              <Line startX="173.25" startY="72.5718" endX="173.25" endY="72.67179999999999">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="99">
+            <Line startX="186.6" startY="65.5555" endX="186.6" endY="156.5">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")) &amp;&amp; ([REFERENCE.progress] &gt;= 0.3462)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0019" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="186.6" startY="65.5555" endX="186.6" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="87">
+              <Line startX="186.6" startY="65.5555" endX="186.6" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="99">
+            <Line startX="186.6" startY="65.5555" endX="186.6" endY="65.6555">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")) &amp;&amp; ([REFERENCE.progress] &gt;= 0.3462)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0020" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="186.6" startY="65.5555" endX="186.6" endY="65.6555">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="87">
+              <Line startX="186.6" startY="65.5555" endX="186.6" endY="65.6555">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="97">
+            <Line startX="199.95" startY="59.936" endX="199.95" endY="156.5">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")) &amp;&amp; ([REFERENCE.progress] &gt;= 0.3846)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0021" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="199.95" startY="59.936" endX="199.95" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="97">
+              <Line startX="199.95" startY="59.936" endX="199.95" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="97">
+            <Line startX="199.95" startY="59.936" endX="199.95" endY="60.036">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")) &amp;&amp; ([REFERENCE.progress] &gt;= 0.3846)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0022" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="199.95" startY="59.936" endX="199.95" endY="60.036">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="97">
+              <Line startX="199.95" startY="59.936" endX="199.95" endY="60.036">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="95">
+            <Line startX="213.3" startY="55.8343" endX="213.3" endY="156.5">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")) &amp;&amp; ([REFERENCE.progress] &gt;= 0.4231)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0023" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="213.3" startY="55.8343" endX="213.3" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="107">
+              <Line startX="213.3" startY="55.8343" endX="213.3" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="95">
+            <Line startX="213.3" startY="55.8343" endX="213.3" endY="55.9343">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")) &amp;&amp; ([REFERENCE.progress] &gt;= 0.4231)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0024" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="213.3" startY="55.8343" endX="213.3" endY="55.9343">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="107">
+              <Line startX="213.3" startY="55.8343" endX="213.3" endY="55.9343">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="93">
+            <Line startX="226.65" startY="53.338" endX="226.65" endY="156.5">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")) &amp;&amp; ([REFERENCE.progress] &gt;= 0.4615)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0025" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="226.65" startY="53.338" endX="226.65" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="116">
+              <Line startX="226.65" startY="53.338" endX="226.65" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="93">
+            <Line startX="226.65" startY="53.338" endX="226.65" endY="53.438">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")) &amp;&amp; ([REFERENCE.progress] &gt;= 0.4615)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0026" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="226.65" startY="53.338" endX="226.65" endY="53.438">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="116">
+              <Line startX="226.65" startY="53.338" endX="226.65" endY="53.438">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="91">
+            <Line startX="240" startY="52.5" endX="240" endY="156.5">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")) &amp;&amp; ([REFERENCE.progress] &gt;= 0.5)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0027" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="240" startY="52.5" endX="240" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="126">
+              <Line startX="240" startY="52.5" endX="240" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="91">
+            <Line startX="240" startY="52.5" endX="240" endY="52.6">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")) &amp;&amp; ([REFERENCE.progress] &gt;= 0.5)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0028" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="240" startY="52.5" endX="240" endY="52.6">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="126">
+              <Line startX="240" startY="52.5" endX="240" endY="52.6">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="88">
+            <Line startX="253.35" startY="53.338" endX="253.35" endY="156.5">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")) &amp;&amp; ([REFERENCE.progress] &gt;= 0.5385)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0029" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="253.35" startY="53.338" endX="253.35" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="136">
+              <Line startX="253.35" startY="53.338" endX="253.35" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="88">
+            <Line startX="253.35" startY="53.338" endX="253.35" endY="53.438">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")) &amp;&amp; ([REFERENCE.progress] &gt;= 0.5385)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0030" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="253.35" startY="53.338" endX="253.35" endY="53.438">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="136">
+              <Line startX="253.35" startY="53.338" endX="253.35" endY="53.438">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="86">
+            <Line startX="266.7" startY="55.8343" endX="266.7" endY="156.5">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")) &amp;&amp; ([REFERENCE.progress] &gt;= 0.5769)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0031" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="266.7" startY="55.8343" endX="266.7" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="145">
+              <Line startX="266.7" startY="55.8343" endX="266.7" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="86">
+            <Line startX="266.7" startY="55.8343" endX="266.7" endY="55.9343">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")) &amp;&amp; ([REFERENCE.progress] &gt;= 0.5769)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0032" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="266.7" startY="55.8343" endX="266.7" endY="55.9343">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="145">
+              <Line startX="266.7" startY="55.8343" endX="266.7" endY="55.9343">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="84">
+            <Line startX="280.05" startY="59.936" endX="280.05" endY="156.5">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")) &amp;&amp; ([REFERENCE.progress] &gt;= 0.6154)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0033" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="280.05" startY="59.936" endX="280.05" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="155">
+              <Line startX="280.05" startY="59.936" endX="280.05" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="84">
+            <Line startX="280.05" startY="59.936" endX="280.05" endY="60.036">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")) &amp;&amp; ([REFERENCE.progress] &gt;= 0.6154)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0034" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="280.05" startY="59.936" endX="280.05" endY="60.036">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="155">
+              <Line startX="280.05" startY="59.936" endX="280.05" endY="60.036">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="82">
+            <Line startX="293.4" startY="65.5555" endX="293.4" endY="156.5">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")) &amp;&amp; ([REFERENCE.progress] &gt;= 0.6538)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0035" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="293.4" startY="65.5555" endX="293.4" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="165">
+              <Line startX="293.4" startY="65.5555" endX="293.4" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="82">
+            <Line startX="293.4" startY="65.5555" endX="293.4" endY="65.6555">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")) &amp;&amp; ([REFERENCE.progress] &gt;= 0.6538)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0036" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="293.4" startY="65.5555" endX="293.4" endY="65.6555">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="165">
+              <Line startX="293.4" startY="65.5555" endX="293.4" endY="65.6555">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="80">
+            <Line startX="306.75" startY="72.5718" endX="306.75" endY="156.5">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")) &amp;&amp; ([REFERENCE.progress] &gt;= 0.6923)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0037" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="306.75" startY="72.5718" endX="306.75" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="174">
+              <Line startX="306.75" startY="72.5718" endX="306.75" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="80">
+            <Line startX="306.75" startY="72.5718" endX="306.75" endY="72.67179999999999">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")) &amp;&amp; ([REFERENCE.progress] &gt;= 0.6923)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0038" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="306.75" startY="72.5718" endX="306.75" endY="72.67179999999999">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="174">
+              <Line startX="306.75" startY="72.5718" endX="306.75" endY="72.67179999999999">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="78">
+            <Line startX="320.1" startY="80.8316" endX="320.1" endY="156.5">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")) &amp;&amp; ([REFERENCE.progress] &gt;= 0.7308)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0039" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="320.1" startY="80.8316" endX="320.1" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="184">
+              <Line startX="320.1" startY="80.8316" endX="320.1" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="78">
+            <Line startX="320.1" startY="80.8316" endX="320.1" endY="80.93159999999999">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")) &amp;&amp; ([REFERENCE.progress] &gt;= 0.7308)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0040" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="320.1" startY="80.8316" endX="320.1" endY="80.93159999999999">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="184">
+              <Line startX="320.1" startY="80.8316" endX="320.1" endY="80.93159999999999">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="76">
+            <Line startX="333.45" startY="90.1505" endX="333.45" endY="156.5">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")) &amp;&amp; ([REFERENCE.progress] &gt;= 0.7692)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0041" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="333.45" startY="90.1505" endX="333.45" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="194">
+              <Line startX="333.45" startY="90.1505" endX="333.45" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="76">
+            <Line startX="333.45" startY="90.1505" endX="333.45" endY="90.25049999999999">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")) &amp;&amp; ([REFERENCE.progress] &gt;= 0.7692)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0042" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="333.45" startY="90.1505" endX="333.45" endY="90.25049999999999">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="194">
+              <Line startX="333.45" startY="90.1505" endX="333.45" endY="90.25049999999999">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="74">
+            <Line startX="346.8" startY="100.3136" endX="346.8" endY="156.5">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")) &amp;&amp; ([REFERENCE.progress] &gt;= 0.8077)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0043" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="346.8" startY="100.3136" endX="346.8" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="204">
+              <Line startX="346.8" startY="100.3136" endX="346.8" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="74">
+            <Line startX="346.8" startY="100.3136" endX="346.8" endY="100.41359999999999">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")) &amp;&amp; ([REFERENCE.progress] &gt;= 0.8077)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0044" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="346.8" startY="100.3136" endX="346.8" endY="100.41359999999999">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="204">
+              <Line startX="346.8" startY="100.3136" endX="346.8" endY="100.41359999999999">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="72">
+            <Line startX="360.15" startY="111.074" endX="360.15" endY="156.5">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")) &amp;&amp; ([REFERENCE.progress] &gt;= 0.8462)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0045" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="360.15" startY="111.074" endX="360.15" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="213">
+              <Line startX="360.15" startY="111.074" endX="360.15" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="72">
+            <Line startX="360.15" startY="111.074" endX="360.15" endY="111.17399999999999">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")) &amp;&amp; ([REFERENCE.progress] &gt;= 0.8462)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0046" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="360.15" startY="111.074" endX="360.15" endY="111.17399999999999">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="213">
+              <Line startX="360.15" startY="111.074" endX="360.15" endY="111.17399999999999">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="70">
+            <Line startX="373.5" startY="122.1467" endX="373.5" endY="156.5">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")) &amp;&amp; ([REFERENCE.progress] &gt;= 0.8846)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0047" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="373.5" startY="122.1467" endX="373.5" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="223">
+              <Line startX="373.5" startY="122.1467" endX="373.5" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="70">
+            <Line startX="373.5" startY="122.1467" endX="373.5" endY="122.24669999999999">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")) &amp;&amp; ([REFERENCE.progress] &gt;= 0.8846)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0048" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="373.5" startY="122.1467" endX="373.5" endY="122.24669999999999">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="223">
+              <Line startX="373.5" startY="122.1467" endX="373.5" endY="122.24669999999999">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="68">
+            <Line startX="386.85" startY="133.1885" endX="386.85" endY="156.5">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")) &amp;&amp; ([REFERENCE.progress] &gt;= 0.9231)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0049" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="386.85" startY="133.1885" endX="386.85" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="233">
+              <Line startX="386.85" startY="133.1885" endX="386.85" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="68">
+            <Line startX="386.85" startY="133.1885" endX="386.85" endY="133.2885">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")) &amp;&amp; ([REFERENCE.progress] &gt;= 0.9231)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0050" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="386.85" startY="133.1885" endX="386.85" endY="133.2885">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="233">
+              <Line startX="386.85" startY="133.1885" endX="386.85" endY="133.2885">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="66">
+            <Line startX="400.2" startY="143.7242" endX="400.2" endY="156.5">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")) &amp;&amp; ([REFERENCE.progress] &gt;= 0.9615)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0051" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="400.2" startY="143.7242" endX="400.2" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="242">
+              <Line startX="400.2" startY="143.7242" endX="400.2" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="66">
+            <Line startX="400.2" startY="143.7242" endX="400.2" endY="143.8242">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")) &amp;&amp; ([REFERENCE.progress] &gt;= 0.9615)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0052" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="400.2" startY="143.7242" endX="400.2" endY="143.8242">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="242">
+              <Line startX="400.2" startY="143.7242" endX="400.2" endY="143.8242">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="64">
+            <Line startX="413.55" startY="152.5" endX="413.55" endY="156.5">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "bars")) &amp;&amp; ([REFERENCE.progress] &gt;= 1)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0053" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="413.55" startY="152.5" endX="413.55" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="252">
+              <Line startX="413.55" startY="152.5" endX="413.55" endY="156.5">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="64">
+            <Line startX="413.55" startY="152.5" endX="413.55" endY="152.6">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="9" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">(([REFERENCE.site] &gt;= 0) &amp;&amp; ([CONFIGURATION.plot] == "points")) &amp;&amp; ([REFERENCE.progress] &gt;= 1)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0054" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="413.55" startY="152.5" endX="413.55" endY="152.6">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="252">
+              <Line startX="413.55" startY="152.5" endX="413.55" endY="152.6">
+                <Stroke color="[CONFIGURATION.palette.2]" thickness="9" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[REFERENCE.site] &gt;= 0</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0055" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Ellipse x="0" y="0" width="50" height="50">
+                <Fill color="#000000" />
+                <Transform target="x" value="(66.45 + 347.1 * [REFERENCE.progress]) - 25" />
+                <Transform target="y" value="(148 - 100 * pow(clamp(sin(3.14159265 * [REFERENCE.progress]), 0, 1), 1.15)) - 25" />
+              </Ellipse>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Ellipse x="0" y="0" width="40" height="40">
+                <Fill color="[CONFIGURATION.palette.2]" />
+                <Transform target="x" value="(66.45 + 347.1 * [REFERENCE.progress]) - 20" />
+                <Transform target="y" value="(148 - 100 * pow(clamp(sin(3.14159265 * [REFERENCE.progress]), 0, 1), 1.15)) - 20" />
+              </Ellipse>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; ([REFERENCE.daylight] == 0)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="0" y="0" width="32" height="32">
+              <Fill color="#000000" />
+              <Transform target="x" value="((66.45 + 347.1 * [REFERENCE.progress]) + 7) - 16" />
+              <Transform target="y" value="((148 - 100 * pow(clamp(sin(3.14159265 * [REFERENCE.progress]), 0, 1), 1.15)) - 6) - 16" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; (abs([REFERENCE.zenith]) &lt; 1)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0056" x="0" y="0" width="480" height="480">
+            <PartImage x="65" y="174" width="38" height="38" tintColor="[CONFIGURATION.palette.1]">
+              <Image resource="rise" />
+            </PartImage>
+            <PartText x="105" y="171" width="81" height="44" alpha="255">
+              <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+                <Font family="q_tiny" size="25.14" color="[CONFIGURATION.palette.2]">
+                  <Template>%s:%s<Parameter expression="numberFormat(&quot;00&quot;, ([IS_24_HOUR_MODE] ? floor([REFERENCE.sunrise]/60) : ((floor([REFERENCE.sunrise]/60)+11)%12)+1))" /><Parameter expression="numberFormat(&quot;00&quot;, ([REFERENCE.sunrise] % 60))" /></Template>
+                </Font>
+              </Text>
+            </PartText>
+            <PartImage x="301" y="174" width="38" height="38" tintColor="[CONFIGURATION.palette.3]">
+              <Image resource="set" />
+            </PartImage>
+            <PartText x="341" y="171" width="81" height="44" alpha="255">
+              <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+                <Font family="q_tiny" size="25.14" color="[CONFIGURATION.palette.3]">
+                  <Template>%s:%s<Parameter expression="numberFormat(&quot;00&quot;, ([IS_24_HOUR_MODE] ? floor([REFERENCE.sunset]/60) : ((floor([REFERENCE.sunset]/60)+11)%12)+1))" /><Parameter expression="numberFormat(&quot;00&quot;, ([REFERENCE.sunset] % 60))" /></Template>
+                </Font>
+              </Text>
+            </PartText>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.site] &gt;= 0) &amp;&amp; (abs([REFERENCE.zenith]) &gt;= 1)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartText x="105" y="169" width="270" height="46" alpha="255">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+              <Font family="q_lower" size="26.54" color="[CONFIGURATION.palette.1]">
+                <Template>%s<Parameter expression="[REFERENCE.daylight] == 1 ? &quot;POLAR DAY&quot; : &quot;POLAR NIGHT&quot;" /></Template>
+              </Font>
+            </Text>
+          </PartText>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[REFERENCE.site] &lt; 0</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0057" x="0" y="0" width="480" height="480">
+            <PartImage x="208" y="68" width="64" height="64" tintColor="[CONFIGURATION.palette.1]">
+              <Image resource="rise" />
+            </PartImage>
+            <PartText x="80" y="138" width="320" height="50" alpha="255">
+              <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+                <Font family="q_lower" size="29.33" color="[CONFIGURATION.palette.2]">
+                  <Template>%s<Parameter expression="&quot;SELECT CITY&quot;" /></Template>
+                </Font>
+              </Text>
+            </PartText>
+          </Group>
+        </Compare>
+      </Condition>
+      <PartText x="48" y="189" width="385" height="200" alpha="255">
+        <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+          <Font family="q_soft" size="131.28" color="[CONFIGURATION.palette.0]">
+            <Template>%s:%s<Parameter expression="numberFormat(&quot;00&quot;, ([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]))" /><Parameter expression="numberFormat(&quot;00&quot;, [MINUTE])" /></Template>
+          </Font>
+        </Text>
+      </PartText>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.calendar] == "yes" &amp;&amp; [CONFIGURATION.data_panel] == "original"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0058" x="0" y="0" width="480" height="480">
+            <PartText x="0" y="372" width="65" height="44" alpha="255">
+              <Transform target="x" value="((240) - 30) - 32.5" />
+              <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+                <Font family="q_tiny" size="25.14" color="[CONFIGURATION.palette.2]">
+                  <Template>%s<Parameter expression="(([DAY_OF_WEEK] - 1) == 0 ? &quot;SUN&quot; : ([DAY_OF_WEEK] - 1) == 1 ? &quot;MON&quot; : ([DAY_OF_WEEK] - 1) == 2 ? &quot;TUE&quot; : ([DAY_OF_WEEK] - 1) == 3 ? &quot;WED&quot; : ([DAY_OF_WEEK] - 1) == 4 ? &quot;THU&quot; : ([DAY_OF_WEEK] - 1) == 5 ? &quot;FRI&quot; : &quot;SAT&quot;)" /></Template>
+                </Font>
+              </Text>
+            </PartText>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <RoundRectangle x="0" y="375" width="50" height="38" cornerRadiusX="19" cornerRadiusY="19">
+                <Fill color="[CONFIGURATION.palette.1]" />
+                <Transform target="x" value="((240) + 29) - 25" />
+              </RoundRectangle>
+            </PartDraw>
+            <PartText x="0" y="371" width="44" height="46" alpha="255">
+              <Transform target="x" value="((240) + 29) - 22" />
+              <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+                <Font family="q_lower" size="26.54" color="[CONFIGURATION.palette.4]">
+                  <Template>%s<Parameter expression="[DAY]" /></Template>
+                </Font>
+              </Text>
+            </PartText>
+          </Group>
+        </Compare>
+      </Condition>
+    </Group>
+    <Group name="Ambient" x="0" y="0" width="480" height="480" alpha="0">
+      <Localization locales="en_US" calendar="GREGORIAN" />
+      <Variant mode="AMBIENT" target="alpha" value="255" duration="0.4" interpolation="EASE_IN_OUT" />
+      <DigitalClock x="0" y="0" width="480" height="480">
+        <TimeText x="48" y="189" width="385" height="200" alpha="255" format="hh:mm" hourFormat="SYNC_TO_DEVICE" align="CENTER">
+          <Font family="q_night" size="131.28" color="#BDB6AC" />
+        </TimeText>
+      </DigitalClock>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.calendar] == "yes"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartText x="190" y="155" width="100" height="40" alpha="255">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+              <Font family="q_tiny" size="22.35" color="#918A83">
+                <Template>%s %s<Parameter expression="(([DAY_OF_WEEK] - 1) == 0 ? &quot;SUN&quot; : ([DAY_OF_WEEK] - 1) == 1 ? &quot;MON&quot; : ([DAY_OF_WEEK] - 1) == 2 ? &quot;TUE&quot; : ([DAY_OF_WEEK] - 1) == 3 ? &quot;WED&quot; : ([DAY_OF_WEEK] - 1) == 4 ? &quot;THU&quot; : ([DAY_OF_WEEK] - 1) == 5 ? &quot;FRI&quot; : &quot;SAT&quot;)" /><Parameter expression="[DAY]" /></Template>
+              </Font>
+            </Text>
+          </PartText>
+        </Compare>
+      </Condition>
+    </Group>
+    <Group x="156" y="365" width="168" height="56" name="LiveData" alpha="255">
+      <Variant mode="AMBIENT" target="alpha" value="0" />
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.data_panel] == "heart"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0059" x="0" y="0" width="168" height="56">
+            <PartDraw x="0" y="0" width="168" height="56">
+              <RoundRectangle x="0" y="0" width="168" height="56" cornerRadiusX="28" cornerRadiusY="28">
+                <Fill color="[CONFIGURATION.palette.4]" />
+              </RoundRectangle>
+            </PartDraw>
+            <PartImage x="11" y="14" width="28" height="28" tintColor="[CONFIGURATION.palette.1]">
+              <Image resource="ms_favorite" />
+            </PartImage>
+            <PartText x="45" y="1" width="117" height="54">
+              <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+                <Font family="SYNC_TO_DEVICE" size="26" weight="BOLD" color="[CONFIGURATION.palette.0]">
+                  <Template>%s<Parameter expression="clamp([HEART_RATE],0,240) &gt; 0 ? numberFormat(&quot;0&quot;, round(clamp([HEART_RATE],0,240))) : &quot;--&quot;" /></Template>
+                </Font>
+              </Text>
+            </PartText>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.data_panel] == "steps"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0060" x="0" y="0" width="168" height="56">
+            <PartDraw x="0" y="0" width="168" height="56">
+              <RoundRectangle x="0" y="0" width="168" height="56" cornerRadiusX="28" cornerRadiusY="28">
+                <Fill color="[CONFIGURATION.palette.4]" />
+              </RoundRectangle>
+            </PartDraw>
+            <PartImage x="11" y="14" width="28" height="28" tintColor="[CONFIGURATION.palette.1]">
+              <Image resource="ms_directions_walk" />
+            </PartImage>
+            <PartText x="45" y="1" width="117" height="54">
+              <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+                <Font family="SYNC_TO_DEVICE" size="26" weight="BOLD" color="[CONFIGURATION.palette.0]">
+                  <Template>%s<Parameter expression="[STEP_COUNT] &gt;= 0 ? numberFormat(&quot;0&quot;, [STEP_COUNT]) : &quot;--&quot;" /></Template>
+                </Font>
+              </Text>
+            </PartText>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.data_panel] == "battery"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0061" x="0" y="0" width="168" height="56">
+            <PartDraw x="0" y="0" width="168" height="56">
+              <RoundRectangle x="0" y="0" width="168" height="56" cornerRadiusX="28" cornerRadiusY="28">
+                <Fill color="[CONFIGURATION.palette.4]" />
+              </RoundRectangle>
+            </PartDraw>
+            <PartImage x="11" y="14" width="28" height="28" tintColor="[CONFIGURATION.palette.1]">
+              <Image resource="ms_battery_full" />
+            </PartImage>
+            <PartText x="45" y="1" width="117" height="54">
+              <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+                <Font family="SYNC_TO_DEVICE" size="26" weight="BOLD" color="[CONFIGURATION.palette.0]">
+                  <Template>%s%s<Parameter expression="[BATTERY_PERCENT] &gt;= 0 &amp;&amp; [BATTERY_PERCENT] &lt;= 100 ? numberFormat(&quot;0&quot;, [BATTERY_PERCENT]) : &quot;--&quot;" /><Parameter expression="[BATTERY_PERCENT] &gt;= 0 &amp;&amp; [BATTERY_PERCENT] &lt;= 100 ? &quot;%&quot; : &quot;&quot;" /></Template>
+                </Font>
+              </Text>
+            </PartText>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.data_panel] == "weather"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0062" x="0" y="0" width="168" height="56">
+            <Condition>
+              <Expressions>
+                <Expression name="show">[WEATHER.IS_AVAILABLE]</Expression>
+              </Expressions>
+              <Compare expression="show">
+                <Group name="NormalizedBranch_0063" x="0" y="0" width="168" height="56">
+                  <PartDraw x="0" y="0" width="168" height="56">
+                    <RoundRectangle x="0" y="0" width="168" height="56" cornerRadiusX="28" cornerRadiusY="28">
+                      <Fill color="[CONFIGURATION.palette.4]" />
+                    </RoundRectangle>
+                  </PartDraw>
+                  <PartImage x="11" y="14" width="28" height="28" tintColor="[CONFIGURATION.palette.1]">
+                    <Image resource="ms_thermostat" />
+                  </PartImage>
+                  <PartText x="45" y="1" width="117" height="54">
+                    <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+                      <Font family="SYNC_TO_DEVICE" size="26" weight="BOLD" color="[CONFIGURATION.palette.0]">
+                        <Template>%s%s%s<Parameter expression="numberFormat(&quot;0&quot;, [WEATHER.TEMPERATURE])" /><Parameter expression="[WEATHER.TEMPERATURE_UNIT] == 1 ? &quot;°C&quot; : ([WEATHER.TEMPERATURE_UNIT] == 2 ? &quot;°F&quot; : &quot;°&quot;)" /><Parameter expression="[WEATHER.IS_ERROR] ? &quot;!&quot; : &quot;&quot;" /></Template>
+                      </Font>
+                    </Text>
+                  </PartText>
+                </Group>
+              </Compare>
+            </Condition>
+            <Condition>
+              <Expressions>
+                <Expression name="show">![WEATHER.IS_AVAILABLE]</Expression>
+              </Expressions>
+              <Compare expression="show">
+                <Group name="NormalizedBranch_0064" x="0" y="0" width="168" height="56">
+                  <PartDraw x="0" y="0" width="168" height="56">
+                    <RoundRectangle x="0" y="0" width="168" height="56" cornerRadiusX="28" cornerRadiusY="28">
+                      <Fill color="[CONFIGURATION.palette.4]" />
+                    </RoundRectangle>
+                  </PartDraw>
+                  <PartImage x="11" y="14" width="28" height="28" tintColor="[CONFIGURATION.palette.1]">
+                    <Image resource="ms_thermostat" />
+                  </PartImage>
+                  <PartText x="45" y="1" width="117" height="54">
+                    <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+                      <Font family="SYNC_TO_DEVICE" size="26" weight="BOLD" color="[CONFIGURATION.palette.0]">
+                        <Template>%s<Parameter expression="&quot;--&quot;" /></Template>
+                      </Font>
+                    </Text>
+                  </PartText>
+                </Group>
+              </Compare>
+            </Condition>
+          </Group>
+        </Compare>
+      </Condition>
+    </Group>
+    <ComplicationSlot x="156" y="365" width="168" height="56" slotId="0" displayName="live_data_source" supportedTypes="SHORT_TEXT RANGED_VALUE MONOCHROMATIC_IMAGE EMPTY" isCustomizable="TRUE">
+      <BoundingBox x="0" y="0" width="168" height="56" />
+      <DefaultProviderPolicy defaultSystemProvider="EMPTY" defaultSystemProviderType="EMPTY" />
+      <Variant mode="AMBIENT" target="alpha" value="0" />
+      <Complication type="SHORT_TEXT">
+        <Condition>
+          <Expressions>
+            <Expression name="show">[CONFIGURATION.data_panel] == "provider"</Expression>
+          </Expressions>
+          <Compare expression="show">
+            <Group name="NormalizedBranch_0065" x="0" y="0" width="168" height="56">
+              <PartDraw x="0" y="0" width="168" height="56">
+                <RoundRectangle x="0" y="0" width="168" height="56" cornerRadiusX="28" cornerRadiusY="28">
+                  <Fill color="[CONFIGURATION.palette.4]" />
+                </RoundRectangle>
+              </PartDraw>
+              <PartImage x="11" y="9" width="28" height="28" tintColor="[CONFIGURATION.palette.1]">
+                <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+              </PartImage>
+              <PartText x="45" y="0" width="117" height="30">
+                <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+                  <Font family="SYNC_TO_DEVICE" size="25" weight="BOLD" color="[CONFIGURATION.palette.0]">
+                    <Template>%s<Parameter expression="[COMPLICATION.TEXT]" /></Template>
+                  </Font>
+                </Text>
+              </PartText>
+              <PartText x="45" y="29" width="117" height="16">
+                <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+                  <Font family="SYNC_TO_DEVICE" size="13" weight="BOLD" color="[CONFIGURATION.palette.1]">
+                    <Template>%s<Parameter expression="[COMPLICATION.TITLE]" /></Template>
+                  </Font>
+                </Text>
+              </PartText>
+            </Group>
+          </Compare>
+        </Condition>
+      </Complication>
+      <Complication type="RANGED_VALUE">
+        <Condition>
+          <Expressions>
+            <Expression name="show">[CONFIGURATION.data_panel] == "provider"</Expression>
+          </Expressions>
+          <Compare expression="show">
+            <Group name="NormalizedBranch_0066" x="0" y="0" width="168" height="56">
+              <PartDraw x="0" y="0" width="168" height="56">
+                <RoundRectangle x="0" y="0" width="168" height="56" cornerRadiusX="28" cornerRadiusY="28">
+                  <Fill color="[CONFIGURATION.palette.4]" />
+                </RoundRectangle>
+              </PartDraw>
+              <PartImage x="11" y="9" width="28" height="28" tintColor="[CONFIGURATION.palette.1]">
+                <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+              </PartImage>
+              <PartText x="45" y="0" width="117" height="30">
+                <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+                  <Font family="SYNC_TO_DEVICE" size="25" weight="BOLD" color="[CONFIGURATION.palette.0]">
+                    <Template>%s<Parameter expression="[COMPLICATION.TEXT] != &quot;&quot; ? [COMPLICATION.TEXT] : numberFormat(&quot;0.#&quot;, [COMPLICATION.RANGED_VALUE_VALUE])" /></Template>
+                  </Font>
+                </Text>
+              </PartText>
+              <PartText x="45" y="29" width="117" height="16">
+                <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+                  <Font family="SYNC_TO_DEVICE" size="13" weight="BOLD" color="[CONFIGURATION.palette.1]">
+                    <Template>%s<Parameter expression="[COMPLICATION.TITLE]" /></Template>
+                  </Font>
+                </Text>
+              </PartText>
+              <PartDraw x="0" y="0" width="168" height="56">
+                <Line startX="13" startY="51" endX="155" endY="51">
+                  <Stroke color="#343434" thickness="3" cap="ROUND" />
+                </Line>
+              </PartDraw>
+              <Condition>
+                <Expressions>
+                  <Expression name="show">[COMPLICATION.RANGED_VALUE_MAX] &gt; [COMPLICATION.RANGED_VALUE_MIN]</Expression>
+                </Expressions>
+                <Compare expression="show">
+                  <PartDraw x="0" y="0" width="168" height="56">
+                    <Line startX="13" startY="51" endX="155" endY="51">
+                      <Stroke color="[CONFIGURATION.palette.1]" thickness="3" cap="ROUND" />
+                      <Transform target="endX" value="13 + 142 * ([COMPLICATION.RANGED_VALUE_MAX] &gt; [COMPLICATION.RANGED_VALUE_MIN] ? clamp(([COMPLICATION.RANGED_VALUE_VALUE]-[COMPLICATION.RANGED_VALUE_MIN])/([COMPLICATION.RANGED_VALUE_MAX]-[COMPLICATION.RANGED_VALUE_MIN]),0,1) : 0)" />
+                    </Line>
+                  </PartDraw>
+                </Compare>
+              </Condition>
+            </Group>
+          </Compare>
+        </Condition>
+      </Complication>
+      <Complication type="MONOCHROMATIC_IMAGE">
+        <Condition>
+          <Expressions>
+            <Expression name="show">[CONFIGURATION.data_panel] == "provider"</Expression>
+          </Expressions>
+          <Compare expression="show">
+            <Group name="NormalizedBranch_0067" x="0" y="0" width="168" height="56">
+              <PartDraw x="0" y="0" width="168" height="56">
+                <RoundRectangle x="0" y="0" width="168" height="56" cornerRadiusX="28" cornerRadiusY="28">
+                  <Fill color="[CONFIGURATION.palette.4]" />
+                </RoundRectangle>
+              </PartDraw>
+              <PartImage x="65" y="9" width="38" height="38" tintColor="[CONFIGURATION.palette.1]">
+                <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+              </PartImage>
+            </Group>
+          </Compare>
+        </Condition>
+      </Complication>
+      <Complication type="EMPTY">
+        <Condition>
+          <Expressions>
+            <Expression name="show">[CONFIGURATION.data_panel] == "provider"</Expression>
+          </Expressions>
+          <Compare expression="show">
+            <Group name="NormalizedBranch_0068" x="0" y="0" width="168" height="56">
+              <PartDraw x="0" y="0" width="168" height="56">
+                <RoundRectangle x="0" y="0" width="168" height="56" cornerRadiusX="28" cornerRadiusY="28">
+                  <Fill color="[CONFIGURATION.palette.4]" />
+                </RoundRectangle>
+              </PartDraw>
+              <PartImage x="12" y="15" width="26" height="26" tintColor="[CONFIGURATION.palette.1]">
+                <Image resource="ms_monitoring" />
+              </PartImage>
+              <PartText x="45" y="1" width="117" height="54">
+                <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+                  <Font family="SYNC_TO_DEVICE" size="16" weight="BOLD" color="[CONFIGURATION.palette.0]">
+                    <Template>%s<Parameter expression="&quot;SET DATA&quot;" /></Template>
+                  </Font>
+                </Text>
+              </PartText>
+            </Group>
+          </Compare>
+        </Condition>
+      </Complication>
+    </ComplicationSlot>
+  </Scene>
+</WatchFace>

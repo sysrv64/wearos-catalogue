@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="app_name">Duet</string>
+  <string name="spoken_lon">Другой город %1$s:%2$s</string>
+  <string name="spoken_ala">Местное время %1$s:%2$s</string>
+  <string name="setting_palette">Цветовая палитра</string>
+  <string name="palette_original">Лёд и солнце</string>
+  <string name="palette_p1">Орхидея и нефрит</string>
+  <string name="palette_p2">Графит и коралл</string>
+  <string name="setting_hour_format">Формат времени</string>
+  <string name="format_device">Как на устройстве</string>
+  <string name="format_h24">24 часа</string>
+  <string name="format_h12">12 часов</string>
+  <string name="slot_center">Данные в центре</string>
+  <string name="slot_top">Данные сверху</string>
+  <string name="slot_bottom">Данные снизу</string>
+  <string name="palette_extra_palette_sunset">Закат и чернила</string>
+  <string name="palette_extra_palette_forest">Лес и медь</string>
+  <string name="palette_extra_palette_custom_accents">Свои акценты</string>
+  <string name="accent_palette_label">Свои акценты</string>
+  <string name="accent_palette_original">Авторские цвета</string>
+  <string name="accent_palette_amethyst">Аметист и мята</string>
+  <string name="accent_palette_marine">Море и шафран</string>
+  <string name="accent_palette_berry">Ягоды и цитрон</string>
+  <string name="accent_palette_graphite">Графит</string>
+  <string name="region_peer_zone">Второй город</string>
+  <string name="region_peer_zone_london">Лондон</string>
+  <string name="region_peer_zone_berlin">Берлин</string>
+  <string name="region_peer_zone_new_york">Нью-Йорк</string>
+  <string name="region_peer_zone_los_angeles">Лос-Анджелес</string>
+  <string name="region_peer_zone_almaty">Алматы</string>
+  <string name="region_peer_zone_dubai">Дубай</string>
+  <string name="region_peer_zone_delhi">Дели</string>
+  <string name="region_peer_zone_tokyo">Токио</string>
+  <string name="region_peer_zone_sydney">Сидней</string>
+  <string name="region_peer_zone_cape_town">Кейптаун</string>
+  <string name="region_peer_zone_sao_paulo">Сан-Паулу</string>
+  <string name="region_peer_zone_reykjavik">Рейкьявик</string>
+  <string name="region_peer_zone_utc">UTC</string>
+</resources>

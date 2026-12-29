@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "id": "runway",
+  "name": "Runway",
+  "kind": "watchface",
+  "idea": "A curving neon road reveals the current and upcoming running or walking interval, with one stripe per second and a phase-switching gate.",
+  "summary": "Live local time, a 60-second run and 30-second walk cycle, and a perspective road revealing the next interval ahead.",
+  "description": "A sports-inspired digital clock with original tall athletic numerals, glowing perspective stripes, an interval countdown, and moving cyan and lime lanes. Native local time drives the repeating 90-second visual cycle.",
+  "motion": "The original full-resolution road ribbons and gate are sampled three times per second from the exact source geometry. Tightly cropped textures share independent native-positioned terrain, halos, horizon glows and foreground, preserving memory under strict Push validation. The clock and interval countdown stay live; the phase is anchored to local seconds since midnight.",
+  "aod": "Minute-aligned time in dim outlined numerals, weekday and date, and a sparse road outline. All moving graphics and interval information are removed.",
+  "how_to_read": "Read the central 24-hour clock. The top row displays RUN/WALK and the time remaining in the current fixed interval; lime denotes running and cyan walking.",
+  "package_id": "studio.sysrv.quartet.runway",
+  "original_work_license": "GPL-3.0-or-later",
+  "third_party_licenses": "Original MIT concept notice and Inter SIL OFL 1.1 retained; extracted outline source remains OFL. No vendor-owned assets.",
+  "platform": {
+    "watch_face_format": 4,
+    "min_sdk": 36,
+    "target_sdk": 36,
+    "version_code": 1,
+    "version_name": "1.0.0"
+  },
+  "files": {
+    "source": "source/generate.py",
+    "concept_source": "source/concept/studio.cjs",
+    "watchface": "res/raw/watchface.xml",
+    "readme": "README.md",
+    "manifest": "AndroidManifest.xml",
+    "picker_preview": "res/drawable-nodpi/preview.png",
+    "asset_generator": "generate-assets.py",
+    "generated_asset_manifest": "generated-assets.json",
+    "semantic_contract": "source/verity-contract.xml",
+    "host_proof": "source/host-proof.py"
+  },
+  "editor": {
+    "native_watch_face_editor": true,
+    "settings": [
+      {
+        "id": "palette",
+        "label": "Clock palette",
+        "type": "ColorConfiguration",
+        "default": "original",
+        "options": [
+          {
+            "id": "original",
+            "label": "Original",
+            "colors": "#F5FFEC #AAB9B4 #819279 #8C9A8B"
+          },
+          {
+            "id": "frost",
+            "label": "Frost",
+            "colors": "#EDF5FF #AEBEDF #8AA0B3 #8E9BAB"
+          },
+          {
+            "id": "warm",
+            "label": "Warm",
+            "colors": "#FFF1D9 #D0BD9F #99856B #B4A68B"
+          },
+          {
+            "id": "mono",
+            "label": "Mono",
+            "colors": "#F5F5F5 #B0B0B0 #8E8E8E #909090"
+          },
+          {
+            "id": "sage",
+            "label": "Sage",
+            "colors": "#F4FAE7 #B7CAB0 #869D7E #A0AC90"
+          },
+          {
+            "id": "rose",
+            "label": "Rose",
+            "colors": "#FFF0F6 #C7A8B7 #A38295 #B49AAA"
+          },
+          {
+            "id": "ocean",
+            "label": "Ocean",
+            "colors": "#E9FBFF #A9D0DB #779EAE #8BB2BC"
+          }
+        ]
+      }
+    ],
+    "complication_slots": [
+      {
+        "slot_id": "1",
+        "label": "Optional bottom data",
+        "supported_types": [
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "190",
+          "y": "449",
+          "width": "100",
+          "height": "22"
+        },
+        "bounds": {
+          "type": "BoundingRoundBox",
+          "x": "0",
+          "y": "0",
+          "width": "100",
+          "height": "22",
+          "cornerRadius": "11"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      }
+    ]
+  },
+  "author": "kerneldroid (sysrv64)"
+}

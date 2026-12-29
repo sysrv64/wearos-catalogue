@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "vernier",
+  "name": "Vernier",
+  "kind": "concept",
+  "idea": "Move a finely graduated scale past a fixed index, as on a measuring instrument.",
+  "description": "A broad hour sits over a curved strip of minutes. Nearby labels give a sense of distance from the next five-minute mark.",
+  "how_to_read": "Read the large hour and the selected minute at the fixed pointer.",
+  "motion": "The scale advances by one tick per minute and wraps from 59 to 00.",
+  "aod": null,
+  "files": {
+    "source": "source/04-Vernier.js",
+    "vector": "04-Vernier.svg",
+    "active": "04-Vernier.png",
+    "renderer": "render.js"
+  },
+  "concept_number": 4,
+  "development": {
+    "edit": "Edit the angular step, scale center and weekday in Vernier(h, m, s, day, date).",
+    "command_from_root": "cd Ideas && node check.js && node render.js",
+    "next_step": "Prototype a short rollover that keeps the pointer still.",
+    "test": "Verify the scale order across 58, 59, 00 and 01."
+  }
+}

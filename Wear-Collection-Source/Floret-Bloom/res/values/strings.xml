@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="app_name">Floret Bloom</string>
+  <string name="palette">Palette</string>
+  <string name="original">Violet</string>
+  <string name="peony">Peony</string>
+  <string name="mint">Mint</string>
+  <string name="apricot">Apricot</string>
+  <string name="glacier">Glacier</string>
+  <string name="matcha">Matcha</string>
+  <string name="dusk">Dusk</string>
+  <string name="ochre">Ochre</string>
+  <string name="motion">Hour transition</string>
+  <string name="animated">Bloom morph</string>
+  <string name="still">Instant change</string>
+  <string name="provider_upper">Upper-right data</string>
+  <string name="provider_lower">Lower-left data</string>
+</resources>

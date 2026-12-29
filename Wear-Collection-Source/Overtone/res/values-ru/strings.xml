@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="app_name">Overtone</string>
+  <string name="palette">Палитра</string>
+  <string name="violet">Фиолетовый</string>
+  <string name="azure">Лазурный</string>
+  <string name="crimson">Багровый</string>
+  <string name="provider">Дополнительные данные</string>
+  <string name="palette_extra_palette_jade">Нефритовый обертон</string>
+  <string name="palette_extra_palette_custom_accents">Свои акценты</string>
+  <string name="accent_palette_label">Свои акценты</string>
+  <string name="accent_palette_original">Авторские цвета</string>
+  <string name="accent_palette_frost">Иней</string>
+  <string name="accent_palette_copper">Медь</string>
+  <string name="accent_palette_jade">Нефрит</string>
+  <string name="accent_palette_rose">Роза</string>
+</resources>

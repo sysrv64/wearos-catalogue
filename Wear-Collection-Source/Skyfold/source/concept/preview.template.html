@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Skyfold · Clock study</title>
+<style>
+*{box-sizing:border-box}
+body{background:#0c1219;color:#f7f9fc;margin:0;min-height:100svh;display:grid;place-items:center;font:15px/1.5 system-ui,sans-serif}
+main{width:min(92vw,490px);padding:20px 0}
+header,.bar,nav{display:flex;align-items:center;justify-content:space-between;gap:8px}
+h1{font-size:27px;font-weight:500;letter-spacing:-.6px;margin:0}
+#face{padding:0;cursor:pointer;display:block;width:min(88vw,53svh,465px);margin:18px auto;aspect-ratio:1;background:black;border-radius:50%;box-shadow:0 0 0 1px #273c4b}
+canvas{display:block;width:100%;height:100%}
+button{font:500 14px/24px system-ui;color:#b7c3cb;border:0;background:#1d2a36;cursor:pointer;padding:9px 12px;border-radius:3px}
+button[aria-pressed=true]{background:#2b5877;color:white}
+nav{gap:1px;margin-top:10px}nav button{flex:1}
+button:focus-visible{outline:2px solid white;outline-offset:2px}
+input{min-width:0;flex:1;accent-color:#ffcc72}
+.bar{margin:13px 0 16px}.bar button{min-width:70px}
+output{font:14px monospace}
+small,details{color:#a8b6bd;line-height:1.5;font-size:13px}
+details{margin-top:9px}summary{cursor:pointer}pre{white-space:pre-wrap;font:12px/1.55 system-ui}
+</style>
+<main>
+<header><h1>Skyfold</h1><button id="aod" aria-pressed="false">AOD</button></header>
+<button id="face" aria-label="Toggle three-hour outlook"><canvas id="dial" width="800" height="800"></canvas></button>
+<nav id="mode" aria-label="Time"><button>Live</button><button>Minute flip</button><button>Hour flip</button></nav>
+<div class="bar"><button id="play">Pause</button><input type="range" id="scrub" min="0" max="7.99" value="0" step=".01" aria-label="Time within demo"><output id="stamp"></output></div>
+<nav id="weather" aria-label="Weather"><button>Sun</button><button>Rain</button><button>Night</button></nav>
+<nav id="horizon" aria-label="Forecast"><button>Now</button><button>In 3 hours</button></nav>
+<p><small>Tap the landscape to turn the forecast over. Live uses local time. Almaty and all weather readings are sample data.</small></p>
+<details><summary>Typeface and license</summary><pre><!--LICENSES--></pre></details>
+</main>
+<script>
+'use strict'
+function createCanvas(w,h){const v=document.createElement('canvas');v.width=w;v.height=h;return v}
+/*VECTOR*/
+const el=id=>document.getElementById(id)
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches
+let mode=1,paused=reduced,kind=0,elapsed=0,temp=0,aim=0,f=0,last=0,ambient=0,prev=''
+const days='SUN MON TUE WED THU FRI SAT'.split(' '),months='JAN FEB MAR APR MAY JUN JUL AUG SEP OCT NOV DEC'.split(' ')
+function select(id,n){Array.from(el(id).children).forEach((b,i)=>b.setAttribute('aria-pressed',String(i===n)))}
+function showForecast(i){
+ aim=i
+ if(i)temp=0
+ if(reduced){f=aim;ambient=temp}
+ select('horizon',i)
+ el('aod').setAttribute('aria-pressed',String(!!temp))
+}
+function update(){
+ const d=new Date()
+ const time=mode?[0,36537,39597][mode]+elapsed:d.getHours()*3600+d.getMinutes()*60+d.getSeconds()+d.getMilliseconds()/1000
+ const date=mode?'MON 28 DEC':days[d.getDay()]+' '+d.getDate()+' '+months[d.getMonth()]
+ const str=[...timeParts(time),floor(time)%60].map(two).join(':')
+ const key=[ambient===1?floor(time/60):time,date,kind,ambient,f].join('|')
+ if(prev!==key){
+  draw(el('dial').getContext('2d'),800,{time,date,kind,motion:!reduced||mode!==0,ambient,forecast:ramp(f,0,1)})
+  prev=key
+ }
+ el('stamp').textContent=str
+ el('play').textContent=mode?(paused?'Play':'Pause'):'Live'
+ el('scrub').value=elapsed
+ el('scrub').disabled=el('play').disabled=mode===0
+}
+for(const id of ['mode','weather','horizon']){
+ Array.from(el(id).children).forEach((b,i)=>b.onclick=()=>{
+  select(id,i)
+  if(id==='mode'){mode=i;elapsed=0;paused=false;last=performance.now()}
+  if(id==='weather'){kind=i;showForecast(0);f=0}
+  if(id==='horizon')showForecast(i)
+  update()
+ })
+}
+el('play').onclick=()=>{paused=!paused;last=performance.now();update()}
+el('scrub').oninput=e=>{paused=true;elapsed=Number(e.target.value);update()}
+el('aod').onclick=()=>{temp=1-temp;showForecast(0);update()}
+el('face').onclick=()=>{showForecast(1-aim);update()}
+function tick(t){
+ const dt=(t-last)/1000
+ if(dt>.014){
+  last=t
+  if(mode&&!paused)elapsed=(elapsed+dt)%8
+  if(ambient!==temp)ambient=clamp(ambient+(temp?1:-1)*dt*2)
+  if(f!==aim)f=clamp(f+(aim?1:-1)*dt*1.25)
+  update()
+ }
+ requestAnimationFrame(tick)
+}
+const img=new Image()
+img.onload=()=>{
+ setCloud(img);last=performance.now()
+ select('mode',mode);select('weather',kind);select('horizon',0)
+ update();requestAnimationFrame(tick)
+}
+img.src='data:image/png;base64,CLOUD_DATA'
+</script></html>

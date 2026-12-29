@@ -1,0 +1,315 @@
+{
+  "schema_version": 1,
+  "id": "passage",
+  "name": "Passage",
+  "kind": "watchface",
+  "idea": "Give the space between the hours and minutes a job: show the connected phone's journey progress.",
+  "description": "Two lines of Google Sans frame a compact live journey instrument. The clock remains centered and readable without data.",
+  "summary": "Google Sans digits frame a minimal, live phone journey instrument.",
+  "how_to_read": "Read the hours above the progress line and minutes below. ROUTE reflects navigator-reported progress; TIME is an estimate from a validated arrival time. ETA is supplied by the connected phone. No line is shown without data.",
+  "motion": "The original pair outlines show native local time; the journey progress line changes only when fresh data is delivered.",
+  "aod": "Outlined time digits with a fine, dim journey indicator when fresh data is present.",
+  "references": [
+    "https://9to5google.com/2022/11/27/google-pixel-watch-faces/",
+    "https://9to5google.com/2023/10/31/pixel-watch-2-face-ranking/",
+    "https://fonts.google.com/specimen/Google+Sans"
+  ],
+  "package": "studio.sysrv.passage",
+  "version_code": 1,
+  "wff_version": 4,
+  "min_sdk": 36,
+  "original_concept": {
+    "schema_version": 1,
+    "id": "passage",
+    "name": "Passage",
+    "kind": "concept",
+    "idea": "Give the space between the hours and the minutes a job. A tiny transit map tells you how long you can stay home before a train.",
+    "description": "Two lines of Google Sans move slightly apart to frame a route. A point tracks the last minutes at home. At the leave-by time, the walking figure takes over and advances to the train. After departure the type returns to the center.",
+    "how_to_read": "Read the hour above the route and minutes below. The home label counts down to leaving. Now means it is time to set off. Once walking, the left label records the planned leave time. The right label always shows the scheduled train time.",
+    "motion": "The two halves carry different time scales. The first covers a twelve-minute preparation window. The second represents the estimated eight-minute walk. The body follows the path while the legs use two-link inverse kinematics.",
+    "aod": "Outline the large digits, remove the solid discs and time cursor, keep the two small labels and freeze the walking pose. Refresh once per minute.",
+    "files": {
+      "source": "source/Passage.cjs",
+      "active": "Passage-Active.png",
+      "aod": "Passage-AOD.png",
+      "alternate": "Passage-Iris.png",
+      "leave": "Passage-Leave.png",
+      "walk": "Passage-Walk.png",
+      "vectors": [
+        "Passage-Active.svg",
+        "Passage-AOD.svg"
+      ],
+      "animation": "Passage.mp4",
+      "guide": "README.md"
+    },
+    "development": {
+      "edit": "Set the trip in minutes from midnight, choose a palette and adjust the storyboard in story().",
+      "command_from_root": "npm install --prefix source && node source/Passage.cjs --video",
+      "test": "node source/test.cjs",
+      "next_step": "Supply a trusted timetable and walking estimate, allow a platform buffer and handle stale or cancelled departures. Keep the clock-only fallback."
+    },
+    "demo": {
+      "simulated": true,
+      "from": "10:09",
+      "leave": "10:15",
+      "train": "10:23",
+      "walk_minutes": 8,
+      "platform_buffer_minutes": 0,
+      "fps": 60,
+      "duration_seconds": 15,
+      "palettes": [
+        "Lemongrass",
+        "Iris"
+      ]
+    },
+    "references": [
+      "https://9to5google.com/2022/11/27/google-pixel-watch-faces/",
+      "https://9to5google.com/2023/10/31/pixel-watch-2-face-ranking/",
+      "https://fonts.google.com/specimen/Google+Sans"
+    ]
+  },
+  "files": {
+    "manifest": "AndroidManifest.xml",
+    "watchface": "res/raw/watchface.xml",
+    "source": "source/generate_faces.py",
+    "asset_generator": "generate-assets.py",
+    "xml_generator": "source/generate_faces.py",
+    "proof_generator": "source/previews.py",
+    "guide": "README.md",
+    "picker_preview": "res/drawable-nodpi/preview.png",
+    "readme": "README.md",
+    "generated_asset_manifest": "generated-assets.json"
+  },
+  "runtime": {
+    "clock": "Native local 12/24-hour time",
+    "journey": "Read the hours above the progress line and minutes below. ROUTE reflects navigator-reported progress; TIME is an estimate from a validated arrival time. ETA is supplied by the connected phone. No line is shown without data.",
+    "aod": "Outlined time digits with a fine, dim journey indicator when fresh data is present.",
+    "metrics": "Native Wear OS complication provider selection. The dedicated phone slot defaults to the Wearhyst companion when available, otherwise EMPTY. Other slots remain optional.",
+    "validation": "Official WFF4 schema; physical watch pending."
+  },
+  "original_brief": {
+    "idea": "Give the space between the hours and the minutes a job. A tiny transit map tells you how long you can stay home before a train.",
+    "description": "Two lines of Google Sans move slightly apart to frame a route. A point tracks the last minutes at home. At the leave-by time, the walking figure takes over and advances to the train. After departure the type returns to the center.",
+    "how_to_read": "Read the hour above the route and minutes below. The home label counts down to leaving. Now means it is time to set off. Once walking, the left label records the planned leave time. The right label always shows the scheduled train time.",
+    "motion": "The two halves carry different time scales. The first covers a twelve-minute preparation window. The second represents the estimated eight-minute walk. The body follows the path while the legs use two-link inverse kinematics.",
+    "aod": "Outline the large digits, remove the solid discs and time cursor, keep the two small labels and freeze the walking pose. Refresh once per minute.",
+    "development": {
+      "edit": "Set the trip in minutes from midnight, choose a palette and adjust the storyboard in story().",
+      "command_from_root": "npm install --prefix source && node source/Passage.cjs --video",
+      "test": "node source/test.cjs",
+      "next_step": "Supply a trusted timetable and walking estimate, allow a platform buffer and handle stale or cancelled departures. Keep the clock-only fallback."
+    },
+    "demo": {
+      "simulated": true,
+      "from": "10:09",
+      "leave": "10:15",
+      "train": "10:23",
+      "walk_minutes": 8,
+      "platform_buffer_minutes": 0,
+      "fps": 60,
+      "duration_seconds": 15,
+      "palettes": [
+        "Lemongrass",
+        "Iris"
+      ]
+    },
+    "references": [
+      "https://9to5google.com/2022/11/27/google-pixel-watch-faces/",
+      "https://9to5google.com/2023/10/31/pixel-watch-2-face-ranking/",
+      "https://fonts.google.com/specimen/Google+Sans"
+    ]
+  },
+  "package_id": "studio.sysrv.passage",
+  "platform": {
+    "format": "WFF4",
+    "min_sdk": 36,
+    "target_sdk": 36,
+    "distribution": "Resource-only test APK",
+    "version_code": 3,
+    "version_name": "1.0.2"
+  },
+  "development": {
+    "edit": "Edit the canonical runtime XML or original art generator and apply tools/migrate-phone-data.py; see README.md.",
+    "command_from_root": "python3 build.py Passage",
+    "test": "Check native active/AOD clock and companion slot data present, missing, and fresh/expired states; verify physically.",
+    "next_step": "Check native editor/provider assignment and motion on a compatible physical watch."
+  },
+  "editor": {
+    "native_watch_face_editor": true,
+    "settings": [
+      {
+        "id": "palette",
+        "label": "Palette",
+        "type": "ColorConfiguration",
+        "default": "lemongrass",
+        "options": [
+          {
+            "id": "lemongrass",
+            "label": "Lemongrass",
+            "colors": "#F3F6E9 #D6ED89 #AECAB7 #5C6C4E #526051"
+          },
+          {
+            "id": "iris",
+            "label": "Iris",
+            "colors": "#F2F3FA #B7D8FF #D3BFF5 #516178 #4E5A60"
+          },
+          {
+            "id": "coral",
+            "label": "Coral",
+            "colors": "#FFF0EB #FFB6A3 #B9D9DD #785951 #64594E"
+          },
+          {
+            "id": "sage",
+            "label": "Sage",
+            "colors": "#F4FAE7 #B5DCA0 #A9DBC6 #526C51 #4F634F"
+          },
+          {
+            "id": "violet",
+            "label": "Violet",
+            "colors": "#F6F0FF #D3BCFF #E7B9C9 #665678 #5C5560"
+          },
+          {
+            "id": "glacier",
+            "label": "Glacier",
+            "colors": "#E8F7FE #8FD9ED #B7CDE5 #416678 #475D64"
+          },
+          {
+            "id": "sunset",
+            "label": "Sunset",
+            "colors": "#FFF4D7 #FFCF83 #E7B9A6 #7B613F #685B44"
+          }
+        ]
+      },
+      {
+        "id": "route",
+        "label": "Journey display",
+        "type": "ListConfiguration",
+        "default": "on",
+        "options": [
+          {
+            "id": "on",
+            "label": "Show live journey"
+          },
+          {
+            "id": "off",
+            "label": "Clock only"
+          }
+        ]
+      },
+      {
+        "id": "metric_icon",
+        "label": "Metric icon",
+        "type": "ListConfiguration",
+        "default": "provider",
+        "options": [
+          {
+            "id": "provider",
+            "label": "Provider icon"
+          },
+          {
+            "id": "generic",
+            "label": "Generic metric icon"
+          },
+          {
+            "id": "hidden",
+            "label": "Hide text-metric icon"
+          }
+        ]
+      }
+    ],
+    "complication_slots": [
+      {
+        "slot_id": "0",
+        "label": "Optional metric",
+        "supported_types": [
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "182",
+          "y": "426",
+          "width": "116",
+          "height": "28"
+        },
+        "bounds": {
+          "type": "BoundingBox",
+          "x": "0",
+          "y": "0",
+          "width": "116",
+          "height": "28"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      },
+      {
+        "slot_id": "1",
+        "label": "Top optional metric",
+        "supported_types": [
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "182",
+          "y": "26",
+          "width": "116",
+          "height": "28"
+        },
+        "bounds": {
+          "type": "BoundingBox",
+          "x": "0",
+          "y": "0",
+          "width": "116",
+          "height": "28"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      },
+      {
+        "slot_id": "2",
+        "label": "Phone journey progress",
+        "supported_types": [
+          "RANGED_VALUE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "0",
+          "y": "0",
+          "width": "480",
+          "height": "480"
+        },
+        "bounds": {
+          "type": "BoundingBox",
+          "x": "85",
+          "y": "223",
+          "width": "310",
+          "height": "32"
+        },
+        "default_policy": {
+          "primaryProvider": "studio.sysrv.wearhyst/studio.sysrv.wearhyst.runtime.JourneyDataSource",
+          "primaryProviderType": "RANGED_VALUE",
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      }
+    ]
+  },
+  "data_sources": {
+    "provider_selection": "Native Wear OS complication provider selection. The dedicated phone slot defaults to the Wearhyst companion when available, otherwise EMPTY. Other slots remain optional.",
+    "sample_values": "Original concept proof fixtures are artwork provenance only, never runtime readings."
+  },
+  "original_work_license": "GPL-3.0-or-later",
+  "third_party_licenses": "See ../../Licenses/README.md",
+  "author": "kerneldroid (sysrv64)",
+  "preview_note": "Neutral source-art picker without connected-phone data; host WFF layout visually compared, not a physical screenshot."
+}

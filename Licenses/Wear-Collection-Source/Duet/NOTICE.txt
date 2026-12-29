@@ -1,0 +1,12 @@
+Wear Quartet independent WFF4 implementation. Artwork and layout are adapted
+from the original user-supplied concept code. No proprietary watch-face assets
+or executables are included. Original project code and artwork retain their
+existing rights; no new public license is asserted.
+
+Custom numeral masks derive from Google Sans Flex outlines. Copyright 2015
+The Google Sans Flex Authors (https://github.com/googlefonts/googlesans-flex),
+SIL Open Font License 1.1. Axis selection, outline conversion and rasterization
+were applied. Google, Google Sans Flex and Wear OS are trademarks of Google
+LLC. No affiliation or endorsement is implied. See source/licenses.
+
+Material Symbols (Outlined), copyright Google LLC, Apache License 2.0. Source SVGs, provenance, and license: source/symbols. Runtime fallback: monitoring; other symbols appear only in labeled fixture renders.

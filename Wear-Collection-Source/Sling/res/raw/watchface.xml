@@ -1,0 +1,1851 @@
+<WatchFace width="480" height="480">
+  <Metadata key="CLOCK_TYPE" value="ANALOG" />
+  <Metadata key="PREVIEW_TIME" value="10:20:31" />
+  <UserConfigurations>
+    <ColorConfiguration id="palette" displayName="palette" defaultValue="c0">
+      <ColorOption id="c0" displayName="tone_0" colors="#A2F5D9 #A4C9FF #E0FCF5 #233A54 #142F28" />
+      <ColorOption id="c1" displayName="tone_1" colors="#DBB7FF #FFC2E4 #FBEDFF #522C42 #291D38" />
+      <ColorOption id="c2" displayName="tone_2" colors="#FFDF91 #FFA18C #FFF0DA #522A1D #382C17" />
+      <ColorOption id="c3" displayName="tone_3" colors="#A1DAFF #8CECCF #ECFAFF #163D38 #132D41" />
+      <ColorOption id="c4" displayName="tone_4" colors="#F9C1DA #BDAAFF #FFF1F8 #4A305B #382031" />
+      <ColorOption id="c5" displayName="tone_5" colors="#E5EF91 #FFCE91 #FFFAD9 #554229 #354016" />
+      <ColorOption id="c6" displayName="tone_6" colors="#8BEBDD #B8E0FF #EDFFFC #243C59 #143738" />
+    </ColorConfiguration>
+    <ListConfiguration id="bridge" displayName="bridge" defaultValue="ribbon">
+      <ListOption id="ribbon" displayName="bridge_ribbon" />
+      <ListOption id="fine" displayName="bridge_fine" />
+      <ListOption id="none" displayName="bridge_none" />
+    </ListConfiguration>
+    <ListConfiguration id="seconds" displayName="seconds" defaultValue="ride">
+      <ListOption id="ride" displayName="seconds_ride" />
+      <ListOption id="rim" displayName="seconds_rim" />
+      <ListOption id="off" displayName="seconds_off" />
+    </ListConfiguration>
+    <ListConfiguration id="scale" displayName="scale" defaultValue="full">
+      <ListOption id="full" displayName="scale_full" />
+      <ListOption id="hours" displayName="scale_hours" />
+    </ListConfiguration>
+    <ListConfiguration id="reading" displayName="reading" defaultValue="pulse">
+      <ListOption id="pulse" displayName="reading_pulse" />
+      <ListOption id="steps" displayName="reading_steps" />
+      <ListOption id="battery" displayName="reading_battery" />
+      <ListOption id="off" displayName="reading_off" />
+    </ListConfiguration>
+    <ListConfiguration id="calendar" displayName="calendar" defaultValue="yes">
+      <ListOption id="yes" displayName="calendar_yes" />
+      <ListOption id="no" displayName="calendar_no" />
+    </ListConfiguration>
+    <ListConfiguration id="data_panel" displayName="data_panel" defaultValue="original">
+      <ListOption id="original" displayName="data_panel_original" />
+      <ListOption id="weather" displayName="data_panel_weather" />
+      <ListOption id="heart" displayName="data_panel_heart" />
+      <ListOption id="steps" displayName="data_panel_steps" />
+      <ListOption id="battery" displayName="data_panel_battery" />
+      <ListOption id="provider" displayName="data_panel_provider" />
+    </ListConfiguration>
+  </UserConfigurations>
+  <Scene backgroundColor="#000000">
+    <PartDraw x="0" y="0" width="480" height="480">
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="[HOUR_0_11] * 30 + [MINUTE] * 0.5" />
+        <Reference name="hr" source="startX" defaultValue="0" />
+      </Line>
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="[MINUTE] * 6" />
+        <Reference name="mn" source="startX" defaultValue="0" />
+      </Line>
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="abs((([REFERENCE.hr] - [REFERENCE.mn] + 540) % 360) - 180)" />
+        <Reference name="gap" source="startX" defaultValue="0" />
+      </Line>
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="clamp(([REFERENCE.gap] - 48) / 17.0, 0, 1)" />
+        <Reference name="wide" source="startX" defaultValue="0" />
+      </Line>
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="25 + 101 * [REFERENCE.wide]" />
+        <Reference name="rh" source="startX" defaultValue="0" />
+      </Line>
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="152 - 10 * [REFERENCE.wide]" />
+        <Reference name="rm" source="startX" defaultValue="0" />
+      </Line>
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="240 + ([REFERENCE.rh]) * sin(rad([REFERENCE.hr]))" />
+        <Reference name="hour0" source="startX" defaultValue="0" />
+      </Line>
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="240 - ([REFERENCE.rh]) * cos(rad([REFERENCE.hr]))" />
+        <Reference name="hour1" source="startX" defaultValue="0" />
+      </Line>
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="240 + ([REFERENCE.rm]) * sin(rad([REFERENCE.mn]))" />
+        <Reference name="minute0" source="startX" defaultValue="0" />
+      </Line>
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="240 - ([REFERENCE.rm]) * cos(rad([REFERENCE.mn]))" />
+        <Reference name="minute1" source="startX" defaultValue="0" />
+      </Line>
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="[REFERENCE.minute0] - [REFERENCE.hour0]" />
+        <Reference name="vx" source="startX" defaultValue="0" />
+      </Line>
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="[REFERENCE.minute1] - [REFERENCE.hour1]" />
+        <Reference name="vy" source="startX" defaultValue="0" />
+      </Line>
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="sqrt(pow([REFERENCE.vx], 2) + pow([REFERENCE.vy], 2))" />
+        <Reference name="span" source="startX" defaultValue="0" />
+      </Line>
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="clamp(102.0 / clamp([REFERENCE.span], 1, 480), 0, 0.44)" />
+        <Reference name="bend" source="startX" defaultValue="0" />
+      </Line>
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.2463) + [REFERENCE.vy] * [REFERENCE.bend] * (0.2813)" />
+        <Reference name="curve00" source="startX" defaultValue="0" />
+      </Line>
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.2463) - [REFERENCE.vx] * [REFERENCE.bend] * (0.2813)" />
+        <Reference name="curve01" source="startX" defaultValue="0" />
+      </Line>
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.5) + [REFERENCE.vy] * [REFERENCE.bend] * (0)" />
+        <Reference name="curve10" source="startX" defaultValue="0" />
+      </Line>
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.5) - [REFERENCE.vx] * [REFERENCE.bend] * (0)" />
+        <Reference name="curve11" source="startX" defaultValue="0" />
+      </Line>
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.7537) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.2812)" />
+        <Reference name="curve20" source="startX" defaultValue="0" />
+      </Line>
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.7537) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.2812)" />
+        <Reference name="curve21" source="startX" defaultValue="0" />
+      </Line>
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="((pow((283) - ([REFERENCE.hour0]), 2) + pow((91) - ([REFERENCE.hour1]), 2)) &gt; 16900 &amp;&amp; (pow((283) - ([REFERENCE.minute0]), 2) + pow((91) - ([REFERENCE.minute1]), 2)) &gt; 14400 &amp;&amp; (pow((283) - ([REFERENCE.curve00]), 2) + pow((91) - ([REFERENCE.curve01]), 2)) &gt; 5625 &amp;&amp; (pow((283) - ([REFERENCE.curve10]), 2) + pow((91) - ([REFERENCE.curve11]), 2)) &gt; 5625 &amp;&amp; (pow((283) - ([REFERENCE.curve20]), 2) + pow((91) - ([REFERENCE.curve21]), 2)) &gt; 5625) ? 0 : ((pow((190) - ([REFERENCE.hour0]), 2) + pow((374) - ([REFERENCE.hour1]), 2)) &gt; 16900 &amp;&amp; (pow((190) - ([REFERENCE.minute0]), 2) + pow((374) - ([REFERENCE.minute1]), 2)) &gt; 14400 &amp;&amp; (pow((190) - ([REFERENCE.curve00]), 2) + pow((374) - ([REFERENCE.curve01]), 2)) &gt; 5625 &amp;&amp; (pow((190) - ([REFERENCE.curve10]), 2) + pow((374) - ([REFERENCE.curve11]), 2)) &gt; 5625 &amp;&amp; (pow((190) - ([REFERENCE.curve20]), 2) + pow((374) - ([REFERENCE.curve21]), 2)) &gt; 5625) ? 1 : ((pow((128) - ([REFERENCE.hour0]), 2) + pow((342) - ([REFERENCE.hour1]), 2)) &gt; 16900 &amp;&amp; (pow((128) - ([REFERENCE.minute0]), 2) + pow((342) - ([REFERENCE.minute1]), 2)) &gt; 14400 &amp;&amp; (pow((128) - ([REFERENCE.curve00]), 2) + pow((342) - ([REFERENCE.curve01]), 2)) &gt; 5625 &amp;&amp; (pow((128) - ([REFERENCE.curve10]), 2) + pow((342) - ([REFERENCE.curve11]), 2)) &gt; 5625 &amp;&amp; (pow((128) - ([REFERENCE.curve20]), 2) + pow((342) - ([REFERENCE.curve21]), 2)) &gt; 5625) ? 2 : ((pow((352) - ([REFERENCE.hour0]), 2) + pow((138) - ([REFERENCE.hour1]), 2)) &gt; 16900 &amp;&amp; (pow((352) - ([REFERENCE.minute0]), 2) + pow((138) - ([REFERENCE.minute1]), 2)) &gt; 14400 &amp;&amp; (pow((352) - ([REFERENCE.curve00]), 2) + pow((138) - ([REFERENCE.curve01]), 2)) &gt; 5625 &amp;&amp; (pow((352) - ([REFERENCE.curve10]), 2) + pow((138) - ([REFERENCE.curve11]), 2)) &gt; 5625 &amp;&amp; (pow((352) - ([REFERENCE.curve20]), 2) + pow((138) - ([REFERENCE.curve21]), 2)) &gt; 5625) ? 3 : ((pow((128) - ([REFERENCE.hour0]), 2) + pow((138) - ([REFERENCE.hour1]), 2)) &gt; 16900 &amp;&amp; (pow((128) - ([REFERENCE.minute0]), 2) + pow((138) - ([REFERENCE.minute1]), 2)) &gt; 14400 &amp;&amp; (pow((128) - ([REFERENCE.curve00]), 2) + pow((138) - ([REFERENCE.curve01]), 2)) &gt; 5625 &amp;&amp; (pow((128) - ([REFERENCE.curve10]), 2) + pow((138) - ([REFERENCE.curve11]), 2)) &gt; 5625 &amp;&amp; (pow((128) - ([REFERENCE.curve20]), 2) + pow((138) - ([REFERENCE.curve21]), 2)) &gt; 5625) ? 4 : ((pow((352) - ([REFERENCE.hour0]), 2) + pow((342) - ([REFERENCE.hour1]), 2)) &gt; 16900 &amp;&amp; (pow((352) - ([REFERENCE.minute0]), 2) + pow((342) - ([REFERENCE.minute1]), 2)) &gt; 14400 &amp;&amp; (pow((352) - ([REFERENCE.curve00]), 2) + pow((342) - ([REFERENCE.curve01]), 2)) &gt; 5625 &amp;&amp; (pow((352) - ([REFERENCE.curve10]), 2) + pow((342) - ([REFERENCE.curve11]), 2)) &gt; 5625 &amp;&amp; (pow((352) - ([REFERENCE.curve20]), 2) + pow((342) - ([REFERENCE.curve21]), 2)) &gt; 5625) ? 5 : ((pow((89) - ([REFERENCE.hour0]), 2) + pow((240) - ([REFERENCE.hour1]), 2)) &gt; 16900 &amp;&amp; (pow((89) - ([REFERENCE.minute0]), 2) + pow((240) - ([REFERENCE.minute1]), 2)) &gt; 14400 &amp;&amp; (pow((89) - ([REFERENCE.curve00]), 2) + pow((240) - ([REFERENCE.curve01]), 2)) &gt; 5625 &amp;&amp; (pow((89) - ([REFERENCE.curve10]), 2) + pow((240) - ([REFERENCE.curve11]), 2)) &gt; 5625 &amp;&amp; (pow((89) - ([REFERENCE.curve20]), 2) + pow((240) - ([REFERENCE.curve21]), 2)) &gt; 5625) ? 6 : ((pow((391) - ([REFERENCE.hour0]), 2) + pow((240) - ([REFERENCE.hour1]), 2)) &gt; 16900 &amp;&amp; (pow((391) - ([REFERENCE.minute0]), 2) + pow((240) - ([REFERENCE.minute1]), 2)) &gt; 14400 &amp;&amp; (pow((391) - ([REFERENCE.curve00]), 2) + pow((240) - ([REFERENCE.curve01]), 2)) &gt; 5625 &amp;&amp; (pow((391) - ([REFERENCE.curve10]), 2) + pow((240) - ([REFERENCE.curve11]), 2)) &gt; 5625 &amp;&amp; (pow((391) - ([REFERENCE.curve20]), 2) + pow((240) - ([REFERENCE.curve21]), 2)) &gt; 5625) ? 7 : ((pow((240) - ([REFERENCE.hour0]), 2) + pow((88) - ([REFERENCE.hour1]), 2)) &gt; 16900 &amp;&amp; (pow((240) - ([REFERENCE.minute0]), 2) + pow((88) - ([REFERENCE.minute1]), 2)) &gt; 14400 &amp;&amp; (pow((240) - ([REFERENCE.curve00]), 2) + pow((88) - ([REFERENCE.curve01]), 2)) &gt; 5625 &amp;&amp; (pow((240) - ([REFERENCE.curve10]), 2) + pow((88) - ([REFERENCE.curve11]), 2)) &gt; 5625 &amp;&amp; (pow((240) - ([REFERENCE.curve20]), 2) + pow((88) - ([REFERENCE.curve21]), 2)) &gt; 5625) ? 8 : ((pow((240) - ([REFERENCE.hour0]), 2) + pow((392) - ([REFERENCE.hour1]), 2)) &gt; 16900 &amp;&amp; (pow((240) - ([REFERENCE.minute0]), 2) + pow((392) - ([REFERENCE.minute1]), 2)) &gt; 14400 &amp;&amp; (pow((240) - ([REFERENCE.curve00]), 2) + pow((392) - ([REFERENCE.curve01]), 2)) &gt; 5625 &amp;&amp; (pow((240) - ([REFERENCE.curve10]), 2) + pow((392) - ([REFERENCE.curve11]), 2)) &gt; 5625 &amp;&amp; (pow((240) - ([REFERENCE.curve20]), 2) + pow((392) - ([REFERENCE.curve21]), 2)) &gt; 5625) ? 9 : -1" />
+        <Reference name="dateslot" source="startX" defaultValue="0" />
+      </Line>
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="[REFERENCE.dateslot] == 0 ? 283 : [REFERENCE.dateslot] == 1 ? 190 : [REFERENCE.dateslot] == 2 ? 128 : [REFERENCE.dateslot] == 3 ? 352 : [REFERENCE.dateslot] == 4 ? 128 : [REFERENCE.dateslot] == 5 ? 352 : [REFERENCE.dateslot] == 6 ? 89 : [REFERENCE.dateslot] == 7 ? 391 : [REFERENCE.dateslot] == 8 ? 240 : [REFERENCE.dateslot] == 9 ? 240 : 240" />
+        <Reference name="date0" source="startX" defaultValue="0" />
+      </Line>
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="[REFERENCE.dateslot] == 0 ? 91 : [REFERENCE.dateslot] == 1 ? 374 : [REFERENCE.dateslot] == 2 ? 342 : [REFERENCE.dateslot] == 3 ? 138 : [REFERENCE.dateslot] == 4 ? 138 : [REFERENCE.dateslot] == 5 ? 342 : [REFERENCE.dateslot] == 6 ? 240 : [REFERENCE.dateslot] == 7 ? 240 : [REFERENCE.dateslot] == 8 ? 88 : [REFERENCE.dateslot] == 9 ? 392 : 240" />
+        <Reference name="date1" source="startX" defaultValue="0" />
+      </Line>
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="((pow((190) - ([REFERENCE.hour0]), 2) + pow((374) - ([REFERENCE.hour1]), 2)) &gt; 13225 &amp;&amp; (pow((190) - ([REFERENCE.minute0]), 2) + pow((374) - ([REFERENCE.minute1]), 2)) &gt; 11236 &amp;&amp; (pow((190) - ([REFERENCE.curve00]), 2) + pow((374) - ([REFERENCE.curve01]), 2)) &gt; 5625 &amp;&amp; (pow((190) - ([REFERENCE.curve10]), 2) + pow((374) - ([REFERENCE.curve11]), 2)) &gt; 5625 &amp;&amp; (pow((190) - ([REFERENCE.curve20]), 2) + pow((374) - ([REFERENCE.curve21]), 2)) &gt; 5625 &amp;&amp; ([CONFIGURATION.calendar] == &quot;no&quot; || [REFERENCE.dateslot] &lt; 0 || (pow((190) - ([REFERENCE.date0]), 2) + pow((374) - ([REFERENCE.date1]), 2)) &gt; 14400)) ? 0 : ((pow((128) - ([REFERENCE.hour0]), 2) + pow((342) - ([REFERENCE.hour1]), 2)) &gt; 13225 &amp;&amp; (pow((128) - ([REFERENCE.minute0]), 2) + pow((342) - ([REFERENCE.minute1]), 2)) &gt; 11236 &amp;&amp; (pow((128) - ([REFERENCE.curve00]), 2) + pow((342) - ([REFERENCE.curve01]), 2)) &gt; 5625 &amp;&amp; (pow((128) - ([REFERENCE.curve10]), 2) + pow((342) - ([REFERENCE.curve11]), 2)) &gt; 5625 &amp;&amp; (pow((128) - ([REFERENCE.curve20]), 2) + pow((342) - ([REFERENCE.curve21]), 2)) &gt; 5625 &amp;&amp; ([CONFIGURATION.calendar] == &quot;no&quot; || [REFERENCE.dateslot] &lt; 0 || (pow((128) - ([REFERENCE.date0]), 2) + pow((342) - ([REFERENCE.date1]), 2)) &gt; 14400)) ? 1 : ((pow((352) - ([REFERENCE.hour0]), 2) + pow((138) - ([REFERENCE.hour1]), 2)) &gt; 13225 &amp;&amp; (pow((352) - ([REFERENCE.minute0]), 2) + pow((138) - ([REFERENCE.minute1]), 2)) &gt; 11236 &amp;&amp; (pow((352) - ([REFERENCE.curve00]), 2) + pow((138) - ([REFERENCE.curve01]), 2)) &gt; 5625 &amp;&amp; (pow((352) - ([REFERENCE.curve10]), 2) + pow((138) - ([REFERENCE.curve11]), 2)) &gt; 5625 &amp;&amp; (pow((352) - ([REFERENCE.curve20]), 2) + pow((138) - ([REFERENCE.curve21]), 2)) &gt; 5625 &amp;&amp; ([CONFIGURATION.calendar] == &quot;no&quot; || [REFERENCE.dateslot] &lt; 0 || (pow((352) - ([REFERENCE.date0]), 2) + pow((138) - ([REFERENCE.date1]), 2)) &gt; 14400)) ? 2 : ((pow((128) - ([REFERENCE.hour0]), 2) + pow((138) - ([REFERENCE.hour1]), 2)) &gt; 13225 &amp;&amp; (pow((128) - ([REFERENCE.minute0]), 2) + pow((138) - ([REFERENCE.minute1]), 2)) &gt; 11236 &amp;&amp; (pow((128) - ([REFERENCE.curve00]), 2) + pow((138) - ([REFERENCE.curve01]), 2)) &gt; 5625 &amp;&amp; (pow((128) - ([REFERENCE.curve10]), 2) + pow((138) - ([REFERENCE.curve11]), 2)) &gt; 5625 &amp;&amp; (pow((128) - ([REFERENCE.curve20]), 2) + pow((138) - ([REFERENCE.curve21]), 2)) &gt; 5625 &amp;&amp; ([CONFIGURATION.calendar] == &quot;no&quot; || [REFERENCE.dateslot] &lt; 0 || (pow((128) - ([REFERENCE.date0]), 2) + pow((138) - ([REFERENCE.date1]), 2)) &gt; 14400)) ? 3 : ((pow((352) - ([REFERENCE.hour0]), 2) + pow((342) - ([REFERENCE.hour1]), 2)) &gt; 13225 &amp;&amp; (pow((352) - ([REFERENCE.minute0]), 2) + pow((342) - ([REFERENCE.minute1]), 2)) &gt; 11236 &amp;&amp; (pow((352) - ([REFERENCE.curve00]), 2) + pow((342) - ([REFERENCE.curve01]), 2)) &gt; 5625 &amp;&amp; (pow((352) - ([REFERENCE.curve10]), 2) + pow((342) - ([REFERENCE.curve11]), 2)) &gt; 5625 &amp;&amp; (pow((352) - ([REFERENCE.curve20]), 2) + pow((342) - ([REFERENCE.curve21]), 2)) &gt; 5625 &amp;&amp; ([CONFIGURATION.calendar] == &quot;no&quot; || [REFERENCE.dateslot] &lt; 0 || (pow((352) - ([REFERENCE.date0]), 2) + pow((342) - ([REFERENCE.date1]), 2)) &gt; 14400)) ? 4 : ((pow((89) - ([REFERENCE.hour0]), 2) + pow((240) - ([REFERENCE.hour1]), 2)) &gt; 13225 &amp;&amp; (pow((89) - ([REFERENCE.minute0]), 2) + pow((240) - ([REFERENCE.minute1]), 2)) &gt; 11236 &amp;&amp; (pow((89) - ([REFERENCE.curve00]), 2) + pow((240) - ([REFERENCE.curve01]), 2)) &gt; 5625 &amp;&amp; (pow((89) - ([REFERENCE.curve10]), 2) + pow((240) - ([REFERENCE.curve11]), 2)) &gt; 5625 &amp;&amp; (pow((89) - ([REFERENCE.curve20]), 2) + pow((240) - ([REFERENCE.curve21]), 2)) &gt; 5625 &amp;&amp; ([CONFIGURATION.calendar] == &quot;no&quot; || [REFERENCE.dateslot] &lt; 0 || (pow((89) - ([REFERENCE.date0]), 2) + pow((240) - ([REFERENCE.date1]), 2)) &gt; 14400)) ? 5 : ((pow((391) - ([REFERENCE.hour0]), 2) + pow((240) - ([REFERENCE.hour1]), 2)) &gt; 13225 &amp;&amp; (pow((391) - ([REFERENCE.minute0]), 2) + pow((240) - ([REFERENCE.minute1]), 2)) &gt; 11236 &amp;&amp; (pow((391) - ([REFERENCE.curve00]), 2) + pow((240) - ([REFERENCE.curve01]), 2)) &gt; 5625 &amp;&amp; (pow((391) - ([REFERENCE.curve10]), 2) + pow((240) - ([REFERENCE.curve11]), 2)) &gt; 5625 &amp;&amp; (pow((391) - ([REFERENCE.curve20]), 2) + pow((240) - ([REFERENCE.curve21]), 2)) &gt; 5625 &amp;&amp; ([CONFIGURATION.calendar] == &quot;no&quot; || [REFERENCE.dateslot] &lt; 0 || (pow((391) - ([REFERENCE.date0]), 2) + pow((240) - ([REFERENCE.date1]), 2)) &gt; 14400)) ? 6 : ((pow((240) - ([REFERENCE.hour0]), 2) + pow((88) - ([REFERENCE.hour1]), 2)) &gt; 13225 &amp;&amp; (pow((240) - ([REFERENCE.minute0]), 2) + pow((88) - ([REFERENCE.minute1]), 2)) &gt; 11236 &amp;&amp; (pow((240) - ([REFERENCE.curve00]), 2) + pow((88) - ([REFERENCE.curve01]), 2)) &gt; 5625 &amp;&amp; (pow((240) - ([REFERENCE.curve10]), 2) + pow((88) - ([REFERENCE.curve11]), 2)) &gt; 5625 &amp;&amp; (pow((240) - ([REFERENCE.curve20]), 2) + pow((88) - ([REFERENCE.curve21]), 2)) &gt; 5625 &amp;&amp; ([CONFIGURATION.calendar] == &quot;no&quot; || [REFERENCE.dateslot] &lt; 0 || (pow((240) - ([REFERENCE.date0]), 2) + pow((88) - ([REFERENCE.date1]), 2)) &gt; 14400)) ? 7 : ((pow((240) - ([REFERENCE.hour0]), 2) + pow((392) - ([REFERENCE.hour1]), 2)) &gt; 13225 &amp;&amp; (pow((240) - ([REFERENCE.minute0]), 2) + pow((392) - ([REFERENCE.minute1]), 2)) &gt; 11236 &amp;&amp; (pow((240) - ([REFERENCE.curve00]), 2) + pow((392) - ([REFERENCE.curve01]), 2)) &gt; 5625 &amp;&amp; (pow((240) - ([REFERENCE.curve10]), 2) + pow((392) - ([REFERENCE.curve11]), 2)) &gt; 5625 &amp;&amp; (pow((240) - ([REFERENCE.curve20]), 2) + pow((392) - ([REFERENCE.curve21]), 2)) &gt; 5625 &amp;&amp; ([CONFIGURATION.calendar] == &quot;no&quot; || [REFERENCE.dateslot] &lt; 0 || (pow((240) - ([REFERENCE.date0]), 2) + pow((392) - ([REFERENCE.date1]), 2)) &gt; 14400)) ? 8 : ((pow((283) - ([REFERENCE.hour0]), 2) + pow((91) - ([REFERENCE.hour1]), 2)) &gt; 13225 &amp;&amp; (pow((283) - ([REFERENCE.minute0]), 2) + pow((91) - ([REFERENCE.minute1]), 2)) &gt; 11236 &amp;&amp; (pow((283) - ([REFERENCE.curve00]), 2) + pow((91) - ([REFERENCE.curve01]), 2)) &gt; 5625 &amp;&amp; (pow((283) - ([REFERENCE.curve10]), 2) + pow((91) - ([REFERENCE.curve11]), 2)) &gt; 5625 &amp;&amp; (pow((283) - ([REFERENCE.curve20]), 2) + pow((91) - ([REFERENCE.curve21]), 2)) &gt; 5625 &amp;&amp; ([CONFIGURATION.calendar] == &quot;no&quot; || [REFERENCE.dateslot] &lt; 0 || (pow((283) - ([REFERENCE.date0]), 2) + pow((91) - ([REFERENCE.date1]), 2)) &gt; 14400)) ? 9 : -1" />
+        <Reference name="infoslot" source="startX" defaultValue="0" />
+      </Line>
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="[REFERENCE.infoslot] == 0 ? 190 : [REFERENCE.infoslot] == 1 ? 128 : [REFERENCE.infoslot] == 2 ? 352 : [REFERENCE.infoslot] == 3 ? 128 : [REFERENCE.infoslot] == 4 ? 352 : [REFERENCE.infoslot] == 5 ? 89 : [REFERENCE.infoslot] == 6 ? 391 : [REFERENCE.infoslot] == 7 ? 240 : [REFERENCE.infoslot] == 8 ? 240 : [REFERENCE.infoslot] == 9 ? 283 : 240" />
+        <Reference name="info0" source="startX" defaultValue="0" />
+      </Line>
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="[REFERENCE.infoslot] == 0 ? 374 : [REFERENCE.infoslot] == 1 ? 342 : [REFERENCE.infoslot] == 2 ? 138 : [REFERENCE.infoslot] == 3 ? 138 : [REFERENCE.infoslot] == 4 ? 342 : [REFERENCE.infoslot] == 5 ? 240 : [REFERENCE.infoslot] == 6 ? 240 : [REFERENCE.infoslot] == 7 ? 88 : [REFERENCE.infoslot] == 8 ? 392 : [REFERENCE.infoslot] == 9 ? 91 : 240" />
+        <Reference name="info1" source="startX" defaultValue="0" />
+      </Line>
+    </PartDraw>
+    <Group name="Active" x="0" y="0" width="480" height="480" alpha="255" pivotX="0.5" pivotY="0.5">
+      <Localization locales="en_US" calendar="GREGORIAN" />
+      <Variant mode="AMBIENT" target="alpha" value="0" duration="0.4" interpolation="EASE_IN_OUT" />
+      <Transform target="scaleX" value="[CONFIGURATION.data_panel] == &quot;original&quot; ? 1 : 0.78" />
+      <Transform target="scaleY" value="[CONFIGURATION.data_panel] == &quot;original&quot; ? 1 : 0.78" />
+      <Transform target="y" value="[CONFIGURATION.data_panel] == &quot;original&quot; ? 0 : -44" />
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Line startX="240" startY="38" endX="240" endY="19">
+          <Stroke color="[CONFIGURATION.palette.2]" thickness="6" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.scale] == "full"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0001" x="0" y="0" width="480" height="480">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="260.5417" y="19.8497" width="4.7" height="4.7">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="283.18269999999995" y="23.435699999999997" width="4.7" height="4.7">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="305.32469999999995" y="29.368599999999997" width="4.7" height="4.7">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="326.7253" y="37.5835" width="4.7" height="4.7">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Line startX="344.5" startY="59.0007" endX="350.5" endY="48.6084">
+          <Stroke color="[CONFIGURATION.palette.1]" thickness="6" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.scale] == "full"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0002" x="0" y="0" width="480" height="480">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="366.375" y="60.4753" width="4.7" height="4.7">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="384.1896" y="74.9013" width="4.7" height="4.7">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="400.39869999999996" y="91.11040000000001" width="4.7" height="4.7">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="414.82469999999995" y="108.92500000000001" width="4.7" height="4.7">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Line startX="420.9993" startY="135.5" endX="431.3916" endY="129.5">
+          <Stroke color="[CONFIGURATION.palette.1]" thickness="6" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.scale] == "full"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0003" x="0" y="0" width="480" height="480">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="437.7165" y="148.5747" width="4.7" height="4.7">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="445.9314" y="169.9753" width="4.7" height="4.7">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="451.86429999999996" y="192.1173" width="4.7" height="4.7">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="455.45029999999997" y="214.75830000000002" width="4.7" height="4.7">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Line startX="442" startY="240" endX="461" endY="240">
+          <Stroke color="[CONFIGURATION.palette.2]" thickness="6" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.scale] == "full"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0004" x="0" y="0" width="480" height="480">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="455.45029999999997" y="260.5417" width="4.7" height="4.7">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="451.86429999999996" y="283.18269999999995" width="4.7" height="4.7">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="445.9314" y="305.32469999999995" width="4.7" height="4.7">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="437.7165" y="326.7253" width="4.7" height="4.7">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Line startX="420.9993" startY="344.5" endX="431.3916" endY="350.5">
+          <Stroke color="[CONFIGURATION.palette.1]" thickness="6" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.scale] == "full"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0005" x="0" y="0" width="480" height="480">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="414.82469999999995" y="366.375" width="4.7" height="4.7">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="400.39869999999996" y="384.1896" width="4.7" height="4.7">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="384.1896" y="400.39869999999996" width="4.7" height="4.7">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="366.375" y="414.82469999999995" width="4.7" height="4.7">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Line startX="344.5" startY="420.9993" endX="350.5" endY="431.3916">
+          <Stroke color="[CONFIGURATION.palette.1]" thickness="6" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.scale] == "full"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0006" x="0" y="0" width="480" height="480">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="326.7253" y="437.7165" width="4.7" height="4.7">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="305.32469999999995" y="445.9314" width="4.7" height="4.7">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="283.18269999999995" y="451.86429999999996" width="4.7" height="4.7">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="260.5417" y="455.45029999999997" width="4.7" height="4.7">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Line startX="240" startY="442" endX="240" endY="461">
+          <Stroke color="[CONFIGURATION.palette.2]" thickness="6" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.scale] == "full"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0007" x="0" y="0" width="480" height="480">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="214.75830000000002" y="455.45029999999997" width="4.7" height="4.7">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="192.1173" y="451.86429999999996" width="4.7" height="4.7">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="169.9753" y="445.9314" width="4.7" height="4.7">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="148.5747" y="437.7165" width="4.7" height="4.7">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Line startX="135.5" startY="420.9993" endX="129.5" endY="431.3916">
+          <Stroke color="[CONFIGURATION.palette.1]" thickness="6" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.scale] == "full"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0008" x="0" y="0" width="480" height="480">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="108.92500000000001" y="414.82469999999995" width="4.7" height="4.7">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="91.11040000000001" y="400.39869999999996" width="4.7" height="4.7">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="74.9013" y="384.1896" width="4.7" height="4.7">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="60.4753" y="366.375" width="4.7" height="4.7">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Line startX="59.0007" startY="344.5" endX="48.6084" endY="350.5">
+          <Stroke color="[CONFIGURATION.palette.1]" thickness="6" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.scale] == "full"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0009" x="0" y="0" width="480" height="480">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="37.5835" y="326.7253" width="4.7" height="4.7">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="29.368599999999997" y="305.32469999999995" width="4.7" height="4.7">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="23.435699999999997" y="283.18269999999995" width="4.7" height="4.7">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="19.8497" y="260.5417" width="4.7" height="4.7">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Line startX="38" startY="240" endX="19" endY="240">
+          <Stroke color="[CONFIGURATION.palette.2]" thickness="6" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.scale] == "full"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0010" x="0" y="0" width="480" height="480">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="19.8497" y="214.75830000000002" width="4.7" height="4.7">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="23.435699999999997" y="192.1173" width="4.7" height="4.7">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="29.368599999999997" y="169.9753" width="4.7" height="4.7">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="37.5835" y="148.5747" width="4.7" height="4.7">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Line startX="59.0007" startY="135.5" endX="48.6084" endY="129.5">
+          <Stroke color="[CONFIGURATION.palette.1]" thickness="6" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.scale] == "full"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0011" x="0" y="0" width="480" height="480">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="60.4753" y="108.92500000000001" width="4.7" height="4.7">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="74.9013" y="91.11040000000001" width="4.7" height="4.7">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="91.11040000000001" y="74.9013" width="4.7" height="4.7">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="108.92500000000001" y="60.4753" width="4.7" height="4.7">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Line startX="135.5" startY="59.0007" endX="129.5" endY="48.6084">
+          <Stroke color="[CONFIGURATION.palette.1]" thickness="6" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.scale] == "full"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0012" x="0" y="0" width="480" height="480">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="148.5747" y="37.5835" width="4.7" height="4.7">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="169.9753" y="29.368599999999997" width="4.7" height="4.7">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="192.1173" y="23.435699999999997" width="4.7" height="4.7">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="214.75830000000002" y="19.8497" width="4.7" height="4.7">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.calendar] == "yes" &amp;&amp; [REFERENCE.dateslot] &gt;= 0</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0013" x="0" y="0" width="480" height="480">
+          <PartText x="0" y="0" width="65" height="44" alpha="255">
+            <Transform target="x" value="(([REFERENCE.date0]) - 30) - 32.5" />
+            <Transform target="y" value="([REFERENCE.date1]) - 22" />
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+              <Font family="q_tiny" size="25.14" color="[CONFIGURATION.palette.0]">
+                <Template>%s<Parameter expression="(([DAY_OF_WEEK] - 1) == 0 ? &quot;SUN&quot; : ([DAY_OF_WEEK] - 1) == 1 ? &quot;MON&quot; : ([DAY_OF_WEEK] - 1) == 2 ? &quot;TUE&quot; : ([DAY_OF_WEEK] - 1) == 3 ? &quot;WED&quot; : ([DAY_OF_WEEK] - 1) == 4 ? &quot;THU&quot; : ([DAY_OF_WEEK] - 1) == 5 ? &quot;FRI&quot; : &quot;SAT&quot;)" /></Template>
+              </Font>
+            </Text>
+          </PartText>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <RoundRectangle x="0" y="0" width="50" height="38" cornerRadiusX="19" cornerRadiusY="19">
+              <Fill color="[CONFIGURATION.palette.4]" />
+              <Transform target="x" value="(([REFERENCE.date0]) + 29) - 25" />
+              <Transform target="y" value="([REFERENCE.date1]) - 19" />
+            </RoundRectangle>
+          </PartDraw>
+          <PartText x="0" y="0" width="44" height="46" alpha="255">
+            <Transform target="x" value="(([REFERENCE.date0]) + 29) - 22" />
+            <Transform target="y" value="([REFERENCE.date1]) - 23" />
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+              <Font family="q_lower" size="26.54" color="[CONFIGURATION.palette.0]">
+                <Template>%s<Parameter expression="[DAY]" /></Template>
+              </Font>
+            </Text>
+          </PartText>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.reading] != "off" &amp;&amp; [REFERENCE.infoslot] &gt;= 0</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="0" y="0" width="92" height="92">
+              <Fill color="[CONFIGURATION.palette.4]" />
+              <Transform target="x" value="([REFERENCE.info0]) - 46" />
+              <Transform target="y" value="([REFERENCE.info1]) - 46" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.reading] != "off" &amp;&amp; [REFERENCE.infoslot] &gt;= 0) &amp;&amp; ([CONFIGURATION.reading] == "pulse")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0014" x="0" y="0" width="480" height="480">
+          <PartText x="0" y="0" width="78" height="58" alpha="255">
+            <Transform target="x" value="([REFERENCE.info0]) - 39" />
+            <Transform target="y" value="(([REFERENCE.info1]) - 13) - 29" />
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+              <Font family="q_lower" size="34.92" color="[CONFIGURATION.palette.2]">
+                <Template>%s<Parameter expression="(clamp([HEART_RATE],0,240) &gt; 0 ? numberFormat(&quot;0&quot;, round(clamp([HEART_RATE],0,240))) : &quot;--&quot;)" /></Template>
+              </Font>
+            </Text>
+          </PartText>
+          <PartImage x="0" y="0" width="31" height="31" tintColor="[CONFIGURATION.palette.0]">
+            <Transform target="x" value="([REFERENCE.info0]) - 15.5" />
+            <Transform target="y" value="(([REFERENCE.info1]) + 20) - 15.5" />
+            <Image resource="heart" />
+          </PartImage>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.reading] != "off" &amp;&amp; [REFERENCE.infoslot] &gt;= 0) &amp;&amp; ([CONFIGURATION.reading] == "battery")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0015" x="0" y="0" width="480" height="480">
+          <PartText x="0" y="0" width="78" height="58" alpha="255">
+            <Transform target="x" value="([REFERENCE.info0]) - 39" />
+            <Transform target="y" value="(([REFERENCE.info1]) - 13) - 29" />
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+              <Font family="q_lower" size="34.92" color="[CONFIGURATION.palette.2]">
+                <Template>%s<Parameter expression="([BATTERY_PERCENT] &gt;= 0 ? numberFormat(&quot;0&quot;, [BATTERY_PERCENT]) : &quot;--&quot;)" /></Template>
+              </Font>
+            </Text>
+          </PartText>
+          <PartImage x="0" y="0" width="31" height="31" tintColor="[CONFIGURATION.palette.0]">
+            <Transform target="x" value="([REFERENCE.info0]) - 15.5" />
+            <Transform target="y" value="(([REFERENCE.info1]) + 20) - 15.5" />
+            <Image resource="bolt" />
+          </PartImage>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.reading] != "off" &amp;&amp; [REFERENCE.infoslot] &gt;= 0) &amp;&amp; ([CONFIGURATION.reading] == "steps")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0016" x="0" y="0" width="480" height="480">
+          <PartText x="0" y="0" width="78" height="50" alpha="255">
+            <Transform target="x" value="([REFERENCE.info0]) - 39" />
+            <Transform target="y" value="(([REFERENCE.info1]) - 13) - 25" />
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+              <Font family="q_lower" size="28.63" color="[CONFIGURATION.palette.2]">
+                <Template>%s<Parameter expression="([STEP_COUNT] &gt;= 0 ? numberFormat(&quot;0&quot;, [STEP_COUNT]) : &quot;--&quot;)" /></Template>
+              </Font>
+            </Text>
+          </PartText>
+          <PartImage x="0" y="0" width="31" height="31" tintColor="[CONFIGURATION.palette.0]">
+            <Transform target="x" value="([REFERENCE.info0]) - 15.5" />
+            <Transform target="y" value="(([REFERENCE.info1]) + 20) - 15.5" />
+            <Image resource="steps" />
+          </PartImage>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.bridge] == "ribbon"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0017" x="0" y="0" width="480" height="480">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.0]" thickness="40.9014" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.091) + [REFERENCE.vy] * [REFERENCE.bend] * (0.2071)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.091) - [REFERENCE.vx] * [REFERENCE.bend] * (0.2071)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.1217) + [REFERENCE.vy] * [REFERENCE.bend] * (0.2461)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.1217) - [REFERENCE.vx] * [REFERENCE.bend] * (0.2461)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="24">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="40.9014" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.091) + [REFERENCE.vy] * [REFERENCE.bend] * (0.2071)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.091) - [REFERENCE.vx] * [REFERENCE.bend] * (0.2071)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.1217) + [REFERENCE.vy] * [REFERENCE.bend] * (0.2461)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.1217) - [REFERENCE.vx] * [REFERENCE.bend] * (0.2461)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.0]" thickness="38.4951" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.1217) + [REFERENCE.vy] * [REFERENCE.bend] * (0.2461)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.1217) - [REFERENCE.vx] * [REFERENCE.bend] * (0.2461)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.1526) + [REFERENCE.vy] * [REFERENCE.bend] * (0.2719)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.1526) - [REFERENCE.vx] * [REFERENCE.bend] * (0.2719)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="32">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="38.4951" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.1217) + [REFERENCE.vy] * [REFERENCE.bend] * (0.2461)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.1217) - [REFERENCE.vx] * [REFERENCE.bend] * (0.2461)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.1526) + [REFERENCE.vy] * [REFERENCE.bend] * (0.2719)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.1526) - [REFERENCE.vx] * [REFERENCE.bend] * (0.2719)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.0]" thickness="36.1748" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.1526) + [REFERENCE.vy] * [REFERENCE.bend] * (0.2719)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.1526) - [REFERENCE.vx] * [REFERENCE.bend] * (0.2719)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.1837) + [REFERENCE.vy] * [REFERENCE.bend] * (0.2856)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.1837) - [REFERENCE.vx] * [REFERENCE.bend] * (0.2856)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="40">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="36.1748" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.1526) + [REFERENCE.vy] * [REFERENCE.bend] * (0.2719)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.1526) - [REFERENCE.vx] * [REFERENCE.bend] * (0.2719)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.1837) + [REFERENCE.vy] * [REFERENCE.bend] * (0.2856)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.1837) - [REFERENCE.vx] * [REFERENCE.bend] * (0.2856)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.0]" thickness="33.9404" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.1837) + [REFERENCE.vy] * [REFERENCE.bend] * (0.2856)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.1837) - [REFERENCE.vx] * [REFERENCE.bend] * (0.2856)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.2149) + [REFERENCE.vy] * [REFERENCE.bend] * (0.2884)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.2149) - [REFERENCE.vx] * [REFERENCE.bend] * (0.2884)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="48">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="33.9404" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.1837) + [REFERENCE.vy] * [REFERENCE.bend] * (0.2856)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.1837) - [REFERENCE.vx] * [REFERENCE.bend] * (0.2856)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.2149) + [REFERENCE.vy] * [REFERENCE.bend] * (0.2884)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.2149) - [REFERENCE.vx] * [REFERENCE.bend] * (0.2884)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.0]" thickness="31.792" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.2149) + [REFERENCE.vy] * [REFERENCE.bend] * (0.2884)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.2149) - [REFERENCE.vx] * [REFERENCE.bend] * (0.2884)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.2463) + [REFERENCE.vy] * [REFERENCE.bend] * (0.2813)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.2463) - [REFERENCE.vx] * [REFERENCE.bend] * (0.2813)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="56">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="31.792" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.2149) + [REFERENCE.vy] * [REFERENCE.bend] * (0.2884)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.2149) - [REFERENCE.vx] * [REFERENCE.bend] * (0.2884)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.2463) + [REFERENCE.vy] * [REFERENCE.bend] * (0.2813)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.2463) - [REFERENCE.vx] * [REFERENCE.bend] * (0.2813)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.0]" thickness="29.7295" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.2463) + [REFERENCE.vy] * [REFERENCE.bend] * (0.2813)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.2463) - [REFERENCE.vx] * [REFERENCE.bend] * (0.2813)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.2777) + [REFERENCE.vy] * [REFERENCE.bend] * (0.2653)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.2777) - [REFERENCE.vx] * [REFERENCE.bend] * (0.2653)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="64">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="29.7295" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.2463) + [REFERENCE.vy] * [REFERENCE.bend] * (0.2813)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.2463) - [REFERENCE.vx] * [REFERENCE.bend] * (0.2813)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.2777) + [REFERENCE.vy] * [REFERENCE.bend] * (0.2653)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.2777) - [REFERENCE.vx] * [REFERENCE.bend] * (0.2653)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.0]" thickness="27.7529" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.2777) + [REFERENCE.vy] * [REFERENCE.bend] * (0.2653)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.2777) - [REFERENCE.vx] * [REFERENCE.bend] * (0.2653)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.3093) + [REFERENCE.vy] * [REFERENCE.bend] * (0.2417)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.3093) - [REFERENCE.vx] * [REFERENCE.bend] * (0.2417)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="72">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="27.7529" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.2777) + [REFERENCE.vy] * [REFERENCE.bend] * (0.2653)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.2777) - [REFERENCE.vx] * [REFERENCE.bend] * (0.2653)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.3093) + [REFERENCE.vy] * [REFERENCE.bend] * (0.2417)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.3093) - [REFERENCE.vx] * [REFERENCE.bend] * (0.2417)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.0]" thickness="25.8623" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.3093) + [REFERENCE.vy] * [REFERENCE.bend] * (0.2417)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.3093) - [REFERENCE.vx] * [REFERENCE.bend] * (0.2417)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.3409) + [REFERENCE.vy] * [REFERENCE.bend] * (0.2115)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.3409) - [REFERENCE.vx] * [REFERENCE.bend] * (0.2115)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="80">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="25.8623" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.3093) + [REFERENCE.vy] * [REFERENCE.bend] * (0.2417)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.3093) - [REFERENCE.vx] * [REFERENCE.bend] * (0.2417)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.3409) + [REFERENCE.vy] * [REFERENCE.bend] * (0.2115)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.3409) - [REFERENCE.vx] * [REFERENCE.bend] * (0.2115)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.0]" thickness="24.0576" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.3409) + [REFERENCE.vy] * [REFERENCE.bend] * (0.2115)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.3409) - [REFERENCE.vx] * [REFERENCE.bend] * (0.2115)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.3727) + [REFERENCE.vy] * [REFERENCE.bend] * (0.1758)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.3727) - [REFERENCE.vx] * [REFERENCE.bend] * (0.1758)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="88">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="24.0576" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.3409) + [REFERENCE.vy] * [REFERENCE.bend] * (0.2115)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.3409) - [REFERENCE.vx] * [REFERENCE.bend] * (0.2115)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.3727) + [REFERENCE.vy] * [REFERENCE.bend] * (0.1758)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.3727) - [REFERENCE.vx] * [REFERENCE.bend] * (0.1758)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.0]" thickness="22.3389" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.3727) + [REFERENCE.vy] * [REFERENCE.bend] * (0.1758)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.3727) - [REFERENCE.vx] * [REFERENCE.bend] * (0.1758)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.4044) + [REFERENCE.vy] * [REFERENCE.bend] * (0.1357)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.4044) - [REFERENCE.vx] * [REFERENCE.bend] * (0.1357)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="96">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="22.3389" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.3727) + [REFERENCE.vy] * [REFERENCE.bend] * (0.1758)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.3727) - [REFERENCE.vx] * [REFERENCE.bend] * (0.1758)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.4044) + [REFERENCE.vy] * [REFERENCE.bend] * (0.1357)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.4044) - [REFERENCE.vx] * [REFERENCE.bend] * (0.1357)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.0]" thickness="20.7061" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.4044) + [REFERENCE.vy] * [REFERENCE.bend] * (0.1357)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.4044) - [REFERENCE.vx] * [REFERENCE.bend] * (0.1357)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.4363) + [REFERENCE.vy] * [REFERENCE.bend] * (0.0923)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.4363) - [REFERENCE.vx] * [REFERENCE.bend] * (0.0923)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="104">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="20.7061" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.4044) + [REFERENCE.vy] * [REFERENCE.bend] * (0.1357)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.4044) - [REFERENCE.vx] * [REFERENCE.bend] * (0.1357)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.4363) + [REFERENCE.vy] * [REFERENCE.bend] * (0.0923)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.4363) - [REFERENCE.vx] * [REFERENCE.bend] * (0.0923)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.0]" thickness="19.1592" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.4363) + [REFERENCE.vy] * [REFERENCE.bend] * (0.0923)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.4363) - [REFERENCE.vx] * [REFERENCE.bend] * (0.0923)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.4681) + [REFERENCE.vy] * [REFERENCE.bend] * (0.0467)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.4681) - [REFERENCE.vx] * [REFERENCE.bend] * (0.0467)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="112">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="19.1592" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.4363) + [REFERENCE.vy] * [REFERENCE.bend] * (0.0923)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.4363) - [REFERENCE.vx] * [REFERENCE.bend] * (0.0923)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.4681) + [REFERENCE.vy] * [REFERENCE.bend] * (0.0467)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.4681) - [REFERENCE.vx] * [REFERENCE.bend] * (0.0467)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.0]" thickness="17.6982" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.4681) + [REFERENCE.vy] * [REFERENCE.bend] * (0.0467)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.4681) - [REFERENCE.vx] * [REFERENCE.bend] * (0.0467)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.5) + [REFERENCE.vy] * [REFERENCE.bend] * (0)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.5) - [REFERENCE.vx] * [REFERENCE.bend] * (0)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="120">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="17.6982" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.4681) + [REFERENCE.vy] * [REFERENCE.bend] * (0.0467)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.4681) - [REFERENCE.vx] * [REFERENCE.bend] * (0.0467)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.5) + [REFERENCE.vy] * [REFERENCE.bend] * (0)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.5) - [REFERENCE.vx] * [REFERENCE.bend] * (0)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.0]" thickness="16.3232" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.5) + [REFERENCE.vy] * [REFERENCE.bend] * (0)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.5) - [REFERENCE.vx] * [REFERENCE.bend] * (0)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.5319) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.0467)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.5319) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.0467)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="128">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="16.3232" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.5) + [REFERENCE.vy] * [REFERENCE.bend] * (0)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.5) - [REFERENCE.vx] * [REFERENCE.bend] * (0)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.5319) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.0467)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.5319) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.0467)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.0]" thickness="15.0342" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.5319) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.0467)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.5319) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.0467)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.5637) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.0923)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.5637) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.0923)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="135">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="15.0342" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.5319) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.0467)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.5319) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.0467)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.5637) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.0923)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.5637) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.0923)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.0]" thickness="13.8311" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.5637) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.0923)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.5637) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.0923)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.5956) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.1357)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.5956) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.1357)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="143">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="13.8311" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.5637) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.0923)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.5637) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.0923)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.5956) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.1357)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.5956) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.1357)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.0]" thickness="12.7139" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.5956) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.1357)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.5956) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.1357)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.6273) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.1758)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.6273) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.1758)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="151">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="12.7139" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.5956) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.1357)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.5956) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.1357)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.6273) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.1758)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.6273) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.1758)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.0]" thickness="11.6826" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.6273) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.1758)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.6273) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.1758)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.6591) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.2115)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.6591) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.2115)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="159">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="11.6826" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.6273) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.1758)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.6273) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.1758)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.6591) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.2115)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.6591) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.2115)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.0]" thickness="10.7373" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.6591) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.2115)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.6591) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.2115)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.6907) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.2417)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.6907) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.2417)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="167">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="10.7373" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.6591) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.2115)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.6591) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.2115)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.6907) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.2417)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.6907) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.2417)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.0]" thickness="9.8779" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.6907) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.2417)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.6907) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.2417)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.7223) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.2653)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.7223) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.2653)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="175">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="9.8779" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.6907) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.2417)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.6907) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.2417)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.7223) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.2653)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.7223) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.2653)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.0]" thickness="9.1045" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.7223) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.2653)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.7223) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.2653)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.7537) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.2812)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.7537) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.2812)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="183">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="9.1045" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.7223) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.2653)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.7223) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.2653)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.7537) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.2812)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.7537) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.2812)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.0]" thickness="8.417" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.7537) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.2812)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.7537) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.2812)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.7851) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.2884)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.7851) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.2884)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="191">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="8.417" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.7537) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.2812)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.7537) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.2812)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.7851) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.2884)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.7851) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.2884)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.0]" thickness="7.8154" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.7851) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.2884)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.7851) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.2884)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.8163) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.2856)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.8163) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.2856)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="199">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="7.8154" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.7851) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.2884)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.7851) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.2884)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.8163) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.2856)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.8163) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.2856)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.0]" thickness="7.2998" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.8163) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.2856)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.8163) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.2856)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.8474) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.2719)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.8474) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.2719)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="207">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="7.2998" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.8163) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.2856)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.8163) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.2856)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.8474) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.2719)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.8474) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.2719)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.0]" thickness="6.8701" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.8474) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.2719)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.8474) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.2719)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.8783) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.2461)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.8783) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.2461)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="215">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="6.8701" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.8474) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.2719)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.8474) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.2719)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.8783) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.2461)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.8783) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.2461)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.0]" thickness="6.5264" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.8783) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.2461)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.8783) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.2461)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.909) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.2071)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.909) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.2071)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="223">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="6.5264" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.8783) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.2461)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.8783) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.2461)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.909) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.2071)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.909) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.2071)" />
+            </Line>
+          </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.bridge] == "fine"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0018" x="0" y="0" width="480" height="480">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.2]" thickness="4" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.0483) + [REFERENCE.vy] * [REFERENCE.bend] * (0.1283)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.0483) - [REFERENCE.vx] * [REFERENCE.bend] * (0.1283)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.0971) + [REFERENCE.vy] * [REFERENCE.bend] * (0.216)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.0971) - [REFERENCE.vx] * [REFERENCE.bend] * (0.216)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.2]" thickness="4" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.0971) + [REFERENCE.vy] * [REFERENCE.bend] * (0.216)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.0971) - [REFERENCE.vx] * [REFERENCE.bend] * (0.216)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.1464) + [REFERENCE.vy] * [REFERENCE.bend] * (0.2677)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.1464) - [REFERENCE.vx] * [REFERENCE.bend] * (0.2677)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.2]" thickness="4" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.1464) + [REFERENCE.vy] * [REFERENCE.bend] * (0.2677)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.1464) - [REFERENCE.vx] * [REFERENCE.bend] * (0.2677)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.1962) + [REFERENCE.vy] * [REFERENCE.bend] * (0.288)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.1962) - [REFERENCE.vx] * [REFERENCE.bend] * (0.288)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.2]" thickness="4" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.1962) + [REFERENCE.vy] * [REFERENCE.bend] * (0.288)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.1962) - [REFERENCE.vx] * [REFERENCE.bend] * (0.288)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.2463) + [REFERENCE.vy] * [REFERENCE.bend] * (0.2813)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.2463) - [REFERENCE.vx] * [REFERENCE.bend] * (0.2813)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.2]" thickness="4" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.2463) + [REFERENCE.vy] * [REFERENCE.bend] * (0.2813)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.2463) - [REFERENCE.vx] * [REFERENCE.bend] * (0.2813)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.2966) + [REFERENCE.vy] * [REFERENCE.bend] * (0.252)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.2966) - [REFERENCE.vx] * [REFERENCE.bend] * (0.252)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.2]" thickness="4" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.2966) + [REFERENCE.vy] * [REFERENCE.bend] * (0.252)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.2966) - [REFERENCE.vx] * [REFERENCE.bend] * (0.252)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.3473) + [REFERENCE.vy] * [REFERENCE.bend] * (0.2047)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.3473) - [REFERENCE.vx] * [REFERENCE.bend] * (0.2047)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.2]" thickness="4" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.3473) + [REFERENCE.vy] * [REFERENCE.bend] * (0.2047)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.3473) - [REFERENCE.vx] * [REFERENCE.bend] * (0.2047)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.3981) + [REFERENCE.vy] * [REFERENCE.bend] * (0.144)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.3981) - [REFERENCE.vx] * [REFERENCE.bend] * (0.144)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.2]" thickness="4" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.3981) + [REFERENCE.vy] * [REFERENCE.bend] * (0.144)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.3981) - [REFERENCE.vx] * [REFERENCE.bend] * (0.144)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.449) + [REFERENCE.vy] * [REFERENCE.bend] * (0.0743)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.449) - [REFERENCE.vx] * [REFERENCE.bend] * (0.0743)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.2]" thickness="4" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.449) + [REFERENCE.vy] * [REFERENCE.bend] * (0.0743)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.449) - [REFERENCE.vx] * [REFERENCE.bend] * (0.0743)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.5) + [REFERENCE.vy] * [REFERENCE.bend] * (0)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.5) - [REFERENCE.vx] * [REFERENCE.bend] * (0)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.2]" thickness="4" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.5) + [REFERENCE.vy] * [REFERENCE.bend] * (0)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.5) - [REFERENCE.vx] * [REFERENCE.bend] * (0)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.551) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.0743)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.551) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.0743)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.2]" thickness="4" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.551) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.0743)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.551) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.0743)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.6019) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.144)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.6019) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.144)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.2]" thickness="4" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.6019) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.144)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.6019) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.144)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.6527) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.2048)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.6527) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.2048)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.2]" thickness="4" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.6527) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.2048)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.6527) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.2048)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.7034) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.252)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.7034) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.252)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.2]" thickness="4" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.7034) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.252)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.7034) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.252)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.7537) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.2812)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.7537) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.2812)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.2]" thickness="4" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.7537) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.2812)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.7537) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.2812)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.8038) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.288)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.8038) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.288)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.2]" thickness="4" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.8038) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.288)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.8038) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.288)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.8536) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.2677)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.8536) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.2677)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.2]" thickness="4" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.8536) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.2677)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.8536) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.2677)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.9029) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.216)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.9029) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.216)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.2]" thickness="4" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.9029) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.216)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.9029) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.216)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.9517) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.1283)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.9517) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.1283)" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.2]" thickness="4" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (0.9517) + [REFERENCE.vy] * [REFERENCE.bend] * (-0.1283)" />
+              <Transform target="startY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (0.9517) - [REFERENCE.vx] * [REFERENCE.bend] * (-0.1283)" />
+              <Transform target="endX" value="[REFERENCE.hour0] + [REFERENCE.vx] * (1) + [REFERENCE.vy] * [REFERENCE.bend] * (0)" />
+              <Transform target="endY" value="[REFERENCE.hour1] + [REFERENCE.vy] * (1) - [REFERENCE.vx] * [REFERENCE.bend] * (0)" />
+            </Line>
+          </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.seconds] == "ride" &amp;&amp; [CONFIGURATION.bridge] != "none" &amp;&amp; [REFERENCE.span] &gt; 153)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0019" x="0" y="0" width="480" height="480">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="0" y="0" width="30" height="30">
+              <Fill color="#000000" />
+              <Transform target="x" value="([REFERENCE.hour0] + [REFERENCE.vx] * (0.96 * ((72 + ([REFERENCE.span] - 134) * [SECOND] / 60.0) / clamp([REFERENCE.span],1,480)) + 0.12 * pow(((72 + ([REFERENCE.span] - 134) * [SECOND] / 60.0) / clamp([REFERENCE.span],1,480)),2) - 0.08 * pow(((72 + ([REFERENCE.span] - 134) * [SECOND] / 60.0) / clamp([REFERENCE.span],1,480)),3)) + [REFERENCE.vy] * [REFERENCE.bend] * (3 * ((72 + ([REFERENCE.span] - 134) * [SECOND] / 60.0) / clamp([REFERENCE.span],1,480)) * (1 - ((72 + ([REFERENCE.span] - 134) * [SECOND] / 60.0) / clamp([REFERENCE.span],1,480))) * (1 - 2 * ((72 + ([REFERENCE.span] - 134) * [SECOND] / 60.0) / clamp([REFERENCE.span],1,480))))) - 15" />
+              <Transform target="y" value="([REFERENCE.hour1] + [REFERENCE.vy] * (0.96 * ((72 + ([REFERENCE.span] - 134) * [SECOND] / 60.0) / clamp([REFERENCE.span],1,480)) + 0.12 * pow(((72 + ([REFERENCE.span] - 134) * [SECOND] / 60.0) / clamp([REFERENCE.span],1,480)),2) - 0.08 * pow(((72 + ([REFERENCE.span] - 134) * [SECOND] / 60.0) / clamp([REFERENCE.span],1,480)),3)) - [REFERENCE.vx] * [REFERENCE.bend] * (3 * ((72 + ([REFERENCE.span] - 134) * [SECOND] / 60.0) / clamp([REFERENCE.span],1,480)) * (1 - ((72 + ([REFERENCE.span] - 134) * [SECOND] / 60.0) / clamp([REFERENCE.span],1,480))) * (1 - 2 * ((72 + ([REFERENCE.span] - 134) * [SECOND] / 60.0) / clamp([REFERENCE.span],1,480))))) - 15" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="0" y="0" width="19" height="19">
+              <Fill color="[CONFIGURATION.palette.2]" />
+              <Transform target="x" value="([REFERENCE.hour0] + [REFERENCE.vx] * (0.96 * ((72 + ([REFERENCE.span] - 134) * [SECOND] / 60.0) / clamp([REFERENCE.span],1,480)) + 0.12 * pow(((72 + ([REFERENCE.span] - 134) * [SECOND] / 60.0) / clamp([REFERENCE.span],1,480)),2) - 0.08 * pow(((72 + ([REFERENCE.span] - 134) * [SECOND] / 60.0) / clamp([REFERENCE.span],1,480)),3)) + [REFERENCE.vy] * [REFERENCE.bend] * (3 * ((72 + ([REFERENCE.span] - 134) * [SECOND] / 60.0) / clamp([REFERENCE.span],1,480)) * (1 - ((72 + ([REFERENCE.span] - 134) * [SECOND] / 60.0) / clamp([REFERENCE.span],1,480))) * (1 - 2 * ((72 + ([REFERENCE.span] - 134) * [SECOND] / 60.0) / clamp([REFERENCE.span],1,480))))) - 9.5" />
+              <Transform target="y" value="([REFERENCE.hour1] + [REFERENCE.vy] * (0.96 * ((72 + ([REFERENCE.span] - 134) * [SECOND] / 60.0) / clamp([REFERENCE.span],1,480)) + 0.12 * pow(((72 + ([REFERENCE.span] - 134) * [SECOND] / 60.0) / clamp([REFERENCE.span],1,480)),2) - 0.08 * pow(((72 + ([REFERENCE.span] - 134) * [SECOND] / 60.0) / clamp([REFERENCE.span],1,480)),3)) - [REFERENCE.vx] * [REFERENCE.bend] * (3 * ((72 + ([REFERENCE.span] - 134) * [SECOND] / 60.0) / clamp([REFERENCE.span],1,480)) * (1 - ((72 + ([REFERENCE.span] - 134) * [SECOND] / 60.0) / clamp([REFERENCE.span],1,480))) * (1 - 2 * ((72 + ([REFERENCE.span] - 134) * [SECOND] / 60.0) / clamp([REFERENCE.span],1,480))))) - 9.5" />
+            </Ellipse>
+          </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[REFERENCE.gap] &gt;= 65</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.0]" thickness="10" cap="ROUND" />
+              <Transform target="startX" value="[REFERENCE.hour0]" />
+              <Transform target="startY" value="[REFERENCE.hour1]" />
+              <Transform target="endX" value="240 + (218) * sin(rad([REFERENCE.hr]))" />
+              <Transform target="endY" value="240 - (218) * cos(rad([REFERENCE.hr]))" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[REFERENCE.gap] &lt; 65 &amp;&amp; [REFERENCE.gap] &gt; 5</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.0]" thickness="10" cap="ROUND" />
+              <Transform target="startX" value="240 + (208) * sin(rad([REFERENCE.hr]))" />
+              <Transform target="startY" value="240 - (208) * cos(rad([REFERENCE.hr]))" />
+              <Transform target="endX" value="240 + (218) * sin(rad([REFERENCE.hr]))" />
+              <Transform target="endY" value="240 - (218) * cos(rad([REFERENCE.hr]))" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="[CONFIGURATION.palette.1]" thickness="4" cap="ROUND" />
+          <Transform target="startX" value="[REFERENCE.minute0]" />
+          <Transform target="startY" value="[REFERENCE.minute1]" />
+          <Transform target="endX" value="240 + (218) * sin(rad([REFERENCE.mn]))" />
+          <Transform target="endY" value="240 - (218) * cos(rad([REFERENCE.mn]))" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Ellipse x="0" y="0" width="120" height="120">
+          <Fill color="[CONFIGURATION.palette.0]" />
+          <Transform target="x" value="([REFERENCE.hour0]) - 60" />
+          <Transform target="y" value="([REFERENCE.hour1]) - 60" />
+        </Ellipse>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Ellipse x="0" y="0" width="100" height="100">
+          <Fill color="[CONFIGURATION.palette.3]" />
+          <Transform target="x" value="([REFERENCE.minute0]) - 50" />
+          <Transform target="y" value="([REFERENCE.minute1]) - 50" />
+        </Ellipse>
+      </PartDraw>
+      <PartText x="0" y="0" width="108" height="120" alpha="255">
+        <Transform target="x" value="([REFERENCE.hour0]) - 54" />
+        <Transform target="y" value="([REFERENCE.hour1]) - 60" />
+        <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+          <Font family="q_soft" size="76.82" color="#061B19">
+            <Template>%s<Parameter expression="[HOUR_1_12]" /></Template>
+          </Font>
+        </Text>
+      </PartText>
+      <PartText x="0" y="0" width="88" height="90" alpha="255">
+        <Transform target="x" value="([REFERENCE.minute0]) - 44" />
+        <Transform target="y" value="([REFERENCE.minute1]) - 45" />
+        <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+          <Font family="q_clock" size="55.87" color="[CONFIGURATION.palette.1]">
+            <Template>%s<Parameter expression="numberFormat(&quot;00&quot;, [MINUTE])" /></Template>
+          </Font>
+        </Text>
+      </PartText>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.seconds] != "off" &amp;&amp; !([CONFIGURATION.seconds] == "ride" &amp;&amp; [CONFIGURATION.bridge] != "none" &amp;&amp; [REFERENCE.span] &gt; 153)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0020" x="0" y="0" width="480" height="480">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="0" y="0" width="20" height="20">
+              <Fill color="#000000" />
+              <Transform target="x" value="(240 + (219) * sin(rad(6 * [SECOND]))) - 10" />
+              <Transform target="y" value="(240 - (219) * cos(rad(6 * [SECOND]))) - 10" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="0" y="0" width="13" height="13">
+              <Fill color="[CONFIGURATION.palette.2]" />
+              <Transform target="x" value="(240 + (219) * sin(rad(6 * [SECOND]))) - 6.5" />
+              <Transform target="y" value="(240 - (219) * cos(rad(6 * [SECOND]))) - 6.5" />
+            </Ellipse>
+          </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+    </Group>
+    <Group name="Ambient" x="0" y="0" width="480" height="480" alpha="0">
+      <Localization locales="en_US" calendar="GREGORIAN" />
+      <Variant mode="AMBIENT" target="alpha" value="255" duration="0.4" interpolation="EASE_IN_OUT" />
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Line startX="240" startY="38" endX="240" endY="19">
+          <Stroke color="#8EA79F" thickness="4" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Line startX="344.5" startY="59.0007" endX="350.5" endY="48.6084">
+          <Stroke color="#6B7D89" thickness="4" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Line startX="420.9993" startY="135.5" endX="431.3916" endY="129.5">
+          <Stroke color="#6B7D89" thickness="4" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Line startX="442" startY="240" endX="461" endY="240">
+          <Stroke color="#8EA79F" thickness="4" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Line startX="420.9993" startY="344.5" endX="431.3916" endY="350.5">
+          <Stroke color="#6B7D89" thickness="4" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Line startX="344.5" startY="420.9993" endX="350.5" endY="431.3916">
+          <Stroke color="#6B7D89" thickness="4" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Line startX="240" startY="442" endX="240" endY="461">
+          <Stroke color="#8EA79F" thickness="4" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Line startX="135.5" startY="420.9993" endX="129.5" endY="431.3916">
+          <Stroke color="#6B7D89" thickness="4" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Line startX="59.0007" startY="344.5" endX="48.6084" endY="350.5">
+          <Stroke color="#6B7D89" thickness="4" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Line startX="38" startY="240" endX="19" endY="240">
+          <Stroke color="#8EA79F" thickness="4" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Line startX="59.0007" startY="135.5" endX="48.6084" endY="129.5">
+          <Stroke color="#6B7D89" thickness="4" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Line startX="135.5" startY="59.0007" endX="129.5" endY="48.6084">
+          <Stroke color="#6B7D89" thickness="4" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Ellipse x="0" y="0" width="108" height="108">
+          <Stroke color="#8BB4A3" thickness="2.8" cap="ROUND" />
+          <Transform target="x" value="([REFERENCE.hour0]) - 54" />
+          <Transform target="y" value="([REFERENCE.hour1]) - 54" />
+        </Ellipse>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Ellipse x="0" y="0" width="96" height="96">
+          <Stroke color="#8899B0" thickness="2" cap="ROUND" />
+          <Transform target="x" value="([REFERENCE.minute0]) - 48" />
+          <Transform target="y" value="([REFERENCE.minute1]) - 48" />
+        </Ellipse>
+      </PartDraw>
+      <PartText x="0" y="0" width="98" height="102" alpha="255">
+        <Transform target="x" value="([REFERENCE.hour0]) - 49" />
+        <Transform target="y" value="([REFERENCE.hour1]) - 51" />
+        <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+          <Font family="q_night" size="64.25" color="#B3CFC3">
+            <Template>%s<Parameter expression="[HOUR_1_12]" /></Template>
+          </Font>
+        </Text>
+      </PartText>
+      <PartText x="0" y="0" width="85" height="84" alpha="255">
+        <Transform target="x" value="([REFERENCE.minute0]) - 42.5" />
+        <Transform target="y" value="([REFERENCE.minute1]) - 42" />
+        <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+          <Font family="q_night" size="51.68" color="#AEBFDA">
+            <Template>%s<Parameter expression="numberFormat(&quot;00&quot;, [MINUTE])" /></Template>
+          </Font>
+        </Text>
+      </PartText>
+    </Group>
+    <Group x="162" y="390" width="156" height="52" name="LiveData" alpha="255">
+      <Variant mode="AMBIENT" target="alpha" value="0" />
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.data_panel] == "heart"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0021" x="0" y="0" width="156" height="52">
+          <PartDraw x="0" y="0" width="156" height="52">
+            <RoundRectangle x="0" y="0" width="156" height="52" cornerRadiusX="26" cornerRadiusY="26">
+              <Fill color="[CONFIGURATION.palette.4]" />
+            </RoundRectangle>
+          </PartDraw>
+          <PartImage x="11" y="12" width="28" height="28" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="ms_favorite" />
+          </PartImage>
+          <PartText x="45" y="1" width="105" height="50">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+              <Font family="SYNC_TO_DEVICE" size="26" weight="BOLD" color="[CONFIGURATION.palette.0]">
+                <Template>%s<Parameter expression="clamp([HEART_RATE],0,240) &gt; 0 ? numberFormat(&quot;0&quot;, round(clamp([HEART_RATE],0,240))) : &quot;--&quot;" /></Template>
+              </Font>
+            </Text>
+          </PartText>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.data_panel] == "steps"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0022" x="0" y="0" width="156" height="52">
+          <PartDraw x="0" y="0" width="156" height="52">
+            <RoundRectangle x="0" y="0" width="156" height="52" cornerRadiusX="26" cornerRadiusY="26">
+              <Fill color="[CONFIGURATION.palette.4]" />
+            </RoundRectangle>
+          </PartDraw>
+          <PartImage x="11" y="12" width="28" height="28" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="ms_directions_walk" />
+          </PartImage>
+          <PartText x="45" y="1" width="105" height="50">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+              <Font family="SYNC_TO_DEVICE" size="26" weight="BOLD" color="[CONFIGURATION.palette.0]">
+                <Template>%s<Parameter expression="[STEP_COUNT] &gt;= 0 ? numberFormat(&quot;0&quot;, [STEP_COUNT]) : &quot;--&quot;" /></Template>
+              </Font>
+            </Text>
+          </PartText>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.data_panel] == "battery"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0023" x="0" y="0" width="156" height="52">
+          <PartDraw x="0" y="0" width="156" height="52">
+            <RoundRectangle x="0" y="0" width="156" height="52" cornerRadiusX="26" cornerRadiusY="26">
+              <Fill color="[CONFIGURATION.palette.4]" />
+            </RoundRectangle>
+          </PartDraw>
+          <PartImage x="11" y="12" width="28" height="28" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="ms_battery_full" />
+          </PartImage>
+          <PartText x="45" y="1" width="105" height="50">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+              <Font family="SYNC_TO_DEVICE" size="26" weight="BOLD" color="[CONFIGURATION.palette.0]">
+                <Template>%s%s<Parameter expression="[BATTERY_PERCENT] &gt;= 0 &amp;&amp; [BATTERY_PERCENT] &lt;= 100 ? numberFormat(&quot;0&quot;, [BATTERY_PERCENT]) : &quot;--&quot;" /><Parameter expression="[BATTERY_PERCENT] &gt;= 0 &amp;&amp; [BATTERY_PERCENT] &lt;= 100 ? &quot;%&quot; : &quot;&quot;" /></Template>
+              </Font>
+            </Text>
+          </PartText>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.data_panel] == "weather"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0024" x="0" y="0" width="156" height="52">
+          <Condition>
+            <Expressions>
+              <Expression name="show">[WEATHER.IS_AVAILABLE]</Expression>
+            </Expressions>
+            <Compare expression="show">
+              <Group name="NormalizedBranch_0025" x="0" y="0" width="156" height="52">
+              <PartDraw x="0" y="0" width="156" height="52">
+                <RoundRectangle x="0" y="0" width="156" height="52" cornerRadiusX="26" cornerRadiusY="26">
+                  <Fill color="[CONFIGURATION.palette.4]" />
+                </RoundRectangle>
+              </PartDraw>
+              <PartImage x="11" y="12" width="28" height="28" tintColor="[CONFIGURATION.palette.1]">
+                <Image resource="ms_thermostat" />
+              </PartImage>
+              <PartText x="45" y="1" width="105" height="50">
+                <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+                  <Font family="SYNC_TO_DEVICE" size="26" weight="BOLD" color="[CONFIGURATION.palette.0]">
+                    <Template>%s%s%s<Parameter expression="numberFormat(&quot;0&quot;, [WEATHER.TEMPERATURE])" /><Parameter expression="[WEATHER.TEMPERATURE_UNIT] == 1 ? &quot;°C&quot; : ([WEATHER.TEMPERATURE_UNIT] == 2 ? &quot;°F&quot; : &quot;°&quot;)" /><Parameter expression="[WEATHER.IS_ERROR] ? &quot;!&quot; : &quot;&quot;" /></Template>
+                  </Font>
+                </Text>
+              </PartText>
+              </Group>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="show">![WEATHER.IS_AVAILABLE]</Expression>
+            </Expressions>
+            <Compare expression="show">
+              <Group name="NormalizedBranch_0026" x="0" y="0" width="156" height="52">
+              <PartDraw x="0" y="0" width="156" height="52">
+                <RoundRectangle x="0" y="0" width="156" height="52" cornerRadiusX="26" cornerRadiusY="26">
+                  <Fill color="[CONFIGURATION.palette.4]" />
+                </RoundRectangle>
+              </PartDraw>
+              <PartImage x="11" y="12" width="28" height="28" tintColor="[CONFIGURATION.palette.1]">
+                <Image resource="ms_thermostat" />
+              </PartImage>
+              <PartText x="45" y="1" width="105" height="50">
+                <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+                  <Font family="SYNC_TO_DEVICE" size="26" weight="BOLD" color="[CONFIGURATION.palette.0]">
+                    <Template>%s<Parameter expression="&quot;--&quot;" /></Template>
+                  </Font>
+                </Text>
+              </PartText>
+              </Group>
+            </Compare>
+          </Condition>
+          </Group>
+        </Compare>
+      </Condition>
+    </Group>
+    <ComplicationSlot x="162" y="390" width="156" height="52" slotId="0" displayName="live_data_source" supportedTypes="SHORT_TEXT RANGED_VALUE MONOCHROMATIC_IMAGE EMPTY" isCustomizable="TRUE">
+      <BoundingBox x="0" y="0" width="156" height="52" />
+      <DefaultProviderPolicy defaultSystemProvider="EMPTY" defaultSystemProviderType="EMPTY" />
+      <Variant mode="AMBIENT" target="alpha" value="0" />
+      <Complication type="SHORT_TEXT">
+        <Condition>
+          <Expressions>
+            <Expression name="show">[CONFIGURATION.data_panel] == "provider"</Expression>
+          </Expressions>
+          <Compare expression="show">
+            <Group name="NormalizedBranch_0027" x="0" y="0" width="156" height="52">
+            <PartDraw x="0" y="0" width="156" height="52">
+              <RoundRectangle x="0" y="0" width="156" height="52" cornerRadiusX="26" cornerRadiusY="26">
+                <Fill color="[CONFIGURATION.palette.4]" />
+              </RoundRectangle>
+            </PartDraw>
+            <PartImage x="11" y="7" width="28" height="28" tintColor="[CONFIGURATION.palette.1]">
+              <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+            </PartImage>
+            <PartText x="45" y="0" width="105" height="30">
+              <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+                <Font family="SYNC_TO_DEVICE" size="25" weight="BOLD" color="[CONFIGURATION.palette.0]">
+                  <Template>%s<Parameter expression="[COMPLICATION.TEXT]" /></Template>
+                </Font>
+              </Text>
+            </PartText>
+            <PartText x="45" y="29" width="105" height="16">
+              <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+                <Font family="SYNC_TO_DEVICE" size="13" weight="BOLD" color="[CONFIGURATION.palette.1]">
+                  <Template>%s<Parameter expression="[COMPLICATION.TITLE]" /></Template>
+                </Font>
+              </Text>
+            </PartText>
+            </Group>
+          </Compare>
+        </Condition>
+      </Complication>
+      <Complication type="RANGED_VALUE">
+        <Condition>
+          <Expressions>
+            <Expression name="show">[CONFIGURATION.data_panel] == "provider"</Expression>
+          </Expressions>
+          <Compare expression="show">
+            <Group name="NormalizedBranch_0028" x="0" y="0" width="156" height="52">
+            <PartDraw x="0" y="0" width="156" height="52">
+              <RoundRectangle x="0" y="0" width="156" height="52" cornerRadiusX="26" cornerRadiusY="26">
+                <Fill color="[CONFIGURATION.palette.4]" />
+              </RoundRectangle>
+            </PartDraw>
+            <PartImage x="11" y="7" width="28" height="28" tintColor="[CONFIGURATION.palette.1]">
+              <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+            </PartImage>
+            <PartText x="45" y="0" width="105" height="30">
+              <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+                <Font family="SYNC_TO_DEVICE" size="25" weight="BOLD" color="[CONFIGURATION.palette.0]">
+                  <Template>%s<Parameter expression="[COMPLICATION.TEXT] != &quot;&quot; ? [COMPLICATION.TEXT] : numberFormat(&quot;0.#&quot;, [COMPLICATION.RANGED_VALUE_VALUE])" /></Template>
+                </Font>
+              </Text>
+            </PartText>
+            <PartText x="45" y="29" width="105" height="16">
+              <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+                <Font family="SYNC_TO_DEVICE" size="13" weight="BOLD" color="[CONFIGURATION.palette.1]">
+                  <Template>%s<Parameter expression="[COMPLICATION.TITLE]" /></Template>
+                </Font>
+              </Text>
+            </PartText>
+            <PartDraw x="0" y="0" width="156" height="52">
+              <Line startX="13" startY="47" endX="143" endY="47">
+                <Stroke color="#343434" thickness="3" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <Condition>
+              <Expressions>
+                <Expression name="show">[COMPLICATION.RANGED_VALUE_MAX] &gt; [COMPLICATION.RANGED_VALUE_MIN]</Expression>
+              </Expressions>
+              <Compare expression="show">
+                <PartDraw x="0" y="0" width="156" height="52">
+                  <Line startX="13" startY="47" endX="143" endY="47">
+                    <Stroke color="[CONFIGURATION.palette.1]" thickness="3" cap="ROUND" />
+                    <Transform target="endX" value="13 + 130 * ([COMPLICATION.RANGED_VALUE_MAX] &gt; [COMPLICATION.RANGED_VALUE_MIN] ? clamp(([COMPLICATION.RANGED_VALUE_VALUE]-[COMPLICATION.RANGED_VALUE_MIN])/([COMPLICATION.RANGED_VALUE_MAX]-[COMPLICATION.RANGED_VALUE_MIN]),0,1) : 0)" />
+                  </Line>
+                </PartDraw>
+              </Compare>
+            </Condition>
+            </Group>
+          </Compare>
+        </Condition>
+      </Complication>
+      <Complication type="MONOCHROMATIC_IMAGE">
+        <Condition>
+          <Expressions>
+            <Expression name="show">[CONFIGURATION.data_panel] == "provider"</Expression>
+          </Expressions>
+          <Compare expression="show">
+            <Group name="NormalizedBranch_0029" x="0" y="0" width="156" height="52">
+            <PartDraw x="0" y="0" width="156" height="52">
+              <RoundRectangle x="0" y="0" width="156" height="52" cornerRadiusX="26" cornerRadiusY="26">
+                <Fill color="[CONFIGURATION.palette.4]" />
+              </RoundRectangle>
+            </PartDraw>
+            <PartImage x="59" y="7" width="38" height="38" tintColor="[CONFIGURATION.palette.1]">
+              <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+            </PartImage>
+            </Group>
+          </Compare>
+        </Condition>
+      </Complication>
+      <Complication type="EMPTY">
+        <Condition>
+          <Expressions>
+            <Expression name="show">[CONFIGURATION.data_panel] == "provider"</Expression>
+          </Expressions>
+          <Compare expression="show">
+            <Group name="NormalizedBranch_0030" x="0" y="0" width="156" height="52">
+            <PartDraw x="0" y="0" width="156" height="52">
+              <RoundRectangle x="0" y="0" width="156" height="52" cornerRadiusX="26" cornerRadiusY="26">
+                <Fill color="[CONFIGURATION.palette.4]" />
+              </RoundRectangle>
+            </PartDraw>
+            <PartImage x="12" y="13" width="26" height="26" tintColor="[CONFIGURATION.palette.1]">
+              <Image resource="ms_monitoring" />
+            </PartImage>
+            <PartText x="45" y="1" width="105" height="50">
+              <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+                <Font family="SYNC_TO_DEVICE" size="16" weight="BOLD" color="[CONFIGURATION.palette.0]">
+                  <Template>%s<Parameter expression="&quot;SET DATA&quot;" /></Template>
+                </Font>
+              </Text>
+            </PartText>
+            </Group>
+          </Compare>
+        </Condition>
+      </Complication>
+    </ComplicationSlot>
+  </Scene>
+</WatchFace>

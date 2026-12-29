@@ -1,0 +1,14 @@
+{
+ "name":"Pluck",
+ "kind":"analog",
+ "idea":"A pick sweeps the rim and releases one flexible marker every second. The short orange hand opens like a tuning fork to let the long ivory hand pass through.",
+ "description":"Sixty cantilevers form six repeating waves. Short reeds recoil faster than long ones. When the hands align, the hour is still visible on both sides of the minute. The calendar moves to a clear sector.",
+ "aod":"The fork still opens in ambient mode. The pick and the vibration disappear. The display updates once a minute.",
+ "clock":"12h analog",
+ "preview_date":"2026-12-29",
+ "preview_time":"10:09:19.99",
+ "source":"../source/studio.cjs",
+ "player":"Pluck.html",
+ "font":"Doto, ROND 100 and wght 850",
+ "license":"MIT for code and artwork. OFL-1.1 for Doto and embedded outlines."
+}

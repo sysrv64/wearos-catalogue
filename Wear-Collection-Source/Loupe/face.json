@@ -1,0 +1,448 @@
+{
+  "schema_version": 1,
+  "id": "loupe",
+  "name": "Loupe",
+  "kind": "watchface",
+  "idea": "Move the numbers with the hands. Two lenses pick out the current hour and minute, while the instruments move into the gaps between them.",
+  "description": "Resource-only WFF4 instrument dial translating the original analytic sector algorithm and moving aperture geometry. Native local time/date and built-in real weather, battery, HR and steps, no fabricated data. Unavailable or stale weather and absent HR show --. Heart gauge is measured bpm mapped to explicit 0–120 display scale (clamped, not medical rating).",
+  "summary": "Moving hour and minute lenses open gaps for small instruments displaying real watch data.",
+  "how_to_read": "Read the short inner hand first, then the long outer hand. The fixed capsule at twelve shows seconds. Weather, battery, date and pulse occupy the free sectors.",
+  "motion": "Counter-rotating seconds scale and upright hour/minute lenses use native real-time expressions with source 360ms easing. Movable gauges use exact cyclic assignment, interpolated positions and conservative temporary clearance clamps.",
+  "aod": "Outlined lenses, reduced tick density, muted compact instrument icon/value pairs, no seconds drum or optional provider.",
+  "files": {
+    "source": "source/generate.py",
+    "watchface": "res/raw/watchface.xml",
+    "font_builder": "source/fonts.py",
+    "preview_generator": "source/preview.cjs",
+    "layout_qa": "source/layout_test.py",
+    "concept_source": "source/concept/Loupe.cjs",
+    "manifest": "AndroidManifest.xml",
+    "picker_preview": "res/drawable-nodpi/preview.png",
+    "readme": "README.md",
+    "asset_generator": "generate-assets.py",
+    "generated_asset_manifest": "generated-assets.json",
+    "runtime_qa": "source/runtime_test.py"
+  },
+  "development": {
+    "edit": "Edit native expressions and geometry in source/generate.py; original source remains intact in source/concept. Rebuild original font outlines with fonts.py and use preview.cjs for sample fixtures.",
+    "test": "python3 source/layout_test.py; python3 source/runtime_test.py"
+  },
+  "concept_reference": {
+    "idea": "Move the numbers with the hands. Two lenses pick out the current hour and minute, while the instruments move into the gaps between them.",
+    "description": "A dark instrument dial with a jumping hour, a minute aperture, a counter-rotating seconds scale and four movable complications. Both hands share an axle. Different radii keep both readings visible when the hands align.",
+    "motion": "Each step takes 360 milliseconds. The first shot crosses 10:10. The second shows both hands stacking at noon. A brief dip to black separates the two times.",
+    "aod": "Both lenses stay. The seconds scale disappears, tick density decreases, the filled markers become outlines and the complications reduce to icon and value.",
+    "demo": {
+      "time": "10:09:54",
+      "date": "2026-12-28",
+      "temperature_c": 4,
+      "low_c": -2,
+      "high_c": 8,
+      "pulse_bpm": 72,
+      "battery_percent": 84,
+      "palettes": [
+        "Glacier",
+        "Ivory",
+        "Mono"
+      ],
+      "duration_seconds": 15,
+      "fps": 60,
+      "simulated": true
+    }
+  },
+  "implementation": {
+    "format": "WFF4 and WFF5 (Wear OS 6/7); older versions intentionally unavailable in this revision",
+    "revision": 2,
+    "preview": "Source-equivalent SVG fixtures at matching input values (10:09:54 and noon); simulated sample data clearly identified; no Android renderer or actual watch capture.",
+    "runtime_verification": "Official WFF4 and WFF5 schema validator; independent host evaluation of emitted expressions and layout; physical device verification pending.",
+    "data": "Native actual weather, battery, heart rate, steps and date. Heart-rate sources explicitly converted to numeric before testing; step and weather ranges protected from zero denominators. Optional provider uses documented source image directly and text/ranged value.",
+    "moving_tap_bounds_limitation": "WFF native complication hit bounds are fixed. All four moving instrument regions are real user-selectable built-in readings via editor list options; one native user-selectableComplicationSlot at bottom, empty by default.",
+    "host_math_qa": "Exact finite per-minute cyclic assignment and wide-layout eligibility, source 360 ms live interpolation and ray / pairwise collision constraints; host runtime expression evaluation at every minute and sampled transitions, including 16:33.",
+    "customization": [
+      {
+        "id": "palette",
+        "default": "glacier",
+        "choices": [
+          "Glacier",
+          "Ivory",
+          "Mono"
+        ]
+      },
+      {
+        "id": "seconds",
+        "default": "sec_on",
+        "choices": [
+          "Show",
+          "Hide"
+        ]
+      },
+      {
+        "id": "instrument1",
+        "default": "weather",
+        "choices": [
+          "Weather",
+          "Battery",
+          "Date",
+          "Heart rate",
+          "Steps",
+          "None"
+        ]
+      },
+      {
+        "id": "instrument2",
+        "default": "battery",
+        "choices": [
+          "Weather",
+          "Battery",
+          "Date",
+          "Heart rate",
+          "Steps",
+          "None"
+        ]
+      },
+      {
+        "id": "instrument3",
+        "default": "date",
+        "choices": [
+          "Weather",
+          "Battery",
+          "Date",
+          "Heart rate",
+          "Steps",
+          "None"
+        ]
+      },
+      {
+        "id": "instrument4",
+        "default": "pulse",
+        "choices": [
+          "Weather",
+          "Battery",
+          "Date",
+          "Heart rate",
+          "Steps",
+          "None"
+        ]
+      }
+    ],
+    "complications": [
+      {
+        "slot_id": 1,
+        "default": "EMPTY",
+        "supported_types": [
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "placement": "bottom outer edge; fixed; hidden in AOD"
+      }
+    ],
+    "palette_editor": "Three original selectable ListConfiguration preset palettes; fourteen exact color roles require more than native ColorOption limit (5). Do not offer arbitrary phone hex palette editing; it cannot recolor all the roles consistently."
+  },
+  "original_brief": {
+    "idea": "Move the numbers with the hands. Two lenses pick out the current hour and minute, while the instruments move into the gaps between them.",
+    "description": "A dark instrument dial with a jumping hour, a minute aperture, a counter-rotating seconds scale and four movable complications. Both hands share an axle. Different radii keep both readings visible when the hands align.",
+    "how_to_read": "Read the short inner hand first, then the long outer hand. The fixed capsule at twelve shows seconds. Weather, battery, date and pulse occupy the free sectors.",
+    "motion": "Each step takes 360 milliseconds. The first shot crosses 10:10. The second shows both hands stacking at noon. A brief dip to black separates the two times.",
+    "aod": "Both lenses stay. The seconds scale disappears, tick density decreases, the filled markers become outlines and the complications reduce to icon and value.",
+    "development": {
+      "edit": "Change palettes for colors. Edit slots for layout, instruments for sample data, dialState for time and story for the preview timeline.",
+      "command_from_root": "npm install --prefix source && node source/Loupe.cjs --video",
+      "test": "node source/test.cjs",
+      "next_step": "Precompute slot assignments and bind live complications. Test compact layouts, long localized labels, missing data, burn-in protection and sensor freshness on hardware."
+    },
+    "demo": {
+      "time": "10:09:54",
+      "date": "2026-12-28",
+      "temperature_c": 4,
+      "low_c": -2,
+      "high_c": 8,
+      "pulse_bpm": 72,
+      "battery_percent": 84,
+      "palettes": [
+        "Glacier",
+        "Ivory",
+        "Mono"
+      ],
+      "duration_seconds": 15,
+      "fps": 60,
+      "simulated": true
+    }
+  },
+  "package_id": "studio.sysrv.quartet.loupe",
+  "platform": {
+    "format": "WFF4 / WFF5",
+    "min_sdk": 36,
+    "target_sdk": 36,
+    "distribution": "Resource-only test APK",
+    "version_code": 4,
+    "version_name": "1.1.2"
+  },
+  "editor": {
+    "native_watch_face_editor": true,
+    "settings": [
+      {
+        "id": "palette",
+        "label": "Palette",
+        "type": "ListConfiguration",
+        "default": "glacier",
+        "options": [
+          {
+            "id": "glacier",
+            "label": "Glacier"
+          },
+          {
+            "id": "ivory",
+            "label": "Ivory"
+          },
+          {
+            "id": "mono",
+            "label": "Mono"
+          },
+          {
+            "id": "petrol",
+            "label": "Petrol"
+          },
+          {
+            "id": "rose",
+            "label": "Rose quartz"
+          },
+          {
+            "id": "custom_accents",
+            "label": "Custom accents"
+          }
+        ]
+      },
+      {
+        "id": "seconds",
+        "label": "Seconds drum",
+        "type": "ListConfiguration",
+        "default": "sec_on",
+        "options": [
+          {
+            "id": "sec_on",
+            "label": "Show seconds"
+          },
+          {
+            "id": "sec_off",
+            "label": "Hide seconds"
+          }
+        ]
+      },
+      {
+        "id": "instrument1",
+        "label": "Instrument 1",
+        "type": "ListConfiguration",
+        "default": "weather",
+        "options": [
+          {
+            "id": "weather",
+            "label": "Weather"
+          },
+          {
+            "id": "battery",
+            "label": "Battery"
+          },
+          {
+            "id": "date",
+            "label": "Date"
+          },
+          {
+            "id": "pulse",
+            "label": "Heart rate"
+          },
+          {
+            "id": "steps",
+            "label": "Steps"
+          },
+          {
+            "id": "none",
+            "label": "None"
+          }
+        ]
+      },
+      {
+        "id": "instrument2",
+        "label": "Instrument 2",
+        "type": "ListConfiguration",
+        "default": "battery",
+        "options": [
+          {
+            "id": "weather",
+            "label": "Weather"
+          },
+          {
+            "id": "battery",
+            "label": "Battery"
+          },
+          {
+            "id": "date",
+            "label": "Date"
+          },
+          {
+            "id": "pulse",
+            "label": "Heart rate"
+          },
+          {
+            "id": "steps",
+            "label": "Steps"
+          },
+          {
+            "id": "none",
+            "label": "None"
+          }
+        ]
+      },
+      {
+        "id": "instrument3",
+        "label": "Instrument 3",
+        "type": "ListConfiguration",
+        "default": "date",
+        "options": [
+          {
+            "id": "weather",
+            "label": "Weather"
+          },
+          {
+            "id": "battery",
+            "label": "Battery"
+          },
+          {
+            "id": "date",
+            "label": "Date"
+          },
+          {
+            "id": "pulse",
+            "label": "Heart rate"
+          },
+          {
+            "id": "steps",
+            "label": "Steps"
+          },
+          {
+            "id": "none",
+            "label": "None"
+          }
+        ]
+      },
+      {
+        "id": "instrument4",
+        "label": "Instrument 4",
+        "type": "ListConfiguration",
+        "default": "pulse",
+        "options": [
+          {
+            "id": "weather",
+            "label": "Weather"
+          },
+          {
+            "id": "battery",
+            "label": "Battery"
+          },
+          {
+            "id": "date",
+            "label": "Date"
+          },
+          {
+            "id": "pulse",
+            "label": "Heart rate"
+          },
+          {
+            "id": "steps",
+            "label": "Steps"
+          },
+          {
+            "id": "none",
+            "label": "None"
+          }
+        ]
+      },
+      {
+        "id": "accent_palette",
+        "label": "Custom accents",
+        "type": "ColorConfiguration",
+        "default": "original",
+        "options": [
+          {
+            "id": "original",
+            "label": "As designed",
+            "colors": "#F0F4FF #BCC6E7 #8394CC #B6B3FF #B6E7FF"
+          },
+          {
+            "id": "mint",
+            "label": "Mint",
+            "colors": "#F0FFF7 #BCDFCF #6DA69C #B4E5C4 #A3EBDC"
+          },
+          {
+            "id": "gold",
+            "label": "Gold",
+            "colors": "#FFF7E5 #E1C9AA #B29675 #EABA9B #FFE4A8"
+          },
+          {
+            "id": "rose",
+            "label": "Rose",
+            "colors": "#FFF2F5 #E5BACB #BB829C #F5A9CE #FFCDD2"
+          },
+          {
+            "id": "steel",
+            "label": "Steel",
+            "colors": "#F5F7FA #C9D3E0 #8E9DB2 #CBD6F5 #D4E5ED"
+          }
+        ]
+      }
+    ],
+    "complication_slots": [
+      {
+        "slot_id": "1",
+        "label": "Optional provider",
+        "supported_types": [
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "183",
+          "y": "452",
+          "width": "114",
+          "height": "24"
+        },
+        "bounds": {
+          "type": "BoundingRoundBox",
+          "x": "0",
+          "y": "0",
+          "width": "114",
+          "height": "24",
+          "cornerRadius": "12"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      }
+    ]
+  },
+  "data_sources": {
+    "provider_selection": "Wear OS native data provider selection; availability depends on installed compatible providers.",
+    "sample_values": "Software proof fixtures, not actual runtime measurements."
+  },
+  "original_work_license": "GPL-3.0-or-later",
+  "third_party_licenses": "See ../../Licenses/README.md",
+  "palette_upgrade": {
+    "authored_palette_options": 514,
+    "native_role_bindings": 195,
+    "native_control": "accent_palette",
+    "native_roles": [
+      "Primary readings",
+      "Secondary readings",
+      "Scale",
+      "Pulse accent",
+      "Hour accent"
+    ],
+    "custom_mode": true,
+    "artwork_mode": "Authored native HSB/color variants; no added raster copies or inferred RGB editing."
+  },
+  "author": "kerneldroid (sysrv64)"
+}

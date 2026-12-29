@@ -1,0 +1,2280 @@
+{
+  "schema": 1,
+  "files": [
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_1_1.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "e52ecd1239bb82b285b511b38bd54443493547780045bd361509f9ad8593e475",
+      "original_bytes": 1648
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_1_10.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "de19202c41f9f8231be5d8f29a13e16c04b2a294c8babf3b5b897ce3d82e29f6",
+      "original_bytes": 1614
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_1_11.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "2eed9c22b5a60d1a72de792ee5bbf8aeca0e77f59b4635eafd0788c802bd53d7",
+      "original_bytes": 1576
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_1_12.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "9b4bfd56054e19562368c9997739b16a0b38463a2d0583b0ec5e2e86064b46cc",
+      "original_bytes": 1605
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_1_13.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "7311c844c97ab1b077a0122dd01e1a0a5e31186b772230624b62c39efdfe6fb0",
+      "original_bytes": 1583
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_1_14.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "0935eaaeebac4badd3759977ae156ff975761870ffccdeb07eeb1fbbfcd361fe",
+      "original_bytes": 1599
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_1_15.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "b6068aeacd9a74c7c4cc39c556a6bc071e69032dcd82d6f87ab7c53a6e4fc9a8",
+      "original_bytes": 1627
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_1_16.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "b662c336234f069dd2205cf6e0bcd024a7964246b06fb933d3305806ba218cb7",
+      "original_bytes": 1591
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_1_17.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "2f88804da62522c977d04b0c45bd84237fda08009db51ccfdb975ad93eaf1287",
+      "original_bytes": 1571
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_1_18.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "6c55894d616632fd7ba766651a2b8454e372d02277deb8fb07cf72faa24804eb",
+      "original_bytes": 1606
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_1_19.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "51b66234ba56a920f540e30b9d372fa0c07f6bcffd3058e5f055dac24dcfe211",
+      "original_bytes": 1618
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_1_2.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "2bcbdc8166bea43ab70f7e633549472299b599f3b1690333b2ac8d60e5d52c2d",
+      "original_bytes": 1617
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_1_20.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "b0f888b716fd029db08aa449ecb98364aca74d1bc92d13c8432de920541cb832",
+      "original_bytes": 1657
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_1_21.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "96360245c1fcf074a61dcb822260005975a61e5fa79088e3d0ec7c38dbda3693",
+      "original_bytes": 1622
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_1_22.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "ec4423a9802fa5e413944dfa9744aa94a5db72cda2080c4b40077574c3414d42",
+      "original_bytes": 1635
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_1_23.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "d0bc96fa0ca95b7e3cc7d21433f0566e21e3c2d72acf659e56bb0806e0de0919",
+      "original_bytes": 1610
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_1_24.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "b233cfe93afe85ddfdc5e347dc47ba2b54598147e6b4535988df6b33b519d6bc",
+      "original_bytes": 1647
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_1_25.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "09806fc7b116d66e7401b6d18a0e81d78aa1c278b59c8a652e7c4ad59b920a59",
+      "original_bytes": 1666
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_1_26.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "0d42ff37ce804a23b18e7426a50731d9d0e490770297fd61736c41a0c899fa9f",
+      "original_bytes": 1638
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_1_27.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "bb69d12a65132ed7b28119249c3446c15281fdc1e572ef3c0ca6953c94f0fed2",
+      "original_bytes": 1593
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_1_28.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "9deac3091b3f6062207228e2e54d40581e3aa7ef97b33cb486ce66919c53645f",
+      "original_bytes": 1651
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_1_29.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "82a2432d4513805663f089f5b9346db718b6f86d21e26736d774bf4bfa995798",
+      "original_bytes": 1648
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_1_3.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "749b6af37bfa791d70cb59c04194574f5f059421618d9a179220a5bc02ec383a",
+      "original_bytes": 1603
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_1_30.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "b57766fc7fa48c52c65ede064f0b8af406057170b19b76c7a2b760b396e46db2",
+      "original_bytes": 1642
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_1_31.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "cc1ea6b49be2304d97f4b30c061efd722aaf8f42d13b640c58527ed88873a879",
+      "original_bytes": 1646
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_1_4.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "424f9a909191a2a687c03ba7a5a2b9727434717674ce07d946ac61739c9c2816",
+      "original_bytes": 1643
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_1_5.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "7bb51d1ab009e144d844326baab39280cb0c4d50b632fc71a2b96fbd369f75e4",
+      "original_bytes": 1662
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_1_6.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "2a79f80c576f85e24e5d581903ed624761709e6132ebb4da57955599315aa2f8",
+      "original_bytes": 1628
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_1_7.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "6ae6f17865ae0d18505aade73ada03568a82db10ab6f6a93e7c7b0a412963e12",
+      "original_bytes": 1579
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_1_8.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "be41642313012d721fbaa66180aea59768460250b0548ca803ece51265216de9",
+      "original_bytes": 1631
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_1_9.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "333e424cc97f77e28935bf349a1d5ddafd0405cac01bd0b7371b4125db17cd8f",
+      "original_bytes": 1639
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_2_1.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "4b89e45876d8b43affb1c564bb48d2a3544befeab6df80a5f07c07c99f5819bf",
+      "original_bytes": 1652
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_2_10.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "defe7c3cb875e9f9b642248f9b8fb4b54c0b4239482f408b27c8e2da607f8365",
+      "original_bytes": 1637
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_2_11.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "96951c6558fc41df956de456130d23a80207a708830f81bc64fe2f2b3a49e6d3",
+      "original_bytes": 1612
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_2_12.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "623a07c24a09b2c24456ad134c1dbd7a7d592c34d33c8e722c57e77839a9593a",
+      "original_bytes": 1659
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_2_13.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "4182ac57fb105a3b73e00fe2c5febd2094a8ed0a88304c702576a8ba1d3c091b",
+      "original_bytes": 1633
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_2_14.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "9bc8138ca14c45f83b20b195fb4bc5070cabc5ff9c168f63bab4d6fa5f86a6f1",
+      "original_bytes": 1637
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_2_15.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "b3b933fdb833d8ec684f9876c17f7698ddc8091c8c32a7942d12b3c6eabfa6bb",
+      "original_bytes": 1665
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_2_16.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "15dd629480a721f7a3c81c4862233b7d138993b45ee07b6072b69fad32d6d8de",
+      "original_bytes": 1648
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_2_17.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "26878cdfab27961f79e0c7d8f3aaa04772186f93765a9600e2f3048b0e774e54",
+      "original_bytes": 1606
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_2_18.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "1a06a0fded878d22953ae258e7f7b478f409e8e3af9151949ba748ce121ecc8f",
+      "original_bytes": 1662
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_2_19.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "ba35165b7c6e5629b947f4484ccb7d7bafd311c8c692588644c094376a551fdf",
+      "original_bytes": 1667
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_2_2.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "abc33ea3f4e60a0464010cdcabf581daf6d1cd18c6b8447c4963b29c61d48ec3",
+      "original_bytes": 1667
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_2_20.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "15d9cda660fd0da9f0260e322315f24b0a20f4480e5c795aa728d224f4520e01",
+      "original_bytes": 1686
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_2_21.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "63fed169f5edc533107a0aedf7bd7d9215ab80e3e9f67fbf1a0265250eff1cca",
+      "original_bytes": 1655
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_2_22.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "303e05b9e9ec0d462ad78257eab974124a539caf86e2d19092b51b0bbcea2144",
+      "original_bytes": 1680
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_2_23.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "bafdf50b83622a1c314e55fdfead033d1309ed1f33d328d5b0e82c5fe02184d4",
+      "original_bytes": 1671
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_2_24.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "85272c72f7f752d6bd33e221a20d5eebc3222bdae53f51acbcb0cce7126819fb",
+      "original_bytes": 1689
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_2_25.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "060586e45df0d0f2dc4173ee915024f2774dff8bbcd345c7c4afe3836097bf3b",
+      "original_bytes": 1729
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_2_26.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "07206855e4a0209d6b17cd665eaa63c0c773b37a699cba54b59e076e452cdb52",
+      "original_bytes": 1702
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_2_27.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "ac003e6ee4b4bff5937d82cda67b7803e6b815e2e2325b1c50ca90e88ae99ce3",
+      "original_bytes": 1627
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_2_28.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "976460f3838b24140d25583c9382f83d87a3056642f91b87b4757e3891abde66",
+      "original_bytes": 1696
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_2_29.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "5dbf6eddf222c30673a32c4c83bacd6991d72b123484238d00f153cccbc8439d",
+      "original_bytes": 1685
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_2_3.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "6b3d85adbe5a11975115632aaccdff7b69961921a72cb869bac756ea704beda4",
+      "original_bytes": 1651
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_2_30.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "d5292699f51a6e4cba6b9a8694e5c80399e000dca2276ed50e87e02f9798c188",
+      "original_bytes": 1689
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_2_31.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "17b3666b799004fc38196cbcce42ef4e563a360de19321e946eeffdaf14fca86",
+      "original_bytes": 1656
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_2_4.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "20406c13d31b33ea9618dd26abede6f1ff295d6d88872bac30dece1752b82a84",
+      "original_bytes": 1684
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_2_5.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "0f77d21ec0ec95ac8983bbe3f9063e47e1162bb75fbdf99fcb5ad820b7c93ca2",
+      "original_bytes": 1712
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_2_6.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "e7ddd4fe26557c9ce0f63cbdc8f5f8e439946719466f181ebbcad16bd6b967fb",
+      "original_bytes": 1694
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_2_7.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "b2598dc6a368856baa1dc66fd2ccbbae323c940c7460818edfba881b3a3821a9",
+      "original_bytes": 1628
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_2_8.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "653bbd0a1d307984ff5922383d9a2c2b5c903d231322ed0dcd821a27d459d1ac",
+      "original_bytes": 1679
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_2_9.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "ba1dd2d281a05abefbf2547775414fe98f2ec4306e9a3f3829bf682cc4b38b7d",
+      "original_bytes": 1679
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_3_1.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "8d74a903c897fd1bf9ee319d19c5f519c1a578293b87558d4712d0299e93faba",
+      "original_bytes": 1615
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_3_10.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "0503e10e4ba6d1a1016965a3302eb6d3378772b23686fec6374a560257f07008",
+      "original_bytes": 1585
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_3_11.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "0e9fb12eb5a2065294305b75f6c5336bef11b4f488601356e73f9c107672dca1",
+      "original_bytes": 1595
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_3_12.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "22cbf32aece7c4118e11111cab88241dd27a605d2b6fd31ff10830f2b8572ad9",
+      "original_bytes": 1597
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_3_13.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "9d267ef9afa4b95c0ea76d38a21bbcb7696bfa90d0ded52bf4b0d27c3b915293",
+      "original_bytes": 1558
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_3_14.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "c30aa31253fadcbf0d8a314d80466e40a285696a8acf567e5246afb999276d5a",
+      "original_bytes": 1555
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_3_15.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "ca3541db488fb7aeff4cae56c0216ba8a3ef42e34375295e058cc3d5db6d54ee",
+      "original_bytes": 1649
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_3_16.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "72143904e994e6219d89a2419a6249da9f156ad2302d673e941b8a07d88843bd",
+      "original_bytes": 1593
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_3_17.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "2c6e9875d319b37c02e47feb0a1cc3b273a09e785af12101e6c4d75877d61ee2",
+      "original_bytes": 1531
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_3_18.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "9278cd7573031e1bc3af48444923ff9d83c14731056d031b979961592a3f2a95",
+      "original_bytes": 1614
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_3_19.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "7c851c960b981d13e632353ab78c6499a495cce463d775f18562a7e65cf70730",
+      "original_bytes": 1598
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_3_2.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "618d64c693031382505eaa5aebd52ac4f9f0d042af686c044ece08a9f98849a8",
+      "original_bytes": 1616
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_3_20.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "81559bfd38847b839c5784529dcbb23a7e03d195034c5cc4b97d970e105f8dfe",
+      "original_bytes": 1639
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_3_21.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "227cdfd380382a008f68c81363953d985b1973f5e33bbc0ea149b77bff805056",
+      "original_bytes": 1611
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_3_22.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "872d5760465edcb004e5224dd3980e778abc00c89c5963594b4feacfb047c42f",
+      "original_bytes": 1634
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_3_23.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "76ef375fd80b85209d268889f1499b1e83737cdf193ee14655dba282c35f2d2a",
+      "original_bytes": 1613
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_3_24.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "e57ed55781be60af27d7b5c8f04abd7dfa089c6fe24ff06cacc35d767f0558ac",
+      "original_bytes": 1644
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_3_25.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "4f8fec8322af4458d40afd1333188ecf92e6a6148f1bc9788fd0ff2665e3b33a",
+      "original_bytes": 1657
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_3_26.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "61eef702671352025a3d763aa6870d41e4f07ed4789bf38a208178c20246b560",
+      "original_bytes": 1639
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_3_27.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "82db65cd569d391afc56448f00cce1f7438cba49d9de4083a540efc65b6dbc30",
+      "original_bytes": 1575
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_3_28.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "55348c26f4553ed08d5a656340376f3725d41748af3dd381fbde8f4bdf733235",
+      "original_bytes": 1655
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_3_29.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "315b360365522889bbd0442e4f9e40152dfd04229d333259717d17ee38bdbbe4",
+      "original_bytes": 1643
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_3_3.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "7b90f54651d5bcd04a3bc2f10753501a4e4621bfcd32ac974447ec0208975412",
+      "original_bytes": 1597
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_3_30.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "ffe3a3d076bd85f49d200c10d92b5d115ecb62b49871dfe3b5925299e44e35de",
+      "original_bytes": 1608
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_3_31.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "6073864fd2e25d97c5b609013acb8e5125b320ecb20312684d90bd363fcc77fa",
+      "original_bytes": 1627
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_3_4.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "75f84a0ca873f6f30f53d59c533c9522eba9e3b027869f17c2554c53d734c3b6",
+      "original_bytes": 1558
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_3_5.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "55b620bd212eecd174a4eec6ae27dadf759f5b8681c3fe384fdfde0c68081c6c",
+      "original_bytes": 1648
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_3_6.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "26331566608b6ca110ecdbccc907c3d1ceea30acfd2bd260aa326cf613c2c834",
+      "original_bytes": 1632
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_3_7.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "025489a87322bc1ea97b935ca0df2fce745055a7038dba4d389469062286fc9c",
+      "original_bytes": 1547
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_3_8.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "de19556867b97063a27d32f3dd2fbf1d785718ae2ae07ec89d55bb841e12a25c",
+      "original_bytes": 1643
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_3_9.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "5726deb5bca83edf44d0dd6ea3e68df1bbe9de87689b1bbfa0d7741c3008a114",
+      "original_bytes": 1644
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_4_1.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "f27334c01ebb42c743896023218c904bd44a27769d89fbfc7281f55cfee51110",
+      "original_bytes": 1673
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_4_10.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "debee3b993d2ac65a77338dc8e5cffb4e2f90f23e96f29fd86901916391b7ad8",
+      "original_bytes": 1663
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_4_11.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "3bba2f7ad7cd8393664d9871f472e30d206a79b0df1152aa0d96173dae3871bd",
+      "original_bytes": 1656
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_4_12.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "6c55ca7bf8d84fbe44ee71cfa2df5cdb1fb1609cb3806d0e714e9e2bf21edfdd",
+      "original_bytes": 1650
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_4_13.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "a5c1e9e7712dc108cc570971fe13f62e6da2bcbbea46e5351b50c7a293afca01",
+      "original_bytes": 1635
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_4_14.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "79626d921f5f1444667b083d1a4809beab282add2932e0adad85f2d0b26b58b7",
+      "original_bytes": 1687
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_4_15.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "c2680294a7e9706329ed85e9cbe05d223362dccdc625167befe3cc32ac8ec601",
+      "original_bytes": 1674
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_4_16.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "7e0e469bebb228e9cb96be5f52756a8a1e64af322abc88c311aaabac0aca3be1",
+      "original_bytes": 1657
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_4_17.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "04ac8e1962c7d074ed2299779ed363ca9e709a25c2e57c7db01124789dede741",
+      "original_bytes": 1661
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_4_18.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "6bc5fe7d6da035c59a1e43df7079d975c507d02704a8c4c4849e210908377c67",
+      "original_bytes": 1605
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_4_19.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "11e855dce07ef6fda40247fa411742fa505529a067d1cd85a8dbf7450e5c85bf",
+      "original_bytes": 1657
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_4_2.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "d5318d5894703b8e064ee3d9b21c9bd1ad6bc756ff0d9795e3438a22efad697d",
+      "original_bytes": 1681
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_4_20.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "5848ae7fcce6bf582e7963947c4e177531972069798c2aa397ede6040a237cf1",
+      "original_bytes": 1759
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_4_21.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "090ba551542027df2a83a1b0578346da2d2ce4cf69c551c5f8a1c7cccb014ce8",
+      "original_bytes": 1740
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_4_22.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "cc1d8f1eb313bcd992ea36baeee1d727e059dfc41ce58c0dbfdc6f4d5b469493",
+      "original_bytes": 1748
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_4_23.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "5c2b1c31e28309065da0664bb96a4f22c3806be86ec8425a10922c711f7c1895",
+      "original_bytes": 1730
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_4_24.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "81eac6a8ba0a12611cbc705e1d805b82f8dfea96d61bd692fed1c9fa2dd49dd7",
+      "original_bytes": 1775
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_4_25.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "94a8dae2d875cf56846d27fcf6f04d53e03d7f9ff0afd494b1002b9865f66d5a",
+      "original_bytes": 1768
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_4_26.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "32f7b214177aebb534c29ab584c75cf72b3c3c95f17dfe80fa7cd1b354eb065a",
+      "original_bytes": 1759
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_4_27.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "98af6862a726b425e78d7db4255c18eac258c45fa9ba074a27c5e94a506964b3",
+      "original_bytes": 1701
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_4_28.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "e64b23a6923a7a53371dc778f44ba7fcae0504990436347f8aa25fa80800c477",
+      "original_bytes": 1766
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_4_29.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "e7d8b168f3cb3456536d3126cc8eccab698b67ab600fb2298defa1f8160b6654",
+      "original_bytes": 1749
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_4_3.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "0938b9fc2e2b63677fc4539032422ff2a63502134a30d55b8929759ec4edb569",
+      "original_bytes": 1726
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_4_30.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "7e73df24b3ba48520332a0df3783e88bc94d241edb8c489e0b0079dc4b742be8",
+      "original_bytes": 1741
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_4_31.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "11f580032a48c230f32929dad3b965a9aea93683c01fecfe70d1adfe74188f93",
+      "original_bytes": 1733
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_4_4.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "115bd21415f9b9fbafc17a3fb21df373e39077557f48dd2a88b7e5cf57d79594",
+      "original_bytes": 1698
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_4_5.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "8193e93b835241a6d1b6e93a064b9a77405ab69bf2eadb95705e4dc1dc313c4c",
+      "original_bytes": 1767
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_4_6.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "bd55b5f075e4dac0a4792439fe2ad10b4a98ecf2a5275a3b4e44b72d067afa80",
+      "original_bytes": 1709
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_4_7.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "50f00c999a4b01be7d9fd6768e8b82dcdd03270ac882eeec4117173e92eec3ea",
+      "original_bytes": 1689
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_4_8.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "e5f8a41417311b881eeb6534a82f3c25632dac46095210d239d449d204e4815b",
+      "original_bytes": 1700
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_4_9.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "15a0edd16d25cc976574e14d1d98fc450e11e628a045e1a9222f12a3d10dc62f",
+      "original_bytes": 1702
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_5_1.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "cde9ef65d89de0d867a03e92cee65eb23e70c97783f86d3bf5093fe2da0f632f",
+      "original_bytes": 1567
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_5_10.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "23a83c1804650adb510c8aa1a2ece5afcff5d8434d913ca158b4c4db2a46fcc3",
+      "original_bytes": 1533
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_5_11.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "2794f89edb7f3cf3f365d90cd35d37651c1f23a100e8d7b848e941aaee0ea222",
+      "original_bytes": 1510
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_5_12.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "1d65184152fc2b6d588a73390f9ed612fb3bd9118d7c68d0e40e15fb1b1d7aa0",
+      "original_bytes": 1556
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_5_13.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "30637062e2a35cc6805f31eeca0f8df9a42ab889af3fb2097c0494e241133564",
+      "original_bytes": 1524
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_5_14.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "7ea7eb129a4e4085bfc7cc9e5f45ded7461c35b02f3bb4a150e7d770b0cd4929",
+      "original_bytes": 1529
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_5_15.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "3f419700a8ca3736790c93834640f6952de5613113cba84053cdeadcaf11f89d",
+      "original_bytes": 1568
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_5_16.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "e7963a972e42b0dbf976c899e21f91c0649f8c354009efd6c52030f47886818e",
+      "original_bytes": 1542
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_5_17.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "2011afeed391c39027b0e0ce377d71c211cb99cf61ae2887274cccd9cbe7afe4",
+      "original_bytes": 1492
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_5_18.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "e84d2c4c149508f4c9aa7ca8ce4cb6453b1a04f291679ef4948cec17bf18c86a",
+      "original_bytes": 1563
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_5_19.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "02287ead67fbf3bc620716245ecf9e18e019341696767d2e230e1a9f3eacdf1f",
+      "original_bytes": 1566
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_5_2.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "3304df8c278d8df97dad6ddcc566ad29cf4d629ed980fec40822581a5588f9c0",
+      "original_bytes": 1553
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_5_20.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "b094fd1f6cef95f1758d7211c6f720088509a0bafe9b8ee7536bf3028f68106f",
+      "original_bytes": 1584
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_5_21.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "cc15b4c66412cf817fc9db725e04e285e2e2f0fcd3c8925bc766bbdfd1ec9e71",
+      "original_bytes": 1554
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_5_22.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "48c780ba303b44ecf59208a2ca6a4418ceee14cf20168e2756af4feacb370e96",
+      "original_bytes": 1591
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_5_23.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "e96dd01d19b2d157030ef3a926db6c496635a9c8831b9a64ac8f293ae6b752c2",
+      "original_bytes": 1647
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_5_24.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "a572a98a9946a648f451832ef47151cac5793dafbf9bf6753ef4e44e187da83b",
+      "original_bytes": 1580
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_5_25.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "fbbf1c32e3442c2a73a0fbc5eb794175ee1b440db143454fa1543b8bfbaf37d1",
+      "original_bytes": 1689
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_5_26.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "2dc8341419a6cc13d408c59cd7b17c6d2542d711d21d91c72f33808cb368e7f0",
+      "original_bytes": 1592
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_5_27.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "d1ef028d6c1d40d4ed6ab334ea0ee993b97269fe14ae564e6d655e37c472c382",
+      "original_bytes": 1614
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_5_28.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "795be0e6499c30794d8e698ddbf02c5b8777de21c2ce81455bcde4f8f4373a6a",
+      "original_bytes": 1607
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_5_29.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "0127e2c3c572a395887a2ec7d79cbd2d3e4c84284bfc063b164710c52c96f5f7",
+      "original_bytes": 1592
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_5_3.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "54d9a70090504136291c33157eef752b8f1f0723ca87ef449c0fbabf0189f3cd",
+      "original_bytes": 1577
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_5_30.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "fcc37e48044340eebecb9eb696eb9d6445dbdbc895a7ec84b8014cc4107c5692",
+      "original_bytes": 1668
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_5_31.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "efe6a0d56e495fc2473ec9629ce1debb7272c4d12839d8c00ceebc072106a8dd",
+      "original_bytes": 1630
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_5_4.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "15a5ffe72d960e33129ca789bf53e469123c1ab494bcfd7cb116327f4b96fb11",
+      "original_bytes": 1566
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_5_5.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "4a8907630456a30b6c9117719047c60c915126159a271aa1db8fc12d9b3983b2",
+      "original_bytes": 1621
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_5_6.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "eb30b67b04d73119519678befa7b5fdebc448cee79fab4a4dbdefb6f1608b84e",
+      "original_bytes": 1594
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_5_7.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "c0911cb8947cd0a9ae0d697112fda9e5cc7c69d1ea4eafee55953bd00cc1a99f",
+      "original_bytes": 1537
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_5_8.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "43f1c2c7668ff3211db4b594dd2c10a06dbe81f4c4d9930a8c88aff12663b522",
+      "original_bytes": 1577
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_5_9.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "c6f7c6494d740cd4cd2597750edcf5e5d6f91725f928b4478f98dedcd1d98e25",
+      "original_bytes": 1592
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_6_1.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "0f12cef7214049777217c3ab2a2c26db73a6de8de0a1bf3ccd89455d6fccadd9",
+      "original_bytes": 1586
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_6_10.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "ba301547466fc1695f5da26db3943b17d536ea4ba94e51dd4e6b3b9f535708a1",
+      "original_bytes": 1548
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_6_11.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "5e8796528141f0b154eb7c03a2cd90488e20cc2a2749223f9ebc71e107fde53c",
+      "original_bytes": 1524
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_6_12.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "c1046563c88d004523b950fb0b32f09455ff233f57e1b8c51a46e904bb2856b3",
+      "original_bytes": 1548
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_6_13.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "7b68df05399ea292cfaaa95592ef6fb383567077409c50c56972db87f9392b9d",
+      "original_bytes": 1514
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_6_14.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "bb192a6866b957f6e8bd007284714892697960da81375d134fcd63f03bb247f3",
+      "original_bytes": 1581
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_6_15.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "d929a6aa697e7cbb4899a7ee57bd22e0c2330c15b9cebc97e1fcdf7bd3a1e57b",
+      "original_bytes": 1549
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_6_16.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "9ee9bb7bbe8b074064ea1eec3976815b9ca9eef5e63bb5e991867097ffd576bc",
+      "original_bytes": 1540
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_6_17.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "c67f27299fe053f2b0718d77cc0bee531f570624981b226991b9c9f9c6531bbf",
+      "original_bytes": 1485
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_6_18.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "e02bb6dc4275a7308d59b4e41fc3eb76a70d0869193a84e6b32ad0842ff0c1d4",
+      "original_bytes": 1553
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_6_19.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "929218ce0738e8b187958d172c6dde9c9472ec8bed693e20de7257c89cd67079",
+      "original_bytes": 1557
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_6_2.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "b89e167a2ff82de25bd5a274e60a8e7c6da9a659e76fd49a923d6669a4d17c25",
+      "original_bytes": 1522
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_6_20.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "03719eedb0ae91f973bc59cf0d92b70e034ba401c2aa256698dc7794747953f6",
+      "original_bytes": 1560
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_6_21.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "6db5fcdfe2762494c3f38b3c401cd22188ea215726cbeb0fc4cd268755665e86",
+      "original_bytes": 1571
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_6_22.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "c9f23502729fe7e568723b0f466ba7636b706bd30cf6feedbf238cd7cd4672e6",
+      "original_bytes": 1545
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_6_23.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "622288706077d660c2784bc8f3672205a91cdf7fd4f049600754ffbe91c4b4ad",
+      "original_bytes": 1567
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_6_24.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "fbd481758b52641010d055aa7618bca46238bd8f9f527ae66c39714db2657f62",
+      "original_bytes": 1568
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_6_25.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "a51fcc76f3a718050185b7fd3ab3ec6077c206244eef4506fc972f185f4e626d",
+      "original_bytes": 1602
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_6_26.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "1460a04cf57fb08a6dddde98261759eb6ec36013d6ed81708dab7241b367fe26",
+      "original_bytes": 1599
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_6_27.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "e102152d2ea0301f91ec0df280e842ec9c0e96610c5c606cf14b258537df7cf5",
+      "original_bytes": 1527
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_6_28.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "550ebf43fbc150b7344019247f38f236d0131cc42e174792db9f7bdf570e6e7a",
+      "original_bytes": 1555
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_6_29.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "5098a842fb58733a59c35dede1b56693a7e57a2f532b10d852da30f8ef633894",
+      "original_bytes": 1556
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_6_3.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "4d1c0f838c290fbcf21dfe9ff6609400096ffaeee1027f8896808f2bc3510357",
+      "original_bytes": 1542
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_6_30.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "fd2981927f4c53866999ccadf69a07bcada67f39d754c60f391957b572138bda",
+      "original_bytes": 1569
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_6_31.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "889ff751ec0fcade293eaee88066fc8385faaa394e38467e5b150239f3300639",
+      "original_bytes": 1549
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_6_4.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "a452dd3f94d0c8529944583d71eae21da0f712e555cdc275332f724bdf57cb59",
+      "original_bytes": 1534
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_6_5.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "08a6a2e190a7bdc9fd850fd75973f219f37e1c32f02f0f9272e9fe6bc9b1ea69",
+      "original_bytes": 1592
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_6_6.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "d6c6288404d5a3419709171d3957e32c83d1619ddb5c97415c19a8fd5f8ec027",
+      "original_bytes": 1593
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_6_7.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "c40a59d1bb2437f4bd09d01e3edd5020c2821423de3a866da6867dfefed097f3",
+      "original_bytes": 1468
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_6_8.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "39e079353687f2f8511daf6a34372e0637cff63af05b196e4b93a2c7940bb9b4",
+      "original_bytes": 1587
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_6_9.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "97f321e41a800e45618f169ae83bdad2e7a9da908d1275062c4f7fff8e9859f5",
+      "original_bytes": 1535
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_7_1.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "96b0db07477af8dc8e9bc897fc25c7470ce264730de73313f3f6b303d718bb5f",
+      "original_bytes": 1552
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_7_10.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "23f34cafac73258590cac36994206069ebd723fd34842a65f560a5f5f7a3124b",
+      "original_bytes": 1479
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_7_11.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "eb363296d6563dd44ffaf2031bf3575cc78ff8b0b03fdfcfcd7a2c11e984bffe",
+      "original_bytes": 1496
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_7_12.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "b90fe7cded4182c1ce819a6830cd2e875ec8e3f6db44ba6592d47ca1aa7c9e7b",
+      "original_bytes": 1469
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_7_13.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "0d42f9ee0ee948c56fbfcf9d6893c487143e96f868c9e09c93b5b5297a7b7ebb",
+      "original_bytes": 1493
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_7_14.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "f1a1ac1925c92810576386a1a9378d77e8ac2ada35140607c9df6bf7013f791c",
+      "original_bytes": 1556
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_7_15.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "a348123f0bcc411969c10b9c59ab343eb498df6766f04955df2d69fa12efdfec",
+      "original_bytes": 1536
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_7_16.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "1f35ead49f71aef9e12b08d9eeb956b562baa4403bce9082afce3060783d530a",
+      "original_bytes": 1480
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_7_17.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "65543359f8ba709f084e06be1fd08762f4fd839de4ace5afc6f9007b6d8b6eb0",
+      "original_bytes": 1471
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_7_18.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "8ebdcaa4058c215e2171e75307f09516b44b2929a4cd2885f931d2275f91752f",
+      "original_bytes": 1470
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_7_19.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "801ef361a9c97b3e5ba5876ed145e97fc1b90c2f22c656d56da8f855f90f7d65",
+      "original_bytes": 1495
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_7_2.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "d18e6844c74c77b637f7483a019c9c9c43008a3cef04dee5be79f84d91d5c4d4",
+      "original_bytes": 1424
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_7_20.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "d262de6e410e46d1e06fe2d7a85b46b095d87e9c7168cbb7c39ca966e0bfa74e",
+      "original_bytes": 1575
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_7_21.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "880e1a8dcf8a3bf9d378c7ae789027c802cb1e21e8371f0c81897667ae98c047",
+      "original_bytes": 1588
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_7_22.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "3ad6dbbb9e8a50d12a70e926cb807993658fe8ca46a50f074414035095484b57",
+      "original_bytes": 1540
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_7_23.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "13b12bee014186e3ab00b9542d6e67c95ff62f5d900ab8ef69583201367a005d",
+      "original_bytes": 1544
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_7_24.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "4fd0624238bbe5cce8c1ec5fab2daea9a9d8c1505ef33c254e06f72b3b31f751",
+      "original_bytes": 1631
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_7_25.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "cc945984e621028184d9798a048ee1dbc2f01c817c1b49dc73ffdeaa31920c0f",
+      "original_bytes": 1591
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_7_26.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "a1b4b3c7c425edeca0982dfe9d0553bcf95fbc659ee1c0421a558c3f1168dd66",
+      "original_bytes": 1570
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_7_27.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "4f18bcc16ab83c171a6a05c17bf43d1c0cfba7058e3f8648cd97ac844d964859",
+      "original_bytes": 1506
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_7_28.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "067773046608b328d9d23028028ad3b9dccb8a7e66090b45b0eaccd7183dac2f",
+      "original_bytes": 1565
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_7_29.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "b49eb09cbd18f25b36f09fc4b266a876dfab4320be2836c6b7e5820f8165cbf9",
+      "original_bytes": 1606
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_7_3.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "bbae595bdd00bb48a1af068f5807c88bbd75e2b18c1ac70f87b356b870cea390",
+      "original_bytes": 1507
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_7_30.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "598aa9835ae2ada3a77182d80b11f56c1fc11a2e71f9e89eb29e74078a031880",
+      "original_bytes": 1595
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_7_31.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "fb3a3d1c853a6b64e372a7cfe30e84458f0186efd9737c6ebdf101ca93df347c",
+      "original_bytes": 1578
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_7_4.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "c5d96766c7ff7e9c7fc8cfc953fd31bf8838b32e3cc510f3f973e01c8f1168f9",
+      "original_bytes": 1537
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_7_5.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "892a1db0305ea18bc441e1841c761693ff02af11993b91eab8839d9aa3f8e9dc",
+      "original_bytes": 1554
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_7_6.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "21d5be081887d7454195b566b8de47067a0779d8917cf6b8f9338c1ad8504c88",
+      "original_bytes": 1512
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_7_7.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "a039228fe337c1653b5dbdf60f63d23479d966effe6ddf8e6d54bfe1dace4a15",
+      "original_bytes": 1483
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_7_8.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "c1d8cb0eca6432aa8cd797e7c8e7a29efa66a8fd76546b325cfa9defed0fb82c",
+      "original_bytes": 1479
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_calendar_7_9.png",
+      "width": 152,
+      "height": 28,
+      "rgba_sha256": "7f82931bf66b75d98ed6002865e82acb8fbe08793975855dfe457753b9abe9c6",
+      "original_bytes": 1500
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_day_1.png",
+      "width": 80,
+      "height": 30,
+      "rgba_sha256": "09cfc7f9771b6f597fa81f2fe3941263dba3b6d00273203be8ffbcc52e63c7ad",
+      "original_bytes": 770
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_day_10.png",
+      "width": 80,
+      "height": 30,
+      "rgba_sha256": "50bfae7297f9fc3a139059156a3dc3aa63ea78c1c7b5ba401e9b7603c7da248f",
+      "original_bytes": 767
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_day_11.png",
+      "width": 80,
+      "height": 30,
+      "rgba_sha256": "5a1a602ba11641f2184f74b41cf38d49c98ba064467ca4007fcda9acd1a44841",
+      "original_bytes": 767
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_day_12.png",
+      "width": 80,
+      "height": 30,
+      "rgba_sha256": "0da439b9112f2cdb9ea95f63f772c770a37daf55be750d54011785d5a642aebb",
+      "original_bytes": 795
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_day_13.png",
+      "width": 80,
+      "height": 30,
+      "rgba_sha256": "c62fc80d118d2bedc387f22b145d3276fe434246adf5519b60f752d7a6396e87",
+      "original_bytes": 798
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_day_14.png",
+      "width": 80,
+      "height": 30,
+      "rgba_sha256": "4249533d8f80aa5068a7897942ddf7d151e93ad821b7e1b9293090354e907351",
+      "original_bytes": 774
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_day_15.png",
+      "width": 80,
+      "height": 30,
+      "rgba_sha256": "d15ebcdf193e9a5bf368300508d243ec1ba4bac6e69b45183fd20bfb3334010e",
+      "original_bytes": 861
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_day_16.png",
+      "width": 80,
+      "height": 30,
+      "rgba_sha256": "4c83d930fcca008f4c050d5e41d751fc760c004f02152d58f5bf7442866a0693",
+      "original_bytes": 811
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_day_17.png",
+      "width": 80,
+      "height": 30,
+      "rgba_sha256": "a7aa114316946371548c9bc1d8eaea807a71077846a0d5f575643d81b7459197",
+      "original_bytes": 730
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_day_18.png",
+      "width": 80,
+      "height": 30,
+      "rgba_sha256": "d0c32b2300a988f0ae1b8d28ab4d9cff119b4a2dc249c1a9d54bcf97530e7357",
+      "original_bytes": 838
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_day_19.png",
+      "width": 80,
+      "height": 30,
+      "rgba_sha256": "7bc6259f49e5414302200e57d26fa194e408458d1c34259f5d572542d81f4f7e",
+      "original_bytes": 802
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_day_2.png",
+      "width": 80,
+      "height": 30,
+      "rgba_sha256": "f47b7282a04b1fef315e475fd47e631106679232eef92570da116dad2ec0406b",
+      "original_bytes": 822
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_day_20.png",
+      "width": 80,
+      "height": 30,
+      "rgba_sha256": "b422cfdf659e7bd03fb5c7401916d09ed37dc48d035b51fc8f224859c34f1c16",
+      "original_bytes": 815
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_day_21.png",
+      "width": 80,
+      "height": 30,
+      "rgba_sha256": "b6518b47668a08112adea20350e9640605d66f2e28075675dcf63f62bb790ab5",
+      "original_bytes": 824
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_day_22.png",
+      "width": 80,
+      "height": 30,
+      "rgba_sha256": "b8e25ab69c310d8a3a620c04654709f8a08bedf1d01c374622060a3926eb7997",
+      "original_bytes": 849
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_day_23.png",
+      "width": 80,
+      "height": 30,
+      "rgba_sha256": "49b7e72d3c96f4b6312d9b302efc7deab047beb8b9759ea16a2776b8e7984142",
+      "original_bytes": 850
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_day_24.png",
+      "width": 80,
+      "height": 30,
+      "rgba_sha256": "4dce2693a31793f97b3999bb7a297549ed63f0af7cb192e6c3a7e5d13c2ed188",
+      "original_bytes": 822
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_day_25.png",
+      "width": 80,
+      "height": 30,
+      "rgba_sha256": "30ad78b55aa7ddda36e9914050cb4678594555c26d342c2e3e5fb540abb40f01",
+      "original_bytes": 903
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_day_26.png",
+      "width": 80,
+      "height": 30,
+      "rgba_sha256": "9db537da1d692e8340d8a6c644c943e0f9c7b6edeb54b8f53b09a0859b9e2be9",
+      "original_bytes": 857
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_day_27.png",
+      "width": 80,
+      "height": 30,
+      "rgba_sha256": "598b7b8267c9ec1218c0f1ab61f64d64ae754edc19aaafd5d77b94998acfd48c",
+      "original_bytes": 780
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_day_28.png",
+      "width": 80,
+      "height": 30,
+      "rgba_sha256": "f1d2780f6c51dcd751f678995ba21d08e3ab9e4842605ac0ef6a48bd083735cc",
+      "original_bytes": 909
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_day_29.png",
+      "width": 80,
+      "height": 30,
+      "rgba_sha256": "8312b4d51299c8cd7177b498d609370a66f388780b3d7383d5802b2670d0bbbf",
+      "original_bytes": 846
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_day_3.png",
+      "width": 80,
+      "height": 30,
+      "rgba_sha256": "cd96d013278ef782667959d0f3636266f642d77046b8288f14f26e1f01e534e2",
+      "original_bytes": 837
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_day_30.png",
+      "width": 80,
+      "height": 30,
+      "rgba_sha256": "1736da93f687d11d4e40dbd3c44a2061f845b009fd798b4fe2280808d557b03c",
+      "original_bytes": 824
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_day_31.png",
+      "width": 80,
+      "height": 30,
+      "rgba_sha256": "b0edc81de4441c2b3ce31eab5eafe356d833498e20e2f71cd1f6c91b3011b05e",
+      "original_bytes": 823
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_day_4.png",
+      "width": 80,
+      "height": 30,
+      "rgba_sha256": "71e0caeee05ea908f52f130cca03178d8767128a30c46f1e8189feef52c97674",
+      "original_bytes": 765
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_day_5.png",
+      "width": 80,
+      "height": 30,
+      "rgba_sha256": "a38e1218bd30962903d08a3a1e47743bdf645a8740c2aa584d79c78f466bf88b",
+      "original_bytes": 892
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_day_6.png",
+      "width": 80,
+      "height": 30,
+      "rgba_sha256": "e04996ebd22246a9a06bccf1dfe38e3f773eec652103bf845e7e5eadc2636640",
+      "original_bytes": 828
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_day_7.png",
+      "width": 80,
+      "height": 30,
+      "rgba_sha256": "4a1b36cacbd37084038a45f4d05a342352a4e97987462296f92d2db82ce6ff62",
+      "original_bytes": 745
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_day_8.png",
+      "width": 80,
+      "height": 30,
+      "rgba_sha256": "c6a2276fb39d7abc544f5fe49a40dd05d48b93e9429386737ed407d1e6c71685",
+      "original_bytes": 862
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_day_9.png",
+      "width": 80,
+      "height": 30,
+      "rgba_sha256": "4e58b52c462458e606cfeef72461891849793188303cdd849b96c8c4988008a2",
+      "original_bytes": 814
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_jaw_l_a_base.png",
+      "width": 72,
+      "height": 140,
+      "rgba_sha256": "95fb590cef31e73fe4003d413c051b606ac11bffe815c546f215b4edac64599d",
+      "original_bytes": 725
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_jaw_l_a_color.png",
+      "width": 72,
+      "height": 140,
+      "rgba_sha256": "0e48b170fe9baa1053829842c8f1c9c438c3187a525d61112e56895813f12530",
+      "original_bytes": 996
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_jaw_l_i_base.png",
+      "width": 72,
+      "height": 140,
+      "rgba_sha256": "95fb590cef31e73fe4003d413c051b606ac11bffe815c546f215b4edac64599d",
+      "original_bytes": 725
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_jaw_l_i_color.png",
+      "width": 72,
+      "height": 140,
+      "rgba_sha256": "5d6be8d62f83eefb3a55aa03a6cd4e2fe7ec1e7085ff711f5d70ae33112c686a",
+      "original_bytes": 733
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_jaw_r_a_base.png",
+      "width": 72,
+      "height": 140,
+      "rgba_sha256": "e5679fbe3afe4eff9e2fc2d5458fb1701d9786eb9a115580c2e0354f85b80946",
+      "original_bytes": 758
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_jaw_r_a_color.png",
+      "width": 72,
+      "height": 140,
+      "rgba_sha256": "9106efe1023660c12fa4bc5253e0e11d695a816c099807d74d1b88bba7e5b3cf",
+      "original_bytes": 985
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_jaw_r_i_base.png",
+      "width": 72,
+      "height": 140,
+      "rgba_sha256": "e5679fbe3afe4eff9e2fc2d5458fb1701d9786eb9a115580c2e0354f85b80946",
+      "original_bytes": 758
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_jaw_r_i_color.png",
+      "width": 72,
+      "height": 140,
+      "rgba_sha256": "092d1d6feaf4a68dc5329f811f79ffdd79fe55cff573b7b4fcc15ba6303b2bc7",
+      "original_bytes": 718
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_minute_a_base.png",
+      "width": 40,
+      "height": 181,
+      "rgba_sha256": "b3ca391b075fb9919f239f3e4cd3c566c9a92e1f86908963e68650d7c069a55c",
+      "original_bytes": 471
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_minute_a_color.png",
+      "width": 40,
+      "height": 181,
+      "rgba_sha256": "01a8fd85163616099b25f902ccfa285dd07729188d908dc4b43f804c9c19179e",
+      "original_bytes": 611
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_minute_i_base.png",
+      "width": 40,
+      "height": 181,
+      "rgba_sha256": "b3ca391b075fb9919f239f3e4cd3c566c9a92e1f86908963e68650d7c069a55c",
+      "original_bytes": 471
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_minute_i_color.png",
+      "width": 40,
+      "height": 181,
+      "rgba_sha256": "dc35189bd94cf9c7e520b2cdadfe759d01a8b8a1d114995a503c1985de58166c",
+      "original_bytes": 428
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_0.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "c97283168b5857cf5f903fe75f8076d296344060e86a6b7ff175f23459a7255f",
+      "original_bytes": 609
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_1.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "cb5c78b6c57cfed9c54eaff1d1025a59d3733b8ae3b1c75da59d5a88052857e6",
+      "original_bytes": 652
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_10.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "0428535ec133cbeb9b50abe509636e50db37f05bf6ed70975b75f686b25fe022",
+      "original_bytes": 633
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_11.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "a00088233d43794702b6bdf3948ff555d49758446420a71a2241af84ed0153e5",
+      "original_bytes": 666
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_12.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "792f56b95e13f7dcca6af36a018e8e141c1f7f8974231b9ce2b6d1df370e058e",
+      "original_bytes": 642
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_13.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "9d9b2bd7f136761abbf4e3b19c3c319bc15e9cad8c4a713e4e20be7b5a4c5e4b",
+      "original_bytes": 625
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_14.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "6bc078261711fdc7894165cdaf9766aaa93dfd4f949f671bdd6a9762215537fe",
+      "original_bytes": 603
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_15.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "5852b862d733dd8c2161d82451c5ea26c443e324fd8166ccb05229e9cbb4370f",
+      "original_bytes": 607
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_16.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "f66324c2711d896c5bfdc8b2f5898b4e12f07f91e4b5184cdafe4a4e039c3c51",
+      "original_bytes": 578
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_17.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "c300029f33c267c5c2d13a9cfc92aa7f44f432830e53702b62ba1494601fd0d4",
+      "original_bytes": 600
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_18.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "529172b7188f6e1888150bae577b333634e7cf3509ffaf1af4c7c569e94d327b",
+      "original_bytes": 581
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_19.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "b22e1f0b0062b736abeb6540727429c1bcd64c6994412376ddfee0cbf0604506",
+      "original_bytes": 592
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_2.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "385c4d2da00dfef97fa0de12eb56b3d0f1a035d7e2a9b62642e5de3c9ccd7dbd",
+      "original_bytes": 630
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_20.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "40014be4870379d09a3b846862ac01fb3847d85ae12fe3196faf083beb2e65cd",
+      "original_bytes": 553
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_21.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "6eea8cc1813155107c0a0b793ffd1e7ffed3c9148a0c70df712fbd9cd2f7fe40",
+      "original_bytes": 593
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_22.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "fcc39b08abb1a270f4fbc1351528f9601efb8ec48a27d15ce4b7efd4bdfa56ab",
+      "original_bytes": 582
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_23.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "959778af9f833eac86cf78f4aadb8a42734cc7e17c828045c08e5137e40ba18c",
+      "original_bytes": 584
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_24.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "7e6bae8c198c7c3f1ab5102536e3ab9f5928def6acd7cf3a04b4ffb978d979e2",
+      "original_bytes": 516
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_25.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "ad7344610583b32689d247443b729619a7cdc61760a86c8fa55498ff00d0f14c",
+      "original_bytes": 578
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_26.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "efc1be250c4e40a7eff0954d406573acb8c2e58c78729da14731e6c0056d971a",
+      "original_bytes": 555
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_27.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "43a5283521fba2dee80186e147fd389ead7dd3f282dbd16a44a978efce345a66",
+      "original_bytes": 544
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_28.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "708cb627d698c0c66baed2c853c8c042245640fd3c7222c08c6a6a39466c46d3",
+      "original_bytes": 542
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_29.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "16cc946dfa2206f2658ec3464559656e7a232b23605e736136f3a0f1befa94f4",
+      "original_bytes": 548
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_3.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "d7a2d5222a25a442e7065adb4fabb8d6a0b8bfdc815175bd7660f04c32a68884",
+      "original_bytes": 634
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_30.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "094415fcf8aab72c84797a0267390274e2cf3ddf10c8ce8a401d689e385f1a39",
+      "original_bytes": 538
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_31.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "eb4452770777c0bbdcf07fd5d53b73736e729046a94a019ab0c37303f2500947",
+      "original_bytes": 531
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_32.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "fc13391359d6b0eec6293b4b40f05583daaea94726e34b8b3fe2c860f4669100",
+      "original_bytes": 464
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_33.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "993aaeea45c591edb48145c229d9f785d7f42b4e51e84ab08b552dcae28b9387",
+      "original_bytes": 530
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_34.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "4748507d982c980685b025909b3a2072e92b4976e3386e106bd4ff144b8b6e4f",
+      "original_bytes": 537
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_35.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "4513fd757dd110bc85b02fd7f54516b068418dd98e7bcafecbe6ae3c796e5572",
+      "original_bytes": 519
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_36.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "6d87bb9e8fe9350cc5c1604e9edf39c8be964432fac86bf76b1685c70678e00b",
+      "original_bytes": 513
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_37.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "1dcec1883f381a5bca1c7227fddf2934451c87dfc64e6e4868b5abe2911db948",
+      "original_bytes": 524
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_38.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "852fd700166fc0715f4ec88b47d070dcf2ffef2ce6deb64ff417b48791fd52fa",
+      "original_bytes": 511
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_39.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "a037ac6cae048101c6a2245ceb0d665dbaa093636482970ed96996ec6f5b01ea",
+      "original_bytes": 519
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_4.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "9adb5be155152cac9c8adedf7941202965043c7e727c8efdfea7ab1090a47f65",
+      "original_bytes": 645
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_40.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "789ca39dfc0de8e1af0e064e29d5ecaafbd2470113c59b79f1712644b3ce6787",
+      "original_bytes": 452
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_41.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "bc48b63155067f69660b909c500adce8c529a64dc51495bdc0dc9ba233ef63b0",
+      "original_bytes": 510
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_42.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "80f1d7c6af3f0d9d6f0595e86dd6d90a7bb65e727d9d0a95f09326b7658ca61f",
+      "original_bytes": 510
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_43.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "a0eea20bcbe4733a5f5c8d1ea68b278dfee6ff0dbd69f0e10f45835237e7b171",
+      "original_bytes": 506
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_44.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "e207a68265edef2fda10074bfb4d9f26a854fd42ee91864721723df4e9a8d38e",
+      "original_bytes": 468
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_45.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "e4cb3258fd862fd5d255b854eb47f537d02c432dbb69f5f72e1d260c856dc926",
+      "original_bytes": 497
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_46.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "6ce732f60ab5e520b344a745a01acc70e49b0acf319aca02255c7aa6cc51bf63",
+      "original_bytes": 487
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_47.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "bea80ba467068072415a9c3db63181a8699aa8df1a6fc87f3412dc187820b1f6",
+      "original_bytes": 475
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_48.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "2ed79b98f1c632dcb73258beb5c6426cd9eab17b6790348b213a272e2c8fe133",
+      "original_bytes": 448
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_49.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "aefcd2420af41ec0f0ad73ab483b5782def2e5db61bf3f60eb3c03ce86300378",
+      "original_bytes": 466
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_5.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "2c513fef0eefcf42df70e500beb0761051c863c20d5315148556598320e9fbae",
+      "original_bytes": 635
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_50.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "370b10dec5201bece90d852f0ab09a994c19d627514e4f168cacba2802e244b9",
+      "original_bytes": 454
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_51.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "0dadbcda03b58236f7fc3ec263f69326491ee36ff0b9afec1c93c78bef0da183",
+      "original_bytes": 468
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_52.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "50935026f7f51e13dd6f6b8a339b7e3baa9f2c5884ecdc57e04e13328f8213fb",
+      "original_bytes": 461
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_53.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "9a19b8b8d5e042d46bb4c652b60877e29eabb4f55bb051b3ba47b5ce620a8910",
+      "original_bytes": 477
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_54.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "2a7b827d3d51e5d62912af10c7485be5c48502cce769123e03dd8d9661864237",
+      "original_bytes": 461
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_55.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "f0a86cbb7ac42383035b4fd1dbf702a2c04a56289b3a58343d0eb5f621778d89",
+      "original_bytes": 434
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_56.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "9c7407249fcee266bc2236589e87a96f21b59d636d22fa16ab5ed4510a24720f",
+      "original_bytes": 378
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_6.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "9f02b20d4d7d86f014ad6e724ac2cb55836dac4505ee8e19841ff1c405a9949d",
+      "original_bytes": 569
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_7.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "e7376bf793225c3ff0029394019f503967eb58484fc34cf61853c9d7c3af6819",
+      "original_bytes": 486
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_8.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "5a17e855188ac77c7de68c2286f82b694f5e0fce996e7062cbf966412cfff73f",
+      "original_bytes": 456
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_pick_9.png",
+      "width": 42,
+      "height": 48,
+      "rgba_sha256": "6ea2c9ac72c446d0619ad0e479f56bbeadd4389b2ed933f9d867cab84f885e1f",
+      "original_bytes": 512
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_week_1.png",
+      "width": 100,
+      "height": 24,
+      "rgba_sha256": "a72169795f80bad8b2754e2bfb74f755c11de4f5a3bcb11f46ac4949b6f7b6d6",
+      "original_bytes": 789
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_week_2.png",
+      "width": 100,
+      "height": 24,
+      "rgba_sha256": "2486db154ea7da8e1d131ea1c0303ec7994de0ad8975cde594367e0c5bbecb19",
+      "original_bytes": 868
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_week_3.png",
+      "width": 100,
+      "height": 24,
+      "rgba_sha256": "8539d8e8aae76d4e8dad360aba35b01386a08e4938684994a6d176d9f64a824a",
+      "original_bytes": 706
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_week_4.png",
+      "width": 100,
+      "height": 24,
+      "rgba_sha256": "af360b18759b49c9384c64a8589c200371338f76b0562bd24d6f8f01620fe46a",
+      "original_bytes": 889
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_week_5.png",
+      "width": 100,
+      "height": 24,
+      "rgba_sha256": "b50ce4b1b4f38cb70d0ecdf67debb4a8286dc1b22aad13bbb166479e3e20692a",
+      "original_bytes": 739
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_week_6.png",
+      "width": 100,
+      "height": 24,
+      "rgba_sha256": "36753af381b32de3d233e198a4296536de17eb316304b8cb08df42f0dcdb2288",
+      "original_bytes": 659
+    },
+    {
+      "path": "res/drawable-nodpi/pluck_week_7.png",
+      "width": 100,
+      "height": 24,
+      "rgba_sha256": "5d933aef96ec6382ad3736e2795be238f775cbb28943a0768dea0c297d6a68e1",
+      "original_bytes": 782
+    },
+    {
+      "path": "res/drawable-nodpi/preview.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "fe6180999da52226514642a8b2da61a99e507d15fba5b32f9aee389b354710b3",
+      "original_bytes": 58103
+    }
+  ]
+}

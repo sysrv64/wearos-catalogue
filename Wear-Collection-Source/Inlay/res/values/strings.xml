@@ -1,0 +1,9 @@
+<resources>
+<string name="app_name">Inlay</string><string name="palette">Palette</string><string name="original">Periwinkle</string><string name="mint">Mint</string><string name="rose">Rose</string><string name="violet">Violet</string><string name="motion">Minute motion</string><string name="animated">Morph</string><string name="still">Still</string>
+<string name="provider">Optional top data</string>  <string name="saffron">Saffron</string>
+  <string name="arctic">Arctic</string>
+  <string name="stone">Stone</string>
+<string name="provider_bottom">Optional bottom data</string>
+<string name="provider_left">Optional left data</string>
+<string name="provider_right">Optional right data</string>
+</resources>

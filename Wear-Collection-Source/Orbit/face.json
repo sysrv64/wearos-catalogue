@@ -1,0 +1,257 @@
+{
+  "schema_version": 1,
+  "id": "orbit",
+  "name": "Orbit",
+  "kind": "watchface",
+  "idea": "Use the space inside each clock hand for a reading by bending the hand into a ring.",
+  "description": "Two rings grow from the center. When they approach each other the layout makes room for exact digital time.",
+  "summary": "Two expanding rings act as clock hands and make space for an exact digital reading.",
+  "how_to_read": "The far pin of the thick ring gives the hour. The far pin of the thin ring gives the minute.",
+  "motion": "Below 115 degrees of separation the hour ring shrinks and the readings move aside.",
+  "aod": "Two fixed-size rings, endpoint pins and quarter numerals remain.",
+  "files": {
+    "source": "face.js",
+    "watchface": "res/raw/watchface.xml",
+    "readme": "README.md",
+    "manifest": "AndroidManifest.xml",
+    "picker_preview": "res/drawable-nodpi/preview.png",
+    "asset_generator": "generate-assets.py",
+    "generated_asset_manifest": "generated-assets.json"
+  },
+  "platform": {
+    "format": "WFF 4",
+    "min_sdk": 36,
+    "target_sdk": 36,
+    "distribution": "WFF4 test-signed APK v2; new debug certificate (older original signature not available)",
+    "version_code": 5,
+    "version_name": "1.3.3"
+  },
+  "editor": {
+    "native_watch_face_editor": true,
+    "settings": [
+      {
+        "id": "palette",
+        "label": "Palette",
+        "type": "ColorConfiguration",
+        "default": "c0",
+        "options": [
+          {
+            "id": "c0",
+            "label": "Sprout",
+            "colors": "#D4F793 #F3FFE2 #FFAE85 #485238 #1C240E"
+          },
+          {
+            "id": "c1",
+            "label": "Fjord",
+            "colors": "#93D7FF #EBF3FF #FFD391 #344E65 #11263A"
+          },
+          {
+            "id": "c2",
+            "label": "Quartz",
+            "colors": "#DBBCFF #FFF0FF #9FF5DF #514562 #251834"
+          },
+          {
+            "id": "c3",
+            "label": "Biscuit",
+            "colors": "#FFD09F #FFF8E8 #FF9393 #624A36 #312113"
+          },
+          {
+            "id": "c4",
+            "label": "Dahlia",
+            "colors": "#F8BCD7 #FFF1F7 #C4BAFF #584255 #2F1C2C"
+          },
+          {
+            "id": "c5",
+            "label": "Glacier",
+            "colors": "#A3EDDC #ECF9FF #FFC99E #355862 #162D32"
+          },
+          {
+            "id": "c6",
+            "label": "Solar",
+            "colors": "#FFD16B #FFF5D5 #EFABB9 #634D3A #382617"
+          }
+        ]
+      },
+      {
+        "id": "scale",
+        "label": "Minute marks",
+        "type": "ListConfiguration",
+        "default": "full",
+        "options": [
+          {
+            "id": "full",
+            "label": "All"
+          },
+          {
+            "id": "hours",
+            "label": "Hours only"
+          }
+        ]
+      },
+      {
+        "id": "seconds",
+        "label": "Seconds",
+        "type": "ListConfiguration",
+        "default": "sweep",
+        "options": [
+          {
+            "id": "sweep",
+            "label": "Hand"
+          },
+          {
+            "id": "dot",
+            "label": "Dot"
+          },
+          {
+            "id": "off",
+            "label": "Off"
+          }
+        ]
+      },
+      {
+        "id": "readings",
+        "label": "Inside the rings",
+        "type": "ListConfiguration",
+        "default": "health",
+        "options": [
+          {
+            "id": "health",
+            "label": "Heart and steps"
+          },
+          {
+            "id": "clock",
+            "label": "Hour and minute"
+          },
+          {
+            "id": "power",
+            "label": "Battery and steps"
+          },
+          {
+            "id": "empty",
+            "label": "No data"
+          }
+        ]
+      },
+      {
+        "id": "calendar",
+        "label": "Floating date",
+        "type": "ListConfiguration",
+        "default": "on",
+        "options": [
+          {
+            "id": "on",
+            "label": "Show"
+          },
+          {
+            "id": "off",
+            "label": "Hide"
+          }
+        ]
+      },
+      {
+        "id": "data_panel",
+        "label": "Live data panel",
+        "type": "ListConfiguration",
+        "default": "original",
+        "options": [
+          {
+            "id": "original",
+            "label": "Original layout"
+          },
+          {
+            "id": "weather",
+            "label": "Weather temperature"
+          },
+          {
+            "id": "heart",
+            "label": "Heart rate"
+          },
+          {
+            "id": "steps",
+            "label": "Daily steps"
+          },
+          {
+            "id": "battery",
+            "label": "Battery"
+          },
+          {
+            "id": "provider",
+            "label": "Choose a complication"
+          }
+        ]
+      }
+    ],
+    "complication_slots": [
+      {
+        "slot_id": "0",
+        "label": "Live data source",
+        "supported_types": [
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "162",
+          "y": "390",
+          "width": "156",
+          "height": "52"
+        },
+        "bounds": {
+          "type": "BoundingBox",
+          "x": "0",
+          "y": "0",
+          "width": "156",
+          "height": "52"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      }
+    ]
+  },
+  "development": {
+    "edit": "Adjust the ring radii, angle threshold and compact layout together in face.js.",
+    "command_from_root": "npm run generate && npm test",
+    "next_step": "Try a battery-only interior and preserve the compact fallback.",
+    "test": "Check both sides of the 115-degree threshold and the exact overlap at midnight."
+  },
+  "complications": [
+    {
+      "slot_id": 0,
+      "default": "EMPTY",
+      "native_editor": true,
+      "supported_types": [
+        "SHORT_TEXT",
+        "RANGED_VALUE",
+        "MONOCHROMATIC_IMAGE",
+        "EMPTY"
+      ],
+      "appearance": "Select Choose a complication in Live data panel; then select the source in the native editor. Original layout remains default. Active mode only."
+    }
+  ],
+  "data_panel": {
+    "sources": [
+      "WEATHER.IS_AVAILABLE/IS_ERROR/TEMPERATURE/TEMPERATURE_UNIT",
+      "HEART_RATE",
+      "STEP_COUNT",
+      "BATTERY_PERCENT",
+      "COMPLICATION.*"
+    ],
+    "availability": "Unavailable values use --. Weather unit follows device; stale available forecast flagged !. No invented provider labels or units.",
+    "source_icons": "Material Symbols Outlined, Apache-2.0, Google LLC",
+    "fixture_proofs": "data-*.png are host examples, not device screenshots"
+  },
+  "package_id": "studio.sysrv.quartet.orbit",
+  "revision": "1.3 — native provider slot",
+  "data_sources": {
+    "provider_selection": "Wear OS native editor complication provider selection; availability depends on device and installed providers.",
+    "sample_values": "Software proof fixture only; runtime never fabricates provider readings."
+  },
+  "distribution": "Buildable source tree; APK and authored render proofs are provided separately.",
+  "original_work_license": "GPL-3.0-or-later",
+  "third_party_licenses": "See ../../Licenses/README.md",
+  "author": "kerneldroid (sysrv64)"
+}

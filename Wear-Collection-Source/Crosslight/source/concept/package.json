@@ -1,0 +1,7 @@
+{
+  "name":"crosslight-clock-study",
+  "version":"1.0.0",
+  "private":true,
+  "scripts":{"test":"node test.cjs","stills":"node Crosslight.cjs","movie":"node Crosslight.cjs --video"},
+  "dependencies":{"sharp":"0.35.6"}
+}

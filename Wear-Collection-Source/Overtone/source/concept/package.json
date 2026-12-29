@@ -1,0 +1,7 @@
+{
+  "name":"overtone-clock-study",
+  "version":"1.0.0",
+  "private":true,
+  "scripts":{"test":"node test.cjs","stills":"node Overtone.cjs","movie":"node Overtone.cjs --video"},
+  "dependencies":{"@napi-rs/canvas":"0.1.100"}
+}

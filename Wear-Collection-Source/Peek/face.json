@@ -1,0 +1,351 @@
+{
+  "schema_version": 1,
+  "id": "peek",
+  "name": "Peek",
+  "kind": "watchface",
+  "idea": "Let a cat track the passage of time with its eyes.",
+  "description": "A black cat rests its paws on the time. Its tail carries a bright pink tip that draws the gaze across the dial.",
+  "summary": "A curious black cat follows the time with its eyes while a pink tail tip traces the dial.",
+  "how_to_read": "Read the large digital numerals. The tail is a motion cue rather than an exact seconds scale.",
+  "motion": "The pupils and tail share the same periodic motion.",
+  "aod": "Character-preserving sleeping cat: original ear, eye, whisker, paw, nose and tail outlines at rest; stable dimmed time.",
+  "files": {
+    "source": "source/generate.py",
+    "watchface": "res/raw/watchface.xml",
+    "readme": "README.md",
+    "manifest": "AndroidManifest.xml",
+    "picker_preview": "res/drawable-nodpi/preview.png",
+    "asset_generator": "generate-assets.py",
+    "generated_assets_manifest": "generated-assets.json",
+    "generated_asset_manifest": "generated-assets.json"
+  },
+  "concept_number": 5,
+  "development": {
+    "edit": "Edit source/generate.py or the declarative WFF XML. Read the project README for dependencies and resource regeneration.",
+    "command_from_root": "cd Peek && python3 source/generate.py --face Peek --output ../regenerated",
+    "next_step": "After changing the source, rebuild Peek with the collection build.py and validate on a watch.",
+    "test": "Inspect both ends of the swing and verify the paws never cover the time."
+  },
+  "implementation": {
+    "format": "WFF4",
+    "min_sdk": 36,
+    "motion": "Exact original 60-second sinusoid for both pupils and tail, original fractional path transforms, complete art and unmodified glyph proportions.",
+    "status": "WFF4 Google schema validation and memory evaluator passed, APK signed and aligned; not installed on physical watch.",
+    "ambient_transition": "Native WFF AMBIENT alpha variants with ease-in-out.",
+    "visual_revision": {
+      "version_code": 3,
+      "version_name": "1.2",
+      "supersample": "3x vector rendering; 2x source density for smaller active assets; larger cycling geometry and ambient time at 1x to keep memory bounded.",
+      "comparison": "Same reference fixture; normalized RGB MAE (0–255 units) old vs revised: 0.377101 → 0.136413"
+    },
+    "native_editor": {
+      "version_code": 6,
+      "version_name": "1.3.2",
+      "settings": [
+        {
+          "id": "eyes",
+          "label": "Eye movement",
+          "default": "Follow tail",
+          "options": [
+            "Follow tail",
+            "Look ahead"
+          ]
+        },
+        {
+          "id": "tail",
+          "label": "Tail",
+          "default": "Animated",
+          "options": [
+            "Animated",
+            "At rest",
+            "Hidden"
+          ]
+        },
+        {
+          "id": "ambient",
+          "label": "Always-on display",
+          "default": "AOD: Sleeping cat",
+          "options": [
+            "AOD: Sleeping cat",
+            "AOD: No character"
+          ]
+        },
+        {
+          "id": "palette",
+          "label": "Color palette",
+          "default": "Lilac cat",
+          "options": [
+            "Lilac cat",
+            "Marine cat",
+            "Orchid cat",
+            "Moss cat",
+            "Apricot cat"
+          ]
+        }
+      ],
+      "configuration_combinations": 60,
+      "default_art": "All 15 prior proof images and picker are byte-identical; no default active/AOD geometry changed.",
+      "palette": {
+        "type": "WFF ListConfiguration; existing authored swatches and two new native HsbFilter rotations reuse the same source bitmaps. Original remains unfiltered.",
+        "options": [
+          {
+            "id": "original",
+            "label": "Lilac cat"
+          },
+          {
+            "id": "marine",
+            "label": "Marine cat"
+          },
+          {
+            "id": "orchid",
+            "label": "Orchid cat"
+          },
+          {
+            "id": "moss",
+            "label": "Moss cat"
+          },
+          {
+            "id": "apricot",
+            "label": "Apricot cat"
+          }
+        ]
+      },
+      "complications": [
+        {
+          "slotId": 0,
+          "label": "Above ears",
+          "logical_bounds": [
+            184,
+            28,
+            112,
+            44
+          ],
+          "default_provider": "EMPTY",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "GOAL_PROGRESS",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ]
+        },
+        {
+          "slotId": 1,
+          "label": "Between paws",
+          "logical_bounds": [
+            184,
+            204,
+            112,
+            40
+          ],
+          "default_provider": "EMPTY",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "GOAL_PROGRESS",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ]
+        }
+      ],
+      "provider_note": "Actual on-watch providers deliver the icon/text/title/value; available services depend on installed watch apps and permissions. PNG weather and steps are illustrative fixtures, not real readings.",
+      "test": "All previous default and editor proof PNGs and picker byte-identical. Google WFF4, memory, signing and align PASS; no physical watch.",
+      "always_on_editor": "Only changes actual dimmed always-on mode; authentic option thumbnails show the difference when the normal active editor preview remains unchanged."
+    },
+    "generated_assets": {
+      "files": 301,
+      "original_bytes": 3156345,
+      "verification": "Exact dimensions and SHA-256 over row-major RGBA, from original local generator; final WFF preserved."
+    }
+  },
+  "original_brief": {
+    "idea": "Let a cat track the passage of time with its eyes.",
+    "description": "A black cat rests its paws on the time. Its tail carries a bright pink tip that draws the gaze across the dial.",
+    "how_to_read": "Read the large digital numerals. The tail is a motion cue rather than an exact seconds scale.",
+    "motion": "The pupils and tail share the same periodic motion.",
+    "aod": null,
+    "development": {
+      "edit": "Tune the swing coordinate and the pupil and tail geometry in Peek(h, m, s).",
+      "command_from_root": "cd Ideas && node check.js && node render.js",
+      "next_step": "Try a sleeping cat for the ambient state with the numerals left clear.",
+      "test": "Inspect both ends of the swing and verify the paws never cover the time."
+    }
+  },
+  "package_id": "studio.sysrv.quartet.peek",
+  "platform": {
+    "format": "WFF 4",
+    "min_sdk": 36,
+    "target_sdk": 36,
+    "distribution": "Test-signed resource-only APK",
+    "version_code": 6,
+    "version_name": "1.3.2"
+  },
+  "preview_note": "The supplied PNGs are source-derived render proofs with fixture data, not screenshots from a physical watch.",
+  "revision": "1.3 — native palettes, editor customization and live data slots",
+  "editor": {
+    "native_watch_face_editor": true,
+    "settings": [
+      {
+        "id": "eyes",
+        "label": "Eye movement",
+        "type": "ListConfiguration",
+        "default": "tracking",
+        "options": [
+          {
+            "id": "tracking",
+            "label": "Follow tail"
+          },
+          {
+            "id": "still",
+            "label": "Look ahead"
+          }
+        ]
+      },
+      {
+        "id": "tail",
+        "label": "Tail",
+        "type": "ListConfiguration",
+        "default": "swing",
+        "options": [
+          {
+            "id": "swing",
+            "label": "Animated"
+          },
+          {
+            "id": "still",
+            "label": "At rest"
+          },
+          {
+            "id": "hidden",
+            "label": "Hidden"
+          }
+        ]
+      },
+      {
+        "id": "ambient",
+        "label": "Always-on display",
+        "type": "ListConfiguration",
+        "default": "sleep",
+        "options": [
+          {
+            "id": "sleep",
+            "label": "AOD: Sleeping cat",
+            "icon": "editor_aod_sleep"
+          },
+          {
+            "id": "quiet",
+            "label": "AOD: No character",
+            "icon": "editor_aod_quiet"
+          }
+        ]
+      },
+      {
+        "id": "palette",
+        "label": "Color palette",
+        "type": "ListConfiguration",
+        "default": "original",
+        "options": [
+          {
+            "id": "original",
+            "label": "Lilac cat",
+            "icon": "palette_original"
+          },
+          {
+            "id": "marine",
+            "label": "Marine cat",
+            "icon": "palette_marine"
+          },
+          {
+            "id": "orchid",
+            "label": "Orchid cat",
+            "icon": "palette_orchid"
+          },
+          {
+            "id": "moss",
+            "label": "Moss cat"
+          },
+          {
+            "id": "apricot",
+            "label": "Apricot cat"
+          }
+        ]
+      }
+    ],
+    "complication_slots": [
+      {
+        "slot_id": "0",
+        "label": "Above ears",
+        "supported_types": [
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "GOAL_PROGRESS",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "184",
+          "y": "28",
+          "width": "112",
+          "height": "44"
+        },
+        "bounds": {
+          "type": "BoundingBox",
+          "x": "0",
+          "y": "0",
+          "width": "112",
+          "height": "44"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      },
+      {
+        "slot_id": "1",
+        "label": "Between paws",
+        "supported_types": [
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "GOAL_PROGRESS",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "184",
+          "y": "204",
+          "width": "112",
+          "height": "40"
+        },
+        "bounds": {
+          "type": "BoundingBox",
+          "x": "0",
+          "y": "0",
+          "width": "112",
+          "height": "40"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      }
+    ]
+  },
+  "data_sources": {
+    "provider_selection": "Wear OS native editor complication provider selection; availability depends on device and installed providers.",
+    "sample_values": "Software proof fixture only; runtime never fabricates provider readings."
+  },
+  "distribution": "Buildable source tree; APK and authored render proofs are provided separately.",
+  "original_work_license": "GPL-3.0-or-later",
+  "third_party_licenses": "See ../../Licenses/README.md",
+  "palette_upgrade": {
+    "authored_palette_options": 602,
+    "native_role_bindings": 0,
+    "native_control": null,
+    "native_roles": [],
+    "custom_mode": false,
+    "artwork_mode": "Authored native HSB/color variants; no added raster copies or inferred RGB editing."
+  },
+  "author": "kerneldroid (sysrv64)"
+}

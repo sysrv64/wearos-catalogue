@@ -1,0 +1,26 @@
+{
+  "settings": [
+    {
+      "id": "palette",
+      "options": [
+        [
+          "opal",
+          "Opal",
+          170
+        ],
+        [
+          "violet",
+          "Violet",
+          -65
+        ]
+      ],
+      "mode": "branch",
+      "filter_art": true,
+      "custom_mode": false
+    }
+  ],
+  "roles": [],
+  "independent": false,
+  "role_labels": [],
+  "native_presets": []
+}

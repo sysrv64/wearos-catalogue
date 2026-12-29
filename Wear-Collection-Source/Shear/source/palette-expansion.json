@@ -1,0 +1,83 @@
+{
+  "settings": [
+    {
+      "id": "palette",
+      "options": [
+        [
+          "electric",
+          "Electric blue",
+          -155
+        ],
+        [
+          "acid",
+          "Acid green",
+          105
+        ]
+      ],
+      "mode": "transforms",
+      "filter_art": false,
+      "custom_mode": true
+    }
+  ],
+  "roles": [
+    "#F7F4EC",
+    "#AA4129",
+    "#FF5028",
+    "#323131",
+    "#605D5B"
+  ],
+  "independent": false,
+  "role_labels": [
+    "Time",
+    "Secondary accent",
+    "Active accent",
+    "Track",
+    "Muted labels"
+  ],
+  "native_presets": [
+    [
+      "cyan",
+      "Cyan",
+      [
+        "#E5FAFF",
+        "#2B789B",
+        "#43D3FF",
+        "#243D49",
+        "#46616F"
+      ]
+    ],
+    [
+      "lime",
+      "Lime",
+      [
+        "#F6FFE9",
+        "#688E36",
+        "#B1E431",
+        "#344124",
+        "#576B3C"
+      ]
+    ],
+    [
+      "violet",
+      "Violet",
+      [
+        "#F8EFFF",
+        "#8D4CBA",
+        "#D993FF",
+        "#42304A",
+        "#63516D"
+      ]
+    ],
+    [
+      "amber",
+      "Amber",
+      [
+        "#FFF7E5",
+        "#A87329",
+        "#FFC05E",
+        "#453820",
+        "#685842"
+      ]
+    ]
+  ]
+}

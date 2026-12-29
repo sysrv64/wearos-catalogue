@@ -1,0 +1,7 @@
+{
+  "name":"skyfold-clock-study",
+  "version":"1.0.0",
+  "private":true,
+  "scripts":{"test":"node test.cjs","stills":"node Skyfold.cjs","movie":"node Skyfold.cjs --video"},
+  "dependencies":{"@napi-rs/canvas":"0.1.100"}
+}

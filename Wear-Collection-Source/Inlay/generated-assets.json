@@ -1,0 +1,2879 @@
+{
+  "schema": 1,
+  "face": "Inlay",
+  "entrypoint": "generate-assets.py",
+  "files": [
+    {
+      "path": "res/drawable-nodpi/inlay_aod_0_150.png",
+      "width": 168,
+      "height": 168,
+      "rgba_sha256": "636ad7315c1ae0b5cd40a1ae329fba97a782725de45846c3ce529f05b407a5b5"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_0_167.png",
+      "width": 168,
+      "height": 168,
+      "rgba_sha256": "604b7149294b3e8ef53f88187092947470dc72670b1191e8c3994346d724920a"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_0_181.png",
+      "width": 166,
+      "height": 166,
+      "rgba_sha256": "acba3d423c999dd66a9593627f88c9bd662c3c28d61a951cc5bf689d58ab8fe4"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_0_201.png",
+      "width": 166,
+      "height": 166,
+      "rgba_sha256": "6deb713af5bd37fcbdb21a41ddaf7bf0a2c637bec87ce5b4146ce7e34d0cd9d0"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_1_104p72.png",
+      "width": 172,
+      "height": 168,
+      "rgba_sha256": "d511da1e5e7f27e7b2dedcba6edbcc4d9d6b906873d09f5824e82097c15cd993"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_1_116.png",
+      "width": 170,
+      "height": 166,
+      "rgba_sha256": "00d2ea9ee11e0a9370f2d8c4f52bfe014a45b390d7f3483705fc82138f4b5098"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_1_119.png",
+      "width": 170,
+      "height": 166,
+      "rgba_sha256": "5e92d86704557d84c13ac2ac87a423c001a26d9367a891f60bbb66ac927e93da"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_1_125.png",
+      "width": 170,
+      "height": 166,
+      "rgba_sha256": "88cd085cfd89459afb71a23d9a28c05d90d033379373b50a8767fa6d160f7ca3"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_1_130.png",
+      "width": 170,
+      "height": 166,
+      "rgba_sha256": "77471b4d6ebe592e124796fd3cf3248d1c08e9ef490e957509ebb2f90232f7c4"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_2_137p96.png",
+      "width": 168,
+      "height": 168,
+      "rgba_sha256": "5507436889d1ec3b59f6030191f50f2b91c4f9495d0cec9f51d093b4a0d6f5f5"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_2_141.png",
+      "width": 168,
+      "height": 168,
+      "rgba_sha256": "4b435d55546c8132273c25e623fc25206c7cb0520efa34eaf6604e962fe4e66d"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_2_146p96.png",
+      "width": 168,
+      "height": 168,
+      "rgba_sha256": "117d516819684eeee1b960ca3c86d5358acecd6637d639891f21581344282ed1"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_2_150.png",
+      "width": 168,
+      "height": 168,
+      "rgba_sha256": "2c05b1ea7adb9e8e856e68cc14b02311f8f54bd535eb9236d48ff7384712cf42"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_2_158.png",
+      "width": 168,
+      "height": 166,
+      "rgba_sha256": "40373faac76d6b35317e20bd549f6ef4a8a242e090f4d4e5e01e780d683f850e"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_2_167.png",
+      "width": 168,
+      "height": 166,
+      "rgba_sha256": "ac630c71b2020ff7ac2fb88264732b43b14c31e29250e99a16912ef9e9a8cad2"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_3_137p96.png",
+      "width": 168,
+      "height": 168,
+      "rgba_sha256": "10628371e863cdb02169019fcdb769cb15d943a33dabce075c7414a0f912a15a"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_3_141.png",
+      "width": 168,
+      "height": 168,
+      "rgba_sha256": "a92c8d8f1cf85411d92393f6e27c56b53da43c758cb22c71673e2e7a3c6a7005"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_3_146p96.png",
+      "width": 168,
+      "height": 168,
+      "rgba_sha256": "110f09a7892b84488068630521dda847d7cda14c95e3069608c38eb21c953f6d"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_3_150.png",
+      "width": 168,
+      "height": 166,
+      "rgba_sha256": "53c5cfc0ae3241bd0599c8b8b80087dabd2c8040c123829295052052ae7e012f"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_3_158.png",
+      "width": 168,
+      "height": 166,
+      "rgba_sha256": "fd9ac54de8458eeaef0650bb247b4e4db6e11b074ef76372e498abde8a5f75de"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_3_167.png",
+      "width": 168,
+      "height": 166,
+      "rgba_sha256": "0b9916f09243e59b9a95d908579eaff2ccf9d923d0a2712e5bcf14ea9a1e6d00"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_4_132p96.png",
+      "width": 170,
+      "height": 168,
+      "rgba_sha256": "842e3dcee6c79ea53486156521efa22180f83de4d60e61bb232d4ee639566108"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_4_136.png",
+      "width": 168,
+      "height": 168,
+      "rgba_sha256": "49225a5338eb0d17c4ca4808c85c36eb86d03c01cfcc43ca2967ceefd51c8e76"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_4_137p96.png",
+      "width": 168,
+      "height": 168,
+      "rgba_sha256": "a80e97a9d0e9c7a24de4544e1e160faed083ee3cd0b250ad270cf70854283494"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_4_141.png",
+      "width": 168,
+      "height": 168,
+      "rgba_sha256": "ca472a90993b4e3ab6a7a14a0c4953e5e2680a49831727131de0750387d4dd0e"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_4_141p96.png",
+      "width": 168,
+      "height": 168,
+      "rgba_sha256": "666e1fa28899fedb3a13b13415e411cbc0f8878b854cbe68614dca0bbc814945"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_4_145.png",
+      "width": 168,
+      "height": 168,
+      "rgba_sha256": "89a5df8ba1d1bd8916ae039a7ad42b51c7360bcc8a7a8a65f6862513fbbcf311"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_4_153.png",
+      "width": 168,
+      "height": 168,
+      "rgba_sha256": "3f0753db5a97c8dfb56e2d59e4a962eeff89e0df65f1f8532d47ee7ac3e301ef"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_4_158.png",
+      "width": 168,
+      "height": 168,
+      "rgba_sha256": "6b24fa58e2281899b6d8337e0b8e59b36b8b9e354a7ce6af56fc6ea15294c29d"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_4_162.png",
+      "width": 168,
+      "height": 168,
+      "rgba_sha256": "0a54ad6b83b897a9bced674027c2ba50f45bda6141a368934a057d4cc57ec2ee"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_5_137p96.png",
+      "width": 168,
+      "height": 168,
+      "rgba_sha256": "78f818fc003449e23d1e83424a2d58a4fd5d23e8ca99258bda0ed086d8f292fd"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_5_141.png",
+      "width": 168,
+      "height": 168,
+      "rgba_sha256": "1c543cd7cc93f4b06a11e09848a1fcc9ab0b9c9dc5258c332ff829708e5c9fb5"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_5_146p96.png",
+      "width": 168,
+      "height": 168,
+      "rgba_sha256": "9a64bf983143faf0832dc1b9c4f2438c495db3c5077631f4da062ead42e88f0b"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_5_150.png",
+      "width": 168,
+      "height": 168,
+      "rgba_sha256": "27633a65f62200c14edad6deac1da81a1127744dd7eb9c75f7832b8ef2dce12a"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_5_158.png",
+      "width": 168,
+      "height": 166,
+      "rgba_sha256": "2bac985dcbad214191cc075acc2bca1c22e3f747bda301c97ca1d1c3a0387a96"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_5_167.png",
+      "width": 168,
+      "height": 166,
+      "rgba_sha256": "71005755b80596754a701115975fca55540ef59ebba30ddd829fea5fd1de7e26"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_6_150.png",
+      "width": 168,
+      "height": 168,
+      "rgba_sha256": "c39862d3a631b32f7e11b48e5b7cc33967e37686a55931c2214e2332d9f8feb9"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_6_167.png",
+      "width": 168,
+      "height": 166,
+      "rgba_sha256": "b0071d11823daac4434f7bf9d0e1cda3c8a6d18a5816c0bc303b603ffbfa6e3f"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_6_182.png",
+      "width": 166,
+      "height": 166,
+      "rgba_sha256": "71a84382a27750dc6c47935285fecc812b2eb6d637eef90793bfc55aad1417c1"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_7_137p96.png",
+      "width": 168,
+      "height": 168,
+      "rgba_sha256": "70e34662ab487d415fb6a04daef0c3707890f1edd18be3ecfe6c04a41a8cc82f"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_7_141.png",
+      "width": 168,
+      "height": 168,
+      "rgba_sha256": "48f9cd882768f3a1f0b9d02ea986bea5847d6f3a73f69b1ef80e12b811dae56c"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_7_146p96.png",
+      "width": 168,
+      "height": 168,
+      "rgba_sha256": "df37338f94dfc354257f6a828537b26db962b38b2a77cfe10a71c01d31b084e1"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_7_150.png",
+      "width": 168,
+      "height": 168,
+      "rgba_sha256": "d40add1300c6a2f207db8dfa8c76bb061d61514258d86b8aedac1082569c1713"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_7_158.png",
+      "width": 168,
+      "height": 166,
+      "rgba_sha256": "9c8d5006553bba6837735249a3c9770e3128c762eb80435df1af14c6509c7dc7"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_7_167.png",
+      "width": 168,
+      "height": 166,
+      "rgba_sha256": "9d65de57d979a1121c70b122a82efe431ed53fa8a34b9bafa1e68f1aad069a04"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_8_150.png",
+      "width": 168,
+      "height": 168,
+      "rgba_sha256": "6b7e6201b240b4508d54477f0a3dcb1f07852dc03ccce0298b4b4ba4ba1c7bef"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_8_167.png",
+      "width": 168,
+      "height": 166,
+      "rgba_sha256": "0c7f70e73d5ef094bb91b880b6371968ee05421062360847d59452440a4ac94e"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_8_182.png",
+      "width": 166,
+      "height": 166,
+      "rgba_sha256": "8a0f0f1135ce5a243f5ff8fbaec3aef56201a45b857b0963f43617840b173a78"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_9_150.png",
+      "width": 168,
+      "height": 168,
+      "rgba_sha256": "f7e062695e8fa93f77692b55f3a13e5e998d90162968959fd0b937205f0feff4"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_9_158.png",
+      "width": 168,
+      "height": 168,
+      "rgba_sha256": "71316cc9055056f718780d03bfe1ec7e556ab4b6ada627e2c5ee807f975b7163"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_9_167.png",
+      "width": 168,
+      "height": 166,
+      "rgba_sha256": "fbeed2c18445281b77becd4d200d6c486516ed5308b30f23af1450626f01afbd"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_9_175.png",
+      "width": 168,
+      "height": 166,
+      "rgba_sha256": "9825046fbcf05848dba82476f8519b3355abf114c6ea1aabf81d858f107f83bf"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_9_182.png",
+      "width": 166,
+      "height": 166,
+      "rgba_sha256": "1072252f23509a066a5e1ff6dbf7946d2df780c8277972592deae596cd4ffef2"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_aod_9_190.png",
+      "width": 166,
+      "height": 166,
+      "rgba_sha256": "9ea5c8280b58d5e527ebae890001c3521e84c77bdaff98c912c3aae165615071"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_badge_fill.png",
+      "width": 108,
+      "height": 102,
+      "rgba_sha256": "195b2d3fa58d15852f383014a95e995117e63a59ef4166030000b19994246e2b"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_badge_halo.png",
+      "width": 120,
+      "height": 116,
+      "rgba_sha256": "6e0d89abde8716d103500a93b4f5a82e392a5f50db48b612f9129e924395f26c"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_badge_outline.png",
+      "width": 110,
+      "height": 106,
+      "rgba_sha256": "4957a4a19c2531927d72eede5a50bb7e112eaaaaaa8e94cd941547be8563c6ce"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_10_0.png",
+      "width": 58,
+      "height": 42,
+      "rgba_sha256": "ad191ebf8de9d1458058a89c26594c0faccee746f51b16b0f9bab53069118042"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_10_1.png",
+      "width": 50,
+      "height": 36,
+      "rgba_sha256": "757893b36bc0f93e51a0a2e31f52b4b42156c58249fb63bbaf1003323a7b4a79"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_11_0.png",
+      "width": 42,
+      "height": 40,
+      "rgba_sha256": "ce81d9fe15afe4b446b64fb853b5dac7ef2a094ed320bf65a25087860d66c8eb"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_11_1.png",
+      "width": 36,
+      "height": 35,
+      "rgba_sha256": "d61fa679676476d517bc85ebf0dcbcc788b4888d558ea1463b7d2c864ee8ee15"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_12_0.png",
+      "width": 52,
+      "height": 41,
+      "rgba_sha256": "afbb24c09e27d4aad8c6cba97112e4c9b9dedc35a70c44260f2f10cb5958ed9c"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_12_1.png",
+      "width": 46,
+      "height": 36,
+      "rgba_sha256": "764bc871dc0cc970a3b85baf1b2ae7dccf408bd0906dc41abf4f23d4a575cfce"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_13_0.png",
+      "width": 52,
+      "height": 42,
+      "rgba_sha256": "8358be2a15ae6905808830f62214b702deed4a301f4b6bd61363d532e2f897aa"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_13_1.png",
+      "width": 46,
+      "height": 36,
+      "rgba_sha256": "2c0538b69c02265f4a16e541f3cdd0944c761b1b97b25d6ac9c60dd949a23266"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_14_0.png",
+      "width": 56,
+      "height": 40,
+      "rgba_sha256": "a8578a4b564b284b89b6e996992ecc0205d3913c5518b7145dc9cb6f61318218"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_14_1.png",
+      "width": 48,
+      "height": 35,
+      "rgba_sha256": "c622e46de26d31f7b603aad1c6ca7800d7db8800fa5c00d2cbfe7696c116989e"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_15_0.png",
+      "width": 54,
+      "height": 41,
+      "rgba_sha256": "88401f3ffc4910296e15c598960c281a8003f3437ae079643fb82106cb537b94"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_15_1.png",
+      "width": 46,
+      "height": 35,
+      "rgba_sha256": "1de06099f2f9b8cd399104c6dbca934ba870861309d8b4c02dcb42613cd12c92"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_16_0.png",
+      "width": 54,
+      "height": 41,
+      "rgba_sha256": "17d4c5c87be562c51f61d0a9fc2686016ab610fefccb117fd53724443956c101"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_16_1.png",
+      "width": 48,
+      "height": 36,
+      "rgba_sha256": "3d737032f0de594cbe5793bdbe9e665db0d6c61de403f9d83a40cb70a314bae1"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_17_0.png",
+      "width": 51,
+      "height": 40,
+      "rgba_sha256": "e12579e473981d700bfd436a7f1b562a3cb840fc6ff2adcd400f336bc1e15f7c"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_17_1.png",
+      "width": 44,
+      "height": 35,
+      "rgba_sha256": "4c0db663c9ed95410c4781115f022b736044a7cd0c986ff3236df0f960907f7c"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_18_0.png",
+      "width": 54,
+      "height": 42,
+      "rgba_sha256": "e11ba6f3e7050b35363314c47ffa9ffb989b8bba74f845a90830bc7c4489d0d9"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_18_1.png",
+      "width": 46,
+      "height": 36,
+      "rgba_sha256": "c09dfe4653a6b016cc18a4fc3055a20393f0bf0cf16bb385ff27570b0213c225"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_19_0.png",
+      "width": 54,
+      "height": 41,
+      "rgba_sha256": "e7b310ed1beb3f606dd47aff54eaf737ac9fc4d37f0d7093413c39288149f9a7"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_19_1.png",
+      "width": 48,
+      "height": 36,
+      "rgba_sha256": "676660d77544403cdc92a4accbeb8fedbe8d7ffba018b0ff56eced793cd3e208"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_1_0.png",
+      "width": 20,
+      "height": 40,
+      "rgba_sha256": "66e97e9b2b7d90a338042ca7835e560593548b6cab14359c02759ae02cff049b"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_1_1.png",
+      "width": 16,
+      "height": 35,
+      "rgba_sha256": "5eb52e3cf3486ac6cf1337c2eb3c1318206f34f38816300aaa04c632563c100a"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_20_0.png",
+      "width": 64,
+      "height": 42,
+      "rgba_sha256": "da217f52e0375c4e7abe728eae643a767440a7b6382e3d9fdb3f983c30f58e3f"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_20_1.png",
+      "width": 56,
+      "height": 36,
+      "rgba_sha256": "d56165ec0c4be828681a4dc04c9042a5f199dcba346e4892cf4789ecf9cc5db0"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_21_0.png",
+      "width": 50,
+      "height": 41,
+      "rgba_sha256": "8ee423fc4889b6851c9fcfda563460f7d93244db85aa11b2b04a718a85a02824"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_21_1.png",
+      "width": 44,
+      "height": 36,
+      "rgba_sha256": "fd88ee6d2fd2d20a22ae87a8607fefe0042909e950de14d88d4fb4fbf227a597"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_22_0.png",
+      "width": 60,
+      "height": 41,
+      "rgba_sha256": "61aa0ceee60f3a7541b921829c9a53ce84bf02959485a247cc7facfeb52fc9c5"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_22_1.png",
+      "width": 52,
+      "height": 35,
+      "rgba_sha256": "f0d0953617d90a6994465cad7b123a7e92d39ea4082e9d7c18a323ac76ab5677"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_23_0.png",
+      "width": 60,
+      "height": 42,
+      "rgba_sha256": "9c62cd246b52e4aa2dde2d104690e49fd0a319da88fd4541faad3b319d1397ff"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_23_1.png",
+      "width": 52,
+      "height": 36,
+      "rgba_sha256": "5f4ed474e5c3c0d059b0fc0f1578ec6a35ed6b14e28ab1712844191069066e84"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_24_0.png",
+      "width": 62,
+      "height": 41,
+      "rgba_sha256": "d2b52983c763b2e2f42d7160058c46bce08e9d49f9c003887f562de5d32d7ba6"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_24_1.png",
+      "width": 54,
+      "height": 36,
+      "rgba_sha256": "660e182187cf88b222f95dc7620d2beeb7a594ab01146d188365e7fc93ac501c"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_25_0.png",
+      "width": 60,
+      "height": 42,
+      "rgba_sha256": "bb63f6064b7a6d29330128e1ef06ee9e6c4710e98190844545129e6b4dd68ae0"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_25_1.png",
+      "width": 52,
+      "height": 36,
+      "rgba_sha256": "2e4cb84dcf55526c3bd15a268afc2ad09bc7c1832975a82500e5a25236040e9a"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_26_0.png",
+      "width": 62,
+      "height": 42,
+      "rgba_sha256": "d3e4bfcbf716310efb12f0d4836e55701904d103399e0fd226a9cba48b886e93"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_26_1.png",
+      "width": 54,
+      "height": 36,
+      "rgba_sha256": "4d36d1898d4aa3a349609f47cd37365d4877001d40326533ed5cb1d8cb2af33a"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_27_0.png",
+      "width": 58,
+      "height": 41,
+      "rgba_sha256": "d9b6ed39f06d5b6c51583f858be43db496c990232d6c1f65fadbdca7a6dbc8b0"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_27_1.png",
+      "width": 50,
+      "height": 36,
+      "rgba_sha256": "6e899405076bb4fa3f5b620012c02183ee172f9052c509fc9a499284ccbcc885"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_28_0.png",
+      "width": 60,
+      "height": 42,
+      "rgba_sha256": "3c3a9c05b392ea587e4865632860b6e8841663ceb16d9f030035952fb9f275f8"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_28_1.png",
+      "width": 54,
+      "height": 36,
+      "rgba_sha256": "363156735cddab5dbe2359ecdbf45b80c984a4cb049a0f6af0449921a1bdce1c"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_29_0.png",
+      "width": 62,
+      "height": 42,
+      "rgba_sha256": "dc3f4863bb322d4d5bc9a6876d45381207d551b14d69e23d374f11487c479407"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_29_1.png",
+      "width": 54,
+      "height": 36,
+      "rgba_sha256": "4d7bef3dcea80e12a917e0a1df2c729d5a4a7081ef5f7b8ea5f5fff831ebcc0c"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_2_0.png",
+      "width": 28,
+      "height": 41,
+      "rgba_sha256": "92beb3adec07bf87d3fdf30bfcbb51ea0417e093c1e96adb5d4a865649d06401"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_2_1.png",
+      "width": 26,
+      "height": 35,
+      "rgba_sha256": "f25359a4bf73f472ba70f74bc67c85d4afdda1e4aaee3cec5a25be6a4d8dcbf1"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_30_0.png",
+      "width": 64,
+      "height": 42,
+      "rgba_sha256": "359d5af87756dc4fc054cc940d9e157c96afdb8f208775e3ab018c554452b698"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_30_1.png",
+      "width": 56,
+      "height": 36,
+      "rgba_sha256": "d0c60436d642f5ff263bf2d5b511ebb00876bf852b6c00b5421aca6a8604b27b"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_31_0.png",
+      "width": 50,
+      "height": 42,
+      "rgba_sha256": "5c4190d4d826f2f9bea22c95f65ca44fd22b0fa780247d49af8617f065c15412"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_31_1.png",
+      "width": 44,
+      "height": 36,
+      "rgba_sha256": "232ea8f2be017a21c3fc70a3f9874e796357ae91db5c6725660a38aa8764c7ee"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_3_0.png",
+      "width": 28,
+      "height": 42,
+      "rgba_sha256": "107d8cc87a64f16a56cdee6870e5aa33050603fd5104c6a39b535bbe905c6d93"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_3_1.png",
+      "width": 26,
+      "height": 36,
+      "rgba_sha256": "551e49387b0b6c0ca1590b34003a7874ccaecf7dba2207a259b5a9171ae32284"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_4_0.png",
+      "width": 32,
+      "height": 40,
+      "rgba_sha256": "a5018bf57fe732c8b2eb19d19e344c511f55d7391d867e48262ac439f18d7a88"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_4_1.png",
+      "width": 28,
+      "height": 35,
+      "rgba_sha256": "ed8a81e9cb40e22022e40c777ad827a05dfaa5bcac6b854a10b19deebf4f781f"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_5_0.png",
+      "width": 30,
+      "height": 41,
+      "rgba_sha256": "b65cd22d330db9f4215dc45ad3cbf6f88e4d1c4fcd2a0316c10af1e4f9afb302"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_5_1.png",
+      "width": 26,
+      "height": 35,
+      "rgba_sha256": "b971490393364af3926d34183c74a3156627cca25fbaa67cf6846b8b7054f18b"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_6_0.png",
+      "width": 30,
+      "height": 41,
+      "rgba_sha256": "5f2ea2fa37d30681183797cf73cef6d51965de182a6789edbcdab0ac2c850ca0"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_6_1.png",
+      "width": 28,
+      "height": 36,
+      "rgba_sha256": "5f2a6efaa84a3e5c6bc15655f5d0d5c8df1f55bae873bc09ec4e165dddd1546b"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_7_0.png",
+      "width": 28,
+      "height": 40,
+      "rgba_sha256": "f52cb068ad4998873c213d1758dff4994a8c0f7f75f2ccff2e0575bb0f688edd"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_7_1.png",
+      "width": 24,
+      "height": 35,
+      "rgba_sha256": "f18499fbd9ee6a6a0987fce0e3a997d7028f6b03187959d2eb8999da085e3133"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_8_0.png",
+      "width": 30,
+      "height": 42,
+      "rgba_sha256": "bddc4aaee6ea7e12e511e787015fc60521637ba083d9f8b16c5bd008adc3f27a"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_8_1.png",
+      "width": 26,
+      "height": 36,
+      "rgba_sha256": "fa6eeb0cfd42414b76d3c0e388e19ed8d30d50687995164f115400f3436de585"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_9_0.png",
+      "width": 30,
+      "height": 41,
+      "rgba_sha256": "1f6b5c0d2edec8dab82e9cfd70a0d64bf9f765b820d5a18ab314b8c39a4a91bf"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_day_9_1.png",
+      "width": 28,
+      "height": 36,
+      "rgba_sha256": "f07c0c2d274ecab2119314351528d61a92d9e935051e417780deca822bc2dcf1"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_fill_0.png",
+      "width": 160,
+      "height": 160,
+      "rgba_sha256": "7bd0818d723d6bfb36bca07fff286f01f4217a6b409ea338b73596ce661cc36f"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_fill_1.png",
+      "width": 160,
+      "height": 160,
+      "rgba_sha256": "3c5774e0d203b8988cd7ea6a6724a43b9549ebbcca93e97057ad2a45285c8f7f"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_fill_2.png",
+      "width": 160,
+      "height": 160,
+      "rgba_sha256": "07a7370e458d66c66c46e57412c128835ba91cfbcc49f3adedb1e768179b4fd8"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_fill_3.png",
+      "width": 160,
+      "height": 160,
+      "rgba_sha256": "fad5711cc1eda25bdeffbfc6424e0b782f3177958a907456e9f15204ada38fdb"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_fill_4.png",
+      "width": 161,
+      "height": 160,
+      "rgba_sha256": "c00c34466e774ce0879474b4099eb2b0be6a6d76d9bc68ea38a02cdcebf80ae5"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_fill_5.png",
+      "width": 160,
+      "height": 160,
+      "rgba_sha256": "d003e3b3ceafaf40471eca59716721747aafa08a4a78366e1779db8ba3e630f2"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_fill_6.png",
+      "width": 160,
+      "height": 160,
+      "rgba_sha256": "7168fbaad717889841e0eb6666d03e920f93af2e98c45bcd974fbda926e21546"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_fill_7.png",
+      "width": 160,
+      "height": 160,
+      "rgba_sha256": "dcce339aa11fa88c0f7bc5a183e395e5eebdefd79bc0d2a0924b37cf187d6e99"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_fill_8.png",
+      "width": 160,
+      "height": 160,
+      "rgba_sha256": "7305ff1c65f6be73df52c8c3553f8d6dc26257cf413d3ab5095994efb7c34adc"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_fill_9.png",
+      "width": 160,
+      "height": 160,
+      "rgba_sha256": "8460353ca5319468ac5c9c4b63a9bb2bfbae8a64a938a844bc3b81b4dc027386"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_0_150.png",
+      "width": 180,
+      "height": 180,
+      "rgba_sha256": "9ec685eb4ef0d56f561af2ac1d3caeabda8a85f990e21b0fa7aefddbd4a3b4b1"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_0_167.png",
+      "width": 178,
+      "height": 178,
+      "rgba_sha256": "fb21d7197c5bf53d36eefd6a1afd4feb26a9f638a0cafe19a1db77e4efb174eb"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_0_181.png",
+      "width": 176,
+      "height": 176,
+      "rgba_sha256": "293bf356a26bc89a02a7584f1d84137a66e82b399556cb4d6dcd9ab9324430fe"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_0_201.png",
+      "width": 176,
+      "height": 174,
+      "rgba_sha256": "80cad64fc58412fc32d0a59380458ec4407dbcd6fbcba58d4822498400ff2cbc"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_1_104p72.png",
+      "width": 188,
+      "height": 178,
+      "rgba_sha256": "deeeff71e9260d15e8fece1ec38e21cbc4583ad9bdc1f0490262d158ba19a339"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_1_116.png",
+      "width": 186,
+      "height": 176,
+      "rgba_sha256": "6e68bd11c05a2710660b2f6dddf161bb6d92fd301dcaa418ecd9f543aa603381"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_1_119.png",
+      "width": 186,
+      "height": 176,
+      "rgba_sha256": "08e67fb90fa21485dffb605d09b98940d87c6ab16563596062fcd723a6ac1071"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_1_125.png",
+      "width": 184,
+      "height": 176,
+      "rgba_sha256": "c707cf051c2cf4c900c9eb94e49bed1f3a6a9ca2edcdbdb1c7a4ff64d5b7ab02"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_1_130.png",
+      "width": 184,
+      "height": 176,
+      "rgba_sha256": "539a83c8021a9f7f1c9cb27418ff23dbc20d334ba9e25164e7f2e922a7b39903"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_2_137p96.png",
+      "width": 182,
+      "height": 180,
+      "rgba_sha256": "0ea0e6900f278c879c5ed38cd314242ecf44b3e25734a7d5859efffa25bd8aac"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_2_141.png",
+      "width": 182,
+      "height": 180,
+      "rgba_sha256": "6b8f686edb208552897d6b93680926e0f318e014b8fefaa2c1169ff2f3f11430"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_2_146p96.png",
+      "width": 180,
+      "height": 178,
+      "rgba_sha256": "ecfb16c729735c6e933f27a30f9a2694687086742a59181657ebe845daf533ab"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_2_150.png",
+      "width": 180,
+      "height": 178,
+      "rgba_sha256": "a4238428a5c62d101a635b295114ec9d383b181a60bbc8014911f9ee8e721f98"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_2_158.png",
+      "width": 180,
+      "height": 178,
+      "rgba_sha256": "62b144641645e4fe9c331b2a70303533d8f9d4901e84187eb55edcdc908344e0"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_2_167.png",
+      "width": 178,
+      "height": 176,
+      "rgba_sha256": "01b22378e9bbd9a94aed5d8c6fdc3ad07b9ea86867d3cd1cde32785efb02d4a8"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_3_137p96.png",
+      "width": 182,
+      "height": 178,
+      "rgba_sha256": "fbf4251d4f63bcd4487507ee068e7d3a0609077e61df4275079931fbc18504c8"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_3_141.png",
+      "width": 182,
+      "height": 178,
+      "rgba_sha256": "54dfd5189b522fcf931b83bde1661da406bba62455d1e2f64fb3e24a6462849b"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_3_146p96.png",
+      "width": 180,
+      "height": 178,
+      "rgba_sha256": "c2fdd23028d1bb6856964420449d5ec3a9f9aa7527ea78ea8c404c231342cc95"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_3_150.png",
+      "width": 180,
+      "height": 178,
+      "rgba_sha256": "7a5f8331cec310f1b8c2a53e075b5a25be05714df9b783ffcd45b17c0cf2152a"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_3_158.png",
+      "width": 180,
+      "height": 176,
+      "rgba_sha256": "6411d07d20215df0503bb71fd98d21ffe86c0ef1dd8e1cc9f5ed4e2dbca6bb77"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_3_167.png",
+      "width": 178,
+      "height": 176,
+      "rgba_sha256": "a82547bff4ae5653512938a9d64fd7a5912accb339bbc9936abb4a1cba64585b"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_4_132p96.png",
+      "width": 182,
+      "height": 182,
+      "rgba_sha256": "06fd233902da41c7004319f472656afcf89ef0156a96c49957b7ac85a349c663"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_4_136.png",
+      "width": 182,
+      "height": 182,
+      "rgba_sha256": "ccb3ed5cedce8300ffe1f183a85d7b9dd9abee94093780cd9f8a3a2b917d198b"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_4_137p96.png",
+      "width": 182,
+      "height": 182,
+      "rgba_sha256": "1f8d3ce9f20e9e3510b54bb96387db318c4339088f6329a48f9bda94f26afd1b"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_4_141.png",
+      "width": 182,
+      "height": 182,
+      "rgba_sha256": "060a872c12eabb3b69ee122ae1ab77cc75522d8e5001cf1cc95dcbe307fdcabe"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_4_141p96.png",
+      "width": 182,
+      "height": 182,
+      "rgba_sha256": "a7c3c9392a81b11d0e8c075b005411b761fd2f48fa1042ad25c18c2409fdf48b"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_4_145.png",
+      "width": 180,
+      "height": 180,
+      "rgba_sha256": "49249864e6dca115c089ca7e387fef9c7cbfa552900cb349e6eab6c7e517bb5f"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_4_153.png",
+      "width": 180,
+      "height": 180,
+      "rgba_sha256": "b53af76dff0a60ab90ce30d2aec04bb1096fe8b1f962755c60ae4c135b221c24"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_4_158.png",
+      "width": 180,
+      "height": 178,
+      "rgba_sha256": "18bcc840338a738969a83063745836d345bd3046b61624da1dd4cb8a621d5add"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_4_162.png",
+      "width": 178,
+      "height": 178,
+      "rgba_sha256": "68617943bd18c5078f8c7b31238c192011117658b88d03c2803537a99e90a5b1"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_5_137p96.png",
+      "width": 182,
+      "height": 180,
+      "rgba_sha256": "33a155dd096dc6fa0e8c7564df061203266c3be81d1e19c211ccbfda002b63dd"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_5_141.png",
+      "width": 182,
+      "height": 180,
+      "rgba_sha256": "698cd1a09d2f6a160836f14269140787bde40cd3008fd70c78e526b84b1c64e5"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_5_146p96.png",
+      "width": 180,
+      "height": 178,
+      "rgba_sha256": "b9626deb864a1e56906d3fb275ecbf646b146e616713bebe9931064484c69c6c"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_5_150.png",
+      "width": 180,
+      "height": 178,
+      "rgba_sha256": "6267444f595645617e2ee646a90e18a50be65f5bbbe64698b0b864f82f99e6a1"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_5_158.png",
+      "width": 180,
+      "height": 178,
+      "rgba_sha256": "1169ffb73cac88b89e937fa216e1e9a3adf1b0142328d46c1374e667029391fa"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_5_167.png",
+      "width": 178,
+      "height": 176,
+      "rgba_sha256": "59fa48f3b6284a3733e952365f8da6b3b2c0ffbc1233bd21787173bd6d0196dc"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_6_150.png",
+      "width": 180,
+      "height": 178,
+      "rgba_sha256": "ad22704cdbd878149bfb53b653b1bd7048f04755d00cf151fedd1985de48603b"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_6_167.png",
+      "width": 178,
+      "height": 176,
+      "rgba_sha256": "9ef9546efdcefd7cd6b9df25f3c120e2d3d84870489a62f4bc8b9ac6a645bb37"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_6_182.png",
+      "width": 176,
+      "height": 176,
+      "rgba_sha256": "6b8fa0803d3ecc190bbc982cc581982e5da2b751f6ebcfa31b941e0bac2e7884"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_7_137p96.png",
+      "width": 182,
+      "height": 180,
+      "rgba_sha256": "49cb89ceb372f50eecd00720122c423718eb83c8760924364a0a2c433341d6a8"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_7_141.png",
+      "width": 182,
+      "height": 178,
+      "rgba_sha256": "7b94d0cb0684e9956237a42e6573fe90b0d9701a6893ebd29d56672842c43cc8"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_7_146p96.png",
+      "width": 180,
+      "height": 178,
+      "rgba_sha256": "cfbd7e31e5a63e6f56f1ce42d9221cd9eaa609a65e2002a2607e0844bb616923"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_7_150.png",
+      "width": 180,
+      "height": 178,
+      "rgba_sha256": "d5e2a9119ed8ba94b9892a1f2600d5b9abfab022965417d4d9cc2b18f4e02819"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_7_158.png",
+      "width": 180,
+      "height": 176,
+      "rgba_sha256": "1103d79d5563b8d898fa78ec272ada5996f50204e1fc2e8fa736ae10917c39e0"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_7_167.png",
+      "width": 178,
+      "height": 176,
+      "rgba_sha256": "dbbb75c14f498a739ebe0080a45c176971420f679b7df875b6fcee4c0cae3c2a"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_8_150.png",
+      "width": 180,
+      "height": 178,
+      "rgba_sha256": "16982177d43b1321bf28a318b91d4507372f6f830709f93a24cbdc62db2070f3"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_8_167.png",
+      "width": 178,
+      "height": 176,
+      "rgba_sha256": "565bf50fba2ff0f6ffa24c6745afc59b9e19087350a1d95f73096c1864082c04"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_8_182.png",
+      "width": 176,
+      "height": 176,
+      "rgba_sha256": "f67364939657246d06cd9b649414ec41d09b8c4412f154675cf3ff191b5aa5a2"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_9_150.png",
+      "width": 180,
+      "height": 178,
+      "rgba_sha256": "f7cca778d8c9703a50d0afe2f0f0433b836dbd41232080392ea97cf16e6da431"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_9_158.png",
+      "width": 180,
+      "height": 178,
+      "rgba_sha256": "55417991b5fead8420941ee99c850eb179b44c091d9b97618af203949c03684f"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_9_167.png",
+      "width": 178,
+      "height": 176,
+      "rgba_sha256": "d6a16bbb171e4c3d4dfe028975bea2f1270ffb1e4036ceb6a27878ea3ce4adc9"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_9_175.png",
+      "width": 178,
+      "height": 176,
+      "rgba_sha256": "2494c59026e40be27bb9b6cade66d0f2636a9087dfadafeaf1e36bb82beb1df0"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_9_182.png",
+      "width": 176,
+      "height": 176,
+      "rgba_sha256": "3acbe544f0d839ba0d03e832cdc4110eff9fe4a81dc3590beaf436fb0682d4c4"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_halo_9_190.png",
+      "width": 176,
+      "height": 174,
+      "rgba_sha256": "12c8eb86f0698d8586e9b9cf0a4aedc07c627fdf276c7ec86469ea4ebc3860ee"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_01_10_fill.png",
+      "width": 159,
+      "height": 160,
+      "rgba_sha256": "f1858d14049867e9195f83cf325d58b0af28c5ec089f18dfdd108a90af3c4532"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_01_10_halo.png",
+      "width": 178,
+      "height": 178,
+      "rgba_sha256": "cd5a87a8915a0ed5adca42ff2559c93784ad82e6a59e9159071746fd6407d3ad"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_01_11_fill.png",
+      "width": 160,
+      "height": 160,
+      "rgba_sha256": "b2328cc21e83d8560b1757369d1d3e45e47750500e98fbd7be00af37d2955e97"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_01_11_halo.png",
+      "width": 178,
+      "height": 178,
+      "rgba_sha256": "de85270ea78aea691815e25d550dfe807019561c3b611a56ef8d53a21234a35e"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_01_1_fill.png",
+      "width": 159,
+      "height": 160,
+      "rgba_sha256": "e3d74662e3d31f988015852d0ee998e8aaef2969d982fd375609df41e447b3f1"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_01_1_halo.png",
+      "width": 177,
+      "height": 178,
+      "rgba_sha256": "50ce24ec4ed34514c4620e2158a0f0185375fdf30a09a2c01baf67f4853ee0f0"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_01_2_fill.png",
+      "width": 158,
+      "height": 160,
+      "rgba_sha256": "7cc0f2878fc18ba349200311c49ae113787ddda40344172280351c2dbdf04c60"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_01_2_halo.png",
+      "width": 176,
+      "height": 178,
+      "rgba_sha256": "8d08a235e9d85f4ddca9361c262dd89df40602399f1377c2a3590d9ecf275e0d"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_01_3_fill.png",
+      "width": 157,
+      "height": 158,
+      "rgba_sha256": "840c5fba259d5fcaf06e8f1e63c8521b2d82771f6ed9e080e715047a27ece5a0"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_01_3_halo.png",
+      "width": 175,
+      "height": 176,
+      "rgba_sha256": "ab21d0edbd6bfd5c24f634f0e232e3bc5eb994a61379c1d40629ecd7e28e508c"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_01_4_fill.png",
+      "width": 157,
+      "height": 158,
+      "rgba_sha256": "4563138ec38521906d29469bafdef0aca74d2d9f584d98a6ed8fba2def893011"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_01_4_halo.png",
+      "width": 175,
+      "height": 176,
+      "rgba_sha256": "66d48c5a22009c68f262ce7f1d53c7e3d9ef581f3b7d31cfcc5f3cc747df1e70"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_01_5_fill.png",
+      "width": 158,
+      "height": 158,
+      "rgba_sha256": "9d897aa6a38b65c5ceaf6cd2bc3a499abf86587d30d849065a5ef4274e303b07"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_01_5_halo.png",
+      "width": 176,
+      "height": 176,
+      "rgba_sha256": "c02920b880720dcc2fc0cc306cbd38188192c4be4fc322b46dbb1db5dde13a3f"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_01_6_fill.png",
+      "width": 158,
+      "height": 158,
+      "rgba_sha256": "ee2e50097fe95766b6b51c2331df7891b5099f6dd720d0f13d12bbfd43544e00"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_01_6_halo.png",
+      "width": 176,
+      "height": 176,
+      "rgba_sha256": "5b32e19f57b6b9e8f9f030feedf6008912c68a85def2ee14ac10d2a00a1b67a9"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_01_7_fill.png",
+      "width": 158,
+      "height": 158,
+      "rgba_sha256": "79ced3fc5be8b66c79bf87f01c411d95e27facad604137ecb1caf82d448e620c"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_01_7_halo.png",
+      "width": 176,
+      "height": 176,
+      "rgba_sha256": "1fe020666d5e44608840bb75524b1baf3a8864317ea7839454212f43cfc6f121"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_01_8_fill.png",
+      "width": 159,
+      "height": 160,
+      "rgba_sha256": "39b68e0efb4d938968e0472f905fc131186bfc5475bd76f745006fc4e24f1a5a"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_01_8_halo.png",
+      "width": 177,
+      "height": 178,
+      "rgba_sha256": "ed497f049ecdffa05c372cf7f0aa2ae70a6b70dfa6d5a90a72545b311b1ebc72"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_01_9_fill.png",
+      "width": 159,
+      "height": 160,
+      "rgba_sha256": "a9a953cc17c24d456f2e7ab7d8e06802eb50694533e10677c8bde5753cfca437"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_01_9_halo.png",
+      "width": 177,
+      "height": 178,
+      "rgba_sha256": "2ed8bcc4f0755afb4c94273ca182f401f9a33cfc31e798c42bfff01cd85001f5"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_12_10_fill.png",
+      "width": 154,
+      "height": 159,
+      "rgba_sha256": "d8697686195d2ef16dd47a06ea849749071af4446f188b44d31551c5f0ddd7c4"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_12_10_halo.png",
+      "width": 172,
+      "height": 177,
+      "rgba_sha256": "5551d0657701cc1804e2e305da443af4b674a5fed1e0bb03cbd58a4a31ddbb30"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_12_11_fill.png",
+      "width": 156,
+      "height": 160,
+      "rgba_sha256": "0a0dbd934d8589d3a4bcdd1db3acb03c4b5f4fe7118a6e75a329960de501e9e9"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_12_11_halo.png",
+      "width": 174,
+      "height": 178,
+      "rgba_sha256": "d31d529e63946c88f201bd925a7ecc02de0df857215f403fa0940266be7a0074"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_12_1_fill.png",
+      "width": 157,
+      "height": 160,
+      "rgba_sha256": "ef06c8833abb79cd968ad89c5f11e41bd806bbab68914e0237530ee649f3e566"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_12_1_halo.png",
+      "width": 175,
+      "height": 178,
+      "rgba_sha256": "3dc4038bbdacf00adfb0957ee62a3aa88acc9836aaf4494eaeb61869ecc346f2"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_12_2_fill.png",
+      "width": 154,
+      "height": 160,
+      "rgba_sha256": "3d8e0b14c014b66f7978dd00a973cf32f2d9c5ffc31e52b499f6a0132d2b2fc9"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_12_2_halo.png",
+      "width": 172,
+      "height": 178,
+      "rgba_sha256": "63df607bf8394db59a96a76734799f5267f022f32ff90b4493c1fb42e70a14db"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_12_3_fill.png",
+      "width": 152,
+      "height": 159,
+      "rgba_sha256": "3ca07119664c202e4a525e0664af5db1d4cd2030d08d237f04f1339e654335b0"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_12_3_halo.png",
+      "width": 170,
+      "height": 177,
+      "rgba_sha256": "31b7552a40828ec12904072396689aedc5d3d7702818b3c45055a495f4402188"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_12_4_fill.png",
+      "width": 150,
+      "height": 159,
+      "rgba_sha256": "fa968cdf3e1f47be26d86846059e9e255cf56328d01806308acf1237acf4a3c4"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_12_4_halo.png",
+      "width": 168,
+      "height": 177,
+      "rgba_sha256": "20f5ed8a8ecfa08f4a7aee57a4c970230210d57f38af11980e4e997f2fe478b6"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_12_5_fill.png",
+      "width": 149,
+      "height": 159,
+      "rgba_sha256": "f751c3ab23057e34e3d0dd7c404c47b08ba78530f2ea38c96e12d8c270379b42"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_12_5_halo.png",
+      "width": 167,
+      "height": 177,
+      "rgba_sha256": "7f640daa8af0592785b58bf8773490244468fa0291773b65f46ea9841ed80f73"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_12_6_fill.png",
+      "width": 149,
+      "height": 159,
+      "rgba_sha256": "c3e75804aecc7b7d17fd963ea817c6fe3487e845069908885ca8904b0d7e3130"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_12_6_halo.png",
+      "width": 167,
+      "height": 177,
+      "rgba_sha256": "3596ddab44ad13f182b2f6b29ea7a02f587e636f13b60b96d72d4bf546bbfa29"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_12_7_fill.png",
+      "width": 150,
+      "height": 159,
+      "rgba_sha256": "085760a83449c72872ad08fbfee85a1795246b0f13560e13b432a795abe086fa"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_12_7_halo.png",
+      "width": 168,
+      "height": 177,
+      "rgba_sha256": "1d6c6a021a1b48ed149c79a0a3c6bad39bce6961bb6c0e93efcd9425a1a8b0ff"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_12_8_fill.png",
+      "width": 151,
+      "height": 159,
+      "rgba_sha256": "0cd4ca084fd9993952bc5c1e7b16eb5fada9a29c3802f6963bba85796b24e943"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_12_8_halo.png",
+      "width": 169,
+      "height": 177,
+      "rgba_sha256": "6b3035fb1bb36e87df46b532a703cbcfec3c4b16f7d0faebc350c048d36e1cc4"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_12_9_fill.png",
+      "width": 153,
+      "height": 159,
+      "rgba_sha256": "592e078f3bb4f4962cba1cb0611584ba7638c45b627b2d298e79df676f9e7189"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_12_9_halo.png",
+      "width": 171,
+      "height": 177,
+      "rgba_sha256": "401ff476af0b8e9e7eeb65df2749dced7f7884ee43310b01baaa6a6eccecbf4f"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_20_10_fill.png",
+      "width": 144,
+      "height": 160,
+      "rgba_sha256": "2ee4b4785b47c6859843cc631e715088259f0240f7635bba894ce447dddec11d"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_20_10_halo.png",
+      "width": 162,
+      "height": 178,
+      "rgba_sha256": "1bf8d54d4c771254c37fdc1dd841da56479ed5fbd2a83d8c42f38019f9ac6218"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_20_11_fill.png",
+      "width": 152,
+      "height": 160,
+      "rgba_sha256": "c667d4960c016018794a546ab9adcf44eacfbea71121e8f4c18a89aeffc80cd9"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_20_11_halo.png",
+      "width": 170,
+      "height": 178,
+      "rgba_sha256": "f72094939e4d3b7a8123b6bf61eb00e7b4bd28a8bfa885f0164a662f8e108927"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_20_1_fill.png",
+      "width": 157,
+      "height": 160,
+      "rgba_sha256": "25e3c341f10e958b66c2b3cf415f5c44e53b134a8c9af481fd702aef4102dace"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_20_1_halo.png",
+      "width": 175,
+      "height": 178,
+      "rgba_sha256": "04d10bfbe0440b6dd127d28558409d8f9acf958586123cabcc3e07f554ca9f0d"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_20_2_fill.png",
+      "width": 153,
+      "height": 160,
+      "rgba_sha256": "ce4c07b66d9873350758d1ad3887828f9db1c90ebe6990ea154b2218387087f2"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_20_2_halo.png",
+      "width": 171,
+      "height": 178,
+      "rgba_sha256": "e358f4f63825685f09ed54fc30ed0f04ee0bb8206ad259c35f3aab3c193934ed"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_20_3_fill.png",
+      "width": 150,
+      "height": 160,
+      "rgba_sha256": "a28203f94ab9891c7ed15d660522cb15f96c211791a39900a7458484b50b2848"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_20_3_halo.png",
+      "width": 168,
+      "height": 178,
+      "rgba_sha256": "734018c667eca4aada47be2f978cc1972fd5d3516d88bc863bec365be3e27bb4"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_20_4_fill.png",
+      "width": 147,
+      "height": 160,
+      "rgba_sha256": "245b4d1df94ce833419f913b8c67fe8da2456ded1bbef1fce64bd5a79c34b989"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_20_4_halo.png",
+      "width": 165,
+      "height": 178,
+      "rgba_sha256": "4ed152aec2e50b450ebe0855c7835c924b484b2a0e6dda22e252521d72be9511"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_20_5_fill.png",
+      "width": 143,
+      "height": 160,
+      "rgba_sha256": "d3a60c797748b1d5ae96fe86862e2b6174fffb46897f91c5285134fe437dd0ab"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_20_5_halo.png",
+      "width": 161,
+      "height": 178,
+      "rgba_sha256": "f421fab495890949cd878d4942727654f78163eb0d73b2b3e301be803974f2d9"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_20_6_fill.png",
+      "width": 141,
+      "height": 160,
+      "rgba_sha256": "e6bc0cedb006a8f2dcec7f3084b0061e0f04718dcd2d06c6c8fa01c673838795"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_20_6_halo.png",
+      "width": 159,
+      "height": 178,
+      "rgba_sha256": "c428685cdf07114eb76f9faa232abb80c63cc4dbdd753ff220dabeadea08392d"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_20_7_fill.png",
+      "width": 140,
+      "height": 160,
+      "rgba_sha256": "4ee729964f28124c080209cdf6a37d31d7ff174532f52f367e1e717198b519a8"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_20_7_halo.png",
+      "width": 158,
+      "height": 178,
+      "rgba_sha256": "848a129b8fff92a3f0f132dbb3dccf2820581836495388d7cf321dd91198e61c"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_20_8_fill.png",
+      "width": 139,
+      "height": 160,
+      "rgba_sha256": "6196b010dfce68f63eb5ef7812e163814585993adea360ef90ebeb138b90f7ea"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_20_8_halo.png",
+      "width": 157,
+      "height": 178,
+      "rgba_sha256": "bc554397abd9653a9d7421e7667c2cf4093a76c962a26bb89a39f54079fed772"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_20_9_fill.png",
+      "width": 140,
+      "height": 160,
+      "rgba_sha256": "b768942b76df925310a1acdfd73104c3a0b4262105ec9e506c642c73f08fb44d"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_20_9_halo.png",
+      "width": 158,
+      "height": 178,
+      "rgba_sha256": "654b6655bedf7845ac7ec8d89eea3189ce0078643e259bf36ba967dcba166295"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_23_10_fill.png",
+      "width": 149,
+      "height": 160,
+      "rgba_sha256": "af6be1ce810e7d8a6d64b2a40ef6c3c157b11421f908d5345c1c6b4c94798b72"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_23_10_halo.png",
+      "width": 167,
+      "height": 178,
+      "rgba_sha256": "87e62406d1f40e038da8ed712ac7ebe08d01825c7b334fee462c92955dbebdff"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_23_11_fill.png",
+      "width": 155,
+      "height": 160,
+      "rgba_sha256": "3d09bfaf1004577dbed6741510a0406b36cce969f8576f61a84108fc227d6b9c"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_23_11_halo.png",
+      "width": 173,
+      "height": 178,
+      "rgba_sha256": "cb00941d49f37d3b5c1b7cfa16d98e2e47eae91859d93851553c3fbd9d90412b"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_23_1_fill.png",
+      "width": 155,
+      "height": 160,
+      "rgba_sha256": "4cce17aaa8f91f11940ee248b55fe8e61c72f84ef1491be7bee0bb8b106b68b1"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_23_1_halo.png",
+      "width": 173,
+      "height": 178,
+      "rgba_sha256": "b825a6fc828d01b4012c31b3ebe3beca5d2345d13398a59246696becb15fb51d"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_23_2_fill.png",
+      "width": 150,
+      "height": 160,
+      "rgba_sha256": "cd547dd4c4625fc86b78157da09b95549c1e7f5b989f80819f0d4c002788cf19"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_23_2_halo.png",
+      "width": 168,
+      "height": 178,
+      "rgba_sha256": "b802f828a0f289b56ef04472bf24bdc0abec17d087331c6ce49277ce8e35f56a"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_23_3_fill.png",
+      "width": 144,
+      "height": 160,
+      "rgba_sha256": "bc0948997c362317028cc7d21d2a4c7b511e9e725a8dccc16348140b5a604ccf"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_23_3_halo.png",
+      "width": 162,
+      "height": 178,
+      "rgba_sha256": "613ce0c4838448edae7fc17bcc2f3b4674589dc1c22b154278515e7fa8e32034"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_23_4_fill.png",
+      "width": 140,
+      "height": 160,
+      "rgba_sha256": "96bed3e348411deaa14c7d9109864743fe1b6b1add93d05b1d3c70d1f8c54e78"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_23_4_halo.png",
+      "width": 158,
+      "height": 178,
+      "rgba_sha256": "11e605c4128ea05b4624d667e9ce9ec51e1f69496dab734426d9e1a082a32a63"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_23_5_fill.png",
+      "width": 138,
+      "height": 159,
+      "rgba_sha256": "be82e57b549f3bc9ac2e0e03baba99eb8604ca2a98e5f5b03402b8152e6d378e"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_23_5_halo.png",
+      "width": 155,
+      "height": 177,
+      "rgba_sha256": "699182f1183a405a400e69b0e355c6ea4e9d6c6e31e97847ec7fc3d8554ddb52"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_23_6_fill.png",
+      "width": 137,
+      "height": 159,
+      "rgba_sha256": "83c6f5da2676025f8465d9228b2944853d2151a5a04ab44e6f0d69db315e32da"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_23_6_halo.png",
+      "width": 155,
+      "height": 177,
+      "rgba_sha256": "2cf479d6fd0a349e81287777c70bf369520368fae0053b2a73c07305245468be"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_23_7_fill.png",
+      "width": 138,
+      "height": 159,
+      "rgba_sha256": "b535072ea688b3ea9540904b0c0a382c037ca3bd510231aff1ccf7ec5d472fe3"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_23_7_halo.png",
+      "width": 156,
+      "height": 177,
+      "rgba_sha256": "06c8e075198fbbcd7accebf62459c73a8922bb6663b11baf1fcae38f44de9975"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_23_8_fill.png",
+      "width": 140,
+      "height": 160,
+      "rgba_sha256": "b4f28e5bd20bb9268b73ebe80b13b4822cad4037ec7f5b015fd97020e6a40e3a"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_23_8_halo.png",
+      "width": 158,
+      "height": 178,
+      "rgba_sha256": "db80c92b13853f2c0a92ab97434f576b43d34c5e46e8cd8bb5c4e109683dfa20"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_23_9_fill.png",
+      "width": 144,
+      "height": 160,
+      "rgba_sha256": "275850a9cf1da71eae31db6b0a6bdfcb3241a3b7e7eb96f853fad104f1cf1520"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_23_9_halo.png",
+      "width": 162,
+      "height": 178,
+      "rgba_sha256": "79ef41501c6070149ca43f99ed40b46bd78a9745d7ba53bd0143480262954eb9"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_30_10_fill.png",
+      "width": 152,
+      "height": 158,
+      "rgba_sha256": "c2914df5485a0626a33ce809a273b551c67c4e59522dfcef66aecbd88d7f2e70"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_30_10_halo.png",
+      "width": 170,
+      "height": 176,
+      "rgba_sha256": "ef3f82eafa2fb78921db01f9cd4e132792f25e6785d06e515789d91808af9ea0"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_30_11_fill.png",
+      "width": 156,
+      "height": 160,
+      "rgba_sha256": "c72c08632248a29870d19f984fa32aa00dcef7d61e5de22517032b211ea7e795"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_30_11_halo.png",
+      "width": 174,
+      "height": 178,
+      "rgba_sha256": "bffcc03b3c8963b949944e825fb38f87192e8e439c038875ee29791a41a3c1b0"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_30_1_fill.png",
+      "width": 156,
+      "height": 160,
+      "rgba_sha256": "b230aa5feec2da98fa7df65d32010b9fc31380c57a9bac07b0dd500f49d50743"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_30_1_halo.png",
+      "width": 174,
+      "height": 178,
+      "rgba_sha256": "e389dd13d08a7ad2252de95cecc655a40d86a87f113f48df615cec5f47586009"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_30_2_fill.png",
+      "width": 151,
+      "height": 159,
+      "rgba_sha256": "d5d862f701b769a6be25bf521219c61085a2ef2351ac913b3b54b8ca7e0bc7e5"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_30_2_halo.png",
+      "width": 169,
+      "height": 177,
+      "rgba_sha256": "ffabce098b7e3adf837c74cef7f2040ea9ac530f3957b3af54349b7dd3a077a7"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_30_3_fill.png",
+      "width": 145,
+      "height": 158,
+      "rgba_sha256": "f5df0bda11b6185fc3b2bf1db83ecb15b2f6393aded43dd12e21ad9f7666878e"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_30_3_halo.png",
+      "width": 163,
+      "height": 176,
+      "rgba_sha256": "e6cef1a20ecb594e1d547aac7504a702f72f7ce7ab0ce324f7fc589f89d00180"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_30_4_fill.png",
+      "width": 141,
+      "height": 158,
+      "rgba_sha256": "c31adc3aebaadf10fb5e19bb4fcc432e6e9b54613590dca5dfb06f12ca237b83"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_30_4_halo.png",
+      "width": 159,
+      "height": 176,
+      "rgba_sha256": "b78f5158c98ae25b5655607fae73ad740c9fbd42955580591c0d4de2d41c2d50"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_30_5_fill.png",
+      "width": 136,
+      "height": 158,
+      "rgba_sha256": "e699267b766453f84fe2e55b0daf60229c91528a9a9438d7346ecfc2f0b2a5c8"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_30_5_halo.png",
+      "width": 154,
+      "height": 176,
+      "rgba_sha256": "0f3636cb9d628908312799f0982d03f9c3524097ddb0d54be0673305a34fcaa2"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_30_6_fill.png",
+      "width": 139,
+      "height": 157,
+      "rgba_sha256": "59e8e3e40aec81363317beab0593a11903a1a3d3ac84cbde4385857f4aaf0d8b"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_30_6_halo.png",
+      "width": 157,
+      "height": 175,
+      "rgba_sha256": "b00d9056bd7e7229da202d4339137cd52b0c02551ea9952b131e10c1542c4433"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_30_7_fill.png",
+      "width": 142,
+      "height": 157,
+      "rgba_sha256": "805ccaf2b0d289cea30397ee71a8b71a3ea4bcfca4d1e1b1d0b45337a6d517bc"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_30_7_halo.png",
+      "width": 160,
+      "height": 175,
+      "rgba_sha256": "ba87bf6fbe3d02c0222633e9c81fe0244267a86d573100fffeb3bec159ce9db2"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_30_8_fill.png",
+      "width": 145,
+      "height": 157,
+      "rgba_sha256": "7bdb577b1cfef545b9696222db1a000eccb0903f5e067a4d95863ed9ef4c345d"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_30_8_halo.png",
+      "width": 163,
+      "height": 175,
+      "rgba_sha256": "b378c7e0ec629777ee089ae8a91c56e606576a51bcd405cc68f70de2ea626cca"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_30_9_fill.png",
+      "width": 148,
+      "height": 158,
+      "rgba_sha256": "408c7a0482b870d45fbc7ffa107d1fa5c96fc0a96d0b0fd78197821f6214a1cd"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_30_9_halo.png",
+      "width": 166,
+      "height": 176,
+      "rgba_sha256": "c3e6afba9894f108cfafc3a8ebe68252739340312c1ce45964670e26cf1f6a4a"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_34_10_fill.png",
+      "width": 152,
+      "height": 160,
+      "rgba_sha256": "e5f294420fc4a1dd61c69a5f6e3630a9f21da55e19f72961db24c6c69c8d31d1"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_34_10_halo.png",
+      "width": 170,
+      "height": 178,
+      "rgba_sha256": "d7e3e4485e89ebbaa4b499b4f729f924585b51d6882572abc8393a9796794352"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_34_11_fill.png",
+      "width": 156,
+      "height": 160,
+      "rgba_sha256": "13dfc977b98fca3f8a5d8bbe33364367bd9b3923cccf96d44a6b5e6f3e8d975e"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_34_11_halo.png",
+      "width": 174,
+      "height": 178,
+      "rgba_sha256": "2fa3fe0fc45a32841c42744f3baa17c891de1f3e10391f1bde9304d281a0c5dc"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_34_1_fill.png",
+      "width": 154,
+      "height": 160,
+      "rgba_sha256": "d460d66e25443981863ddc2a8552c3359f4fc4d1dce69ddcef7228d38eea2ffb"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_34_1_halo.png",
+      "width": 172,
+      "height": 178,
+      "rgba_sha256": "aea3834b166dfa01b5407cb1de46204598241ef6ca7f4242f7559b24726e4328"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_34_2_fill.png",
+      "width": 147,
+      "height": 160,
+      "rgba_sha256": "c57a807ceee08f17ec901f3b3111f510b3cb09f73a6246dab6b1c74554d4cc3b"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_34_2_halo.png",
+      "width": 165,
+      "height": 178,
+      "rgba_sha256": "353f9d06385dac4b5b86c9f359c12d4ddb327c97d08a1506d9f08d7bf3e655e0"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_34_3_fill.png",
+      "width": 140,
+      "height": 160,
+      "rgba_sha256": "b00096e48350b8db295ded4d1092a606a77cf552249104077ae6d8757115f82f"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_34_3_halo.png",
+      "width": 158,
+      "height": 178,
+      "rgba_sha256": "7eafdbfd3472a42b4646be68f89878b55b8db67813cbeaf201b699f67fb24f1f"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_34_4_fill.png",
+      "width": 134,
+      "height": 160,
+      "rgba_sha256": "5ca811c5a10d243e2c55c12b445ef3beb54e388344a663c4b67a7fc27265e7af"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_34_4_halo.png",
+      "width": 152,
+      "height": 178,
+      "rgba_sha256": "0fb3417c49a65435eeb8a8cc0c697a8e3bb8053bfebeac6540d11ccada67b307"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_34_5_fill.png",
+      "width": 136,
+      "height": 160,
+      "rgba_sha256": "64673502303db8dac10c14fca1a4d7721562d7b291c48f8588cd767e022e2a48"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_34_5_halo.png",
+      "width": 154,
+      "height": 178,
+      "rgba_sha256": "a25c9503bf0839e2eaad3225a5c37e2b258393f6e7ef7006dfcf54fcfa58fbc1"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_34_6_fill.png",
+      "width": 139,
+      "height": 160,
+      "rgba_sha256": "4d4943d159ad9bbc03021789dac9a2051645789bb58212193a8d790bf31a902c"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_34_6_halo.png",
+      "width": 157,
+      "height": 178,
+      "rgba_sha256": "b6a2a00803832dc12effcac3529b004339360b9e4c57ebb72260307d0a8667d1"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_34_7_fill.png",
+      "width": 142,
+      "height": 160,
+      "rgba_sha256": "f102b9da8769aec7d7ba7d142f1e9265b533c6d7d2b8bbaadd690fb5e15a7f76"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_34_7_halo.png",
+      "width": 160,
+      "height": 178,
+      "rgba_sha256": "ebe01a8ccc7efb7d872104305f66ede510cecc6776f4a8808d77747db84f34a4"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_34_8_fill.png",
+      "width": 145,
+      "height": 160,
+      "rgba_sha256": "dd0ad67eac47b419312644695ea40d44dece7371fa3e0b94972d5eaabab112c5"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_34_8_halo.png",
+      "width": 163,
+      "height": 178,
+      "rgba_sha256": "def1bcaebaf95aa169fddb2126170d7627522a8f335de38b14a261126436cdb9"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_34_9_fill.png",
+      "width": 149,
+      "height": 160,
+      "rgba_sha256": "314bdf6a6cc0bdb77489b68a6f7bbfc735be24e1b88a65391395223ff1a4f043"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_34_9_halo.png",
+      "width": 167,
+      "height": 178,
+      "rgba_sha256": "61f8fae754bbd5d916fc155fe87f32ee0c65199e8c5deaa84f383210961de7c1"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_45_10_fill.png",
+      "width": 149,
+      "height": 160,
+      "rgba_sha256": "2f9b63e007c57d9c773e47a2ace8fde03ca1e02fd9ba8e4698129794b4dea107"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_45_10_halo.png",
+      "width": 167,
+      "height": 178,
+      "rgba_sha256": "5aee1370a966ed4ed351323cce3604c336f1fa8870200495b28a2d752c639e56"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_45_11_fill.png",
+      "width": 155,
+      "height": 160,
+      "rgba_sha256": "119e9949a7dea0ee5387dce68c499104dcb023920d5f3ac3f9ffb5371bc04390"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_45_11_halo.png",
+      "width": 173,
+      "height": 178,
+      "rgba_sha256": "40e4b7785dd29db2b10d74027ccd4e4bc608cb09c11186e417bb913ffeab2003"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_45_1_fill.png",
+      "width": 154,
+      "height": 160,
+      "rgba_sha256": "53c2caae5437e2ac3f7d59438a21b12d28502d0e1e86857d5d61288fde9124fb"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_45_1_halo.png",
+      "width": 172,
+      "height": 178,
+      "rgba_sha256": "7b0c27e6cfb25245d3ef8a804f0e13fe905e10ced56b71348ffed18b287489ce"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_45_2_fill.png",
+      "width": 146,
+      "height": 160,
+      "rgba_sha256": "390c15a2c5d92afac275b588f1bc295be76d5eedd4a65283f2a69af9bbd38fd6"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_45_2_halo.png",
+      "width": 164,
+      "height": 178,
+      "rgba_sha256": "4e83b7a68f4591945814fc93040fbfc76713ec07492a682713afa2bb21ece927"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_45_3_fill.png",
+      "width": 141,
+      "height": 160,
+      "rgba_sha256": "8d00766db200f4ab4422626ea5aa291e5a32dff3efb063081abbea7c64cda695"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_45_3_halo.png",
+      "width": 159,
+      "height": 178,
+      "rgba_sha256": "5d626863787aa861ed848694c1b2a2724f928a2d8cd4c3e8a30f9b26bc0deca2"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_45_4_fill.png",
+      "width": 138,
+      "height": 160,
+      "rgba_sha256": "00431cc68f124dc0ff2a3aad086dc155abcccacf9034211a4872a1aad1da2057"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_45_4_halo.png",
+      "width": 156,
+      "height": 178,
+      "rgba_sha256": "83c313178d7fbccfc1f03470479beadaf2c5dbda44ac69daeefc83adf2be47b2"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_45_5_fill.png",
+      "width": 139,
+      "height": 160,
+      "rgba_sha256": "91972835d8722c40c666a6bd98c8b43dca104e183ef14a49e3bf276ecded2a7c"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_45_5_halo.png",
+      "width": 157,
+      "height": 178,
+      "rgba_sha256": "2f7e76dae2104f0b2ac77b85686c12982dffe7d55d5930de85c5eda9fc05a880"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_45_6_fill.png",
+      "width": 140,
+      "height": 160,
+      "rgba_sha256": "fbb21a6908e3ce377e76114d28fc490276d53db1da46fcb73149888010b4e6e6"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_45_6_halo.png",
+      "width": 158,
+      "height": 178,
+      "rgba_sha256": "3809c173cd596152aa9efc6d89716aba1bd99a3bc6453f9926af172537cecf1c"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_45_7_fill.png",
+      "width": 142,
+      "height": 160,
+      "rgba_sha256": "84c999cbb529f72492dd0f31ce69a7fa09819205a6ab80dd32ff34b92350516c"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_45_7_halo.png",
+      "width": 160,
+      "height": 178,
+      "rgba_sha256": "4d0de7c9025fcd5cf4da92a55d520ca1ef78e09722635faa2965d9c6bda9c2b3"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_45_8_fill.png",
+      "width": 144,
+      "height": 160,
+      "rgba_sha256": "8f008ab76d8767dc8e95a529e1fc984db35217493113d000b370bdf222cb65a5"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_45_8_halo.png",
+      "width": 162,
+      "height": 178,
+      "rgba_sha256": "c720ddc39be6d09db75ca41b7ea1aca0a6220cf249d4634f88c0b40291e72323"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_45_9_fill.png",
+      "width": 147,
+      "height": 160,
+      "rgba_sha256": "b37efdc7b9534782008f0d85e3ac8f9f3bc596a4456f3e3162ab5b7c1270b26a"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_45_9_halo.png",
+      "width": 165,
+      "height": 178,
+      "rgba_sha256": "303ec4609d0ac8597f10086801b91719d1f1a7a105c66f7da18bcefd82750c35"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_50_10_fill.png",
+      "width": 150,
+      "height": 160,
+      "rgba_sha256": "3eca42c87038efa7d57bdc4b77a9513080a9d4d696545c34f18f64cd97e82ed4"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_50_10_halo.png",
+      "width": 168,
+      "height": 178,
+      "rgba_sha256": "1585508ebda3fd05040ed6fa530e08fb39a1bf54823d15f0eafe9569decae3ef"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_50_11_fill.png",
+      "width": 153,
+      "height": 160,
+      "rgba_sha256": "bf59f7c38b4d0614a59c0f70a1d95075aa2a575edb752885ece6d06efbf7ca02"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_50_11_halo.png",
+      "width": 172,
+      "height": 178,
+      "rgba_sha256": "0c4086c15297a36f8d92149198abaa341cee0dd1a26f6dae2a54da139e250c63"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_50_1_fill.png",
+      "width": 156,
+      "height": 160,
+      "rgba_sha256": "193ca382f7f07169c2c8d7c046d2084eedca9775fa38a80d1a983ce3d14a8a43"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_50_1_halo.png",
+      "width": 174,
+      "height": 178,
+      "rgba_sha256": "11576b083fa72aef7e98d820515914faf12f81d32063334decf008e425d15fcc"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_50_2_fill.png",
+      "width": 152,
+      "height": 160,
+      "rgba_sha256": "c1680fa7c8ea827382c3f9fc00442e84c302757b51417e0693652912fd682442"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_50_2_halo.png",
+      "width": 169,
+      "height": 178,
+      "rgba_sha256": "01b04537b28e6ac270a4caeca414a17ca926bfa667efe8f17e03b53713f91fe0"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_50_3_fill.png",
+      "width": 151,
+      "height": 160,
+      "rgba_sha256": "fb1889e1b877328c4a0f0e5ac3de1ce4af1da12626df2e14c320bc248e4d5aa6"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_50_3_halo.png",
+      "width": 169,
+      "height": 178,
+      "rgba_sha256": "e64273b9e3b1606c822bee5d19462a40f69329e985887cc09ed4b2d6fdbc0b3d"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_50_4_fill.png",
+      "width": 150,
+      "height": 160,
+      "rgba_sha256": "fcafc2078c42868efe04da790e655dd42997194bc3d6be1b4883a0f7d7b26bc6"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_50_4_halo.png",
+      "width": 168,
+      "height": 178,
+      "rgba_sha256": "ed48e59e40f7cefba822ffe68ea590dd0eed344ccbd6b38e945cf07a379d8f9d"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_50_5_fill.png",
+      "width": 149,
+      "height": 160,
+      "rgba_sha256": "9440e3ce0b0b9bc1428062f485e3f076bd445f4f5a8382d79d9c349139f84613"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_50_5_halo.png",
+      "width": 167,
+      "height": 178,
+      "rgba_sha256": "22f4e4e4d3275cd381059142c8dbcc08651152ce5840f4ad5057f3dba5ff03f0"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_50_6_fill.png",
+      "width": 148,
+      "height": 160,
+      "rgba_sha256": "7048570a11622ccd6efe692da9056a40f469c7f66da691756c7bae78fba7ee03"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_50_6_halo.png",
+      "width": 166,
+      "height": 178,
+      "rgba_sha256": "92c567fbceba4c686ce6c119d8b121de7349467cd11c1118b8fdecdc06053441"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_50_7_fill.png",
+      "width": 148,
+      "height": 160,
+      "rgba_sha256": "eafd4de0c536373b92c156a9f38004a8a81341822d203789b5764ff36ad4e771"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_50_7_halo.png",
+      "width": 166,
+      "height": 178,
+      "rgba_sha256": "ad0a68e70bba51e58e94918d21e021501d00e3917b60a6539fd4e889ae67a35f"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_50_8_fill.png",
+      "width": 149,
+      "height": 160,
+      "rgba_sha256": "2689e733584460072a34bb059e9c2994eeed105d6b5af72e400fcbcc22bab963"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_50_8_halo.png",
+      "width": 167,
+      "height": 178,
+      "rgba_sha256": "4155c535069d7cc77194d792ed6b08ad31f0180d0939318251670447728d3175"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_50_9_fill.png",
+      "width": 149,
+      "height": 160,
+      "rgba_sha256": "8e136f6ec15457a285c27d498f1f143012d4c20c328f8bc507428e67dc1cdd39"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_50_9_halo.png",
+      "width": 167,
+      "height": 178,
+      "rgba_sha256": "f3e999fb7bb0aab2aae94a81a24b0998e7427104dc1b22305d911741638ac08d"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_56_10_fill.png",
+      "width": 149,
+      "height": 160,
+      "rgba_sha256": "b11c828109aa2a1b518f738482e40d81aef6fe5ff538900b25858e4487f0b998"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_56_10_halo.png",
+      "width": 167,
+      "height": 178,
+      "rgba_sha256": "03de99fbe62c4e7dd031a521d1d17776135b7e93ae66588b07b8b528afe701b6"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_56_11_fill.png",
+      "width": 154,
+      "height": 160,
+      "rgba_sha256": "fd36248cfd2cd02f6a4a0d801ca8d10ed844a763bab4c120564b29ecd74da0f3"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_56_11_halo.png",
+      "width": 172,
+      "height": 178,
+      "rgba_sha256": "ac69c1ec0e8c5a044573e8db35c27b24ad161b83250a1930c53b2d4a3531725b"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_56_1_fill.png",
+      "width": 156,
+      "height": 160,
+      "rgba_sha256": "4c8e161d39b92e840e56bde74aff41ad21a5c4fe95b1d1d813d2136ff6748a5f"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_56_1_halo.png",
+      "width": 174,
+      "height": 178,
+      "rgba_sha256": "4689afa060c1dd0b3b1374dd0beea9260756ae38845d360ef0f7a707e257d65a"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_56_2_fill.png",
+      "width": 152,
+      "height": 160,
+      "rgba_sha256": "ff3816cf9b56ad3e5967d8f7d2b59274433466774ce62c9fe312ce384718a2a9"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_56_2_halo.png",
+      "width": 169,
+      "height": 178,
+      "rgba_sha256": "34a5cfbfe4b394f7257e3465d276ea7f844d6584b338cb8eca126be82dbe20a9"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_56_3_fill.png",
+      "width": 150,
+      "height": 160,
+      "rgba_sha256": "5dc1805fae7f9acc946aa074dee141a6f81438cdf2f2bbec7609007d5ab7ee7d"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_56_3_halo.png",
+      "width": 168,
+      "height": 178,
+      "rgba_sha256": "8d44211d655f2e5da7e542c5ae1e1713c6336d0e6ad45bf3b9fd1eec906f2a82"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_56_4_fill.png",
+      "width": 149,
+      "height": 160,
+      "rgba_sha256": "97c1dda69a59ea9e26233e75b6e7806cb2c764086d02cbbf8844a3a39e3770af"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_56_4_halo.png",
+      "width": 167,
+      "height": 178,
+      "rgba_sha256": "397fa74e9dbeaad4b809a634f251c7bf827ffc86a52b12f5624801f778d9d8b1"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_56_5_fill.png",
+      "width": 147,
+      "height": 159,
+      "rgba_sha256": "f3a5af710a32b5a0b396268f18ecf753554eb7ee0eead48c40e3dff4c629100f"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_56_5_halo.png",
+      "width": 165,
+      "height": 177,
+      "rgba_sha256": "f69be9b567455e6c318a11e5c7e31340795c949e5d28a4724f06919816b8a5bf"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_56_6_fill.png",
+      "width": 146,
+      "height": 159,
+      "rgba_sha256": "f9f08bf7236802c8c61ea2ec0527925cccb7fae9fbd32de188457d7ea4228bff"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_56_6_halo.png",
+      "width": 164,
+      "height": 177,
+      "rgba_sha256": "81ddc7214898dc9c9a591b474ef7095a96e0fe692b86c6723e25a0c7e922dcff"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_56_7_fill.png",
+      "width": 146,
+      "height": 159,
+      "rgba_sha256": "49dd76830dbc89eca465c0165a889e8d67c13d2619f289ef6994ff6b51d688a3"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_56_7_halo.png",
+      "width": 164,
+      "height": 177,
+      "rgba_sha256": "8165da484dd5935d33a64b9f61a53f8aca2b950767b037344839af8578cb572a"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_56_8_fill.png",
+      "width": 145,
+      "height": 159,
+      "rgba_sha256": "d2716df76d2ff6f1a4acc5d8ebbd3bbdb0ab3c63988ee9c6186091b4c45b0df6"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_56_8_halo.png",
+      "width": 163,
+      "height": 177,
+      "rgba_sha256": "9aa1704af0a4d9a42a9a3d3bf3d268a067a73df2f87f47f6dd37a7dcc42d87fc"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_56_9_fill.png",
+      "width": 146,
+      "height": 159,
+      "rgba_sha256": "bb05f926dc089ac25d300b843efbfc94ab369dac356b53064f80b4923a174061"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_56_9_halo.png",
+      "width": 164,
+      "height": 177,
+      "rgba_sha256": "b2a0f322ca8f5ff5e2b556444176680520926679dc23f19187d857519be9265b"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_67_10_fill.png",
+      "width": 149,
+      "height": 160,
+      "rgba_sha256": "e778529cb60446f121863942fbd7d47e0bc91facedc8e4b086fcbc3927a46116"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_67_10_halo.png",
+      "width": 167,
+      "height": 178,
+      "rgba_sha256": "2e2d34a78f848510f13ce4e248ed0192141f3bf659470289790de0b0d6df8c65"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_67_11_fill.png",
+      "width": 155,
+      "height": 160,
+      "rgba_sha256": "669c2567cb05f63f814dafdb476b0dc291181b3deef4274fe3e6a830c9274967"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_67_11_halo.png",
+      "width": 173,
+      "height": 178,
+      "rgba_sha256": "326728341c2543dfc483b45f9e9924ea6e0bc7ab9fc16edd85e1c33926d429e8"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_67_1_fill.png",
+      "width": 153,
+      "height": 160,
+      "rgba_sha256": "f2f473de955022a6daaa354e1775c7fd081341daea5e3f4bf1704b50a90e4ab4"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_67_1_halo.png",
+      "width": 171,
+      "height": 178,
+      "rgba_sha256": "406d568e27d4b14827d5c00599cbffd2f162221ea366820b40c704a5809d7751"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_67_2_fill.png",
+      "width": 146,
+      "height": 160,
+      "rgba_sha256": "e97ff06714e64e35bc2393b1c727efe3d96839da41817c960b043bf4220bfa75"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_67_2_halo.png",
+      "width": 164,
+      "height": 178,
+      "rgba_sha256": "b3e69aecea27ce154a4a4c317deba8a9e3c266d4231b1275a649103e21aa148f"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_67_3_fill.png",
+      "width": 139,
+      "height": 160,
+      "rgba_sha256": "b9baa74c550efbf02a19ed9923ed8400c43d4a4a783f20ab6fd3913061541783"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_67_3_halo.png",
+      "width": 157,
+      "height": 178,
+      "rgba_sha256": "10e5b72f8196599eb6036cf8aea8e12d4ca4bb9c7380ad14e5842b1eb1d71b25"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_67_4_fill.png",
+      "width": 133,
+      "height": 160,
+      "rgba_sha256": "8c1877054c5e0621767a3661fa5b2521adf63610024fdbe014a388d1794298f2"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_67_4_halo.png",
+      "width": 151,
+      "height": 178,
+      "rgba_sha256": "9c2bf8f6832e1e7ee434e8628241630b3b69304f4e4efdf5fdafa91657265b43"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_67_5_fill.png",
+      "width": 128,
+      "height": 160,
+      "rgba_sha256": "84f32c42123cd3efe4dcd31362d9c7da0527bbb5df41dd7ad6b2bdbcdeb7d178"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_67_5_halo.png",
+      "width": 146,
+      "height": 178,
+      "rgba_sha256": "42c1eedd7a05d6620ae293ec64cacaab7be749f43e872bcdab0afa9703f25c4e"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_67_6_fill.png",
+      "width": 128,
+      "height": 160,
+      "rgba_sha256": "bd0ba03d52ea755b5cd15240f6e50196183d71019b2a637f4ba7a469a23f592d"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_67_6_halo.png",
+      "width": 146,
+      "height": 178,
+      "rgba_sha256": "03fa1f9295b8a1aa43c25c83ed6c75e75da137e6b293dc5efdbd728ad21d938e"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_67_7_fill.png",
+      "width": 133,
+      "height": 160,
+      "rgba_sha256": "5b1e9a5a8e986b3da6e9667d188a650fbdb1d9241d0e6e674f80c87bd6fe270f"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_67_7_halo.png",
+      "width": 151,
+      "height": 178,
+      "rgba_sha256": "319ce02d9c333467ae96024b69683d5d2c67d5b70f97b25c1cdabd8dd04ca15c"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_67_8_fill.png",
+      "width": 138,
+      "height": 160,
+      "rgba_sha256": "63094ffef4283d39241ecdd1259535c14684d9f3cc86ee9bf53e884533ad6a75"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_67_8_halo.png",
+      "width": 156,
+      "height": 178,
+      "rgba_sha256": "79956ebf0f08aa33b3a53ecba0bd858355b2399f23a3214cd58d4d47c0b152ba"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_67_9_fill.png",
+      "width": 143,
+      "height": 160,
+      "rgba_sha256": "7f8fa9f22e7b149c406b60b3e50524b3fa221374455fa4a49a18f8027d777379"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_67_9_halo.png",
+      "width": 161,
+      "height": 178,
+      "rgba_sha256": "c87530a1564a6a397df3501b34d25cab20fe6a589848e65a627ea296816fc8c1"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_78_10_fill.png",
+      "width": 145,
+      "height": 160,
+      "rgba_sha256": "ddb669be2095e663ba25000c8e70f88284579c6582b4d81293c31ba80f6d4bfe"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_78_10_halo.png",
+      "width": 163,
+      "height": 178,
+      "rgba_sha256": "d6240bdd75c19f895351e4331d915354afc7e6fecabd78b2f4d51d0bed282313"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_78_11_fill.png",
+      "width": 152,
+      "height": 160,
+      "rgba_sha256": "c38afcb6ef618c28fe457053db04c680ada5852dc2b460eee25d193ba3232665"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_78_11_halo.png",
+      "width": 170,
+      "height": 178,
+      "rgba_sha256": "3b520e60aa035cdd9ecd9e482d6ed908fca8998cc8161c623137293bb484c152"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_78_1_fill.png",
+      "width": 158,
+      "height": 160,
+      "rgba_sha256": "d99de6a9569d35001ff0ecfcf2e013025ea76a075377e2f93bd27fc81a1334cf"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_78_1_halo.png",
+      "width": 176,
+      "height": 178,
+      "rgba_sha256": "fbd0c715101fb6dda0671118d984d40aaae344955281a6b583d73897279ddc42"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_78_2_fill.png",
+      "width": 155,
+      "height": 160,
+      "rgba_sha256": "cea34f4f07325422fb1482eb1d3f537f4b10354447ce84c598333d70a725902c"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_78_2_halo.png",
+      "width": 173,
+      "height": 178,
+      "rgba_sha256": "ec5932c3ab3a4547fb6530314163b72c075743d4287eda8b27ae261d1df0f496"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_78_3_fill.png",
+      "width": 152,
+      "height": 160,
+      "rgba_sha256": "5acfd5882c7fb2154bd65e0ac2555845662f6bca2d9be881683d20af96bf8f44"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_78_3_halo.png",
+      "width": 170,
+      "height": 178,
+      "rgba_sha256": "991ab3f5a6a213fd11c8be5939a98a489aee1de4f95866f4244805e6611c79e4"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_78_4_fill.png",
+      "width": 150,
+      "height": 160,
+      "rgba_sha256": "cfd8f845ba0e5169039f61d3d72237690122ccc74b12f41cb6b0c93043d5b922"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_78_4_halo.png",
+      "width": 168,
+      "height": 178,
+      "rgba_sha256": "988a63cc806b543eb8a1eae91eda7632745bbab018e859ac354b4a1e16f25b2b"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_78_5_fill.png",
+      "width": 147,
+      "height": 160,
+      "rgba_sha256": "7e0cbe19ab6dd15872026785f3b72193af90aa20dc3e752940c108fe6a86ad68"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_78_5_halo.png",
+      "width": 165,
+      "height": 178,
+      "rgba_sha256": "7370340f2b60d0aac5f5b1bc71fd4998ff2f7f3ed19907131c87b6ba33f3d8c4"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_78_6_fill.png",
+      "width": 145,
+      "height": 160,
+      "rgba_sha256": "3d9bdb9ca8f227248b24541b0b80f51007de98dd1e97ec7f7e86d983cb55570f"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_78_6_halo.png",
+      "width": 163,
+      "height": 178,
+      "rgba_sha256": "91b29c5f61bcd98ba78b4becad3cabae989243a232437dc836071fe4cc1c9301"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_78_7_fill.png",
+      "width": 145,
+      "height": 160,
+      "rgba_sha256": "3771d51e9efa0e9917fde995259c45212bf6fcfb3f8167b4a50d9af86977ce54"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_78_7_halo.png",
+      "width": 163,
+      "height": 178,
+      "rgba_sha256": "cf9feb709bb801f0526b228301a173f15f6b58685aa8c2b4089fb9f7a195422b"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_78_8_fill.png",
+      "width": 143,
+      "height": 160,
+      "rgba_sha256": "b21d6702ad7a4a79c42dfe171578f8d46983cd067478847dc7c6c198f0052c17"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_78_8_halo.png",
+      "width": 161,
+      "height": 178,
+      "rgba_sha256": "ed9492635a3f77d328c3f96b0ef9855863fcc1bd7e13c17835be6c7e6e265c21"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_78_9_fill.png",
+      "width": 143,
+      "height": 160,
+      "rgba_sha256": "cd83a43d30be8b925a63e2896210adf790efd92b4fe9d7fe654174e9a5bc1d64"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_78_9_halo.png",
+      "width": 161,
+      "height": 178,
+      "rgba_sha256": "2e6c659f8de0e94e7b529a9e4a6b26737355c0056a776bdadbd430256cb617df"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_89_10_fill.png",
+      "width": 155,
+      "height": 160,
+      "rgba_sha256": "855e7b4a1dfad734881c39a5953115c9285ebf3a47a598b2084eccb427aac093"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_89_10_halo.png",
+      "width": 173,
+      "height": 178,
+      "rgba_sha256": "1b6286f58401bff1a403bb83c2fcdcff795b517eb7ed04a9f5afa7ff12afbc76"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_89_11_fill.png",
+      "width": 158,
+      "height": 160,
+      "rgba_sha256": "3d690f5d6cf7e72534862c4471e27c723df5903fbbaeb0ccd1d162f8155682eb"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_89_11_halo.png",
+      "width": 176,
+      "height": 178,
+      "rgba_sha256": "95698fc265ab3b41ac99454b175f69420ee1d6cb9eb687d61f4061a17dc69ff0"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_89_1_fill.png",
+      "width": 155,
+      "height": 160,
+      "rgba_sha256": "3c2d9b0da19ffdb3a2243808f8d815c1d6bf9717c1e556d3507e0290e36c107a"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_89_1_halo.png",
+      "width": 173,
+      "height": 178,
+      "rgba_sha256": "90379cc999d4528152c83f13d40fe8bf84a514b2f2f5f947e2c149f8a21a5ed3"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_89_2_fill.png",
+      "width": 150,
+      "height": 160,
+      "rgba_sha256": "6581f1bf9855eaa240bdb3e8fd00ac05f8c5398c241aeb8c6d15b7edd607cd65"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_89_2_halo.png",
+      "width": 168,
+      "height": 178,
+      "rgba_sha256": "390651afc4a89e29ddabf8ce5512e0296e7dbaa188edeff98aff055ad9b8d6d0"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_89_3_fill.png",
+      "width": 149,
+      "height": 160,
+      "rgba_sha256": "c4712448303435e3ca8bbcbae94788d2961bc28b5e2e10a81e3d42a3b913325c"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_89_3_halo.png",
+      "width": 167,
+      "height": 178,
+      "rgba_sha256": "69fb0312e19c2aef90d26cc86d5c1493ed812e882259eb979401a1d7cc4caa6e"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_89_4_fill.png",
+      "width": 147,
+      "height": 160,
+      "rgba_sha256": "e11ac264a7df22361ad4a7d6969a5380196e9ec365a43c018b0255bf03d7b3eb"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_89_4_halo.png",
+      "width": 165,
+      "height": 178,
+      "rgba_sha256": "b101a0c54da0f797aa40e6922b10c7d2c6a5e72b7761a8285c6970b9d1543a0e"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_89_5_fill.png",
+      "width": 148,
+      "height": 160,
+      "rgba_sha256": "36f13642098d206a696f246d4b9a2a6db0886915b7bad360d83b1237797254d1"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_89_5_halo.png",
+      "width": 166,
+      "height": 178,
+      "rgba_sha256": "f1bbe11019ab1609d204ed7439deca84f89b0dc8f53aef0cb4d7cbf24aa9f4f2"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_89_6_fill.png",
+      "width": 148,
+      "height": 160,
+      "rgba_sha256": "11b7932afe7aa89bc5fd750f60b11ee225c8ba6dca01ac3717ec5e7cb66051b7"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_89_6_halo.png",
+      "width": 166,
+      "height": 178,
+      "rgba_sha256": "374ce5fa90e040d3b0c9aac1ffffe0474627299c8b9ccafe4508823c3357a825"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_89_7_fill.png",
+      "width": 150,
+      "height": 160,
+      "rgba_sha256": "6ff342e22ce2ab1226658a83e8134782018ce07a876abaeb4bbbc803019091a0"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_89_7_halo.png",
+      "width": 168,
+      "height": 178,
+      "rgba_sha256": "51482581944ac7141375ee0cb6cec15a34de73437af63d9731ded787e5ba00d4"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_89_8_fill.png",
+      "width": 152,
+      "height": 160,
+      "rgba_sha256": "bf64c97b2a842daf47a0d305625992154607e68e32f5861cba773aa8fe2b89fb"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_89_8_halo.png",
+      "width": 170,
+      "height": 178,
+      "rgba_sha256": "df2c365ff41f07b05779e440eb7b7c6b0bd710c6f0fdbdaf0c17d955a9cc48cd"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_89_9_fill.png",
+      "width": 153,
+      "height": 160,
+      "rgba_sha256": "e92cdd29f3542584fd553ad92eeec73a9d02201c85448cde7f62737fa94565c7"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_89_9_halo.png",
+      "width": 171,
+      "height": 178,
+      "rgba_sha256": "b5a10c946dde74f57db1fc15d99bd632468ae84e5bf9db09ecddb48ae75d291c"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_90_10_fill.png",
+      "width": 160,
+      "height": 160,
+      "rgba_sha256": "fb7908b1cdcf18355815d0e04ab61a3acab59daf462c45f92d0174c0fa68708d"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_90_10_halo.png",
+      "width": 178,
+      "height": 178,
+      "rgba_sha256": "f0f57e64feb8f065a201ef0e6fe5cb60c1c17af98941b3f2f8e3900c7424bdbd"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_90_11_fill.png",
+      "width": 160,
+      "height": 160,
+      "rgba_sha256": "823db8fd3b85b29967cfabae97a7a39446e18436151bfde0977b31af9f32dddd"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_90_11_halo.png",
+      "width": 178,
+      "height": 178,
+      "rgba_sha256": "c5f024ef6d414c0c416ab0e17140c95ed0420210d432f731b147d9d9726786f4"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_90_1_fill.png",
+      "width": 160,
+      "height": 160,
+      "rgba_sha256": "8fa59e8e0efc9dc441440a18867606333efd58245f07dec41fe7f5f563ea9fcd"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_90_1_halo.png",
+      "width": 178,
+      "height": 178,
+      "rgba_sha256": "1039f843dab983b2f4c2ac1d53b43f80ba18c2781b836fcd93c7ae76eb79a2f1"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_90_2_fill.png",
+      "width": 160,
+      "height": 160,
+      "rgba_sha256": "425e1afec7f45a137d299da0d5acc1621e7b388a00a117c1b3ed42a15cacb444"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_90_2_halo.png",
+      "width": 178,
+      "height": 178,
+      "rgba_sha256": "dcb83ad2d362303f63fd123869423b031e855045e776a818d5feae079e4c72f6"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_90_3_fill.png",
+      "width": 160,
+      "height": 160,
+      "rgba_sha256": "7242437af02cfad532959a4e0d798464441e6a57b3feb76fd90d36aeeb457aea"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_90_3_halo.png",
+      "width": 178,
+      "height": 178,
+      "rgba_sha256": "0f8ff4b8322665f1c1a5ace88b18e68d6f422a953327e0f18b621b5ff6de5ef3"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_90_4_fill.png",
+      "width": 160,
+      "height": 160,
+      "rgba_sha256": "7046438416d89a7f84010f32dba0015fa9e5a0ddd5d823eaf4d79c65b8d6111c"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_90_4_halo.png",
+      "width": 178,
+      "height": 178,
+      "rgba_sha256": "597d883ff4111be058a53600c25bf4914794bf752753e2c1c6a609030a7de432"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_90_5_fill.png",
+      "width": 159,
+      "height": 160,
+      "rgba_sha256": "7c71619f7eeea1164f26dd6371e2f57e4033c5ed438ff2a3bf523850b9a8e7b6"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_90_5_halo.png",
+      "width": 177,
+      "height": 178,
+      "rgba_sha256": "91601a623314332737b494f0479454b494a682a530949edd3bb2a63e9c0c1e05"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_90_6_fill.png",
+      "width": 159,
+      "height": 160,
+      "rgba_sha256": "133e5688983d580645eba036f6eb7421f7364f47a6bd6e912bfc027efe667f1e"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_90_6_halo.png",
+      "width": 177,
+      "height": 178,
+      "rgba_sha256": "8324cb13d17000ac115fa4a1e0e3db0e8feaf9be941e4624293fd5b381686966"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_90_7_fill.png",
+      "width": 159,
+      "height": 160,
+      "rgba_sha256": "dc4509a4a44753af4c88b6066770a09ad019fe4ee8b6208cd8f87f9de742f253"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_90_7_halo.png",
+      "width": 177,
+      "height": 178,
+      "rgba_sha256": "a3fa1e05c32341ad2ffce6412536a6c9132a1764fa3f4922e1bc32fa4ce457d2"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_90_8_fill.png",
+      "width": 159,
+      "height": 160,
+      "rgba_sha256": "d3452cdb30029724fe7bd518cf287372d11945b6360b5819edaf765eb031291f"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_90_8_halo.png",
+      "width": 177,
+      "height": 178,
+      "rgba_sha256": "4139775c2143fcba1225c79f8220859dedef71905a6dcdefacebdc7f57d2d744"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_90_9_fill.png",
+      "width": 159,
+      "height": 160,
+      "rgba_sha256": "5e132fa610f3b23cfcc1058d84223494efc824aa91ef43eebfea0199487f9ac2"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_m_90_9_halo.png",
+      "width": 177,
+      "height": 178,
+      "rgba_sha256": "2a4f12f0452dac4807844a1d70a128e028bab7720eab7d18613b73ff33763cc5"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_week_0.png",
+      "width": 44,
+      "height": 17,
+      "rgba_sha256": "f20d919b167f6dda8260917fd4a2712ee8ba4f8b6ec5bf7a28e7d22db7516b69"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_week_1.png",
+      "width": 54,
+      "height": 17,
+      "rgba_sha256": "00d59e834ca13b5099a9ffb36b8ea9f0d4c1ba19c0e546766e67f9f958f4ae79"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_week_2.png",
+      "width": 42,
+      "height": 17,
+      "rgba_sha256": "e41433872b1bfc02ea6ccab049429a0c9c3161db03219ad1454a4f04f9f4ce62"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_week_3.png",
+      "width": 52,
+      "height": 17,
+      "rgba_sha256": "6a4e7e2701e16cad37290f0149d3578f9e68bde1b7a388c4b1819bbff473c33d"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_week_4.png",
+      "width": 46,
+      "height": 17,
+      "rgba_sha256": "01d8b4fa221cd0a5b82ca696c541cf5a6e837485d91ea31c91dfb1eb0931bfb7"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_week_5.png",
+      "width": 32,
+      "height": 17,
+      "rgba_sha256": "5f1b20314390066753712dcb00b6c62e5f33ef028e5db410db1091b8df40197d"
+    },
+    {
+      "path": "res/drawable-nodpi/inlay_week_6.png",
+      "width": 44,
+      "height": 17,
+      "rgba_sha256": "2f0cd33ce68a6b78da7dc408e49752afa17d3b494974a9f60810778ab1a9c4dc"
+    },
+    {
+      "path": "res/drawable-nodpi/preview.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "a34838a4019133bb592737a6a1e2c6845d5a895d5c20f130764f93aab8b32b53"
+    }
+  ],
+  "source_outputs": [
+    {
+      "path": "res/raw/watchface.xml",
+      "sha256": "0d7da2802e81249b333b1aaa8bf8d00be9126abb622f48495d4b683cbf3a5e46"
+    },
+    {
+      "path": "source/verity-contract.xml",
+      "sha256": "8c025a12d4e979097111bae23d1770c4acaeee065a36b7f82c26f81b768b03e7"
+    }
+  ]
+}

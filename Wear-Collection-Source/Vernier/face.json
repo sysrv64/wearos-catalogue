@@ -1,0 +1,346 @@
+{
+  "schema_version": 1,
+  "id": "vernier",
+  "name": "Vernier",
+  "kind": "watchface",
+  "idea": "Move a finely graduated scale past a fixed index, as on a measuring instrument.",
+  "description": "A broad hour sits over a curved strip of minutes. Nearby labels give a sense of distance from the next five-minute mark.",
+  "summary": "An instrument-like curved minute scale slides past a fixed index beneath a large hour.",
+  "how_to_read": "Read the large hour and the selected minute at the fixed pointer.",
+  "motion": "The scale advances by one tick per minute and wraps from 59 to 00.",
+  "aod": "Dim medallion outline, central marker, full graduated scale and four live neighboring labels. No seconds-dependent content.",
+  "files": {
+    "source": "source/generate.py",
+    "watchface": "res/raw/watchface.xml",
+    "readme": "README.md",
+    "manifest": "AndroidManifest.xml",
+    "picker_preview": "res/drawable-nodpi/preview.png",
+    "asset_generator": "generate-assets.py",
+    "generated_assets_manifest": "generated-assets.json",
+    "generated_asset_manifest": "generated-assets.json"
+  },
+  "concept_number": 4,
+  "development": {
+    "edit": "Edit source/generate.py or the declarative WFF XML. Read the project README for dependencies and resource regeneration.",
+    "command_from_root": "cd Vernier && python3 source/generate.py --face Vernier --output ../regenerated",
+    "next_step": "After changing the source, rebuild Vernier with the collection build.py and validate on a watch.",
+    "test": "Verify the scale order across 58, 59, 00 and 01."
+  },
+  "implementation": {
+    "format": "WFF4",
+    "min_sdk": 36,
+    "motion": "Original relative five-tick sequence, complete gradient-colored scale and neighboring labels, exact fixture SAT 26 at 10:20, original hour/pill contours.",
+    "status": "WFF4 Google schema validation and memory evaluator passed, APK signed and aligned; not installed on physical watch.",
+    "ambient_transition": "Native WFF AMBIENT alpha variants with ease-in-out.",
+    "visual_revision": {
+      "version_code": 3,
+      "version_name": "1.2",
+      "supersample": "3x vector rendering; 2x source density for smaller active assets; larger cycling geometry and ambient time at 1x to keep memory bounded.",
+      "comparison": "Same reference fixture; normalized RGB MAE (0–255 units) old vs revised: 0.276735 → 0.193532"
+    },
+    "native_editor": {
+      "version_code": 6,
+      "version_name": "1.3.2",
+      "settings": [
+        {
+          "id": "scale",
+          "label": "Minute scale",
+          "default": "Numbered",
+          "options": [
+            "Numbered",
+            "Ticks only"
+          ]
+        },
+        {
+          "id": "calendar",
+          "label": "Calendar",
+          "default": "Show weekday and date",
+          "options": [
+            "Show weekday and date",
+            "Hide calendar"
+          ]
+        },
+        {
+          "id": "ambient",
+          "label": "Always-on display",
+          "default": "AOD: Full scale",
+          "options": [
+            "AOD: Full scale",
+            "AOD: Minimal scale"
+          ]
+        },
+        {
+          "id": "palette",
+          "label": "Color palette",
+          "default": "Mint instrument",
+          "options": [
+            "Mint instrument",
+            "Glacier",
+            "Amber",
+            "Teal instrument",
+            "Rose instrument"
+          ]
+        }
+      ],
+      "configuration_combinations": 40,
+      "default_art": "All 15 prior proof images and picker are byte-identical; no default active/AOD geometry changed.",
+      "palette": {
+        "type": "WFF ListConfiguration; existing authored swatches and two new native HsbFilter rotations reuse the same source bitmaps. Original remains unfiltered.",
+        "options": [
+          {
+            "id": "original",
+            "label": "Mint instrument"
+          },
+          {
+            "id": "cobalt",
+            "label": "Glacier"
+          },
+          {
+            "id": "amber",
+            "label": "Amber"
+          },
+          {
+            "id": "teal",
+            "label": "Teal instrument"
+          },
+          {
+            "id": "rose",
+            "label": "Rose instrument"
+          }
+        ]
+      },
+      "complications": [
+        {
+          "slotId": 0,
+          "label": "Top data",
+          "logical_bounds": [
+            195,
+            10,
+            90,
+            32
+          ],
+          "default_provider": "EMPTY",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "GOAL_PROGRESS",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ]
+        },
+        {
+          "slotId": 1,
+          "label": "Bottom data",
+          "logical_bounds": [
+            192,
+            436,
+            96,
+            32
+          ],
+          "default_provider": "EMPTY",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "GOAL_PROGRESS",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ]
+        }
+      ],
+      "provider_note": "Actual on-watch providers deliver the icon/text/title/value; available services depend on installed watch apps and permissions. PNG weather and steps are illustrative fixtures, not real readings.",
+      "test": "All previous default and editor proof PNGs and picker byte-identical. Google WFF4, memory, signing and align PASS; no physical watch.",
+      "always_on_editor": "Only changes actual dimmed always-on mode; authentic option thumbnails show the difference when the normal active editor preview remains unchanged."
+    },
+    "generated_assets": {
+      "files": 520,
+      "original_bytes": 4014742,
+      "verification": "Exact dimensions and SHA-256 over row-major RGBA, from original local generator; final WFF preserved."
+    }
+  },
+  "original_brief": {
+    "idea": "Move a finely graduated scale past a fixed index, as on a measuring instrument.",
+    "description": "A broad hour sits over a curved strip of minutes. Nearby labels give a sense of distance from the next five-minute mark.",
+    "how_to_read": "Read the large hour and the selected minute at the fixed pointer.",
+    "motion": "The scale advances by one tick per minute and wraps from 59 to 00.",
+    "aod": null,
+    "development": {
+      "edit": "Edit the angular step, scale center and weekday in Vernier(h, m, s, day, date).",
+      "command_from_root": "cd Ideas && node check.js && node render.js",
+      "next_step": "Prototype a short rollover that keeps the pointer still.",
+      "test": "Verify the scale order across 58, 59, 00 and 01."
+    }
+  },
+  "package_id": "studio.sysrv.quartet.vernier",
+  "platform": {
+    "format": "WFF 4",
+    "min_sdk": 36,
+    "target_sdk": 36,
+    "distribution": "Test-signed resource-only APK",
+    "version_code": 6,
+    "version_name": "1.3.2"
+  },
+  "preview_note": "The supplied PNGs are source-derived render proofs with fixture data, not screenshots from a physical watch.",
+  "revision": "1.3 — native palettes, editor customization and live data slots",
+  "editor": {
+    "native_watch_face_editor": true,
+    "settings": [
+      {
+        "id": "scale",
+        "label": "Minute scale",
+        "type": "ListConfiguration",
+        "default": "full",
+        "options": [
+          {
+            "id": "full",
+            "label": "Numbered"
+          },
+          {
+            "id": "ticks",
+            "label": "Ticks only"
+          }
+        ]
+      },
+      {
+        "id": "calendar",
+        "label": "Calendar",
+        "type": "ListConfiguration",
+        "default": "show",
+        "options": [
+          {
+            "id": "show",
+            "label": "Show weekday and date"
+          },
+          {
+            "id": "hide",
+            "label": "Hide calendar"
+          }
+        ]
+      },
+      {
+        "id": "ambient",
+        "label": "Always-on display",
+        "type": "ListConfiguration",
+        "default": "full",
+        "options": [
+          {
+            "id": "full",
+            "label": "AOD: Full scale",
+            "icon": "editor_aod_full"
+          },
+          {
+            "id": "quiet",
+            "label": "AOD: Minimal scale",
+            "icon": "editor_aod_quiet"
+          }
+        ]
+      },
+      {
+        "id": "palette",
+        "label": "Color palette",
+        "type": "ListConfiguration",
+        "default": "original",
+        "options": [
+          {
+            "id": "original",
+            "label": "Mint instrument",
+            "icon": "palette_original"
+          },
+          {
+            "id": "cobalt",
+            "label": "Glacier",
+            "icon": "palette_cobalt"
+          },
+          {
+            "id": "amber",
+            "label": "Amber",
+            "icon": "palette_amber"
+          },
+          {
+            "id": "teal",
+            "label": "Teal instrument"
+          },
+          {
+            "id": "rose",
+            "label": "Rose instrument"
+          }
+        ]
+      }
+    ],
+    "complication_slots": [
+      {
+        "slot_id": "0",
+        "label": "Top data",
+        "supported_types": [
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "GOAL_PROGRESS",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "195",
+          "y": "10",
+          "width": "90",
+          "height": "32"
+        },
+        "bounds": {
+          "type": "BoundingBox",
+          "x": "0",
+          "y": "0",
+          "width": "90",
+          "height": "32"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      },
+      {
+        "slot_id": "1",
+        "label": "Bottom data",
+        "supported_types": [
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "GOAL_PROGRESS",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "192",
+          "y": "436",
+          "width": "96",
+          "height": "32"
+        },
+        "bounds": {
+          "type": "BoundingBox",
+          "x": "0",
+          "y": "0",
+          "width": "96",
+          "height": "32"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      }
+    ]
+  },
+  "data_sources": {
+    "provider_selection": "Wear OS native editor complication provider selection; availability depends on device and installed providers.",
+    "sample_values": "Software proof fixture only; runtime never fabricates provider readings."
+  },
+  "distribution": "Buildable source tree; APK and authored render proofs are provided separately.",
+  "original_work_license": "GPL-3.0-or-later",
+  "third_party_licenses": "See ../../Licenses/README.md",
+  "palette_upgrade": {
+    "authored_palette_options": 1036,
+    "native_role_bindings": 0,
+    "native_control": null,
+    "native_roles": [],
+    "custom_mode": false,
+    "artwork_mode": "Authored native HSB/color variants; no added raster copies or inferred RGB editing."
+  },
+  "author": "kerneldroid (sysrv64)"
+}

@@ -1,0 +1,623 @@
+<?xml version='1.0' encoding='utf-8'?>
+<WffContract version="1">
+  <Scenario id="0-ACTIVE" mode="ACTIVE" date="2026-12-29" time="00:00:00.000" zone="Asia/Almaty">
+    <Visible select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;Ambient&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;OpticalRibs&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;ClockReadout&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;AmbientClock&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;CounterReadout&quot;]" count="1" />
+    <Attribute select="//Group[@name=&quot;ClockReadout&quot;]" target="x" equals="118" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;ClockReadout&quot;]" target="y" equals="89.78999999999999" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;ClockReadout&quot;]" target="scaleX" equals="0.73" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;ClockReadout&quot;]" target="scaleY" equals="0.73" epsilon="0.0001" />
+    <Resources select="//Group[@name=&quot;ClockReadout&quot;]//Group[@name=&quot;HourPair&quot;]//Image" equals="verge_pair_0" />
+    <Resources select="//Group[@name=&quot;ClockReadout&quot;]//Group[@name=&quot;MinutePair&quot;]//Image" equals="verge_pair_0" />
+    <Attribute select="//Group[@name=&quot;HourHand&quot;]" target="angle" equals="0.0" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;MinuteHand&quot;]" target="angle" equals="0" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]" target="x" equals="0" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]" target="y" equals="0" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]" target="scaleX" equals="1" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]" target="scaleY" equals="1" epsilon="0.0001" />
+    <Resources select="//Group[@name=&quot;CountdownMask&quot;]//Image" equals="verge_count_60" />
+    <Resources select="//Group[@name=&quot;FieldSample&quot;]//Image" equals="verge_field_0" />
+    <Attribute select="//Group[@name=&quot;OpticalRibs&quot;]" target="angle" equals="0" epsilon="0.0001" />
+    <Visible select="//Group[@name=&quot;WaveLeft&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;WaveRight&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;HubPulse&quot;]" count="1" />
+    <Attribute select="//Group[@name=&quot;HubPulse&quot;]" target="angle" equals="0" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]/PartImage[Image[@resource=&quot;verge_sphere_l&quot;]]" target="x" equals="203.0" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]/PartImage[Image[@resource=&quot;verge_sphere_r&quot;]]" target="x" equals="251.0" epsilon="0.0001" />
+    <Resources select="//Group[@name=&quot;ClockReadout&quot;]//Group[@name=&quot;WeekdayMask&quot;]//Image" equals="verge_week_3" />
+    <Resources select="//Group[@name=&quot;ClockReadout&quot;]//Group[@name=&quot;DayMask&quot;]//Image" equals="verge_day_29" />
+  </Scenario>
+  <Scenario id="0-AMBIENT" mode="AMBIENT" date="2026-12-29" time="00:00:00.000" zone="Asia/Almaty">
+    <Visible select="//Group[@name=&quot;Active&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;Ambient&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;OpticalRibs&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;ClockReadout&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;AmbientClock&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;CounterReadout&quot;]" count="0" />
+    <Attribute select="//Group[@name=&quot;AmbientClock&quot;]" target="x" equals="118" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;AmbientClock&quot;]" target="y" equals="97.82" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;AmbientClock&quot;]" target="scaleX" equals="0.73" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;AmbientClock&quot;]" target="scaleY" equals="0.73" epsilon="0.0001" />
+    <Resources select="//Group[@name=&quot;AmbientClock&quot;]//Group[@name=&quot;HourPair&quot;]//Image" equals="verge_pair_0" />
+    <Resources select="//Group[@name=&quot;AmbientClock&quot;]//Group[@name=&quot;MinutePair&quot;]//Image" equals="verge_pair_0" />
+    <Attribute select="//Group[@name=&quot;AmbientHour&quot;]" target="angle" equals="0.0" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;AmbientMinute&quot;]" target="angle" equals="0" epsilon="0.0001" />
+    <Visible select="//Group[@name=&quot;FieldSample&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;CountdownMask&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;HubPulse&quot;]" count="0" />
+  </Scenario>
+  <Scenario id="1-ACTIVE" mode="ACTIVE" date="2026-12-29" time="01:15:00.250" zone="Asia/Almaty">
+    <Visible select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;Ambient&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;OpticalRibs&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;ClockReadout&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;AmbientClock&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;CounterReadout&quot;]" count="1" />
+    <Attribute select="//Group[@name=&quot;ClockReadout&quot;]" target="x" equals="-118" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;ClockReadout&quot;]" target="y" equals="89.78999999999999" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;ClockReadout&quot;]" target="scaleX" equals="0.73" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;ClockReadout&quot;]" target="scaleY" equals="0.73" epsilon="0.0001" />
+    <Resources select="//Group[@name=&quot;ClockReadout&quot;]//Group[@name=&quot;HourPair&quot;]//Image" equals="verge_pair_1" />
+    <Resources select="//Group[@name=&quot;ClockReadout&quot;]//Group[@name=&quot;MinutePair&quot;]//Image" equals="verge_pair_15" />
+    <Attribute select="//Group[@name=&quot;HourHand&quot;]" target="angle" equals="37.50208333333333" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;MinuteHand&quot;]" target="angle" equals="90" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]" target="x" equals="0" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]" target="y" equals="0" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]" target="scaleX" equals="1" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]" target="scaleY" equals="1" epsilon="0.0001" />
+    <Resources select="//Group[@name=&quot;CountdownMask&quot;]//Image" equals="verge_count_60" />
+    <Resources select="//Group[@name=&quot;FieldSample&quot;]//Image" equals="verge_field_1" />
+    <Attribute select="//Group[@name=&quot;OpticalRibs&quot;]" target="angle" equals="90" epsilon="0.0001" />
+    <Visible select="//Group[@name=&quot;WaveLeft&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;WaveRight&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;HubPulse&quot;]" count="1" />
+    <Attribute select="//Group[@name=&quot;HubPulse&quot;]" target="angle" equals="90" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]/PartImage[Image[@resource=&quot;verge_sphere_l&quot;]]" target="x" equals="203.1" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]/PartImage[Image[@resource=&quot;verge_sphere_r&quot;]]" target="x" equals="250.9" epsilon="0.0001" />
+    <Resources select="//Group[@name=&quot;ClockReadout&quot;]//Group[@name=&quot;WeekdayMask&quot;]//Image" equals="verge_week_3" />
+    <Resources select="//Group[@name=&quot;ClockReadout&quot;]//Group[@name=&quot;DayMask&quot;]//Image" equals="verge_day_29" />
+  </Scenario>
+  <Scenario id="1-AMBIENT" mode="AMBIENT" date="2026-12-29" time="01:15:00.250" zone="Asia/Almaty">
+    <Visible select="//Group[@name=&quot;Active&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;Ambient&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;OpticalRibs&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;ClockReadout&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;AmbientClock&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;CounterReadout&quot;]" count="0" />
+    <Attribute select="//Group[@name=&quot;AmbientClock&quot;]" target="x" equals="-118" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;AmbientClock&quot;]" target="y" equals="97.82" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;AmbientClock&quot;]" target="scaleX" equals="0.73" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;AmbientClock&quot;]" target="scaleY" equals="0.73" epsilon="0.0001" />
+    <Resources select="//Group[@name=&quot;AmbientClock&quot;]//Group[@name=&quot;HourPair&quot;]//Image" equals="verge_pair_1" />
+    <Resources select="//Group[@name=&quot;AmbientClock&quot;]//Group[@name=&quot;MinutePair&quot;]//Image" equals="verge_pair_15" />
+    <Attribute select="//Group[@name=&quot;AmbientHour&quot;]" target="angle" equals="37.5" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;AmbientMinute&quot;]" target="angle" equals="90" epsilon="0.0001" />
+    <Visible select="//Group[@name=&quot;FieldSample&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;CountdownMask&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;HubPulse&quot;]" count="0" />
+  </Scenario>
+  <Scenario id="2-ACTIVE" mode="ACTIVE" date="2026-12-29" time="01:15:00.500" zone="Asia/Almaty">
+    <Visible select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;Ambient&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;OpticalRibs&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;ClockReadout&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;AmbientClock&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;CounterReadout&quot;]" count="1" />
+    <Attribute select="//Group[@name=&quot;ClockReadout&quot;]" target="x" equals="-118" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;ClockReadout&quot;]" target="y" equals="89.78999999999999" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;ClockReadout&quot;]" target="scaleX" equals="0.73" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;ClockReadout&quot;]" target="scaleY" equals="0.73" epsilon="0.0001" />
+    <Resources select="//Group[@name=&quot;ClockReadout&quot;]//Group[@name=&quot;HourPair&quot;]//Image" equals="verge_pair_1" />
+    <Resources select="//Group[@name=&quot;ClockReadout&quot;]//Group[@name=&quot;MinutePair&quot;]//Image" equals="verge_pair_15" />
+    <Attribute select="//Group[@name=&quot;HourHand&quot;]" target="angle" equals="37.50416666666667" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;MinuteHand&quot;]" target="angle" equals="90" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]" target="x" equals="0" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]" target="y" equals="0" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]" target="scaleX" equals="1" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]" target="scaleY" equals="1" epsilon="0.0001" />
+    <Resources select="//Group[@name=&quot;CountdownMask&quot;]//Image" equals="verge_count_60" />
+    <Resources select="//Group[@name=&quot;FieldSample&quot;]//Image" equals="verge_field_2" />
+    <Attribute select="//Group[@name=&quot;OpticalRibs&quot;]" target="angle" equals="90" epsilon="0.0001" />
+    <Visible select="//Group[@name=&quot;WaveLeft&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;WaveRight&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;HubPulse&quot;]" count="1" />
+    <Attribute select="//Group[@name=&quot;HubPulse&quot;]" target="angle" equals="90" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]/PartImage[Image[@resource=&quot;verge_sphere_l&quot;]]" target="x" equals="203.2" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]/PartImage[Image[@resource=&quot;verge_sphere_r&quot;]]" target="x" equals="250.8" epsilon="0.0001" />
+    <Resources select="//Group[@name=&quot;ClockReadout&quot;]//Group[@name=&quot;WeekdayMask&quot;]//Image" equals="verge_week_3" />
+    <Resources select="//Group[@name=&quot;ClockReadout&quot;]//Group[@name=&quot;DayMask&quot;]//Image" equals="verge_day_29" />
+  </Scenario>
+  <Scenario id="2-AMBIENT" mode="AMBIENT" date="2026-12-29" time="01:15:00.500" zone="Asia/Almaty">
+    <Visible select="//Group[@name=&quot;Active&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;Ambient&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;OpticalRibs&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;ClockReadout&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;AmbientClock&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;CounterReadout&quot;]" count="0" />
+    <Attribute select="//Group[@name=&quot;AmbientClock&quot;]" target="x" equals="-118" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;AmbientClock&quot;]" target="y" equals="97.82" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;AmbientClock&quot;]" target="scaleX" equals="0.73" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;AmbientClock&quot;]" target="scaleY" equals="0.73" epsilon="0.0001" />
+    <Resources select="//Group[@name=&quot;AmbientClock&quot;]//Group[@name=&quot;HourPair&quot;]//Image" equals="verge_pair_1" />
+    <Resources select="//Group[@name=&quot;AmbientClock&quot;]//Group[@name=&quot;MinutePair&quot;]//Image" equals="verge_pair_15" />
+    <Attribute select="//Group[@name=&quot;AmbientHour&quot;]" target="angle" equals="37.5" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;AmbientMinute&quot;]" target="angle" equals="90" epsilon="0.0001" />
+    <Visible select="//Group[@name=&quot;FieldSample&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;CountdownMask&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;HubPulse&quot;]" count="0" />
+  </Scenario>
+  <Scenario id="3-ACTIVE" mode="ACTIVE" date="2026-12-29" time="01:15:00.750" zone="Asia/Almaty">
+    <Visible select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;Ambient&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;OpticalRibs&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;ClockReadout&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;AmbientClock&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;CounterReadout&quot;]" count="1" />
+    <Attribute select="//Group[@name=&quot;ClockReadout&quot;]" target="x" equals="-118" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;ClockReadout&quot;]" target="y" equals="89.78999999999999" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;ClockReadout&quot;]" target="scaleX" equals="0.73" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;ClockReadout&quot;]" target="scaleY" equals="0.73" epsilon="0.0001" />
+    <Resources select="//Group[@name=&quot;ClockReadout&quot;]//Group[@name=&quot;HourPair&quot;]//Image" equals="verge_pair_1" />
+    <Resources select="//Group[@name=&quot;ClockReadout&quot;]//Group[@name=&quot;MinutePair&quot;]//Image" equals="verge_pair_15" />
+    <Attribute select="//Group[@name=&quot;HourHand&quot;]" target="angle" equals="37.50625" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;MinuteHand&quot;]" target="angle" equals="90" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]" target="x" equals="0" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]" target="y" equals="0" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]" target="scaleX" equals="1" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]" target="scaleY" equals="1" epsilon="0.0001" />
+    <Resources select="//Group[@name=&quot;CountdownMask&quot;]//Image" equals="verge_count_60" />
+    <Resources select="//Group[@name=&quot;FieldSample&quot;]//Image" equals="verge_field_3" />
+    <Attribute select="//Group[@name=&quot;OpticalRibs&quot;]" target="angle" equals="90" epsilon="0.0001" />
+    <Visible select="//Group[@name=&quot;WaveLeft&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;WaveRight&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;HubPulse&quot;]" count="1" />
+    <Attribute select="//Group[@name=&quot;HubPulse&quot;]" target="angle" equals="90" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]/PartImage[Image[@resource=&quot;verge_sphere_l&quot;]]" target="x" equals="203.3" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]/PartImage[Image[@resource=&quot;verge_sphere_r&quot;]]" target="x" equals="250.7" epsilon="0.0001" />
+    <Resources select="//Group[@name=&quot;ClockReadout&quot;]//Group[@name=&quot;WeekdayMask&quot;]//Image" equals="verge_week_3" />
+    <Resources select="//Group[@name=&quot;ClockReadout&quot;]//Group[@name=&quot;DayMask&quot;]//Image" equals="verge_day_29" />
+  </Scenario>
+  <Scenario id="3-AMBIENT" mode="AMBIENT" date="2026-12-29" time="01:15:00.750" zone="Asia/Almaty">
+    <Visible select="//Group[@name=&quot;Active&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;Ambient&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;OpticalRibs&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;ClockReadout&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;AmbientClock&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;CounterReadout&quot;]" count="0" />
+    <Attribute select="//Group[@name=&quot;AmbientClock&quot;]" target="x" equals="-118" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;AmbientClock&quot;]" target="y" equals="97.82" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;AmbientClock&quot;]" target="scaleX" equals="0.73" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;AmbientClock&quot;]" target="scaleY" equals="0.73" epsilon="0.0001" />
+    <Resources select="//Group[@name=&quot;AmbientClock&quot;]//Group[@name=&quot;HourPair&quot;]//Image" equals="verge_pair_1" />
+    <Resources select="//Group[@name=&quot;AmbientClock&quot;]//Group[@name=&quot;MinutePair&quot;]//Image" equals="verge_pair_15" />
+    <Attribute select="//Group[@name=&quot;AmbientHour&quot;]" target="angle" equals="37.5" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;AmbientMinute&quot;]" target="angle" equals="90" epsilon="0.0001" />
+    <Visible select="//Group[@name=&quot;FieldSample&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;CountdownMask&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;HubPulse&quot;]" count="0" />
+  </Scenario>
+  <Scenario id="4-ACTIVE" mode="ACTIVE" date="2026-12-29" time="03:59:59.950" zone="Asia/Almaty">
+    <Visible select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;Ambient&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;OpticalRibs&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;ClockReadout&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;AmbientClock&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;CounterReadout&quot;]" count="1" />
+    <Attribute select="//Group[@name=&quot;ClockReadout&quot;]" target="x" equals="-118" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;ClockReadout&quot;]" target="y" equals="89.78999999999999" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;ClockReadout&quot;]" target="scaleX" equals="0.73" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;ClockReadout&quot;]" target="scaleY" equals="0.73" epsilon="0.0001" />
+    <Resources select="//Group[@name=&quot;ClockReadout&quot;]//Group[@name=&quot;HourPair&quot;]//Image" equals="verge_pair_3" />
+    <Resources select="//Group[@name=&quot;ClockReadout&quot;]//Group[@name=&quot;MinutePair&quot;]//Image" equals="verge_pair_59" />
+    <Attribute select="//Group[@name=&quot;HourHand&quot;]" target="angle" equals="119.99958333333333" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;MinuteHand&quot;]" target="angle" equals="358.6083984375001" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]" target="x" equals="0" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]" target="y" equals="0" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]" target="scaleX" equals="1" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]" target="scaleY" equals="1" epsilon="0.0001" />
+    <Resources select="//Group[@name=&quot;CountdownMask&quot;]//Image" equals="verge_count_1" />
+    <Resources select="//Group[@name=&quot;FieldSample&quot;]//Image" equals="verge_field_65" />
+    <Attribute select="//Group[@name=&quot;OpticalRibs&quot;]" target="angle" equals="354" epsilon="0.0001" />
+    <Visible select="//Group[@name=&quot;WaveLeft&quot;]" count="1" />
+    <Attribute select="//Group[@name=&quot;WaveLeft&quot;]" target="angle" equals="359.845" epsilon="0.0001" />
+    <Visible select="//Group[@name=&quot;WaveRight&quot;]" count="1" />
+    <Attribute select="//Group[@name=&quot;WaveRight&quot;]" target="angle" equals="360.145" epsilon="0.0001" />
+    <Visible select="//Group[@name=&quot;HubPulse&quot;]" count="0" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]/PartImage[Image[@resource=&quot;verge_sphere_l&quot;]]" target="x" equals="226.98" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]/PartImage[Image[@resource=&quot;verge_sphere_r&quot;]]" target="x" equals="227.02" epsilon="0.0001" />
+    <Resources select="//Group[@name=&quot;ClockReadout&quot;]//Group[@name=&quot;WeekdayMask&quot;]//Image" equals="verge_week_3" />
+    <Resources select="//Group[@name=&quot;ClockReadout&quot;]//Group[@name=&quot;DayMask&quot;]//Image" equals="verge_day_29" />
+  </Scenario>
+  <Scenario id="4-AMBIENT" mode="AMBIENT" date="2026-12-29" time="03:59:59.950" zone="Asia/Almaty">
+    <Visible select="//Group[@name=&quot;Active&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;Ambient&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;OpticalRibs&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;ClockReadout&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;AmbientClock&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;CounterReadout&quot;]" count="0" />
+    <Attribute select="//Group[@name=&quot;AmbientClock&quot;]" target="x" equals="-118" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;AmbientClock&quot;]" target="y" equals="97.82" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;AmbientClock&quot;]" target="scaleX" equals="0.73" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;AmbientClock&quot;]" target="scaleY" equals="0.73" epsilon="0.0001" />
+    <Resources select="//Group[@name=&quot;AmbientClock&quot;]//Group[@name=&quot;HourPair&quot;]//Image" equals="verge_pair_3" />
+    <Resources select="//Group[@name=&quot;AmbientClock&quot;]//Group[@name=&quot;MinutePair&quot;]//Image" equals="verge_pair_59" />
+    <Attribute select="//Group[@name=&quot;AmbientHour&quot;]" target="angle" equals="119.5" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;AmbientMinute&quot;]" target="angle" equals="354" epsilon="0.0001" />
+    <Visible select="//Group[@name=&quot;FieldSample&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;CountdownMask&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;HubPulse&quot;]" count="0" />
+  </Scenario>
+  <Scenario id="5-ACTIVE" mode="ACTIVE" date="2026-12-29" time="06:00:30.000" zone="Asia/Almaty">
+    <Visible select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;Ambient&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;OpticalRibs&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;ClockReadout&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;AmbientClock&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;CounterReadout&quot;]" count="1" />
+    <Attribute select="//Group[@name=&quot;ClockReadout&quot;]" target="x" equals="118" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;ClockReadout&quot;]" target="y" equals="89.78999999999999" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;ClockReadout&quot;]" target="scaleX" equals="0.73" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;ClockReadout&quot;]" target="scaleY" equals="0.73" epsilon="0.0001" />
+    <Resources select="//Group[@name=&quot;ClockReadout&quot;]//Group[@name=&quot;HourPair&quot;]//Image" equals="verge_pair_6" />
+    <Resources select="//Group[@name=&quot;ClockReadout&quot;]//Group[@name=&quot;MinutePair&quot;]//Image" equals="verge_pair_0" />
+    <Attribute select="//Group[@name=&quot;HourHand&quot;]" target="angle" equals="180.25" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;MinuteHand&quot;]" target="angle" equals="0" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]" target="x" equals="-118" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]" target="y" equals="-74.46" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]" target="scaleX" equals="0.73" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]" target="scaleY" equals="0.73" epsilon="0.0001" />
+    <Resources select="//Group[@name=&quot;CountdownMask&quot;]//Image" equals="verge_count_30" />
+    <Resources select="//Group[@name=&quot;FieldSample&quot;]//Image" equals="verge_field_36" />
+    <Attribute select="//Group[@name=&quot;OpticalRibs&quot;]" target="angle" equals="0" epsilon="0.0001" />
+    <Visible select="//Group[@name=&quot;WaveLeft&quot;]" count="1" />
+    <Attribute select="//Group[@name=&quot;WaveLeft&quot;]" target="angle" equals="-87.0" epsilon="0.0001" />
+    <Visible select="//Group[@name=&quot;WaveRight&quot;]" count="1" />
+    <Attribute select="//Group[@name=&quot;WaveRight&quot;]" target="angle" equals="93.0" epsilon="0.0001" />
+    <Visible select="//Group[@name=&quot;HubPulse&quot;]" count="0" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]/PartImage[Image[@resource=&quot;verge_sphere_l&quot;]]" target="x" equals="215.0" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]/PartImage[Image[@resource=&quot;verge_sphere_r&quot;]]" target="x" equals="239.0" epsilon="0.0001" />
+    <Resources select="//Group[@name=&quot;ClockReadout&quot;]//Group[@name=&quot;WeekdayMask&quot;]//Image" equals="verge_week_3" />
+    <Resources select="//Group[@name=&quot;ClockReadout&quot;]//Group[@name=&quot;DayMask&quot;]//Image" equals="verge_day_29" />
+  </Scenario>
+  <Scenario id="5-AMBIENT" mode="AMBIENT" date="2026-12-29" time="06:00:30.000" zone="Asia/Almaty">
+    <Visible select="//Group[@name=&quot;Active&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;Ambient&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;OpticalRibs&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;ClockReadout&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;AmbientClock&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;CounterReadout&quot;]" count="0" />
+    <Attribute select="//Group[@name=&quot;AmbientClock&quot;]" target="x" equals="118" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;AmbientClock&quot;]" target="y" equals="97.82" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;AmbientClock&quot;]" target="scaleX" equals="0.73" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;AmbientClock&quot;]" target="scaleY" equals="0.73" epsilon="0.0001" />
+    <Resources select="//Group[@name=&quot;AmbientClock&quot;]//Group[@name=&quot;HourPair&quot;]//Image" equals="verge_pair_6" />
+    <Resources select="//Group[@name=&quot;AmbientClock&quot;]//Group[@name=&quot;MinutePair&quot;]//Image" equals="verge_pair_0" />
+    <Attribute select="//Group[@name=&quot;AmbientHour&quot;]" target="angle" equals="180.0" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;AmbientMinute&quot;]" target="angle" equals="0" epsilon="0.0001" />
+    <Visible select="//Group[@name=&quot;FieldSample&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;CountdownMask&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;HubPulse&quot;]" count="0" />
+  </Scenario>
+  <Scenario id="6-ACTIVE" mode="ACTIVE" date="2026-12-29" time="10:08:31.600" zone="Asia/Almaty">
+    <Visible select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;Ambient&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;OpticalRibs&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;ClockReadout&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;AmbientClock&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;CounterReadout&quot;]" count="1" />
+    <Attribute select="//Group[@name=&quot;ClockReadout&quot;]" target="x" equals="0" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;ClockReadout&quot;]" target="y" equals="0" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;ClockReadout&quot;]" target="scaleX" equals="1" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;ClockReadout&quot;]" target="scaleY" equals="1" epsilon="0.0001" />
+    <Resources select="//Group[@name=&quot;ClockReadout&quot;]//Group[@name=&quot;HourPair&quot;]//Image" equals="verge_pair_10" />
+    <Resources select="//Group[@name=&quot;ClockReadout&quot;]//Group[@name=&quot;MinutePair&quot;]//Image" equals="verge_pair_8" />
+    <Attribute select="//Group[@name=&quot;HourHand&quot;]" target="angle" equals="304.2633333333333" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;MinuteHand&quot;]" target="angle" equals="48" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]" target="x" equals="0" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]" target="y" equals="0" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]" target="scaleX" equals="1" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]" target="scaleY" equals="1" epsilon="0.0001" />
+    <Resources select="//Group[@name=&quot;CountdownMask&quot;]//Image" equals="verge_count_29" />
+    <Resources select="//Group[@name=&quot;FieldSample&quot;]//Image" equals="verge_field_37" />
+    <Attribute select="//Group[@name=&quot;OpticalRibs&quot;]" target="angle" equals="48" epsilon="0.0001" />
+    <Visible select="//Group[@name=&quot;WaveLeft&quot;]" count="1" />
+    <Attribute select="//Group[@name=&quot;WaveLeft&quot;]" target="angle" equals="-34.03999999999999" epsilon="0.0001" />
+    <Visible select="//Group[@name=&quot;WaveRight&quot;]" count="1" />
+    <Attribute select="//Group[@name=&quot;WaveRight&quot;]" target="angle" equals="136.36" epsilon="0.0001" />
+    <Visible select="//Group[@name=&quot;HubPulse&quot;]" count="0" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]/PartImage[Image[@resource=&quot;verge_sphere_l&quot;]]" target="x" equals="215.64" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]/PartImage[Image[@resource=&quot;verge_sphere_r&quot;]]" target="x" equals="238.36" epsilon="0.0001" />
+    <Resources select="//Group[@name=&quot;ClockReadout&quot;]//Group[@name=&quot;WeekdayMask&quot;]//Image" equals="verge_week_3" />
+    <Resources select="//Group[@name=&quot;ClockReadout&quot;]//Group[@name=&quot;DayMask&quot;]//Image" equals="verge_day_29" />
+  </Scenario>
+  <Scenario id="6-AMBIENT" mode="AMBIENT" date="2026-12-29" time="10:08:31.600" zone="Asia/Almaty">
+    <Visible select="//Group[@name=&quot;Active&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;Ambient&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;OpticalRibs&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;ClockReadout&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;AmbientClock&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;CounterReadout&quot;]" count="0" />
+    <Attribute select="//Group[@name=&quot;AmbientClock&quot;]" target="x" equals="0" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;AmbientClock&quot;]" target="y" equals="11" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;AmbientClock&quot;]" target="scaleX" equals="1" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;AmbientClock&quot;]" target="scaleY" equals="1" epsilon="0.0001" />
+    <Resources select="//Group[@name=&quot;AmbientClock&quot;]//Group[@name=&quot;HourPair&quot;]//Image" equals="verge_pair_10" />
+    <Resources select="//Group[@name=&quot;AmbientClock&quot;]//Group[@name=&quot;MinutePair&quot;]//Image" equals="verge_pair_8" />
+    <Attribute select="//Group[@name=&quot;AmbientHour&quot;]" target="angle" equals="304.0" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;AmbientMinute&quot;]" target="angle" equals="48" epsilon="0.0001" />
+    <Visible select="//Group[@name=&quot;FieldSample&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;CountdownMask&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;HubPulse&quot;]" count="0" />
+  </Scenario>
+  <Scenario id="7-ACTIVE" mode="ACTIVE" date="2026-12-29" time="11:59:59.950" zone="Asia/Almaty">
+    <Visible select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;Ambient&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;OpticalRibs&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;ClockReadout&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;AmbientClock&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;CounterReadout&quot;]" count="1" />
+    <Attribute select="//Group[@name=&quot;ClockReadout&quot;]" target="x" equals="118" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;ClockReadout&quot;]" target="y" equals="89.78999999999999" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;ClockReadout&quot;]" target="scaleX" equals="0.73" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;ClockReadout&quot;]" target="scaleY" equals="0.73" epsilon="0.0001" />
+    <Resources select="//Group[@name=&quot;ClockReadout&quot;]//Group[@name=&quot;HourPair&quot;]//Image" equals="verge_pair_11" />
+    <Resources select="//Group[@name=&quot;ClockReadout&quot;]//Group[@name=&quot;MinutePair&quot;]//Image" equals="verge_pair_59" />
+    <Attribute select="//Group[@name=&quot;HourHand&quot;]" target="angle" equals="359.9995833333333" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;MinuteHand&quot;]" target="angle" equals="358.6083984375001" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]" target="x" equals="0" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]" target="y" equals="0" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]" target="scaleX" equals="1" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]" target="scaleY" equals="1" epsilon="0.0001" />
+    <Resources select="//Group[@name=&quot;CountdownMask&quot;]//Image" equals="verge_count_1" />
+    <Resources select="//Group[@name=&quot;FieldSample&quot;]//Image" equals="verge_field_65" />
+    <Attribute select="//Group[@name=&quot;OpticalRibs&quot;]" target="angle" equals="354" epsilon="0.0001" />
+    <Visible select="//Group[@name=&quot;WaveLeft&quot;]" count="1" />
+    <Attribute select="//Group[@name=&quot;WaveLeft&quot;]" target="angle" equals="359.845" epsilon="0.0001" />
+    <Visible select="//Group[@name=&quot;WaveRight&quot;]" count="1" />
+    <Attribute select="//Group[@name=&quot;WaveRight&quot;]" target="angle" equals="360.145" epsilon="0.0001" />
+    <Visible select="//Group[@name=&quot;HubPulse&quot;]" count="0" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]/PartImage[Image[@resource=&quot;verge_sphere_l&quot;]]" target="x" equals="226.98" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]/PartImage[Image[@resource=&quot;verge_sphere_r&quot;]]" target="x" equals="227.02" epsilon="0.0001" />
+    <Resources select="//Group[@name=&quot;ClockReadout&quot;]//Group[@name=&quot;WeekdayMask&quot;]//Image" equals="verge_week_3" />
+    <Resources select="//Group[@name=&quot;ClockReadout&quot;]//Group[@name=&quot;DayMask&quot;]//Image" equals="verge_day_29" />
+  </Scenario>
+  <Scenario id="7-AMBIENT" mode="AMBIENT" date="2026-12-29" time="11:59:59.950" zone="Asia/Almaty">
+    <Visible select="//Group[@name=&quot;Active&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;Ambient&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;OpticalRibs&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;ClockReadout&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;AmbientClock&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;CounterReadout&quot;]" count="0" />
+    <Attribute select="//Group[@name=&quot;AmbientClock&quot;]" target="x" equals="118" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;AmbientClock&quot;]" target="y" equals="97.82" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;AmbientClock&quot;]" target="scaleX" equals="0.73" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;AmbientClock&quot;]" target="scaleY" equals="0.73" epsilon="0.0001" />
+    <Resources select="//Group[@name=&quot;AmbientClock&quot;]//Group[@name=&quot;HourPair&quot;]//Image" equals="verge_pair_11" />
+    <Resources select="//Group[@name=&quot;AmbientClock&quot;]//Group[@name=&quot;MinutePair&quot;]//Image" equals="verge_pair_59" />
+    <Attribute select="//Group[@name=&quot;AmbientHour&quot;]" target="angle" equals="359.5" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;AmbientMinute&quot;]" target="angle" equals="354" epsilon="0.0001" />
+    <Visible select="//Group[@name=&quot;FieldSample&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;CountdownMask&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;HubPulse&quot;]" count="0" />
+  </Scenario>
+  <Scenario id="8-ACTIVE" mode="ACTIVE" date="2026-12-29" time="23:59:00.000" zone="Asia/Almaty">
+    <Visible select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;Ambient&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;OpticalRibs&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;ClockReadout&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;AmbientClock&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;CounterReadout&quot;]" count="1" />
+    <Attribute select="//Group[@name=&quot;ClockReadout&quot;]" target="x" equals="118" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;ClockReadout&quot;]" target="y" equals="89.78999999999999" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;ClockReadout&quot;]" target="scaleX" equals="0.73" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;ClockReadout&quot;]" target="scaleY" equals="0.73" epsilon="0.0001" />
+    <Resources select="//Group[@name=&quot;ClockReadout&quot;]//Group[@name=&quot;HourPair&quot;]//Image" equals="verge_pair_23" />
+    <Resources select="//Group[@name=&quot;ClockReadout&quot;]//Group[@name=&quot;MinutePair&quot;]//Image" equals="verge_pair_59" />
+    <Attribute select="//Group[@name=&quot;HourHand&quot;]" target="angle" equals="359.5" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;MinuteHand&quot;]" target="angle" equals="354" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]" target="x" equals="0" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]" target="y" equals="0" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]" target="scaleX" equals="1" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]" target="scaleY" equals="1" epsilon="0.0001" />
+    <Resources select="//Group[@name=&quot;CountdownMask&quot;]//Image" equals="verge_count_60" />
+    <Resources select="//Group[@name=&quot;FieldSample&quot;]//Image" equals="verge_field_0" />
+    <Attribute select="//Group[@name=&quot;OpticalRibs&quot;]" target="angle" equals="354" epsilon="0.0001" />
+    <Visible select="//Group[@name=&quot;WaveLeft&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;WaveRight&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;HubPulse&quot;]" count="1" />
+    <Attribute select="//Group[@name=&quot;HubPulse&quot;]" target="angle" equals="354" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]/PartImage[Image[@resource=&quot;verge_sphere_l&quot;]]" target="x" equals="203.0" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]/PartImage[Image[@resource=&quot;verge_sphere_r&quot;]]" target="x" equals="251.0" epsilon="0.0001" />
+    <Resources select="//Group[@name=&quot;ClockReadout&quot;]//Group[@name=&quot;WeekdayMask&quot;]//Image" equals="verge_week_3" />
+    <Resources select="//Group[@name=&quot;ClockReadout&quot;]//Group[@name=&quot;DayMask&quot;]//Image" equals="verge_day_29" />
+  </Scenario>
+  <Scenario id="8-AMBIENT" mode="AMBIENT" date="2026-12-29" time="23:59:00.000" zone="Asia/Almaty">
+    <Visible select="//Group[@name=&quot;Active&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;Ambient&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;OpticalRibs&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;ClockReadout&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;AmbientClock&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;CounterReadout&quot;]" count="0" />
+    <Attribute select="//Group[@name=&quot;AmbientClock&quot;]" target="x" equals="118" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;AmbientClock&quot;]" target="y" equals="97.82" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;AmbientClock&quot;]" target="scaleX" equals="0.73" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;AmbientClock&quot;]" target="scaleY" equals="0.73" epsilon="0.0001" />
+    <Resources select="//Group[@name=&quot;AmbientClock&quot;]//Group[@name=&quot;HourPair&quot;]//Image" equals="verge_pair_23" />
+    <Resources select="//Group[@name=&quot;AmbientClock&quot;]//Group[@name=&quot;MinutePair&quot;]//Image" equals="verge_pair_59" />
+    <Attribute select="//Group[@name=&quot;AmbientHour&quot;]" target="angle" equals="359.5" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;AmbientMinute&quot;]" target="angle" equals="354" epsilon="0.0001" />
+    <Visible select="//Group[@name=&quot;FieldSample&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;CountdownMask&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;HubPulse&quot;]" count="0" />
+  </Scenario>
+  <Scenario id="9-ACTIVE" mode="ACTIVE" date="2026-12-29" time="22:42:01.200" zone="Asia/Almaty">
+    <Visible select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;Ambient&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;OpticalRibs&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;ClockReadout&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;AmbientClock&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;CounterReadout&quot;]" count="1" />
+    <Attribute select="//Group[@name=&quot;ClockReadout&quot;]" target="x" equals="118" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;ClockReadout&quot;]" target="y" equals="89.78999999999999" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;ClockReadout&quot;]" target="scaleX" equals="0.73" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;ClockReadout&quot;]" target="scaleY" equals="0.73" epsilon="0.0001" />
+    <Resources select="//Group[@name=&quot;ClockReadout&quot;]//Group[@name=&quot;HourPair&quot;]//Image" equals="verge_pair_22" />
+    <Resources select="//Group[@name=&quot;ClockReadout&quot;]//Group[@name=&quot;MinutePair&quot;]//Image" equals="verge_pair_42" />
+    <Attribute select="//Group[@name=&quot;HourHand&quot;]" target="angle" equals="321.01" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;MinuteHand&quot;]" target="angle" equals="252" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]" target="x" equals="0" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]" target="y" equals="0" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]" target="scaleX" equals="1" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]" target="scaleY" equals="1" epsilon="0.0001" />
+    <Resources select="//Group[@name=&quot;CountdownMask&quot;]//Image" equals="verge_count_59" />
+    <Resources select="//Group[@name=&quot;FieldSample&quot;]//Image" equals="verge_field_4" />
+    <Attribute select="//Group[@name=&quot;OpticalRibs&quot;]" target="angle" equals="252" epsilon="0.0001" />
+    <Visible select="//Group[@name=&quot;WaveLeft&quot;]" count="1" />
+    <Attribute select="//Group[@name=&quot;WaveLeft&quot;]" target="angle" equals="75.72000000000003" epsilon="0.0001" />
+    <Visible select="//Group[@name=&quot;WaveRight&quot;]" count="1" />
+    <Attribute select="//Group[@name=&quot;WaveRight&quot;]" target="angle" equals="428.52" epsilon="0.0001" />
+    <Visible select="//Group[@name=&quot;HubPulse&quot;]" count="1" />
+    <Attribute select="//Group[@name=&quot;HubPulse&quot;]" target="angle" equals="252" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]/PartImage[Image[@resource=&quot;verge_sphere_l&quot;]]" target="x" equals="203.48" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]/PartImage[Image[@resource=&quot;verge_sphere_r&quot;]]" target="x" equals="250.52" epsilon="0.0001" />
+    <Resources select="//Group[@name=&quot;ClockReadout&quot;]//Group[@name=&quot;WeekdayMask&quot;]//Image" equals="verge_week_3" />
+    <Resources select="//Group[@name=&quot;ClockReadout&quot;]//Group[@name=&quot;DayMask&quot;]//Image" equals="verge_day_29" />
+  </Scenario>
+  <Scenario id="9-AMBIENT" mode="AMBIENT" date="2026-12-29" time="22:42:01.200" zone="Asia/Almaty">
+    <Visible select="//Group[@name=&quot;Active&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;Ambient&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;OpticalRibs&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;ClockReadout&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;AmbientClock&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;CounterReadout&quot;]" count="0" />
+    <Attribute select="//Group[@name=&quot;AmbientClock&quot;]" target="x" equals="118" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;AmbientClock&quot;]" target="y" equals="97.82" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;AmbientClock&quot;]" target="scaleX" equals="0.73" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;AmbientClock&quot;]" target="scaleY" equals="0.73" epsilon="0.0001" />
+    <Resources select="//Group[@name=&quot;AmbientClock&quot;]//Group[@name=&quot;HourPair&quot;]//Image" equals="verge_pair_22" />
+    <Resources select="//Group[@name=&quot;AmbientClock&quot;]//Group[@name=&quot;MinutePair&quot;]//Image" equals="verge_pair_42" />
+    <Attribute select="//Group[@name=&quot;AmbientHour&quot;]" target="angle" equals="321.0" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;AmbientMinute&quot;]" target="angle" equals="252" epsilon="0.0001" />
+    <Visible select="//Group[@name=&quot;FieldSample&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;CountdownMask&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;HubPulse&quot;]" count="0" />
+  </Scenario>
+  <Scenario id="10-ACTIVE" mode="ACTIVE" date="2026-12-29" time="22:42:01.500" zone="Asia/Almaty">
+    <Visible select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;Ambient&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;OpticalRibs&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;ClockReadout&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;AmbientClock&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;CounterReadout&quot;]" count="1" />
+    <Attribute select="//Group[@name=&quot;ClockReadout&quot;]" target="x" equals="118" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;ClockReadout&quot;]" target="y" equals="89.78999999999999" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;ClockReadout&quot;]" target="scaleX" equals="0.73" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;ClockReadout&quot;]" target="scaleY" equals="0.73" epsilon="0.0001" />
+    <Resources select="//Group[@name=&quot;ClockReadout&quot;]//Group[@name=&quot;HourPair&quot;]//Image" equals="verge_pair_22" />
+    <Resources select="//Group[@name=&quot;ClockReadout&quot;]//Group[@name=&quot;MinutePair&quot;]//Image" equals="verge_pair_42" />
+    <Attribute select="//Group[@name=&quot;HourHand&quot;]" target="angle" equals="321.0125" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;MinuteHand&quot;]" target="angle" equals="252" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]" target="x" equals="0" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]" target="y" equals="0" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]" target="scaleX" equals="1" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]" target="scaleY" equals="1" epsilon="0.0001" />
+    <Resources select="//Group[@name=&quot;CountdownMask&quot;]//Image" equals="verge_count_59" />
+    <Resources select="//Group[@name=&quot;FieldSample&quot;]//Image" equals="verge_field_6" />
+    <Attribute select="//Group[@name=&quot;OpticalRibs&quot;]" target="angle" equals="252" epsilon="0.0001" />
+    <Visible select="//Group[@name=&quot;WaveLeft&quot;]" count="1" />
+    <Attribute select="//Group[@name=&quot;WaveLeft&quot;]" target="angle" equals="76.64999999999999" epsilon="0.0001" />
+    <Visible select="//Group[@name=&quot;WaveRight&quot;]" count="1" />
+    <Attribute select="//Group[@name=&quot;WaveRight&quot;]" target="angle" equals="427.65000000000003" epsilon="0.0001" />
+    <Visible select="//Group[@name=&quot;HubPulse&quot;]" count="0" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]/PartImage[Image[@resource=&quot;verge_sphere_l&quot;]]" target="x" equals="203.6" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]/PartImage[Image[@resource=&quot;verge_sphere_r&quot;]]" target="x" equals="250.4" epsilon="0.0001" />
+    <Resources select="//Group[@name=&quot;ClockReadout&quot;]//Group[@name=&quot;WeekdayMask&quot;]//Image" equals="verge_week_3" />
+    <Resources select="//Group[@name=&quot;ClockReadout&quot;]//Group[@name=&quot;DayMask&quot;]//Image" equals="verge_day_29" />
+  </Scenario>
+  <Scenario id="10-AMBIENT" mode="AMBIENT" date="2026-12-29" time="22:42:01.500" zone="Asia/Almaty">
+    <Visible select="//Group[@name=&quot;Active&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;Ambient&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;OpticalRibs&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;ClockReadout&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;AmbientClock&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;CounterReadout&quot;]" count="0" />
+    <Attribute select="//Group[@name=&quot;AmbientClock&quot;]" target="x" equals="118" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;AmbientClock&quot;]" target="y" equals="97.82" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;AmbientClock&quot;]" target="scaleX" equals="0.73" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;AmbientClock&quot;]" target="scaleY" equals="0.73" epsilon="0.0001" />
+    <Resources select="//Group[@name=&quot;AmbientClock&quot;]//Group[@name=&quot;HourPair&quot;]//Image" equals="verge_pair_22" />
+    <Resources select="//Group[@name=&quot;AmbientClock&quot;]//Group[@name=&quot;MinutePair&quot;]//Image" equals="verge_pair_42" />
+    <Attribute select="//Group[@name=&quot;AmbientHour&quot;]" target="angle" equals="321.0" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;AmbientMinute&quot;]" target="angle" equals="252" epsilon="0.0001" />
+    <Visible select="//Group[@name=&quot;FieldSample&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;CountdownMask&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;HubPulse&quot;]" count="0" />
+  </Scenario>
+  <Scenario id="11-ACTIVE" mode="ACTIVE" date="2026-12-29" time="22:42:01.750" zone="Asia/Almaty">
+    <Visible select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;Ambient&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;OpticalRibs&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;ClockReadout&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;AmbientClock&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;CounterReadout&quot;]" count="1" />
+    <Attribute select="//Group[@name=&quot;ClockReadout&quot;]" target="x" equals="118" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;ClockReadout&quot;]" target="y" equals="89.78999999999999" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;ClockReadout&quot;]" target="scaleX" equals="0.73" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;ClockReadout&quot;]" target="scaleY" equals="0.73" epsilon="0.0001" />
+    <Resources select="//Group[@name=&quot;ClockReadout&quot;]//Group[@name=&quot;HourPair&quot;]//Image" equals="verge_pair_22" />
+    <Resources select="//Group[@name=&quot;ClockReadout&quot;]//Group[@name=&quot;MinutePair&quot;]//Image" equals="verge_pair_42" />
+    <Attribute select="//Group[@name=&quot;HourHand&quot;]" target="angle" equals="321.01458333333335" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;MinuteHand&quot;]" target="angle" equals="252" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]" target="x" equals="0" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]" target="y" equals="0" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]" target="scaleX" equals="1" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]" target="scaleY" equals="1" epsilon="0.0001" />
+    <Resources select="//Group[@name=&quot;CountdownMask&quot;]//Image" equals="verge_count_59" />
+    <Resources select="//Group[@name=&quot;FieldSample&quot;]//Image" equals="verge_field_7" />
+    <Attribute select="//Group[@name=&quot;OpticalRibs&quot;]" target="angle" equals="252" epsilon="0.0001" />
+    <Visible select="//Group[@name=&quot;WaveLeft&quot;]" count="1" />
+    <Attribute select="//Group[@name=&quot;WaveLeft&quot;]" target="angle" equals="77.42500000000001" epsilon="0.0001" />
+    <Visible select="//Group[@name=&quot;WaveRight&quot;]" count="1" />
+    <Attribute select="//Group[@name=&quot;WaveRight&quot;]" target="angle" equals="426.925" epsilon="0.0001" />
+    <Visible select="//Group[@name=&quot;HubPulse&quot;]" count="0" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]/PartImage[Image[@resource=&quot;verge_sphere_l&quot;]]" target="x" equals="203.7" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;CounterReadout&quot;]/PartImage[Image[@resource=&quot;verge_sphere_r&quot;]]" target="x" equals="250.3" epsilon="0.0001" />
+    <Resources select="//Group[@name=&quot;ClockReadout&quot;]//Group[@name=&quot;WeekdayMask&quot;]//Image" equals="verge_week_3" />
+    <Resources select="//Group[@name=&quot;ClockReadout&quot;]//Group[@name=&quot;DayMask&quot;]//Image" equals="verge_day_29" />
+  </Scenario>
+  <Scenario id="11-AMBIENT" mode="AMBIENT" date="2026-12-29" time="22:42:01.750" zone="Asia/Almaty">
+    <Visible select="//Group[@name=&quot;Active&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;Ambient&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;OpticalRibs&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;ClockReadout&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;AmbientClock&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;CounterReadout&quot;]" count="0" />
+    <Attribute select="//Group[@name=&quot;AmbientClock&quot;]" target="x" equals="118" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;AmbientClock&quot;]" target="y" equals="97.82" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;AmbientClock&quot;]" target="scaleX" equals="0.73" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;AmbientClock&quot;]" target="scaleY" equals="0.73" epsilon="0.0001" />
+    <Resources select="//Group[@name=&quot;AmbientClock&quot;]//Group[@name=&quot;HourPair&quot;]//Image" equals="verge_pair_22" />
+    <Resources select="//Group[@name=&quot;AmbientClock&quot;]//Group[@name=&quot;MinutePair&quot;]//Image" equals="verge_pair_42" />
+    <Attribute select="//Group[@name=&quot;AmbientHour&quot;]" target="angle" equals="321.0" epsilon="0.0001" />
+    <Attribute select="//Group[@name=&quot;AmbientMinute&quot;]" target="angle" equals="252" epsilon="0.0001" />
+    <Visible select="//Group[@name=&quot;FieldSample&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;CountdownMask&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;HubPulse&quot;]" count="0" />
+  </Scenario>
+  <Scenario id="hide-date" mode="ACTIVE" date="2026-12-29" time="10:08:31.600" zone="Asia/Almaty">
+    <Set name="CONFIGURATION.date" type="string" value="hidden" />
+    <Visible select="//Group[@name=&quot;ClockReadout&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;DateStamp&quot;]" count="0" />
+    <Visible select="//Group[@name=&quot;CounterReadout&quot;]" count="1" />
+  </Scenario>
+  <Scenario id="hide-counter" mode="ACTIVE" date="2026-12-29" time="10:08:31.600" zone="Asia/Almaty">
+    <Set name="CONFIGURATION.counter" type="string" value="hidden" />
+    <Visible select="//Group[@name=&quot;ClockReadout&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;DateStamp&quot;]" count="1" />
+    <Visible select="//Group[@name=&quot;CounterReadout&quot;]" count="0" />
+  </Scenario>
+</WffContract>

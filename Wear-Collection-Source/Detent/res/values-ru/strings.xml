@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="palette">Отделка</string>
+  <string name="carbon">Карбон</string>
+  <string name="atlantic">Атлантик</string>
+  <string name="moss">Мох</string>
+  <string name="provider">Дополнительные данные</string>
+  <string name="palette_extra_palette_bronze">Бронза</string>
+  <string name="palette_extra_palette_petrol">Морская глубина</string>
+  <string name="palette_extra_palette_custom_accents">Свои акценты</string>
+  <string name="accent_palette_label">Свои акценты</string>
+  <string name="accent_palette_original">Авторские цвета</string>
+  <string name="accent_palette_polar">Полярный</string>
+  <string name="accent_palette_ruby">Рубиновое сияние</string>
+  <string name="accent_palette_ivory">Слоновая кость</string>
+  <string name="accent_palette_jade">Нефрит</string>
+</resources>

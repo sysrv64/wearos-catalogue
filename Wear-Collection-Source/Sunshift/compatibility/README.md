@@ -1,0 +1,1 @@
+Regional selection changes the solar reference model. Older precomputed WFF2/3 profiles were retired rather than silently reusing fixed Almaty logic. FastWWF must prove a new profile against the current XML.

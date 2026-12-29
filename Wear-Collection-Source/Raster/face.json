@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "id": "raster",
+  "name": "Raster",
+  "kind": "watchface",
+  "summary": "A scanner continuously prints dot-matrix numerals into solid figures.",
+  "idea": "Each minute begins as a matrix of dots. An orange scan line travels down the dial, printing solid figures in its wake. At the next minute the matrix returns.",
+  "description": "Hours above minutes. Each figure has a custom 9 by 11 array and a matching continuous outline. Watch the line cross the gap between rows at exactly 30 seconds.",
+  "how_to_read": "The upper figures show local hours in 24-hour format; the lower figures show minutes. The orange scan line traverses the two rows over the minute, with the seconds display below.",
+  "motion": "The scan line and independent matching masks are driven by native SECOND_MILLISECOND. At minute rollover the actual hour and minute sprites update and the raster returns to dots.",
+  "aod": "Thin original numeral outlines at the same geometry with the weekday and date; scanner, seconds and optional complication are removed.",
+  "files": {
+    "source": "source/generate.py",
+    "watchface": "res/raw/watchface.xml",
+    "manifest": "AndroidManifest.xml",
+    "picker_preview": "res/drawable-nodpi/preview.png",
+    "asset_generator": "generate-assets.py",
+    "generated_asset_manifest": "generated-assets.json",
+    "readme": "README.md",
+    "runtime_qa": "source/runtime_test.py"
+  },
+  "platform": {
+    "watch_face_format": 2,
+    "min_sdk": 34,
+    "target_sdk": 36,
+    "version_code": 1,
+    "version_name": "1.0"
+  },
+  "package_id": "studio.sysrv.quartet.raster",
+  "original_work_license": "GPL-3.0-or-later",
+  "third_party_licenses": "Doto and Space Mono SIL OFL 1.1; original MIT artwork source notice retained.",
+  "editor": {
+    "settings": [
+      {
+        "id": "palette",
+        "label": "Ink palette",
+        "type": "ColorConfiguration",
+        "default": "original",
+        "options": [
+          {
+            "id": "original",
+            "label": "Original",
+            "colors": "#F4F4EE #FF4919 #BCBCB9 #88898B"
+          },
+          {
+            "id": "snow",
+            "label": "Cool cyan",
+            "colors": "#EBF6FF #73C4FD #B7C8D5 #8396A5"
+          },
+          {
+            "id": "acid",
+            "label": "Acid lime",
+            "colors": "#F1F6DF #C8F94B #BBC4A8 #8A9975"
+          },
+          {
+            "id": "paper",
+            "label": "Paper",
+            "colors": "#FFF5DD #F3BC66 #CDC2AE #A19580"
+          },
+          {
+            "id": "rose",
+            "label": "Rose",
+            "colors": "#FFF0F7 #F688B4 #D6B9CB #A18C9D"
+          },
+          {
+            "id": "orchid",
+            "label": "Orchid",
+            "colors": "#F2EAFF #C7A0FA #C9BCD9 #9A89AE"
+          },
+          {
+            "id": "mono",
+            "label": "Mono",
+            "colors": "#F5F5F5 #C6C6C6 #B8B8B8 #8E8E8E"
+          }
+        ]
+      }
+    ],
+    "complication_slots": [
+      {
+        "slot_id": "1",
+        "label": "Optional reading",
+        "supported_types": [
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "300",
+          "y": "34",
+          "width": "60",
+          "height": "20"
+        },
+        "bounds": {
+          "type": "BoundingRoundBox",
+          "x": "0",
+          "y": "0",
+          "width": "60",
+          "height": "20",
+          "cornerRadius": "10"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      },
+      {
+        "slot_id": "2",
+        "label": "Top left optional reading",
+        "supported_types": [
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "120",
+          "y": "34",
+          "width": "60",
+          "height": "20"
+        },
+        "bounds": {
+          "type": "BoundingRoundBox",
+          "x": "0",
+          "y": "0",
+          "width": "60",
+          "height": "20",
+          "cornerRadius": "10"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      },
+      {
+        "slot_id": "3",
+        "label": "Bottom left optional reading",
+        "supported_types": [
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "120",
+          "y": "426",
+          "width": "60",
+          "height": "20"
+        },
+        "bounds": {
+          "type": "BoundingRoundBox",
+          "x": "0",
+          "y": "0",
+          "width": "60",
+          "height": "20",
+          "cornerRadius": "10"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      },
+      {
+        "slot_id": "4",
+        "label": "Bottom right optional reading",
+        "supported_types": [
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "300",
+          "y": "426",
+          "width": "60",
+          "height": "20"
+        },
+        "bounds": {
+          "type": "BoundingRoundBox",
+          "x": "0",
+          "y": "0",
+          "width": "60",
+          "height": "20",
+          "cornerRadius": "10"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      }
+    ]
+  },
+  "implementation": {
+    "format": "Native WFF 2; same scene syntax validated on versions 2–5.",
+    "runtime_data": "Uses live HOUR_0_23, MINUTE, SECOND, SECOND_MILLISECOND, DAY and DAY_OF_WEEK. The default provider is empty.",
+    "preview": "Source-derived host composition; not a device screenshot."
+  },
+  "references": [
+    "https://intl.nothing.tech/collections/watches",
+    "https://us.nothing.tech/products/cmf-watch-3-pro",
+    "https://nothing.community/d/37556",
+    "https://www.purepc.pl/cmf-watch-3-pro-test-recenzja-opinia?page=0,1",
+    "https://www.purepc.pl/image/minirecenzje/2025/09/03_test_smartwatcha_cmf_watch_3_pro_solidny_zegarek_z_mocna_bateria_nie_zabraklo_jednak_kilku_drobnych_mankamentow_5_b.jpg",
+    "https://nothing.community/d/47268-community-review-cmf-watch-3-pro-3rd-time-lucky",
+    "https://nothing.community/d/44881-review-cmf-watch-3-pro-plastic-outside-consistent-inside",
+    "https://nothing.community/en/d/57714-cmf-watch-3-pro-review",
+    "https://checkout.nothing.tech/pages/brand-assets",
+    "https://github.com/oliverlalan/Doto",
+    "https://github.com/googlefonts/spacemono"
+  ],
+  "development": {
+    "edit": "Modify source/generate.py and source/render.py; source/glyphs.json and source/letters.json retain the original exact contours and bitmaps. Run python3 source/generate.py then python3 generate-assets.py.",
+    "test": "python3 source/runtime_test.py; semantic fixture: compatibility/raster-contract.xml"
+  },
+  "preview_time": "20:48:30",
+  "time_format": "24h",
+  "author": "kerneldroid (sysrv64)"
+}

@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "downloads": [
+    {
+      "family": "Google Sans Flex 5.000",
+      "license": "SIL OFL 1.1",
+      "url": "https://raw.githubusercontent.com/google/fonts/bd8f81ddb5c74d5c8897b36ad88b440266245103/ofl/googlesansflex/GoogleSansFlex%5BROND%2Copsz%2Cslnt%2Cwdth%2Cwght%5D.ttf",
+      "sha256": "a9ac770798857d5e8ac593ced42b22e40a7c08cec98319f92b0eccc2783a77ba",
+      "destinations": [
+        "fonts/GoogleSansFlex.ttf"
+      ],
+      "license_file": "licenses/OFL.txt"
+    },
+    {
+      "family": "Google Sans Medium 14.000",
+      "license": "SIL OFL 1.1",
+      "url": "https://fonts.gstatic.com/s/googlesans/v77/4Ua_rENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrw2IKli.ttf",
+      "sha256": "4d6fb537efc4fd169ff6779cff64b3be9fe375dc8451a03bbcc171ad72f20029",
+      "destinations": [
+        "Passage/res/font/googlesans_medium.ttf"
+      ],
+      "license_file": "Passage/source/OFL.txt"
+    },
+    {
+      "family": "Inter Bold 4.001",
+      "license": "SIL OFL 1.1",
+      "url": "https://unpkg.com/@expo-google-fonts/inter@0.4.2/700Bold/Inter_700Bold.ttf",
+      "sha256": "fbe825cbfc749317f57a1433d3905aa9d3f388732fd29b8e8a36f34845e3bc3e",
+      "destinations": [
+        "Pli/res/font/inter.ttf"
+      ],
+      "license_file": "Pli/source/licenses/inter-OFL.txt",
+      "distribution": "Expo Google Fonts @0.4.2 (rsms Inter source)"
+    },
+    {
+      "family": "Inter (variable Optical size/Weight)",
+      "license": "SIL OFL 1.1",
+      "url": "https://raw.githubusercontent.com/google/fonts/bd8f81ddb5c74d5c8897b36ad88b440266245103/ofl/inter/Inter%5Bopsz,wght%5D.ttf",
+      "sha256": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031",
+      "destinations": [
+        "fonts/Inter.ttf"
+      ],
+      "license_file": "Overlap/licenses/Inter-OFL.txt"
+    }
+  ],
+  "derived": [
+    {
+      "script": "Mitosis/derive-reference-font.py",
+      "args": [
+        "fonts/GoogleSansFlex.ttf",
+        "Mitosis/source/reference/Orbit/res/font/q_lower.ttf"
+      ],
+      "outputs": [
+        {
+          "path": "Mitosis/source/reference/Orbit/res/font/q_lower.ttf",
+          "sha256": "0c125712917057765b33e451a3585e4c3847561c4a01731a5605edba6d5184e1"
+        }
+      ]
+    },
+    {
+      "script": "Ghost-Lap/derive-font-inputs.py",
+      "args": [
+        "fonts/GoogleSansFlex.ttf",
+        "Ghost-Lap/res/font"
+      ],
+      "outputs": [
+        {
+          "path": "Ghost-Lap/res/font/q_clock.ttf",
+          "sha256": "4c6685993a9fb5af7e952955ef1765eaec8f3261ec234617d3292c41b9bc27f0"
+        },
+        {
+          "path": "Ghost-Lap/res/font/q_lower.ttf",
+          "sha256": "2119d2771f01b8b753d2e51b34cd822b05f7f37a115c08a1392fa7945a7f136d"
+        }
+      ]
+    },
+    {
+      "script": "Sunshift/derive-font-inputs.py",
+      "args": [
+        "fonts/GoogleSansFlex.ttf",
+        "Sunshift/res/font"
+      ],
+      "outputs": [
+        {
+          "path": "Sunshift/res/font/q_clock.ttf",
+          "sha256": "4c6685993a9fb5af7e952955ef1765eaec8f3261ec234617d3292c41b9bc27f0"
+        },
+        {
+          "path": "Sunshift/res/font/q_lower.ttf",
+          "sha256": "2119d2771f01b8b753d2e51b34cd822b05f7f37a115c08a1392fa7945a7f136d"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,410 @@
+{
+  "schema_version": 1,
+  "id": "nodal",
+  "name": "Nodal",
+  "kind": "watchface",
+  "idea": "Give each hour a standing-wave pattern and make the digits out of the same grains.",
+  "description": "A Chladni-inspired field surrounds four independently updated native time digits. The ring texture changes with the live hour; the fine grain is from original glyph outlines.",
+  "summary": "Chladni-inspired standing-wave patterns and grain-built digits change with the hour.",
+  "how_to_read": "Read hours on top and minutes below. The warm point on the perimeter marks seconds.",
+  "motion": "The tracer follows seconds and a brief hourly rosette appears behind live digits. The original desktop particle morph is approximated by bounded WFF assets and transforms.",
+  "aod": "Sparse grains trace the numerals and a much dimmer stationary pattern.",
+  "files": {
+    "source": "source/generate.py",
+    "manifest": "AndroidManifest.xml",
+    "guide": "README.md",
+    "watchface": "res/raw/watchface.xml",
+    "readme": "README.md",
+    "picker_preview": "res/drawable-nodpi/preview.png",
+    "asset_generator": "generate-assets.py",
+    "generated_asset_manifest": "generated-assets.json"
+  },
+  "concept_number": 9,
+  "references": [
+    "https://sciencedemonstrations.fas.harvard.edu/presentations/chladni-plates",
+    "https://www.acs.psu.edu/drussell/demos/membranecircle/circle.html"
+  ],
+  "platform": {
+    "format": "WFF 4",
+    "min_sdk": 36,
+    "target_sdk": 36,
+    "distribution": "Test-signed resource-only APK"
+  },
+  "package": "studio.sysrv.quartet.nodal",
+  "implementation": {
+    "type": "Digital",
+    "description": "Original C++ treats each hour as a 152,000-grain Bessel-mode particle shell; four separately rendered 16,100-grain glyphs follow the live clock. The warm tracer and particle rosette are generated directly by the original renderer. All 12 membrane-order assets, 10 digits and dim grain outlines are rendered with supersampling. True live hour, minute and seconds, both 12/24h. On hour rollover the original particle rosette appears while actual digits fade and recover.",
+    "limitations": "The watch uses deterministic sampled particle assets, not a general real-time particle solver. The field rotates with live seconds; on hour change a native fade/rosette approximates the complete C++ grain morph, preserving a readable live time. Ambient keeps the original sparse tone and outline geometry and does not animate the seconds.",
+    "source": "source/generate.py",
+    "wff": "res/raw/watchface.xml",
+    "test_apk": "Nodal.apk",
+    "preview_basis": "Rendered from the same runtime image layers and time angles; not a device screenshot.",
+    "visual_revision": "Authentic original C++ renderer isolated into reusable live WFF layers at 2x supersampling.",
+    "configuration": {
+      "editor": "Native Wear OS WFF editor",
+      "list_configurations": [
+        {
+          "id": "field_color",
+          "label": "Field colour",
+          "default": "original",
+          "options": [
+            {
+              "id": "original",
+              "label": "Original spectrum"
+            },
+            {
+              "id": "ice",
+              "label": "Ice blue"
+            },
+            {
+              "id": "amber",
+              "label": "Amber"
+            }
+          ]
+        },
+        {
+          "id": "density",
+          "label": "Particle field",
+          "default": "full",
+          "options": [
+            {
+              "id": "full",
+              "label": "Full field"
+            },
+            {
+              "id": "quiet",
+              "label": "Quiet field"
+            },
+            {
+              "id": "none",
+              "label": "Digits only"
+            }
+          ]
+        },
+        {
+          "id": "tracer",
+          "label": "Seconds tracer",
+          "default": "on",
+          "options": [
+            {
+              "id": "on",
+              "label": "On"
+            },
+            {
+              "id": "off",
+              "label": "Off"
+            }
+          ]
+        },
+        {
+          "id": "hour_effect",
+          "label": "Hour change",
+          "default": "on",
+          "options": [
+            {
+              "id": "on",
+              "label": "Particle rosette"
+            },
+            {
+              "id": "off",
+              "label": "Instant change"
+            }
+          ]
+        },
+        {
+          "id": "field_motion",
+          "label": "Field motion",
+          "default": "live",
+          "options": [
+            {
+              "id": "live",
+              "label": "Rotating"
+            },
+            {
+              "id": "still",
+              "label": "Stationary"
+            }
+          ]
+        }
+      ],
+      "combinations": 72,
+      "default_visuals": "Unchanged revised 1.1 default active/AOD resource bytes and default proofs."
+    },
+    "customization_previews": [
+      "previews/custom_amber.png",
+      "previews/custom_digits_only.png",
+      "previews/custom_ice_aod.png",
+      "previews/custom_ice_quiet.png"
+    ],
+    "data_complications": {
+      "native_editor": true,
+      "slots": [
+        {
+          "slot_id": 101,
+          "display_name": "Upper data",
+          "bounds": [
+            180,
+            54,
+            120,
+            48
+          ],
+          "types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "GOAL_PROGRESS",
+            "EMPTY"
+          ],
+          "default": "EMPTY"
+        },
+        {
+          "slot_id": 102,
+          "display_name": "Lower data",
+          "bounds": [
+            180,
+            386,
+            120,
+            48
+          ],
+          "types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "GOAL_PROGRESS",
+            "EMPTY"
+          ],
+          "default": "EMPTY"
+        }
+      ],
+      "provider_text": "Actual Wear OS COMPLICATION.TEXT or numeric RANGED_VALUE/GOAL_PROGRESS value fallback without invented units",
+      "provider_icon": "Provider monochrome icon (ambient variant preferred in AOD); generic Material Symbols monitoring fallback if no icon",
+      "font": "SYNC_TO_DEVICE",
+      "default": "Empty slots preserve original dial",
+      "fixture_proofs": [
+        "previews/data_fixture_active.png",
+        "previews/data_fixture_ambient.png"
+      ],
+      "fixture_note": "Explicitly simulated layout values only. Not live watch readings or APK defaults."
+    }
+  },
+  "original_desktop_demo": {
+    "from": "09:59",
+    "to": "10:00",
+    "fps": 60,
+    "duration_seconds": 11.2,
+    "particles": 216400
+  },
+  "original_brief": {
+    "idea": "Give each hour a standing-wave pattern and make the digits out of the same grains.",
+    "description": "A Chladni-inspired field surrounds four digit shapes. The outer pattern uses circular modes. The grain targets inside the clock are deliberately drawn.",
+    "how_to_read": "Read hours on top and minutes below. The warm point on the perimeter marks seconds.",
+    "motion": "At the hour change, the digits briefly gather into a rosette. The surrounding pattern changes from nine repeats to ten.",
+    "aod": "Sparse grains trace the numerals and a much dimmer stationary pattern.",
+    "development": {
+      "edit": "Change before and after in seed(), the two Wave constructors and the timing in Paint::draw. mode.h supplies the radial modes.",
+      "command_from_root": "bash Ideas/09-Nodal/source/render.sh --video",
+      "next_step": "Derive the four target digits and wave orders from a supplied time instead of the scripted hour change.",
+      "test": "Verify 09:59 to 10:00 first. Then test 23:59 to 00:00 and inspect thin digits at watch size."
+    },
+    "references": [
+      "https://sciencedemonstrations.fas.harvard.edu/presentations/chladni-plates",
+      "https://www.acs.psu.edu/drussell/demos/membranecircle/circle.html"
+    ],
+    "demo": {
+      "from": "09:59",
+      "to": "10:00",
+      "fps": 60,
+      "duration_seconds": 11.2,
+      "particles": 216400
+    }
+  },
+  "package_id": "studio.sysrv.quartet.nodal",
+  "development": {
+    "edit": "Edit source/generate.py or the declarative WFF XML. Read the project README for dependencies and resource regeneration.",
+    "command_from_root": "cd Nodal && python3 source/generate.py",
+    "next_step": "After changing the source, rebuild Nodal with the collection build.py and validate on a watch.",
+    "test": "Verify 09:59 to 10:00 first. Then test 23:59 to 00:00 and inspect thin digits at watch size."
+  },
+  "preview_note": "The supplied PNGs are source-derived render proofs with fixture data, not screenshots from a physical watch.",
+  "version": "1.3",
+  "revision": "1.3 — native palettes, editor customization and live data slots",
+  "editor": {
+    "native_watch_face_editor": true,
+    "settings": [
+      {
+        "id": "field_color",
+        "label": "Field colour",
+        "type": "ListConfiguration",
+        "default": "original",
+        "options": [
+          {
+            "id": "original",
+            "label": "Original spectrum"
+          },
+          {
+            "id": "ice",
+            "label": "Ice blue"
+          },
+          {
+            "id": "amber",
+            "label": "Amber"
+          },
+          {
+            "id": "orchid",
+            "label": "Orchid field"
+          },
+          {
+            "id": "copper",
+            "label": "Copper field"
+          }
+        ]
+      },
+      {
+        "id": "density",
+        "label": "Particle field",
+        "type": "ListConfiguration",
+        "default": "full",
+        "options": [
+          {
+            "id": "full",
+            "label": "Full field"
+          },
+          {
+            "id": "quiet",
+            "label": "Quiet field"
+          },
+          {
+            "id": "none",
+            "label": "Digits only"
+          }
+        ]
+      },
+      {
+        "id": "tracer",
+        "label": "Seconds tracer",
+        "type": "ListConfiguration",
+        "default": "on",
+        "options": [
+          {
+            "id": "on",
+            "label": "On"
+          },
+          {
+            "id": "off",
+            "label": "Off"
+          }
+        ]
+      },
+      {
+        "id": "hour_effect",
+        "label": "Hour change",
+        "type": "ListConfiguration",
+        "default": "on",
+        "options": [
+          {
+            "id": "on",
+            "label": "Particle rosette"
+          },
+          {
+            "id": "off",
+            "label": "Instant change"
+          }
+        ]
+      },
+      {
+        "id": "field_motion",
+        "label": "Field motion",
+        "type": "ListConfiguration",
+        "default": "live",
+        "options": [
+          {
+            "id": "live",
+            "label": "Rotating"
+          },
+          {
+            "id": "still",
+            "label": "Stationary"
+          }
+        ]
+      }
+    ],
+    "complication_slots": [
+      {
+        "slot_id": "101",
+        "label": "Upper data",
+        "supported_types": [
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "MONOCHROMATIC_IMAGE",
+          "GOAL_PROGRESS",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "180",
+          "y": "54",
+          "width": "120",
+          "height": "48"
+        },
+        "bounds": {
+          "type": "BoundingRoundBox",
+          "x": "0",
+          "y": "0",
+          "width": "120",
+          "height": "48",
+          "cornerRadius": "24.0"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      },
+      {
+        "slot_id": "102",
+        "label": "Lower data",
+        "supported_types": [
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "MONOCHROMATIC_IMAGE",
+          "GOAL_PROGRESS",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "180",
+          "y": "386",
+          "width": "120",
+          "height": "48"
+        },
+        "bounds": {
+          "type": "BoundingRoundBox",
+          "x": "0",
+          "y": "0",
+          "width": "120",
+          "height": "48",
+          "cornerRadius": "24.0"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      }
+    ]
+  },
+  "data_sources": {
+    "provider_selection": "Wear OS native editor complication provider selection; availability depends on device and installed providers.",
+    "sample_values": "Software proof fixture only; runtime never fabricates provider readings."
+  },
+  "distribution": "Buildable source tree; APK and authored render proofs are provided separately.",
+  "original_work_license": "GPL-3.0-or-later",
+  "third_party_licenses": "See ../../Licenses/README.md",
+  "palette_upgrade": {
+    "authored_palette_options": 4,
+    "native_role_bindings": 0,
+    "native_control": null,
+    "native_roles": [],
+    "custom_mode": false,
+    "artwork_mode": "Authored native HSB/color variants; no added raster copies or inferred RGB editing."
+  },
+  "author": "kerneldroid (sysrv64)"
+}

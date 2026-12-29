@@ -1,0 +1,307 @@
+{
+  "schema_version": 1,
+  "id": "ghost-lap",
+  "name": "Ghost Lap",
+  "kind": "watchface",
+  "idea": "Race your own step count from the same time yesterday.",
+  "description": "The lime lane is today’s actual sensor step count. The blue ghost is explicitly labelled PACE: a linear target from midnight proportional to the user’s real STEP_GOAL. WFF 4 does not expose yesterday’s time-aligned history. No historical steps are fabricated. The badge reports the difference from the pace target. Both lanes clamp visually at the goal; the text still shows real steps above the goal.",
+  "summary": "A step-count racer compares today’s actual steps with a time-based pace toward your daily goal.",
+  "how_to_read": "Lime lane tracks actual steps; blue lane tracks expected steps by the same minutes elapsed today. Read the difference and centralized clock.",
+  "motion": "Live rails update with native step count and elapsed local time; lead badge reflects the actual gap and runner gait alternates at second cadence. The native AOD hides runner animation.",
+  "aod": "Original muted custom digits/date, current steps with shoe icon, dim tracks and endpoint dots. No checkered flag, pace count or lead badge.",
+  "files": {
+    "source": "source/generate.py",
+    "watchface": "res/raw/watchface.xml",
+    "guide": "README.md",
+    "readme": "README.md",
+    "manifest": "AndroidManifest.xml",
+    "geometry_reference": "source/original-concept.cjs",
+    "layer_extractor": "source/extract_layers.cjs",
+    "picker_preview": "res/drawable-nodpi/preview.png",
+    "asset_generator": "generate-assets.py",
+    "generated_asset_manifest": "generated-assets.json"
+  },
+  "concept_number": 11,
+  "development": {
+    "edit": "Edit source/generate.py or the declarative WFF XML. Read the project README for dependencies and resource regeneration.",
+    "command_from_root": "cd Ghost-Lap && python3 source/generate.py .",
+    "next_step": "After changing the source, rebuild Ghost-Lap with the collection build.py and validate on a watch.",
+    "test": "Check the pass near 4.2 seconds. Verify the final lead of 762 steps, then try a tie and a count above 10,000."
+  },
+  "references": [
+    "https://design.samsung.com/global/contents/galaxy-watch-8/",
+    "https://design.samsung.com/global/contents/view/one-ui-9-watch"
+  ],
+  "original_concept": "Race your own step count from the same time yesterday.",
+  "implementation": {
+    "format": "WFF 4 / API 36",
+    "description": "The lime lane is today’s actual sensor step count. The blue ghost is explicitly labelled PACE: a linear target from midnight proportional to the user’s real STEP_GOAL. WFF 4 does not expose yesterday’s time-aligned history. No historical steps are fabricated. The badge reports the difference from the pace target. Both lanes clamp visually at the goal; the text still shows real steps above the goal.",
+    "preview": "Host-rendered proofs compositing the same actual WFF resource layers and geometry at 960px/480px. Comparison includes original concept, prior WFF and current revision; no watch capture.",
+    "runtime_verification": "No physical device or emulator tested.",
+    "locale": "Intentional English/Gregorian dial labels and numeric formatting (en_US), independent of device language; device-local time and date remain live.",
+    "visual_revision": "Source-faithful revision: original SVG-defined square time glyphs, perforated mesh dial/gradients, checkered finish, segmented gradient rails and native dynamic contrasting ticks, original shoe/clock and two-phase runner sprites, live step and pace computation, active-only lead badge, original sparse ambient contours and today steps. PACE is goal-proportional elapsed day, never claimed as actual yesterday.",
+    "revision": 4,
+    "customization": [
+      {
+        "id": "palette",
+        "label": "Palette",
+        "default": "lime",
+        "choices": {
+          "lime": "Lime / Ice (original)",
+          "ember": "Ember / Sky",
+          "mint": "Mint / Violet"
+        }
+      },
+      {
+        "id": "mode",
+        "label": "Track mode",
+        "default": "race",
+        "choices": {
+          "race": "Race the pace",
+          "solo": "Solo steps (hide pace lane and lead badge; center actual steps)"
+        }
+      },
+      {
+        "id": "goal",
+        "label": "Daily step goal",
+        "default": "system",
+        "choices": {
+          "system": "Current watch goal",
+          "goal5": "5,000 steps",
+          "goal75": "7,500 steps",
+          "goal10": "10,000 steps",
+          "goal15": "15,000 steps"
+        }
+      }
+    ],
+    "customization_validation": "Native WFF4 ListConfiguration with actual referenced branches and live data; default active/AOD host proof pixel-identical to revision 2. Alternate proofs are host-side, not device captures.",
+    "complications": [
+      {
+        "slot_id": 1,
+        "label": "Optional data",
+        "default": "EMPTY",
+        "supported_types": [
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "bounds": "bottom center below lead badge",
+        "ambient": "hidden, preserving original low-ink AOD",
+        "source": "Selectable installed Wear OS complication providers; actual provider text/icon (generic monitoring fallback when image absent); ranged value displays provider text or numeric value without invented units; system font supports multilingual provider data."
+      }
+    ],
+    "provider_proof_note": "Host-only visual fixture using a sample provider value of 72%; not real sensor or device data."
+  },
+  "concept_reference": {
+    "idea": "Race your own step count from the same time yesterday.",
+    "description": "Two runners share a common finish line. The outer lime lane shows today's progress toward 10,000 steps. The inner blue lane shows how far you had walked by this time yesterday. Both series are simulated.",
+    "how_to_read": "Read the time in the center and the step counts above it. The lower badge gives the gap in steps and indicates which day leads.",
+    "motion": "The runners move apart radially as they pass. The badge changes from blue to lime when today's runner takes the lead. The preview compresses about eight minutes into a short race.",
+    "aod": "Thin arcs and two endpoint dots keep the comparison visible. The time, date and today's count stay on screen."
+  },
+  "original_brief": {
+    "idea": "Race your own step count from the same time yesterday.",
+    "description": "Two runners share a common finish line. The outer lime lane shows today's progress toward 10,000 steps. The inner blue lane shows how far you had walked by this time yesterday. Both series are simulated.",
+    "how_to_read": "Read the time in the center and the step counts above it. The lower badge gives the gap in steps and indicates which day leads.",
+    "motion": "The runners move apart radially as they pass. The badge changes from blue to lime when today's runner takes the lead. The preview compresses about eight minutes into a short race.",
+    "aod": "Thin arcs and two endpoint dots keep the comparison visible. The time, date and today's count stay on screen.",
+    "development": {
+      "edit": "Edit frame() for the two step histories, rail() for the lanes, runner() for the stride and time() for the minute wheel.",
+      "command_from_root": "bash Ideas/11-Ghost-Lap/source/render.sh --video",
+      "next_step": "Replace the example counts with time-aligned daily samples and define how to display a missing day or a second lap.",
+      "test": "Check the pass near 4.2 seconds. Verify the final lead of 762 steps, then try a tie and a count above 10,000."
+    },
+    "references": [
+      "https://design.samsung.com/global/contents/galaxy-watch-8/",
+      "https://design.samsung.com/global/contents/view/one-ui-9-watch"
+    ],
+    "demo": {
+      "from": "10:00",
+      "to": "10:08",
+      "fps": 60,
+      "duration_seconds": 13,
+      "goal_steps": 10000,
+      "final_steps_today": 6248,
+      "final_steps_yesterday": 5486
+    }
+  },
+  "package_id": "studio.sysrv.quartet.ghostlap",
+  "platform": {
+    "format": "WFF 4",
+    "min_sdk": 36,
+    "target_sdk": 36,
+    "distribution": "Test-signed resource-only APK",
+    "version_code": 5,
+    "version_name": "1.3.1"
+  },
+  "preview_note": "The supplied PNGs are source-derived render proofs with fixture data, not screenshots from a physical watch.",
+  "revision": "1.3 — native palettes, editor customization and live data slots",
+  "editor": {
+    "native_watch_face_editor": true,
+    "settings": [
+      {
+        "id": "palette",
+        "label": "Palette",
+        "type": "ListConfiguration",
+        "default": "lime",
+        "options": [
+          {
+            "id": "lime",
+            "label": "Lime / Ice"
+          },
+          {
+            "id": "ember",
+            "label": "Ember / Sky"
+          },
+          {
+            "id": "mint",
+            "label": "Mint / Violet"
+          },
+          {
+            "id": "citrus",
+            "label": "Citrus / rose"
+          },
+          {
+            "id": "ocean",
+            "label": "Ocean / gold"
+          },
+          {
+            "id": "custom_accents",
+            "label": "Custom accents"
+          }
+        ]
+      },
+      {
+        "id": "mode",
+        "label": "Track mode",
+        "type": "ListConfiguration",
+        "default": "race",
+        "options": [
+          {
+            "id": "race",
+            "label": "Race the pace"
+          },
+          {
+            "id": "solo",
+            "label": "Solo steps"
+          }
+        ]
+      },
+      {
+        "id": "goal",
+        "label": "Daily step goal",
+        "type": "ListConfiguration",
+        "default": "system",
+        "options": [
+          {
+            "id": "system",
+            "label": "Watch goal"
+          },
+          {
+            "id": "goal5",
+            "label": "5,000 steps"
+          },
+          {
+            "id": "goal75",
+            "label": "7,500 steps"
+          },
+          {
+            "id": "goal10",
+            "label": "10,000 steps"
+          },
+          {
+            "id": "goal15",
+            "label": "15,000 steps"
+          }
+        ]
+      },
+      {
+        "id": "accent_palette",
+        "label": "Custom accents",
+        "type": "ColorConfiguration",
+        "default": "original",
+        "options": [
+          {
+            "id": "original",
+            "label": "As designed",
+            "colors": "#D6FF36 #64ADFF #F8FBFF #293320 #1E2B3C"
+          },
+          {
+            "id": "ember",
+            "label": "Ember / sky",
+            "colors": "#FFB344 #7DCBFF #FFF6DD #3D2B1A #233C50"
+          },
+          {
+            "id": "marine",
+            "label": "Marine / lilac",
+            "colors": "#71E9D8 #D5A6FF #F0FDFF #173D3D #35274D"
+          },
+          {
+            "id": "rose",
+            "label": "Rose / citrus",
+            "colors": "#FF8CA5 #C7F85C #FFF4F8 #41272D #363E20"
+          },
+          {
+            "id": "frost",
+            "label": "Frost / amber",
+            "colors": "#B7E8FF #FFD27B #EFFAFF #234051 #463920"
+          }
+        ]
+      }
+    ],
+    "complication_slots": [
+      {
+        "slot_id": "1",
+        "label": "Optional data",
+        "supported_types": [
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "177",
+          "y": "392",
+          "width": "126",
+          "height": "33"
+        },
+        "bounds": {
+          "type": "BoundingRoundBox",
+          "x": "0",
+          "y": "0",
+          "width": "126",
+          "height": "33",
+          "cornerRadius": "16.5"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      }
+    ]
+  },
+  "data_sources": {
+    "provider_selection": "Wear OS native editor complication provider selection; availability depends on device and installed providers.",
+    "sample_values": "Software proof fixture only; runtime never fabricates provider readings."
+  },
+  "distribution": "Buildable source tree; APK and authored render proofs are provided separately.",
+  "original_work_license": "GPL-3.0-or-later",
+  "third_party_licenses": "See ../../Licenses/README.md",
+  "palette_upgrade": {
+    "authored_palette_options": 6,
+    "native_role_bindings": 14,
+    "native_control": "accent_palette",
+    "native_roles": [
+      "Today progress",
+      "Goal pace",
+      "Clock",
+      "Progress track",
+      "Pace track"
+    ],
+    "custom_mode": true,
+    "artwork_mode": "Authored native HSB/color variants; no added raster copies or inferred RGB editing."
+  },
+  "author": "kerneldroid (sysrv64)"
+}

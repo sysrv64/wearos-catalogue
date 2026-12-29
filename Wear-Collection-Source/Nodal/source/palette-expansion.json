@@ -1,0 +1,26 @@
+{
+  "settings": [
+    {
+      "id": "field_color",
+      "options": [
+        [
+          "orchid",
+          "Orchid field",
+          82
+        ],
+        [
+          "copper",
+          "Copper field",
+          -112
+        ]
+      ],
+      "mode": "branch",
+      "filter_art": true,
+      "custom_mode": false
+    }
+  ],
+  "roles": [],
+  "independent": false,
+  "role_labels": [],
+  "native_presets": []
+}

@@ -1,0 +1,77 @@
+{
+  "settings": [
+    {
+      "id": "palette",
+      "options": [
+        [
+          "orchid",
+          "Orchid & honey",
+          60
+        ],
+        [
+          "teal",
+          "Teal & iris",
+          -130
+        ]
+      ],
+      "mode": "transforms",
+      "filter_art": false,
+      "custom_mode": true
+    }
+  ],
+  "roles": [
+    "#FFF2F4",
+    "#CDAFBE",
+    "#574452",
+    "#FFAC5E"
+  ],
+  "independent": false,
+  "role_labels": [
+    "Primary minute labels",
+    "Secondary ticks",
+    "Muted ticks",
+    "Active hour petal"
+  ],
+  "native_presets": [
+    [
+      "moonglow",
+      "Moonglow",
+      [
+        "#FFF8E8",
+        "#D8C392",
+        "#504B3C",
+        "#FFE1A0"
+      ]
+    ],
+    [
+      "ice",
+      "Ice blue",
+      [
+        "#E5F7FF",
+        "#BCD3E7",
+        "#394B5D",
+        "#9DE7F5"
+      ]
+    ],
+    [
+      "iris",
+      "Iris",
+      [
+        "#F7E9FF",
+        "#D4B8D8",
+        "#513C62",
+        "#D7B6FF"
+      ]
+    ],
+    [
+      "spring",
+      "Spring",
+      [
+        "#F0FFE1",
+        "#C0D6AD",
+        "#3E5743",
+        "#B7E777"
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,393 @@
+{
+  "schema": 1,
+  "files": [
+    {
+      "path": "res/drawable-nodpi/hopper_date_1.png",
+      "width": 300,
+      "height": 78,
+      "rgba_sha256": "aa2bacd913a03d49c045023352486ad52fc067600a17b86d2f477dfc36509fd5"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_date_10.png",
+      "width": 300,
+      "height": 78,
+      "rgba_sha256": "7b24abf6f681f16c8dac049f3192f9eb8c44a418f368225f28db1ca8f123fcb4"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_date_11.png",
+      "width": 300,
+      "height": 78,
+      "rgba_sha256": "f84b17697547f86036532ffaf48a2d287e42b0fd5c231378ab317db48f64f41d"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_date_12.png",
+      "width": 300,
+      "height": 78,
+      "rgba_sha256": "0710c91a2dda540837b7b9748edcc50013bd251e56588d1ac39c18637fce2e94"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_date_13.png",
+      "width": 300,
+      "height": 78,
+      "rgba_sha256": "2850165fb10a8317931b87058761b7c8b15e4656479acef0603a992f64f944b9"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_date_14.png",
+      "width": 300,
+      "height": 78,
+      "rgba_sha256": "51b8d4bc5b5ba733eb2d6be29083fa98e86fce6d91e481a096c274acabfa8ce9"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_date_15.png",
+      "width": 300,
+      "height": 78,
+      "rgba_sha256": "704bb4afeb8c9857c786271bfca1e89b4768892b5a2fc0bcab03bdf7d2ef9784"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_date_16.png",
+      "width": 300,
+      "height": 78,
+      "rgba_sha256": "5e0b6d2d00536987c137d2e088bef786ab4b92d1443e7d4a64a95c3addcbc049"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_date_17.png",
+      "width": 300,
+      "height": 78,
+      "rgba_sha256": "e4d10c6424b5ac8c38565d00c98b1b87d9b79ce3234a3e4cb0e23bce63f54917"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_date_18.png",
+      "width": 300,
+      "height": 78,
+      "rgba_sha256": "8a019633aa9ea1fdb6ed88eed572f4e486cc8176861140bd7c0ace2317638c20"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_date_19.png",
+      "width": 300,
+      "height": 78,
+      "rgba_sha256": "7394ed08053f1335de2035d08fa277b00cf9501b9e74b4ee6b3943950d38dfc7"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_date_2.png",
+      "width": 300,
+      "height": 78,
+      "rgba_sha256": "5f1e0b45e65cd22eaff85a6388b5c9cf1f9bce10865f1380a6b93e51d1473bc8"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_date_20.png",
+      "width": 300,
+      "height": 78,
+      "rgba_sha256": "4709f10047b6fa4675c581bd3292ef3f5408a6dd9f6581492c7aadc6cd2d7dd2"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_date_21.png",
+      "width": 300,
+      "height": 78,
+      "rgba_sha256": "bed3bf980f08b00679fe175ceb9e46af24d1e4ffa2a109f8459ad8009fb3f0c7"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_date_22.png",
+      "width": 300,
+      "height": 78,
+      "rgba_sha256": "957f6a7628bb8f955695b31c70e5e67ba437f4ec5420c277ba131e66526b2495"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_date_23.png",
+      "width": 300,
+      "height": 78,
+      "rgba_sha256": "4c23b9238f5c3887f4235a8db70caba55c6ffbdac006a713b3d0755bf66e007b"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_date_24.png",
+      "width": 300,
+      "height": 78,
+      "rgba_sha256": "b1526cad912c3e5a560330dec55fed3b080698da414ed4549649014229127ed1"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_date_25.png",
+      "width": 300,
+      "height": 78,
+      "rgba_sha256": "c179ad0ee0f7a42cdb4783906ce7d1190c1410cf53b49f4aaa0f46aff3da58bb"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_date_26.png",
+      "width": 300,
+      "height": 78,
+      "rgba_sha256": "c90446b544002b7e9295e926d1216b950f31a8870c1fdcc2150c0547bc4b3900"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_date_27.png",
+      "width": 300,
+      "height": 78,
+      "rgba_sha256": "e7bc0ef742c11f31a4382812bc3867a6dc31335ba296335e2bf6629b5bce58d9"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_date_28.png",
+      "width": 300,
+      "height": 78,
+      "rgba_sha256": "6fdcfc2640d5152445eea84718bb8a2a6d42f243c18188d37aebda02ebe0bde6"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_date_29.png",
+      "width": 300,
+      "height": 78,
+      "rgba_sha256": "67d9d45fad7c7c087641bb6abe6b586f23a43aafb0e014c951c1245e5d9ef278"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_date_3.png",
+      "width": 300,
+      "height": 78,
+      "rgba_sha256": "c31d21772cc36536f24141d2f79b39b8fc9e2b362e02cca72b1d61a6ab329eee"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_date_30.png",
+      "width": 300,
+      "height": 78,
+      "rgba_sha256": "0c5303cc834c2ea1e864607e7238843522c664846a5ffd12c207c5b632b4d9c2"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_date_31.png",
+      "width": 300,
+      "height": 78,
+      "rgba_sha256": "0dfe38b925ea599b413becb8ee6df893326dcfc2c29383b1aecb06cd5338f730"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_date_4.png",
+      "width": 300,
+      "height": 78,
+      "rgba_sha256": "2da975cb23676650ac0213044bcbbf6ffad764e20b1d1e5a1a6b8973c80ca2b0"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_date_5.png",
+      "width": 300,
+      "height": 78,
+      "rgba_sha256": "f18ce2e994da307a6bb38a515da6b84d76c98515bf6e22c2e1abd01ef976efc8"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_date_6.png",
+      "width": 300,
+      "height": 78,
+      "rgba_sha256": "b28ca8ca7226def1547e23e6bf0732d45068c4e9551e8570e726ce56d53fd9a3"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_date_7.png",
+      "width": 300,
+      "height": 78,
+      "rgba_sha256": "bac561b4ccab694be119f269c5315ecf315c645f54aae52af529334487e35876"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_date_8.png",
+      "width": 300,
+      "height": 78,
+      "rgba_sha256": "e406ebee5c5d1d99bc4c9b213201d942072cf15a18edb107e1e67cb9d8be3037"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_date_9.png",
+      "width": 300,
+      "height": 78,
+      "rgba_sha256": "afced2bcb7b7b4c31f83eaa582d94e998bd10dab2f16dc2774105bba18c20fc7"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_day_1.png",
+      "width": 300,
+      "height": 78,
+      "rgba_sha256": "0b7df3cbb4fbd03137981acb15e80cc6ce39a12bb03776ab98c55fa1c42df350"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_day_2.png",
+      "width": 300,
+      "height": 78,
+      "rgba_sha256": "c8b82c8f85546220623b6309a4873fe22ccccff2d44c101c1178adbc54c8310d"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_day_3.png",
+      "width": 300,
+      "height": 78,
+      "rgba_sha256": "4cfa7005c6777eca1a6aa895d1637b0ee7b3bd45ec1279ddfffb9126af3f7994"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_day_4.png",
+      "width": 300,
+      "height": 78,
+      "rgba_sha256": "6a55b1869ba749a8c0cdd09f5d20f7d8b5e83589fd32316a0854ec9c69cfc718"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_day_5.png",
+      "width": 300,
+      "height": 78,
+      "rgba_sha256": "c9948021e0652bc468f65f02810e491ef7ab093107dce499b962ef396149fcc4"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_day_6.png",
+      "width": 300,
+      "height": 78,
+      "rgba_sha256": "69b3d4adf61af1df883b2061b7a9fee7b0f4f56b3b4a7f9daba7672111b08ab3"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_day_7.png",
+      "width": 300,
+      "height": 78,
+      "rgba_sha256": "a13b7b9bc6c235a382a179e808ff360f422dcad85d6844d03fc4bd709bac8d7f"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_jaw_left_0.png",
+      "width": 480,
+      "height": 500,
+      "rgba_sha256": "16cc5d338e787a1a9f7aca04cbc63fdfac6c74f5cad92bb4f6617b5d979a2854"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_jaw_left_1.png",
+      "width": 480,
+      "height": 500,
+      "rgba_sha256": "df3379e56e74ba63a4b337a6d522437e130546b965ae63928f72012b593b3570"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_jaw_right_0.png",
+      "width": 480,
+      "height": 500,
+      "rgba_sha256": "05e282da28239ed091a84e10cb9b012ba0671865dfe5b98616c22d88b899a2fa"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_jaw_right_1.png",
+      "width": 480,
+      "height": 500,
+      "rgba_sha256": "52880b3d6729f9b556b00667571a57934b41c3ee27692bdf0e34c5bb486e3473"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_num_0_0.png",
+      "width": 320,
+      "height": 360,
+      "rgba_sha256": "56dd5a7441798cd354e8663dc0e485eb41bc5e8f4634d0b7774d6a9dc1845a4b"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_num_0_1.png",
+      "width": 320,
+      "height": 360,
+      "rgba_sha256": "b0fd30de53713e692ef315451d6f89e1e796ef65f2276f8fee6fa34b34d78a8f"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_num_0_2.png",
+      "width": 320,
+      "height": 360,
+      "rgba_sha256": "252b30d5e9591a5dc63e4112d85a428e7921d125036416f869e3f67de13aa6af"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_num_0_3.png",
+      "width": 320,
+      "height": 360,
+      "rgba_sha256": "f2b7846587cfd3d26c6ccaf3cbfd422e59b4ed2ab2019e6c07739e392d6f9bf4"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_num_0_4.png",
+      "width": 320,
+      "height": 360,
+      "rgba_sha256": "2709ca19de783ef1fb5b06f2636c3bd95dc1e0ca11cb8b79d088203d388fe4e3"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_num_0_5.png",
+      "width": 320,
+      "height": 360,
+      "rgba_sha256": "4d8fb5be82137e98281ff7c8ffee3529a70beb55acf68752ce44cfb58e91957a"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_num_0_6.png",
+      "width": 320,
+      "height": 360,
+      "rgba_sha256": "c3fa2ce5a547f692c4aca91bd52c16b4b7bfe8e27eeff43c87c07ecc1d0d2aa8"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_num_0_7.png",
+      "width": 320,
+      "height": 360,
+      "rgba_sha256": "65f52ee890a82d0cb094d6fcad6623e4db5a473c57b7fad7cdedd19e31359e7b"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_num_0_8.png",
+      "width": 320,
+      "height": 360,
+      "rgba_sha256": "88c76e0d90a35a3069ceba1c9431e5c7dbde476be140a349b30131c094a67a93"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_num_0_9.png",
+      "width": 320,
+      "height": 360,
+      "rgba_sha256": "4777d476038556df2909dc290961d79da22c46efd591268ca7351b20b84353a2"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_num_1_0.png",
+      "width": 320,
+      "height": 360,
+      "rgba_sha256": "0ecaa6dd9cbdea5e9628f542c3edf2b7a76aeaf9858e46b68fc465312b58c15a"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_num_1_1.png",
+      "width": 320,
+      "height": 360,
+      "rgba_sha256": "bd081aa1bc9a6e90b3879fe114e76f39e24059535ce3a3a4cbc349e68c1edd3d"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_num_1_2.png",
+      "width": 320,
+      "height": 360,
+      "rgba_sha256": "3272dc6d290a841ebe9f9a7dbf06cac2168812feec394e93c51a8272e2632bdc"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_num_1_3.png",
+      "width": 320,
+      "height": 360,
+      "rgba_sha256": "ba427d532859c29dc522d762211f998330b913739b009787353dab5c14f4804e"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_num_1_4.png",
+      "width": 320,
+      "height": 360,
+      "rgba_sha256": "9c7fd18e010cc6a6e1a33d4274538ac522736995bbdb6aefa8916ea0ebfdd17d"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_num_1_5.png",
+      "width": 320,
+      "height": 360,
+      "rgba_sha256": "ceadd08a3bc44094d81ef1a610352d7d0eb6be21785f9d18c345edc23aa001b6"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_num_1_6.png",
+      "width": 320,
+      "height": 360,
+      "rgba_sha256": "313823bf4881cc6b8ccacb341dee80062ec3a0c1730a94bb0890cc17c7a0ee12"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_num_1_7.png",
+      "width": 320,
+      "height": 360,
+      "rgba_sha256": "dc5e4399a9b54b957c7a6761384d91587378027450296f5913205ea105ee3d5e"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_num_1_8.png",
+      "width": 320,
+      "height": 360,
+      "rgba_sha256": "7ab33973b59b5d641752ddc2a1009efcfa6340d2d0279cb90335cc43c52047aa"
+    },
+    {
+      "path": "res/drawable-nodpi/hopper_num_1_9.png",
+      "width": 320,
+      "height": 360,
+      "rgba_sha256": "ba1713fe5ff6bbc769a0973c2d21f075cc00c5722cc5b50c56830a076508b9ab"
+    },
+    {
+      "path": "res/drawable-nodpi/preview.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "44d343733d276879d74ba28f09af0a6b2d5216f81a5ff4e3071783e0ac544719"
+    }
+  ],
+  "source_outputs": [
+    {
+      "path": "res/raw/watchface.xml",
+      "sha256": "27c7d2d1c7cce445a4b944cefe7fed906b5feded05a8eb567cb97fd622d79123"
+    },
+    {
+      "path": "source/verity-contract.xml",
+      "sha256": "9299c21b4a8612102e2162106cb0d7b9bd44c8b9d8c86b3e098cce72a690297c"
+    }
+  ]
+}

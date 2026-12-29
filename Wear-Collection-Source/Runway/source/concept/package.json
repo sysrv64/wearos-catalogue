@@ -1,0 +1,12 @@
+{
+  "name": "runway-dial",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node test.cjs",
+    "render": "node native-assets.cjs"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "0.1.100"
+  }
+}

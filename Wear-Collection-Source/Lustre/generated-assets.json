@@ -1,0 +1,663 @@
+{
+  "schema": 1,
+  "files": [
+    {
+      "path": "res/drawable-nodpi/active_0.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "349d742faa1041f7fd9c965c4e7f0250583d7a77bc5f64052da20f3fce970d36",
+      "original_bytes": 233446
+    },
+    {
+      "path": "res/drawable-nodpi/active_0_fan_0.png",
+      "width": 120,
+      "height": 240,
+      "rgba_sha256": "9caaa83834c5d133db1971ade21ea2ba539501ec569a52f2218d28a45bb0ee41",
+      "original_bytes": 39034
+    },
+    {
+      "path": "res/drawable-nodpi/active_0_fan_1.png",
+      "width": 207,
+      "height": 208,
+      "rgba_sha256": "81d262c98cb9e52d94fcad974301b82cb02e11f85306a6c746861f5bbfb8792f",
+      "original_bytes": 56267
+    },
+    {
+      "path": "res/drawable-nodpi/active_0_fan_10.png",
+      "width": 208,
+      "height": 207,
+      "rgba_sha256": "3cad620105fea60ad75c688e383fcd2f2b6f2edbb8f15c29069cc3a8eb3051a9",
+      "original_bytes": 66835
+    },
+    {
+      "path": "res/drawable-nodpi/active_0_fan_11.png",
+      "width": 148,
+      "height": 238,
+      "rgba_sha256": "cba7c2bb0da49ac8349dd7b89cc65247afe30f8beb2bc56fe3c04606fcd9fd84",
+      "original_bytes": 57996
+    },
+    {
+      "path": "res/drawable-nodpi/active_0_fan_2.png",
+      "width": 238,
+      "height": 148,
+      "rgba_sha256": "0ce48e3ccd4103650951be384e74384b29fa445a990f47201392dca4bbe131ce",
+      "original_bytes": 50198
+    },
+    {
+      "path": "res/drawable-nodpi/active_0_fan_3.png",
+      "width": 240,
+      "height": 120,
+      "rgba_sha256": "a25cea1535e00a51500055a942bc5751cd48f73d9570e7794e0b9b3bd21e08ee",
+      "original_bytes": 46503
+    },
+    {
+      "path": "res/drawable-nodpi/active_0_fan_4.png",
+      "width": 208,
+      "height": 207,
+      "rgba_sha256": "df330d09f98d7dcdb462e8bce515789b2872b7e229dcb687bc291fc44787bba3",
+      "original_bytes": 66030
+    },
+    {
+      "path": "res/drawable-nodpi/active_0_fan_5.png",
+      "width": 148,
+      "height": 238,
+      "rgba_sha256": "3281f55a5ea30ca92c79f816b11f0cd14a04e19af0e8fbcfc5e335a4d0111c30",
+      "original_bytes": 56512
+    },
+    {
+      "path": "res/drawable-nodpi/active_0_fan_6.png",
+      "width": 120,
+      "height": 240,
+      "rgba_sha256": "0c7412d2b6710938650b42951a45e2b42cf7b71a16648d413f48ca534e310c0a",
+      "original_bytes": 40390
+    },
+    {
+      "path": "res/drawable-nodpi/active_0_fan_7.png",
+      "width": 207,
+      "height": 208,
+      "rgba_sha256": "87c9f58179c08a173ec2786d8caa0aa34da764e25ccd5eb479cb7607bc2ce0aa",
+      "original_bytes": 58076
+    },
+    {
+      "path": "res/drawable-nodpi/active_0_fan_8.png",
+      "width": 238,
+      "height": 148,
+      "rgba_sha256": "41c988d97efdb7d155ffcd3f9fa99c6da6e1f22d39a861fc7d0e07e39627b628",
+      "original_bytes": 51396
+    },
+    {
+      "path": "res/drawable-nodpi/active_0_fan_9.png",
+      "width": 240,
+      "height": 120,
+      "rgba_sha256": "6a07e6b1ed8d2e02790bbda7eded47ba6bd9e601868aca0181ea634a79c50a78",
+      "original_bytes": 46202
+    },
+    {
+      "path": "res/drawable-nodpi/active_1.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "40cc3b30ab69a433d10bfc968954c7bd86e2cdc0cdaec3ade5583c640198ba07",
+      "original_bytes": 234271
+    },
+    {
+      "path": "res/drawable-nodpi/active_1_fan_0.png",
+      "width": 120,
+      "height": 240,
+      "rgba_sha256": "2e3ce0dc8fc8eeeb5ab88835bfbc44a18b34e614bbd315f71862c59f60a56004",
+      "original_bytes": 40387
+    },
+    {
+      "path": "res/drawable-nodpi/active_1_fan_1.png",
+      "width": 207,
+      "height": 208,
+      "rgba_sha256": "f952ca94a93f623b552723840774d6430616bb85d41ddfbaa2bdc49f8690f8db",
+      "original_bytes": 59051
+    },
+    {
+      "path": "res/drawable-nodpi/active_1_fan_10.png",
+      "width": 208,
+      "height": 207,
+      "rgba_sha256": "c62e17728cfa032697a199f6ba932f4a7bd67e05e234f31d65f1d2d10ee5f181",
+      "original_bytes": 66444
+    },
+    {
+      "path": "res/drawable-nodpi/active_1_fan_11.png",
+      "width": 148,
+      "height": 238,
+      "rgba_sha256": "670cea036d00ca2950857593e19b1faea76d04fd6543bd0eb52f2bef7b81037a",
+      "original_bytes": 57336
+    },
+    {
+      "path": "res/drawable-nodpi/active_1_fan_2.png",
+      "width": 238,
+      "height": 148,
+      "rgba_sha256": "41ea4426b5a5ffe142aece17d6f289341d64a047c735e519c87c597781ff801d",
+      "original_bytes": 52123
+    },
+    {
+      "path": "res/drawable-nodpi/active_1_fan_3.png",
+      "width": 240,
+      "height": 120,
+      "rgba_sha256": "36bec78fbe43f8bde20325f3c8d59de924a2268c4e74a21d04e66e1088548f26",
+      "original_bytes": 44987
+    },
+    {
+      "path": "res/drawable-nodpi/active_1_fan_4.png",
+      "width": 208,
+      "height": 207,
+      "rgba_sha256": "ed9bb6ab1113195fb334f853163eaaadaec823a57c70bce067ef07ef162c3231",
+      "original_bytes": 63746
+    },
+    {
+      "path": "res/drawable-nodpi/active_1_fan_5.png",
+      "width": 148,
+      "height": 238,
+      "rgba_sha256": "b57d0f181b05cc91590858cf0dab5e7a8e05c40ec8e121f4ab92f53af00912d1",
+      "original_bytes": 55259
+    },
+    {
+      "path": "res/drawable-nodpi/active_1_fan_6.png",
+      "width": 120,
+      "height": 240,
+      "rgba_sha256": "a733f0e6f12e9674e3aab23ad236e77db2d2a3ddfa4947ab11f06104cd4a2404",
+      "original_bytes": 40487
+    },
+    {
+      "path": "res/drawable-nodpi/active_1_fan_7.png",
+      "width": 207,
+      "height": 208,
+      "rgba_sha256": "437ac38f78832a7fb2fc81c08a66310d2d0230769075e0228da89de80f983ce6",
+      "original_bytes": 58769
+    },
+    {
+      "path": "res/drawable-nodpi/active_1_fan_8.png",
+      "width": 238,
+      "height": 148,
+      "rgba_sha256": "10dbd025832d62e592f2b6bf7ad47b312de84e329f007ee603b57381198eb4ff",
+      "original_bytes": 52356
+    },
+    {
+      "path": "res/drawable-nodpi/active_1_fan_9.png",
+      "width": 240,
+      "height": 120,
+      "rgba_sha256": "93c1ae8776105e44ec18e825bbbb56ad8228cbca7577997fd80cf3ef9d01d0a6",
+      "original_bytes": 46609
+    },
+    {
+      "path": "res/drawable-nodpi/active_2.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "3c2c46b6c70103f8792ae3e4fe3fe74d970ea7a9815a91b61980a6ba8c107894",
+      "original_bytes": 231912
+    },
+    {
+      "path": "res/drawable-nodpi/active_2_fan_0.png",
+      "width": 120,
+      "height": 240,
+      "rgba_sha256": "207e3a2b2b0defddef24cc6fe979b801d1a75bfba6ca5a7a9a1bda39baeeb9f8",
+      "original_bytes": 38894
+    },
+    {
+      "path": "res/drawable-nodpi/active_2_fan_1.png",
+      "width": 207,
+      "height": 208,
+      "rgba_sha256": "9584ae1f0558092ba71835b72b373ef37e00917f1bb866adbbf4ebadfc363810",
+      "original_bytes": 57168
+    },
+    {
+      "path": "res/drawable-nodpi/active_2_fan_10.png",
+      "width": 208,
+      "height": 207,
+      "rgba_sha256": "932cfa9f1db6c849ab8ddd3b4bb639546469bafd67360c0d67f48012d70002cf",
+      "original_bytes": 64764
+    },
+    {
+      "path": "res/drawable-nodpi/active_2_fan_11.png",
+      "width": 148,
+      "height": 238,
+      "rgba_sha256": "cc2c84cc71712426a7bb1a010e1c0ec34059aa963058327e18e488ef0c1b0dc1",
+      "original_bytes": 56091
+    },
+    {
+      "path": "res/drawable-nodpi/active_2_fan_2.png",
+      "width": 238,
+      "height": 148,
+      "rgba_sha256": "b2063ec9548c63686657b3f915bb62e2a54949bcacb49bda77512bdd8c23dde0",
+      "original_bytes": 51346
+    },
+    {
+      "path": "res/drawable-nodpi/active_2_fan_3.png",
+      "width": 240,
+      "height": 120,
+      "rgba_sha256": "c70ac22761ced1977b9de8a885a0a32edce8d6ce6ebc534d594c8bf0b23da27c",
+      "original_bytes": 45777
+    },
+    {
+      "path": "res/drawable-nodpi/active_2_fan_4.png",
+      "width": 208,
+      "height": 207,
+      "rgba_sha256": "8e5df99b71ce9f3da4822c74279515863b849b3221f9fd74d081560b708667a2",
+      "original_bytes": 64998
+    },
+    {
+      "path": "res/drawable-nodpi/active_2_fan_5.png",
+      "width": 148,
+      "height": 238,
+      "rgba_sha256": "e6b043921e94fd11e29ef68918d8829d8e70f7bed9fbe217317aff1671662987",
+      "original_bytes": 56651
+    },
+    {
+      "path": "res/drawable-nodpi/active_2_fan_6.png",
+      "width": 120,
+      "height": 240,
+      "rgba_sha256": "0512744006f6c7b2894f4004bdd0e901617469122b63cb0d30aee078b9b70e75",
+      "original_bytes": 40322
+    },
+    {
+      "path": "res/drawable-nodpi/active_2_fan_7.png",
+      "width": 207,
+      "height": 208,
+      "rgba_sha256": "b6cf3f3c04548ef2f326dd3bf83bd2e70fb3df5f480b52d1655808cde00db6fa",
+      "original_bytes": 57689
+    },
+    {
+      "path": "res/drawable-nodpi/active_2_fan_8.png",
+      "width": 238,
+      "height": 148,
+      "rgba_sha256": "2e39527b29f64241c1a88afc880abd73dfe4423c12239d383aa981b6c5c0ea65",
+      "original_bytes": 51529
+    },
+    {
+      "path": "res/drawable-nodpi/active_2_fan_9.png",
+      "width": 240,
+      "height": 120,
+      "rgba_sha256": "2327d4f6795cc500700fb5ef469425f6be446012b4e7099712909b8b21951e26",
+      "original_bytes": 45385
+    },
+    {
+      "path": "res/drawable-nodpi/active_hour.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "a09bf200fe88f05781a4e767127c7f17beb7524a408041099d44b9dbe7c90d83",
+      "original_bytes": 4399
+    },
+    {
+      "path": "res/drawable-nodpi/active_minute.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "0333705ca60f667a0a2cde1125efc3c3fbb2047214e60664afcc7e4ac8793726",
+      "original_bytes": 3970
+    },
+    {
+      "path": "res/drawable-nodpi/active_pin_0.png",
+      "width": 26,
+      "height": 26,
+      "rgba_sha256": "fd14fcbb33433172797e05fe1a7985ac001e08508f38f2454e61254cc636fd1b",
+      "original_bytes": 874
+    },
+    {
+      "path": "res/drawable-nodpi/active_pin_1.png",
+      "width": 26,
+      "height": 26,
+      "rgba_sha256": "0aaa754fe068eec4b195b172317c09ca80bc42b7549ac68820ef64eb4b149547",
+      "original_bytes": 871
+    },
+    {
+      "path": "res/drawable-nodpi/active_pin_2.png",
+      "width": 26,
+      "height": 26,
+      "rgba_sha256": "fd14fcbb33433172797e05fe1a7985ac001e08508f38f2454e61254cc636fd1b",
+      "original_bytes": 874
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_0.png",
+      "width": 240,
+      "height": 240,
+      "rgba_sha256": "c5fe57c19aedc0f4ae56ce4dfca66117e1e8fa679f84ae41553635bf644f88c5",
+      "original_bytes": 22133
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_0_fan_0.png",
+      "width": 60,
+      "height": 120,
+      "rgba_sha256": "ed3936cc67d32e7f1111951a3ee70dd76660fb40ebb53de2ec403493a84199cb",
+      "original_bytes": 4377
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_0_fan_1.png",
+      "width": 104,
+      "height": 104,
+      "rgba_sha256": "efaf280de24605d9476bd4f322d469d532ae55fce09cfcf0653bf44b18341094",
+      "original_bytes": 4967
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_0_fan_10.png",
+      "width": 104,
+      "height": 104,
+      "rgba_sha256": "cf973a7477886b4c5c02ed6e1c4082d78625f6415f1cd7e48b3f400398418926",
+      "original_bytes": 5181
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_0_fan_11.png",
+      "width": 74,
+      "height": 119,
+      "rgba_sha256": "f710fb4237111a36516e0f0e779106e1878123fd019c2850cd6bd57530b737d2",
+      "original_bytes": 4384
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_0_fan_2.png",
+      "width": 119,
+      "height": 74,
+      "rgba_sha256": "03b597a0070c77526f105e0176ad0a6a9016fa42c5e66eeebe31da60549e8428",
+      "original_bytes": 4140
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_0_fan_3.png",
+      "width": 120,
+      "height": 60,
+      "rgba_sha256": "a4c0bdc8b8c0978eac9171f03b5f561e5e6a2db5d82b8a478c7f2898e8c8a9cf",
+      "original_bytes": 4422
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_0_fan_4.png",
+      "width": 104,
+      "height": 104,
+      "rgba_sha256": "b0dc6d77ada01d913b62c67035be8cc63d011eda88c4988953de92cd8f03ffcf",
+      "original_bytes": 5006
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_0_fan_5.png",
+      "width": 74,
+      "height": 119,
+      "rgba_sha256": "66d0a932299f36648ff3ac1ff27c93d8d3188323f773cf6c93893fd42e4c0149",
+      "original_bytes": 4452
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_0_fan_6.png",
+      "width": 60,
+      "height": 120,
+      "rgba_sha256": "0c4617fb0fc405d97e83186f4e3410800992f11b3b2747e1f8adfc677e7ff96a",
+      "original_bytes": 4222
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_0_fan_7.png",
+      "width": 104,
+      "height": 104,
+      "rgba_sha256": "0011997f5e3cbf77d19d7ac5b99e864125048a16bc883ced33b3bf0a8156dcf9",
+      "original_bytes": 4802
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_0_fan_8.png",
+      "width": 119,
+      "height": 74,
+      "rgba_sha256": "e419caed92056a17a6c60a07ce30223b49982329b4e12164478721bfc14dd3c4",
+      "original_bytes": 4092
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_0_fan_9.png",
+      "width": 120,
+      "height": 60,
+      "rgba_sha256": "a8992204f713a2afc49d6370c6aad6b36d1c1eef8383165184f92138cb402bac",
+      "original_bytes": 4553
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_1.png",
+      "width": 240,
+      "height": 240,
+      "rgba_sha256": "fce80cefec566e9e1ed4272e58d1233755c1905847f9865fdf1b0b6a7f4489ee",
+      "original_bytes": 21294
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_1_fan_0.png",
+      "width": 60,
+      "height": 120,
+      "rgba_sha256": "7ba984c21b736ed7f376b4c75095033def88d0c76a85c2d11aed54c850427687",
+      "original_bytes": 4468
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_1_fan_1.png",
+      "width": 104,
+      "height": 104,
+      "rgba_sha256": "a8596af588f94c723ad4b1e7906657abac733faf819ca5d9e467b92e62551e69",
+      "original_bytes": 4875
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_1_fan_10.png",
+      "width": 104,
+      "height": 104,
+      "rgba_sha256": "4bb953048269a23842240ec29a6fb1ce1b6fa91ec95213ef82113ea1ad616b3b",
+      "original_bytes": 5052
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_1_fan_11.png",
+      "width": 74,
+      "height": 119,
+      "rgba_sha256": "9751ee3e07d774a93dd99b55631aceb704951c4bcedb668ea72729fdb9820491",
+      "original_bytes": 4407
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_1_fan_2.png",
+      "width": 119,
+      "height": 74,
+      "rgba_sha256": "b196b37374c96920656fc7fc285e4cfccf1ac395a95a44d3753e276b0979e831",
+      "original_bytes": 4073
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_1_fan_3.png",
+      "width": 120,
+      "height": 60,
+      "rgba_sha256": "8f5b653a00622a3345cec960cc7a68eac3df5e5147a523beae7d2bfdb5acf23a",
+      "original_bytes": 4261
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_1_fan_4.png",
+      "width": 104,
+      "height": 104,
+      "rgba_sha256": "0f669a1abd295ed7451f0140e9183939282367687415c6a3d9fb77d1efd01c41",
+      "original_bytes": 4929
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_1_fan_5.png",
+      "width": 74,
+      "height": 119,
+      "rgba_sha256": "9b08cc227db76de87e56fc42e0d93eb0c9f41fd444073ab7bf4168f5c0d7f5ae",
+      "original_bytes": 4193
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_1_fan_6.png",
+      "width": 60,
+      "height": 120,
+      "rgba_sha256": "269aacb0b0e3470a07081e90041ae6413b254eb197a6bb53c0173bbfa79aa0f2",
+      "original_bytes": 4168
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_1_fan_7.png",
+      "width": 104,
+      "height": 104,
+      "rgba_sha256": "7953ef140456a50eb4ab166b353385946f85cb6de9621fce3f26fdd6d097f0dc",
+      "original_bytes": 4913
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_1_fan_8.png",
+      "width": 119,
+      "height": 74,
+      "rgba_sha256": "276f530ea93ebf178cfa4b5e3a8f966de74bb5a1651b8b1cf894546b6e27f5d3",
+      "original_bytes": 4009
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_1_fan_9.png",
+      "width": 120,
+      "height": 60,
+      "rgba_sha256": "634544c6d9199c91097d584174c254063fb2ddf1f504265e6f972b9d6c78cfbe",
+      "original_bytes": 4454
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_2.png",
+      "width": 240,
+      "height": 240,
+      "rgba_sha256": "050a93cbcf3990ab0f7407ea0885f7a73daed219165d92dea05122508a02a6c4",
+      "original_bytes": 20978
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_2_fan_0.png",
+      "width": 60,
+      "height": 120,
+      "rgba_sha256": "b8b99b7e2927ca2c2443459431195ae3cdcbeb60a228e62f2ede30822d7ce2e5",
+      "original_bytes": 4408
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_2_fan_1.png",
+      "width": 104,
+      "height": 104,
+      "rgba_sha256": "eca573dae163b927549de45bd9588024e7cc34beb3c3fd6fddb0686b11147aa8",
+      "original_bytes": 5001
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_2_fan_10.png",
+      "width": 104,
+      "height": 104,
+      "rgba_sha256": "9706e9cd421bcc565a82331b3b3f0d55cf50ac35f82d1e76ed4500d7043a99a1",
+      "original_bytes": 5053
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_2_fan_11.png",
+      "width": 74,
+      "height": 119,
+      "rgba_sha256": "0fc8f3ab3d5c10571efc8e327ab6a49eb6f59a0b6717e35ec48f5c838a75be54",
+      "original_bytes": 4470
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_2_fan_2.png",
+      "width": 119,
+      "height": 74,
+      "rgba_sha256": "0fd7afe29724c45e35db9bbe63cd8d7a79f3de0e370d3587d7ab970e09d38ce1",
+      "original_bytes": 4054
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_2_fan_3.png",
+      "width": 120,
+      "height": 60,
+      "rgba_sha256": "9b26e7288cae25467da49b572702fd6bb4142197768d789ae661c86c8fceb6f9",
+      "original_bytes": 4264
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_2_fan_4.png",
+      "width": 104,
+      "height": 104,
+      "rgba_sha256": "bef87d55b679fa3ea01a2f9a061ac523f53885c8fd5891e22ba53706d1da1f6e",
+      "original_bytes": 5101
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_2_fan_5.png",
+      "width": 74,
+      "height": 119,
+      "rgba_sha256": "41fda47dd5a4bf1b37ba5a05d4090e890d3760933bb84797e4012fdd2067943d",
+      "original_bytes": 4215
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_2_fan_6.png",
+      "width": 60,
+      "height": 120,
+      "rgba_sha256": "bbcba41e0869b57e1a21393cf3f2daeb28e37478737ba3104be62a3902f88a89",
+      "original_bytes": 3892
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_2_fan_7.png",
+      "width": 104,
+      "height": 104,
+      "rgba_sha256": "f423dfa5a374013acf9267ec24d10df1835d5d53a0e66bab20682d8f73acf1e5",
+      "original_bytes": 4798
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_2_fan_8.png",
+      "width": 119,
+      "height": 74,
+      "rgba_sha256": "f12296390ae200a912af6d01b4505e066f5b55056568bffd649eb06710fc84c3",
+      "original_bytes": 4163
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_2_fan_9.png",
+      "width": 120,
+      "height": 60,
+      "rgba_sha256": "decb2c679b0c95ea3b646fbcd23464977248a2706edc97d567da9062d0cd152a",
+      "original_bytes": 4344
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_hour.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "f4ae2a89a3382833ca1479da2bc30d8a892a5e28c1dd767679e9bae339cd8ede",
+      "original_bytes": 1529
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_minute.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "b024131a780ef1e84a67d7445a8c5ecadd16a3a827caf63ae76cf7c3c7553235",
+      "original_bytes": 1485
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_pin_0.png",
+      "width": 26,
+      "height": 26,
+      "rgba_sha256": "7d09b186cb590f022dfdf873eccfbd3042a4f149e27ea4e095b4339f8cefb9f5",
+      "original_bytes": 892
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_pin_1.png",
+      "width": 26,
+      "height": 26,
+      "rgba_sha256": "7d09b186cb590f022dfdf873eccfbd3042a4f149e27ea4e095b4339f8cefb9f5",
+      "original_bytes": 892
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_pin_2.png",
+      "width": 26,
+      "height": 26,
+      "rgba_sha256": "7d09b186cb590f022dfdf873eccfbd3042a4f149e27ea4e095b4339f8cefb9f5",
+      "original_bytes": 892
+    },
+    {
+      "path": "res/drawable-nodpi/preview.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "3588f9a0b5e786a6af2347a3cd3edb6cf3080b2a27cc52e8233123b8ae46a381",
+      "original_bytes": 250003
+    },
+    {
+      "path": "res/drawable-nodpi/reflection_glint.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "3a62b507a5a38d25e91412a64fc6177b75139e13acca74430a071c61b9a58931",
+      "original_bytes": 5703
+    },
+    {
+      "path": "res/drawable-nodpi/reflection_shadow.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "6882789aa70bb651629845171bc87a472f515abaaf68d386b0a82a75d5f19524",
+      "original_bytes": 15975
+    },
+    {
+      "path": "res/drawable-nodpi/seconds_0.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "8da9851b033f9c41bd32b6fb02a572b8dec6c3e58896325f7b0f2916886d1784",
+      "original_bytes": 1499
+    },
+    {
+      "path": "res/drawable-nodpi/seconds_1.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "039cb4e48efbf12d8dc60294f8bd00137fb2ce2d20bf7807ec30c4ad47f2f6b1",
+      "original_bytes": 1495
+    },
+    {
+      "path": "res/drawable-nodpi/seconds_2.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "8da9851b033f9c41bd32b6fb02a572b8dec6c3e58896325f7b0f2916886d1784",
+      "original_bytes": 1499
+    }
+  ]
+}

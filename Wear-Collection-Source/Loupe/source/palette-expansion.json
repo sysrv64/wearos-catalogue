@@ -1,0 +1,83 @@
+{
+  "settings": [
+    {
+      "id": "palette",
+      "options": [
+        [
+          "petrol",
+          "Petrol",
+          60
+        ],
+        [
+          "rose",
+          "Rose quartz",
+          -80
+        ]
+      ],
+      "mode": "transforms",
+      "filter_art": false,
+      "custom_mode": true
+    }
+  ],
+  "roles": [
+    "#F0F4FF",
+    "#BCC6E7",
+    "#8394CC",
+    "#B6B3FF",
+    "#B6E7FF"
+  ],
+  "independent": false,
+  "role_labels": [
+    "Primary readings",
+    "Secondary readings",
+    "Scale",
+    "Pulse accent",
+    "Hour accent"
+  ],
+  "native_presets": [
+    [
+      "mint",
+      "Mint",
+      [
+        "#F0FFF7",
+        "#BCDFCF",
+        "#6DA69C",
+        "#B4E5C4",
+        "#A3EBDC"
+      ]
+    ],
+    [
+      "gold",
+      "Gold",
+      [
+        "#FFF7E5",
+        "#E1C9AA",
+        "#B29675",
+        "#EABA9B",
+        "#FFE4A8"
+      ]
+    ],
+    [
+      "rose",
+      "Rose",
+      [
+        "#FFF2F5",
+        "#E5BACB",
+        "#BB829C",
+        "#F5A9CE",
+        "#FFCDD2"
+      ]
+    ],
+    [
+      "steel",
+      "Steel",
+      [
+        "#F5F7FA",
+        "#C9D3E0",
+        "#8E9DB2",
+        "#CBD6F5",
+        "#D4E5ED"
+      ]
+    ]
+  ]
+}

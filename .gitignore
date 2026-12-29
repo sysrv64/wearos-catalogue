@@ -1,0 +1,42 @@
+# Build-only and dependency outputs
+/build/
+/out/
+/.cache/
+**/node_modules/
+**/__pycache__/
+**/.gradle/
+**/.idea/
+**/*.pyc
+**/*.apk
+**/*.aab
+**/*.keystore
+**/*.jks
+/published/
+
+*.whc
+*.pem
+*.p12
+
+# Owner-only signing materials
+/keys/
+owner-password.txt
+
+# Local logs and credentials
+*.log
+*.log.*
+*.hprof
+*.trace
+.env
+.env.*
+*.key
+*.pfx
+
+# Generated verification output
+/Wear-Collection-Source/verification/
+/Wear-Collection-Source/*/*-REPORT.txt
+/Wear-Collection-Source/*/*-report.txt
+/Wear-Collection-Source/*/*-QA.txt
+/Wear-Collection-Source/*/QA.txt
+/Wear-Collection-Source/*/*-TEST.txt
+/Wear-Collection-Source/*/NATIVE-QA.json
+/Wear-Collection-Source/*/MEMORY-REPORT.json

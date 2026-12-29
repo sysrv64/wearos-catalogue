@@ -1,0 +1,551 @@
+{
+  "schema": 1,
+  "files": [
+    {
+      "path": "res/drawable-nodpi/battery.png",
+      "width": 128,
+      "height": 128,
+      "rgba_sha256": "a8ea8381d52b172c0f494843e4db43bf0bde07df4b81207cd191b270f17a7927",
+      "original_bytes": 1262
+    },
+    {
+      "path": "res/drawable-nodpi/check.png",
+      "width": 128,
+      "height": 128,
+      "rgba_sha256": "bf9c87d63d467de4affa14f7727b1da1bcc8bf21f4b7d01a924402b2e31facd0",
+      "original_bytes": 1556
+    },
+    {
+      "path": "res/drawable-nodpi/deadline_10.png",
+      "width": 96,
+      "height": 66,
+      "rgba_sha256": "d7e9c089afeba74b219e078de5fd635730007b8484e10106df8e423504e2a659",
+      "original_bytes": 1320
+    },
+    {
+      "path": "res/drawable-nodpi/deadline_12.png",
+      "width": 96,
+      "height": 66,
+      "rgba_sha256": "296b40682c8d9bb2c0d3dbf0619af6ff0212fc493288fd350141d9da41c02f54",
+      "original_bytes": 1092
+    },
+    {
+      "path": "res/drawable-nodpi/deadline_14.png",
+      "width": 96,
+      "height": 66,
+      "rgba_sha256": "548a109f3d79ff323b7bba38e6f9c213afd56d651a53260569028688327c1ab3",
+      "original_bytes": 906
+    },
+    {
+      "path": "res/drawable-nodpi/deadline_16.png",
+      "width": 96,
+      "height": 66,
+      "rgba_sha256": "cb25e4205cb49627b691e7ddd816b7a7478de228b8e4bb0181a71a2049079a18",
+      "original_bytes": 1201
+    },
+    {
+      "path": "res/drawable-nodpi/deadline_18.png",
+      "width": 96,
+      "height": 66,
+      "rgba_sha256": "6052e59015384358c57b9f5f0e613173bf546db2adbcb9ceed047b576f7fef0c",
+      "original_bytes": 1365
+    },
+    {
+      "path": "res/drawable-nodpi/deadline_2.png",
+      "width": 96,
+      "height": 66,
+      "rgba_sha256": "907e9e6bc4131f80c045017cff00ad35db3ea54530ef536d1793b4d3ca0f9f8c",
+      "original_bytes": 1589
+    },
+    {
+      "path": "res/drawable-nodpi/deadline_20.png",
+      "width": 96,
+      "height": 66,
+      "rgba_sha256": "efc4bf6fe622a7f7e9af2adf2bd8aacaab65f0f7e98a86ab30da5aa3dca48281",
+      "original_bytes": 1577
+    },
+    {
+      "path": "res/drawable-nodpi/deadline_22.png",
+      "width": 96,
+      "height": 66,
+      "rgba_sha256": "dfd05eb0314395c6c3d2966a0626d856b60d53779aee850e7113d29e96ce4623",
+      "original_bytes": 1337
+    },
+    {
+      "path": "res/drawable-nodpi/deadline_24.png",
+      "width": 96,
+      "height": 66,
+      "rgba_sha256": "bb880bea98fc6968b432688655d63066a1a9c6cea6474fd71b0eb8932400fbb6",
+      "original_bytes": 1211
+    },
+    {
+      "path": "res/drawable-nodpi/deadline_26.png",
+      "width": 96,
+      "height": 66,
+      "rgba_sha256": "44b408b17cbb1430a17a8a8541c6d48e5d752618c11fa37048c04e180183a0a5",
+      "original_bytes": 1483
+    },
+    {
+      "path": "res/drawable-nodpi/deadline_28.png",
+      "width": 96,
+      "height": 66,
+      "rgba_sha256": "6baba838026788d057048cc71de4a0a4e3545e326179c2df44a0daaab7e99201",
+      "original_bytes": 1592
+    },
+    {
+      "path": "res/drawable-nodpi/deadline_30.png",
+      "width": 96,
+      "height": 66,
+      "rgba_sha256": "4ab1572093171623479e731af4532165b8ea1c177da98354d4384b542d2a48a4",
+      "original_bytes": 1687
+    },
+    {
+      "path": "res/drawable-nodpi/deadline_32.png",
+      "width": 96,
+      "height": 66,
+      "rgba_sha256": "f0b30c997fe5a71f98c2e50bab4ce17472c6f9c9d47b1deaabf44968216f1179",
+      "original_bytes": 1518
+    },
+    {
+      "path": "res/drawable-nodpi/deadline_34.png",
+      "width": 96,
+      "height": 66,
+      "rgba_sha256": "b11b6f3bb662c578a81aed735f16f18ec2fb25c1a32cbeca1b135aff1c7d22d6",
+      "original_bytes": 1367
+    },
+    {
+      "path": "res/drawable-nodpi/deadline_36.png",
+      "width": 96,
+      "height": 66,
+      "rgba_sha256": "c4d19a1a588aa5171f4846f73453e2e0ad77fc6351dacbaedc4146ebedbbfa81",
+      "original_bytes": 1611
+    },
+    {
+      "path": "res/drawable-nodpi/deadline_38.png",
+      "width": 96,
+      "height": 66,
+      "rgba_sha256": "a9b4e6c940c61931b011c5e23679c0b40798d51296b033aae11bf5df8df5b25f",
+      "original_bytes": 1689
+    },
+    {
+      "path": "res/drawable-nodpi/deadline_4.png",
+      "width": 96,
+      "height": 66,
+      "rgba_sha256": "9e0bb4270d5fc2844fc0f6712234d0a255e55f226e318685fc3bbf89e36364d4",
+      "original_bytes": 1422
+    },
+    {
+      "path": "res/drawable-nodpi/deadline_40.png",
+      "width": 96,
+      "height": 66,
+      "rgba_sha256": "b7302c327768d40d512995a9bd7dbe8fae4e9f0d014c1e47870d8da9eea75889",
+      "original_bytes": 1447
+    },
+    {
+      "path": "res/drawable-nodpi/deadline_42.png",
+      "width": 96,
+      "height": 66,
+      "rgba_sha256": "2f9c9e4ba4ba5b628c7943d542fd1db4cdec4999cbb3dd97721564ca30991070",
+      "original_bytes": 1212
+    },
+    {
+      "path": "res/drawable-nodpi/deadline_44.png",
+      "width": 96,
+      "height": 66,
+      "rgba_sha256": "c5d90cb599f294ecffc4f4dc11ed5901b484d4948b416c285a6082aebad58b33",
+      "original_bytes": 957
+    },
+    {
+      "path": "res/drawable-nodpi/deadline_46.png",
+      "width": 96,
+      "height": 66,
+      "rgba_sha256": "7e86d95d68a740a3f9e3028141a183e962488c9c4f5f43efb4aa033881f7e62a",
+      "original_bytes": 1331
+    },
+    {
+      "path": "res/drawable-nodpi/deadline_48.png",
+      "width": 96,
+      "height": 66,
+      "rgba_sha256": "57b2bdb0cade1aa435413a83955976a17f951e2c422e289b3618c49490783fe1",
+      "original_bytes": 1454
+    },
+    {
+      "path": "res/drawable-nodpi/deadline_50.png",
+      "width": 96,
+      "height": 66,
+      "rgba_sha256": "adff65ffb2037ab6251525e05f9a720c63c2aae984e5e2dd36ef82a94f543df1",
+      "original_bytes": 1640
+    },
+    {
+      "path": "res/drawable-nodpi/deadline_52.png",
+      "width": 96,
+      "height": 66,
+      "rgba_sha256": "f668baeca6e0d0a2caa5e15e6fc67d91b16f674dd648a995f8c825fbf110769e",
+      "original_bytes": 1438
+    },
+    {
+      "path": "res/drawable-nodpi/deadline_54.png",
+      "width": 96,
+      "height": 66,
+      "rgba_sha256": "8284190832e1a37b72cfa1d0ffee6a00ccf85ef7f63eb3960378aa8f1ce08a4d",
+      "original_bytes": 1295
+    },
+    {
+      "path": "res/drawable-nodpi/deadline_56.png",
+      "width": 96,
+      "height": 66,
+      "rgba_sha256": "47903759ac77c7f62f34953372c6570c6442cdc8412cfbeee3dda04098648cd4",
+      "original_bytes": 1529
+    },
+    {
+      "path": "res/drawable-nodpi/deadline_58.png",
+      "width": 96,
+      "height": 66,
+      "rgba_sha256": "fb978b665ee07fbfcd9a8ccea02f80d00e96cd762ae26a9ef99cfd2c94777866",
+      "original_bytes": 1570
+    },
+    {
+      "path": "res/drawable-nodpi/deadline_6.png",
+      "width": 96,
+      "height": 66,
+      "rgba_sha256": "68317094996bb9b1944a9254b599ded5205cb7cd8765ec6ba59b666be1381250",
+      "original_bytes": 1691
+    },
+    {
+      "path": "res/drawable-nodpi/deadline_8.png",
+      "width": 96,
+      "height": 66,
+      "rgba_sha256": "66f60b68c9743a355a8f093edb050d20e6a3527f28e4a6058bc8a7dab9aa2fb1",
+      "original_bytes": 1746
+    },
+    {
+      "path": "res/drawable-nodpi/flag.png",
+      "width": 128,
+      "height": 128,
+      "rgba_sha256": "5220e2744c8d4d947ef8f58889a5fc5ce0df19a071b6e3b83e3c0cee3a6b9ca3",
+      "original_bytes": 759
+    },
+    {
+      "path": "res/drawable-nodpi/heart.png",
+      "width": 128,
+      "height": 128,
+      "rgba_sha256": "ad92b440e454804a4f26a6846374cdc19972bc683e31da53bb4f73be16bc3b69",
+      "original_bytes": 1662
+    },
+    {
+      "path": "res/drawable-nodpi/home.png",
+      "width": 128,
+      "height": 128,
+      "rgba_sha256": "a908192b1f65bd6176e7b565ad95bd5e637b79a7b1dc80993810230d850ea198",
+      "original_bytes": 943
+    },
+    {
+      "path": "res/drawable-nodpi/minute_0.png",
+      "width": 138,
+      "height": 90,
+      "rgba_sha256": "f6ce45efb481c2f7ae6d6d5e5265a818062a217b9914183a183ed73c96506e19",
+      "original_bytes": 2158
+    },
+    {
+      "path": "res/drawable-nodpi/minute_10.png",
+      "width": 138,
+      "height": 90,
+      "rgba_sha256": "2f6dcfbeacf7b6d4642c0f4ec164ccc0e50805b0bebe10ff493c286b4c64b3ee",
+      "original_bytes": 1596
+    },
+    {
+      "path": "res/drawable-nodpi/minute_15.png",
+      "width": 138,
+      "height": 90,
+      "rgba_sha256": "5010e0a2810ad1e56ab9b61f443605ec08e08cd7e3c6bdb669df97dc71a3a48f",
+      "original_bytes": 1493
+    },
+    {
+      "path": "res/drawable-nodpi/minute_20.png",
+      "width": 138,
+      "height": 90,
+      "rgba_sha256": "d33de47bfee0b2140ce1fe3214bc94f248f2100f8a12288d65b8abc4e6d59fb4",
+      "original_bytes": 2037
+    },
+    {
+      "path": "res/drawable-nodpi/minute_25.png",
+      "width": 138,
+      "height": 90,
+      "rgba_sha256": "875d6ac087080ad804195668a44746c2836008c1be6ebf54a1febacb441e558a",
+      "original_bytes": 1896
+    },
+    {
+      "path": "res/drawable-nodpi/minute_30.png",
+      "width": 138,
+      "height": 90,
+      "rgba_sha256": "8b920e6adc168fc9bd112e637dc77f3e3a5d780462c3d1c74d826779a1a544fa",
+      "original_bytes": 2240
+    },
+    {
+      "path": "res/drawable-nodpi/minute_35.png",
+      "width": 138,
+      "height": 90,
+      "rgba_sha256": "a2f410b1245b34ad48b17bdc73e64747b0dcc3d5727596dee5456551ff32772c",
+      "original_bytes": 2067
+    },
+    {
+      "path": "res/drawable-nodpi/minute_40.png",
+      "width": 138,
+      "height": 90,
+      "rgba_sha256": "72604a3f2d7f407556cf9742a5af70212ed319ea6e97e850607abda6a9cfd6fe",
+      "original_bytes": 1777
+    },
+    {
+      "path": "res/drawable-nodpi/minute_45.png",
+      "width": 138,
+      "height": 90,
+      "rgba_sha256": "9703806dc83dda748e350db7f7b3ccbed21765021e73b354bf52ce0cce7b0e0d",
+      "original_bytes": 1665
+    },
+    {
+      "path": "res/drawable-nodpi/minute_5.png",
+      "width": 138,
+      "height": 90,
+      "rgba_sha256": "f7367eaf13c01f4199cec439a6476ccff70b1be58295436b4e71ffeb291870a3",
+      "original_bytes": 2107
+    },
+    {
+      "path": "res/drawable-nodpi/minute_50.png",
+      "width": 138,
+      "height": 90,
+      "rgba_sha256": "483e83f9db8bffb5f1dd804af53db6ddd9b1191ed0707ad2acea9cd746d022f6",
+      "original_bytes": 2097
+    },
+    {
+      "path": "res/drawable-nodpi/minute_55.png",
+      "width": 138,
+      "height": 90,
+      "rgba_sha256": "a53690e271b9589df2249d3662c14221cfbc0fa0cb08ea957a7ee56dbd186bf2",
+      "original_bytes": 1712
+    },
+    {
+      "path": "res/drawable-nodpi/monitoring.png",
+      "width": 96,
+      "height": 96,
+      "rgba_sha256": "f050b3e11fd366e305f2ca122771b43d20638b2dad139b602805f42ae0a19da5",
+      "original_bytes": 986
+    },
+    {
+      "path": "res/drawable-nodpi/nav.png",
+      "width": 128,
+      "height": 128,
+      "rgba_sha256": "277ef68ee9ef72690b5c5bc1c19862696984b69bb198f4a9f7ddfff0ea3fb8f2",
+      "original_bytes": 1400
+    },
+    {
+      "path": "res/drawable-nodpi/preview.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "0d7219abb2622e0db17f35c5d28213c7d90c71e8e7298f85cbb69d158327b1ca",
+      "original_bytes": 91522
+    },
+    {
+      "path": "res/drawable-nodpi/steps.png",
+      "width": 96,
+      "height": 96,
+      "rgba_sha256": "b20126677defc7c4a1b2f2e76210dccc7e8b525e271c1a9d37d7a151a1b049f1",
+      "original_bytes": 1582
+    },
+    {
+      "path": "res/drawable-nodpi/tp_num_code_0.png",
+      "width": 113,
+      "height": 146,
+      "rgba_sha256": "0d9bf75d367f8cd1edd96768be26d45501a25b0cda2acf5ef39c6aa0fba044cf",
+      "original_bytes": 2830
+    },
+    {
+      "path": "res/drawable-nodpi/tp_num_code_1.png",
+      "width": 113,
+      "height": 146,
+      "rgba_sha256": "f8e54bed9597a0b241bf298764d9d17f60c60ba1756d3fb4c97bd3947d9d34db",
+      "original_bytes": 913
+    },
+    {
+      "path": "res/drawable-nodpi/tp_num_code_2.png",
+      "width": 113,
+      "height": 146,
+      "rgba_sha256": "7e2efa13ec511e0be77aa832226417bd6676d0d1247d00532d6d8c97b5b37bd6",
+      "original_bytes": 2164
+    },
+    {
+      "path": "res/drawable-nodpi/tp_num_code_3.png",
+      "width": 113,
+      "height": 146,
+      "rgba_sha256": "a676257e9c27b01d70b7f507b8e451e84537bc366fec3b1b3fe7032d45815252",
+      "original_bytes": 2761
+    },
+    {
+      "path": "res/drawable-nodpi/tp_num_code_4.png",
+      "width": 113,
+      "height": 146,
+      "rgba_sha256": "d8e9d325db39b7b86bbe10a12dec1f5129981463d617cb89e8bbbf88790242af",
+      "original_bytes": 1287
+    },
+    {
+      "path": "res/drawable-nodpi/tp_num_code_5.png",
+      "width": 113,
+      "height": 146,
+      "rgba_sha256": "05b9e44f9c63f791fcbb3c19d7bbfc527ec135163f55b3f2a9eca2f7b0f32181",
+      "original_bytes": 2351
+    },
+    {
+      "path": "res/drawable-nodpi/tp_num_code_6.png",
+      "width": 113,
+      "height": 146,
+      "rgba_sha256": "626189add1a483fa351f468dcb419c752545bef052136749a26557dc860b36c6",
+      "original_bytes": 2735
+    },
+    {
+      "path": "res/drawable-nodpi/tp_num_code_7.png",
+      "width": 113,
+      "height": 146,
+      "rgba_sha256": "77d6beaf3359ae185c087a3f40460f1aff64ed6f6f21494c1446ea85a4d1b8db",
+      "original_bytes": 1662
+    },
+    {
+      "path": "res/drawable-nodpi/tp_num_code_8.png",
+      "width": 113,
+      "height": 146,
+      "rgba_sha256": "e06ae98a454eb45b2851519f1f45e5882560d5cda17b2c6648b82a3c4cec2fec",
+      "original_bytes": 2936
+    },
+    {
+      "path": "res/drawable-nodpi/tp_num_code_9.png",
+      "width": 113,
+      "height": 146,
+      "rgba_sha256": "89741f2b9fb4d7d35eb8e55db72a24bca94d4aed1716a325756f95fd98e4ab8b",
+      "original_bytes": 2742
+    },
+    {
+      "path": "res/drawable-nodpi/tp_num_code_colon.png",
+      "width": 113,
+      "height": 146,
+      "rgba_sha256": "51948a8f3247c00f4dc5606ee8d1cda979e60b62408f62f9f2839ac0eb4617e8",
+      "original_bytes": 1103
+    },
+    {
+      "path": "res/drawable-nodpi/tp_num_code_min.png",
+      "width": 452,
+      "height": 146,
+      "rgba_sha256": "dbe9d43a08c167bc05a681921ba85f6dd5f10f11d1ee14cd376b8be057eebd68",
+      "original_bytes": 3150
+    },
+    {
+      "path": "res/drawable-nodpi/tp_num_index_0.png",
+      "width": 119,
+      "height": 146,
+      "rgba_sha256": "33b6604409e76fd7b275321e4b9df7c8396cda30146a960449615553001ed8f3",
+      "original_bytes": 2600
+    },
+    {
+      "path": "res/drawable-nodpi/tp_num_index_1.png",
+      "width": 119,
+      "height": 146,
+      "rgba_sha256": "a5381baa2a50a723b082bef2ca4ab76befbff5c57562d4a796010e8eb56ea9cf",
+      "original_bytes": 910
+    },
+    {
+      "path": "res/drawable-nodpi/tp_num_index_2.png",
+      "width": 119,
+      "height": 146,
+      "rgba_sha256": "9c45fd372424f67daef864a58f2ff67b64c94fd1fd6f4af288c99ee8eecdda98",
+      "original_bytes": 2184
+    },
+    {
+      "path": "res/drawable-nodpi/tp_num_index_3.png",
+      "width": 119,
+      "height": 146,
+      "rgba_sha256": "2052db87aeb61fcad67a9ea4dd9252a1d13a351968e42277941d80153aaf3eec",
+      "original_bytes": 2685
+    },
+    {
+      "path": "res/drawable-nodpi/tp_num_index_4.png",
+      "width": 119,
+      "height": 146,
+      "rgba_sha256": "710771a582d7ebd2c84b145c555fb03f2206959d702d0292a8d1ff5809f42ce8",
+      "original_bytes": 1388
+    },
+    {
+      "path": "res/drawable-nodpi/tp_num_index_5.png",
+      "width": 119,
+      "height": 146,
+      "rgba_sha256": "7d1d9cb1beb84edcec80d227722988c77ebbf8b54e158ae03e592aaafc23f4bb",
+      "original_bytes": 2296
+    },
+    {
+      "path": "res/drawable-nodpi/tp_num_index_6.png",
+      "width": 119,
+      "height": 146,
+      "rgba_sha256": "2eb36705f432b044f82016ae2aea7d2e8e7d63a52e62fed0d4023bf0a84d3b8e",
+      "original_bytes": 2630
+    },
+    {
+      "path": "res/drawable-nodpi/tp_num_index_7.png",
+      "width": 119,
+      "height": 146,
+      "rgba_sha256": "3face2b517f546483b85f0a6b448355faefbcfc40145db6f9240703373b28c3c",
+      "original_bytes": 1728
+    },
+    {
+      "path": "res/drawable-nodpi/tp_num_index_8.png",
+      "width": 119,
+      "height": 146,
+      "rgba_sha256": "da8bd6d6477906aff1f5e32b408bd1e3294f39dd3978d6126e627938a85f7c1a",
+      "original_bytes": 2953
+    },
+    {
+      "path": "res/drawable-nodpi/tp_num_index_9.png",
+      "width": 119,
+      "height": 146,
+      "rgba_sha256": "98bb033f2052ad74145f27f3018eff756280322d00da0f0bf7c80ac70f582f54",
+      "original_bytes": 2688
+    },
+    {
+      "path": "res/drawable-nodpi/tp_num_index_colon.png",
+      "width": 50,
+      "height": 146,
+      "rgba_sha256": "56ac266dcedadf8a54918f40b97180e97dd315c986b99cbeeb0bd25a45c6855b",
+      "original_bytes": 862
+    },
+    {
+      "path": "res/drawable-nodpi/uturn.png",
+      "width": 128,
+      "height": 128,
+      "rgba_sha256": "3c743db7627633c164bdda992d312d69bdda9798cbf6d0d613575d800e299182",
+      "original_bytes": 2061
+    },
+    {
+      "path": "res/drawable-nodpi/weather.png",
+      "width": 96,
+      "height": 96,
+      "rgba_sha256": "8f9dd7d28fb279c8e2ef747c4bf41dcd1572bcadeb997e7da12b9be38fbcc3c0",
+      "original_bytes": 1361
+    },
+    {
+      "path": "res/font/turnpoint_code.ttf",
+      "sha256": "813539ca786ae689904b3b88392d117f6c63ae34c6088d79205f277fa67cea8c",
+      "original_bytes": 5468
+    },
+    {
+      "path": "res/font/turnpoint_index.ttf",
+      "sha256": "d6c2c01cced2cd62e2c8576468db8f83fd3b5fbfbc036340f6a0538c527566ba",
+      "original_bytes": 7288
+    },
+    {
+      "path": "res/font/turnpoint_lens.ttf",
+      "sha256": "981d808d486d4a6cc9af49b26508a27bb64d286f43d6eeb1aebf2a3e2e636ce4",
+      "original_bytes": 7288
+    },
+    {
+      "path": "res/font/turnpoint_small.ttf",
+      "sha256": "0e126c433d99799079509315cf97e089c55dc1657360616191cc0da4d88bffc6",
+      "original_bytes": 7284
+    }
+  ],
+  "retained": []
+}

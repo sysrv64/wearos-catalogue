@@ -1,0 +1,15 @@
+{
+  "name": "poise",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node test.cjs",
+    "stills": "node export.cjs Poise",
+    "movies": "node export.cjs Poise --video",
+    "html": "node preview.cjs",
+    "build": "npm test && npm run stills && npm run html"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "0.1.100"
+  }
+}

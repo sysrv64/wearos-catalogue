@@ -1,0 +1,24 @@
+{
+  "schema_version":1,
+  "id":"skyfold",
+  "name":"Skyfold",
+  "kind":"concept",
+  "idea":"Give the landscape its own split flap. Tap the mountains to turn the present weather into a three-hour outlook without losing the time.",
+  "description":"Twin pale clock leaves, small metal pivots, a procedural cloud passing in front of the clock and a layered alpine skyline. Inspired by early HTC Sense clock and weather widgets.",
+  "how_to_read":"Hours on the left, minutes on the right. The lower panel gives temperature in Celsius and the current city or forecast horizon. The top line is the date.",
+  "motion":"The outgoing upper leaf tilts toward the viewer, then the underside settles over the lower half. At the hour the left flap follows the right by 85 ms. A separate weather hinge turns below both cards.",
+  "aod":"Static pale numerals, outlines, a single mountain ridge, condition symbol, date, city and temperature. Ambient mode returns to current conditions.",
+  "files":{
+    "source":"source/Skyfold.cjs",
+    "cloud_generator":"source/vapor.cpp",
+    "active":"Skyfold-Active.png",
+    "aod":"Skyfold-AOD.png",
+    "interactive":"Skyfold.html",
+    "animation":"Skyfold.mp4",
+    "variants":["Skyfold-Rain.png","Skyfold-Rain-AOD.png","Skyfold-Night.png","Skyfold-Night-AOD.png"],
+    "states":["Skyfold-Forecast.png","Skyfold-Flip.png"],
+    "guide":"README.md"
+  },
+  "demo":{"time":"10:08:10","clock":"24h","date":"2026-12-28","city":"Almaty","weather_simulated":true,"forecast_hours":3,"fps":48,"duration_seconds":15},
+  "development":{"platform":"Offline HTML and Node.js concept. No APK or hardware testing.","test":"node source/test.cjs","command_from_root":"npm install --prefix source && node source/preview.cjs && node source/Skyfold.cjs && node source/Skyfold.cjs --video"}
+}

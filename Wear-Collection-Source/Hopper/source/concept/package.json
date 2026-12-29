@@ -1,0 +1,13 @@
+{
+  "name":"hopper-dial",
+  "version":"1.0.0",
+  "private":true,
+  "scripts":{
+    "test":"node test.cjs",
+    "stills":"node export.cjs Hopper",
+    "movies":"node export.cjs Hopper --video",
+    "html":"node preview.cjs",
+    "build":"npm test && npm run stills && npm run html"
+  },
+  "dependencies":{"@napi-rs/canvas":"0.1.100"}
+}

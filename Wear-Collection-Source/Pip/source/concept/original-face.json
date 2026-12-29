@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "pip",
+  "name": "Pip",
+  "kind": "Digital companion watch face",
+  "idea": "An otter tosses a pearl into the lower dot of the clock. The flash changes the minute. The pearl falls back on the other side.",
+  "description": "Four rounded numerals follow the top of the screen. A sea otter bobs in a pool of firefly light, blinking, breathing and following the pearl with its eyes.",
+  "reading": "24-hour time across the upper arc. The toss begins at 57.3 seconds and the pearl comes home at 2.7 seconds.",
+  "ambient": "The otter sleeps in a thin warm outline. The arc clock advances by the minute.",
+  "preview": "18:29:54.300",
+  "files": ["Pip-Active.png","Pip-Flight.png","Pip-AOD.png","Pip.mp4","Pip.html"],
+  "source": "../source/studio.cjs",
+  "license": "MIT for original artwork, custom numerals and code. See the included Inter licence for shared player resources.",
+  "inspiration": "Xiaomi Watch 6 and Xiaomi Watch S5 41 mm companion dials."
+}

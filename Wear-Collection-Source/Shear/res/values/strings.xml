@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="app_name">Shear</string>
+  <string name="spoken_time">%1$s:%2$s</string>
+  <string name="setting_palette">Color palette</string>
+  <string name="palette_signal">Signal</string>
+  <string name="palette_paper">Paper</string>
+  <string name="palette_mono">Mono</string>
+  <string name="slot_data">Adaptive upper data</string>
+  <string name="palette_extra_palette_electric">Electric blue</string>
+  <string name="palette_extra_palette_acid">Acid green</string>
+  <string name="palette_extra_palette_custom_accents">Custom accents</string>
+  <string name="accent_palette_label">Custom accents</string>
+  <string name="accent_palette_original">As designed</string>
+  <string name="accent_palette_cyan">Cyan</string>
+  <string name="accent_palette_lime">Lime</string>
+  <string name="accent_palette_violet">Violet</string>
+  <string name="accent_palette_amber">Amber</string>
+  <string name="slot_data_lower">Adaptive lower data</string>
+</resources>

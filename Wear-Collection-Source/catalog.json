@@ -1,0 +1,470 @@
+{
+  "schema_version": 1,
+  "faces": [
+    {
+      "id": "daylight",
+      "name": "Daylight",
+      "kind": "watchface",
+      "metadata": "Daylight/face.json",
+      "styles": [
+        "pixel",
+        "nature"
+      ]
+    },
+    {
+      "id": "sling",
+      "name": "Sling",
+      "kind": "watchface",
+      "metadata": "Sling/face.json",
+      "styles": [
+        "pixel",
+        "expressive"
+      ]
+    },
+    {
+      "id": "folio",
+      "name": "Folio",
+      "kind": "watchface",
+      "metadata": "Folio/face.json",
+      "styles": [
+        "pixel",
+        "utility"
+      ]
+    },
+    {
+      "id": "orbit",
+      "name": "Orbit",
+      "kind": "watchface",
+      "metadata": "Orbit/face.json",
+      "styles": [
+        "pixel",
+        "expressive"
+      ]
+    },
+    {
+      "id": "floret",
+      "name": "Floret",
+      "kind": "watchface",
+      "metadata": "Floret/face.json",
+      "styles": [
+        "expressive",
+        "nature"
+      ]
+    },
+    {
+      "id": "pleat",
+      "name": "Pleat",
+      "kind": "watchface",
+      "metadata": "Pleat/face.json",
+      "styles": [
+        "expressive"
+      ]
+    },
+    {
+      "id": "duet",
+      "name": "Duet",
+      "kind": "watchface",
+      "metadata": "Duet/face.json",
+      "styles": [
+        "utility"
+      ]
+    },
+    {
+      "id": "vernier",
+      "name": "Vernier",
+      "kind": "watchface",
+      "metadata": "Vernier/face.json",
+      "styles": [
+        "scientific",
+        "classic"
+      ]
+    },
+    {
+      "id": "peek",
+      "name": "Peek",
+      "kind": "watchface",
+      "metadata": "Peek/face.json",
+      "styles": [
+        "nature"
+      ]
+    },
+    {
+      "id": "mitosis",
+      "name": "Mitosis",
+      "kind": "watchface",
+      "metadata": "Mitosis/face.json",
+      "styles": [
+        "scientific",
+        "nature"
+      ]
+    },
+    {
+      "id": "downlink",
+      "name": "Downlink",
+      "kind": "watchface",
+      "metadata": "Downlink/face.json",
+      "styles": [
+        "scientific",
+        "retro"
+      ]
+    },
+    {
+      "id": "pli",
+      "name": "PLI",
+      "kind": "watchface",
+      "metadata": "Pli/face.json",
+      "styles": [
+        "expressive",
+        "utility"
+      ]
+    },
+    {
+      "id": "nodal",
+      "name": "Nodal",
+      "kind": "watchface",
+      "metadata": "Nodal/face.json",
+      "styles": [
+        "scientific"
+      ]
+    },
+    {
+      "id": "flux",
+      "name": "Flux",
+      "kind": "watchface",
+      "metadata": "Flux/face.json",
+      "styles": [
+        "scientific",
+        "expressive"
+      ]
+    },
+    {
+      "id": "ghost-lap",
+      "name": "Ghost Lap",
+      "kind": "watchface",
+      "metadata": "Ghost-Lap/face.json",
+      "styles": [
+        "utility"
+      ]
+    },
+    {
+      "id": "sunshift",
+      "name": "Sunshift",
+      "kind": "watchface",
+      "metadata": "Sunshift/face.json",
+      "styles": [
+        "scientific",
+        "nature"
+      ]
+    },
+    {
+      "id": "passage",
+      "name": "Passage",
+      "kind": "watchface",
+      "metadata": "Passage/face.json",
+      "styles": [
+        "pixel",
+        "utility"
+      ]
+    },
+    {
+      "id": "loupe",
+      "name": "Loupe",
+      "kind": "watchface",
+      "metadata": "Loupe/face.json",
+      "styles": [
+        "scientific",
+        "classic"
+      ]
+    },
+    {
+      "id": "shear",
+      "name": "Shear",
+      "kind": "watchface",
+      "metadata": "Shear/face.json",
+      "styles": [
+        "pixel",
+        "expressive"
+      ]
+    },
+    {
+      "id": "turnpoint",
+      "name": "Turnpoint",
+      "kind": "watchface",
+      "metadata": "Turnpoint/face.json",
+      "styles": [
+        "classic",
+        "utility"
+      ]
+    },
+    {
+      "id": "escapement",
+      "name": "Escapement",
+      "kind": "watchface",
+      "metadata": "Escapement/face.json",
+      "styles": [
+        "classic"
+      ]
+    },
+    {
+      "id": "perch",
+      "name": "Perch",
+      "kind": "watchface",
+      "metadata": "Perch/face.json",
+      "styles": [
+        "pixel",
+        "nature"
+      ]
+    },
+    {
+      "id": "carry",
+      "name": "Carry",
+      "kind": "watchface",
+      "metadata": "Carry/face.json",
+      "styles": [
+        "pixel",
+        "expressive"
+      ]
+    },
+    {
+      "id": "crosslight",
+      "name": "Crosslight",
+      "kind": "watchface",
+      "metadata": "Crosslight/face.json",
+      "styles": [
+        "expressive"
+      ]
+    },
+    {
+      "id": "overtone",
+      "name": "Overtone",
+      "kind": "watchface",
+      "metadata": "Overtone/face.json",
+      "styles": [
+        "retro"
+      ]
+    },
+    {
+      "id": "skyfold",
+      "name": "Skyfold",
+      "kind": "watchface",
+      "metadata": "Skyfold/face.json",
+      "styles": [
+        "retro",
+        "nature"
+      ]
+    },
+    {
+      "id": "detent",
+      "name": "Detent",
+      "kind": "watchface",
+      "metadata": "Detent/face.json",
+      "styles": [
+        "classic"
+      ]
+    },
+    {
+      "id": "capstan",
+      "name": "Capstan",
+      "kind": "watchface",
+      "metadata": "Capstan/face.json",
+      "styles": [
+        "nothing"
+      ]
+    },
+    {
+      "id": "raster",
+      "name": "Raster",
+      "kind": "watchface",
+      "metadata": "Raster/face.json",
+      "styles": [
+        "nothing",
+        "retro"
+      ]
+    },
+    {
+      "id": "hopper",
+      "name": "Hopper",
+      "kind": "watchface",
+      "metadata": "Hopper/face.json",
+      "styles": [
+        "nothing",
+        "scientific"
+      ]
+    },
+    {
+      "id": "pluck",
+      "name": "Pluck",
+      "kind": "watchface",
+      "metadata": "Pluck/face.json",
+      "styles": [
+        "nothing"
+      ]
+    },
+    {
+      "id": "overlap",
+      "name": "Overlap",
+      "kind": "watchface",
+      "metadata": "Overlap/face.json",
+      "styles": [
+        "utility"
+      ]
+    },
+    {
+      "id": "lustre",
+      "name": "Lustre",
+      "kind": "watchface",
+      "metadata": "Lustre/face.json",
+      "styles": [
+        "classic",
+        "expressive"
+      ]
+    },
+    {
+      "id": "high-pass",
+      "name": "High Pass",
+      "kind": "watchface",
+      "metadata": "HighPass/face.json",
+      "styles": [
+        "classic",
+        "nature"
+      ]
+    },
+    {
+      "id": "ink",
+      "name": "Ink",
+      "kind": "watchface",
+      "metadata": "Ink/face.json",
+      "styles": [
+        "classic"
+      ]
+    },
+    {
+      "id": "verge",
+      "name": "Verge",
+      "kind": "watchface",
+      "metadata": "Verge/face.json",
+      "styles": [
+        "scientific",
+        "expressive"
+      ]
+    },
+    {
+      "id": "pip",
+      "name": "Pip",
+      "kind": "watchface",
+      "metadata": "Pip/face.json",
+      "styles": [
+        "expressive",
+        "nature"
+      ]
+    },
+    {
+      "id": "runway",
+      "name": "Runway",
+      "kind": "watchface",
+      "metadata": "Runway/face.json",
+      "styles": [
+        "utility"
+      ]
+    },
+    {
+      "id": "poise",
+      "name": "Poise",
+      "kind": "watchface",
+      "metadata": "Poise/face.json",
+      "styles": [
+        "expressive"
+      ]
+    },
+    {
+      "id": "inlay",
+      "name": "Inlay",
+      "kind": "watchface",
+      "metadata": "Inlay/face.json",
+      "styles": [
+        "pixel",
+        "expressive"
+      ]
+    },
+    {
+      "id": "floret-bloom",
+      "name": "Floret Bloom",
+      "kind": "watchface",
+      "metadata": "Floret-Bloom/face.json",
+      "styles": [
+        "pixel",
+        "expressive",
+        "nature"
+      ]
+    }
+  ],
+  "original_work_license": "GPL-3.0-or-later",
+  "third_party_licenses": "See ../Licenses/README.md",
+  "style_groups": [
+    {
+      "id": "pixel",
+      "labels": {
+        "en": "Pixel",
+        "ru": "Pixel",
+        "zh": "Pixel"
+      }
+    },
+    {
+      "id": "nothing",
+      "labels": {
+        "en": "Nothing",
+        "ru": "Nothing",
+        "zh": "Nothing"
+      }
+    },
+    {
+      "id": "scientific",
+      "labels": {
+        "en": "Scientific",
+        "ru": "Научные",
+        "zh": "科学"
+      }
+    },
+    {
+      "id": "classic",
+      "labels": {
+        "en": "Classic",
+        "ru": "Классические",
+        "zh": "经典"
+      }
+    },
+    {
+      "id": "retro",
+      "labels": {
+        "en": "Retro",
+        "ru": "Ретро",
+        "zh": "复古"
+      }
+    },
+    {
+      "id": "expressive",
+      "labels": {
+        "en": "Expressive",
+        "ru": "Экспрессивные",
+        "zh": "富有表现力"
+      }
+    },
+    {
+      "id": "nature",
+      "labels": {
+        "en": "Nature",
+        "ru": "Природа",
+        "zh": "自然"
+      }
+    },
+    {
+      "id": "utility",
+      "labels": {
+        "en": "Utility",
+        "ru": "Практичные",
+        "zh": "实用"
+      }
+    }
+  ],
+  "author": "kerneldroid (sysrv64)"
+}

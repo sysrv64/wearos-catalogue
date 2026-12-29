@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "files": [
+    {
+      "path": "res/drawable-nodpi/bird_bill.png",
+      "width": 36,
+      "height": 32,
+      "rgba_sha256": "e14d6fcad79513de0ce65c99c2d7e2c1a1d3095ce3219652ce1205631acb0143",
+      "original_bytes": 247
+    },
+    {
+      "path": "res/drawable-nodpi/bird_blink.png",
+      "width": 24,
+      "height": 24,
+      "rgba_sha256": "3198675228b1650719063439f735717f9cd512d030099d45469ebafaac7b3ba8",
+      "original_bytes": 225
+    },
+    {
+      "path": "res/drawable-nodpi/bird_body.png",
+      "width": 128,
+      "height": 104,
+      "rgba_sha256": "10363c9a1b93c1dc2839098da3552dffae4d045beb9a01841ead19c0c6b989e7",
+      "original_bytes": 1626
+    },
+    {
+      "path": "res/drawable-nodpi/bird_eye.png",
+      "width": 24,
+      "height": 24,
+      "rgba_sha256": "5b02a0fa8f381f8fb3d294995ba2af59072d547441f477a529195e3af4c0dda3",
+      "original_bytes": 250
+    },
+    {
+      "path": "res/drawable-nodpi/bird_legs.png",
+      "width": 48,
+      "height": 40,
+      "rgba_sha256": "f1f0376690ca224c3603b292dcd500421bf98cf50e5c52558a0b9da9f9b555b6",
+      "original_bytes": 244
+    },
+    {
+      "path": "res/drawable-nodpi/bird_tail.png",
+      "width": 128,
+      "height": 64,
+      "rgba_sha256": "7998dfd7a8646cf40f092b942fd094fd4336843455affc4a2923c73e057c276c",
+      "original_bytes": 800
+    },
+    {
+      "path": "res/drawable-nodpi/bird_wing.png",
+      "width": 160,
+      "height": 80,
+      "rgba_sha256": "863d5bc6a330ff9277accb343127a6cb60f16294659c622eff3a4c5e610266b1",
+      "original_bytes": 867
+    },
+    {
+      "path": "res/drawable-nodpi/ghost_detail.png",
+      "width": 200,
+      "height": 272,
+      "rgba_sha256": "3a9b603978244d8bc1ec6f466772901e308242c815f0b338ccb78fc3cd4b6d4e",
+      "original_bytes": 2064
+    },
+    {
+      "path": "res/drawable-nodpi/ghost_main.png",
+      "width": 200,
+      "height": 272,
+      "rgba_sha256": "a3574d75fc1adf9088ee07cfb5d9e18fe7b63aeb0795f8600eddcca0e3700306",
+      "original_bytes": 5408
+    },
+    {
+      "path": "res/drawable-nodpi/leaf_detail.png",
+      "width": 200,
+      "height": 272,
+      "rgba_sha256": "d5f24be1211f1d4e0f87bd1d93140e7d692fb4224235faa096774462718c5bb5",
+      "original_bytes": 2843
+    },
+    {
+      "path": "res/drawable-nodpi/leaf_main.png",
+      "width": 200,
+      "height": 272,
+      "rgba_sha256": "5aed8dd6177ff88e8f81557bbcaf87267c8fdc1ec1e55663aad5c58b7d47aa78",
+      "original_bytes": 3350
+    },
+    {
+      "path": "res/drawable-nodpi/numeral_12.png",
+      "width": 120,
+      "height": 84,
+      "rgba_sha256": "9459d1fbc1c2a053edf4a6a21c2a3855cb5da087512db2565981790d3bb6c688",
+      "original_bytes": 1359
+    },
+    {
+      "path": "res/drawable-nodpi/numeral_3.png",
+      "width": 120,
+      "height": 84,
+      "rgba_sha256": "ea97ee0038fa89a825551207417040137404c48f2f38469873dd5949fef1e2e2",
+      "original_bytes": 1369
+    },
+    {
+      "path": "res/drawable-nodpi/numeral_6.png",
+      "width": 120,
+      "height": 84,
+      "rgba_sha256": "7b0d866417bd4294d0c45c4aac438b9ed29b9f321d95c2ab5c9b09332cd1f469",
+      "original_bytes": 1400
+    },
+    {
+      "path": "res/drawable-nodpi/numeral_9.png",
+      "width": 120,
+      "height": 84,
+      "rgba_sha256": "854090d1016c32d4d30385f29f4015aacb53aa6c9c8e0f9a06f4f93bffc9f1f7",
+      "original_bytes": 1431
+    },
+    {
+      "path": "res/drawable-nodpi/preview.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "81725c84a7534a4d5a01624e95b552bd2bcb5621b1b6fed03c2f9d4dfe0fac6e",
+      "original_bytes": 23875
+    }
+  ]
+}

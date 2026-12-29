@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="app_name">Flux</string>
+  <string name="palette">Palette</string>
+  <string name="saffron">Saffron</string>
+  <string name="vermilion">Vermilion</string>
+  <string name="ivory">Ivory</string>
+  <string name="lime">Lime</string>
+  <string name="seconds_trail">Seconds display</string>
+  <string name="seconds_trail_full">Accumulating beads</string>
+  <string name="seconds_trail_head">Leading bead only</string>
+  <string name="seconds_trail_none">Hidden</string>
+  <string name="rollover">Minute rollover</string>
+  <string name="rollover_flow">Inward flow</string>
+  <string name="rollover_reset">Fade in place</string>
+  <string name="ambient_ink">Always-on brightness</string>
+  <string name="ambient_ink_normal">AOD: Original amber</string>
+  <string name="ambient_ink_muted">AOD: Muted amber</string>
+  <string name="data_upper_right">Upper-right data</string>
+  <string name="data_lower_left">Lower-left data</string>
+  <string name="palette_extra_palette_cobalt">Cobalt</string>
+  <string name="palette_extra_palette_orchid">Orchid</string>
+</resources>

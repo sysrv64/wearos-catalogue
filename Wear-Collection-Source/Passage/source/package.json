@@ -1,0 +1,12 @@
+{
+  "name": "passage-watch-study",
+  "private": true,
+  "version": "1.0.0",
+  "description": "A transit line between the hours and minutes",
+  "scripts": {
+    "test": "node test.cjs",
+    "stills": "node Passage.cjs",
+    "movie": "node Passage.cjs --video"
+  },
+  "dependencies": { "sharp": "0.35.6" }
+}

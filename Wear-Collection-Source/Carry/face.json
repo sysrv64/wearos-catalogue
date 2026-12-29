@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "id": "carry",
+  "name": "Carry",
+  "kind": "watchface",
+  "idea": "Make the carry from seconds to minutes visible. Ten individual marks fuse into one arc. Six arcs release the minute mechanism.",
+  "description": "Native resource-only WFF port of the approved Carry concept: two independent retrograde circular-track hands with a native time readout, original seconds register, palette and real weather/date.",
+  "summary": "A retrograde chronograph-inspired dial where ten seconds merge into an arc and six arcs release the minute.",
+  "how_to_read": "Use the central 12-hour readout or follow the two pointers from left to right. Count completed ten-second arcs clockwise from the top and add the bright teeth in the current group. The left dot column runs from Monday to Sunday. The right dot shows the temperature within the daily range.",
+  "motion": "The minute pointer returns from the 60 stop to 00 every hour. The hour pointer advances at the same time. When 12:59 becomes 01:00 both pointers return together.",
+  "aod": "Six fixed registration marks replace the seconds rim. The current hour uses an outline and the central digits remain filled. The ambient dial updates once per minute.",
+  "files": {
+    "source": "source/gen.py",
+    "watchface": "res/raw/watchface.xml",
+    "asset_generator": "generate-assets.py",
+    "generated_asset_manifest": "generated-assets.json",
+    "layout_qa": "source/layout_test.py",
+    "concept_source": "source/concept/Carry.cjs",
+    "outline_data": "source/concept/letters.json",
+    "manifest": "AndroidManifest.xml",
+    "picker_preview": "res/drawable-nodpi/preview.png",
+    "readme": "README.md"
+  },
+  "development": {
+    "edit": "Edit source/gen.py for native WFF; source/concept retains the complete authored original. python3 generate-assets.py regenerates verified masks and picker.",
+    "test": "python3 source/layout_test.py"
+  },
+  "concept_reference": {
+    "schema_version": 1,
+    "id": "carry",
+    "name": "Carry",
+    "kind": "concept",
+    "idea": "Make the carry from seconds to minutes visible. Ten individual marks fuse into one arc. Six arcs release the minute mechanism.",
+    "description": "An upper fan reads hours and a lower fan reads minutes. Each has a separate off-center pivot. The horizontal gap carries a large digital time between the calendar and weather.",
+    "how_to_read": "Use the central 12-hour readout or follow the two pointers from left to right. Count completed ten-second arcs clockwise from the top and add the bright teeth in the current group. The left dot column runs from Monday to Sunday. The right dot shows the temperature within the daily range.",
+    "motion": "The minute pointer returns from the 60 stop to 00 every hour. The hour pointer advances at the same time. When 12:59 becomes 01:00 both pointers return together.",
+    "aod": "Six fixed registration marks replace the seconds rim. The current hour uses an outline and the central digits remain filled. The ambient dial updates once per minute.",
+    "files": {
+      "source": "source/Carry.cjs",
+      "active": "Carry-Active.png",
+      "aod": "Carry-AOD.png",
+      "interactive": "Carry.html",
+      "animation": "Carry.mp4",
+      "variants": [
+        "Carry-Mono.png",
+        "Carry-Mono-AOD.png",
+        "Carry-Ivory.png",
+        "Carry-Ivory-AOD.png"
+      ],
+      "states": [
+        "Carry-Before.png",
+        "Carry-After.png"
+      ],
+      "vectors": [
+        "Carry-Active.svg",
+        "Carry-AOD.svg"
+      ],
+      "guide": "README.md"
+    },
+    "demo": {
+      "time": "10:09:34",
+      "clock": "12h",
+      "day": "MON 28",
+      "palettes": [
+        "Glacier",
+        "Ivory",
+        "Mono"
+      ],
+      "temperature_c": 4,
+      "daily_range_c": [
+        -2,
+        8
+      ],
+      "fps": 60,
+      "duration_seconds": 15,
+      "weather_simulated": true
+    },
+    "development": {
+      "edit": "Edit register() for the seconds, drive() for the flyback and frame() for dial geometry and data. The HTML preview embeds this renderer.",
+      "test": "node source/test.cjs",
+      "command_from_root": "npm install --prefix source && node source/Carry.cjs --video && node source/preview.cjs",
+      "next_step": "Check the pivot geometry with the target platform's available transforms. Bind real weather and date data, handle missing values, test ambient power and display clearances on hardware."
+    }
+  },
+  "package_id": "studio.sysrv.quartet.carry",
+  "platform": {
+    "watch_face_format": 4,
+    "min_sdk": 36,
+    "target_sdk": 36,
+    "version_code": 2,
+    "version_name": "1.0.1"
+  },
+  "implementation": {
+    "format": "WFF4 / API36 source; same native XML validated for WFF2–5",
+    "runtime_data": "Native HOUR_1_12/MINUTE/SECOND_MILLISECOND, local day and weekday (Sunday-first corrected to Monday-first), actual weather conditions/current temperature/daily range with explicit unavailable and stale handling. Optional actual provider defaults EMPTY and replaces weather only when selected.",
+    "typography": "Original exact Google Sans outline masks, live glyph advance/ink placement, no device font dependency except arbitrary optional provider text.",
+    "preview": "Native XML host SVG/model fixtures; at most 0.461/255 mean RGB delta against eleven source SVG fixtures. Not a hardware screenshot.",
+    "runtime_verification": "Official WFF2–5 schema passed; WFF4 resource-only APK/signature/alignment/static references and official memory evaluation passed; physical device not tested.",
+    "host_math_qa": "4472 scene states, 699 unique evaluated expressions, all finite; all 1440 wall-clock minutes active/AOD and sub-second flyback/register cases."
+  },
+  "original_work_license": "GPL-3.0-or-later",
+  "third_party_licenses": "See ../../Licenses/README.md",
+  "data_sources": {
+    "time": "Native device local 12-hour clock",
+    "date": "Native local day and weekday",
+    "weather": "Actual system weather code, preferred temperature and daily range",
+    "optional_provider": "Native editor; default EMPTY; selected provider text/icon/ranged value replaces only weather panel",
+    "sample_values": "Host/picker fixtures only"
+  },
+  "editor": {
+    "native_watch_face_editor": true,
+    "settings": [
+      {
+        "id": "palette",
+        "label": "Color palette",
+        "type": "ColorConfiguration",
+        "default": "glacier",
+        "options": [
+          {
+            "id": "glacier",
+            "label": "Glacier",
+            "colors": "#F0F4FF #B6E7FF #B6B3FF #8394CC #333954"
+          },
+          {
+            "id": "ivory",
+            "label": "Ivory",
+            "colors": "#FFF6E4 #FFE4AC #BADEFF #A69FB9 #383344"
+          },
+          {
+            "id": "mono",
+            "label": "Mono",
+            "colors": "#FFFFFF #F1F5FF #D3D7E5 #9BA3B4 #343944"
+          },
+          {
+            "id": "sage",
+            "label": "Sage",
+            "colors": "#F3F8E8 #D3ECA8 #8FD7BF #88A18E #30483B"
+          },
+          {
+            "id": "dusk",
+            "label": "Dusk",
+            "colors": "#F8EDF9 #F4B9D5 #C6B0F2 #A68CBD #40314E"
+          },
+          {
+            "id": "coral",
+            "label": "Coral",
+            "colors": "#FFF0E4 #FFC2A3 #FFCA83 #B49E87 #493529"
+          },
+          {
+            "id": "deepsea",
+            "label": "Deep sea",
+            "colors": "#E1FAFC #8FE6EF #9EBBFF #7195B2 #263B52"
+          }
+        ]
+      }
+    ],
+    "complication_slots": [
+      {
+        "slot_id": "1",
+        "label": "Weather / custom data",
+        "supported_types": [
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "354",
+          "y": "196",
+          "width": "86",
+          "height": "88"
+        },
+        "bounds": {
+          "type": "BoundingRoundBox",
+          "x": "0",
+          "y": "0",
+          "width": "86",
+          "height": "88",
+          "cornerRadius": "15"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      }
+    ]
+  },
+  "author": "kerneldroid (sysrv64)"
+}

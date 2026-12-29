@@ -1,0 +1,16 @@
+<resources>
+ <string name="app_name">Overlap</string>
+ <string name="setting_provider">Optional data</string>
+ <string name="setting_palette">Color palette</string>
+ <string name="palette_original">Ice and amber</string>
+ <string name="palette_orchid">Orchid and lime</string>
+ <string name="palette_coral">Coral and sea</string>
+ <string name="setting_city">Other city</string>
+ <string name="city_tokyo">Tokyo</string>
+ <string name="city_dubai">Dubai</string>
+ <string name="city_london">London</string>
+  <string name="palette_tropic">Tropic</string>
+  <string name="palette_rose">Rose and iris</string>
+  <string name="palette_lemon">Lemon and sky</string>
+  <string name="palette_frost">Cool neon</string>
+</resources>

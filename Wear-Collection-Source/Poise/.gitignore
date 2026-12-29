@@ -1,0 +1,7 @@
+res/drawable-nodpi/*.png
+previews/*.png
+source/concept/fonts/*.ttf
+node_modules/
+__pycache__/
+
+res/font/poise_drawn.ttf

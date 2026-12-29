@@ -1,0 +1,12 @@
+{
+  "name": "turnpoint-watch-study",
+  "private": true,
+  "version": "1.0.0",
+  "description": "A symmetric walk timer with a moving minute scale",
+  "scripts": {
+    "test": "node test.cjs",
+    "stills": "node Turnpoint.cjs",
+    "movie": "node Turnpoint.cjs --video"
+  },
+  "dependencies": { "sharp": "0.35.6" }
+}

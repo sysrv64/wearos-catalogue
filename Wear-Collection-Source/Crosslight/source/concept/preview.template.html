@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Crosslight · Clock study</title>
+<style>
+*{box-sizing:border-box}
+body{background:#12161a;color:#f7f9fc;margin:0;min-height:100svh;display:grid;place-items:center;font:15px/1.5 system-ui,sans-serif}
+main{width:min(92vw,490px);padding:20px 0}
+header,.bar,nav{display:flex;align-items:center;justify-content:space-between;gap:8px}
+h1{font-size:27px;font-weight:350;letter-spacing:-.6px;margin:0}
+figure{display:block;width:min(88vw,54svh,465px);margin:24px auto;aspect-ratio:1;background:black;border-radius:50%;box-shadow:0 0 0 1px #384349}
+svg{display:block;width:100%;height:100%}
+button{font:500 14px/24px system-ui;color:#b7c3cb;border:0;background:#21292e;cursor:pointer;padding:9px 12px;border-radius:3px}
+button[aria-pressed=true]{background:#126676;color:white}
+nav{gap:1px;margin-top:10px}nav button{flex:1}
+button:focus-visible{outline:2px solid white;outline-offset:2px}
+input{min-width:0;flex:1;accent-color:#5cd3dc}
+.bar{margin:13px 0 16px}.bar button{min-width:70px}
+output{font:14px monospace}
+small,details{color:#a8b6bd;line-height:1.5;font-size:13px}
+details{margin-top:9px}summary{cursor:pointer}pre{white-space:pre-wrap;font:12px/1.55 system-ui}
+</style>
+<main>
+<header><h1>Crosslight</h1><button id="aod" aria-pressed="false">AOD</button></header>
+<figure id="face" aria-label="Clock"></figure>
+<nav id="modes" aria-label="Playback"><button>Live</button><button>Real time</button><button>10×</button></nav>
+<nav id="colors" aria-label="Colour"><button>Prism</button><button>Ember</button><button>Glacier</button></nav>
+<div class="bar"><button id="play">Pause</button><input type="range" id="scrub" min="0" max="119.99" value="30" step=".01" aria-label="Seconds into sweep"><output id="stamp"></output></div>
+<small>Light travels across the folds in one minute and returns in the next. Live uses your local date and time.</small>
+<details><summary>Date lettering and license</summary><pre><!--LICENSES--></pre></details>
+</main>
+<script>
+'use strict';
+/*VECTOR*/
+const el=id=>document.getElementById(id)
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches
+let mode=1,theme=0,ambient=0,target=0,paused=reduce,elapsed=30,last=performance.now(),prev=''
+const weekdays='SUN MON TUE WED THU FRI SAT'.split(' ')
+const months='JAN FEB MAR APR MAY JUN JUL AUG SEP OCT NOV DEC'.split(' ')
+function draw(){
+ const d=new Date()
+ const time=mode===0?d.getHours()*3600+d.getMinutes()*60+d.getSeconds()+d.getMilliseconds()/1000:36480+elapsed
+ const date=mode===0?weekdays[d.getDay()]+', '+months[d.getMonth()]+' '+d.getDate():'MON, DEC 28'
+ const stamp=[floor(time/3600)%24,floor(time/60)%60,floor(time)%60].map(two).join(':')
+ const key=[ambient===1?floor(time/60):time,date,theme,ambient].join('|')
+ if(key!==prev){
+   el('face').innerHTML=svg({time,date,theme,ambient})
+   el('face').setAttribute('aria-label',date+' '+stamp.slice(0,5))
+   prev=key
+ }
+ el('stamp').textContent=stamp
+ el('scrub').value=wrap(time,120)
+ el('scrub').disabled=mode===0
+ el('play').disabled=mode===0
+ el('play').textContent=!mode?'Live':paused?'Play':'Pause'
+}
+function select(id,n){
+ Array.from(el(id).children).forEach((b,i)=>b.setAttribute('aria-pressed',String(i===n)))
+}
+for(const id of ['modes','colors']){
+ Array.from(el(id).children).forEach((b,i)=>b.onclick=()=>{
+  select(id,i)
+  if(id==='modes'){mode=i;paused=false;last=performance.now()}else theme=i
+  draw()
+ })
+}
+el('play').onclick=()=>{paused=!paused;last=performance.now();draw()}
+el('scrub').oninput=e=>{elapsed=Number(e.target.value);paused=true;draw()}
+el('aod').onclick=()=>{
+ target=1-target
+ el('aod').setAttribute('aria-pressed',String(!!target))
+ if(reduce)ambient=target
+ draw()
+}
+function tick(now){
+ const diff=(now-last)/1000
+ if(diff>=.03){
+  last=now
+  if(ambient!==target)ambient=sat(ambient+(target?1:-1)*diff*2)
+  if(mode&&!paused)elapsed=wrap(elapsed+diff*(mode===1?1:10),120)
+  if(!paused||target!==ambient||ambient!==lastAmbient)draw()
+  lastAmbient=ambient
+ }
+ requestAnimationFrame(tick)
+}
+let lastAmbient=0
+select('modes',mode);select('colors',theme);draw();requestAnimationFrame(tick)
+</script>
+</html>

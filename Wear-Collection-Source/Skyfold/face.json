@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "id": "skyfold",
+  "name": "Skyfold",
+  "kind": "watchface",
+  "summary": "A physical split-flap clock suspended above live weather and a layered mountain panorama.",
+  "idea": "Give the landscape its own split flap. Switch to a three-hour outlook without losing time.",
+  "description": "Native WFF4 flip clock derived from the approved HTC Sense-inspired Skyfold concept. Original C++ volume art and mountains, real Wear OS weather and optional native complication; no HTC artwork.",
+  "how_to_read": "Hours left, minutes right; date above. The lower panel displays the real temperature, weather condition, and CURRENT or IN 3 HRS.",
+  "motion": "Original 640 ms cosine flip, 85 ms delayed hour, cloud drift, rain streaks and a reduced-motion option. Forecast is selected through the native editor, not simulated tap state.",
+  "aod": "Original outlined cards, pale digits, single ridge and outlined weather symbols; static current weather with no forecast or provider slot.",
+  "files": {
+    "source": "source/generate.py",
+    "watchface": "res/raw/watchface.xml",
+    "manifest": "AndroidManifest.xml",
+    "picker_preview": "res/drawable-nodpi/preview.png",
+    "asset_generator": "generate-assets.py",
+    "generated_asset_manifest": "generated-assets.json",
+    "concept_source": "source/concept/Skyfold.cjs",
+    "cloud_generator": "source/concept/vapor.cpp",
+    "asset_extractor": "source/extract_layers.cjs",
+    "font_builder": "source/fonts.py",
+    "readme": "README.md",
+    "runtime_qa": "source/runtime_test.py"
+  },
+  "development": {
+    "edit": "Native logic and asset placement in source/generate.py. Original artwork unchanged in source/concept. Run the face-local generate-assets.py after npm ci --prefix source/concept.",
+    "test": "python3 source/runtime_test.py; node source/concept/test.cjs (after generating the cloud)"
+  },
+  "platform": {
+    "watch_face_format": 4,
+    "min_sdk": 36,
+    "target_sdk": 36,
+    "version_code": 2,
+    "version_name": "1.0.1"
+  },
+  "original_work_license": "GPL-3.0-or-later",
+  "third_party_licenses": "Roboto OFL 1.1; original concept credits retained verbatim in source/concept/README-original.md. @napi-rs/canvas is a build-only dependency.",
+  "package_id": "studio.sysrv.quartet.skyfold",
+  "data_sources": {
+    "weather": "Wear OS live weather and actual +3h forecast availability, condition, temperature in user unit. Cached data may show STALE; unavailable shows --. City is not exposed by WFF, so CURRENT is displayed instead.",
+    "provider_selection": "Native selectable SHORT_TEXT, RANGED_VALUE, MONOCHROMATIC_IMAGE; empty by default."
+  },
+  "editor": {
+    "native_watch_face_editor": true,
+    "settings": [
+      {
+        "id": "palette",
+        "label": "Palette",
+        "type": "ColorConfiguration",
+        "default": "original",
+        "options": [
+          {
+            "id": "original",
+            "label": "Original",
+            "colors": "#F0F7FF #FFFFFF #BBCCD9 #889CB0 #A5B8CB"
+          },
+          {
+            "id": "warm",
+            "label": "Warm",
+            "colors": "#FFF5DC #FFF1D8 #E2D2B5 #AE9D80 #CEC0A5"
+          },
+          {
+            "id": "ice",
+            "label": "Ice",
+            "colors": "#DBF5FF #E7FBFF #B3DDEB #7899B0 #94C6DA"
+          },
+          {
+            "id": "dusk",
+            "label": "Dusk",
+            "colors": "#F6EEFF #FFF6FF #D1C2E2 #A28AB5 #C5AECF"
+          },
+          {
+            "id": "sage",
+            "label": "Sage",
+            "colors": "#EFFAE8 #F9FFF2 #C2D9B8 #8DAA87 #B0C6A7"
+          },
+          {
+            "id": "rose",
+            "label": "Rose",
+            "colors": "#FFF0F6 #FFF8F8 #E3C4D2 #AF8C9E #D1AEBF"
+          },
+          {
+            "id": "graphite",
+            "label": "Graphite",
+            "colors": "#F4F6F7 #FFFFFF #C7CDD2 #929AA3 #AAB3BB"
+          }
+        ]
+      },
+      {
+        "id": "weather_view",
+        "label": "Weather view",
+        "type": "ListConfiguration",
+        "default": "current",
+        "options": [
+          {
+            "id": "current",
+            "label": "Current weather"
+          },
+          {
+            "id": "forecast",
+            "label": "Three-hour forecast"
+          }
+        ]
+      },
+      {
+        "id": "motion",
+        "label": "Motion",
+        "type": "ListConfiguration",
+        "default": "full",
+        "options": [
+          {
+            "id": "full",
+            "label": "Flip and weather motion"
+          },
+          {
+            "id": "still",
+            "label": "Reduced motion"
+          }
+        ]
+      }
+    ],
+    "complication_slots": [
+      {
+        "slot_id": "0",
+        "label": "Optional complication",
+        "supported_types": [
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "184",
+          "y": "20",
+          "width": "112",
+          "height": "25"
+        },
+        "bounds": {
+          "type": "BoundingRoundBox",
+          "x": "0",
+          "y": "0",
+          "width": "112",
+          "height": "25",
+          "cornerRadius": "12"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      }
+    ]
+  },
+  "implementation": {
+    "format": "Native WFF4; WFF2/3 FastWWF lowerings retain full flip logic with optional text truncation on WFF2. Physical device rendering not verified.",
+    "preview": "Original source-composed host fixtures, not Android screenshots; demo values illustrative.",
+    "runtime_data": "Native forecast availability and current/forecast geotime; no location string exposed by WFF. Error indicates STALE; unavailable displays NO DATA and --."
+  },
+  "author": "kerneldroid (sysrv64)"
+}

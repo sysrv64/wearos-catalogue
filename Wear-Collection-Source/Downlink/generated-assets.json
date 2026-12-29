@@ -1,0 +1,1600 @@
+{
+  "schema": 1,
+  "files": [
+    {
+      "path": "res/drawable-nodpi/aod_art.png",
+      "original_bytes": 68118,
+      "width": 960,
+      "height": 960,
+      "rgba_sha256": "a5c313cf4bd3fa03010628f7bb70136cf0335cac5bdf996eedfb67803575b4d4"
+    },
+    {
+      "path": "res/drawable-nodpi/aod_art_noglobe.png",
+      "original_bytes": 21196,
+      "width": 480,
+      "height": 320,
+      "rgba_sha256": "2747a8bfb8d3d9420ea785f7175d73a2c9187b82fed7d944e61e4b4512705dd2"
+    },
+    {
+      "path": "res/drawable-nodpi/colon_active.png",
+      "original_bytes": 8821,
+      "width": 80,
+      "height": 180,
+      "rgba_sha256": "8827e731b76b258d9360b8d0a9a518411678c0470aa699409e6a65908e927509"
+    },
+    {
+      "path": "res/drawable-nodpi/colon_night.png",
+      "original_bytes": 255,
+      "width": 80,
+      "height": 180,
+      "rgba_sha256": "5b0eb9419a1bcf3ab98cd34a27d826d0eca1f05f4ae575c633880b67cb06e04d"
+    },
+    {
+      "path": "res/drawable-nodpi/colon_night_amber.png",
+      "original_bytes": 336,
+      "width": 40,
+      "height": 90,
+      "rgba_sha256": "ba410ca920d744af08bda002e9ac876f9fb7f511b38d671beb88a1729f0902c8"
+    },
+    {
+      "path": "res/drawable-nodpi/colon_night_ice.png",
+      "original_bytes": 328,
+      "width": 40,
+      "height": 90,
+      "rgba_sha256": "f3c40fae048b41a0f733bad812238d614f7e1bb9d155867fea478d87776aba88"
+    },
+    {
+      "path": "res/drawable-nodpi/cursor.png",
+      "original_bytes": 4041,
+      "width": 88,
+      "height": 88,
+      "rgba_sha256": "c38c4dc6f225af3cfd89cccfb1b3943b51f1a640826b337c0113f241f8a8ed92"
+    },
+    {
+      "path": "res/drawable-nodpi/date_0.png",
+      "original_bytes": 4317,
+      "width": 80,
+      "height": 80,
+      "rgba_sha256": "90f096039bdb531ec864d3127c91b308e7c36fbbc84a3d6e7d3a4c213f9f5d65"
+    },
+    {
+      "path": "res/drawable-nodpi/date_1.png",
+      "original_bytes": 3918,
+      "width": 80,
+      "height": 80,
+      "rgba_sha256": "5eeee8b55e30209b68f1ccd46d7e0f333a0e3df44e7b38ee701fe043ddc5b5ff"
+    },
+    {
+      "path": "res/drawable-nodpi/date_2.png",
+      "original_bytes": 4595,
+      "width": 80,
+      "height": 80,
+      "rgba_sha256": "9bc6701c63bacbfdf0d5fa5436943afb5313ef29160c82f51114312cc87b6690"
+    },
+    {
+      "path": "res/drawable-nodpi/date_3.png",
+      "original_bytes": 4490,
+      "width": 80,
+      "height": 80,
+      "rgba_sha256": "178cdbeeaab80b45c1587c3456a4c4c2942d44c4afa177cfa203728233df93a4"
+    },
+    {
+      "path": "res/drawable-nodpi/date_4.png",
+      "original_bytes": 4182,
+      "width": 80,
+      "height": 80,
+      "rgba_sha256": "38a9898a27f4ad11a4a526310e9eea2d0238a51c73b86183e33077868a06b1cd"
+    },
+    {
+      "path": "res/drawable-nodpi/date_5.png",
+      "original_bytes": 4557,
+      "width": 80,
+      "height": 80,
+      "rgba_sha256": "22177c7c88b5560201a6a4d31a463b5e0c403a553a093935e8974fd74f26bab0"
+    },
+    {
+      "path": "res/drawable-nodpi/date_6.png",
+      "original_bytes": 4728,
+      "width": 80,
+      "height": 80,
+      "rgba_sha256": "0a888a5c37d5f141a76b206b4309b8ccb27b897d1ad64401a8522d067f254e40"
+    },
+    {
+      "path": "res/drawable-nodpi/date_7.png",
+      "original_bytes": 3976,
+      "width": 80,
+      "height": 80,
+      "rgba_sha256": "47c2ce6ff8fcbbc13a6dadc329ff65ba4c77efa3fbe4f6f185fe4bd9e717a64d"
+    },
+    {
+      "path": "res/drawable-nodpi/date_8.png",
+      "original_bytes": 4732,
+      "width": 80,
+      "height": 80,
+      "rgba_sha256": "9edf9622541060bd823c9fa7166b1f0c31aa11ca162ffa1ba2abdd4b10a28e49"
+    },
+    {
+      "path": "res/drawable-nodpi/date_9.png",
+      "original_bytes": 4664,
+      "width": 80,
+      "height": 80,
+      "rgba_sha256": "3c90dd98b51fa6deccba4c51e38b3db81329ebe864b0d1d92c54cb2736bf316b"
+    },
+    {
+      "path": "res/drawable-nodpi/digit_0.png",
+      "original_bytes": 31566,
+      "width": 208,
+      "height": 256,
+      "rgba_sha256": "9ac0552a0bc65cce1c952ef6fdbfa2efcdc49ef2e4a8db72d8bf72cef154ccb7"
+    },
+    {
+      "path": "res/drawable-nodpi/digit_0_amber.png",
+      "original_bytes": 24190,
+      "width": 208,
+      "height": 256,
+      "rgba_sha256": "bc9de3ee2bedb016aa6504901b6f8191447f8abe68a52b51eec60fbfb7dcad8f"
+    },
+    {
+      "path": "res/drawable-nodpi/digit_0_ice.png",
+      "original_bytes": 24261,
+      "width": 208,
+      "height": 256,
+      "rgba_sha256": "39affd72acb2b6b738f368cb8eec6cdf1ceb6ef53b7c8cb9a48609e24152044f"
+    },
+    {
+      "path": "res/drawable-nodpi/digit_1.png",
+      "original_bytes": 22980,
+      "width": 208,
+      "height": 256,
+      "rgba_sha256": "906f9ccc7901115dc65f759e51763e118ba229fcb890203036df3e8b7eea36b1"
+    },
+    {
+      "path": "res/drawable-nodpi/digit_1_amber.png",
+      "original_bytes": 17787,
+      "width": 208,
+      "height": 256,
+      "rgba_sha256": "cd0fdc5895c8d2c1de9cf101aa372faaa59ca3b8cc00af3b8032666223080ef8"
+    },
+    {
+      "path": "res/drawable-nodpi/digit_1_ice.png",
+      "original_bytes": 17855,
+      "width": 208,
+      "height": 256,
+      "rgba_sha256": "8ce4215d6c9c9a9cd6c5ee9e3e616533f6e74cdb6f4002dfd56b699ee718722b"
+    },
+    {
+      "path": "res/drawable-nodpi/digit_2.png",
+      "original_bytes": 32615,
+      "width": 208,
+      "height": 256,
+      "rgba_sha256": "91f82fc78709012516565a4bd7862da0923630209f7e7f6bfd5007bd8c5c3d78"
+    },
+    {
+      "path": "res/drawable-nodpi/digit_2_amber.png",
+      "original_bytes": 24902,
+      "width": 208,
+      "height": 256,
+      "rgba_sha256": "aae71c4c276cc058a1bcbc896cc0851f060da6c4ea83c4fdf646c9b6064166b1"
+    },
+    {
+      "path": "res/drawable-nodpi/digit_2_ice.png",
+      "original_bytes": 24844,
+      "width": 208,
+      "height": 256,
+      "rgba_sha256": "ac23faa802c73e4e6630f9e1b45a479904b2515b93666076abe72e9422ffd311"
+    },
+    {
+      "path": "res/drawable-nodpi/digit_3.png",
+      "original_bytes": 36643,
+      "width": 208,
+      "height": 256,
+      "rgba_sha256": "d0faafeccf25789196c931df9ea66c66ab4c19a189b434d53430925635f6662e"
+    },
+    {
+      "path": "res/drawable-nodpi/digit_3_amber.png",
+      "original_bytes": 27226,
+      "width": 208,
+      "height": 256,
+      "rgba_sha256": "d6d18852fc481dd6d7d894daa3e13275e6d3307e9ac545aa711e1c28cf8b3d14"
+    },
+    {
+      "path": "res/drawable-nodpi/digit_3_ice.png",
+      "original_bytes": 27269,
+      "width": 208,
+      "height": 256,
+      "rgba_sha256": "0c479cbdd81bd5dfd4c7a3e9063afa8e8993cae6156999afe3a13b1e6bc568d6"
+    },
+    {
+      "path": "res/drawable-nodpi/digit_4.png",
+      "original_bytes": 31730,
+      "width": 208,
+      "height": 256,
+      "rgba_sha256": "10835b980ec483e7d6b5af8e55ce39cc65bae8fface29d1ed571d154c54038b7"
+    },
+    {
+      "path": "res/drawable-nodpi/digit_4_amber.png",
+      "original_bytes": 23612,
+      "width": 208,
+      "height": 256,
+      "rgba_sha256": "dc7a7e2596faea3923cc39e1e38f42e8ca36c8fb23859374a83523a21a3a5937"
+    },
+    {
+      "path": "res/drawable-nodpi/digit_4_ice.png",
+      "original_bytes": 23601,
+      "width": 208,
+      "height": 256,
+      "rgba_sha256": "4ba3376026defc891304daa4e8ae6ab9f83c62cef34646ed18f164602e3978f6"
+    },
+    {
+      "path": "res/drawable-nodpi/digit_5.png",
+      "original_bytes": 35652,
+      "width": 208,
+      "height": 256,
+      "rgba_sha256": "8d3bb627bd6564498606319fb8877149849a37cf038d2636f4d583324d19442d"
+    },
+    {
+      "path": "res/drawable-nodpi/digit_5_amber.png",
+      "original_bytes": 26372,
+      "width": 208,
+      "height": 256,
+      "rgba_sha256": "97a9bc09433cf3c48523b6eba40f4f19defce1851248c4722a61d081d311e2d7"
+    },
+    {
+      "path": "res/drawable-nodpi/digit_5_ice.png",
+      "original_bytes": 26308,
+      "width": 208,
+      "height": 256,
+      "rgba_sha256": "171886408c9e2565b030c8ab94cd9d70c43ae71a13f61493a28116ba52a5d311"
+    },
+    {
+      "path": "res/drawable-nodpi/digit_6.png",
+      "original_bytes": 34796,
+      "width": 208,
+      "height": 256,
+      "rgba_sha256": "7110c472341ef298ca0954fd6b2dc4d6f77592b44c14f834a0e4f010681f101b"
+    },
+    {
+      "path": "res/drawable-nodpi/digit_6_amber.png",
+      "original_bytes": 26092,
+      "width": 208,
+      "height": 256,
+      "rgba_sha256": "0a3f94441b5c6e9fb3b3257f41185ff13865b9fab701f94527f5edb9ed1c4598"
+    },
+    {
+      "path": "res/drawable-nodpi/digit_6_ice.png",
+      "original_bytes": 26293,
+      "width": 208,
+      "height": 256,
+      "rgba_sha256": "def86f96aa4fb293f887ec152bea655d5e3660fedda8a827563bb8659d92b580"
+    },
+    {
+      "path": "res/drawable-nodpi/digit_7.png",
+      "original_bytes": 25963,
+      "width": 208,
+      "height": 256,
+      "rgba_sha256": "1aede24a88a2fccdda16d8fe7c49bbbb3ad38cdc860d54fee4c5f89cae0fe56c"
+    },
+    {
+      "path": "res/drawable-nodpi/digit_7_amber.png",
+      "original_bytes": 19840,
+      "width": 208,
+      "height": 256,
+      "rgba_sha256": "952ae14aa8613ab749dcd84220f20d8fe5705ce9b45e90df55dccc12d52bc173"
+    },
+    {
+      "path": "res/drawable-nodpi/digit_7_ice.png",
+      "original_bytes": 19652,
+      "width": 208,
+      "height": 256,
+      "rgba_sha256": "80a1a29de84cf214b5a67405f0a468e421cc750f8a3e537edac8e93fa3a1cb09"
+    },
+    {
+      "path": "res/drawable-nodpi/digit_8.png",
+      "original_bytes": 35278,
+      "width": 208,
+      "height": 256,
+      "rgba_sha256": "24cd697ae680104d1454485443aa24f0419c883a7e2ee4a62685efed479c4f91"
+    },
+    {
+      "path": "res/drawable-nodpi/digit_8_amber.png",
+      "original_bytes": 26335,
+      "width": 208,
+      "height": 256,
+      "rgba_sha256": "937c9c4ee1cc4650397861ccc6ae3c421d4d64ab648c7ca87561a02b5ef0bdd1"
+    },
+    {
+      "path": "res/drawable-nodpi/digit_8_ice.png",
+      "original_bytes": 26210,
+      "width": 208,
+      "height": 256,
+      "rgba_sha256": "b5882e7af777d33d41e50a7695ecde55479cd5b15981c1768e0797428c8d423b"
+    },
+    {
+      "path": "res/drawable-nodpi/digit_9.png",
+      "original_bytes": 35174,
+      "width": 208,
+      "height": 256,
+      "rgba_sha256": "633f9f9f45ad3daa6e3a29178f2c010ef8c75793e9380970d5994b59a83d0b93"
+    },
+    {
+      "path": "res/drawable-nodpi/digit_9_amber.png",
+      "original_bytes": 26371,
+      "width": 208,
+      "height": 256,
+      "rgba_sha256": "fa86fff0e6ae68d3148f414ba60b3f7f4813a18f764afa2dd41b70701de61db7"
+    },
+    {
+      "path": "res/drawable-nodpi/digit_9_ice.png",
+      "original_bytes": 26459,
+      "width": 208,
+      "height": 256,
+      "rgba_sha256": "cf345b1bb343760b88d46f7d77717f245dfe4e285d2b34614a0f225a15c60694"
+    },
+    {
+      "path": "res/drawable-nodpi/globe_00.png",
+      "original_bytes": 282116,
+      "width": 960,
+      "height": 320,
+      "rgba_sha256": "8fa7d17f595e6ab901f4b9d2697fa18658053de6e5c028ddaae0008f5aec4c23"
+    },
+    {
+      "path": "res/drawable-nodpi/globe_01.png",
+      "original_bytes": 286504,
+      "width": 960,
+      "height": 320,
+      "rgba_sha256": "dcb599e89dccb0e2e3b5674dbe64b997184728d8dcc414c34109d4c05b395412"
+    },
+    {
+      "path": "res/drawable-nodpi/globe_02.png",
+      "original_bytes": 288846,
+      "width": 960,
+      "height": 320,
+      "rgba_sha256": "87cacf8125467da72030dc19133dec281566f69925cca8c1543b3503cb61e66f"
+    },
+    {
+      "path": "res/drawable-nodpi/globe_03.png",
+      "original_bytes": 286496,
+      "width": 960,
+      "height": 320,
+      "rgba_sha256": "7ddc72a132a6922af115cea46373ce95593b49e97b13694cc3dc009593849287"
+    },
+    {
+      "path": "res/drawable-nodpi/globe_04.png",
+      "original_bytes": 286735,
+      "width": 960,
+      "height": 320,
+      "rgba_sha256": "45481e6963945e7d557f264be98e0d98673b1914dbf277e2c2850663b4e0b221"
+    },
+    {
+      "path": "res/drawable-nodpi/globe_05.png",
+      "original_bytes": 282693,
+      "width": 960,
+      "height": 320,
+      "rgba_sha256": "0278666bd2853036cdd4c73ba6a3d2feb4ebdf41b4f426dd37ade743ba26e994"
+    },
+    {
+      "path": "res/drawable-nodpi/globe_06.png",
+      "original_bytes": 280409,
+      "width": 960,
+      "height": 320,
+      "rgba_sha256": "221aeeafea0ad875a20e6ff48971bbab7bdac7a8acaee11f6e20695854ec5759"
+    },
+    {
+      "path": "res/drawable-nodpi/globe_07.png",
+      "original_bytes": 280994,
+      "width": 960,
+      "height": 320,
+      "rgba_sha256": "88229e86d51de8a2f97f3d645aed749619e1675d16848e4140eb1ec075e6ac2c"
+    },
+    {
+      "path": "res/drawable-nodpi/globe_08.png",
+      "original_bytes": 278358,
+      "width": 960,
+      "height": 320,
+      "rgba_sha256": "dabbafd00438b2cf517ea400e5d54f59f6cf28d5384766fd11fa3d28082b7281"
+    },
+    {
+      "path": "res/drawable-nodpi/globe_09.png",
+      "original_bytes": 279963,
+      "width": 960,
+      "height": 320,
+      "rgba_sha256": "cc783c1425f0218586c1f2f79157ea11392bf8333f5210183e39ae7f4298c351"
+    },
+    {
+      "path": "res/drawable-nodpi/globe_10.png",
+      "original_bytes": 282185,
+      "width": 960,
+      "height": 320,
+      "rgba_sha256": "651736df0e98a99f4a9dd9febb33e6e5838b8f40e94d7f5ec21c02fe0403eee4"
+    },
+    {
+      "path": "res/drawable-nodpi/globe_11.png",
+      "original_bytes": 283036,
+      "width": 960,
+      "height": 320,
+      "rgba_sha256": "671552766b63cbde3a3ff014bdf8c467504c8ad6061cfc02699825ef82a068c9"
+    },
+    {
+      "path": "res/drawable-nodpi/globe_12.png",
+      "original_bytes": 286474,
+      "width": 960,
+      "height": 320,
+      "rgba_sha256": "02e0cdd8b5b4800fd50cc04f5e08fc93de7671a300c2ccf630ae848b582f07ac"
+    },
+    {
+      "path": "res/drawable-nodpi/globe_13.png",
+      "original_bytes": 288831,
+      "width": 960,
+      "height": 320,
+      "rgba_sha256": "921e4c6b088244ec66b2875814c31a0e48a9e803e6e1310f4e7abb951834c10d"
+    },
+    {
+      "path": "res/drawable-nodpi/globe_14.png",
+      "original_bytes": 286951,
+      "width": 960,
+      "height": 320,
+      "rgba_sha256": "8da510493b66526f5a15f7a7d47c9e011d7469854a1cca9edd58dec34eb746c4"
+    },
+    {
+      "path": "res/drawable-nodpi/globe_15.png",
+      "original_bytes": 286982,
+      "width": 960,
+      "height": 320,
+      "rgba_sha256": "5684b1c6fab46da9547f8ac2001da69f438daca36df26f3e5e78a78a211eee1d"
+    },
+    {
+      "path": "res/drawable-nodpi/globe_16.png",
+      "original_bytes": 282182,
+      "width": 960,
+      "height": 320,
+      "rgba_sha256": "cf336b5b01581039a366bb464d55686122fe4fbccb941517612e4f225f5b70d9"
+    },
+    {
+      "path": "res/drawable-nodpi/globe_17.png",
+      "original_bytes": 280014,
+      "width": 960,
+      "height": 320,
+      "rgba_sha256": "49510b48b756813b0e0fb68c314b2deaaccdbfb1c9246effaa3881ad471a84a4"
+    },
+    {
+      "path": "res/drawable-nodpi/globe_18.png",
+      "original_bytes": 278183,
+      "width": 960,
+      "height": 320,
+      "rgba_sha256": "8deb2ff05849f8283db83576fa21239d5d51d6c34245c4e90fe5c76a987cc5b9"
+    },
+    {
+      "path": "res/drawable-nodpi/globe_19.png",
+      "original_bytes": 274032,
+      "width": 960,
+      "height": 320,
+      "rgba_sha256": "fbe7fd593887543d9e14958f9343371a6b780f6664ed447714df5dbcbc16f01a"
+    },
+    {
+      "path": "res/drawable-nodpi/globe_20.png",
+      "original_bytes": 275301,
+      "width": 960,
+      "height": 320,
+      "rgba_sha256": "7844f226b3c21573b750d8e340f54a5c14d23f9f6caff14b4ac268c605089f96"
+    },
+    {
+      "path": "res/drawable-nodpi/globe_21.png",
+      "original_bytes": 276369,
+      "width": 960,
+      "height": 320,
+      "rgba_sha256": "1c79a77feef472ab2306d8eaa21ba5d51e6c775faeeb3b8961727808488399af"
+    },
+    {
+      "path": "res/drawable-nodpi/globe_22.png",
+      "original_bytes": 276342,
+      "width": 960,
+      "height": 320,
+      "rgba_sha256": "0ddea8009fa08f1b8f1b1258f5b76b49040d92e10abf946a6e4935b909fbd4fd"
+    },
+    {
+      "path": "res/drawable-nodpi/globe_23.png",
+      "original_bytes": 280689,
+      "width": 960,
+      "height": 320,
+      "rgba_sha256": "bcc70a819f1720cc80b41e6c1166d620bab608941e36582e4869ca67d80bc642"
+    },
+    {
+      "path": "res/drawable-nodpi/metric_monitoring.png",
+      "original_bytes": 986,
+      "width": 96,
+      "height": 96,
+      "rgba_sha256": "f050b3e11fd366e305f2ca122771b43d20638b2dad139b602805f42ae0a19da5"
+    },
+    {
+      "path": "res/drawable-nodpi/month_0.png",
+      "original_bytes": 9555,
+      "width": 152,
+      "height": 80,
+      "rgba_sha256": "40760093065fee6d534da994ae78e349a8a564e79f9f02e9606c9420b1e13093"
+    },
+    {
+      "path": "res/drawable-nodpi/month_1.png",
+      "original_bytes": 8619,
+      "width": 152,
+      "height": 80,
+      "rgba_sha256": "b6c8c2d06f9e7959071a416cfb8dbc03b7e1b0e25e61fccf181d1a9104af0dc3"
+    },
+    {
+      "path": "res/drawable-nodpi/month_10.png",
+      "original_bytes": 10122,
+      "width": 152,
+      "height": 80,
+      "rgba_sha256": "76dc8716bc67667f90f65c32e87404ae1f13981f12d37ea7a0a268120808c442"
+    },
+    {
+      "path": "res/drawable-nodpi/month_11.png",
+      "original_bytes": 9087,
+      "width": 152,
+      "height": 80,
+      "rgba_sha256": "95ea67774f89f3161863840e6e6f9e200a707b78d8a668daf888e336d5a951b9"
+    },
+    {
+      "path": "res/drawable-nodpi/month_2.png",
+      "original_bytes": 10248,
+      "width": 152,
+      "height": 80,
+      "rgba_sha256": "fd21dbbee097ffe5fc3d58d886ff63cc4ab5e6e933c0942e82988239c95cca0d"
+    },
+    {
+      "path": "res/drawable-nodpi/month_3.png",
+      "original_bytes": 9972,
+      "width": 152,
+      "height": 80,
+      "rgba_sha256": "fc495024ace45e808163b224f590f9b6e33036ad162bacfe2d92429e2b0952a5"
+    },
+    {
+      "path": "res/drawable-nodpi/month_4.png",
+      "original_bytes": 10386,
+      "width": 152,
+      "height": 80,
+      "rgba_sha256": "925373f1cc16191edaf57d1c71b9d8375d972025e36fb3d912937041e464837e"
+    },
+    {
+      "path": "res/drawable-nodpi/month_5.png",
+      "original_bytes": 9134,
+      "width": 152,
+      "height": 80,
+      "rgba_sha256": "3ca0b8ac8242f2b808b670e1498d6c82f4cc9a82040508d2f8eb973f3fe3f7f0"
+    },
+    {
+      "path": "res/drawable-nodpi/month_6.png",
+      "original_bytes": 8190,
+      "width": 152,
+      "height": 80,
+      "rgba_sha256": "8db366bdae166e56baf16da50f404ad110980b859a539c13147b0bebb605a55a"
+    },
+    {
+      "path": "res/drawable-nodpi/month_7.png",
+      "original_bytes": 10074,
+      "width": 152,
+      "height": 80,
+      "rgba_sha256": "30fe2106f4cd57e4f7542f15695ed1f214cd2fac1f2115052a2756aba23bff40"
+    },
+    {
+      "path": "res/drawable-nodpi/month_8.png",
+      "original_bytes": 9449,
+      "width": 152,
+      "height": 80,
+      "rgba_sha256": "471b86a15e1aa1af58dc6f9da57409e4eee8ed43ccdd19e9f53cc735584dc4b1"
+    },
+    {
+      "path": "res/drawable-nodpi/month_9.png",
+      "original_bytes": 9409,
+      "width": 152,
+      "height": 80,
+      "rgba_sha256": "6ecf572b12106bde39b36f02e1644f9a0cfb825cda32468a058526d37a03a7f2"
+    },
+    {
+      "path": "res/drawable-nodpi/night_0.png",
+      "original_bytes": 3876,
+      "width": 208,
+      "height": 256,
+      "rgba_sha256": "946a1f74818dede1b4f7fa1fc4a820aaad6ce7b06e386d9988408666e7fc8081"
+    },
+    {
+      "path": "res/drawable-nodpi/night_0_amber.png",
+      "original_bytes": 4062,
+      "width": 104,
+      "height": 128,
+      "rgba_sha256": "ebc4cf7c8d1047c0a12d9b681a8a08f5b7004f0d5a74c2ae0f19418f0b50ee26"
+    },
+    {
+      "path": "res/drawable-nodpi/night_0_ice.png",
+      "original_bytes": 4083,
+      "width": 104,
+      "height": 128,
+      "rgba_sha256": "a70ffc776a69c116c8342617c800a3d190f71177feddf03b5e35a619a8804dd7"
+    },
+    {
+      "path": "res/drawable-nodpi/night_1.png",
+      "original_bytes": 2672,
+      "width": 208,
+      "height": 256,
+      "rgba_sha256": "7ce116125fdcadd76f27d97484ea70e2c0881d51fa7bd902345da39f1a7562cf"
+    },
+    {
+      "path": "res/drawable-nodpi/night_1_amber.png",
+      "original_bytes": 2695,
+      "width": 104,
+      "height": 128,
+      "rgba_sha256": "1e7619001c85e3b03aea3306464c0d1361315fb7b8440c7110ea9fe2c5f34e76"
+    },
+    {
+      "path": "res/drawable-nodpi/night_1_ice.png",
+      "original_bytes": 2660,
+      "width": 104,
+      "height": 128,
+      "rgba_sha256": "2e5989e7e86fd8c5d188e6041ce0680c4db39ec5d28ac8aedbe11da8455c7628"
+    },
+    {
+      "path": "res/drawable-nodpi/night_2.png",
+      "original_bytes": 3090,
+      "width": 208,
+      "height": 256,
+      "rgba_sha256": "109ce7853d837bb3c5deb5c91d67d92382ecbba96f2b65a103494e1a670cf2f6"
+    },
+    {
+      "path": "res/drawable-nodpi/night_2_amber.png",
+      "original_bytes": 3427,
+      "width": 104,
+      "height": 128,
+      "rgba_sha256": "1698c06e61918f263997227d67e431e7bdbd63802080260f8a342040ede013b7"
+    },
+    {
+      "path": "res/drawable-nodpi/night_2_ice.png",
+      "original_bytes": 3383,
+      "width": 104,
+      "height": 128,
+      "rgba_sha256": "ae6f5f48ab26ca9a9f3ef053f1f48c5113800dd0468d178ce0997bfad4b02f86"
+    },
+    {
+      "path": "res/drawable-nodpi/night_3.png",
+      "original_bytes": 3307,
+      "width": 208,
+      "height": 256,
+      "rgba_sha256": "dfca97921088d91ad5239865e8698d49a92c0d71495e60d834c4c87addfad018"
+    },
+    {
+      "path": "res/drawable-nodpi/night_3_amber.png",
+      "original_bytes": 3558,
+      "width": 104,
+      "height": 128,
+      "rgba_sha256": "d476fab81603bbac39c81abca5426420e901d567ff04429a0b9340bf4fcca14d"
+    },
+    {
+      "path": "res/drawable-nodpi/night_3_ice.png",
+      "original_bytes": 3448,
+      "width": 104,
+      "height": 128,
+      "rgba_sha256": "b56afb63e002e77f103dfc7e30a76142357480eaaf93135d790cf53f2d68781e"
+    },
+    {
+      "path": "res/drawable-nodpi/night_4.png",
+      "original_bytes": 3562,
+      "width": 208,
+      "height": 256,
+      "rgba_sha256": "933835747c17ece7e242f51bfd2ea304d306369801f1c76e9956bcb9b98aa13a"
+    },
+    {
+      "path": "res/drawable-nodpi/night_4_amber.png",
+      "original_bytes": 3918,
+      "width": 104,
+      "height": 128,
+      "rgba_sha256": "dc332b800ecb65fbd1aafb8203e5a98fecb5538ecab1dbbed984f4249b79fa40"
+    },
+    {
+      "path": "res/drawable-nodpi/night_4_ice.png",
+      "original_bytes": 3836,
+      "width": 104,
+      "height": 128,
+      "rgba_sha256": "a2e2d51abecbfd03738e018ee7f354fb53fb8c44b4200b815ca3d4c4e9b04e75"
+    },
+    {
+      "path": "res/drawable-nodpi/night_5.png",
+      "original_bytes": 3633,
+      "width": 208,
+      "height": 256,
+      "rgba_sha256": "ed976836c0b2fb3baba74471a20eca6824eb0bbe468331a7ec02c436e6e44013"
+    },
+    {
+      "path": "res/drawable-nodpi/night_5_amber.png",
+      "original_bytes": 3970,
+      "width": 104,
+      "height": 128,
+      "rgba_sha256": "4de3cebb6e5858a19ad0e252ea0f70cc9307df5ed159224647dc66a20b0588df"
+    },
+    {
+      "path": "res/drawable-nodpi/night_5_ice.png",
+      "original_bytes": 3972,
+      "width": 104,
+      "height": 128,
+      "rgba_sha256": "3b45a7993b02ad075095456458b7989855ef4a4d651ab1455d6ecec5e45b32a1"
+    },
+    {
+      "path": "res/drawable-nodpi/night_6.png",
+      "original_bytes": 3667,
+      "width": 208,
+      "height": 256,
+      "rgba_sha256": "df24995afff0dc9086dba002bc1281df0310372631f5d9a4063f5358a2895f5b"
+    },
+    {
+      "path": "res/drawable-nodpi/night_6_amber.png",
+      "original_bytes": 3860,
+      "width": 104,
+      "height": 128,
+      "rgba_sha256": "acce4880c2a4daf54b23f9cb4b8944eceede9555f9c9adc905093b0f805a2c38"
+    },
+    {
+      "path": "res/drawable-nodpi/night_6_ice.png",
+      "original_bytes": 3771,
+      "width": 104,
+      "height": 128,
+      "rgba_sha256": "d79e359b44f4bc733f831624fec763312f9b6010673fbe8b89726c0e309e9ac9"
+    },
+    {
+      "path": "res/drawable-nodpi/night_7.png",
+      "original_bytes": 2874,
+      "width": 208,
+      "height": 256,
+      "rgba_sha256": "c7589fa52471566353db2e5c18e71d9177e82e0904a332c6c7daa7e23a9cf111"
+    },
+    {
+      "path": "res/drawable-nodpi/night_7_amber.png",
+      "original_bytes": 3151,
+      "width": 104,
+      "height": 128,
+      "rgba_sha256": "7bb20acf306184b514205ecc06396d2abd9050940e921bd7564fbedd6a9939b0"
+    },
+    {
+      "path": "res/drawable-nodpi/night_7_ice.png",
+      "original_bytes": 3116,
+      "width": 104,
+      "height": 128,
+      "rgba_sha256": "27469ddb916fcedea9337e374d51c290c8aef4c10e100dd5f894b461f7cbbf72"
+    },
+    {
+      "path": "res/drawable-nodpi/night_8.png",
+      "original_bytes": 3714,
+      "width": 208,
+      "height": 256,
+      "rgba_sha256": "3dfc082fb0061090c6a188f3556d8ac80f339e7382c67e256423b93963f23e65"
+    },
+    {
+      "path": "res/drawable-nodpi/night_8_amber.png",
+      "original_bytes": 4069,
+      "width": 104,
+      "height": 128,
+      "rgba_sha256": "e4fbc41c3039d800e6ae93cf5acbef0b634eef9b07bbf58e438761ee5f87bec7"
+    },
+    {
+      "path": "res/drawable-nodpi/night_8_ice.png",
+      "original_bytes": 4055,
+      "width": 104,
+      "height": 128,
+      "rgba_sha256": "f545d62e79156845b7cecd7c7d419e647de37cec294f156415d75f343de1347c"
+    },
+    {
+      "path": "res/drawable-nodpi/night_9.png",
+      "original_bytes": 3651,
+      "width": 208,
+      "height": 256,
+      "rgba_sha256": "037589c9e03cc6ebecbaf8a036fb0dd72f2888fd309ec008b81859361b574fd4"
+    },
+    {
+      "path": "res/drawable-nodpi/night_9_amber.png",
+      "original_bytes": 3854,
+      "width": 104,
+      "height": 128,
+      "rgba_sha256": "62809138e16b6bc735218ac50e3314543ce22768d87caefb0f1f3f30c65642a6"
+    },
+    {
+      "path": "res/drawable-nodpi/night_9_ice.png",
+      "original_bytes": 3829,
+      "width": 104,
+      "height": 128,
+      "rgba_sha256": "72a9445cd56fca4cf1fa0a2bbbf8b0951c1bdbefa2015acdaf9af4fbc512c218"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_000.png",
+      "original_bytes": 29136,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "28c3416bd66b1c9f8778b4eb804f09de6414543c385fe15cba1431e0acf9c34b"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_001.png",
+      "original_bytes": 29447,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "86179ba136d226d2b360e5a7401d3fa18081dc9be9714a2b441f17d2ce688f49"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_002.png",
+      "original_bytes": 29608,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "84e7308eb80467a3a17935d156dbc2a6fe4526a446f7459c6dc711939ffb74e2"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_003.png",
+      "original_bytes": 29481,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "202ba44a3d22405f5c2d4feb34dcfe1695c6b4293c02811b0ea41cd4a3e79e7f"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_004.png",
+      "original_bytes": 29164,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "92cfa0ad0604b83427e3c526337679f0028b2402737c7e9367d80e31a75c6611"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_005.png",
+      "original_bytes": 29355,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "eb995f756fa11d52ff2470e79ab0ad73efe671232eb14c9136705cd4a938513b"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_006.png",
+      "original_bytes": 29158,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "d9906cf91a7d70da053ca509a031beeb357daa82995966747995ce10b1effd98"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_007.png",
+      "original_bytes": 29151,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "85b225632e030abc3aff4fe71e0fa7c94ca4c815d6fa74704af5f442f3113720"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_008.png",
+      "original_bytes": 28551,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "476fdbe6dbe7276b2a3b12619d993a02bcc45195e3ab57babcac78395069005d"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_009.png",
+      "original_bytes": 28978,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "37cdcb7dab87813bbf5529df4facfcd8c8adc8222b42617ab0e8f04694d272ae"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_010.png",
+      "original_bytes": 28720,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "d36a0bf179ce1f4c0c5a6210cfce1f7b4f616d245b757affe432b99f33b77395"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_011.png",
+      "original_bytes": 28729,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "9197ad29a1a5183cb17532c766066b43d38cde38f3e3eda69d297cac2d395c3d"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_012.png",
+      "original_bytes": 28178,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "b5586b45b6d5bb7b6dae8c5eb8258e28782b1ae02d3fff1b4ecdf12c1d3e2283"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_013.png",
+      "original_bytes": 28390,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "981c7a892e07d9a75b821fec77690454961fefd29429b29f6c1f6f02a2ccbed3"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_014.png",
+      "original_bytes": 28285,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "5a019394f4429a8ea31e478549215c3c4e3dfa77d3a28476b5a00c473392aa33"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_015.png",
+      "original_bytes": 28149,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "a0b662d5ed46dfd7730cf17c0dfb9acd0d912c9b03dbf3da52e7ce77e1effbdb"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_016.png",
+      "original_bytes": 27826,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "4aff06832472b7978562cc2883fe49726c09646e8b177da4e867b3f7fcba1fd1"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_017.png",
+      "original_bytes": 28079,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "2d4829a2fd828a45d7b2a25f93189ddfa68de504c3e091a31f42747d81812809"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_018.png",
+      "original_bytes": 27917,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "d9dbdfd0c5160480fa7bde9645ba3190c2adb541cd194c585477101ee1fb0bc1"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_019.png",
+      "original_bytes": 27879,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "d15b046776d9d55d7e213958bcb2b8acc36c7cef24f7c1bbdb98d6c9decef171"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_020.png",
+      "original_bytes": 27434,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "8d030ce82c3a28dcf3e1592a3f26b892348486e9251a031fe476290682279f91"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_021.png",
+      "original_bytes": 27346,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "f171a215f669231d7aa3c801b0b986a6ae2d262479124400894f6ebe6fc89c16"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_022.png",
+      "original_bytes": 26938,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "b1a9395e4f3d4d774f0df9672e772bb23d2d951c3ba0649513d6e16046d8d156"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_023.png",
+      "original_bytes": 26428,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "5d8250a2d0f889579adfa8a07cde02315b5b737e9e8c370d9444dca943eb084b"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_024.png",
+      "original_bytes": 25580,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "9329edb9e553d2be1e53c99fef1d7e52e69bccb51e7473e0f61175b188714fa3"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_025.png",
+      "original_bytes": 26144,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "ca2f2124d4a9f2738aec8bd7548af71389e4c235246d56b0841fdc132a95ef1d"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_026.png",
+      "original_bytes": 26625,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "5b391ab822ed909dec49ed7fe8a355470f83ea071f3e10b694d34b3d2017e358"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_027.png",
+      "original_bytes": 27301,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "7ca7962b451bbe8ed82c056b8f22413d713e0170e5ffd29a82f9a4be84204042"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_028.png",
+      "original_bytes": 27736,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "2ed288a6542a9e8d5e1213e9d12fdf2f62dacd562dda16d7ef1983cbf46b24ac"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_029.png",
+      "original_bytes": 28516,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "22446b7a148e4c9e9d5455bd5df87bc25c203acda2618d96bedbcbd8163dd4a5"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_030.png",
+      "original_bytes": 28675,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "35d913ccd29431b64540dced097aa9b7f1204fd06b27576dacb18baa3cce49b2"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_031.png",
+      "original_bytes": 28759,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "163f8168f8af7dde89991eaf482928ae9d82eec75fa4d6137e2d2a1ce885125c"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_032.png",
+      "original_bytes": 28443,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "e282e9b6451025538e92c400a67dbe5dd25bba8cc73df38e5ba37e565b829de9"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_033.png",
+      "original_bytes": 28717,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "0ca2c29d49435e3c07f71c93d80cf69a24e3c7e66b88214ebbe7e6f3035421ba"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_034.png",
+      "original_bytes": 29064,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "42413d5f63d8bcbe2d9f15acd45a5f353a45912830693127ade3351ff703e8ff"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_035.png",
+      "original_bytes": 29129,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "98754eb57566b96c30ff169a0c4b577e8f05523070554bede5e7ee64bd6c736e"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_036.png",
+      "original_bytes": 28796,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "33c8768f3002f66030335fd833bbde72cd75080554bdecffae775de68287f58a"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_037.png",
+      "original_bytes": 28953,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "5cff0e06e18450d2c616e66acf012d8d12fe5648f340dcd6c1434c71e110ed58"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_038.png",
+      "original_bytes": 29409,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "3385faba48627dd8175ccd4fd29ead54a6caa053811acac45213be5444ec8f29"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_039.png",
+      "original_bytes": 29799,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "00dd511da6ad6c7b6baf36e7de8cdb49eaf5361fd795d552d525e737e5ee7337"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_040.png",
+      "original_bytes": 29490,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "5be9eac6b641a9d89827f32201f589fe21382aabf574b2f647a977d764ebf484"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_041.png",
+      "original_bytes": 29960,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "060f10279cdd753b92cc59e2a6272cc43918552685efe53384ca2d502c4bc56b"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_042.png",
+      "original_bytes": 30096,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "b5f34f67b876da8f1155395545f374d04bc58881dfc5ddef3acef6ff88fe9b22"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_043.png",
+      "original_bytes": 30190,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "f1bb8e2e89ce652b027ee02cac9ed622ee7efd0f5d19e40d62dcab0602978b4c"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_044.png",
+      "original_bytes": 30220,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "11acaea54a933992b579d47187d9c5200f3bba02d7e861ddbc6198200042edb6"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_045.png",
+      "original_bytes": 30648,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "c83cc87d122e41378de3e6d2942d0e2d17f83f96d0fe5787ea84faced453886c"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_046.png",
+      "original_bytes": 30926,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "3294199b762893d58de927107e3b3b0ede69c65ecb689cfc358ae8c14a969092"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_047.png",
+      "original_bytes": 30636,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "8e24712c0a4c46898214e9e201d3d956f7455d8e23b09383a9fe69164a18867a"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_048.png",
+      "original_bytes": 30713,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "0e82d538c1fb7d5038c84a95caca134435cda75a3ac2f183171fb1206232f5a8"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_049.png",
+      "original_bytes": 30636,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "8e24712c0a4c46898214e9e201d3d956f7455d8e23b09383a9fe69164a18867a"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_050.png",
+      "original_bytes": 30926,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "3294199b762893d58de927107e3b3b0ede69c65ecb689cfc358ae8c14a969092"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_051.png",
+      "original_bytes": 30648,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "c83cc87d122e41378de3e6d2942d0e2d17f83f96d0fe5787ea84faced453886c"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_052.png",
+      "original_bytes": 30220,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "11acaea54a933992b579d47187d9c5200f3bba02d7e861ddbc6198200042edb6"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_053.png",
+      "original_bytes": 30190,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "f1bb8e2e89ce652b027ee02cac9ed622ee7efd0f5d19e40d62dcab0602978b4c"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_054.png",
+      "original_bytes": 30096,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "b5f34f67b876da8f1155395545f374d04bc58881dfc5ddef3acef6ff88fe9b22"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_055.png",
+      "original_bytes": 29960,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "060f10279cdd753b92cc59e2a6272cc43918552685efe53384ca2d502c4bc56b"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_056.png",
+      "original_bytes": 29490,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "5be9eac6b641a9d89827f32201f589fe21382aabf574b2f647a977d764ebf484"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_057.png",
+      "original_bytes": 29799,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "00dd511da6ad6c7b6baf36e7de8cdb49eaf5361fd795d552d525e737e5ee7337"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_058.png",
+      "original_bytes": 29409,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "3385faba48627dd8175ccd4fd29ead54a6caa053811acac45213be5444ec8f29"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_059.png",
+      "original_bytes": 28953,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "5cff0e06e18450d2c616e66acf012d8d12fe5648f340dcd6c1434c71e110ed58"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_060.png",
+      "original_bytes": 28796,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "33c8768f3002f66030335fd833bbde72cd75080554bdecffae775de68287f58a"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_061.png",
+      "original_bytes": 29129,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "98754eb57566b96c30ff169a0c4b577e8f05523070554bede5e7ee64bd6c736e"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_062.png",
+      "original_bytes": 29064,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "42413d5f63d8bcbe2d9f15acd45a5f353a45912830693127ade3351ff703e8ff"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_063.png",
+      "original_bytes": 28717,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "0ca2c29d49435e3c07f71c93d80cf69a24e3c7e66b88214ebbe7e6f3035421ba"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_064.png",
+      "original_bytes": 28443,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "e282e9b6451025538e92c400a67dbe5dd25bba8cc73df38e5ba37e565b829de9"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_065.png",
+      "original_bytes": 28759,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "163f8168f8af7dde89991eaf482928ae9d82eec75fa4d6137e2d2a1ce885125c"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_066.png",
+      "original_bytes": 28675,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "35d913ccd29431b64540dced097aa9b7f1204fd06b27576dacb18baa3cce49b2"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_067.png",
+      "original_bytes": 28516,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "22446b7a148e4c9e9d5455bd5df87bc25c203acda2618d96bedbcbd8163dd4a5"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_068.png",
+      "original_bytes": 27736,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "2ed288a6542a9e8d5e1213e9d12fdf2f62dacd562dda16d7ef1983cbf46b24ac"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_069.png",
+      "original_bytes": 27301,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "7ca7962b451bbe8ed82c056b8f22413d713e0170e5ffd29a82f9a4be84204042"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_070.png",
+      "original_bytes": 26625,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "5b391ab822ed909dec49ed7fe8a355470f83ea071f3e10b694d34b3d2017e358"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_071.png",
+      "original_bytes": 26144,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "ca2f2124d4a9f2738aec8bd7548af71389e4c235246d56b0841fdc132a95ef1d"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_072.png",
+      "original_bytes": 25580,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "9329edb9e553d2be1e53c99fef1d7e52e69bccb51e7473e0f61175b188714fa3"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_073.png",
+      "original_bytes": 26428,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "5d8250a2d0f889579adfa8a07cde02315b5b737e9e8c370d9444dca943eb084b"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_074.png",
+      "original_bytes": 26938,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "b1a9395e4f3d4d774f0df9672e772bb23d2d951c3ba0649513d6e16046d8d156"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_075.png",
+      "original_bytes": 27346,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "f171a215f669231d7aa3c801b0b986a6ae2d262479124400894f6ebe6fc89c16"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_076.png",
+      "original_bytes": 27434,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "8d030ce82c3a28dcf3e1592a3f26b892348486e9251a031fe476290682279f91"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_077.png",
+      "original_bytes": 27879,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "d15b046776d9d55d7e213958bcb2b8acc36c7cef24f7c1bbdb98d6c9decef171"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_078.png",
+      "original_bytes": 27917,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "d9dbdfd0c5160480fa7bde9645ba3190c2adb541cd194c585477101ee1fb0bc1"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_079.png",
+      "original_bytes": 28079,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "2d4829a2fd828a45d7b2a25f93189ddfa68de504c3e091a31f42747d81812809"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_080.png",
+      "original_bytes": 27826,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "4aff06832472b7978562cc2883fe49726c09646e8b177da4e867b3f7fcba1fd1"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_081.png",
+      "original_bytes": 28149,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "a0b662d5ed46dfd7730cf17c0dfb9acd0d912c9b03dbf3da52e7ce77e1effbdb"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_082.png",
+      "original_bytes": 28285,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "5a019394f4429a8ea31e478549215c3c4e3dfa77d3a28476b5a00c473392aa33"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_083.png",
+      "original_bytes": 28390,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "981c7a892e07d9a75b821fec77690454961fefd29429b29f6c1f6f02a2ccbed3"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_084.png",
+      "original_bytes": 28178,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "b5586b45b6d5bb7b6dae8c5eb8258e28782b1ae02d3fff1b4ecdf12c1d3e2283"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_085.png",
+      "original_bytes": 28729,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "9197ad29a1a5183cb17532c766066b43d38cde38f3e3eda69d297cac2d395c3d"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_086.png",
+      "original_bytes": 28720,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "d36a0bf179ce1f4c0c5a6210cfce1f7b4f616d245b757affe432b99f33b77395"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_087.png",
+      "original_bytes": 28978,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "37cdcb7dab87813bbf5529df4facfcd8c8adc8222b42617ab0e8f04694d272ae"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_088.png",
+      "original_bytes": 28551,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "476fdbe6dbe7276b2a3b12619d993a02bcc45195e3ab57babcac78395069005d"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_089.png",
+      "original_bytes": 29151,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "85b225632e030abc3aff4fe71e0fa7c94ca4c815d6fa74704af5f442f3113720"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_090.png",
+      "original_bytes": 29158,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "d9906cf91a7d70da053ca509a031beeb357daa82995966747995ce10b1effd98"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_091.png",
+      "original_bytes": 29355,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "eb995f756fa11d52ff2470e79ab0ad73efe671232eb14c9136705cd4a938513b"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_092.png",
+      "original_bytes": 29164,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "92cfa0ad0604b83427e3c526337679f0028b2402737c7e9367d80e31a75c6611"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_093.png",
+      "original_bytes": 29481,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "202ba44a3d22405f5c2d4feb34dcfe1695c6b4293c02811b0ea41cd4a3e79e7f"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_094.png",
+      "original_bytes": 29608,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "84e7308eb80467a3a17935d156dbc2a6fe4526a446f7459c6dc711939ffb74e2"
+    },
+    {
+      "path": "res/drawable-nodpi/orbit_095.png",
+      "original_bytes": 29447,
+      "width": 480,
+      "height": 158,
+      "rgba_sha256": "86179ba136d226d2b360e5a7401d3fa18081dc9be9714a2b441f17d2ce688f49"
+    },
+    {
+      "path": "res/drawable-nodpi/preview.png",
+      "original_bytes": 198478,
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "123af79ab174e84f032bc7bd3ee5fb8bc99c46997f59bb0fdc95bb10f39622a9"
+    },
+    {
+      "path": "res/drawable-nodpi/prompt.png",
+      "original_bytes": 3405,
+      "width": 88,
+      "height": 88,
+      "rgba_sha256": "8a9bc6bd4941f1bb0ae50fdd3093e862cc0309084cc3ad9d76f3899d7a581c62"
+    },
+    {
+      "path": "res/drawable-nodpi/sky.png",
+      "original_bytes": 44768,
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "a213e6242e89ca9d829439cd502dbda2272d150b0b31acb84f4528f747234b2f"
+    },
+    {
+      "path": "res/drawable-nodpi/weekday_0.png",
+      "original_bytes": 9937,
+      "width": 152,
+      "height": 80,
+      "rgba_sha256": "acc2b8c81d3789fcd7101416ac5429466e5cdf529c95808bbe08cce7d1fac04c"
+    },
+    {
+      "path": "res/drawable-nodpi/weekday_1.png",
+      "original_bytes": 9984,
+      "width": 152,
+      "height": 80,
+      "rgba_sha256": "4727e64abedea55c924a186a99534f6aed87fb0624b590ca9ba8194d7c2c4782"
+    },
+    {
+      "path": "res/drawable-nodpi/weekday_2.png",
+      "original_bytes": 8668,
+      "width": 152,
+      "height": 80,
+      "rgba_sha256": "09d9dc2de929f437bb8541afdc691175ab49fcb2cdaf94a7e480a113cae7c4c9"
+    },
+    {
+      "path": "res/drawable-nodpi/weekday_3.png",
+      "original_bytes": 9437,
+      "width": 152,
+      "height": 80,
+      "rgba_sha256": "58072332177e8f6d929a7e134aa4c9364d2ddd747e3610010e5030ddfeef8d1a"
+    },
+    {
+      "path": "res/drawable-nodpi/weekday_4.png",
+      "original_bytes": 8453,
+      "width": 152,
+      "height": 80,
+      "rgba_sha256": "fb4e42a6910bc3610b9d0ef06b9bfe9a75a83558e013f7fb0d67146e613b9380"
+    },
+    {
+      "path": "res/drawable-nodpi/weekday_5.png",
+      "original_bytes": 8860,
+      "width": 152,
+      "height": 80,
+      "rgba_sha256": "45d6507608d727366f7684f89c5449f42c52f14d0eaaec49f43272d0b3fb4d90"
+    },
+    {
+      "path": "res/drawable-nodpi/weekday_6.png",
+      "original_bytes": 9968,
+      "width": 152,
+      "height": 80,
+      "rgba_sha256": "15d12913cc10d8c280cafcab37816c01b89b4cb933f86721b6554cb3fe22a43d"
+    },
+    {
+      "path": "source/material-symbols/battery_full.png",
+      "original_bytes": 509,
+      "width": 96,
+      "height": 96,
+      "rgba_sha256": "462faeb61b4cf3b7b0777017281b10420db2d7d067bea528b329fd17f571cbf8"
+    },
+    {
+      "path": "source/material-symbols/cloud.png",
+      "original_bytes": 1873,
+      "width": 96,
+      "height": 96,
+      "rgba_sha256": "f19c2cdc94195df8ff0421b2cb24bdee15b9f64b6fc94e443a8e9afcdda8796b"
+    },
+    {
+      "path": "source/material-symbols/directions_walk.png",
+      "original_bytes": 1582,
+      "width": 96,
+      "height": 96,
+      "rgba_sha256": "b20126677defc7c4a1b2f2e76210dccc7e8b525e271c1a9d37d7a151a1b049f1"
+    },
+    {
+      "path": "source/material-symbols/favorite.png",
+      "original_bytes": 2316,
+      "width": 96,
+      "height": 96,
+      "rgba_sha256": "10a36a43779a511ac323c51699b5b4227f81ee413da5fff096ed482c3bece53c"
+    },
+    {
+      "path": "res/font/terminal.ttf",
+      "original_bytes": 6136,
+      "sha256": "b29aa4ee48e567bddd593abe45d12300e6ea4b4d354d460628ea88e411c3bd03"
+    }
+  ],
+  "retained": [
+    {
+      "path": "source/material-symbols/battery_full.svg",
+      "reason": "Licensed original vector artwork; input to raster generation."
+    },
+    {
+      "path": "source/material-symbols/cloud.svg",
+      "reason": "Licensed original vector artwork; input to raster generation."
+    },
+    {
+      "path": "source/material-symbols/directions_walk.svg",
+      "reason": "Licensed original vector artwork; input to raster generation."
+    },
+    {
+      "path": "source/material-symbols/favorite.svg",
+      "reason": "Licensed original vector artwork; input to raster generation."
+    },
+    {
+      "path": "source/material-symbols/monitoring.svg",
+      "reason": "Licensed original vector artwork; input to raster generation."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+<WffContract version="1">
+  <Scenario id="preview" mode="PREVIEW" time="metadata">
+    <Visible select="//Group[@name='activeDial']" count="1"/>
+    <Visible select="//Group[@name='ambientDial']" count="0"/>
+    <Visible select="//Group[@name='Marker']" count="1"/>
+    <Attribute select="//Group[@name='Marker']" target="x" equals="323.5" epsilon="0.001"/>
+    <Attribute select="//Group[@name='activeHour']" target="angle" equals="304.3916666667" epsilon="0.001"/>
+    <Attribute select="//Group[@name='activeMinute']" target="angle" equals="52.7" epsilon="0.001"/>
+  </Scenario>
+  <Scenario id="summit-forward" mode="ACTIVE" time="03:08:30">
+    <Attribute select="//Group[@name='Marker']" target="x" equals="230" epsilon="0.001"/>
+    <Visible select="//Group[@name='route_0_60']" count="1"/>
+    <Visible select="//Group[@name='route_60_120']" count="0"/>
+    <Visible select="//Group[@name='PreviousTrail']" count="0"/>
+    <Visible select="//Group[@name='bead_3']" count="1"/>
+    <Visible select="//Group[@name='bead_4']" count="0"/>
+  </Scenario>
+  <Scenario id="summit-reverse" mode="ACTIVE" time="18:09:30">
+    <Set name="CONFIGURATION.route_accent" type="string" value="ice"/>
+    <Attribute select="//Group[@name='Marker']" target="x" equals="230" epsilon="0.001"/>
+    <Visible select="//Group[@name='route_0_60']" count="0"/>
+    <Visible select="//Group[@name='route_60_120']" count="1"/>
+    <Visible select="//Group[@name='reverseArrow']" count="1"/>
+    <Visible select="//Group[@name='bead_3']" count="1"/>
+    <Visible select="//Group[@name='bead_2']" count="0"/>
+  </Scenario>
+  <Scenario id="minute-boundary" mode="ACTIVE" time="03:09:00">
+    <Attribute select="//Group[@name='Marker']" target="x" equals="395" epsilon="0.001"/>
+    <Attribute select="//Group[@name='PreviousTrail']" target="alpha" equals="255" epsilon="0.001"/>
+    <Visible select="//Group[@name='route_0_120']" count="0"/>
+  </Scenario>
+  <Scenario id="fade-midpoint" mode="ACTIVE" time="03:09:00.400">
+    <Attribute select="//Group[@name='PreviousTrail']" target="alpha" equals="127.5" epsilon="0.001"/>
+  </Scenario>
+  <Scenario id="midnight" mode="ACTIVE" time="00:00:00">
+    <Attribute select="//Group[@name='Marker']" target="x" equals="63" epsilon="0.001"/>
+    <Visible select="//Group[@name='bead_0']" count="1"/>
+    <Visible select="//Group[@name='bead_1']" count="0"/>
+  </Scenario>
+  <Scenario id="ambient" mode="AMBIENT" time="10:08:47">
+    <Visible select="//Group[@name='activeDial']" count="0"/>
+    <Visible select="//Group[@name='ambientDial']" count="1"/>
+    <Visible select="//Group[@name='Marker']" count="0"/>
+    <Attribute select="//Group[@name='ambientHour']" target="angle" equals="304" epsilon="0.001"/>
+    <Attribute select="//Group[@name='ambientMinute']" target="angle" equals="48" epsilon="0.001"/>
+  </Scenario>
+</WffContract>

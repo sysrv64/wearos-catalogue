@@ -1,0 +1,26 @@
+{
+  "settings": [
+    {
+      "id": "phosphor",
+      "options": [
+        [
+          "amethyst",
+          "Violet phosphor",
+          147
+        ],
+        [
+          "copper",
+          "Copper phosphor",
+          -157
+        ]
+      ],
+      "mode": "branch",
+      "filter_art": true,
+      "custom_mode": false
+    }
+  ],
+  "roles": [],
+  "independent": false,
+  "role_labels": [],
+  "native_presets": []
+}

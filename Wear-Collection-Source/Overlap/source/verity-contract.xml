@@ -1,0 +1,1283 @@
+<?xml version='1.0' encoding='utf-8'?>
+<WffContract version="1">
+  <Scenario id="zone-0" mode="ACTIVE" date="2026-03-29" time="00:00:00" zone="Asia/Almaty">
+    <Set name="CONFIGURATION.city" type="string" value="tokyo" />
+    <Reference name="homeHour" equals="0" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="0" epsilon="0.0001" />
+    <Reference name="peerHour" equals="4" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="0" epsilon="0.0001" />
+    <Reference name="offset" equals="240" epsilon="0.0001" />
+    <Reference name="openStart" equals="480" epsilon="0.0001" />
+    <Reference name="openEnd" equals="960" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="480" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-1" mode="AMBIENT" date="2026-03-29" time="08:00:00" zone="Asia/Almaty">
+    <Set name="CONFIGURATION.city" type="string" value="tokyo" />
+    <Reference name="homeHour" equals="8" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="0" epsilon="0.0001" />
+    <Reference name="peerHour" equals="12" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="0" epsilon="0.0001" />
+    <Reference name="offset" equals="240" epsilon="0.0001" />
+    <Reference name="openStart" equals="480" epsilon="0.0001" />
+    <Reference name="openEnd" equals="960" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="1" epsilon="0.0001" />
+    <Reference name="left" equals="480" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-2" mode="ACTIVE" date="2026-03-29" time="10:09:00" zone="Asia/Almaty">
+    <Set name="CONFIGURATION.city" type="string" value="tokyo" />
+    <Reference name="homeHour" equals="10" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="9" epsilon="0.0001" />
+    <Reference name="peerHour" equals="14" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="9" epsilon="0.0001" />
+    <Reference name="offset" equals="240" epsilon="0.0001" />
+    <Reference name="openStart" equals="480" epsilon="0.0001" />
+    <Reference name="openEnd" equals="960" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="1" epsilon="0.0001" />
+    <Reference name="left" equals="351" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-3" mode="AMBIENT" date="2026-03-29" time="19:59:00" zone="Asia/Almaty">
+    <Set name="CONFIGURATION.city" type="string" value="tokyo" />
+    <Reference name="homeHour" equals="19" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="59" epsilon="0.0001" />
+    <Reference name="peerHour" equals="23" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="59" epsilon="0.0001" />
+    <Reference name="offset" equals="240" epsilon="0.0001" />
+    <Reference name="openStart" equals="480" epsilon="0.0001" />
+    <Reference name="openEnd" equals="960" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="721" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-4" mode="ACTIVE" date="2026-03-29" time="23:59:00" zone="Asia/Almaty">
+    <Set name="CONFIGURATION.city" type="string" value="tokyo" />
+    <Reference name="homeHour" equals="23" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="59" epsilon="0.0001" />
+    <Reference name="peerHour" equals="3" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="59" epsilon="0.0001" />
+    <Reference name="offset" equals="240" epsilon="0.0001" />
+    <Reference name="openStart" equals="480" epsilon="0.0001" />
+    <Reference name="openEnd" equals="960" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="481" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-5" mode="AMBIENT" date="2026-12-29" time="00:00:00" zone="Asia/Almaty">
+    <Set name="CONFIGURATION.city" type="string" value="tokyo" />
+    <Reference name="homeHour" equals="0" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="0" epsilon="0.0001" />
+    <Reference name="peerHour" equals="4" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="0" epsilon="0.0001" />
+    <Reference name="offset" equals="240" epsilon="0.0001" />
+    <Reference name="openStart" equals="480" epsilon="0.0001" />
+    <Reference name="openEnd" equals="960" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="480" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-6" mode="ACTIVE" date="2026-12-29" time="08:00:00" zone="Asia/Almaty">
+    <Set name="CONFIGURATION.city" type="string" value="tokyo" />
+    <Reference name="homeHour" equals="8" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="0" epsilon="0.0001" />
+    <Reference name="peerHour" equals="12" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="0" epsilon="0.0001" />
+    <Reference name="offset" equals="240" epsilon="0.0001" />
+    <Reference name="openStart" equals="480" epsilon="0.0001" />
+    <Reference name="openEnd" equals="960" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="1" epsilon="0.0001" />
+    <Reference name="left" equals="480" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-7" mode="AMBIENT" date="2026-12-29" time="10:09:00" zone="Asia/Almaty">
+    <Set name="CONFIGURATION.city" type="string" value="tokyo" />
+    <Reference name="homeHour" equals="10" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="9" epsilon="0.0001" />
+    <Reference name="peerHour" equals="14" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="9" epsilon="0.0001" />
+    <Reference name="offset" equals="240" epsilon="0.0001" />
+    <Reference name="openStart" equals="480" epsilon="0.0001" />
+    <Reference name="openEnd" equals="960" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="1" epsilon="0.0001" />
+    <Reference name="left" equals="351" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-8" mode="ACTIVE" date="2026-12-29" time="19:59:00" zone="Asia/Almaty">
+    <Set name="CONFIGURATION.city" type="string" value="tokyo" />
+    <Reference name="homeHour" equals="19" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="59" epsilon="0.0001" />
+    <Reference name="peerHour" equals="23" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="59" epsilon="0.0001" />
+    <Reference name="offset" equals="240" epsilon="0.0001" />
+    <Reference name="openStart" equals="480" epsilon="0.0001" />
+    <Reference name="openEnd" equals="960" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="721" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-9" mode="AMBIENT" date="2026-12-29" time="23:59:00" zone="Asia/Almaty">
+    <Set name="CONFIGURATION.city" type="string" value="tokyo" />
+    <Reference name="homeHour" equals="23" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="59" epsilon="0.0001" />
+    <Reference name="peerHour" equals="3" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="59" epsilon="0.0001" />
+    <Reference name="offset" equals="240" epsilon="0.0001" />
+    <Reference name="openStart" equals="480" epsilon="0.0001" />
+    <Reference name="openEnd" equals="960" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="481" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-10" mode="ACTIVE" date="2026-03-29" time="00:00:00" zone="UTC">
+    <Set name="CONFIGURATION.city" type="string" value="dubai" />
+    <Reference name="homeHour" equals="0" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="0" epsilon="0.0001" />
+    <Reference name="peerHour" equals="4" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="0" epsilon="0.0001" />
+    <Reference name="offset" equals="240" epsilon="0.0001" />
+    <Reference name="openStart" equals="480" epsilon="0.0001" />
+    <Reference name="openEnd" equals="960" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="480" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-11" mode="AMBIENT" date="2026-03-29" time="08:00:00" zone="UTC">
+    <Set name="CONFIGURATION.city" type="string" value="dubai" />
+    <Reference name="homeHour" equals="8" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="0" epsilon="0.0001" />
+    <Reference name="peerHour" equals="12" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="0" epsilon="0.0001" />
+    <Reference name="offset" equals="240" epsilon="0.0001" />
+    <Reference name="openStart" equals="480" epsilon="0.0001" />
+    <Reference name="openEnd" equals="960" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="1" epsilon="0.0001" />
+    <Reference name="left" equals="480" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-12" mode="ACTIVE" date="2026-03-29" time="10:09:00" zone="UTC">
+    <Set name="CONFIGURATION.city" type="string" value="dubai" />
+    <Reference name="homeHour" equals="10" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="9" epsilon="0.0001" />
+    <Reference name="peerHour" equals="14" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="9" epsilon="0.0001" />
+    <Reference name="offset" equals="240" epsilon="0.0001" />
+    <Reference name="openStart" equals="480" epsilon="0.0001" />
+    <Reference name="openEnd" equals="960" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="1" epsilon="0.0001" />
+    <Reference name="left" equals="351" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-13" mode="AMBIENT" date="2026-03-29" time="19:59:00" zone="UTC">
+    <Set name="CONFIGURATION.city" type="string" value="dubai" />
+    <Reference name="homeHour" equals="19" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="59" epsilon="0.0001" />
+    <Reference name="peerHour" equals="23" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="59" epsilon="0.0001" />
+    <Reference name="offset" equals="240" epsilon="0.0001" />
+    <Reference name="openStart" equals="480" epsilon="0.0001" />
+    <Reference name="openEnd" equals="960" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="721" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-14" mode="ACTIVE" date="2026-03-29" time="23:59:00" zone="UTC">
+    <Set name="CONFIGURATION.city" type="string" value="dubai" />
+    <Reference name="homeHour" equals="23" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="59" epsilon="0.0001" />
+    <Reference name="peerHour" equals="3" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="59" epsilon="0.0001" />
+    <Reference name="offset" equals="240" epsilon="0.0001" />
+    <Reference name="openStart" equals="480" epsilon="0.0001" />
+    <Reference name="openEnd" equals="960" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="481" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-15" mode="AMBIENT" date="2026-12-29" time="00:00:00" zone="UTC">
+    <Set name="CONFIGURATION.city" type="string" value="dubai" />
+    <Reference name="homeHour" equals="0" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="0" epsilon="0.0001" />
+    <Reference name="peerHour" equals="4" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="0" epsilon="0.0001" />
+    <Reference name="offset" equals="240" epsilon="0.0001" />
+    <Reference name="openStart" equals="480" epsilon="0.0001" />
+    <Reference name="openEnd" equals="960" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="480" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-16" mode="ACTIVE" date="2026-12-29" time="08:00:00" zone="UTC">
+    <Set name="CONFIGURATION.city" type="string" value="dubai" />
+    <Reference name="homeHour" equals="8" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="0" epsilon="0.0001" />
+    <Reference name="peerHour" equals="12" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="0" epsilon="0.0001" />
+    <Reference name="offset" equals="240" epsilon="0.0001" />
+    <Reference name="openStart" equals="480" epsilon="0.0001" />
+    <Reference name="openEnd" equals="960" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="1" epsilon="0.0001" />
+    <Reference name="left" equals="480" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-17" mode="AMBIENT" date="2026-12-29" time="10:09:00" zone="UTC">
+    <Set name="CONFIGURATION.city" type="string" value="dubai" />
+    <Reference name="homeHour" equals="10" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="9" epsilon="0.0001" />
+    <Reference name="peerHour" equals="14" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="9" epsilon="0.0001" />
+    <Reference name="offset" equals="240" epsilon="0.0001" />
+    <Reference name="openStart" equals="480" epsilon="0.0001" />
+    <Reference name="openEnd" equals="960" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="1" epsilon="0.0001" />
+    <Reference name="left" equals="351" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-18" mode="ACTIVE" date="2026-12-29" time="19:59:00" zone="UTC">
+    <Set name="CONFIGURATION.city" type="string" value="dubai" />
+    <Reference name="homeHour" equals="19" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="59" epsilon="0.0001" />
+    <Reference name="peerHour" equals="23" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="59" epsilon="0.0001" />
+    <Reference name="offset" equals="240" epsilon="0.0001" />
+    <Reference name="openStart" equals="480" epsilon="0.0001" />
+    <Reference name="openEnd" equals="960" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="721" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-19" mode="AMBIENT" date="2026-12-29" time="23:59:00" zone="UTC">
+    <Set name="CONFIGURATION.city" type="string" value="dubai" />
+    <Reference name="homeHour" equals="23" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="59" epsilon="0.0001" />
+    <Reference name="peerHour" equals="3" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="59" epsilon="0.0001" />
+    <Reference name="offset" equals="240" epsilon="0.0001" />
+    <Reference name="openStart" equals="480" epsilon="0.0001" />
+    <Reference name="openEnd" equals="960" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="481" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-20" mode="ACTIVE" date="2026-03-29" time="00:00:00" zone="Asia/Kolkata">
+    <Set name="CONFIGURATION.city" type="string" value="london" />
+    <Reference name="homeHour" equals="0" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="0" epsilon="0.0001" />
+    <Reference name="peerHour" equals="18" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="30" epsilon="0.0001" />
+    <Reference name="offset" equals="-330" epsilon="0.0001" />
+    <Reference name="openStart" equals="810" epsilon="0.0001" />
+    <Reference name="openEnd" equals="1200" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="810" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-21" mode="AMBIENT" date="2026-03-29" time="08:00:00" zone="Asia/Kolkata">
+    <Set name="CONFIGURATION.city" type="string" value="london" />
+    <Reference name="homeHour" equals="8" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="0" epsilon="0.0001" />
+    <Reference name="peerHour" equals="3" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="30" epsilon="0.0001" />
+    <Reference name="offset" equals="-270" epsilon="0.0001" />
+    <Reference name="openStart" equals="750" epsilon="0.0001" />
+    <Reference name="openEnd" equals="1200" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="270" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-22" mode="ACTIVE" date="2026-03-29" time="10:09:00" zone="Asia/Kolkata">
+    <Set name="CONFIGURATION.city" type="string" value="london" />
+    <Reference name="homeHour" equals="10" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="9" epsilon="0.0001" />
+    <Reference name="peerHour" equals="5" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="39" epsilon="0.0001" />
+    <Reference name="offset" equals="-270" epsilon="0.0001" />
+    <Reference name="openStart" equals="750" epsilon="0.0001" />
+    <Reference name="openEnd" equals="1200" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="141" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-23" mode="AMBIENT" date="2026-03-29" time="19:59:00" zone="Asia/Kolkata">
+    <Set name="CONFIGURATION.city" type="string" value="london" />
+    <Reference name="homeHour" equals="19" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="59" epsilon="0.0001" />
+    <Reference name="peerHour" equals="15" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="29" epsilon="0.0001" />
+    <Reference name="offset" equals="-270" epsilon="0.0001" />
+    <Reference name="openStart" equals="750" epsilon="0.0001" />
+    <Reference name="openEnd" equals="1200" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="1" epsilon="0.0001" />
+    <Reference name="left" equals="1" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-24" mode="ACTIVE" date="2026-03-29" time="23:59:00" zone="Asia/Kolkata">
+    <Set name="CONFIGURATION.city" type="string" value="london" />
+    <Reference name="homeHour" equals="23" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="59" epsilon="0.0001" />
+    <Reference name="peerHour" equals="19" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="29" epsilon="0.0001" />
+    <Reference name="offset" equals="-270" epsilon="0.0001" />
+    <Reference name="openStart" equals="750" epsilon="0.0001" />
+    <Reference name="openEnd" equals="1200" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="751" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-25" mode="AMBIENT" date="2026-12-29" time="00:00:00" zone="Asia/Kolkata">
+    <Set name="CONFIGURATION.city" type="string" value="london" />
+    <Reference name="homeHour" equals="0" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="0" epsilon="0.0001" />
+    <Reference name="peerHour" equals="18" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="30" epsilon="0.0001" />
+    <Reference name="offset" equals="-330" epsilon="0.0001" />
+    <Reference name="openStart" equals="810" epsilon="0.0001" />
+    <Reference name="openEnd" equals="1200" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="810" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-26" mode="ACTIVE" date="2026-12-29" time="08:00:00" zone="Asia/Kolkata">
+    <Set name="CONFIGURATION.city" type="string" value="london" />
+    <Reference name="homeHour" equals="8" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="0" epsilon="0.0001" />
+    <Reference name="peerHour" equals="2" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="30" epsilon="0.0001" />
+    <Reference name="offset" equals="-330" epsilon="0.0001" />
+    <Reference name="openStart" equals="810" epsilon="0.0001" />
+    <Reference name="openEnd" equals="1200" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="330" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-27" mode="AMBIENT" date="2026-12-29" time="10:09:00" zone="Asia/Kolkata">
+    <Set name="CONFIGURATION.city" type="string" value="london" />
+    <Reference name="homeHour" equals="10" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="9" epsilon="0.0001" />
+    <Reference name="peerHour" equals="4" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="39" epsilon="0.0001" />
+    <Reference name="offset" equals="-330" epsilon="0.0001" />
+    <Reference name="openStart" equals="810" epsilon="0.0001" />
+    <Reference name="openEnd" equals="1200" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="201" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-28" mode="ACTIVE" date="2026-12-29" time="19:59:00" zone="Asia/Kolkata">
+    <Set name="CONFIGURATION.city" type="string" value="london" />
+    <Reference name="homeHour" equals="19" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="59" epsilon="0.0001" />
+    <Reference name="peerHour" equals="14" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="29" epsilon="0.0001" />
+    <Reference name="offset" equals="-330" epsilon="0.0001" />
+    <Reference name="openStart" equals="810" epsilon="0.0001" />
+    <Reference name="openEnd" equals="1200" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="1" epsilon="0.0001" />
+    <Reference name="left" equals="1" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-29" mode="AMBIENT" date="2026-12-29" time="23:59:00" zone="Asia/Kolkata">
+    <Set name="CONFIGURATION.city" type="string" value="london" />
+    <Reference name="homeHour" equals="23" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="59" epsilon="0.0001" />
+    <Reference name="peerHour" equals="18" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="29" epsilon="0.0001" />
+    <Reference name="offset" equals="-330" epsilon="0.0001" />
+    <Reference name="openStart" equals="810" epsilon="0.0001" />
+    <Reference name="openEnd" equals="1200" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="811" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-30" mode="ACTIVE" date="2026-03-29" time="00:00:00" zone="America/New_York">
+    <Set name="CONFIGURATION.city" type="string" value="tokyo" />
+    <Reference name="homeHour" equals="0" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="0" epsilon="0.0001" />
+    <Reference name="peerHour" equals="13" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="0" epsilon="0.0001" />
+    <Reference name="offset" equals="-660" epsilon="0.0001" />
+    <Reference name="openStart" equals="1140" epsilon="0.0001" />
+    <Reference name="openEnd" equals="1200" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="1140" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-31" mode="AMBIENT" date="2026-03-29" time="08:00:00" zone="America/New_York">
+    <Set name="CONFIGURATION.city" type="string" value="tokyo" />
+    <Reference name="homeHour" equals="8" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="0" epsilon="0.0001" />
+    <Reference name="peerHour" equals="21" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="0" epsilon="0.0001" />
+    <Reference name="offset" equals="-660" epsilon="0.0001" />
+    <Reference name="openStart" equals="1140" epsilon="0.0001" />
+    <Reference name="openEnd" equals="1200" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="660" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-32" mode="ACTIVE" date="2026-03-29" time="10:09:00" zone="America/New_York">
+    <Set name="CONFIGURATION.city" type="string" value="tokyo" />
+    <Reference name="homeHour" equals="10" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="9" epsilon="0.0001" />
+    <Reference name="peerHour" equals="23" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="9" epsilon="0.0001" />
+    <Reference name="offset" equals="-660" epsilon="0.0001" />
+    <Reference name="openStart" equals="1140" epsilon="0.0001" />
+    <Reference name="openEnd" equals="1200" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="531" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-33" mode="AMBIENT" date="2026-03-29" time="19:59:00" zone="America/New_York">
+    <Set name="CONFIGURATION.city" type="string" value="tokyo" />
+    <Reference name="homeHour" equals="19" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="59" epsilon="0.0001" />
+    <Reference name="peerHour" equals="8" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="59" epsilon="0.0001" />
+    <Reference name="offset" equals="-660" epsilon="0.0001" />
+    <Reference name="openStart" equals="1140" epsilon="0.0001" />
+    <Reference name="openEnd" equals="1200" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="1" epsilon="0.0001" />
+    <Reference name="left" equals="1" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-34" mode="ACTIVE" date="2026-03-29" time="23:59:00" zone="America/New_York">
+    <Set name="CONFIGURATION.city" type="string" value="tokyo" />
+    <Reference name="homeHour" equals="23" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="59" epsilon="0.0001" />
+    <Reference name="peerHour" equals="12" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="59" epsilon="0.0001" />
+    <Reference name="offset" equals="-660" epsilon="0.0001" />
+    <Reference name="openStart" equals="1140" epsilon="0.0001" />
+    <Reference name="openEnd" equals="1200" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="1141" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-35" mode="AMBIENT" date="2026-12-29" time="00:00:00" zone="America/New_York">
+    <Set name="CONFIGURATION.city" type="string" value="tokyo" />
+    <Reference name="homeHour" equals="0" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="0" epsilon="0.0001" />
+    <Reference name="peerHour" equals="14" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="0" epsilon="0.0001" />
+    <Reference name="offset" equals="-600" epsilon="0.0001" />
+    <Reference name="openStart" equals="1080" epsilon="0.0001" />
+    <Reference name="openEnd" equals="1200" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="1080" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-36" mode="ACTIVE" date="2026-12-29" time="08:00:00" zone="America/New_York">
+    <Set name="CONFIGURATION.city" type="string" value="tokyo" />
+    <Reference name="homeHour" equals="8" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="0" epsilon="0.0001" />
+    <Reference name="peerHour" equals="22" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="0" epsilon="0.0001" />
+    <Reference name="offset" equals="-600" epsilon="0.0001" />
+    <Reference name="openStart" equals="1080" epsilon="0.0001" />
+    <Reference name="openEnd" equals="1200" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="600" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-37" mode="AMBIENT" date="2026-12-29" time="10:09:00" zone="America/New_York">
+    <Set name="CONFIGURATION.city" type="string" value="tokyo" />
+    <Reference name="homeHour" equals="10" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="9" epsilon="0.0001" />
+    <Reference name="peerHour" equals="0" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="9" epsilon="0.0001" />
+    <Reference name="offset" equals="-600" epsilon="0.0001" />
+    <Reference name="openStart" equals="1080" epsilon="0.0001" />
+    <Reference name="openEnd" equals="1200" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="471" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-38" mode="ACTIVE" date="2026-12-29" time="19:59:00" zone="America/New_York">
+    <Set name="CONFIGURATION.city" type="string" value="tokyo" />
+    <Reference name="homeHour" equals="19" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="59" epsilon="0.0001" />
+    <Reference name="peerHour" equals="9" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="59" epsilon="0.0001" />
+    <Reference name="offset" equals="-600" epsilon="0.0001" />
+    <Reference name="openStart" equals="1080" epsilon="0.0001" />
+    <Reference name="openEnd" equals="1200" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="1" epsilon="0.0001" />
+    <Reference name="left" equals="1" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-39" mode="AMBIENT" date="2026-12-29" time="23:59:00" zone="America/New_York">
+    <Set name="CONFIGURATION.city" type="string" value="tokyo" />
+    <Reference name="homeHour" equals="23" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="59" epsilon="0.0001" />
+    <Reference name="peerHour" equals="13" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="59" epsilon="0.0001" />
+    <Reference name="offset" equals="-600" epsilon="0.0001" />
+    <Reference name="openStart" equals="1080" epsilon="0.0001" />
+    <Reference name="openEnd" equals="1200" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="1081" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-40" mode="ACTIVE" date="2026-03-29" time="00:00:00" zone="Pacific/Auckland">
+    <Set name="CONFIGURATION.city" type="string" value="london" />
+    <Reference name="homeHour" equals="0" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="0" epsilon="0.0001" />
+    <Reference name="peerHour" equals="11" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="0" epsilon="0.0001" />
+    <Reference name="offset" equals="660" epsilon="0.0001" />
+    <Reference name="openStart" equals="480" epsilon="0.0001" />
+    <Reference name="openEnd" equals="540" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="480" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-41" mode="AMBIENT" date="2026-03-29" time="08:00:00" zone="Pacific/Auckland">
+    <Set name="CONFIGURATION.city" type="string" value="london" />
+    <Reference name="homeHour" equals="8" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="0" epsilon="0.0001" />
+    <Reference name="peerHour" equals="19" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="0" epsilon="0.0001" />
+    <Reference name="offset" equals="660" epsilon="0.0001" />
+    <Reference name="openStart" equals="480" epsilon="0.0001" />
+    <Reference name="openEnd" equals="540" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="1" epsilon="0.0001" />
+    <Reference name="left" equals="60" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-42" mode="ACTIVE" date="2026-03-29" time="10:09:00" zone="Pacific/Auckland">
+    <Set name="CONFIGURATION.city" type="string" value="london" />
+    <Reference name="homeHour" equals="10" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="9" epsilon="0.0001" />
+    <Reference name="peerHour" equals="21" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="9" epsilon="0.0001" />
+    <Reference name="offset" equals="660" epsilon="0.0001" />
+    <Reference name="openStart" equals="480" epsilon="0.0001" />
+    <Reference name="openEnd" equals="540" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="1311" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-43" mode="AMBIENT" date="2026-03-29" time="19:59:00" zone="Pacific/Auckland">
+    <Set name="CONFIGURATION.city" type="string" value="london" />
+    <Reference name="homeHour" equals="19" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="59" epsilon="0.0001" />
+    <Reference name="peerHour" equals="7" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="59" epsilon="0.0001" />
+    <Reference name="offset" equals="-720" epsilon="0.0001" />
+    <Reference name="openStart" equals="1200" epsilon="0.0001" />
+    <Reference name="openEnd" equals="1200" epsilon="0.0001" />
+    <Reference name="known" equals="0" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="0" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="0" />
+  </Scenario>
+  <Scenario id="zone-44" mode="ACTIVE" date="2026-03-29" time="23:59:00" zone="Pacific/Auckland">
+    <Set name="CONFIGURATION.city" type="string" value="london" />
+    <Reference name="homeHour" equals="23" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="59" epsilon="0.0001" />
+    <Reference name="peerHour" equals="11" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="59" epsilon="0.0001" />
+    <Reference name="offset" equals="-720" epsilon="0.0001" />
+    <Reference name="openStart" equals="1200" epsilon="0.0001" />
+    <Reference name="openEnd" equals="1200" epsilon="0.0001" />
+    <Reference name="known" equals="0" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="0" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="0" />
+  </Scenario>
+  <Scenario id="zone-45" mode="AMBIENT" date="2026-12-29" time="00:00:00" zone="Pacific/Auckland">
+    <Set name="CONFIGURATION.city" type="string" value="london" />
+    <Reference name="homeHour" equals="0" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="0" epsilon="0.0001" />
+    <Reference name="peerHour" equals="11" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="0" epsilon="0.0001" />
+    <Reference name="offset" equals="660" epsilon="0.0001" />
+    <Reference name="openStart" equals="480" epsilon="0.0001" />
+    <Reference name="openEnd" equals="540" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="480" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-46" mode="ACTIVE" date="2026-12-29" time="08:00:00" zone="Pacific/Auckland">
+    <Set name="CONFIGURATION.city" type="string" value="london" />
+    <Reference name="homeHour" equals="8" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="0" epsilon="0.0001" />
+    <Reference name="peerHour" equals="19" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="0" epsilon="0.0001" />
+    <Reference name="offset" equals="660" epsilon="0.0001" />
+    <Reference name="openStart" equals="480" epsilon="0.0001" />
+    <Reference name="openEnd" equals="540" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="1" epsilon="0.0001" />
+    <Reference name="left" equals="60" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-47" mode="AMBIENT" date="2026-12-29" time="10:09:00" zone="Pacific/Auckland">
+    <Set name="CONFIGURATION.city" type="string" value="london" />
+    <Reference name="homeHour" equals="10" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="9" epsilon="0.0001" />
+    <Reference name="peerHour" equals="21" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="9" epsilon="0.0001" />
+    <Reference name="offset" equals="660" epsilon="0.0001" />
+    <Reference name="openStart" equals="480" epsilon="0.0001" />
+    <Reference name="openEnd" equals="540" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="1311" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-48" mode="ACTIVE" date="2026-12-29" time="19:59:00" zone="Pacific/Auckland">
+    <Set name="CONFIGURATION.city" type="string" value="london" />
+    <Reference name="homeHour" equals="19" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="59" epsilon="0.0001" />
+    <Reference name="peerHour" equals="6" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="59" epsilon="0.0001" />
+    <Reference name="offset" equals="660" epsilon="0.0001" />
+    <Reference name="openStart" equals="480" epsilon="0.0001" />
+    <Reference name="openEnd" equals="540" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="721" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-49" mode="AMBIENT" date="2026-12-29" time="23:59:00" zone="Pacific/Auckland">
+    <Set name="CONFIGURATION.city" type="string" value="london" />
+    <Reference name="homeHour" equals="23" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="59" epsilon="0.0001" />
+    <Reference name="peerHour" equals="10" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="59" epsilon="0.0001" />
+    <Reference name="offset" equals="660" epsilon="0.0001" />
+    <Reference name="openStart" equals="480" epsilon="0.0001" />
+    <Reference name="openEnd" equals="540" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="481" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-50" mode="ACTIVE" date="2026-03-29" time="00:00:00" zone="Asia/Kathmandu">
+    <Set name="CONFIGURATION.city" type="string" value="dubai" />
+    <Reference name="homeHour" equals="0" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="0" epsilon="0.0001" />
+    <Reference name="peerHour" equals="22" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="15" epsilon="0.0001" />
+    <Reference name="offset" equals="-105" epsilon="0.0001" />
+    <Reference name="openStart" equals="585" epsilon="0.0001" />
+    <Reference name="openEnd" equals="1200" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="585" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-51" mode="AMBIENT" date="2026-03-29" time="08:00:00" zone="Asia/Kathmandu">
+    <Set name="CONFIGURATION.city" type="string" value="dubai" />
+    <Reference name="homeHour" equals="8" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="0" epsilon="0.0001" />
+    <Reference name="peerHour" equals="6" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="15" epsilon="0.0001" />
+    <Reference name="offset" equals="-105" epsilon="0.0001" />
+    <Reference name="openStart" equals="585" epsilon="0.0001" />
+    <Reference name="openEnd" equals="1200" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="105" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-52" mode="ACTIVE" date="2026-03-29" time="10:09:00" zone="Asia/Kathmandu">
+    <Set name="CONFIGURATION.city" type="string" value="dubai" />
+    <Reference name="homeHour" equals="10" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="9" epsilon="0.0001" />
+    <Reference name="peerHour" equals="8" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="24" epsilon="0.0001" />
+    <Reference name="offset" equals="-105" epsilon="0.0001" />
+    <Reference name="openStart" equals="585" epsilon="0.0001" />
+    <Reference name="openEnd" equals="1200" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="1" epsilon="0.0001" />
+    <Reference name="left" equals="591" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-53" mode="AMBIENT" date="2026-03-29" time="19:59:00" zone="Asia/Kathmandu">
+    <Set name="CONFIGURATION.city" type="string" value="dubai" />
+    <Reference name="homeHour" equals="19" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="59" epsilon="0.0001" />
+    <Reference name="peerHour" equals="18" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="14" epsilon="0.0001" />
+    <Reference name="offset" equals="-105" epsilon="0.0001" />
+    <Reference name="openStart" equals="585" epsilon="0.0001" />
+    <Reference name="openEnd" equals="1200" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="1" epsilon="0.0001" />
+    <Reference name="left" equals="1" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-54" mode="ACTIVE" date="2026-03-29" time="23:59:00" zone="Asia/Kathmandu">
+    <Set name="CONFIGURATION.city" type="string" value="dubai" />
+    <Reference name="homeHour" equals="23" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="59" epsilon="0.0001" />
+    <Reference name="peerHour" equals="22" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="14" epsilon="0.0001" />
+    <Reference name="offset" equals="-105" epsilon="0.0001" />
+    <Reference name="openStart" equals="585" epsilon="0.0001" />
+    <Reference name="openEnd" equals="1200" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="586" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-55" mode="AMBIENT" date="2026-12-29" time="00:00:00" zone="Asia/Kathmandu">
+    <Set name="CONFIGURATION.city" type="string" value="dubai" />
+    <Reference name="homeHour" equals="0" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="0" epsilon="0.0001" />
+    <Reference name="peerHour" equals="22" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="15" epsilon="0.0001" />
+    <Reference name="offset" equals="-105" epsilon="0.0001" />
+    <Reference name="openStart" equals="585" epsilon="0.0001" />
+    <Reference name="openEnd" equals="1200" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="585" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-56" mode="ACTIVE" date="2026-12-29" time="08:00:00" zone="Asia/Kathmandu">
+    <Set name="CONFIGURATION.city" type="string" value="dubai" />
+    <Reference name="homeHour" equals="8" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="0" epsilon="0.0001" />
+    <Reference name="peerHour" equals="6" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="15" epsilon="0.0001" />
+    <Reference name="offset" equals="-105" epsilon="0.0001" />
+    <Reference name="openStart" equals="585" epsilon="0.0001" />
+    <Reference name="openEnd" equals="1200" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="105" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-57" mode="AMBIENT" date="2026-12-29" time="10:09:00" zone="Asia/Kathmandu">
+    <Set name="CONFIGURATION.city" type="string" value="dubai" />
+    <Reference name="homeHour" equals="10" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="9" epsilon="0.0001" />
+    <Reference name="peerHour" equals="8" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="24" epsilon="0.0001" />
+    <Reference name="offset" equals="-105" epsilon="0.0001" />
+    <Reference name="openStart" equals="585" epsilon="0.0001" />
+    <Reference name="openEnd" equals="1200" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="1" epsilon="0.0001" />
+    <Reference name="left" equals="591" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-58" mode="ACTIVE" date="2026-12-29" time="19:59:00" zone="Asia/Kathmandu">
+    <Set name="CONFIGURATION.city" type="string" value="dubai" />
+    <Reference name="homeHour" equals="19" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="59" epsilon="0.0001" />
+    <Reference name="peerHour" equals="18" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="14" epsilon="0.0001" />
+    <Reference name="offset" equals="-105" epsilon="0.0001" />
+    <Reference name="openStart" equals="585" epsilon="0.0001" />
+    <Reference name="openEnd" equals="1200" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="1" epsilon="0.0001" />
+    <Reference name="left" equals="1" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-59" mode="AMBIENT" date="2026-12-29" time="23:59:00" zone="Asia/Kathmandu">
+    <Set name="CONFIGURATION.city" type="string" value="dubai" />
+    <Reference name="homeHour" equals="23" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="59" epsilon="0.0001" />
+    <Reference name="peerHour" equals="22" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="14" epsilon="0.0001" />
+    <Reference name="offset" equals="-105" epsilon="0.0001" />
+    <Reference name="openStart" equals="585" epsilon="0.0001" />
+    <Reference name="openEnd" equals="1200" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="586" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-60" mode="ACTIVE" date="2026-03-29" time="00:00:00" zone="Europe/London">
+    <Set name="CONFIGURATION.city" type="string" value="tokyo" />
+    <Reference name="homeHour" equals="0" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="0" epsilon="0.0001" />
+    <Reference name="peerHour" equals="9" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="0" epsilon="0.0001" />
+    <Reference name="offset" equals="540" epsilon="0.0001" />
+    <Reference name="openStart" equals="480" epsilon="0.0001" />
+    <Reference name="openEnd" equals="660" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="480" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-61" mode="AMBIENT" date="2026-03-29" time="08:00:00" zone="Europe/London">
+    <Set name="CONFIGURATION.city" type="string" value="tokyo" />
+    <Reference name="homeHour" equals="8" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="0" epsilon="0.0001" />
+    <Reference name="peerHour" equals="16" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="0" epsilon="0.0001" />
+    <Reference name="offset" equals="480" epsilon="0.0001" />
+    <Reference name="openStart" equals="480" epsilon="0.0001" />
+    <Reference name="openEnd" equals="720" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="1" epsilon="0.0001" />
+    <Reference name="left" equals="240" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-62" mode="ACTIVE" date="2026-03-29" time="10:09:00" zone="Europe/London">
+    <Set name="CONFIGURATION.city" type="string" value="tokyo" />
+    <Reference name="homeHour" equals="10" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="9" epsilon="0.0001" />
+    <Reference name="peerHour" equals="18" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="9" epsilon="0.0001" />
+    <Reference name="offset" equals="480" epsilon="0.0001" />
+    <Reference name="openStart" equals="480" epsilon="0.0001" />
+    <Reference name="openEnd" equals="720" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="1" epsilon="0.0001" />
+    <Reference name="left" equals="111" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-63" mode="AMBIENT" date="2026-03-29" time="19:59:00" zone="Europe/London">
+    <Set name="CONFIGURATION.city" type="string" value="tokyo" />
+    <Reference name="homeHour" equals="19" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="59" epsilon="0.0001" />
+    <Reference name="peerHour" equals="3" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="59" epsilon="0.0001" />
+    <Reference name="offset" equals="480" epsilon="0.0001" />
+    <Reference name="openStart" equals="480" epsilon="0.0001" />
+    <Reference name="openEnd" equals="720" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="721" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-64" mode="ACTIVE" date="2026-03-29" time="23:59:00" zone="Europe/London">
+    <Set name="CONFIGURATION.city" type="string" value="tokyo" />
+    <Reference name="homeHour" equals="23" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="59" epsilon="0.0001" />
+    <Reference name="peerHour" equals="7" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="59" epsilon="0.0001" />
+    <Reference name="offset" equals="480" epsilon="0.0001" />
+    <Reference name="openStart" equals="480" epsilon="0.0001" />
+    <Reference name="openEnd" equals="720" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="481" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-65" mode="AMBIENT" date="2026-12-29" time="00:00:00" zone="Europe/London">
+    <Set name="CONFIGURATION.city" type="string" value="tokyo" />
+    <Reference name="homeHour" equals="0" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="0" epsilon="0.0001" />
+    <Reference name="peerHour" equals="9" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="0" epsilon="0.0001" />
+    <Reference name="offset" equals="540" epsilon="0.0001" />
+    <Reference name="openStart" equals="480" epsilon="0.0001" />
+    <Reference name="openEnd" equals="660" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="480" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-66" mode="ACTIVE" date="2026-12-29" time="08:00:00" zone="Europe/London">
+    <Set name="CONFIGURATION.city" type="string" value="tokyo" />
+    <Reference name="homeHour" equals="8" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="0" epsilon="0.0001" />
+    <Reference name="peerHour" equals="17" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="0" epsilon="0.0001" />
+    <Reference name="offset" equals="540" epsilon="0.0001" />
+    <Reference name="openStart" equals="480" epsilon="0.0001" />
+    <Reference name="openEnd" equals="660" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="1" epsilon="0.0001" />
+    <Reference name="left" equals="180" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-67" mode="AMBIENT" date="2026-12-29" time="10:09:00" zone="Europe/London">
+    <Set name="CONFIGURATION.city" type="string" value="tokyo" />
+    <Reference name="homeHour" equals="10" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="9" epsilon="0.0001" />
+    <Reference name="peerHour" equals="19" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="9" epsilon="0.0001" />
+    <Reference name="offset" equals="540" epsilon="0.0001" />
+    <Reference name="openStart" equals="480" epsilon="0.0001" />
+    <Reference name="openEnd" equals="660" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="1" epsilon="0.0001" />
+    <Reference name="left" equals="51" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-68" mode="ACTIVE" date="2026-12-29" time="19:59:00" zone="Europe/London">
+    <Set name="CONFIGURATION.city" type="string" value="tokyo" />
+    <Reference name="homeHour" equals="19" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="59" epsilon="0.0001" />
+    <Reference name="peerHour" equals="4" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="59" epsilon="0.0001" />
+    <Reference name="offset" equals="540" epsilon="0.0001" />
+    <Reference name="openStart" equals="480" epsilon="0.0001" />
+    <Reference name="openEnd" equals="660" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="721" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-69" mode="AMBIENT" date="2026-12-29" time="23:59:00" zone="Europe/London">
+    <Set name="CONFIGURATION.city" type="string" value="tokyo" />
+    <Reference name="homeHour" equals="23" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="59" epsilon="0.0001" />
+    <Reference name="peerHour" equals="8" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="59" epsilon="0.0001" />
+    <Reference name="offset" equals="540" epsilon="0.0001" />
+    <Reference name="openStart" equals="480" epsilon="0.0001" />
+    <Reference name="openEnd" equals="660" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="481" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-70" mode="ACTIVE" date="2026-03-29" time="00:00:00" zone="Asia/Tokyo">
+    <Set name="CONFIGURATION.city" type="string" value="tokyo" />
+    <Reference name="homeHour" equals="0" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="0" epsilon="0.0001" />
+    <Reference name="peerHour" equals="0" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="0" epsilon="0.0001" />
+    <Reference name="offset" equals="0" epsilon="0.0001" />
+    <Reference name="openStart" equals="480" epsilon="0.0001" />
+    <Reference name="openEnd" equals="1200" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="480" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-71" mode="AMBIENT" date="2026-03-29" time="08:00:00" zone="Asia/Tokyo">
+    <Set name="CONFIGURATION.city" type="string" value="tokyo" />
+    <Reference name="homeHour" equals="8" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="0" epsilon="0.0001" />
+    <Reference name="peerHour" equals="8" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="0" epsilon="0.0001" />
+    <Reference name="offset" equals="0" epsilon="0.0001" />
+    <Reference name="openStart" equals="480" epsilon="0.0001" />
+    <Reference name="openEnd" equals="1200" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="1" epsilon="0.0001" />
+    <Reference name="left" equals="720" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-72" mode="ACTIVE" date="2026-03-29" time="10:09:00" zone="Asia/Tokyo">
+    <Set name="CONFIGURATION.city" type="string" value="tokyo" />
+    <Reference name="homeHour" equals="10" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="9" epsilon="0.0001" />
+    <Reference name="peerHour" equals="10" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="9" epsilon="0.0001" />
+    <Reference name="offset" equals="0" epsilon="0.0001" />
+    <Reference name="openStart" equals="480" epsilon="0.0001" />
+    <Reference name="openEnd" equals="1200" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="1" epsilon="0.0001" />
+    <Reference name="left" equals="591" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-73" mode="AMBIENT" date="2026-03-29" time="19:59:00" zone="Asia/Tokyo">
+    <Set name="CONFIGURATION.city" type="string" value="tokyo" />
+    <Reference name="homeHour" equals="19" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="59" epsilon="0.0001" />
+    <Reference name="peerHour" equals="19" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="59" epsilon="0.0001" />
+    <Reference name="offset" equals="0" epsilon="0.0001" />
+    <Reference name="openStart" equals="480" epsilon="0.0001" />
+    <Reference name="openEnd" equals="1200" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="1" epsilon="0.0001" />
+    <Reference name="left" equals="1" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-74" mode="ACTIVE" date="2026-03-29" time="23:59:00" zone="Asia/Tokyo">
+    <Set name="CONFIGURATION.city" type="string" value="tokyo" />
+    <Reference name="homeHour" equals="23" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="59" epsilon="0.0001" />
+    <Reference name="peerHour" equals="23" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="59" epsilon="0.0001" />
+    <Reference name="offset" equals="0" epsilon="0.0001" />
+    <Reference name="openStart" equals="480" epsilon="0.0001" />
+    <Reference name="openEnd" equals="1200" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="481" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-75" mode="AMBIENT" date="2026-12-29" time="00:00:00" zone="Asia/Tokyo">
+    <Set name="CONFIGURATION.city" type="string" value="tokyo" />
+    <Reference name="homeHour" equals="0" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="0" epsilon="0.0001" />
+    <Reference name="peerHour" equals="0" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="0" epsilon="0.0001" />
+    <Reference name="offset" equals="0" epsilon="0.0001" />
+    <Reference name="openStart" equals="480" epsilon="0.0001" />
+    <Reference name="openEnd" equals="1200" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="480" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-76" mode="ACTIVE" date="2026-12-29" time="08:00:00" zone="Asia/Tokyo">
+    <Set name="CONFIGURATION.city" type="string" value="tokyo" />
+    <Reference name="homeHour" equals="8" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="0" epsilon="0.0001" />
+    <Reference name="peerHour" equals="8" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="0" epsilon="0.0001" />
+    <Reference name="offset" equals="0" epsilon="0.0001" />
+    <Reference name="openStart" equals="480" epsilon="0.0001" />
+    <Reference name="openEnd" equals="1200" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="1" epsilon="0.0001" />
+    <Reference name="left" equals="720" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-77" mode="AMBIENT" date="2026-12-29" time="10:09:00" zone="Asia/Tokyo">
+    <Set name="CONFIGURATION.city" type="string" value="tokyo" />
+    <Reference name="homeHour" equals="10" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="9" epsilon="0.0001" />
+    <Reference name="peerHour" equals="10" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="9" epsilon="0.0001" />
+    <Reference name="offset" equals="0" epsilon="0.0001" />
+    <Reference name="openStart" equals="480" epsilon="0.0001" />
+    <Reference name="openEnd" equals="1200" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="1" epsilon="0.0001" />
+    <Reference name="left" equals="591" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-78" mode="ACTIVE" date="2026-12-29" time="19:59:00" zone="Asia/Tokyo">
+    <Set name="CONFIGURATION.city" type="string" value="tokyo" />
+    <Reference name="homeHour" equals="19" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="59" epsilon="0.0001" />
+    <Reference name="peerHour" equals="19" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="59" epsilon="0.0001" />
+    <Reference name="offset" equals="0" epsilon="0.0001" />
+    <Reference name="openStart" equals="480" epsilon="0.0001" />
+    <Reference name="openEnd" equals="1200" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="1" epsilon="0.0001" />
+    <Reference name="left" equals="1" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+  <Scenario id="zone-79" mode="AMBIENT" date="2026-12-29" time="23:59:00" zone="Asia/Tokyo">
+    <Set name="CONFIGURATION.city" type="string" value="tokyo" />
+    <Reference name="homeHour" equals="23" epsilon="0.0001" />
+    <Reference name="homeMinute" equals="59" epsilon="0.0001" />
+    <Reference name="peerHour" equals="23" epsilon="0.0001" />
+    <Reference name="peerMinute" equals="59" epsilon="0.0001" />
+    <Reference name="offset" equals="0" epsilon="0.0001" />
+    <Reference name="openStart" equals="480" epsilon="0.0001" />
+    <Reference name="openEnd" equals="1200" epsilon="0.0001" />
+    <Reference name="known" equals="1" epsilon="0.0001" />
+    <Reference name="isOpen" equals="0" epsilon="0.0001" />
+    <Reference name="left" equals="481" epsilon="0.0001" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//PartImage[@name='PhoneIcon']" count="1" />
+  </Scenario>
+</WffContract>

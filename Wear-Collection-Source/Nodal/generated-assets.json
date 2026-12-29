@@ -1,0 +1,380 @@
+{
+  "schema": 1,
+  "files": [
+    {
+      "path": "res/drawable-nodpi/ambient_0.png",
+      "width": 92,
+      "height": 106,
+      "rgba_sha256": "38f8ddaf737a9fd33c58c69c9d8300db904926c598c215e9dc9803fe2387f217",
+      "original_bytes": 14516
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_1.png",
+      "width": 92,
+      "height": 106,
+      "rgba_sha256": "501a838dc0dd4f407cef4ff736797fd4b811c0109c355b69481dd0a4826a473e",
+      "original_bytes": 10461
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_2.png",
+      "width": 92,
+      "height": 106,
+      "rgba_sha256": "3f6b143c300dc3ebbaff213297dbd3a5068e5f7f040fe479901e589cbcd26b27",
+      "original_bytes": 13540
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_3.png",
+      "width": 92,
+      "height": 106,
+      "rgba_sha256": "fcffd9ad911ccc75f6853b313f6dd60f0dfb2478ce6ad8ae61795321494be76d",
+      "original_bytes": 13598
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_4.png",
+      "width": 92,
+      "height": 106,
+      "rgba_sha256": "5ba0d77d2924f5ee335c61a74b2be03ca74b35a9b0cf93d2b6494566fec7f5cf",
+      "original_bytes": 13565
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_5.png",
+      "width": 92,
+      "height": 106,
+      "rgba_sha256": "ff8c9a942f5e187fc8ca7bb58786a2a75b02a8702fef10a4c9963b195714c4aa",
+      "original_bytes": 14819
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_6.png",
+      "width": 92,
+      "height": 106,
+      "rgba_sha256": "2cf9bde53d3fc9a8fa3ee312e802dfb520f68cab0222d71edf42ffaab247fbb5",
+      "original_bytes": 14039
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_7.png",
+      "width": 92,
+      "height": 106,
+      "rgba_sha256": "0b9b2cc273193284f0a630eaff29ed30104b52d32ae54b30beca2b77c1bdab8f",
+      "original_bytes": 11177
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_8.png",
+      "width": 92,
+      "height": 106,
+      "rgba_sha256": "4c1f608217a0a4e0d7909de99dcd7e7e0b1c588e45af111f8de749fb132b40d5",
+      "original_bytes": 16297
+    },
+    {
+      "path": "res/drawable-nodpi/ambient_9.png",
+      "width": 92,
+      "height": 106,
+      "rgba_sha256": "5c42a3060944d4488ac2845f3f2215eb08d543fae0024419622f9b11f45b550b",
+      "original_bytes": 13886
+    },
+    {
+      "path": "res/drawable-nodpi/data_generic.png",
+      "width": 96,
+      "height": 96,
+      "rgba_sha256": "f050b3e11fd366e305f2ca122771b43d20638b2dad139b602805f42ae0a19da5",
+      "original_bytes": 986
+    },
+    {
+      "path": "res/drawable-nodpi/digit_0.png",
+      "width": 92,
+      "height": 106,
+      "rgba_sha256": "f4b5e8697a3d71415611e4661d13d573827b84449421060ab0ce97f8308432c1",
+      "original_bytes": 15923
+    },
+    {
+      "path": "res/drawable-nodpi/digit_1.png",
+      "width": 92,
+      "height": 106,
+      "rgba_sha256": "d8693e0a8fb30bfc68ba07a68665d29c2ae8d708e9c528406d46392b7175f830",
+      "original_bytes": 10825
+    },
+    {
+      "path": "res/drawable-nodpi/digit_2.png",
+      "width": 92,
+      "height": 106,
+      "rgba_sha256": "b535a36c2953f99847ed490e6f831dc4da650af648d4dfe919ece2abc6642d3f",
+      "original_bytes": 15034
+    },
+    {
+      "path": "res/drawable-nodpi/digit_3.png",
+      "width": 92,
+      "height": 106,
+      "rgba_sha256": "03a537acdc913507eec1618de9b1619fc84f49d3602e5527976a034536f84c0e",
+      "original_bytes": 14748
+    },
+    {
+      "path": "res/drawable-nodpi/digit_4.png",
+      "width": 92,
+      "height": 106,
+      "rgba_sha256": "b0bfbea97921a448a5a1aa44f72b236611d152a248aceb5c9cfc07a5ea2b678d",
+      "original_bytes": 14070
+    },
+    {
+      "path": "res/drawable-nodpi/digit_5.png",
+      "width": 92,
+      "height": 106,
+      "rgba_sha256": "333bb671ba76c1c591c7e155d116734b309b39357eebe552dc3778fad2445de7",
+      "original_bytes": 16139
+    },
+    {
+      "path": "res/drawable-nodpi/digit_6.png",
+      "width": 92,
+      "height": 106,
+      "rgba_sha256": "2df452b309a91c563b75c42d51171525e01a808ae04b006ae74b478d0e607740",
+      "original_bytes": 15280
+    },
+    {
+      "path": "res/drawable-nodpi/digit_7.png",
+      "width": 92,
+      "height": 106,
+      "rgba_sha256": "e2beb31147dd98ddc23af0d270287043f59f07abd605e360ff254575db64c710",
+      "original_bytes": 12388
+    },
+    {
+      "path": "res/drawable-nodpi/digit_8.png",
+      "width": 92,
+      "height": 106,
+      "rgba_sha256": "1bb16c71c4ef9134c5e5fa231a3a19bb453f2d2d8b69a73c2d12ddc333a378fb",
+      "original_bytes": 17596
+    },
+    {
+      "path": "res/drawable-nodpi/digit_9.png",
+      "width": 92,
+      "height": 106,
+      "rgba_sha256": "ca17c8468d66365cef93a69014e1f0285988d3e556c994ef22ad2f5d2f2fbd09",
+      "original_bytes": 15333
+    },
+    {
+      "path": "res/drawable-nodpi/field_1.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "82afa92b867563e7b07ae729c72f3ca32b83622f82be02acd0c2580a9fe13239",
+      "original_bytes": 241234
+    },
+    {
+      "path": "res/drawable-nodpi/field_10.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "e5d7eee49ef42fe80268e6944515200d4cc711ed3d6a8c4eafb1782134141863",
+      "original_bytes": 352367
+    },
+    {
+      "path": "res/drawable-nodpi/field_11.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "b6fb5bc618841ac6a9c3e71c1911efff4ef098b6956e085c0618fd96092b5e16",
+      "original_bytes": 355212
+    },
+    {
+      "path": "res/drawable-nodpi/field_12.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "f5a60f96f4cc0e6cc85d25ef09a8c28225be82e51a6e0b7f5c8f0b8def12a010",
+      "original_bytes": 359282
+    },
+    {
+      "path": "res/drawable-nodpi/field_2.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "80b8cb2d0b554287ee9ca66f857d5f58dc98db4a5437e0d6664f3952060f8908",
+      "original_bytes": 262206
+    },
+    {
+      "path": "res/drawable-nodpi/field_3.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "489fe17c6d07d98e1b03ea293f871080518d63b7f789c3b90a732c52a01eafd5",
+      "original_bytes": 281204
+    },
+    {
+      "path": "res/drawable-nodpi/field_4.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "d484045f8c89d447ceefbaa3637c8523445712a85b882f49b157c3716645196f",
+      "original_bytes": 297139
+    },
+    {
+      "path": "res/drawable-nodpi/field_5.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "e0f4d5f82e075ef22ad871a5a61081ea98a641453aa450fde044fa8b61dc085c",
+      "original_bytes": 314879
+    },
+    {
+      "path": "res/drawable-nodpi/field_6.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "e8e04ff7277d733e9bc8f6cb2b56b7f6aa80296fd433335e12c2f16127ee4d67",
+      "original_bytes": 326210
+    },
+    {
+      "path": "res/drawable-nodpi/field_7.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "433cf49d24fb354eb683df4ec6958ab8a9cc68c3dc758fe48bee8294828091f0",
+      "original_bytes": 332852
+    },
+    {
+      "path": "res/drawable-nodpi/field_8.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "70673eac487c90e8c2f6e2da7e72a801b47c56c0d1a678ca27beb3b3ad63592c",
+      "original_bytes": 340945
+    },
+    {
+      "path": "res/drawable-nodpi/field_9.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "9ef4a2536f2dbe1baa548185877596c9d572e102487dab49c7f7b3209a73ec36",
+      "original_bytes": 343472
+    },
+    {
+      "path": "res/drawable-nodpi/field_a_1.png",
+      "width": 320,
+      "height": 320,
+      "rgba_sha256": "da78c9b3605500371732600f436ad767f05af781b2fe1aa7afb97f9152e3e8a7",
+      "original_bytes": 84014
+    },
+    {
+      "path": "res/drawable-nodpi/field_a_10.png",
+      "width": 320,
+      "height": 320,
+      "rgba_sha256": "b32d53305724c478be8018ca945d08b021bbc7ad836922f8807f45d044fcc109",
+      "original_bytes": 128731
+    },
+    {
+      "path": "res/drawable-nodpi/field_a_11.png",
+      "width": 320,
+      "height": 320,
+      "rgba_sha256": "338f10d4685537f2568870ac657c55b3914647ccd1b4d33bd4c89fdb4c153327",
+      "original_bytes": 129957
+    },
+    {
+      "path": "res/drawable-nodpi/field_a_12.png",
+      "width": 320,
+      "height": 320,
+      "rgba_sha256": "7d8d3bbe1a5ef9f92ed1d1ca9c5180a5bf9308c8355e9440df91f36a4584600f",
+      "original_bytes": 131895
+    },
+    {
+      "path": "res/drawable-nodpi/field_a_2.png",
+      "width": 320,
+      "height": 320,
+      "rgba_sha256": "f10f379e2732eb015cb7c277ec3ed9a3b7444b3a64852c80341ee5f35f63f3ae",
+      "original_bytes": 89419
+    },
+    {
+      "path": "res/drawable-nodpi/field_a_3.png",
+      "width": 320,
+      "height": 320,
+      "rgba_sha256": "1165e897d0c5f5580d821137efd24dfa4c6ecf5e447a40e25db88bf38e999985",
+      "original_bytes": 100054
+    },
+    {
+      "path": "res/drawable-nodpi/field_a_4.png",
+      "width": 320,
+      "height": 320,
+      "rgba_sha256": "995ec663f8699f64207bf0bd2ec5980e4786ed26eef75d2aff2fe9b306be4d6f",
+      "original_bytes": 107192
+    },
+    {
+      "path": "res/drawable-nodpi/field_a_5.png",
+      "width": 320,
+      "height": 320,
+      "rgba_sha256": "f5b38a24ca1e931ebc5f0b1b9950eef444d8a1d8463dfd7d9dde28ed08ff6ce0",
+      "original_bytes": 114884
+    },
+    {
+      "path": "res/drawable-nodpi/field_a_6.png",
+      "width": 320,
+      "height": 320,
+      "rgba_sha256": "b7bde9dc3d819645d65d23014b0a148f54375b747f52b15895f775c3d4b7a7e0",
+      "original_bytes": 120615
+    },
+    {
+      "path": "res/drawable-nodpi/field_a_7.png",
+      "width": 320,
+      "height": 320,
+      "rgba_sha256": "4cb42e5636c1d6d9678d992962c7818f9136c3af2f93910b6ac5087af9c551fc",
+      "original_bytes": 121839
+    },
+    {
+      "path": "res/drawable-nodpi/field_a_8.png",
+      "width": 320,
+      "height": 320,
+      "rgba_sha256": "e8147e7cd79b7ca49ed7b10b449ff2411ae7fa3ef476ef1cd9fd69f3d7965d4b",
+      "original_bytes": 124201
+    },
+    {
+      "path": "res/drawable-nodpi/field_a_9.png",
+      "width": 320,
+      "height": 320,
+      "rgba_sha256": "a951fd471950cd8d8dd0ddafd9000819d47e60b9af27c0a0d1eb5ba1b72acec2",
+      "original_bytes": 125797
+    },
+    {
+      "path": "res/drawable-nodpi/preview.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "3c0178d0a0d3cba181492b67520ebd36957c3ce5432dce3aef62a99d75898486",
+      "original_bytes": 383949
+    },
+    {
+      "path": "res/drawable-nodpi/rosette.png",
+      "width": 184,
+      "height": 184,
+      "rgba_sha256": "777f3162f9916353e5bff073a14c50d3c3bdfd45e52577b0f0f1080cf0009ed1",
+      "original_bytes": 53837
+    },
+    {
+      "path": "res/drawable-nodpi/tracer.png",
+      "width": 90,
+      "height": 45,
+      "rgba_sha256": "33344393a471ffdcf50dea0ef517b76e43351b730647416e20e483bdde10545e",
+      "original_bytes": 3098
+    },
+    {
+      "path": "source/icons/battery_full.png",
+      "width": 96,
+      "height": 96,
+      "rgba_sha256": "462faeb61b4cf3b7b0777017281b10420db2d7d067bea528b329fd17f571cbf8",
+      "original_bytes": 509
+    },
+    {
+      "path": "source/icons/data_generic.png",
+      "width": 96,
+      "height": 96,
+      "rgba_sha256": "f050b3e11fd366e305f2ca122771b43d20638b2dad139b602805f42ae0a19da5",
+      "original_bytes": 986
+    },
+    {
+      "path": "source/icons/thermostat.png",
+      "width": 96,
+      "height": 96,
+      "rgba_sha256": "8f9dd7d28fb279c8e2ef747c4bf41dcd1572bcadeb997e7da12b9be38fbcc3c0",
+      "original_bytes": 1361
+    }
+  ],
+  "retained": [
+    {
+      "path": "source/letters.json",
+      "reason": "Original licensed IBM Plex Sans/Inter vector glyph outlines; authored input to the mask renderer, not a generated image."
+    },
+    {
+      "path": "source/icons/*.svg",
+      "reason": "Material Symbols original vector source inputs; generated source/icons PNGs and runtime fallback PNG are reproduced from these."
+    },
+    {
+      "path": "source/clock.cpp",
+      "reason": "Original authored C++ particle/oil rendering code."
+    },
+    {
+      "path": "source/mode.h",
+      "reason": "Authored Bessel mode functions required by C++ renderer."
+    }
+  ]
+}

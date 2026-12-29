@@ -1,0 +1,7 @@
+{
+  "private": true,
+  "description": "Optional original concept reference renderer dependency",
+  "dependencies": {
+    "@resvg/resvg-js": "2.6.2"
+  }
+}

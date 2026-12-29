@@ -1,0 +1,12 @@
+{
+  "name": "loupe-watch-study",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Dual jumping hands with magnifying lenses",
+  "scripts": {
+    "test": "node test.cjs",
+    "stills": "node Loupe.cjs",
+    "movie": "node Loupe.cjs --video"
+  },
+  "dependencies": { "sharp": "0.35.6" }
+}

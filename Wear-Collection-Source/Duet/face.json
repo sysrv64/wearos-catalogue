@@ -1,0 +1,295 @@
+{
+  "schema_version": 1,
+  "id": "duet",
+  "name": "Duet",
+  "kind": "watchface",
+  "idea": "Show two distant cities sharing a single column of minutes.",
+  "description": "Two independent real clocks: local watch time and a selectable IANA zone. Minutes are shared only when they agree.",
+  "summary": "Two city clocks pair their local hours with shared or separated minute readouts.",
+  "how_to_read": "Read the upper remote hour and lower local hour. Fractional timezone offsets split the minute column into matching rows.",
+  "motion": "Both clocks follow real civil time, including DST; a shared minute column splits when offsets differ.",
+  "aod": "Two dark tonal city sectors with solid dimmed time digits and authentic day/night labels; shared minutes.",
+  "files": {
+    "generator": "source/generate.py",
+    "outlines": "source/outlines.json",
+    "concept_source": "source/original-concept.js",
+    "watchface": "res/raw/watchface.xml",
+    "manifest": "AndroidManifest.xml",
+    "build": "build.py",
+    "source": "source/generate.py",
+    "readme": "README.md",
+    "qa_check": "source/check_aod.py",
+    "complication_check": "source/check_complications.py",
+    "picker_preview": "res/drawable-nodpi/preview.png",
+    "asset_generator": "generate-assets.py",
+    "generated_asset_manifest": "generated-assets.json",
+    "region_source": "source/region_upgrade.py",
+    "semantic_contract": "source/region-contract.xml"
+  },
+  "concept_number": 3,
+  "development": {
+    "edit": "Edit source/generate.py or the declarative WFF XML. Read the project README for dependencies and resource regeneration.",
+    "command_from_root": "cd Duet && python3 source/generate.py",
+    "next_step": "After changing the source, rebuild Duet with the collection build.py and validate on a watch.",
+    "test": "Check both midnight crossings and the London daylight-saving transition."
+  },
+  "package_id": "studio.sysrv.quartet.duet",
+  "platform": {
+    "format": "WFF 4",
+    "min_sdk": 36,
+    "target_sdk": 36,
+    "distribution": "Test-signed resource-only APK"
+  },
+  "implementation": "Native local/remote civil time using device-local time and selectable IANA reference zone. Shared minutes are used only when equal; fractional offsets display two matching minute values. Both 12/24-hour modes preserve AM/PM and AOD. Original design fixture used London and Almaty; this no longer constrains runtime.",
+  "version_code": 4,
+  "version_name": "1.3",
+  "original_brief": {
+    "idea": "Show two distant cities sharing a single column of minutes.",
+    "description": "The preview pairs London and Almaty with a five-hour winter offset. The sun and crescent use a fixed local daytime interval.",
+    "how_to_read": "Pair either city hour on the left with the large minutes on the right.",
+    "motion": "The two hours roll over independently. The current drawing accepts a whole-hour difference.",
+    "aod": null,
+    "development": {
+      "edit": "Set labels and delta in Duet(h, m, s, delta). The reference city is Almaty.",
+      "command_from_root": "cd Ideas && node check.js && node render.js",
+      "next_step": "Resolve daylight saving by date and split the minute column for fractional offsets.",
+      "test": "Check both midnight crossings and the London daylight-saving transition."
+    }
+  },
+  "revision": "1.3 — native palettes, editor customization and live data slots",
+  "preview_note": "The supplied PNGs are source-derived render proofs with fixture data, not screenshots from a physical watch.",
+  "editor": {
+    "native_watch_face_editor": true,
+    "settings": [
+      {
+        "id": "palette",
+        "label": "Color palette",
+        "type": "ListConfiguration",
+        "default": "original",
+        "options": [
+          {
+            "id": "original",
+            "label": "Ice & sun"
+          },
+          {
+            "id": "p1",
+            "label": "Orchid & jade"
+          },
+          {
+            "id": "p2",
+            "label": "Graphite & coral"
+          },
+          {
+            "id": "sunset",
+            "label": "Sunset & ink"
+          },
+          {
+            "id": "forest",
+            "label": "Forest & copper"
+          },
+          {
+            "id": "custom_accents",
+            "label": "Custom accents"
+          }
+        ]
+      },
+      {
+        "id": "hour_format",
+        "label": "Hour format",
+        "type": "ListConfiguration",
+        "default": "device",
+        "options": [
+          {
+            "id": "device",
+            "label": "Use device setting"
+          },
+          {
+            "id": "h24",
+            "label": "24-hour"
+          },
+          {
+            "id": "h12",
+            "label": "12-hour"
+          }
+        ]
+      },
+      {
+        "id": "accent_palette",
+        "label": "Custom accents",
+        "type": "ColorConfiguration",
+        "default": "original",
+        "options": [
+          {
+            "id": "original",
+            "label": "As designed",
+            "colors": "#AED8FF #FFD659 #FFF4E2 #0E172C #291B0B"
+          },
+          {
+            "id": "amethyst",
+            "label": "Amethyst & mint",
+            "colors": "#E8C5FF #8DEBD1 #FFF6E5 #261A38 #102F29"
+          },
+          {
+            "id": "marine",
+            "label": "Marine & saffron",
+            "colors": "#8FE6F2 #FFE09B #FFF5E8 #0D2C37 #38260D"
+          },
+          {
+            "id": "berry",
+            "label": "Berry & citron",
+            "colors": "#FFC3D1 #E6F7A4 #F8F4E9 #381927 #283318"
+          },
+          {
+            "id": "graphite",
+            "label": "Graphite",
+            "colors": "#D5DFEA #D6E6FF #FFFFFF #202B35 #17232E"
+          }
+        ]
+      },
+      {
+        "id": "peer_zone",
+        "label": "Other clock",
+        "type": "ListConfiguration",
+        "default": "london",
+        "options": [
+          {
+            "id": "london",
+            "label": "London"
+          },
+          {
+            "id": "berlin",
+            "label": "Berlin"
+          },
+          {
+            "id": "new_york",
+            "label": "New York"
+          },
+          {
+            "id": "los_angeles",
+            "label": "Los Angeles"
+          },
+          {
+            "id": "almaty",
+            "label": "Almaty"
+          },
+          {
+            "id": "dubai",
+            "label": "Dubai"
+          },
+          {
+            "id": "delhi",
+            "label": "Delhi"
+          },
+          {
+            "id": "tokyo",
+            "label": "Tokyo"
+          },
+          {
+            "id": "sydney",
+            "label": "Sydney"
+          },
+          {
+            "id": "cape_town",
+            "label": "Cape Town"
+          },
+          {
+            "id": "sao_paulo",
+            "label": "São Paulo"
+          },
+          {
+            "id": "reykjavik",
+            "label": "Reykjavik"
+          },
+          {
+            "id": "utc",
+            "label": "UTC"
+          }
+        ]
+      }
+    ],
+    "complication_slots": [
+      {
+        "slot_id": "1",
+        "label": "Upper data",
+        "supported_types": [
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "GOAL_PROGRESS",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "280",
+          "y": "70",
+          "width": "132",
+          "height": "78"
+        },
+        "bounds": {
+          "type": "BoundingRoundBox",
+          "x": "0",
+          "y": "0",
+          "width": "132",
+          "height": "78",
+          "cornerRadius": "39.0"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      },
+      {
+        "slot_id": "2",
+        "label": "Lower data",
+        "supported_types": [
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "GOAL_PROGRESS",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "280",
+          "y": "332",
+          "width": "132",
+          "height": "78"
+        },
+        "bounds": {
+          "type": "BoundingRoundBox",
+          "x": "0",
+          "y": "0",
+          "width": "132",
+          "height": "78",
+          "cornerRadius": "39.0"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      }
+    ]
+  },
+  "data_sources": {
+    "provider_selection": "Wear OS native editor complication provider selection; availability depends on device and installed providers.",
+    "sample_values": "Software proof fixture only; runtime never fabricates provider readings."
+  },
+  "distribution": "Buildable source tree; APK and authored render proofs are provided separately.",
+  "original_work_license": "GPL-3.0-or-later",
+  "third_party_licenses": "See ../../Licenses/README.md",
+  "palette_upgrade": {
+    "authored_palette_options": 268,
+    "native_role_bindings": 154,
+    "native_control": "accent_palette",
+    "native_roles": [
+      "Destination hour",
+      "Local hour",
+      "Minutes and data",
+      "Destination panel",
+      "Local panel"
+    ],
+    "custom_mode": true,
+    "artwork_mode": "Authored native HSB/color variants; no added raster copies or inferred RGB editing."
+  },
+  "author": "kerneldroid (sysrv64)"
+}

@@ -1,0 +1,1654 @@
+<WffContract version="1">
+  <Scenario id="second-0" mode="ACTIVE" time="00:00:00.000">
+    <Set name="DAY" type="number" value="1" />
+    <Set name="DAY_OF_WEEK" type="number" value="1" />
+    <Set name="SECOND_MILLISECOND" type="number" value="0" />
+    <Set name="CONFIGURATION.palette" type="string" value="original" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_1 ras_date_tens_0 ras_date_ones_1" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_0 ras_dot_0 ras_dot_0 ras_dot_0" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_0 ras_solid_0 ras_solid_0 ras_solid_0" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="00" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="69.0" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="106.40359286268213" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="373.5964071373179" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="73.0" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="407.0" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="65.0" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-1" mode="ACTIVE" time="01:01:01.000">
+    <Set name="DAY" type="number" value="2" />
+    <Set name="DAY_OF_WEEK" type="number" value="2" />
+    <Set name="SECOND_MILLISECOND" type="number" value="1" />
+    <Set name="CONFIGURATION.palette" type="string" value="snow" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_2 ras_date_tens_0 ras_date_ones_2" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_0 ras_dot_1 ras_dot_0 ras_dot_1" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_0 ras_solid_1 ras_solid_0 ras_solid_1" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="01" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="74.7" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="99.41226938313574" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="380.5877306168643" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="78.7" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="401.3" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="70.7" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-2" mode="ACTIVE" time="02:02:02.000">
+    <Set name="DAY" type="number" value="3" />
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="SECOND_MILLISECOND" type="number" value="2" />
+    <Set name="CONFIGURATION.palette" type="string" value="acid" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_3 ras_date_tens_0 ras_date_ones_3" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_0 ras_dot_2 ras_dot_0 ras_dot_2" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_0 ras_solid_2 ras_solid_0 ras_solid_2" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="02" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="80.4" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="92.97333575163992" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="387.0266642483601" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="84.4" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="395.6" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="76.4" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-3" mode="ACTIVE" time="03:03:03.000">
+    <Set name="DAY" type="number" value="4" />
+    <Set name="DAY_OF_WEEK" type="number" value="4" />
+    <Set name="SECOND_MILLISECOND" type="number" value="3" />
+    <Set name="CONFIGURATION.palette" type="string" value="original" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_4 ras_date_tens_0 ras_date_ones_4" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_0 ras_dot_3 ras_dot_0 ras_dot_3" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_0 ras_solid_3 ras_solid_0 ras_solid_3" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="03" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="86.1" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="87.01702709124785" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="392.9829729087521" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="90.1" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="389.9" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="82.1" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-4" mode="ACTIVE" time="04:04:04.000">
+    <Set name="DAY" type="number" value="5" />
+    <Set name="DAY_OF_WEEK" type="number" value="5" />
+    <Set name="SECOND_MILLISECOND" type="number" value="4" />
+    <Set name="CONFIGURATION.palette" type="string" value="snow" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_5 ras_date_tens_0 ras_date_ones_5" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_0 ras_dot_4 ras_dot_0 ras_dot_4" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_0 ras_solid_4 ras_solid_0 ras_solid_4" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="04" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="91.8" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="81.4889278315234" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="398.51107216847663" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="95.8" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="384.2" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="87.8" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-5" mode="ACTIVE" time="05:05:05.000">
+    <Set name="DAY" type="number" value="6" />
+    <Set name="DAY_OF_WEEK" type="number" value="6" />
+    <Set name="SECOND_MILLISECOND" type="number" value="5" />
+    <Set name="CONFIGURATION.palette" type="string" value="acid" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_6 ras_date_tens_0 ras_date_ones_6" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_0 ras_dot_5 ras_dot_0 ras_dot_5" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_0 ras_solid_5 ras_solid_0 ras_solid_5" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="05" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="97.5" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="76.34563861601487" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="403.65436138398513" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="101.5" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="378.5" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="93.5" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-6" mode="ACTIVE" time="06:06:06.000">
+    <Set name="DAY" type="number" value="7" />
+    <Set name="DAY_OF_WEEK" type="number" value="7" />
+    <Set name="SECOND_MILLISECOND" type="number" value="6" />
+    <Set name="CONFIGURATION.palette" type="string" value="original" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_7 ras_date_tens_0 ras_date_ones_7" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_0 ras_dot_6 ras_dot_0 ras_dot_6" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_0 ras_solid_6 ras_solid_0 ras_solid_6" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="06" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="103.2" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="71.55190710488884" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="408.44809289511113" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="107.2" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="372.8" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="99.2" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-7" mode="ACTIVE" time="07:07:07.000">
+    <Set name="DAY" type="number" value="8" />
+    <Set name="DAY_OF_WEEK" type="number" value="1" />
+    <Set name="SECOND_MILLISECOND" type="number" value="7" />
+    <Set name="CONFIGURATION.palette" type="string" value="snow" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_1 ras_date_tens_0 ras_date_ones_8" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_0 ras_dot_7 ras_dot_0 ras_dot_7" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_0 ras_solid_7 ras_solid_0 ras_solid_7" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="07" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="108.9" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="67.07865950091642" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="412.9213404990836" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="112.9" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="367.1" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="104.9" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-8" mode="ACTIVE" time="08:08:08.000">
+    <Set name="DAY" type="number" value="9" />
+    <Set name="DAY_OF_WEEK" type="number" value="2" />
+    <Set name="SECOND_MILLISECOND" type="number" value="8" />
+    <Set name="CONFIGURATION.palette" type="string" value="acid" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_2 ras_date_tens_0 ras_date_ones_9" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_0 ras_dot_8 ras_dot_0 ras_dot_8" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_0 ras_solid_8 ras_solid_0 ras_solid_8" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="08" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="114.6" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="62.901609267616436" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="417.09839073238356" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="118.6" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="361.4" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="110.6" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-9" mode="ACTIVE" time="09:09:09.000">
+    <Set name="DAY" type="number" value="10" />
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="SECOND_MILLISECOND" type="number" value="9" />
+    <Set name="CONFIGURATION.palette" type="string" value="original" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_3 ras_date_tens_1 ras_date_ones_0" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_0 ras_dot_9 ras_dot_0 ras_dot_9" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_0 ras_solid_9 ras_solid_0 ras_solid_9" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="09" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="120.3" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="59.00024861895528" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="420.9997513810447" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="124.3" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="355.7" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="116.3" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-10" mode="ACTIVE" time="10:10:10.000">
+    <Set name="DAY" type="number" value="11" />
+    <Set name="DAY_OF_WEEK" type="number" value="4" />
+    <Set name="SECOND_MILLISECOND" type="number" value="10" />
+    <Set name="CONFIGURATION.palette" type="string" value="snow" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_4 ras_date_tens_1 ras_date_ones_1" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_1 ras_dot_0 ras_dot_1 ras_dot_0" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_1 ras_solid_0 ras_solid_1 ras_solid_0" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="10" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="126.0" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="55.357101409233735" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="424.64289859076626" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="130.0" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="350.0" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="122.0" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-11" mode="ACTIVE" time="11:11:11.000">
+    <Set name="DAY" type="number" value="12" />
+    <Set name="DAY_OF_WEEK" type="number" value="5" />
+    <Set name="SECOND_MILLISECOND" type="number" value="11" />
+    <Set name="CONFIGURATION.palette" type="string" value="acid" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_5 ras_date_tens_1 ras_date_ones_2" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_1 ras_dot_1 ras_dot_1 ras_dot_1" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_1 ras_solid_1 ras_solid_1 ras_solid_1" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="11" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="131.7" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="51.957159136541435" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="428.04284086345854" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="135.7" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="344.3" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="127.69999999999999" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-12" mode="ACTIVE" time="12:12:12.000">
+    <Set name="DAY" type="number" value="13" />
+    <Set name="DAY_OF_WEEK" type="number" value="6" />
+    <Set name="SECOND_MILLISECOND" type="number" value="12" />
+    <Set name="CONFIGURATION.palette" type="string" value="original" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_6 ras_date_tens_1 ras_date_ones_3" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_1 ras_dot_2 ras_dot_1 ras_dot_2" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_1 ras_solid_2 ras_solid_1 ras_solid_2" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="12" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="137.4" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="48.787448110747704" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="431.21255188925227" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="141.4" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="338.6" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="133.4" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-13" mode="ACTIVE" time="13:13:13.000">
+    <Set name="DAY" type="number" value="14" />
+    <Set name="DAY_OF_WEEK" type="number" value="7" />
+    <Set name="SECOND_MILLISECOND" type="number" value="13" />
+    <Set name="CONFIGURATION.palette" type="string" value="snow" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_7 ras_date_tens_1 ras_date_ones_4" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_1 ras_dot_3 ras_dot_1 ras_dot_3" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_1 ras_solid_3 ras_solid_1 ras_solid_3" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="13" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="143.1" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="45.836692446796235" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="434.16330755320377" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="147.1" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="332.9" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="139.1" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-14" mode="ACTIVE" time="14:14:14.000">
+    <Set name="DAY" type="number" value="15" />
+    <Set name="DAY_OF_WEEK" type="number" value="1" />
+    <Set name="SECOND_MILLISECOND" type="number" value="14" />
+    <Set name="CONFIGURATION.palette" type="string" value="acid" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_1 ras_date_tens_1 ras_date_ones_5" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_1 ras_dot_4 ras_dot_1 ras_dot_4" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_1 ras_solid_4 ras_solid_1 ras_solid_4" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="14" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="148.8" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="43.095048310104715" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="436.90495168989526" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="152.8" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="327.2" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="144.8" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-15" mode="ACTIVE" time="15:15:15.000">
+    <Set name="DAY" type="number" value="16" />
+    <Set name="DAY_OF_WEEK" type="number" value="2" />
+    <Set name="SECOND_MILLISECOND" type="number" value="15" />
+    <Set name="CONFIGURATION.palette" type="string" value="original" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_2 ras_date_tens_1 ras_date_ones_6" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_1 ras_dot_5 ras_dot_1 ras_dot_5" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_1 ras_solid_5 ras_solid_1 ras_solid_5" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="15" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="154.5" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="40.553891990843795" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="439.4461080091562" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="158.5" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="321.5" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="150.5" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-16" mode="ACTIVE" time="16:16:16.000">
+    <Set name="DAY" type="number" value="17" />
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="SECOND_MILLISECOND" type="number" value="16" />
+    <Set name="CONFIGURATION.palette" type="string" value="snow" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_3 ras_date_tens_1 ras_date_ones_7" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_1 ras_dot_6 ras_dot_1 ras_dot_6" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_1 ras_solid_6 ras_solid_1 ras_solid_6" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="16" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="160.2" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="38.20564923665481" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="441.79435076334516" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="164.2" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="315.8" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="156.2" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-17" mode="ACTIVE" time="17:17:17.000">
+    <Set name="DAY" type="number" value="18" />
+    <Set name="DAY_OF_WEEK" type="number" value="4" />
+    <Set name="SECOND_MILLISECOND" type="number" value="17" />
+    <Set name="CONFIGURATION.palette" type="string" value="acid" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_4 ras_date_tens_1 ras_date_ones_8" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_1 ras_dot_7 ras_dot_1 ras_dot_7" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_1 ras_solid_7 ras_solid_1 ras_solid_7" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="17" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="165.9" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="36.04365663211158" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="443.9563433678884" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="169.9" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="310.1" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="161.9" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-18" mode="ACTIVE" time="18:18:18.000">
+    <Set name="DAY" type="number" value="19" />
+    <Set name="DAY_OF_WEEK" type="number" value="5" />
+    <Set name="SECOND_MILLISECOND" type="number" value="18" />
+    <Set name="CONFIGURATION.palette" type="string" value="original" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_5 ras_date_tens_1 ras_date_ones_9" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_1 ras_dot_8 ras_dot_1 ras_dot_8" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_1 ras_solid_8 ras_solid_1 ras_solid_8" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="18" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="171.6" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="34.06204817955481" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="445.93795182044516" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="175.6" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="304.4" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="167.6" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-19" mode="ACTIVE" time="19:19:19.000">
+    <Set name="DAY" type="number" value="20" />
+    <Set name="DAY_OF_WEEK" type="number" value="6" />
+    <Set name="SECOND_MILLISECOND" type="number" value="19" />
+    <Set name="CONFIGURATION.palette" type="string" value="snow" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_6 ras_date_tens_2 ras_date_ones_0" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_1 ras_dot_9 ras_dot_1 ras_dot_9" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_1 ras_solid_9 ras_solid_1 ras_solid_9" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="19" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="177.3" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="32.25566193034285" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="447.74433806965715" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="181.3" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="298.7" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="173.3" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-20" mode="ACTIVE" time="20:20:20.000">
+    <Set name="DAY" type="number" value="21" />
+    <Set name="DAY_OF_WEEK" type="number" value="7" />
+    <Set name="SECOND_MILLISECOND" type="number" value="20" />
+    <Set name="CONFIGURATION.palette" type="string" value="acid" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_7 ras_date_tens_2 ras_date_ones_1" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_2 ras_dot_0 ras_dot_2 ras_dot_0" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_2 ras_solid_0 ras_solid_2 ras_solid_0" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="20" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="183.0" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="30.619962747161594" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="449.3800372528384" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="187.0" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="293.0" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="179.0" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-21" mode="ACTIVE" time="21:21:21.000">
+    <Set name="DAY" type="number" value="22" />
+    <Set name="DAY_OF_WEEK" type="number" value="1" />
+    <Set name="SECOND_MILLISECOND" type="number" value="21" />
+    <Set name="CONFIGURATION.palette" type="string" value="original" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_1 ras_date_tens_2 ras_date_ones_2" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_2 ras_dot_1 ras_dot_2 ras_dot_1" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_2 ras_solid_1 ras_solid_2 ras_solid_1" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="21" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="188.7" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="29.150978185811823" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="450.8490218141882" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="192.7" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="287.3" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="184.7" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-22" mode="ACTIVE" time="22:22:22.000">
+    <Set name="DAY" type="number" value="23" />
+    <Set name="DAY_OF_WEEK" type="number" value="2" />
+    <Set name="SECOND_MILLISECOND" type="number" value="22" />
+    <Set name="CONFIGURATION.palette" type="string" value="snow" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_2 ras_date_tens_2 ras_date_ones_3" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_2 ras_dot_2 ras_dot_2 ras_dot_2" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_2 ras_solid_2 ras_solid_2 ras_solid_2" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="22" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="194.4" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="27.845245162876438" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="452.15475483712356" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="198.4" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="281.6" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="190.4" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-23" mode="ACTIVE" time="23:23:23.000">
+    <Set name="DAY" type="number" value="24" />
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="SECOND_MILLISECOND" type="number" value="23" />
+    <Set name="CONFIGURATION.palette" type="string" value="acid" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_3 ras_date_tens_2 ras_date_ones_4" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_2 ras_dot_3 ras_dot_2 ras_dot_3" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_2 ras_solid_3 ras_solid_2 ras_solid_3" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="23" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="200.1" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="26.699765588502004" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="453.30023441149797" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="204.1" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="275.9" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="196.1" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-24" mode="ACTIVE" time="00:24:24.000">
+    <Set name="DAY" type="number" value="25" />
+    <Set name="DAY_OF_WEEK" type="number" value="4" />
+    <Set name="SECOND_MILLISECOND" type="number" value="24" />
+    <Set name="CONFIGURATION.palette" type="string" value="original" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_4 ras_date_tens_2 ras_date_ones_5" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_0 ras_dot_0 ras_dot_2 ras_dot_4" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_0 ras_solid_0 ras_solid_2 ras_solid_4" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="24" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="205.8" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="25.711969536327103" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="454.2880304636729" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="209.8" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="270.2" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="201.8" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-25" mode="ACTIVE" time="01:25:25.000">
+    <Set name="DAY" type="number" value="26" />
+    <Set name="DAY_OF_WEEK" type="number" value="5" />
+    <Set name="SECOND_MILLISECOND" type="number" value="25" />
+    <Set name="CONFIGURATION.palette" type="string" value="snow" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_5 ras_date_tens_2 ras_date_ones_6" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_0 ras_dot_1 ras_dot_2 ras_dot_5" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_0 ras_solid_1 ras_solid_2 ras_solid_5" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="25" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="211.5" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="24.879684827304146" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="455.1203151726959" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="215.5" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="264.5" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="207.5" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-26" mode="ACTIVE" time="02:26:26.000">
+    <Set name="DAY" type="number" value="27" />
+    <Set name="DAY_OF_WEEK" type="number" value="6" />
+    <Set name="SECOND_MILLISECOND" type="number" value="26" />
+    <Set name="CONFIGURATION.palette" type="string" value="acid" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_6 ras_date_tens_2 ras_date_ones_7" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_0 ras_dot_2 ras_dot_2 ras_dot_6" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_0 ras_solid_2 ras_solid_2 ras_solid_6" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="26" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="217.2" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="24.201112143736964" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="455.79888785626304" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="221.2" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="258.8" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="213.2" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-27" mode="ACTIVE" time="03:27:27.000">
+    <Set name="DAY" type="number" value="28" />
+    <Set name="DAY_OF_WEEK" type="number" value="7" />
+    <Set name="SECOND_MILLISECOND" type="number" value="27" />
+    <Set name="CONFIGURATION.palette" type="string" value="original" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_7 ras_date_tens_2 ras_date_ones_8" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_0 ras_dot_3 ras_dot_2 ras_dot_7" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_0 ras_solid_3 ras_solid_2 ras_solid_7" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="27" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="222.9" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="23.674804981019378" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="456.3251950189806" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="226.9" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="253.1" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="218.9" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-28" mode="ACTIVE" time="04:28:28.000">
+    <Set name="DAY" type="number" value="29" />
+    <Set name="DAY_OF_WEEK" type="number" value="1" />
+    <Set name="SECOND_MILLISECOND" type="number" value="28" />
+    <Set name="CONFIGURATION.palette" type="string" value="snow" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_1 ras_date_tens_2 ras_date_ones_9" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_0 ras_dot_4 ras_dot_2 ras_dot_8" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_0 ras_solid_4 ras_solid_2 ras_solid_8" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="28" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="228.6" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="23.299653899676485" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="456.7003461003235" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="232.6" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="247.4" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="224.6" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-29" mode="ACTIVE" time="05:29:29.000">
+    <Set name="DAY" type="number" value="30" />
+    <Set name="DAY_OF_WEEK" type="number" value="2" />
+    <Set name="SECOND_MILLISECOND" type="number" value="29" />
+    <Set name="CONFIGURATION.palette" type="string" value="acid" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_2 ras_date_tens_3 ras_date_ones_0" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_0 ras_dot_5 ras_dot_2 ras_dot_9" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_0 ras_solid_5 ras_solid_2 ras_solid_9" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="29" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="234.3" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="23.074874668700488" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="456.9251253312995" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="238.3" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="241.7" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="230.3" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-30" mode="ACTIVE" time="06:30:30.000">
+    <Set name="DAY" type="number" value="31" />
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="SECOND_MILLISECOND" type="number" value="30" />
+    <Set name="CONFIGURATION.palette" type="string" value="original" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_3 ras_date_tens_3 ras_date_ones_1" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_0 ras_dot_6 ras_dot_3 ras_dot_0" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_0 ras_solid_6 ras_solid_3 ras_solid_0" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="30" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="240.0" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="23.0" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="457.0" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="244.0" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="236.0" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="236.0" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-31" mode="ACTIVE" time="07:31:31.000">
+    <Set name="DAY" type="number" value="1" />
+    <Set name="DAY_OF_WEEK" type="number" value="4" />
+    <Set name="SECOND_MILLISECOND" type="number" value="31" />
+    <Set name="CONFIGURATION.palette" type="string" value="snow" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_4 ras_date_tens_0 ras_date_ones_1" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_0 ras_dot_7 ras_dot_3 ras_dot_1" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_0 ras_solid_7 ras_solid_3 ras_solid_1" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="31" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="245.7" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="23.074874668700488" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="456.9251253312995" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="249.7" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="230.3" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="241.7" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-32" mode="ACTIVE" time="08:32:32.000">
+    <Set name="DAY" type="number" value="2" />
+    <Set name="DAY_OF_WEEK" type="number" value="5" />
+    <Set name="SECOND_MILLISECOND" type="number" value="32" />
+    <Set name="CONFIGURATION.palette" type="string" value="acid" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_5 ras_date_tens_0 ras_date_ones_2" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_0 ras_dot_8 ras_dot_3 ras_dot_2" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_0 ras_solid_8 ras_solid_3 ras_solid_2" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="32" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="251.4" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="23.299653899676485" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="456.7003461003235" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="255.4" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="224.6" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="247.4" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-33" mode="ACTIVE" time="09:33:33.000">
+    <Set name="DAY" type="number" value="3" />
+    <Set name="DAY_OF_WEEK" type="number" value="6" />
+    <Set name="SECOND_MILLISECOND" type="number" value="33" />
+    <Set name="CONFIGURATION.palette" type="string" value="original" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_6 ras_date_tens_0 ras_date_ones_3" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_0 ras_dot_9 ras_dot_3 ras_dot_3" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_0 ras_solid_9 ras_solid_3 ras_solid_3" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="33" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="257.1" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="23.674804981019378" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="456.3251950189806" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="261.1" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="218.89999999999998" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="253.10000000000002" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-34" mode="ACTIVE" time="10:34:34.000">
+    <Set name="DAY" type="number" value="4" />
+    <Set name="DAY_OF_WEEK" type="number" value="7" />
+    <Set name="SECOND_MILLISECOND" type="number" value="34" />
+    <Set name="CONFIGURATION.palette" type="string" value="snow" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_7 ras_date_tens_0 ras_date_ones_4" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_1 ras_dot_0 ras_dot_3 ras_dot_4" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_1 ras_solid_0 ras_solid_3 ras_solid_4" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="34" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="262.8" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="24.201112143736964" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="455.79888785626304" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="266.8" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="213.2" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="258.8" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-35" mode="ACTIVE" time="11:35:35.000">
+    <Set name="DAY" type="number" value="5" />
+    <Set name="DAY_OF_WEEK" type="number" value="1" />
+    <Set name="SECOND_MILLISECOND" type="number" value="35" />
+    <Set name="CONFIGURATION.palette" type="string" value="acid" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_1 ras_date_tens_0 ras_date_ones_5" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_1 ras_dot_1 ras_dot_3 ras_dot_5" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_1 ras_solid_1 ras_solid_3 ras_solid_5" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="35" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="268.5" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="24.879684827304146" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="455.1203151726959" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="272.5" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="207.5" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="264.5" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-36" mode="ACTIVE" time="12:36:36.000">
+    <Set name="DAY" type="number" value="6" />
+    <Set name="DAY_OF_WEEK" type="number" value="2" />
+    <Set name="SECOND_MILLISECOND" type="number" value="36" />
+    <Set name="CONFIGURATION.palette" type="string" value="original" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_2 ras_date_tens_0 ras_date_ones_6" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_1 ras_dot_2 ras_dot_3 ras_dot_6" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_1 ras_solid_2 ras_solid_3 ras_solid_6" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="36" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="274.2" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="25.711969536327103" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="454.2880304636729" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="278.2" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="201.8" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="270.2" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-37" mode="ACTIVE" time="13:37:37.000">
+    <Set name="DAY" type="number" value="7" />
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="SECOND_MILLISECOND" type="number" value="37" />
+    <Set name="CONFIGURATION.palette" type="string" value="snow" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_3 ras_date_tens_0 ras_date_ones_7" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_1 ras_dot_3 ras_dot_3 ras_dot_7" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_1 ras_solid_3 ras_solid_3 ras_solid_7" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="37" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="279.9" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="26.699765588501975" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="453.300234411498" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="283.9" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="196.10000000000002" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="275.9" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-38" mode="ACTIVE" time="14:38:38.000">
+    <Set name="DAY" type="number" value="8" />
+    <Set name="DAY_OF_WEEK" type="number" value="4" />
+    <Set name="SECOND_MILLISECOND" type="number" value="38" />
+    <Set name="CONFIGURATION.palette" type="string" value="acid" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_4 ras_date_tens_0 ras_date_ones_8" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_1 ras_dot_4 ras_dot_3 ras_dot_8" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_1 ras_solid_4 ras_solid_3 ras_solid_8" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="38" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="285.6" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="27.845245162876438" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="452.15475483712356" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="289.6" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="190.39999999999998" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="281.6" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-39" mode="ACTIVE" time="15:39:39.000">
+    <Set name="DAY" type="number" value="9" />
+    <Set name="DAY_OF_WEEK" type="number" value="5" />
+    <Set name="SECOND_MILLISECOND" type="number" value="39" />
+    <Set name="CONFIGURATION.palette" type="string" value="original" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_5 ras_date_tens_0 ras_date_ones_9" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_1 ras_dot_5 ras_dot_3 ras_dot_9" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_1 ras_solid_5 ras_solid_3 ras_solid_9" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="39" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="291.3" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="29.150978185811823" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="450.8490218141882" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="295.3" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="184.7" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="287.3" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-40" mode="ACTIVE" time="16:40:40.000">
+    <Set name="DAY" type="number" value="10" />
+    <Set name="DAY_OF_WEEK" type="number" value="6" />
+    <Set name="SECOND_MILLISECOND" type="number" value="40" />
+    <Set name="CONFIGURATION.palette" type="string" value="snow" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_6 ras_date_tens_1 ras_date_ones_0" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_1 ras_dot_6 ras_dot_4 ras_dot_0" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_1 ras_solid_6 ras_solid_4 ras_solid_0" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="40" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="297.0" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="30.619962747161594" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="449.3800372528384" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="301.0" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="179.0" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="293.0" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-41" mode="ACTIVE" time="17:41:41.000">
+    <Set name="DAY" type="number" value="11" />
+    <Set name="DAY_OF_WEEK" type="number" value="7" />
+    <Set name="SECOND_MILLISECOND" type="number" value="41" />
+    <Set name="CONFIGURATION.palette" type="string" value="acid" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_7 ras_date_tens_1 ras_date_ones_1" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_1 ras_dot_7 ras_dot_4 ras_dot_1" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_1 ras_solid_7 ras_solid_4 ras_solid_1" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="41" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="302.7" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="32.25566193034285" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="447.74433806965715" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="306.7" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="173.3" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="298.7" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-42" mode="ACTIVE" time="18:42:42.000">
+    <Set name="DAY" type="number" value="12" />
+    <Set name="DAY_OF_WEEK" type="number" value="1" />
+    <Set name="SECOND_MILLISECOND" type="number" value="42" />
+    <Set name="CONFIGURATION.palette" type="string" value="original" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_1 ras_date_tens_1 ras_date_ones_2" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_1 ras_dot_8 ras_dot_4 ras_dot_2" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_1 ras_solid_8 ras_solid_4 ras_solid_2" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="42" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="308.4" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="34.06204817955481" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="445.93795182044516" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="312.4" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="167.60000000000002" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="304.4" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-43" mode="ACTIVE" time="19:43:43.000">
+    <Set name="DAY" type="number" value="13" />
+    <Set name="DAY_OF_WEEK" type="number" value="2" />
+    <Set name="SECOND_MILLISECOND" type="number" value="43" />
+    <Set name="CONFIGURATION.palette" type="string" value="snow" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_2 ras_date_tens_1 ras_date_ones_3" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_1 ras_dot_9 ras_dot_4 ras_dot_3" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_1 ras_solid_9 ras_solid_4 ras_solid_3" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="43" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="314.1" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="36.043656632111606" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="443.9563433678884" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="318.1" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="161.89999999999998" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="310.1" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-44" mode="ACTIVE" time="20:44:44.000">
+    <Set name="DAY" type="number" value="14" />
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="SECOND_MILLISECOND" type="number" value="44" />
+    <Set name="CONFIGURATION.palette" type="string" value="acid" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_3 ras_date_tens_1 ras_date_ones_4" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_2 ras_dot_0 ras_dot_4 ras_dot_4" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_2 ras_solid_0 ras_solid_4 ras_solid_4" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="44" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="319.8" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="38.20564923665481" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="441.79435076334516" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="323.8" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="156.2" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="315.8" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-45" mode="ACTIVE" time="21:45:45.000">
+    <Set name="DAY" type="number" value="15" />
+    <Set name="DAY_OF_WEEK" type="number" value="4" />
+    <Set name="SECOND_MILLISECOND" type="number" value="45" />
+    <Set name="CONFIGURATION.palette" type="string" value="original" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_4 ras_date_tens_1 ras_date_ones_5" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_2 ras_dot_1 ras_dot_4 ras_dot_5" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_2 ras_solid_1 ras_solid_4 ras_solid_5" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="45" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="325.5" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="40.553891990843795" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="439.4461080091562" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="329.5" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="150.5" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="321.5" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-46" mode="ACTIVE" time="22:46:46.000">
+    <Set name="DAY" type="number" value="16" />
+    <Set name="DAY_OF_WEEK" type="number" value="5" />
+    <Set name="SECOND_MILLISECOND" type="number" value="46" />
+    <Set name="CONFIGURATION.palette" type="string" value="snow" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_5 ras_date_tens_1 ras_date_ones_6" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_2 ras_dot_2 ras_dot_4 ras_dot_6" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_2 ras_solid_2 ras_solid_4 ras_solid_6" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="46" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="331.2" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="43.095048310104715" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="436.90495168989526" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="335.2" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="144.8" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="327.2" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-47" mode="ACTIVE" time="23:47:47.000">
+    <Set name="DAY" type="number" value="17" />
+    <Set name="DAY_OF_WEEK" type="number" value="6" />
+    <Set name="SECOND_MILLISECOND" type="number" value="47" />
+    <Set name="CONFIGURATION.palette" type="string" value="acid" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_6 ras_date_tens_1 ras_date_ones_7" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_2 ras_dot_3 ras_dot_4 ras_dot_7" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_2 ras_solid_3 ras_solid_4 ras_solid_7" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="47" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="336.9" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="45.83669244679621" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="434.1633075532038" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="340.9" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="139.10000000000002" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="332.9" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-48" mode="ACTIVE" time="00:48:48.000">
+    <Set name="DAY" type="number" value="18" />
+    <Set name="DAY_OF_WEEK" type="number" value="7" />
+    <Set name="SECOND_MILLISECOND" type="number" value="48" />
+    <Set name="CONFIGURATION.palette" type="string" value="original" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_7 ras_date_tens_1 ras_date_ones_8" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_0 ras_dot_0 ras_dot_4 ras_dot_8" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_0 ras_solid_0 ras_solid_4 ras_solid_8" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="48" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="342.6" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="48.787448110747704" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="431.21255188925227" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="346.6" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="133.39999999999998" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="338.6" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-49" mode="ACTIVE" time="01:49:49.000">
+    <Set name="DAY" type="number" value="19" />
+    <Set name="DAY_OF_WEEK" type="number" value="1" />
+    <Set name="SECOND_MILLISECOND" type="number" value="49" />
+    <Set name="CONFIGURATION.palette" type="string" value="snow" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_1 ras_date_tens_1 ras_date_ones_9" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_0 ras_dot_1 ras_dot_4 ras_dot_9" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_0 ras_solid_1 ras_solid_4 ras_solid_9" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="49" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="348.3" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="51.957159136541435" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="428.04284086345854" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="352.3" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="127.69999999999999" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="344.3" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-50" mode="ACTIVE" time="02:50:50.000">
+    <Set name="DAY" type="number" value="20" />
+    <Set name="DAY_OF_WEEK" type="number" value="2" />
+    <Set name="SECOND_MILLISECOND" type="number" value="50" />
+    <Set name="CONFIGURATION.palette" type="string" value="acid" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_2 ras_date_tens_2 ras_date_ones_0" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_0 ras_dot_2 ras_dot_5 ras_dot_0" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_0 ras_solid_2 ras_solid_5 ras_solid_0" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="50" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="354.0" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="55.357101409233735" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="424.64289859076626" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="358.0" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="122.0" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="350.0" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-51" mode="ACTIVE" time="03:51:51.000">
+    <Set name="DAY" type="number" value="21" />
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="SECOND_MILLISECOND" type="number" value="51" />
+    <Set name="CONFIGURATION.palette" type="string" value="original" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_3 ras_date_tens_2 ras_date_ones_1" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_0 ras_dot_3 ras_dot_5 ras_dot_1" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_0 ras_solid_3 ras_solid_5 ras_solid_1" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="51" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="359.7" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="59.00024861895528" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="420.9997513810447" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="363.7" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="116.30000000000001" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="355.7" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-52" mode="ACTIVE" time="04:52:52.000">
+    <Set name="DAY" type="number" value="22" />
+    <Set name="DAY_OF_WEEK" type="number" value="4" />
+    <Set name="SECOND_MILLISECOND" type="number" value="52" />
+    <Set name="CONFIGURATION.palette" type="string" value="snow" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_4 ras_date_tens_2 ras_date_ones_2" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_0 ras_dot_4 ras_dot_5 ras_dot_2" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_0 ras_solid_4 ras_solid_5 ras_solid_2" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="52" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="365.4" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="62.901609267616436" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="417.09839073238356" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="369.4" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="110.60000000000002" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="361.4" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-53" mode="ACTIVE" time="05:53:53.000">
+    <Set name="DAY" type="number" value="23" />
+    <Set name="DAY_OF_WEEK" type="number" value="5" />
+    <Set name="SECOND_MILLISECOND" type="number" value="53" />
+    <Set name="CONFIGURATION.palette" type="string" value="acid" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_5 ras_date_tens_2 ras_date_ones_3" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_0 ras_dot_5 ras_dot_5 ras_dot_3" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_0 ras_solid_5 ras_solid_5 ras_solid_3" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="53" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="371.1" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="67.07865950091644" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="412.92134049908356" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="375.1" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="104.89999999999998" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="367.1" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-54" mode="ACTIVE" time="06:54:54.000">
+    <Set name="DAY" type="number" value="24" />
+    <Set name="DAY_OF_WEEK" type="number" value="6" />
+    <Set name="SECOND_MILLISECOND" type="number" value="54" />
+    <Set name="CONFIGURATION.palette" type="string" value="original" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_6 ras_date_tens_2 ras_date_ones_4" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_0 ras_dot_6 ras_dot_5 ras_dot_4" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_0 ras_solid_6 ras_solid_5 ras_solid_4" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="54" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="376.8" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="71.55190710488884" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="408.44809289511113" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="380.8" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="99.19999999999999" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="372.8" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-55" mode="ACTIVE" time="07:55:55.000">
+    <Set name="DAY" type="number" value="25" />
+    <Set name="DAY_OF_WEEK" type="number" value="7" />
+    <Set name="SECOND_MILLISECOND" type="number" value="55" />
+    <Set name="CONFIGURATION.palette" type="string" value="snow" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_7 ras_date_tens_2 ras_date_ones_5" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_0 ras_dot_7 ras_dot_5 ras_dot_5" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_0 ras_solid_7 ras_solid_5 ras_solid_5" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="55" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="382.5" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="76.34563861601487" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="403.65436138398513" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="386.5" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="93.5" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="378.5" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-56" mode="ACTIVE" time="08:56:56.000">
+    <Set name="DAY" type="number" value="26" />
+    <Set name="DAY_OF_WEEK" type="number" value="1" />
+    <Set name="SECOND_MILLISECOND" type="number" value="56" />
+    <Set name="CONFIGURATION.palette" type="string" value="acid" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_1 ras_date_tens_2 ras_date_ones_6" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_0 ras_dot_8 ras_dot_5 ras_dot_6" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_0 ras_solid_8 ras_solid_5 ras_solid_6" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="56" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="388.2" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="81.4889278315234" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="398.51107216847663" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="392.2" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="87.80000000000001" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="384.2" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-57" mode="ACTIVE" time="09:57:57.000">
+    <Set name="DAY" type="number" value="27" />
+    <Set name="DAY_OF_WEEK" type="number" value="2" />
+    <Set name="SECOND_MILLISECOND" type="number" value="57" />
+    <Set name="CONFIGURATION.palette" type="string" value="original" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_2 ras_date_tens_2 ras_date_ones_7" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_0 ras_dot_9 ras_dot_5 ras_dot_7" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_0 ras_solid_9 ras_solid_5 ras_solid_7" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="57" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="393.9" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="87.0170270912478" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="392.98297290875223" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="397.9" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="82.10000000000002" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="389.9" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-58" mode="ACTIVE" time="10:58:58.000">
+    <Set name="DAY" type="number" value="28" />
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="SECOND_MILLISECOND" type="number" value="58" />
+    <Set name="CONFIGURATION.palette" type="string" value="snow" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_3 ras_date_tens_2 ras_date_ones_8" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_1 ras_dot_0 ras_dot_5 ras_dot_8" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_1 ras_solid_0 ras_solid_5 ras_solid_8" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="58" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="399.6" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="92.97333575163995" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="387.02666424836" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="403.6" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="76.39999999999998" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="395.6" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="second-59" mode="ACTIVE" time="11:59:59.000">
+    <Set name="DAY" type="number" value="29" />
+    <Set name="DAY_OF_WEEK" type="number" value="4" />
+    <Set name="SECOND_MILLISECOND" type="number" value="59" />
+    <Set name="CONFIGURATION.palette" type="string" value="acid" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_4 ras_date_tens_2 ras_date_ones_9" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_1 ras_dot_1 ras_dot_5 ras_dot_9" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_1 ras_solid_1 ras_solid_5 ras_solid_9" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="59" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="405.3" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="99.41226938313574" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="380.5877306168643" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="409.3" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="70.69999999999999" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="401.3" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="aod-day-1" mode="AMBIENT" time="00:00:59.000">
+    <Set name="DAY" type="number" value="1" />
+    <Set name="DAY_OF_WEEK" type="number" value="1" />
+    <Set name="SECOND_MILLISECOND" type="number" value="59" />
+    <Set name="CONFIGURATION.palette" type="string" value="original" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="0" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="0" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="1" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="0" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarAmbient&quot;]//Image" equals="ras_weekday_1 ras_date_tens_0 ras_date_ones_1" />
+    <Resources id="ambient-glyphs" select="//Group[@name=&quot;AmbientOutline&quot;]//Image" equals="ras_outline_0 ras_outline_0 ras_outline_0 ras_outline_0" />
+  </Scenario>
+  <Scenario id="aod-day-2" mode="AMBIENT" time="01:01:59.000">
+    <Set name="DAY" type="number" value="2" />
+    <Set name="DAY_OF_WEEK" type="number" value="2" />
+    <Set name="SECOND_MILLISECOND" type="number" value="59" />
+    <Set name="CONFIGURATION.palette" type="string" value="snow" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="0" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="0" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="1" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="0" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarAmbient&quot;]//Image" equals="ras_weekday_2 ras_date_tens_0 ras_date_ones_2" />
+    <Resources id="ambient-glyphs" select="//Group[@name=&quot;AmbientOutline&quot;]//Image" equals="ras_outline_0 ras_outline_1 ras_outline_0 ras_outline_1" />
+  </Scenario>
+  <Scenario id="aod-day-3" mode="AMBIENT" time="02:02:59.000">
+    <Set name="DAY" type="number" value="3" />
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="SECOND_MILLISECOND" type="number" value="59" />
+    <Set name="CONFIGURATION.palette" type="string" value="acid" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="0" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="0" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="1" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="0" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarAmbient&quot;]//Image" equals="ras_weekday_3 ras_date_tens_0 ras_date_ones_3" />
+    <Resources id="ambient-glyphs" select="//Group[@name=&quot;AmbientOutline&quot;]//Image" equals="ras_outline_0 ras_outline_2 ras_outline_0 ras_outline_2" />
+  </Scenario>
+  <Scenario id="aod-day-4" mode="AMBIENT" time="03:03:59.000">
+    <Set name="DAY" type="number" value="4" />
+    <Set name="DAY_OF_WEEK" type="number" value="4" />
+    <Set name="SECOND_MILLISECOND" type="number" value="59" />
+    <Set name="CONFIGURATION.palette" type="string" value="original" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="0" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="0" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="1" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="0" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarAmbient&quot;]//Image" equals="ras_weekday_4 ras_date_tens_0 ras_date_ones_4" />
+    <Resources id="ambient-glyphs" select="//Group[@name=&quot;AmbientOutline&quot;]//Image" equals="ras_outline_0 ras_outline_3 ras_outline_0 ras_outline_3" />
+  </Scenario>
+  <Scenario id="aod-day-5" mode="AMBIENT" time="04:04:59.000">
+    <Set name="DAY" type="number" value="5" />
+    <Set name="DAY_OF_WEEK" type="number" value="5" />
+    <Set name="SECOND_MILLISECOND" type="number" value="59" />
+    <Set name="CONFIGURATION.palette" type="string" value="snow" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="0" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="0" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="1" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="0" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarAmbient&quot;]//Image" equals="ras_weekday_5 ras_date_tens_0 ras_date_ones_5" />
+    <Resources id="ambient-glyphs" select="//Group[@name=&quot;AmbientOutline&quot;]//Image" equals="ras_outline_0 ras_outline_4 ras_outline_0 ras_outline_4" />
+  </Scenario>
+  <Scenario id="aod-day-6" mode="AMBIENT" time="05:05:59.000">
+    <Set name="DAY" type="number" value="6" />
+    <Set name="DAY_OF_WEEK" type="number" value="6" />
+    <Set name="SECOND_MILLISECOND" type="number" value="59" />
+    <Set name="CONFIGURATION.palette" type="string" value="acid" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="0" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="0" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="1" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="0" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarAmbient&quot;]//Image" equals="ras_weekday_6 ras_date_tens_0 ras_date_ones_6" />
+    <Resources id="ambient-glyphs" select="//Group[@name=&quot;AmbientOutline&quot;]//Image" equals="ras_outline_0 ras_outline_5 ras_outline_0 ras_outline_5" />
+  </Scenario>
+  <Scenario id="aod-day-7" mode="AMBIENT" time="06:06:59.000">
+    <Set name="DAY" type="number" value="7" />
+    <Set name="DAY_OF_WEEK" type="number" value="7" />
+    <Set name="SECOND_MILLISECOND" type="number" value="59" />
+    <Set name="CONFIGURATION.palette" type="string" value="original" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="0" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="0" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="1" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="0" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarAmbient&quot;]//Image" equals="ras_weekday_7 ras_date_tens_0 ras_date_ones_7" />
+    <Resources id="ambient-glyphs" select="//Group[@name=&quot;AmbientOutline&quot;]//Image" equals="ras_outline_0 ras_outline_6 ras_outline_0 ras_outline_6" />
+  </Scenario>
+  <Scenario id="aod-day-8" mode="AMBIENT" time="07:07:59.000">
+    <Set name="DAY" type="number" value="8" />
+    <Set name="DAY_OF_WEEK" type="number" value="1" />
+    <Set name="SECOND_MILLISECOND" type="number" value="59" />
+    <Set name="CONFIGURATION.palette" type="string" value="snow" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="0" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="0" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="1" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="0" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarAmbient&quot;]//Image" equals="ras_weekday_1 ras_date_tens_0 ras_date_ones_8" />
+    <Resources id="ambient-glyphs" select="//Group[@name=&quot;AmbientOutline&quot;]//Image" equals="ras_outline_0 ras_outline_7 ras_outline_0 ras_outline_7" />
+  </Scenario>
+  <Scenario id="aod-day-9" mode="AMBIENT" time="08:08:59.000">
+    <Set name="DAY" type="number" value="9" />
+    <Set name="DAY_OF_WEEK" type="number" value="2" />
+    <Set name="SECOND_MILLISECOND" type="number" value="59" />
+    <Set name="CONFIGURATION.palette" type="string" value="acid" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="0" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="0" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="1" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="0" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarAmbient&quot;]//Image" equals="ras_weekday_2 ras_date_tens_0 ras_date_ones_9" />
+    <Resources id="ambient-glyphs" select="//Group[@name=&quot;AmbientOutline&quot;]//Image" equals="ras_outline_0 ras_outline_8 ras_outline_0 ras_outline_8" />
+  </Scenario>
+  <Scenario id="aod-day-10" mode="AMBIENT" time="09:09:59.000">
+    <Set name="DAY" type="number" value="10" />
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="SECOND_MILLISECOND" type="number" value="59" />
+    <Set name="CONFIGURATION.palette" type="string" value="original" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="0" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="0" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="1" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="0" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarAmbient&quot;]//Image" equals="ras_weekday_3 ras_date_tens_1 ras_date_ones_0" />
+    <Resources id="ambient-glyphs" select="//Group[@name=&quot;AmbientOutline&quot;]//Image" equals="ras_outline_0 ras_outline_9 ras_outline_0 ras_outline_9" />
+  </Scenario>
+  <Scenario id="aod-day-11" mode="AMBIENT" time="10:10:59.000">
+    <Set name="DAY" type="number" value="11" />
+    <Set name="DAY_OF_WEEK" type="number" value="4" />
+    <Set name="SECOND_MILLISECOND" type="number" value="59" />
+    <Set name="CONFIGURATION.palette" type="string" value="snow" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="0" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="0" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="1" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="0" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarAmbient&quot;]//Image" equals="ras_weekday_4 ras_date_tens_1 ras_date_ones_1" />
+    <Resources id="ambient-glyphs" select="//Group[@name=&quot;AmbientOutline&quot;]//Image" equals="ras_outline_1 ras_outline_0 ras_outline_1 ras_outline_0" />
+  </Scenario>
+  <Scenario id="aod-day-12" mode="AMBIENT" time="11:11:59.000">
+    <Set name="DAY" type="number" value="12" />
+    <Set name="DAY_OF_WEEK" type="number" value="5" />
+    <Set name="SECOND_MILLISECOND" type="number" value="59" />
+    <Set name="CONFIGURATION.palette" type="string" value="acid" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="0" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="0" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="1" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="0" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarAmbient&quot;]//Image" equals="ras_weekday_5 ras_date_tens_1 ras_date_ones_2" />
+    <Resources id="ambient-glyphs" select="//Group[@name=&quot;AmbientOutline&quot;]//Image" equals="ras_outline_1 ras_outline_1 ras_outline_1 ras_outline_1" />
+  </Scenario>
+  <Scenario id="aod-day-13" mode="AMBIENT" time="12:12:59.000">
+    <Set name="DAY" type="number" value="13" />
+    <Set name="DAY_OF_WEEK" type="number" value="6" />
+    <Set name="SECOND_MILLISECOND" type="number" value="59" />
+    <Set name="CONFIGURATION.palette" type="string" value="original" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="0" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="0" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="1" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="0" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarAmbient&quot;]//Image" equals="ras_weekday_6 ras_date_tens_1 ras_date_ones_3" />
+    <Resources id="ambient-glyphs" select="//Group[@name=&quot;AmbientOutline&quot;]//Image" equals="ras_outline_1 ras_outline_2 ras_outline_1 ras_outline_2" />
+  </Scenario>
+  <Scenario id="aod-day-14" mode="AMBIENT" time="13:13:59.000">
+    <Set name="DAY" type="number" value="14" />
+    <Set name="DAY_OF_WEEK" type="number" value="7" />
+    <Set name="SECOND_MILLISECOND" type="number" value="59" />
+    <Set name="CONFIGURATION.palette" type="string" value="snow" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="0" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="0" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="1" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="0" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarAmbient&quot;]//Image" equals="ras_weekday_7 ras_date_tens_1 ras_date_ones_4" />
+    <Resources id="ambient-glyphs" select="//Group[@name=&quot;AmbientOutline&quot;]//Image" equals="ras_outline_1 ras_outline_3 ras_outline_1 ras_outline_3" />
+  </Scenario>
+  <Scenario id="aod-day-15" mode="AMBIENT" time="14:14:59.000">
+    <Set name="DAY" type="number" value="15" />
+    <Set name="DAY_OF_WEEK" type="number" value="1" />
+    <Set name="SECOND_MILLISECOND" type="number" value="59" />
+    <Set name="CONFIGURATION.palette" type="string" value="acid" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="0" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="0" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="1" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="0" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarAmbient&quot;]//Image" equals="ras_weekday_1 ras_date_tens_1 ras_date_ones_5" />
+    <Resources id="ambient-glyphs" select="//Group[@name=&quot;AmbientOutline&quot;]//Image" equals="ras_outline_1 ras_outline_4 ras_outline_1 ras_outline_4" />
+  </Scenario>
+  <Scenario id="aod-day-16" mode="AMBIENT" time="15:15:59.000">
+    <Set name="DAY" type="number" value="16" />
+    <Set name="DAY_OF_WEEK" type="number" value="2" />
+    <Set name="SECOND_MILLISECOND" type="number" value="59" />
+    <Set name="CONFIGURATION.palette" type="string" value="original" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="0" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="0" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="1" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="0" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarAmbient&quot;]//Image" equals="ras_weekday_2 ras_date_tens_1 ras_date_ones_6" />
+    <Resources id="ambient-glyphs" select="//Group[@name=&quot;AmbientOutline&quot;]//Image" equals="ras_outline_1 ras_outline_5 ras_outline_1 ras_outline_5" />
+  </Scenario>
+  <Scenario id="aod-day-17" mode="AMBIENT" time="16:16:59.000">
+    <Set name="DAY" type="number" value="17" />
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="SECOND_MILLISECOND" type="number" value="59" />
+    <Set name="CONFIGURATION.palette" type="string" value="snow" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="0" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="0" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="1" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="0" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarAmbient&quot;]//Image" equals="ras_weekday_3 ras_date_tens_1 ras_date_ones_7" />
+    <Resources id="ambient-glyphs" select="//Group[@name=&quot;AmbientOutline&quot;]//Image" equals="ras_outline_1 ras_outline_6 ras_outline_1 ras_outline_6" />
+  </Scenario>
+  <Scenario id="aod-day-18" mode="AMBIENT" time="17:17:59.000">
+    <Set name="DAY" type="number" value="18" />
+    <Set name="DAY_OF_WEEK" type="number" value="4" />
+    <Set name="SECOND_MILLISECOND" type="number" value="59" />
+    <Set name="CONFIGURATION.palette" type="string" value="acid" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="0" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="0" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="1" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="0" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarAmbient&quot;]//Image" equals="ras_weekday_4 ras_date_tens_1 ras_date_ones_8" />
+    <Resources id="ambient-glyphs" select="//Group[@name=&quot;AmbientOutline&quot;]//Image" equals="ras_outline_1 ras_outline_7 ras_outline_1 ras_outline_7" />
+  </Scenario>
+  <Scenario id="aod-day-19" mode="AMBIENT" time="18:18:59.000">
+    <Set name="DAY" type="number" value="19" />
+    <Set name="DAY_OF_WEEK" type="number" value="5" />
+    <Set name="SECOND_MILLISECOND" type="number" value="59" />
+    <Set name="CONFIGURATION.palette" type="string" value="original" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="0" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="0" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="1" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="0" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarAmbient&quot;]//Image" equals="ras_weekday_5 ras_date_tens_1 ras_date_ones_9" />
+    <Resources id="ambient-glyphs" select="//Group[@name=&quot;AmbientOutline&quot;]//Image" equals="ras_outline_1 ras_outline_8 ras_outline_1 ras_outline_8" />
+  </Scenario>
+  <Scenario id="aod-day-20" mode="AMBIENT" time="19:19:59.000">
+    <Set name="DAY" type="number" value="20" />
+    <Set name="DAY_OF_WEEK" type="number" value="6" />
+    <Set name="SECOND_MILLISECOND" type="number" value="59" />
+    <Set name="CONFIGURATION.palette" type="string" value="snow" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="0" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="0" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="1" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="0" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarAmbient&quot;]//Image" equals="ras_weekday_6 ras_date_tens_2 ras_date_ones_0" />
+    <Resources id="ambient-glyphs" select="//Group[@name=&quot;AmbientOutline&quot;]//Image" equals="ras_outline_1 ras_outline_9 ras_outline_1 ras_outline_9" />
+  </Scenario>
+  <Scenario id="aod-day-21" mode="AMBIENT" time="20:20:59.000">
+    <Set name="DAY" type="number" value="21" />
+    <Set name="DAY_OF_WEEK" type="number" value="7" />
+    <Set name="SECOND_MILLISECOND" type="number" value="59" />
+    <Set name="CONFIGURATION.palette" type="string" value="acid" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="0" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="0" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="1" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="0" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarAmbient&quot;]//Image" equals="ras_weekday_7 ras_date_tens_2 ras_date_ones_1" />
+    <Resources id="ambient-glyphs" select="//Group[@name=&quot;AmbientOutline&quot;]//Image" equals="ras_outline_2 ras_outline_0 ras_outline_2 ras_outline_0" />
+  </Scenario>
+  <Scenario id="aod-day-22" mode="AMBIENT" time="21:21:59.000">
+    <Set name="DAY" type="number" value="22" />
+    <Set name="DAY_OF_WEEK" type="number" value="1" />
+    <Set name="SECOND_MILLISECOND" type="number" value="59" />
+    <Set name="CONFIGURATION.palette" type="string" value="original" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="0" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="0" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="1" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="0" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarAmbient&quot;]//Image" equals="ras_weekday_1 ras_date_tens_2 ras_date_ones_2" />
+    <Resources id="ambient-glyphs" select="//Group[@name=&quot;AmbientOutline&quot;]//Image" equals="ras_outline_2 ras_outline_1 ras_outline_2 ras_outline_1" />
+  </Scenario>
+  <Scenario id="aod-day-23" mode="AMBIENT" time="22:22:59.000">
+    <Set name="DAY" type="number" value="23" />
+    <Set name="DAY_OF_WEEK" type="number" value="2" />
+    <Set name="SECOND_MILLISECOND" type="number" value="59" />
+    <Set name="CONFIGURATION.palette" type="string" value="snow" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="0" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="0" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="1" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="0" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarAmbient&quot;]//Image" equals="ras_weekday_2 ras_date_tens_2 ras_date_ones_3" />
+    <Resources id="ambient-glyphs" select="//Group[@name=&quot;AmbientOutline&quot;]//Image" equals="ras_outline_2 ras_outline_2 ras_outline_2 ras_outline_2" />
+  </Scenario>
+  <Scenario id="aod-day-24" mode="AMBIENT" time="23:23:59.000">
+    <Set name="DAY" type="number" value="24" />
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="SECOND_MILLISECOND" type="number" value="59" />
+    <Set name="CONFIGURATION.palette" type="string" value="acid" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="0" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="0" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="1" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="0" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarAmbient&quot;]//Image" equals="ras_weekday_3 ras_date_tens_2 ras_date_ones_4" />
+    <Resources id="ambient-glyphs" select="//Group[@name=&quot;AmbientOutline&quot;]//Image" equals="ras_outline_2 ras_outline_3 ras_outline_2 ras_outline_3" />
+  </Scenario>
+  <Scenario id="aod-day-25" mode="AMBIENT" time="00:24:59.000">
+    <Set name="DAY" type="number" value="25" />
+    <Set name="DAY_OF_WEEK" type="number" value="4" />
+    <Set name="SECOND_MILLISECOND" type="number" value="59" />
+    <Set name="CONFIGURATION.palette" type="string" value="original" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="0" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="0" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="1" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="0" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarAmbient&quot;]//Image" equals="ras_weekday_4 ras_date_tens_2 ras_date_ones_5" />
+    <Resources id="ambient-glyphs" select="//Group[@name=&quot;AmbientOutline&quot;]//Image" equals="ras_outline_0 ras_outline_0 ras_outline_2 ras_outline_4" />
+  </Scenario>
+  <Scenario id="aod-day-26" mode="AMBIENT" time="01:25:59.000">
+    <Set name="DAY" type="number" value="26" />
+    <Set name="DAY_OF_WEEK" type="number" value="5" />
+    <Set name="SECOND_MILLISECOND" type="number" value="59" />
+    <Set name="CONFIGURATION.palette" type="string" value="snow" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="0" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="0" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="1" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="0" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarAmbient&quot;]//Image" equals="ras_weekday_5 ras_date_tens_2 ras_date_ones_6" />
+    <Resources id="ambient-glyphs" select="//Group[@name=&quot;AmbientOutline&quot;]//Image" equals="ras_outline_0 ras_outline_1 ras_outline_2 ras_outline_5" />
+  </Scenario>
+  <Scenario id="aod-day-27" mode="AMBIENT" time="02:26:59.000">
+    <Set name="DAY" type="number" value="27" />
+    <Set name="DAY_OF_WEEK" type="number" value="6" />
+    <Set name="SECOND_MILLISECOND" type="number" value="59" />
+    <Set name="CONFIGURATION.palette" type="string" value="acid" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="0" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="0" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="1" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="0" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarAmbient&quot;]//Image" equals="ras_weekday_6 ras_date_tens_2 ras_date_ones_7" />
+    <Resources id="ambient-glyphs" select="//Group[@name=&quot;AmbientOutline&quot;]//Image" equals="ras_outline_0 ras_outline_2 ras_outline_2 ras_outline_6" />
+  </Scenario>
+  <Scenario id="aod-day-28" mode="AMBIENT" time="03:27:59.000">
+    <Set name="DAY" type="number" value="28" />
+    <Set name="DAY_OF_WEEK" type="number" value="7" />
+    <Set name="SECOND_MILLISECOND" type="number" value="59" />
+    <Set name="CONFIGURATION.palette" type="string" value="original" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="0" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="0" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="1" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="0" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarAmbient&quot;]//Image" equals="ras_weekday_7 ras_date_tens_2 ras_date_ones_8" />
+    <Resources id="ambient-glyphs" select="//Group[@name=&quot;AmbientOutline&quot;]//Image" equals="ras_outline_0 ras_outline_3 ras_outline_2 ras_outline_7" />
+  </Scenario>
+  <Scenario id="aod-day-29" mode="AMBIENT" time="04:28:59.000">
+    <Set name="DAY" type="number" value="29" />
+    <Set name="DAY_OF_WEEK" type="number" value="1" />
+    <Set name="SECOND_MILLISECOND" type="number" value="59" />
+    <Set name="CONFIGURATION.palette" type="string" value="snow" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="0" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="0" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="1" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="0" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarAmbient&quot;]//Image" equals="ras_weekday_1 ras_date_tens_2 ras_date_ones_9" />
+    <Resources id="ambient-glyphs" select="//Group[@name=&quot;AmbientOutline&quot;]//Image" equals="ras_outline_0 ras_outline_4 ras_outline_2 ras_outline_8" />
+  </Scenario>
+  <Scenario id="aod-day-30" mode="AMBIENT" time="05:29:59.000">
+    <Set name="DAY" type="number" value="30" />
+    <Set name="DAY_OF_WEEK" type="number" value="2" />
+    <Set name="SECOND_MILLISECOND" type="number" value="59" />
+    <Set name="CONFIGURATION.palette" type="string" value="acid" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="0" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="0" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="1" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="0" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarAmbient&quot;]//Image" equals="ras_weekday_2 ras_date_tens_3 ras_date_ones_0" />
+    <Resources id="ambient-glyphs" select="//Group[@name=&quot;AmbientOutline&quot;]//Image" equals="ras_outline_0 ras_outline_5 ras_outline_2 ras_outline_9" />
+  </Scenario>
+  <Scenario id="aod-day-31" mode="AMBIENT" time="06:30:59.000">
+    <Set name="DAY" type="number" value="31" />
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="SECOND_MILLISECOND" type="number" value="59" />
+    <Set name="CONFIGURATION.palette" type="string" value="original" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="0" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="0" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="1" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="0" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarAmbient&quot;]//Image" equals="ras_weekday_3 ras_date_tens_3 ras_date_ones_1" />
+    <Resources id="ambient-glyphs" select="//Group[@name=&quot;AmbientOutline&quot;]//Image" equals="ras_outline_0 ras_outline_6 ras_outline_3 ras_outline_0" />
+  </Scenario>
+  <Scenario id="approved-preview" mode="PREVIEW" time="metadata">
+    <Set name="DAY" type="number" value="28" />
+    <Set name="DAY_OF_WEEK" type="number" value="2" />
+    <Set name="SECOND_MILLISECOND" type="number" value="30" />
+    <Set name="CONFIGURATION.palette" type="string" value="original" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_2 ras_date_tens_2 ras_date_ones_8" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_2 ras_dot_0 ras_dot_4 ras_dot_8" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_2 ras_solid_0 ras_solid_4 ras_solid_8" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="30" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="240.0" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="23.0" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="457.0" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="244.0" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="236.0" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="236.0" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="fractional-scan" mode="ACTIVE" time="20:48:15.500">
+    <Set name="DAY" type="number" value="28" />
+    <Set name="DAY_OF_WEEK" type="number" value="2" />
+    <Set name="SECOND_MILLISECOND" type="number" value="15.5" />
+    <Set name="CONFIGURATION.palette" type="string" value="original" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_2 ras_date_tens_2 ras_date_ones_8" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_2 ras_dot_0 ras_dot_4 ras_dot_8" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_2 ras_solid_0 ras_solid_4 ras_solid_8" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="15" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="157.35" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="39.35609279123375" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="440.6439072087662" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="161.35" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="318.65" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="153.35" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="pre-rollover" mode="ACTIVE" time="23:59:59.999">
+    <Set name="DAY" type="number" value="31" />
+    <Set name="DAY_OF_WEEK" type="number" value="5" />
+    <Set name="SECOND_MILLISECOND" type="number" value="59.999" />
+    <Set name="CONFIGURATION.palette" type="string" value="original" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_5 ras_date_tens_3 ras_date_ones_1" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_2 ras_dot_3 ras_dot_5 ras_dot_9" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_2 ras_solid_3 ras_solid_5 ras_solid_9" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="59" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="410.9943" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="106.39629732859197" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="373.60370267140803" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="414.9943" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="65.00569999999999" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="406.9943" epsilon="0.00001" />
+  </Scenario>
+  <Scenario id="midnight-rollover" mode="ACTIVE" time="00:00:00.000">
+    <Set name="DAY" type="number" value="1" />
+    <Set name="DAY_OF_WEEK" type="number" value="6" />
+    <Set name="SECOND_MILLISECOND" type="number" value="0" />
+    <Set name="CONFIGURATION.palette" type="string" value="original" />
+    <Visible id="scanner" select="//Group[@name=&quot;ScanLine&quot;]" count="1" />
+    <Visible id="active" select="//Group[@name=&quot;Active&quot;]" count="1" />
+    <Visible id="outline" select="//Group[@name=&quot;AmbientOutline&quot;]" count="0" />
+    <Visible id="seconds-visible" select="//Group[@name=&quot;Seconds&quot;]" count="1" />
+    <Resources id="calendar" select="//Group[@name=&quot;CalendarActive&quot;]//Image" equals="ras_weekday_6 ras_date_tens_0 ras_date_ones_1" />
+    <Resources id="dot-glyphs" select="//Group[@name=&quot;DotMatrix&quot;]//Image" equals="ras_dot_0 ras_dot_0 ras_dot_0 ras_dot_0" />
+    <Resources id="solid-glyphs" select="//Group[@name=&quot;SolidGlyphs&quot;]//Image" equals="ras_solid_0 ras_solid_0 ras_solid_0 ras_solid_0" />
+    <TextValue id="seconds" select="//Group[@name=&quot;Seconds&quot;]//BitmapFont/Template" equals="00" />
+    <Attribute id="scanner-y" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startY" equals="69.0" epsilon="0.00001" />
+    <Attribute id="scanner-start" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="startX" equals="106.40359286268213" epsilon="0.00001" />
+    <Attribute id="scanner-end" select="//PartDraw[@name=&quot;ScannerStroke&quot;]/Line" target="endX" equals="373.5964071373179" epsilon="0.00001" />
+    <Attribute id="dot-mask-y" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="y" equals="73.0" epsilon="0.00001" />
+    <Attribute id="dot-mask-height" select="//PartDraw[@name=&quot;DotClip&quot;]/Rectangle" target="height" equals="407.0" epsilon="0.00001" />
+    <Attribute id="solid-mask-height" select="//PartDraw[@name=&quot;SolidClip&quot;]/Rectangle" target="height" equals="65.0" epsilon="0.00001" />
+  </Scenario>
+</WffContract>

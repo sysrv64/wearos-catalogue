@@ -1,0 +1,389 @@
+{
+  "schema_version": 1,
+  "id": "flux",
+  "name": "Flux",
+  "kind": "watchface",
+  "idea": "Use one magnetic drop as both hands and collect the seconds as smaller beads.",
+  "description": "A stylized glossy ferrofluid-inspired dial has real analog hands under layered reflections and a center crown.",
+  "summary": "Glossy magnetic-fluid forms and moving droplets surround a quiet analog clock.",
+  "how_to_read": "The shorter, thicker tip marks hours. The narrow, longer tip marks minutes. A larger bead leads the seconds track.",
+  "motion": "Live second beads accumulate and converge inward near the minute rollover. Analog hands rotate from device time; WFF layers approximate the fluid simulation.",
+  "aod": "A dark wave covers the dial, leaving amber contours, four numerals and hour marks.",
+  "files": {
+    "source": "source/generate.py",
+    "manifest": "AndroidManifest.xml",
+    "guide": "README.md",
+    "watchface": "res/raw/watchface.xml",
+    "readme": "README.md",
+    "picker_preview": "res/drawable-nodpi/preview.png",
+    "asset_generator": "generate-assets.py",
+    "generated_asset_manifest": "generated-assets.json"
+  },
+  "concept_number": 10,
+  "references": [
+    "https://news.mit.edu/2003/ferrofluid-0205",
+    "https://meetings-archive.aps.org/dfd/2020/z05/5/"
+  ],
+  "platform": {
+    "format": "WFF 4",
+    "min_sdk": 36,
+    "target_sdk": 36,
+    "distribution": "Test-signed resource-only APK"
+  },
+  "package": "studio.sysrv.quartet.flux",
+  "implementation": {
+    "type": "Analog",
+    "description": "Original C++ signed-distance merges and reflected-light normals now produce real rounded oil hour/minute ridges, shadowed specular beads, authentic golden palette gradients, and 72 pooled angle variants with the original merged hands. The nearest 5-degree centre is rotated by the actual hour angle and softly composited across independently live hands. This restores the single ferrofluid silhouette, including dark AOD. Native minute rollover animates accumulated beads inward. Four original palettes retained.",
+    "limitations": "The live watch rotates reusable hand surfaces, so reflections rotate with a layer. A bounded 5-degree centre-angle table approximates the original fully coupled 60fps simulated fluid; no runtime C++ or baked clock time. Neither exact hardware cadence nor physical watch rendering was measured. AOD is static except for live hour/minute changes.",
+    "source": "source/generate.py",
+    "wff": "res/raw/watchface.xml",
+    "test_apk": "Flux.apk",
+    "preview_basis": "Rendered from the same runtime image layers and time angles; not a device screenshot.",
+    "visual_revision": "Authentic original C++ renderer isolated into reusable live WFF layers at 2x supersampling.",
+    "configuration": {
+      "editor": "Native Wear OS WFF editor",
+      "list_configurations": [
+        {
+          "id": "palette",
+          "label": "Palette",
+          "default": "c0",
+          "options": [
+            {
+              "id": "c0",
+              "label": "Saffron"
+            },
+            {
+              "id": "c1",
+              "label": "Vermilion"
+            },
+            {
+              "id": "c2",
+              "label": "Ivory"
+            },
+            {
+              "id": "c3",
+              "label": "Lime"
+            }
+          ]
+        },
+        {
+          "id": "seconds_trail",
+          "label": "Seconds display",
+          "default": "full",
+          "options": [
+            {
+              "id": "full",
+              "label": "Accumulating beads"
+            },
+            {
+              "id": "head",
+              "label": "Leading bead only"
+            },
+            {
+              "id": "none",
+              "label": "Hidden"
+            }
+          ]
+        },
+        {
+          "id": "rollover",
+          "label": "Minute rollover",
+          "default": "flow",
+          "options": [
+            {
+              "id": "flow",
+              "label": "Inward flow"
+            },
+            {
+              "id": "reset",
+              "label": "Fade in place"
+            }
+          ]
+        },
+        {
+          "id": "ambient_ink",
+          "label": "Always-on brightness",
+          "default": "normal",
+          "options": [
+            {
+              "id": "normal",
+              "label": "AOD: Original amber",
+              "icon": "editor_aod_normal"
+            },
+            {
+              "id": "muted",
+              "label": "AOD: Muted amber",
+              "icon": "editor_aod_muted"
+            }
+          ]
+        }
+      ],
+      "combinations": 48,
+      "default_visuals": "Unchanged revised 1.1 default active/AOD resource bytes and default proofs."
+    },
+    "customization_previews": [
+      "previews/custom_ivory_minimal.png",
+      "previews/custom_muted_aod.png",
+      "previews/custom_vermilion_head.png"
+    ],
+    "data_complications": {
+      "native_editor": true,
+      "slots": [
+        {
+          "slot_id": 101,
+          "display_name": "Upper-right data",
+          "bounds": [
+            268,
+            114,
+            112,
+            48
+          ],
+          "types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "GOAL_PROGRESS",
+            "EMPTY"
+          ],
+          "default": "EMPTY"
+        },
+        {
+          "slot_id": 102,
+          "display_name": "Lower-left data",
+          "bounds": [
+            100,
+            318,
+            112,
+            48
+          ],
+          "types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "GOAL_PROGRESS",
+            "EMPTY"
+          ],
+          "default": "EMPTY"
+        }
+      ],
+      "provider_text": "Actual Wear OS COMPLICATION.TEXT or numeric RANGED_VALUE/GOAL_PROGRESS value fallback without invented units",
+      "provider_icon": "Provider monochrome icon (ambient variant preferred in AOD); generic Material Symbols monitoring fallback if no icon",
+      "font": "SYNC_TO_DEVICE",
+      "default": "Empty slots preserve original dial",
+      "fixture_proofs": [
+        "previews/data_fixture_active.png",
+        "previews/data_fixture_ambient.png"
+      ],
+      "fixture_note": "Explicitly simulated layout values only. Not live watch readings or APK defaults."
+    }
+  },
+  "original_desktop_demo": {
+    "from": "10:08",
+    "to": "10:09",
+    "fps": 60,
+    "duration_seconds": 13
+  },
+  "original_brief": {
+    "idea": "Use one magnetic drop as both hands and collect the seconds as smaller beads.",
+    "description": "The stylized ferrofluid surface forms two ridges and a crown of short spikes. Reflections and contact shadows reveal the shape against a saffron dial.",
+    "how_to_read": "The shorter, thicker tip marks hours. The narrow, longer tip marks minutes. A larger bead leads the seconds track.",
+    "motion": "Each second leaves a bead. At the minute boundary the ring flows into the center and the long tip advances.",
+    "aod": "A dark wave covers the dial, leaving amber contours, four numerals and hour marks.",
+    "development": {
+      "edit": "Edit Paint::draw for the timeline, hand() for the two ridges and type.js for the dial marks. PALETTE selects a colorway.",
+      "command_from_root": "bash Ideas/10-Flux/source/render.sh --video",
+      "next_step": "Generalize the scripted time and test a rule to separate the tips when the hands overlap.",
+      "test": "Inspect the last bead, the inward sweep and the first bead after rollover. Test a near-overlap at 12:01."
+    },
+    "references": [
+      "https://news.mit.edu/2003/ferrofluid-0205",
+      "https://meetings-archive.aps.org/dfd/2020/z05/5/"
+    ],
+    "demo": {
+      "from": "10:08",
+      "to": "10:09",
+      "fps": 60,
+      "duration_seconds": 13
+    }
+  },
+  "package_id": "studio.sysrv.quartet.flux",
+  "development": {
+    "edit": "Edit source/generate.py or the declarative WFF XML. Read the project README for dependencies and resource regeneration.",
+    "command_from_root": "cd Flux && python3 source/generate.py",
+    "next_step": "After changing the source, rebuild Flux with the collection build.py and validate on a watch.",
+    "test": "Inspect the last bead, the inward sweep and the first bead after rollover. Test a near-overlap at 12:01."
+  },
+  "preview_note": "The supplied PNGs are source-derived render proofs with fixture data, not screenshots from a physical watch.",
+  "version": "1.3",
+  "revision": "1.3 — native palettes, editor customization and live data slots",
+  "editor": {
+    "native_watch_face_editor": true,
+    "settings": [
+      {
+        "id": "palette",
+        "label": "Palette",
+        "type": "ListConfiguration",
+        "default": "c0",
+        "options": [
+          {
+            "id": "c0",
+            "label": "Saffron"
+          },
+          {
+            "id": "c1",
+            "label": "Vermilion"
+          },
+          {
+            "id": "c2",
+            "label": "Ivory"
+          },
+          {
+            "id": "c3",
+            "label": "Lime"
+          },
+          {
+            "id": "cobalt",
+            "label": "Cobalt"
+          },
+          {
+            "id": "orchid",
+            "label": "Orchid"
+          }
+        ]
+      },
+      {
+        "id": "seconds_trail",
+        "label": "Seconds display",
+        "type": "ListConfiguration",
+        "default": "full",
+        "options": [
+          {
+            "id": "full",
+            "label": "Accumulating beads"
+          },
+          {
+            "id": "head",
+            "label": "Leading bead only"
+          },
+          {
+            "id": "none",
+            "label": "Hidden"
+          }
+        ]
+      },
+      {
+        "id": "rollover",
+        "label": "Minute rollover",
+        "type": "ListConfiguration",
+        "default": "flow",
+        "options": [
+          {
+            "id": "flow",
+            "label": "Inward flow"
+          },
+          {
+            "id": "reset",
+            "label": "Fade in place"
+          }
+        ]
+      },
+      {
+        "id": "ambient_ink",
+        "label": "Always-on brightness",
+        "type": "ListConfiguration",
+        "default": "normal",
+        "options": [
+          {
+            "id": "normal",
+            "label": "AOD: Original amber",
+            "icon": "editor_aod_normal"
+          },
+          {
+            "id": "muted",
+            "label": "AOD: Muted amber",
+            "icon": "editor_aod_muted"
+          }
+        ]
+      }
+    ],
+    "complication_slots": [
+      {
+        "slot_id": "101",
+        "label": "Upper-right data",
+        "supported_types": [
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "MONOCHROMATIC_IMAGE",
+          "GOAL_PROGRESS",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "268",
+          "y": "114",
+          "width": "112",
+          "height": "48"
+        },
+        "bounds": {
+          "type": "BoundingRoundBox",
+          "x": "0",
+          "y": "0",
+          "width": "112",
+          "height": "48",
+          "cornerRadius": "24.0"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      },
+      {
+        "slot_id": "102",
+        "label": "Lower-left data",
+        "supported_types": [
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "MONOCHROMATIC_IMAGE",
+          "GOAL_PROGRESS",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "100",
+          "y": "318",
+          "width": "112",
+          "height": "48"
+        },
+        "bounds": {
+          "type": "BoundingRoundBox",
+          "x": "0",
+          "y": "0",
+          "width": "112",
+          "height": "48",
+          "cornerRadius": "24.0"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      }
+    ],
+    "always_on_note": "Only changes dimmed always-on mode; authentic AOD option thumbnails show the difference."
+  },
+  "data_sources": {
+    "provider_selection": "Wear OS native editor complication provider selection; availability depends on device and installed providers.",
+    "sample_values": "Software proof fixture only; runtime never fabricates provider readings."
+  },
+  "distribution": "Buildable source tree; APK and authored render proofs are provided separately.",
+  "original_work_license": "GPL-3.0-or-later",
+  "third_party_licenses": "See ../../Licenses/README.md",
+  "palette_upgrade": {
+    "authored_palette_options": 2,
+    "native_role_bindings": 0,
+    "native_control": null,
+    "native_roles": [],
+    "custom_mode": false,
+    "artwork_mode": "Authored native HSB/color variants; no added raster copies or inferred RGB editing."
+  },
+  "author": "kerneldroid (sysrv64)"
+}

@@ -1,0 +1,1689 @@
+<?xml version='1.0' encoding='utf-8'?>
+<WffContract version="1">
+  <Scenario id="0-Live" mode="ACTIVE" time="00:00:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="1" />
+    <Visible select="//*[@name='Ambient']" count="0" />
+    <Attribute select="//*[@name='LiveDigit0']" target="x" equals="51" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleX" equals="1.04375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="x" equals="229" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleX" equals="1.04375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="angle" equals="7" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="x" equals="40" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="y" equals="227" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleX" equals="0.9375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleY" equals="1.06875" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="angle" equals="6" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="x" equals="214.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="y" equals="234" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleX" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleY" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="angle" equals="-6" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="252.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="272" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="1" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="0-Ambient" mode="AMBIENT" time="00:00:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="0" />
+    <Visible select="//*[@name='Ambient']" count="1" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="x" equals="51" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleX" equals="1.04375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="x" equals="229" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleX" equals="1.04375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="angle" equals="7" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="x" equals="40" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="y" equals="227" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleX" equals="0.9375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleY" equals="1.06875" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="angle" equals="6" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="x" equals="214.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="y" equals="234" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleX" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleY" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="angle" equals="-6" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="x" equals="252.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="y" equals="272" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="scaleX" equals="1" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="1-Live" mode="ACTIVE" time="00:01:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="1" />
+    <Visible select="//*[@name='Ambient']" count="0" />
+    <Attribute select="//*[@name='LiveDigit0']" target="x" equals="51" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleX" equals="1.04375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="x" equals="229" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleX" equals="1.04375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="angle" equals="7" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="x" equals="240" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="y" equals="221" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleX" equals="0.725" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleY" equals="1.06875" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="angle" equals="4" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="x" equals="75.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="y" equals="226" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleX" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleY" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="angle" equals="6" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="113.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="264" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="1" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="1-Ambient" mode="AMBIENT" time="00:01:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="0" />
+    <Visible select="//*[@name='Ambient']" count="1" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="x" equals="51" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleX" equals="1.04375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="x" equals="229" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleX" equals="1.04375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="angle" equals="7" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="x" equals="240" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="y" equals="221" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleX" equals="0.725" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleY" equals="1.06875" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="angle" equals="4" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="x" equals="75.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="y" equals="226" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleX" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleY" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="angle" equals="6" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="x" equals="113.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="y" equals="264" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="scaleX" equals="1" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="9-Live" mode="ACTIVE" time="00:09:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="1" />
+    <Visible select="//*[@name='Ambient']" count="0" />
+    <Attribute select="//*[@name='LiveDigit0']" target="x" equals="51" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleX" equals="1.04375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="x" equals="229" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleX" equals="1.04375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="angle" equals="7" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="x" equals="246" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="y" equals="229" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleX" equals="0.9875" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleY" equals="1.10625" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="angle" equals="5.042028597" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="x" equals="58.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="y" equals="226" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleX" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleY" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="angle" equals="6" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="96.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="264" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="1" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="9-Ambient" mode="AMBIENT" time="00:09:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="0" />
+    <Visible select="//*[@name='Ambient']" count="1" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="x" equals="51" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleX" equals="1.04375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="x" equals="229" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleX" equals="1.04375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="angle" equals="7" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="x" equals="246" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="y" equals="229" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleX" equals="0.9875" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleY" equals="1.10625" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="angle" equals="5.042028597" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="x" equals="58.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="y" equals="226" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleX" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleY" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="angle" equals="6" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="x" equals="96.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="y" equals="264" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="scaleX" equals="1" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="59-Live" mode="ACTIVE" time="00:59:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="1" />
+    <Visible select="//*[@name='Ambient']" count="0" />
+    <Attribute select="//*[@name='LiveDigit0']" target="x" equals="40" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="y" equals="53" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleX" equals="0.9375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleY" equals="1.06875" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="x" equals="56" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="y" equals="224" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleX" equals="0.9875" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleY" equals="1.0875" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="angle" equals="6" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="x" equals="235" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="y" equals="235" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleX" equals="1.09375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleY" equals="1.1625" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="angle" equals="5.042028597" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="x" equals="214.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="y" equals="46" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleX" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleY" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="angle" equals="6" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="252.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="84" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="1" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="59-Ambient" mode="AMBIENT" time="00:59:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="0" />
+    <Visible select="//*[@name='Ambient']" count="1" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="x" equals="40" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="y" equals="53" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleX" equals="0.9375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleY" equals="1.06875" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="x" equals="56" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="y" equals="224" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleX" equals="0.9875" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleY" equals="1.0875" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="angle" equals="6" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="x" equals="235" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="y" equals="235" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleX" equals="1.09375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleY" equals="1.1625" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="angle" equals="5.042028597" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="x" equals="214.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="y" equals="46" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleX" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleY" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="angle" equals="6" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="x" equals="252.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="y" equals="84" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="scaleX" equals="1" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="60-Live" mode="ACTIVE" time="01:00:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="1" />
+    <Visible select="//*[@name='Ambient']" count="0" />
+    <Attribute select="//*[@name='LiveDigit0']" target="x" equals="75" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleX" equals="1.04375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="x" equals="229" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="y" equals="53" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleX" equals="0.74375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="angle" equals="4" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="x" equals="40" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="y" equals="227" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleX" equals="0.9375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleY" equals="1.06875" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="angle" equals="6" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="x" equals="214.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="y" equals="234" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleX" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleY" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="angle" equals="-6" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="252.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="272" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="1" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="60-Ambient" mode="AMBIENT" time="01:00:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="0" />
+    <Visible select="//*[@name='Ambient']" count="1" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="x" equals="75" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleX" equals="1.04375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="x" equals="229" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="y" equals="53" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleX" equals="0.74375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="angle" equals="4" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="x" equals="40" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="y" equals="227" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleX" equals="0.9375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleY" equals="1.06875" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="angle" equals="6" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="x" equals="214.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="y" equals="234" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleX" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleY" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="angle" equals="-6" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="x" equals="252.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="y" equals="272" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="scaleX" equals="1" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="123-Live" mode="ACTIVE" time="02:03:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="1" />
+    <Visible select="//*[@name='Ambient']" count="0" />
+    <Attribute select="//*[@name='LiveDigit0']" target="x" equals="51" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleX" equals="1.04375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="x" equals="229" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleX" equals="1.04375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="angle" equals="7" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="x" equals="240" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="y" equals="227" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleX" equals="0.9375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleY" equals="1.06875" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="angle" equals="-5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="x" equals="58.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="y" equals="226" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleX" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleY" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="angle" equals="6" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="96.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="264" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="1" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="123-Ambient" mode="AMBIENT" time="02:03:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="0" />
+    <Visible select="//*[@name='Ambient']" count="1" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="x" equals="51" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleX" equals="1.04375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="x" equals="229" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleX" equals="1.04375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="angle" equals="7" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="x" equals="240" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="y" equals="227" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleX" equals="0.9375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleY" equals="1.06875" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="angle" equals="-5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="x" equals="58.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="y" equals="226" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleX" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleY" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="angle" equals="6" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="x" equals="96.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="y" equals="264" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="scaleX" equals="1" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="235-Live" mode="ACTIVE" time="03:55:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="1" />
+    <Visible select="//*[@name='Ambient']" count="0" />
+    <Attribute select="//*[@name='LiveDigit0']" target="x" equals="235" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="y" equals="62" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleX" equals="0.88125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleY" equals="1.03125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="angle" equals="7" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="x" equals="56" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="y" equals="224" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleX" equals="0.9875" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleY" equals="1.0875" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="angle" equals="6" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="x" equals="229" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="y" equals="233" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleX" equals="1.04375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleY" equals="1.125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="angle" equals="-5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="x" equals="65.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="y" equals="46" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleX" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleY" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="angle" equals="-6" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="103.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="84" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="1" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="235-Ambient" mode="AMBIENT" time="03:55:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="0" />
+    <Visible select="//*[@name='Ambient']" count="1" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="x" equals="235" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="y" equals="62" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleX" equals="0.88125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleY" equals="1.03125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="angle" equals="7" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="x" equals="56" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="y" equals="224" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleX" equals="0.9875" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleY" equals="1.0875" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="angle" equals="6" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="x" equals="229" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="y" equals="233" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleX" equals="1.04375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleY" equals="1.125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="angle" equals="-5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="x" equals="65.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="y" equals="46" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleX" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleY" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="angle" equals="-6" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="x" equals="103.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="y" equals="84" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="scaleX" equals="1" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="359-Live" mode="ACTIVE" time="05:59:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="1" />
+    <Visible select="//*[@name='Ambient']" count="0" />
+    <Attribute select="//*[@name='LiveDigit0']" target="x" equals="235" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="y" equals="62" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleX" equals="0.88125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleY" equals="1.03125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="x" equals="56" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="y" equals="224" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleX" equals="0.9875" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleY" equals="1.0875" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="angle" equals="6" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="x" equals="235" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="y" equals="235" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleX" equals="1.09375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleY" equals="1.1625" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="angle" equals="5.042028597" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="x" equals="65.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="y" equals="46" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleX" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleY" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="angle" equals="-6" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="103.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="84" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="1" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="359-Ambient" mode="AMBIENT" time="05:59:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="0" />
+    <Visible select="//*[@name='Ambient']" count="1" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="x" equals="235" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="y" equals="62" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleX" equals="0.88125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleY" equals="1.03125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="x" equals="56" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="y" equals="224" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleX" equals="0.9875" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleY" equals="1.0875" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="angle" equals="6" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="x" equals="235" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="y" equals="235" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleX" equals="1.09375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleY" equals="1.1625" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="angle" equals="5.042028597" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="x" equals="65.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="y" equals="46" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleX" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleY" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="angle" equals="-6" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="x" equals="103.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="y" equals="84" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="scaleX" equals="1" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="479-Live" mode="ACTIVE" time="07:59:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="1" />
+    <Visible select="//*[@name='Ambient']" count="0" />
+    <Attribute select="//*[@name='LiveDigit0']" target="x" equals="235" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="y" equals="62" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleX" equals="0.88125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleY" equals="1.03125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="x" equals="56" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="y" equals="224" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleX" equals="0.9875" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleY" equals="1.0875" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="angle" equals="6" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="x" equals="235" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="y" equals="235" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleX" equals="1.09375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleY" equals="1.1625" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="angle" equals="5.042028597" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="x" equals="65.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="y" equals="46" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleX" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleY" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="angle" equals="-6" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="103.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="84" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="1" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="479-Ambient" mode="AMBIENT" time="07:59:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="0" />
+    <Visible select="//*[@name='Ambient']" count="1" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="x" equals="235" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="y" equals="62" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleX" equals="0.88125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleY" equals="1.03125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="x" equals="56" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="y" equals="224" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleX" equals="0.9875" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleY" equals="1.0875" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="angle" equals="6" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="x" equals="235" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="y" equals="235" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleX" equals="1.09375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleY" equals="1.1625" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="angle" equals="5.042028597" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="x" equals="65.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="y" equals="46" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleX" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleY" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="angle" equals="-6" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="x" equals="103.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="y" equals="84" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="scaleX" equals="1" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="599-Live" mode="ACTIVE" time="09:59:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="1" />
+    <Visible select="//*[@name='Ambient']" count="0" />
+    <Attribute select="//*[@name='LiveDigit0']" target="x" equals="240" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="y" equals="53" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleX" equals="0.9375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleY" equals="1.06875" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="angle" equals="7" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="x" equals="56" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="y" equals="224" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleX" equals="0.9875" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleY" equals="1.0875" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="angle" equals="6" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="x" equals="235" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="y" equals="235" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleX" equals="1.09375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleY" equals="1.1625" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="angle" equals="5.042028597" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="x" equals="65.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="y" equals="46" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleX" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleY" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="angle" equals="-6" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="103.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="84" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="1" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="599-Ambient" mode="AMBIENT" time="09:59:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="0" />
+    <Visible select="//*[@name='Ambient']" count="1" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="x" equals="240" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="y" equals="53" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleX" equals="0.9375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleY" equals="1.06875" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="angle" equals="7" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="x" equals="56" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="y" equals="224" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleX" equals="0.9875" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleY" equals="1.0875" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="angle" equals="6" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="x" equals="235" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="y" equals="235" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleX" equals="1.09375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleY" equals="1.1625" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="angle" equals="5.042028597" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="x" equals="65.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="y" equals="46" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleX" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleY" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="angle" equals="-6" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="x" equals="103.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="y" equals="84" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="scaleX" equals="1" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="609-Live" mode="ACTIVE" time="10:09:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="1" />
+    <Visible select="//*[@name='Ambient']" count="0" />
+    <Attribute select="//*[@name='LiveDigit0']" target="x" equals="48" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="y" equals="56" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleX" equals="0.8125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleY" equals="1.16875" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="angle" equals="-10.48512765" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="x" equals="211" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="y" equals="41" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleX" equals="1.13125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleY" equals="1.14375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="angle" equals="9.167324722" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="x" equals="246" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="y" equals="229" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleX" equals="0.9875" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleY" equals="1.10625" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="angle" equals="5.042028597" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="x" equals="58.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="y" equals="226" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleX" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleY" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="angle" equals="6" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="96.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="264" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="1" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="609-Ambient" mode="AMBIENT" time="10:09:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="0" />
+    <Visible select="//*[@name='Ambient']" count="1" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="x" equals="48" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="y" equals="56" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleX" equals="0.8125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleY" equals="1.16875" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="angle" equals="-10.48512765" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="x" equals="211" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="y" equals="41" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleX" equals="1.13125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleY" equals="1.14375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="angle" equals="9.167324722" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="x" equals="246" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="y" equals="229" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleX" equals="0.9875" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleY" equals="1.10625" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="angle" equals="5.042028597" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="x" equals="58.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="y" equals="226" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleX" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleY" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="angle" equals="6" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="x" equals="96.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="y" equals="264" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="scaleX" equals="1" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="610-Live" mode="ACTIVE" time="10:10:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="1" />
+    <Visible select="//*[@name='Ambient']" count="0" />
+    <Attribute select="//*[@name='LiveDigit0']" target="x" equals="48" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="y" equals="56" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleX" equals="0.8125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleY" equals="1.16875" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="angle" equals="-10.48512765" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="x" equals="211" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="y" equals="41" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleX" equals="1.13125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleY" equals="1.14375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="angle" equals="9.167324722" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="x" equals="40" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="y" equals="227" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleX" equals="0.725" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleY" equals="1.06875" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="x" equals="197.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="y" equals="234" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleX" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleY" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="angle" equals="-6" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="235.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="272" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="1" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="610-Ambient" mode="AMBIENT" time="10:10:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="0" />
+    <Visible select="//*[@name='Ambient']" count="1" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="x" equals="48" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="y" equals="56" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleX" equals="0.8125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleY" equals="1.16875" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="angle" equals="-10.48512765" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="x" equals="211" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="y" equals="41" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleX" equals="1.13125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleY" equals="1.14375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="angle" equals="9.167324722" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="x" equals="40" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="y" equals="227" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleX" equals="0.725" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleY" equals="1.06875" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="x" equals="197.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="y" equals="234" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleX" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleY" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="angle" equals="-6" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="x" equals="235.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="y" equals="272" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="scaleX" equals="1" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="611-Live" mode="ACTIVE" time="10:11:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="1" />
+    <Visible select="//*[@name='Ambient']" count="0" />
+    <Attribute select="//*[@name='LiveDigit0']" target="x" equals="40" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="y" equals="53" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleX" equals="0.725" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleY" equals="1.06875" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="x" equals="67" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="y" equals="233" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleX" equals="0.78125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleY" equals="1.125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="x" equals="211" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="y" equals="227" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleX" equals="0.78125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleY" equals="1.125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="angle" equals="4" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="x" equals="197.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="y" equals="46" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleX" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleY" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="angle" equals="6" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="235.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="84" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="1" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="611-Ambient" mode="AMBIENT" time="10:11:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="0" />
+    <Visible select="//*[@name='Ambient']" count="1" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="x" equals="40" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="y" equals="53" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleX" equals="0.725" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleY" equals="1.06875" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="x" equals="67" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="y" equals="233" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleX" equals="0.78125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleY" equals="1.125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="x" equals="211" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="y" equals="227" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleX" equals="0.78125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleY" equals="1.125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="angle" equals="4" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="x" equals="197.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="y" equals="46" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleX" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleY" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="angle" equals="6" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="x" equals="235.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="y" equals="84" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="scaleX" equals="1" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="670-Live" mode="ACTIVE" time="11:10:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="1" />
+    <Visible select="//*[@name='Ambient']" count="0" />
+    <Attribute select="//*[@name='LiveDigit0']" target="x" equals="67" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleX" equals="0.78125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="x" equals="211" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="y" equals="53" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleX" equals="0.78125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="angle" equals="4" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="x" equals="40" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="y" equals="227" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleX" equals="0.725" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleY" equals="1.06875" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="x" equals="197.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="y" equals="234" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleX" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleY" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="angle" equals="-6" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="235.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="272" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="1" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="670-Ambient" mode="AMBIENT" time="11:10:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="0" />
+    <Visible select="//*[@name='Ambient']" count="1" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="x" equals="67" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleX" equals="0.78125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="x" equals="211" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="y" equals="53" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleX" equals="0.78125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="angle" equals="4" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="x" equals="40" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="y" equals="227" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleX" equals="0.725" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleY" equals="1.06875" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="x" equals="197.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="y" equals="234" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleX" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleY" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="angle" equals="-6" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="x" equals="235.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="y" equals="272" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="scaleX" equals="1" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="671-Live" mode="ACTIVE" time="11:11:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="1" />
+    <Visible select="//*[@name='Ambient']" count="0" />
+    <Attribute select="//*[@name='LiveDigit0']" target="x" equals="41" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="y" equals="33" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleX" equals="0.78125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleY" equals="1.0125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="angle" equals="-4.870141259" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="x" equals="224" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="y" equals="35" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleX" equals="0.78125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleY" equals="1.0125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="angle" equals="4.870141259" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="x" equals="41" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="y" equals="245" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleX" equals="0.78125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleY" equals="1.0125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="angle" equals="-6.302535746" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="x" equals="224" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="y" equals="247" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleX" equals="0.78125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleY" equals="1.0125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="angle" equals="6.302535746" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="178" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="178" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="0.92" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="671-Ambient" mode="AMBIENT" time="11:11:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="0" />
+    <Visible select="//*[@name='Ambient']" count="1" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="x" equals="41" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="y" equals="33" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleX" equals="0.78125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleY" equals="1.0125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="angle" equals="-4.870141259" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="x" equals="224" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="y" equals="35" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleX" equals="0.78125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleY" equals="1.0125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="angle" equals="4.870141259" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="x" equals="41" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="y" equals="245" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleX" equals="0.78125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleY" equals="1.0125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="angle" equals="-6.302535746" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="x" equals="224" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="y" equals="247" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleX" equals="0.78125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleY" equals="1.0125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="angle" equals="6.302535746" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="x" equals="178" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="y" equals="178" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="scaleX" equals="0.92" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="676-Live" mode="ACTIVE" time="11:16:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="1" />
+    <Visible select="//*[@name='Ambient']" count="0" />
+    <Attribute select="//*[@name='LiveDigit0']" target="x" equals="67" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleX" equals="0.78125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="x" equals="211" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="y" equals="53" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleX" equals="0.78125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="angle" equals="4" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="x" equals="49.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="y" equals="227" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleX" equals="0.725" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleY" equals="1.06875" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="x" equals="197.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="y" equals="234" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleX" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleY" equals="1.25" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="angle" equals="-6" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="238.8449108" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="303.8247007" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="0.72" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="676-Ambient" mode="AMBIENT" time="11:16:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="0" />
+    <Visible select="//*[@name='Ambient']" count="1" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="x" equals="67" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleX" equals="0.78125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="x" equals="211" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="y" equals="53" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleX" equals="0.78125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="angle" equals="4" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="x" equals="49.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="y" equals="227" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleX" equals="0.725" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleY" equals="1.06875" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="x" equals="197.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="y" equals="234" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleX" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleY" equals="1.25" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="angle" equals="-6" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="x" equals="238.8449108" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="y" equals="303.8247007" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="scaleX" equals="0.72" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="678-Live" mode="ACTIVE" time="11:18:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="1" />
+    <Visible select="//*[@name='Ambient']" count="0" />
+    <Attribute select="//*[@name='LiveDigit0']" target="x" equals="67" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleX" equals="0.78125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="x" equals="211" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="y" equals="53" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleX" equals="0.78125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="angle" equals="4" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="x" equals="49.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="y" equals="227" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleX" equals="0.725" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleY" equals="1.06875" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="x" equals="197.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="y" equals="234" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleX" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleY" equals="1.25" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="angle" equals="-6" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="240.329215" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="317.9469116" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="0.6" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="678-Ambient" mode="AMBIENT" time="11:18:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="0" />
+    <Visible select="//*[@name='Ambient']" count="1" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="x" equals="67" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleX" equals="0.78125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="x" equals="211" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="y" equals="53" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleX" equals="0.78125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="angle" equals="4" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="x" equals="49.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="y" equals="227" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleX" equals="0.725" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleY" equals="1.06875" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="x" equals="197.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="y" equals="234" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleX" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleY" equals="1.25" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="angle" equals="-6" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="x" equals="240.329215" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="y" equals="317.9469116" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="scaleX" equals="0.6" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="679-Live" mode="ACTIVE" time="11:19:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="1" />
+    <Visible select="//*[@name='Ambient']" count="0" />
+    <Attribute select="//*[@name='LiveDigit0']" target="x" equals="67" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleX" equals="0.78125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="x" equals="211" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="y" equals="53" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleX" equals="0.78125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="angle" equals="4" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="x" equals="49.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="y" equals="227" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleX" equals="0.725" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleY" equals="1.06875" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="x" equals="203.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="y" equals="236" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleX" equals="1.1875" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleY" equals="1.2875" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="angle" equals="5.042028597" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="244.3967379" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="241.1675388" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="0.72" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="679-Ambient" mode="AMBIENT" time="11:19:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="0" />
+    <Visible select="//*[@name='Ambient']" count="1" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="x" equals="67" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleX" equals="0.78125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="x" equals="211" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="y" equals="53" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleX" equals="0.78125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="angle" equals="4" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="x" equals="49.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="y" equals="227" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleX" equals="0.725" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleY" equals="1.06875" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="x" equals="203.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="y" equals="236" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleX" equals="1.1875" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleY" equals="1.2875" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="angle" equals="5.042028597" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="x" equals="244.3967379" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="y" equals="241.1675388" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="scaleX" equals="0.72" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="680-Live" mode="ACTIVE" time="11:20:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="1" />
+    <Visible select="//*[@name='Ambient']" count="0" />
+    <Attribute select="//*[@name='LiveDigit0']" target="x" equals="67" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleX" equals="0.78125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="x" equals="211" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="y" equals="53" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleX" equals="0.78125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="angle" equals="4" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="x" equals="45" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="y" equals="218" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleX" equals="0.88125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleY" equals="1.03125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="x" equals="214.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="y" equals="234" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleX" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleY" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="angle" equals="-6" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="252.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="272" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="1" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="680-Ambient" mode="AMBIENT" time="11:20:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="0" />
+    <Visible select="//*[@name='Ambient']" count="1" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="x" equals="67" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleX" equals="0.78125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="x" equals="211" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="y" equals="53" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleX" equals="0.78125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="angle" equals="4" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="x" equals="45" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="y" equals="218" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleX" equals="0.88125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleY" equals="1.03125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="x" equals="214.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="y" equals="234" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleX" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleY" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="angle" equals="-6" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="x" equals="252.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="y" equals="272" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="scaleX" equals="1" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="719-Live" mode="ACTIVE" time="11:59:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="1" />
+    <Visible select="//*[@name='Ambient']" count="0" />
+    <Attribute select="//*[@name='LiveDigit0']" target="x" equals="67" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleX" equals="0.78125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="x" equals="211" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="y" equals="53" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleX" equals="0.78125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="angle" equals="4" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="x" equals="54.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="y" equals="218" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleX" equals="0.88125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleY" equals="1.03125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="angle" equals="6" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="x" equals="220.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="y" equals="236" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleX" equals="1.1875" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleY" equals="1.2875" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="angle" equals="5.042028597" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="261.3967379" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="241.1675388" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="0.72" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="719-Ambient" mode="AMBIENT" time="11:59:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="0" />
+    <Visible select="//*[@name='Ambient']" count="1" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="x" equals="67" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleX" equals="0.78125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="x" equals="211" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="y" equals="53" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleX" equals="0.78125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="angle" equals="4" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="x" equals="54.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="y" equals="218" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleX" equals="0.88125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleY" equals="1.03125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="angle" equals="6" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="x" equals="220.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="y" equals="236" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleX" equals="1.1875" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleY" equals="1.2875" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="angle" equals="5.042028597" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="x" equals="261.3967379" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="y" equals="241.1675388" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="scaleX" equals="0.72" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="720-Live" mode="ACTIVE" time="12:00:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="1" />
+    <Visible select="//*[@name='Ambient']" count="0" />
+    <Attribute select="//*[@name='LiveDigit0']" target="x" equals="51" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleX" equals="0.74375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="x" equals="205" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleX" equals="1.04375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="angle" equals="7" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="x" equals="40" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="y" equals="227" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleX" equals="0.9375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleY" equals="1.06875" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="angle" equals="6" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="x" equals="214.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="y" equals="234" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleX" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleY" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="angle" equals="-6" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="252.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="272" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="1" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="720-Ambient" mode="AMBIENT" time="12:00:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="0" />
+    <Visible select="//*[@name='Ambient']" count="1" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="x" equals="51" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleX" equals="0.74375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="x" equals="205" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleX" equals="1.04375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="angle" equals="7" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="x" equals="40" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="y" equals="227" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleX" equals="0.9375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleY" equals="1.06875" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="angle" equals="6" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="x" equals="214.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="y" equals="234" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleX" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleY" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="angle" equals="-6" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="x" equals="252.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="y" equals="272" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="scaleX" equals="1" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="779-Live" mode="ACTIVE" time="12:59:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="1" />
+    <Visible select="//*[@name='Ambient']" count="0" />
+    <Attribute select="//*[@name='LiveDigit0']" target="x" equals="51" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleX" equals="0.74375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="x" equals="205" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleX" equals="1.04375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="angle" equals="7" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="x" equals="54.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="y" equals="218" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleX" equals="0.88125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleY" equals="1.03125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="angle" equals="6" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="x" equals="220.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="y" equals="236" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleX" equals="1.1875" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleY" equals="1.2875" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="angle" equals="5.042028597" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="261.3967379" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="241.1675388" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="0.72" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="779-Ambient" mode="AMBIENT" time="12:59:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="0" />
+    <Visible select="//*[@name='Ambient']" count="1" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="x" equals="51" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleX" equals="0.74375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="x" equals="205" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleX" equals="1.04375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="angle" equals="7" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="x" equals="54.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="y" equals="218" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleX" equals="0.88125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleY" equals="1.03125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="angle" equals="6" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="x" equals="220.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="y" equals="236" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleX" equals="1.1875" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleY" equals="1.2875" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="angle" equals="5.042028597" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="x" equals="261.3967379" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="y" equals="241.1675388" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="scaleX" equals="0.72" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="880-Live" mode="ACTIVE" time="14:40:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="1" />
+    <Visible select="//*[@name='Ambient']" count="0" />
+    <Attribute select="//*[@name='LiveDigit0']" target="x" equals="51" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleX" equals="0.74375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="x" equals="205" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="y" equals="54" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleX" equals="1.0125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="angle" equals="7" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="x" equals="45" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="y" equals="218" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleX" equals="0.88125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleY" equals="1.03125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="x" equals="214.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="y" equals="234" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleX" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleY" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="angle" equals="-6" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="252.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="272" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="1" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="880-Ambient" mode="AMBIENT" time="14:40:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="0" />
+    <Visible select="//*[@name='Ambient']" count="1" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="x" equals="51" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleX" equals="0.74375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="x" equals="205" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="y" equals="54" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleX" equals="1.0125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="angle" equals="7" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="x" equals="45" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="y" equals="218" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleX" equals="0.88125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleY" equals="1.03125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="x" equals="214.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="y" equals="234" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleX" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleY" equals="1.25625" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="angle" equals="-6" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="x" equals="252.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="y" equals="272" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="scaleX" equals="1" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="999-Live" mode="ACTIVE" time="16:39:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="1" />
+    <Visible select="//*[@name='Ambient']" count="0" />
+    <Attribute select="//*[@name='LiveDigit0']" target="x" equals="51" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleX" equals="0.74375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="x" equals="205" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleX" equals="1.04375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="angle" equals="7" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="x" equals="49.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="y" equals="227" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleX" equals="0.9375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleY" equals="1.06875" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="angle" equals="6" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="x" equals="220.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="y" equals="236" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleX" equals="1.1875" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleY" equals="1.2875" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="angle" equals="5.042028597" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="261.3967379" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="241.1675388" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="0.72" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="999-Ambient" mode="AMBIENT" time="16:39:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="0" />
+    <Visible select="//*[@name='Ambient']" count="1" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="x" equals="51" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleX" equals="0.74375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="x" equals="205" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleX" equals="1.04375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="angle" equals="7" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="x" equals="49.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="y" equals="227" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleX" equals="0.9375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleY" equals="1.06875" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="angle" equals="6" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="x" equals="220.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="y" equals="236" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleX" equals="1.1875" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleY" equals="1.2875" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="angle" equals="5.042028597" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="x" equals="261.3967379" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="y" equals="241.1675388" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="scaleX" equals="0.72" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="1099-Live" mode="ACTIVE" time="18:19:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="1" />
+    <Visible select="//*[@name='Ambient']" count="0" />
+    <Attribute select="//*[@name='LiveDigit0']" target="x" equals="51" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleX" equals="0.74375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="x" equals="205" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleX" equals="1.04375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="angle" equals="7" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="x" equals="49.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="y" equals="227" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleX" equals="0.725" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleY" equals="1.06875" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="x" equals="203.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="y" equals="236" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleX" equals="1.1875" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleY" equals="1.2875" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="angle" equals="5.042028597" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="244.3967379" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="241.1675388" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="0.72" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="1099-Ambient" mode="AMBIENT" time="18:19:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="0" />
+    <Visible select="//*[@name='Ambient']" count="1" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="x" equals="51" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleX" equals="0.74375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="x" equals="205" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleX" equals="1.04375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="angle" equals="7" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="x" equals="49.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="y" equals="227" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleX" equals="0.725" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleY" equals="1.06875" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="x" equals="203.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="y" equals="236" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleX" equals="1.1875" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleY" equals="1.2875" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="angle" equals="5.042028597" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="x" equals="244.3967379" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="y" equals="241.1675388" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="scaleX" equals="0.72" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="1199-Live" mode="ACTIVE" time="19:59:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="1" />
+    <Visible select="//*[@name='Ambient']" count="0" />
+    <Attribute select="//*[@name='LiveDigit0']" target="x" equals="51" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleX" equals="0.74375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="x" equals="205" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleX" equals="1.04375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="angle" equals="7" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="x" equals="54.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="y" equals="218" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleX" equals="0.88125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleY" equals="1.03125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="angle" equals="6" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="x" equals="220.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="y" equals="236" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleX" equals="1.1875" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleY" equals="1.2875" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="angle" equals="5.042028597" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="261.3967379" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="241.1675388" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="0.72" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="1199-Ambient" mode="AMBIENT" time="19:59:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="0" />
+    <Visible select="//*[@name='Ambient']" count="1" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="x" equals="51" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleX" equals="0.74375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="x" equals="205" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleX" equals="1.04375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="angle" equals="7" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="x" equals="54.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="y" equals="218" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleX" equals="0.88125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleY" equals="1.03125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="angle" equals="6" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="x" equals="220.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="y" equals="236" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleX" equals="1.1875" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleY" equals="1.2875" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="angle" equals="5.042028597" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="x" equals="261.3967379" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="y" equals="241.1675388" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="scaleX" equals="0.72" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="1319-Live" mode="ACTIVE" time="21:59:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="1" />
+    <Visible select="//*[@name='Ambient']" count="0" />
+    <Attribute select="//*[@name='LiveDigit0']" target="x" equals="80" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="y" equals="56" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleX" equals="0.9875" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleY" equals="1.1" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="x" equals="229" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="y" equals="53" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleX" equals="0.74375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="angle" equals="4" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="x" equals="54.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="y" equals="218" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleX" equals="0.88125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleY" equals="1.03125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="angle" equals="6" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="x" equals="220.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="y" equals="236" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleX" equals="1.1875" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleY" equals="1.2875" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="angle" equals="5.042028597" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="261.3967379" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="241.1675388" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="0.72" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="1319-Ambient" mode="AMBIENT" time="21:59:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="0" />
+    <Visible select="//*[@name='Ambient']" count="1" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="x" equals="80" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="y" equals="56" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleX" equals="0.9875" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleY" equals="1.1" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="x" equals="229" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="y" equals="53" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleX" equals="0.74375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="angle" equals="4" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="x" equals="54.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="y" equals="218" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleX" equals="0.88125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleY" equals="1.03125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="angle" equals="6" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="x" equals="220.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="y" equals="236" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleX" equals="1.1875" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleY" equals="1.2875" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="angle" equals="5.042028597" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="x" equals="261.3967379" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="y" equals="241.1675388" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="scaleX" equals="0.72" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="1379-Live" mode="ACTIVE" time="22:59:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="1" />
+    <Visible select="//*[@name='Ambient']" count="0" />
+    <Attribute select="//*[@name='LiveDigit0']" target="x" equals="56" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="y" equals="56" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleX" equals="0.9875" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleY" equals="1.1" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="x" equals="229" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleX" equals="1.04375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="angle" equals="7" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="x" equals="54.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="y" equals="218" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleX" equals="0.88125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleY" equals="1.03125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="angle" equals="6" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="x" equals="220.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="y" equals="236" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleX" equals="1.1875" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleY" equals="1.2875" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="angle" equals="5.042028597" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="261.3967379" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="241.1675388" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="0.72" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="1379-Ambient" mode="AMBIENT" time="22:59:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="0" />
+    <Visible select="//*[@name='Ambient']" count="1" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="x" equals="56" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="y" equals="56" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleX" equals="0.9875" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleY" equals="1.1" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="x" equals="229" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="y" equals="47" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleX" equals="1.04375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleY" equals="1.1375" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="angle" equals="7" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="x" equals="54.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="y" equals="218" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleX" equals="0.88125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleY" equals="1.03125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="angle" equals="6" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="x" equals="220.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="y" equals="236" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleX" equals="1.1875" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleY" equals="1.2875" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="angle" equals="5.042028597" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="x" equals="261.3967379" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="y" equals="241.1675388" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="scaleX" equals="0.72" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="1439-Live" mode="ACTIVE" time="23:59:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="1" />
+    <Visible select="//*[@name='Ambient']" count="0" />
+    <Attribute select="//*[@name='LiveDigit0']" target="x" equals="56" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="y" equals="56" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleX" equals="0.9875" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="scaleY" equals="1.1" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit0']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="x" equals="224" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="y" equals="56" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleX" equals="0.9875" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="scaleY" equals="1.1" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit1']" target="angle" equals="7" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="x" equals="54.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="y" equals="218" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleX" equals="0.88125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="scaleY" equals="1.03125" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit2']" target="angle" equals="6" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="x" equals="220.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="y" equals="236" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleX" equals="1.1875" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="scaleY" equals="1.2875" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveDigit3']" target="angle" equals="5.042028597" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="261.3967379" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="241.1675388" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="0.72" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="1439-Ambient" mode="AMBIENT" time="23:59:55.000" date="2026-12-29" zone="UTC">
+    <Visible select="//*[@name='Active']" count="0" />
+    <Visible select="//*[@name='Ambient']" count="1" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="x" equals="56" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="y" equals="56" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleX" equals="0.9875" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="scaleY" equals="1.1" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit0']" target="angle" equals="-8" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="x" equals="224" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="y" equals="56" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleX" equals="0.9875" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="scaleY" equals="1.1" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit1']" target="angle" equals="7" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="x" equals="54.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="y" equals="218" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleX" equals="0.88125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="scaleY" equals="1.03125" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit2']" target="angle" equals="6" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="x" equals="220.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="y" equals="236" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleX" equals="1.1875" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="scaleY" equals="1.2875" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientDigit3']" target="angle" equals="5.042028597" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="x" equals="261.3967379" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="y" equals="241.1675388" epsilon="0.0001" />
+    <Attribute select="//*[@name='AmbientBadge']" target="scaleX" equals="0.72" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="hop-0-100" mode="ACTIVE" time="00:00:00.100" date="2026-12-29" zone="UTC">
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="261.9447573" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="242.5916796" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="0.7175501066" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="hop-0-330" mode="ACTIVE" time="00:00:00.330" date="2026-12-29" zone="UTC">
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="260.7367733" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="259.5734181" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="0.7918674462" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="hop-0-600" mode="ACTIVE" time="00:00:00.600" date="2026-12-29" zone="UTC">
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="252.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="272" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="1.023662293" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="hop-610-100" mode="ACTIVE" time="10:10:00.100" date="2026-12-29" zone="UTC">
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="104.8764207" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="258.6462248" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="0.974513844" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="hop-610-330" mode="ACTIVE" time="10:10:00.330" date="2026-12-29" zone="UTC">
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="188.9651887" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="241.0169673" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="0.876388675" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="hop-610-600" mode="ACTIVE" time="10:10:00.600" date="2026-12-29" zone="UTC">
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="235.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="272" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="1.023662293" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="hop-611-100" mode="ACTIVE" time="10:11:00.100" date="2026-12-29" zone="UTC">
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="228.9973893" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="261.0449914" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="0.974513844" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="hop-611-330" mode="ACTIVE" time="10:11:00.330" date="2026-12-29" zone="UTC">
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="203.9614534" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="148.7543374" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="0.876388675" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="hop-611-600" mode="ACTIVE" time="10:11:00.600" date="2026-12-29" zone="UTC">
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="235.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="84" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="1.023662293" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="hop-671-100" mode="ACTIVE" time="11:11:00.100" date="2026-12-29" zone="UTC">
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="228.8980936" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="264.1149642" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="0.9699709472" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="hop-671-330" mode="ACTIVE" time="11:11:00.330" date="2026-12-29" zone="UTC">
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="182.0359097" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="198.7003132" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="0.8304265035" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="hop-671-600" mode="ACTIVE" time="11:11:00.600" date="2026-12-29" zone="UTC">
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="178" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="178" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="0.9417693093" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="hop-676-100" mode="ACTIVE" time="11:16:00.100" date="2026-12-29" zone="UTC">
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="185.8975828" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="182.7843884" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="0.8851954944" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="hop-676-330" mode="ACTIVE" time="11:16:00.330" date="2026-12-29" zone="UTC">
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="238.9957422" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="248.1297711" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="0.6913721523" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="hop-676-600" mode="ACTIVE" time="11:16:00.600" date="2026-12-29" zone="UTC">
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="238.8449108" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="303.8247007" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="0.7370368508" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="hop-680-100" mode="ACTIVE" time="11:20:00.100" date="2026-12-29" zone="UTC">
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="245.9353698" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="242.6249026" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="0.7175501066" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="hop-680-330" mode="ACTIVE" time="11:20:00.330" date="2026-12-29" zone="UTC">
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="254.8813279" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="259.7345538" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="0.7918674462" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="hop-680-600" mode="ACTIVE" time="11:20:00.600" date="2026-12-29" zone="UTC">
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="252.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="272" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="1.023662293" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="hop-720-100" mode="ACTIVE" time="12:00:00.100" date="2026-12-29" zone="UTC">
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="261.9447573" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="242.5916796" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="0.7175501066" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="hop-720-330" mode="ACTIVE" time="12:00:00.330" date="2026-12-29" zone="UTC">
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="260.7367733" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="259.5734181" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="0.7918674462" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="hop-720-600" mode="ACTIVE" time="12:00:00.600" date="2026-12-29" zone="UTC">
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="252.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="272" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="1.023662293" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="hop-143-100" mode="ACTIVE" time="02:23:00.100" date="2026-12-29" zone="UTC">
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="103.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="84" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="0.974513844" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="hop-143-330" mode="ACTIVE" time="02:23:00.330" date="2026-12-29" zone="UTC">
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="103.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="84" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="0.876388675" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="hop-143-600" mode="ACTIVE" time="02:23:00.600" date="2026-12-29" zone="UTC">
+    <Attribute select="//*[@name='LiveBadge']" target="x" equals="103.5" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="y" equals="84" epsilon="0.0001" />
+    <Attribute select="//*[@name='LiveBadge']" target="scaleX" equals="1.023662293" epsilon="0.0001" />
+  </Scenario>
+</WffContract>

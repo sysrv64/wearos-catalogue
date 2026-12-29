@@ -1,0 +1,3583 @@
+{
+  "schema": 1,
+  "face": "Floret-Bloom",
+  "entrypoint": "generate-assets.py",
+  "files": [
+    {
+      "path": "res/drawable-nodpi/bloom_a1.png",
+      "width": 332,
+      "height": 332,
+      "rgba_sha256": "2f50b70b31766608ac89c457cc6b9d15b7d333b6fcf686525d0ece4287a5a758"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_a10.png",
+      "width": 332,
+      "height": 332,
+      "rgba_sha256": "261ea20b9b126e1099efb8e6068fb9488e66b07c78ad5c8a8634d9001ff8dbdd"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_a11.png",
+      "width": 332,
+      "height": 332,
+      "rgba_sha256": "21a8d5a43cfa018322d95829a4b7b8ef4b35304c6de28a24aa7c64e3f876d059"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_a12.png",
+      "width": 332,
+      "height": 332,
+      "rgba_sha256": "3cc52394a86e968ec1bdc124db949d8fdd97768207969f525475204416c4562c"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_a2.png",
+      "width": 332,
+      "height": 332,
+      "rgba_sha256": "307ac3d1c7821cab2d6c0f427d4a50cca23a5145fae11fcd0c3db239819e88cb"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_a3.png",
+      "width": 332,
+      "height": 332,
+      "rgba_sha256": "222f2df26e973996cd4d02ecd0c19b7128b8c57ed5e9ceb614dc7219da88726b"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_a4.png",
+      "width": 332,
+      "height": 332,
+      "rgba_sha256": "4fa614b745faa2e65301ea4dbbb5dc6779af59e1b224829004bf1e04a61400e0"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_a5.png",
+      "width": 332,
+      "height": 332,
+      "rgba_sha256": "ab7f45e449b7fbb91c1b1ddfe18538e5ef1a2dd7c1dd3c774dcdd905987e8483"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_a6.png",
+      "width": 332,
+      "height": 332,
+      "rgba_sha256": "b95f014105c1e78a9b9dc0e8a0883cd22a66d35522545b0ac69fee628ff75ebd"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_a7.png",
+      "width": 332,
+      "height": 332,
+      "rgba_sha256": "9f769ded71f9211e78bbcc1faeb4169238dc33722349dd1fae946a4a9dbb7407"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_a8.png",
+      "width": 332,
+      "height": 332,
+      "rgba_sha256": "1cf9fd8ce2749fd34bf257e078766c0a2faac9e57d28d16e952a5f1f36a2c575"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_a9.png",
+      "width": 332,
+      "height": 332,
+      "rgba_sha256": "010e210e364143a3b244b12b7aa3c1bf01ff6d7713e0ffc8f7d144096fb519d3"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_h1.png",
+      "width": 332,
+      "height": 332,
+      "rgba_sha256": "65cd55fab7caa934ccd1928743fa79bdca4fd55631e679ff69ea1abd02ceefd1"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_h10.png",
+      "width": 332,
+      "height": 332,
+      "rgba_sha256": "843a3c6d395d9d00baee7afc77126c73f04a242fd4a3e34f13dc5893635a8b87"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_h11.png",
+      "width": 332,
+      "height": 332,
+      "rgba_sha256": "7086243e09187be4e6bba97fd8453794714580355423a8fbf92ead2d9995b303"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_h12.png",
+      "width": 332,
+      "height": 332,
+      "rgba_sha256": "9c39a3cd7cc8d84900b0a3f797512a52dcf13c38a92f7111c2048ad2b90b3741"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_h2.png",
+      "width": 332,
+      "height": 332,
+      "rgba_sha256": "06873abf326bc5c8c76e1013d72fec19b86850dc20816990472e2f30a660dc5c"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_h3.png",
+      "width": 332,
+      "height": 332,
+      "rgba_sha256": "e30b050ae18f2b26c56405ab3e6a7460328191213044b114b49081f54f49c2d9"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_h4.png",
+      "width": 332,
+      "height": 332,
+      "rgba_sha256": "c6bbff376b2308cf0c67c16932caffa474ded6cb57b6beec7dfe635e6ce95b5f"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_h5.png",
+      "width": 332,
+      "height": 332,
+      "rgba_sha256": "eeb54769e0b49a55de6c5c1f76721e109fb92b2111e03c39b4f282b2110573b7"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_h6.png",
+      "width": 332,
+      "height": 332,
+      "rgba_sha256": "18f13f75570714b3d4580fe0c886f8ec8ba435932601f971fa659c69724fe7e1"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_h7.png",
+      "width": 332,
+      "height": 332,
+      "rgba_sha256": "1041e432e833c86bb7ebfab952e2db58ee81224b7a78604a010ff16c0e3b6c3d"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_h8.png",
+      "width": 332,
+      "height": 332,
+      "rgba_sha256": "6938c59ec5a51422414868158fb07fee97903289f1271a92a53f86ef373ea923"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_h9.png",
+      "width": 332,
+      "height": 332,
+      "rgba_sha256": "0744655e71bbea052581e0d3d9a3e1a480834aecdb1729ca31d910b78f2fe75f"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m10_1.png",
+      "width": 193,
+      "height": 222,
+      "rgba_sha256": "2644272c2dc894d54db2b11d205ad40ef46f372ec1852be8f82261a26db55df8"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m10_10.png",
+      "width": 195,
+      "height": 222,
+      "rgba_sha256": "dd459b030041191238281bba55068cc04d403f885e80e966be8ac22903e7dd5d"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m10_11.png",
+      "width": 195,
+      "height": 222,
+      "rgba_sha256": "b7df0994009e8a80c62496fdeaba6746cf998498aab12357a223a46dbe789cc6"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m10_12.png",
+      "width": 193,
+      "height": 221,
+      "rgba_sha256": "70ce9b2caec134c28c9fb9f796a62def21843467a648bff653c55d88c73ce9d8"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m10_13.png",
+      "width": 193,
+      "height": 221,
+      "rgba_sha256": "0aa3cbc123df32e8a7cc289b8c6785fb44dd8184b4544a1cc6b50c3c790ea6f1"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m10_14.png",
+      "width": 193,
+      "height": 221,
+      "rgba_sha256": "25b68cf9ffe6cfb5aa5c3afb17796126597f6ad19888e8b1ce057b66fc080598"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m10_15.png",
+      "width": 193,
+      "height": 220,
+      "rgba_sha256": "734dcf945f5022aa10fe39a0732c7fe4cbd7d5a0cdbc32076d2e71bc1c0d4449"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m10_16.png",
+      "width": 193,
+      "height": 219,
+      "rgba_sha256": "9a3727bff32cf62c8db1661786da5d3460a96f14d3369b78b69056c013e0635d"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m10_17.png",
+      "width": 192,
+      "height": 218,
+      "rgba_sha256": "b8b0804156566fd2f97eb14c57efdf564f4c3f7741d56c325bcecc71f0916e9a"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m10_18.png",
+      "width": 192,
+      "height": 218,
+      "rgba_sha256": "63e00527b1dce661e770bfd2c8836da07d6806c7ea8e5fdf6a64f8e7167c25af"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m10_19.png",
+      "width": 192,
+      "height": 218,
+      "rgba_sha256": "c4dcd19caa01c3d44d127c4b107c9d6faaa459da3762035f8f1003e1282b0434"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m10_2.png",
+      "width": 193,
+      "height": 222,
+      "rgba_sha256": "a5a84ce71989f6dc2d3f05489aa88d9d379456d5c720718e5e6bca96fc125137"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m10_20.png",
+      "width": 190,
+      "height": 217,
+      "rgba_sha256": "a3f72841df894f8e0c544fca990ae4c42bcff295d9c217407e9e91860b6eb300"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m10_21.png",
+      "width": 190,
+      "height": 216,
+      "rgba_sha256": "13465cbec65db86d454f642748156f7cc00275d18949c705667469cbd1aa3881"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m10_22.png",
+      "width": 190,
+      "height": 216,
+      "rgba_sha256": "6cb9cca30885bbe574545f9f5ef15f90460cd74ff9ab45641676272db2eaac07"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m10_23.png",
+      "width": 190,
+      "height": 215,
+      "rgba_sha256": "3ec53d5eddbbf8f848cca817eb47816910568a2ecc8a1d47a01933b70f380acb"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m10_24.png",
+      "width": 189,
+      "height": 214,
+      "rgba_sha256": "78cd027ba9fd8e969562f1836aa1dcc26c15b470be5e9edb2f5ce6e1ad149098"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m10_25.png",
+      "width": 189,
+      "height": 214,
+      "rgba_sha256": "ebd77e6c590a96b387e9645034e2f20eefb08ba64986c8b6d096c4285011d670"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m10_26.png",
+      "width": 189,
+      "height": 214,
+      "rgba_sha256": "5529ccef7302436ace3d56f6dd700d1b92f6d29590d8c7e691f298e508c3542e"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m10_27.png",
+      "width": 189,
+      "height": 214,
+      "rgba_sha256": "a3f4f87c5a4fdd0d04c8266bd8c227d9ebf3c51329b097035ccd2556e06c684a"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m10_28.png",
+      "width": 189,
+      "height": 214,
+      "rgba_sha256": "d4dbe93eb5f13e2435c730213bc70ab40bcf74777bbba7882624ba81eb2a0ad1"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m10_29.png",
+      "width": 189,
+      "height": 214,
+      "rgba_sha256": "1a49b4343faee630bc2481366c5039bbe39deb0cc223df456c0281c9bb9d07c9"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m10_3.png",
+      "width": 193,
+      "height": 222,
+      "rgba_sha256": "93867153746275cd197a0eec2d9fac8ba9d3ce30818e97997c20832abda6f3d2"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m10_30.png",
+      "width": 189,
+      "height": 214,
+      "rgba_sha256": "467938e60e236195940d8373e958481b515f77eaa33376430308610984364c8e"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m10_31.png",
+      "width": 189,
+      "height": 215,
+      "rgba_sha256": "21dd01f79ab943bdf6705d808d7b1150df5925bae5d9c41331eaee5b0ba701f5"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m10_32.png",
+      "width": 189,
+      "height": 217,
+      "rgba_sha256": "7d3d6258f14df7a800b04c211c798137801cf303b53ad3e4e6be133469def40c"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m10_33.png",
+      "width": 189,
+      "height": 218,
+      "rgba_sha256": "4f09c24a0d0b80392590eb484ff0c429f64a14ae7b6ca61ab6f1fcbb432b3f60"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m10_34.png",
+      "width": 190,
+      "height": 219,
+      "rgba_sha256": "4e7a1e7609757015a8d3172aa48b0905a8364cad17b86b6677894a94d151424f"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m10_35.png",
+      "width": 190,
+      "height": 221,
+      "rgba_sha256": "0409643245f1fc3d2d447287c1ca4ca9fc1a41b471926fa2c38cab67e0446203"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m10_36.png",
+      "width": 190,
+      "height": 222,
+      "rgba_sha256": "eab5be33f53a449bc34eef79b000c659e68d4a918e82094171b2fbf151ee0994"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m10_37.png",
+      "width": 190,
+      "height": 222,
+      "rgba_sha256": "f074f26533d8ef88f6aef959aa88ad25afd962df8298923733890c83b030072e"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m10_38.png",
+      "width": 190,
+      "height": 223,
+      "rgba_sha256": "6742b8cbb06fe274f07e02964fedde5b52e5b4eaa0cea77641e081bb360b49d5"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m10_39.png",
+      "width": 190,
+      "height": 224,
+      "rgba_sha256": "34c91a5338f3c85d96389f4337ff707a973511b0861131b506cef33df7e1783d"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m10_4.png",
+      "width": 193,
+      "height": 222,
+      "rgba_sha256": "f74066531e2b3f5e654358d51ecabfd42b6bc40e4f2e62842788f84a2a39a306"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m10_40.png",
+      "width": 190,
+      "height": 225,
+      "rgba_sha256": "c6c6322872549369ab9f50751fd5a648ed5a61039e20f3b0cb2fdf50f0be5aa6"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m10_41.png",
+      "width": 189,
+      "height": 225,
+      "rgba_sha256": "fc06ce8837c42d567cbe16097c58399f9dba38fcb039348c951b5a550e91df4e"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m10_42.png",
+      "width": 189,
+      "height": 225,
+      "rgba_sha256": "a46f8f75f0ff7defacf02177cdce0508518f338e745311af261ab4579ba029ae"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m10_43.png",
+      "width": 189,
+      "height": 225,
+      "rgba_sha256": "e5b332ee096e1326ffa50b6dd9a730cb05a936eb33fc73d24431fe9e6ec3af48"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m10_44.png",
+      "width": 189,
+      "height": 225,
+      "rgba_sha256": "bf777b856837e358bd9d8fe792df32a90e9f0ceba58b13517bca7c106ce90387"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m10_45.png",
+      "width": 189,
+      "height": 226,
+      "rgba_sha256": "ad9d35408851ed87ebb67feebc9ca1423c4aec637e2200f4f1cd4e69bbe57871"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m10_46.png",
+      "width": 189,
+      "height": 226,
+      "rgba_sha256": "5f6a2bfde1bf0d15b6547f33029a9305f5156aa964eb6d9e30f1ef2a9235eccd"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m10_47.png",
+      "width": 189,
+      "height": 225,
+      "rgba_sha256": "35ec7d2830a184760c3d1ce3a434e87cb5401188c713d2d3346955083282dd57"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m10_5.png",
+      "width": 193,
+      "height": 222,
+      "rgba_sha256": "596c713d5a268804436d2fc062d03173291aa41fac8cb07757c277818faa776b"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m10_6.png",
+      "width": 193,
+      "height": 222,
+      "rgba_sha256": "b3e4778a82d3ab28c2203c0fce36a1e155fe8370fe9e396c516a4c06f197b9ff"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m10_7.png",
+      "width": 194,
+      "height": 222,
+      "rgba_sha256": "68ff671214c50c47db72d6bf3434e18a74d7f7cf39cf2165bd2186a316d4470d"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m10_8.png",
+      "width": 195,
+      "height": 222,
+      "rgba_sha256": "a22858dbe4c7a0dafea7ea712143609ca2141162aed950b2a6d9d1b5fbcbeb47"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m10_9.png",
+      "width": 195,
+      "height": 222,
+      "rgba_sha256": "406ba0e8cb8f6a9eded47127c63dd9f835ed2ab9738861fee4aa21c52873899a"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m11_1.png",
+      "width": 189,
+      "height": 225,
+      "rgba_sha256": "414939489435a8533e5313ac3d2aa5549319a0fec51e99e15b5286d7d74c3b8f"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m11_10.png",
+      "width": 190,
+      "height": 227,
+      "rgba_sha256": "888bd7b55a519a7166cdbff76efd0e3dc3f3bf31ffd1158e53a1236f8886d74d"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m11_11.png",
+      "width": 190,
+      "height": 227,
+      "rgba_sha256": "7accb733aff8cb174060238086b0368198d216379581949059832f4f30286aad"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m11_12.png",
+      "width": 192,
+      "height": 227,
+      "rgba_sha256": "b439caf3c138044e1e7cf295cdfbd546f59479c58da8a5e78878206cdec19419"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m11_13.png",
+      "width": 192,
+      "height": 227,
+      "rgba_sha256": "37493a587cac5cc21e883156e533b75d91722f1dc70d67e43d83092c5a4362ba"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m11_14.png",
+      "width": 192,
+      "height": 227,
+      "rgba_sha256": "5b653b92d786f3db4085488164f68c050451adfc0305d3f608155e7b14889800"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m11_15.png",
+      "width": 190,
+      "height": 226,
+      "rgba_sha256": "2b5c98320e333a4454f0e925d7bbc5b081e3dc4198874a07ef921a6c2f8b6e66"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m11_16.png",
+      "width": 190,
+      "height": 226,
+      "rgba_sha256": "26f6951d270ce3b02a884a9a964d3b15eaa040c6a2cd928e0bed0d2665e094b6"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m11_17.png",
+      "width": 190,
+      "height": 225,
+      "rgba_sha256": "10834c3ef25855fb69870b999270396c6461734e35316f3d6e617b33f1ff59c2"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m11_18.png",
+      "width": 190,
+      "height": 225,
+      "rgba_sha256": "67e786f2434468431c287f33174606456c20e2e0d207b8147c626fb095036fd9"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m11_19.png",
+      "width": 190,
+      "height": 225,
+      "rgba_sha256": "c69157392595838b3e08dca24347ae2e25e1ec466559493dcfa5c8a6e9e7404b"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m11_2.png",
+      "width": 189,
+      "height": 226,
+      "rgba_sha256": "78243e3c36f4d47ed8fd7cb1eef7c779a563b212f8ee3914eefc38784092f594"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m11_20.png",
+      "width": 190,
+      "height": 225,
+      "rgba_sha256": "b2a80a72a1d1ebbb98064ca12e5583a2e9515103838f133c8f6c97fe8e8a0879"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m11_21.png",
+      "width": 190,
+      "height": 224,
+      "rgba_sha256": "88a5b56536d8fe134e07be627b13297cf50592df50394555483b1358e2e2d042"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m11_22.png",
+      "width": 190,
+      "height": 223,
+      "rgba_sha256": "b369483961e0350c16d5e3d934974d93f397417b8f0ade54be09191e86b55ff8"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m11_23.png",
+      "width": 189,
+      "height": 223,
+      "rgba_sha256": "5cd3192f22c2ffd1c904d7dbf53b98f2a891e2b36cb993d5767ad200e91ab26e"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m11_24.png",
+      "width": 189,
+      "height": 223,
+      "rgba_sha256": "618dacea312cc61676ec7bda139f8fe5df13c5d5f645d8d5ce6770dc5777dafc"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m11_25.png",
+      "width": 190,
+      "height": 223,
+      "rgba_sha256": "1328ebf8bcbad279f7dff59b9b03dd52062d55a6ebf9270bf8f3c2f7919f585c"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m11_26.png",
+      "width": 190,
+      "height": 222,
+      "rgba_sha256": "5f364278a9cb3fb44dca85e5fd19b9dae3e0f1ded5e296b0f3cf37c5f0a055d4"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m11_27.png",
+      "width": 190,
+      "height": 222,
+      "rgba_sha256": "e339e637b05b81b6ab687a45961e4659ea843a96a5ea769378178db2cde03f3d"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m11_28.png",
+      "width": 190,
+      "height": 222,
+      "rgba_sha256": "57be7307dac71f2f01fd7aa87f95973ff6eaab890ad675549f436b203efef44d"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m11_29.png",
+      "width": 190,
+      "height": 223,
+      "rgba_sha256": "4b116208e5e6d5678a36a790ffb50efa53c82ae1ed38c02c97ef58af890360e6"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m11_3.png",
+      "width": 189,
+      "height": 226,
+      "rgba_sha256": "e68b68bf33bc680f0844ac7b735cec6b8926afe7b1f72164330bd5a8fa578a34"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m11_30.png",
+      "width": 192,
+      "height": 223,
+      "rgba_sha256": "5680c8be916e08c22d7c14304f44dfb0e7af8534a63fb70b96fb12e02c6cd43a"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m11_31.png",
+      "width": 192,
+      "height": 223,
+      "rgba_sha256": "82ea8c4956b756db596487202a98046d97e2926817f09827cc26f36703d02341"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m11_32.png",
+      "width": 192,
+      "height": 223,
+      "rgba_sha256": "9bbde1e36bf3fc4701a036f373d983eb250ea32743446ac1e04f5d2521a64944"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m11_33.png",
+      "width": 193,
+      "height": 224,
+      "rgba_sha256": "468acc51fcf5cdebb2095b2ddb11e4a62c61d1c5d10031e2f9fe2c863f3a6b0e"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m11_34.png",
+      "width": 193,
+      "height": 224,
+      "rgba_sha256": "19ec03ca685f0b990a7138813869fe7a092c15fa117f4c5ad837cb2df2a3d75a"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m11_35.png",
+      "width": 193,
+      "height": 224,
+      "rgba_sha256": "89ee00157d189668bac406f7f6beaee02eab170e9dda74fefc7bd2491709c279"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m11_36.png",
+      "width": 193,
+      "height": 224,
+      "rgba_sha256": "041b8b6bfd743de582c5433b6fea490e85ac59b2aff8f4a18b40070c6be2b8b8"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m11_37.png",
+      "width": 195,
+      "height": 224,
+      "rgba_sha256": "732d2d6a72d4ec3dd8de50c1f1190fc716588015c50a425fad4bd38944817104"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m11_38.png",
+      "width": 195,
+      "height": 224,
+      "rgba_sha256": "9a48506562e696db8bb62ae3324d9659aa633b985f614dc4910b181055c14a7a"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m11_39.png",
+      "width": 195,
+      "height": 224,
+      "rgba_sha256": "2e031c59a8bbc0bae30643f7c8550b3d7fc2532d3fca491089ae56ce501e3874"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m11_4.png",
+      "width": 189,
+      "height": 226,
+      "rgba_sha256": "0122fb474537e1f0e798a1b36487073ea2526b31b0520a7884c92083a2b121a3"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m11_40.png",
+      "width": 195,
+      "height": 224,
+      "rgba_sha256": "652fcfea51ca099944094e16eabb4523e5446b3cbabf78b970689aa8393235d1"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m11_41.png",
+      "width": 195,
+      "height": 224,
+      "rgba_sha256": "4540100c1fb595eb88c7d17b36b49a661fb10ff5a3c9eec2d60a0112be630f33"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m11_42.png",
+      "width": 195,
+      "height": 224,
+      "rgba_sha256": "3339977ad2225989bed8829c5ff82cde8ac06da7dae04ab54e0377b7865da5a6"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m11_43.png",
+      "width": 195,
+      "height": 224,
+      "rgba_sha256": "2feac46a93478b3965b5e7e17ba4acf635bc4fcb46495001620f614e180f89c3"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m11_44.png",
+      "width": 195,
+      "height": 223,
+      "rgba_sha256": "0eea5141df1f1d186b1a18b3ec646428e22bbb9a311dd3aafef4ef020bd19633"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m11_45.png",
+      "width": 195,
+      "height": 223,
+      "rgba_sha256": "55fd25877210c99392e5235d67e4ed6a9273d43a95a78b87d42f059566f869e8"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m11_46.png",
+      "width": 195,
+      "height": 223,
+      "rgba_sha256": "f97bb16b754dc135ab14540f18bff9532272b761556b7925bed79711ea5603aa"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m11_47.png",
+      "width": 195,
+      "height": 223,
+      "rgba_sha256": "fd8499ef8fc10b65bfb405a3f5426ed51bc4c3f3a39efb0799d5aa44f3f2e5db"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m11_5.png",
+      "width": 189,
+      "height": 226,
+      "rgba_sha256": "75e0f10acede429e5cd616f2ea8b92f0cb34841984454f455b8ec6548c334df9"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m11_6.png",
+      "width": 190,
+      "height": 226,
+      "rgba_sha256": "521f07aca467cbc0dd7a0b82404af7962b3e45803faa712c2562c5670d0414ee"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m11_7.png",
+      "width": 190,
+      "height": 227,
+      "rgba_sha256": "1f60d3810151e07bf832a8b3a2cae59a715d5bbf607ee0d68988f779ce2a7075"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m11_8.png",
+      "width": 190,
+      "height": 227,
+      "rgba_sha256": "df08d92e811f544ffed56c147fcc92d4c74112c2fe66c4f2dd9d0a930911f3e5"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m11_9.png",
+      "width": 190,
+      "height": 227,
+      "rgba_sha256": "6d24dbc51a58da7711099b4c7adc26317aed8169760d553fdbde8b8a40020f13"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m12_1.png",
+      "width": 195,
+      "height": 222,
+      "rgba_sha256": "3d07de8c905cff43952a028cb8c29e32f00bf9409255ea6d6cacc83ffaa8c771"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m12_10.png",
+      "width": 197,
+      "height": 223,
+      "rgba_sha256": "c2a77eb951a4cb13593b7226fb5dbf68f3e42e203f1d69eb92c762cb9dfb73a1"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m12_11.png",
+      "width": 197,
+      "height": 223,
+      "rgba_sha256": "f6b533b869d5f745d1b8208fd01e4a507e78deb2d9d169f1eab5838c43508782"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m12_12.png",
+      "width": 197,
+      "height": 223,
+      "rgba_sha256": "9b17a143320d6ad58f7989ab8cc049f6aaf05a8c28293f8166600feaf4d33411"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m12_13.png",
+      "width": 197,
+      "height": 222,
+      "rgba_sha256": "a0cb289045f8747fd928e6c20a923b20b434eb34d455f928a4918f5f5653fac4"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m12_14.png",
+      "width": 197,
+      "height": 222,
+      "rgba_sha256": "b8f5cce65caf7dee7dfe7b038baba9b6ad05d4c11c5c5d8a241c9a4fe162c146"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m12_15.png",
+      "width": 195,
+      "height": 222,
+      "rgba_sha256": "347dbed2d844aca700ca5b2fafc80d2abff4bc9eb61a5e8bb33da7b36f2cdeb9"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m12_16.png",
+      "width": 195,
+      "height": 222,
+      "rgba_sha256": "9528baeeeae51eaab7683e67c94f737cf6461fb6e5cf1fa395cc15d6dcaf131d"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m12_17.png",
+      "width": 195,
+      "height": 221,
+      "rgba_sha256": "3335544c7400fa572b901cf66cd154a7b0fcbf349e49e7b563d02abfeca2111b"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m12_18.png",
+      "width": 195,
+      "height": 220,
+      "rgba_sha256": "15e3905e8bf735ec420e9ba426e8e82f7df2580212a0a70ce9d6ea02cd5a3f8a"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m12_19.png",
+      "width": 195,
+      "height": 220,
+      "rgba_sha256": "c92c85f9a2bf00affdb430dd3a10a25ce0e98e885a5939f90af30b01e38db98c"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m12_2.png",
+      "width": 195,
+      "height": 222,
+      "rgba_sha256": "630fa0d6b5c05756fc003d3104d1c89f830e5b623e8353ddf22041de188828a0"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m12_20.png",
+      "width": 193,
+      "height": 219,
+      "rgba_sha256": "a2264bbfc0d6f0c08ab39a50d4e7aa1d030a4e8cd7935580c46587a943108d33"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m12_21.png",
+      "width": 193,
+      "height": 218,
+      "rgba_sha256": "cae55acb2428b25e3c70fa55c87f731388dbaafa6effffb01574d29471bf45bc"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m12_22.png",
+      "width": 193,
+      "height": 218,
+      "rgba_sha256": "5847c79ba61f0967bee9f0014eb53ec78dd6c4d84646257ec1f3d6cb968d9744"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m12_23.png",
+      "width": 193,
+      "height": 218,
+      "rgba_sha256": "3d719deadc16a818cee82fe227cf48d07229518f71bfa73f11fac6ff0fe566d1"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m12_24.png",
+      "width": 193,
+      "height": 218,
+      "rgba_sha256": "81fcf8000bd137f781d2469434f14a3dae047cdce3ff55039607051393822031"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m12_25.png",
+      "width": 193,
+      "height": 217,
+      "rgba_sha256": "4f60590605bdc889ab59dbd3bf1be9a458f1b6bf7a31ded6a8d0743c5c68cc33"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m12_26.png",
+      "width": 193,
+      "height": 217,
+      "rgba_sha256": "9413d63490c5e2b7f363878ef679c3b5b92e4d22668c0262c5d4a7f4eb7fc543"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m12_27.png",
+      "width": 193,
+      "height": 217,
+      "rgba_sha256": "1c4b4f4b18d724b14d79072761fc5455a5a893a31dd8d916be6a8a03bd76991e"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m12_28.png",
+      "width": 193,
+      "height": 217,
+      "rgba_sha256": "961308aad55bc96e36013eb9ba7d7b158e022a4180b45db8ac667efcf44873c7"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m12_29.png",
+      "width": 193,
+      "height": 217,
+      "rgba_sha256": "a91a846838d03b3944987118ef1e4432bd567872595457f322aae72f1717481d"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m12_3.png",
+      "width": 195,
+      "height": 223,
+      "rgba_sha256": "e8cac890a2872160e8c2d27cccaa52ef7e960ea7c74acbb641b8f47ffe2b6b29"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m12_30.png",
+      "width": 193,
+      "height": 217,
+      "rgba_sha256": "3ecd7d7ec24d8b6f3314b658c3633334167ef66de1e97de85ca3c1ab6ebc7eae"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m12_31.png",
+      "width": 195,
+      "height": 217,
+      "rgba_sha256": "4a011e152addb04e66de08764028440aac8bfb7fd1aa89348410149edd36323f"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m12_32.png",
+      "width": 195,
+      "height": 218,
+      "rgba_sha256": "70273c6c6bcc0b890812b839698f746513b263ac5759200fc4422b48a71ee123"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m12_33.png",
+      "width": 195,
+      "height": 219,
+      "rgba_sha256": "7c245dfc89029601c03271c6a3ca1b3aa094922277600303dab5c810e80b39bc"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m12_34.png",
+      "width": 195,
+      "height": 221,
+      "rgba_sha256": "ac1d969d30e37fc1a3dbab5c4fa3ace13f7701032e81b8f79d2339235e83b201"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m12_35.png",
+      "width": 197,
+      "height": 222,
+      "rgba_sha256": "4bb140c4bee846d653767bc717a08dfa7cfa68fccc1f484f88aa9d87c9edd2a3"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m12_36.png",
+      "width": 197,
+      "height": 222,
+      "rgba_sha256": "429afbe39a3838bb71cefa7215d7d2496a3bcd7cddb728be8cabc680d875ceb8"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m12_37.png",
+      "width": 197,
+      "height": 223,
+      "rgba_sha256": "d15df73af61c1d6be8d8916d13501dd67e09e1d3f39d196e0566b9afcc003c4a"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m12_38.png",
+      "width": 197,
+      "height": 224,
+      "rgba_sha256": "8404599e8d820211c77d06652271593dbf66396cc51aafbf60970342a215600a"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m12_39.png",
+      "width": 197,
+      "height": 225,
+      "rgba_sha256": "8c70e1e400df926ddb9923b294f6d6352dc4e1852fab0cac2895dc5950cc9e68"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m12_4.png",
+      "width": 195,
+      "height": 223,
+      "rgba_sha256": "9de20a2b7ab73912918397fd7c95eee96e9c8c78f15c541534438834e9db5dec"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m12_40.png",
+      "width": 197,
+      "height": 225,
+      "rgba_sha256": "1a84efd1e9c7d433922fd9e0287ea08b4ff27c9ed2d81945803b9b2f6c92411d"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m12_41.png",
+      "width": 197,
+      "height": 225,
+      "rgba_sha256": "d604a363ca328187e7cc44d3ac614a1de6b0ccb020de941c70862d6f055c1257"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m12_42.png",
+      "width": 197,
+      "height": 225,
+      "rgba_sha256": "0cd475201f5cd41fe0329f0d9776c88fd23c99627ba7ba6b7cb245ed302c9d42"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m12_43.png",
+      "width": 197,
+      "height": 225,
+      "rgba_sha256": "eefb7b9aa17521f2e5c0495ca82de580006370291893f612bf3f710e4942e4b6"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m12_44.png",
+      "width": 197,
+      "height": 226,
+      "rgba_sha256": "eac63c787a112d30bc22c9a8d732a4fce05cf042b4d70f3ea05289f6b5efb22c"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m12_45.png",
+      "width": 197,
+      "height": 226,
+      "rgba_sha256": "a7d5d616713d2740feaedbcb07d45678aaf3e5cdc8004fa2e2301b8884720276"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m12_46.png",
+      "width": 197,
+      "height": 226,
+      "rgba_sha256": "e6b893753bc2f6a3ee4e293a54699197226a8542bd35baf1a85957f088ffe23f"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m12_47.png",
+      "width": 197,
+      "height": 225,
+      "rgba_sha256": "4568bd0a9f7e61364558449b7463408d6a2303593a1fafd399894cc8877317c3"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m12_5.png",
+      "width": 195,
+      "height": 223,
+      "rgba_sha256": "b66a29a184396c8cf75426570600fffdd1f84301228cd3f7bd9b7340678d5c4c"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m12_6.png",
+      "width": 195,
+      "height": 223,
+      "rgba_sha256": "700254a21bdcaa32885ee7a9138a258a59139a1d47075dca5b83c699d40e1ec2"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m12_7.png",
+      "width": 195,
+      "height": 223,
+      "rgba_sha256": "e07df91d66460cf8fae4338c553079ed6f888cd99c68ec0294f6ee15339d198c"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m12_8.png",
+      "width": 195,
+      "height": 223,
+      "rgba_sha256": "f6424e88578e72eb70af4c7e59f5c48bfbd98e36fc9a43978b386b9bcffd531b"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m12_9.png",
+      "width": 197,
+      "height": 223,
+      "rgba_sha256": "131df64eb7ec4d9a50f3528048c2c3be22d84ec5a34d4de950184853e485a716"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m1_1.png",
+      "width": 195,
+      "height": 225,
+      "rgba_sha256": "f31b6b6a8e02bfc66bd99dd71c474cbb73da8fcd4711d6d8c204fad11edcbb25"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m1_10.png",
+      "width": 189,
+      "height": 221,
+      "rgba_sha256": "e4a282f8debac3bba420046fa7178b39ff2aef5bfba10c44215a71f108fd2fd6"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m1_11.png",
+      "width": 189,
+      "height": 219,
+      "rgba_sha256": "dbb4c2bc6f894fd54ceef26f26443aa4c738324acc9038e895b90536b203824b"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m1_12.png",
+      "width": 187,
+      "height": 218,
+      "rgba_sha256": "0097925c20855976d6a5db2206b2f7a574d62c123ea75379e6bc24e82f1ff101"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m1_13.png",
+      "width": 186,
+      "height": 218,
+      "rgba_sha256": "914db941bd09584d999a2cafd062889eabd72388a3dd42715c4e9009d62c4e30"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m1_14.png",
+      "width": 184,
+      "height": 216,
+      "rgba_sha256": "33a97c735836d152cb566df47b4529bd227039da3e8fce807d0a837a855e4cf7"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m1_15.png",
+      "width": 183,
+      "height": 215,
+      "rgba_sha256": "7363f23c64abb9f4d829b7cf9672387279709d0485a9b1470366c1425296469a"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m1_16.png",
+      "width": 181,
+      "height": 214,
+      "rgba_sha256": "db70731c5643ade2690ed64155bcc36646657d2c1d512b5b6525cd6af96ebe55"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m1_17.png",
+      "width": 181,
+      "height": 213,
+      "rgba_sha256": "34945e752a92b64492b6e0dc2e45204b9cb38bef0215a6bef187324ded5ca887"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m1_18.png",
+      "width": 179,
+      "height": 212,
+      "rgba_sha256": "402897bc1033b8bbbe8b56c4e68e9dbc753d50ea102c8f8f2fc8ad70188b3f5b"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m1_19.png",
+      "width": 178,
+      "height": 211,
+      "rgba_sha256": "c48651dbb36e66d8bcca515e1c0aa9fbc78af2b9089b34d5e2957a797c93a571"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m1_2.png",
+      "width": 195,
+      "height": 225,
+      "rgba_sha256": "0a73819153c137ff52717e9169befc392be2d7a453db7c093842dbd80a7e8d49"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m1_20.png",
+      "width": 176,
+      "height": 210,
+      "rgba_sha256": "6977c601788531d07a07d624fc10fdac8f970616a5e013b8ee8e1a7e49a1ce97"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m1_21.png",
+      "width": 175,
+      "height": 209,
+      "rgba_sha256": "0fd9ddb74fb83acf5fea3c22dbbc5126321c06667ecab3da9456d24f11a0b054"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m1_22.png",
+      "width": 173,
+      "height": 208,
+      "rgba_sha256": "62f65e7eecba22f89a8b9b73292a8a9973669323bc49d3e2115973cb99bc1349"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m1_23.png",
+      "width": 173,
+      "height": 207,
+      "rgba_sha256": "ca5a7e167d28c760a9fa464e3e86e7dd44d0a577dda60d868c90d847d143036f"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m1_24.png",
+      "width": 172,
+      "height": 206,
+      "rgba_sha256": "9f076cba5cf600f61a19c8e82afc7c50e27d5cf467fe2b3d2ae62d4d23a81eb9"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m1_25.png",
+      "width": 170,
+      "height": 205,
+      "rgba_sha256": "6dbd5a335b1939681c8231b1c6703b62eeb6bfa7d3d7257b9a5fbb9d2e83a81e"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m1_26.png",
+      "width": 170,
+      "height": 205,
+      "rgba_sha256": "400b0353640633a2be9b9406909982111719728a112f4d030c1aa21398ce9a7d"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m1_27.png",
+      "width": 168,
+      "height": 204,
+      "rgba_sha256": "53762c7914c4b5559944e1977f6a219250c0052e2705ac90fa36c813c7cf8f88"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m1_28.png",
+      "width": 168,
+      "height": 204,
+      "rgba_sha256": "ae1ff97db754eba7377f6d7f5f6ba66a51f2b965bdbea7d8a2a238462a903c01"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m1_29.png",
+      "width": 167,
+      "height": 203,
+      "rgba_sha256": "57fd5c30a2aa3f290db612bbf4b7a9f5be31bcac1c9205c8c472d2a285c0749a"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m1_3.png",
+      "width": 195,
+      "height": 225,
+      "rgba_sha256": "ed1b15343de1560bda9f6c2d5f3be73b997b7dc7b1f628550dc9f9fc4570c35b"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m1_30.png",
+      "width": 167,
+      "height": 203,
+      "rgba_sha256": "d89f70db99627df45f081d18f2295473caf880dac84e47bf46d1c084ae6a4d6f"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m1_31.png",
+      "width": 167,
+      "height": 203,
+      "rgba_sha256": "c4f87dde2d8c47517ea9da4aa8ad3cfc8b21cf4c732859388a2da83ddbf796bd"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m1_32.png",
+      "width": 167,
+      "height": 202,
+      "rgba_sha256": "14deb3a189aebbd9e8738f95cef4ea0f545d24856ac48f6c97c03d1fd08d663a"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m1_33.png",
+      "width": 167,
+      "height": 202,
+      "rgba_sha256": "2ecda3e8d40d50b17efa9df2119efde5c2eb771791bab78c53351023fdbeb3e8"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m1_34.png",
+      "width": 167,
+      "height": 202,
+      "rgba_sha256": "6d13ada5667ae2598adcfb05b9bfe8e2d1018d4a0165fb897636e6d0fc71a51b"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m1_35.png",
+      "width": 167,
+      "height": 201,
+      "rgba_sha256": "85e49408b5be14a23b4d70cfc41a9fb150e2fd0821394e5136e873e1b10e4f8b"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m1_36.png",
+      "width": 167,
+      "height": 201,
+      "rgba_sha256": "8168c9ff9296174b14655a43427c9740b80535e87fb4b7564334d2db755b6719"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m1_37.png",
+      "width": 167,
+      "height": 201,
+      "rgba_sha256": "fad273a396978698e6ac76c194307e1ee7a6b38686f794e2de1faea88059f8cc"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m1_38.png",
+      "width": 167,
+      "height": 201,
+      "rgba_sha256": "1f485f849ef1f114bb04937df9964c18602bc55d08f188b43d580a58a53a7383"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m1_39.png",
+      "width": 167,
+      "height": 201,
+      "rgba_sha256": "5e6164a01ac563c8401d15869f57a901099179bff514a95c7c3d79c784f670a3"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m1_4.png",
+      "width": 195,
+      "height": 225,
+      "rgba_sha256": "9c0fcbaf511b7743b10e768a76286af22165fda79e6c6d2c417145d44f86925b"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m1_40.png",
+      "width": 167,
+      "height": 201,
+      "rgba_sha256": "85e9134b79c2522d12828125543dbfc47bbb709eebc123e6ec2e005177e0230d"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m1_41.png",
+      "width": 168,
+      "height": 201,
+      "rgba_sha256": "8cc9901d628e2e103dd9c30db3bee5d2bb73ec96fdc6ac67e27ddcc2582d2783"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m1_42.png",
+      "width": 168,
+      "height": 201,
+      "rgba_sha256": "b8cb61f53f11d0df2dee7cb5e3b3330687632e184ba8b0162eeea8fc670615f2"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m1_43.png",
+      "width": 168,
+      "height": 200,
+      "rgba_sha256": "5b17f3518ce54d8c18d6bfd041421adb7624ad589e021f9b3df5d56a1df758e3"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m1_44.png",
+      "width": 168,
+      "height": 200,
+      "rgba_sha256": "68bf85b6a15137b1929ac7178b4e26cf9dc1940294c6ca786a1cc7c1313211ff"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m1_45.png",
+      "width": 168,
+      "height": 200,
+      "rgba_sha256": "a0a11b3a0cdf355d2fbac57a1f062689ac7c7de1ddadaf82ffd14c3435443bc2"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m1_46.png",
+      "width": 168,
+      "height": 200,
+      "rgba_sha256": "cb1c1dd1d4aeb67aca4723f5272819a454035a58e35cc600cbdd0580e8facf9d"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m1_47.png",
+      "width": 168,
+      "height": 200,
+      "rgba_sha256": "f1ba0291c761b700e32ed2e93dc0f32aab6ba85ff34845208b7e2cd5958f37bc"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m1_5.png",
+      "width": 193,
+      "height": 225,
+      "rgba_sha256": "d0c9286ff02fc1ff9d10dccff70ba4cbd8f85588ba8ebce1bea84f066bf5210a"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m1_6.png",
+      "width": 193,
+      "height": 224,
+      "rgba_sha256": "3220c8cb60e16a2a20fec57a84a2f04664a4c108ff537bb69841c633c9e546f6"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m1_7.png",
+      "width": 192,
+      "height": 223,
+      "rgba_sha256": "21424914727ddf03013bac88a3148d7f90f93041f429061320a7f7e85743be1c"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m1_8.png",
+      "width": 192,
+      "height": 222,
+      "rgba_sha256": "3c3af0df4acade39483f65c82dbaf04cdeb2cdff0c794ef1293925131e6fdb61"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m1_9.png",
+      "width": 190,
+      "height": 222,
+      "rgba_sha256": "464a37b5e8641da7766c2005d9baff6dd7c888173cd6414c0c7347f5e2b6b103"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m2_1.png",
+      "width": 168,
+      "height": 200,
+      "rgba_sha256": "21d1acc250eb5e75c3e8bd8256604bf7fe856cf61cdd5fd3974b78296ab134be"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m2_10.png",
+      "width": 161,
+      "height": 200,
+      "rgba_sha256": "c7e8b2f56a30ee1a968702cb97b4c3f240988554d0b3f21e6612570333805835"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m2_11.png",
+      "width": 159,
+      "height": 199,
+      "rgba_sha256": "c636cb2fd38e15558df7fdbf61f69eb66c7e029ce60255ada582d930687b7cbd"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m2_12.png",
+      "width": 158,
+      "height": 198,
+      "rgba_sha256": "6bd4b086be9e0fc7c10b7360f8da2b345fa5f888a909e3ab74cda9d128339d8e"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m2_13.png",
+      "width": 154,
+      "height": 198,
+      "rgba_sha256": "5e3aa5ce1e586ca60d2bd20962f2710cbe8153948580d797868c743ece8395ac"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m2_14.png",
+      "width": 153,
+      "height": 197,
+      "rgba_sha256": "c7bde9ee9a418ee759f00aa0173360c0f031ad553a62ab9a0df3be21b354e9a5"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m2_15.png",
+      "width": 151,
+      "height": 197,
+      "rgba_sha256": "8270accbcc0747ff5ae4cd72cafb0e9ecb46383da5be8b39774d81e807c30946"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m2_16.png",
+      "width": 148,
+      "height": 197,
+      "rgba_sha256": "af02823c0f51ecd95bf2fdc12f3a15ed2658e527552d5028807590d04e444917"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m2_17.png",
+      "width": 147,
+      "height": 196,
+      "rgba_sha256": "6b03fba8a704e28e00e2c92b0c4c2236d18d04baf3063862e0e350ef46152e67"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m2_18.png",
+      "width": 144,
+      "height": 195,
+      "rgba_sha256": "2c7d89b95f1b6a7ba665b731eb155dc48d2be039540313896e748e71fd094a85"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m2_19.png",
+      "width": 142,
+      "height": 195,
+      "rgba_sha256": "6cee29a82c733e65ac5083825709768e4d712c212e22eeba9aa80187cdddf198"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m2_2.png",
+      "width": 168,
+      "height": 200,
+      "rgba_sha256": "0211ac05f37ac07f98320e7ad95b00e9766c12ffd9daa83934682c6691c01464"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m2_20.png",
+      "width": 140,
+      "height": 195,
+      "rgba_sha256": "bca775c41f41c8077e1e5684ccfe98e2342031f862a8cfc3ef72456030ce8500"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m2_21.png",
+      "width": 137,
+      "height": 195,
+      "rgba_sha256": "54f9d28c740ce175c001fac0f699210e8b4ef145c2a8ed0d17bed12526769e21"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m2_22.png",
+      "width": 136,
+      "height": 196,
+      "rgba_sha256": "906f0667381bebf52392481bdeaed0eee86c039b4f1ba3412094f0a5bd7f8d9c"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m2_23.png",
+      "width": 133,
+      "height": 197,
+      "rgba_sha256": "285a9a360117c9814a1c5673f0511a10e618b91767d20364810ffc8c99bf9ecd"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m2_24.png",
+      "width": 131,
+      "height": 198,
+      "rgba_sha256": "6598659e24080c367a1c34e0d77eda374a6e997ce245dd45744216d2480b341c"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m2_25.png",
+      "width": 128,
+      "height": 199,
+      "rgba_sha256": "7319d1fa75642d70ef9e468c6694e15d60d8082bda531e343edb8538041dc127"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m2_26.png",
+      "width": 126,
+      "height": 201,
+      "rgba_sha256": "af399de585fcdd6c1bf1f536a7f2803a5aab1f8e0f2b350de361e154d50edd7e"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m2_27.png",
+      "width": 125,
+      "height": 204,
+      "rgba_sha256": "46d725e7c1ead7ca33f0cfafe03840d1a66fef8daf3376cc32475a566a20196a"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m2_28.png",
+      "width": 123,
+      "height": 205,
+      "rgba_sha256": "5b8a156525051a4a3a896ebec312e36061e702ac63df02ee608961d181e5db03"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m2_29.png",
+      "width": 122,
+      "height": 208,
+      "rgba_sha256": "c5cfb7a8b2def9b629da300aa146dd9ae59833a3487627ee58527b0f80f24b60"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m2_3.png",
+      "width": 167,
+      "height": 200,
+      "rgba_sha256": "9d2785044d5ac1a5406c9f192bd497b778f5755a21277ec75d91361c0120336c"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m2_30.png",
+      "width": 120,
+      "height": 211,
+      "rgba_sha256": "342e061fa2544f81be35823238e0ed758804fa4ff8b22b097d795e222b549b2c"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m2_31.png",
+      "width": 119,
+      "height": 213,
+      "rgba_sha256": "38ed4fcbfcb4cb7dfe1cf22f7cc7cb1e18a13599435d34ddd25a2ef0111cb18c"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m2_32.png",
+      "width": 117,
+      "height": 214,
+      "rgba_sha256": "712c417b47a594c96d09996801ed0926c899d54b48904bbcd6986823bca51f67"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m2_33.png",
+      "width": 115,
+      "height": 217,
+      "rgba_sha256": "ecf9f410ad35270cea32849a65dc7c92b4c5bd8218ce98171c657556da168416"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m2_34.png",
+      "width": 114,
+      "height": 218,
+      "rgba_sha256": "3116c0837d2c85c5ad96dd917cd9142348008fc42844ffcd5947597646c41ecc"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m2_35.png",
+      "width": 112,
+      "height": 220,
+      "rgba_sha256": "0efe50d114641ae6fca37f1b482eb88c8d02f03b3ee839ac80f25bc11739c34b"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m2_36.png",
+      "width": 111,
+      "height": 222,
+      "rgba_sha256": "92dae92934e2fb8e6f7619a989d7dcc010b855ae9bbbc49eebe3cf88a3ec7a90"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m2_37.png",
+      "width": 109,
+      "height": 222,
+      "rgba_sha256": "6c4e4270aa5ebc944fb673fc1e0d40bdf620ad8fb4f487e38d3e91f70c438e72"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m2_38.png",
+      "width": 109,
+      "height": 224,
+      "rgba_sha256": "f7d3c1df3c306e07ef96d2ca2e5bf845326fc6ff5c23916475aaf513d1e85ad6"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m2_39.png",
+      "width": 108,
+      "height": 224,
+      "rgba_sha256": "25668a5031e8e2f81ca61167e6a95a7a4d945c4d890fd4bec2db3102a102f395"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m2_4.png",
+      "width": 167,
+      "height": 200,
+      "rgba_sha256": "1e8495158eda951958786d0ded0b75cd7700cc32811bfc3c464242c23054ed5c"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m2_40.png",
+      "width": 106,
+      "height": 225,
+      "rgba_sha256": "acadcd4e06bddff714dc23d20b9352feb87b53dfb17f914382ffbfa8769ce6f3"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m2_41.png",
+      "width": 106,
+      "height": 225,
+      "rgba_sha256": "479aa01de5062432b74907323855846437dd1447865349b122c828986b8a38f1"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m2_42.png",
+      "width": 105,
+      "height": 225,
+      "rgba_sha256": "dbc5be721fcebaa14c6f3d4749ddaace3d95b85e0b5e82e5fe1dbed46f03fae9"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m2_43.png",
+      "width": 105,
+      "height": 225,
+      "rgba_sha256": "13ca3b7042742a3b4b33451902ca2a05bc5ce7ab9570ce96e43dd136836eed82"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m2_44.png",
+      "width": 103,
+      "height": 226,
+      "rgba_sha256": "0ebba71831a939a663766ed8ac5b6760649a2407801bab5695e1c14baec85b5d"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m2_45.png",
+      "width": 103,
+      "height": 226,
+      "rgba_sha256": "5c6510fdca42f7193c0018ea23939ff18438e0e5549cef78baa0b24a4cc82e9d"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m2_46.png",
+      "width": 103,
+      "height": 226,
+      "rgba_sha256": "3c86d3c6911ea35fb1bc58256517a913a1db02be2c0ecf07aa054e658fa64c42"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m2_47.png",
+      "width": 103,
+      "height": 225,
+      "rgba_sha256": "eb47beb8b6884093a65ca95d1dc5f22d16da51d14ed12108fd008f1bf3af6418"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m2_5.png",
+      "width": 167,
+      "height": 200,
+      "rgba_sha256": "c3691a56229eb3cb2912c74e3147d2cfee2d99803b10eb717ed62c5bf46ef11b"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m2_6.png",
+      "width": 165,
+      "height": 200,
+      "rgba_sha256": "c0b428779647ac2ca2f5ffcbcd87ae7da77a2c82cdd8ee92c168ec8514b096e3"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m2_7.png",
+      "width": 164,
+      "height": 200,
+      "rgba_sha256": "7d0ccefa2d96f2d3d0155f500267f0b8244c9714a0aad4382944f0efdd4be32b"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m2_8.png",
+      "width": 164,
+      "height": 200,
+      "rgba_sha256": "af9efe9747aa4c5deeb400e2f6b02005cb07517e16437cdf35b493e504755dbe"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m2_9.png",
+      "width": 162,
+      "height": 200,
+      "rgba_sha256": "e447b60b80a763179b6b05f85c8bb87a4b109ce4ba7e95e9b92a1bfd1a396fb6"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m3_1.png",
+      "width": 103,
+      "height": 225,
+      "rgba_sha256": "c2eda0ed5e742746f25ad93b44cc84feff3a0f2d410f18dfe2ba12ebc97c93bb"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m3_10.png",
+      "width": 119,
+      "height": 227,
+      "rgba_sha256": "ff650abb0505e9efaf9fcfc7c4044cd4418af6467e56740a12dc16dd7d8abf4a"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m3_11.png",
+      "width": 122,
+      "height": 227,
+      "rgba_sha256": "fb74c62e91c97df09b1612d9995cd0a50ea3f0a44ded8178529324ff7dc6e47f"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m3_12.png",
+      "width": 123,
+      "height": 227,
+      "rgba_sha256": "62a73bee45f0941fb0d0f82cb704378ad9711444a7b669fe2e86578beef2e827"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m3_13.png",
+      "width": 126,
+      "height": 227,
+      "rgba_sha256": "ce7477817334cea44d89b2cdfcc0ed6d6d906583543b59ee1cb6f9aff0550f3f"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m3_14.png",
+      "width": 129,
+      "height": 227,
+      "rgba_sha256": "ba629753a022a8011cea513a8783cab3c52743a4a57c88e90643132e3fb07681"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m3_15.png",
+      "width": 133,
+      "height": 226,
+      "rgba_sha256": "620dfe2b36b6a6bc69a104282153b4a737065d41d600fa54ed644511d6c0e844"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m3_16.png",
+      "width": 136,
+      "height": 226,
+      "rgba_sha256": "3c835226911c1e07dbbddccacedb93bfa92275f41c898723ebf1afd5d9a97b68"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m3_17.png",
+      "width": 137,
+      "height": 225,
+      "rgba_sha256": "377a96bc14ae3df2433e095e50b751123715b508c4fd76d9f70d1b13d1faa544"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m3_18.png",
+      "width": 140,
+      "height": 225,
+      "rgba_sha256": "616fbbebb5123f186deee7b9834e28b04d97b078bea093ee623ad69f47cd1331"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m3_19.png",
+      "width": 144,
+      "height": 224,
+      "rgba_sha256": "297439f86eced3ec4388a6ee0f7b4ac11216e6b2c69cdb9c6a744cc7c9f9cfb3"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m3_2.png",
+      "width": 103,
+      "height": 226,
+      "rgba_sha256": "1e6b9b1462acaee2033803d84e33cd651b5f3e166bd4b7e1939a29f2942071c9"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m3_20.png",
+      "width": 147,
+      "height": 223,
+      "rgba_sha256": "9c22a92a2375e534c7eafff768e749e3325509d3a3f87a78b6827b3c8b6349e4"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m3_21.png",
+      "width": 148,
+      "height": 222,
+      "rgba_sha256": "73e053bd003784215937bfb6cc580749f9cee1212f50ccf70cbe80975ed8e42d"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m3_22.png",
+      "width": 151,
+      "height": 222,
+      "rgba_sha256": "419c9fedc21ba53c16ae005806971f702fd02b7e2ce34340cf8d053dbc2e19d5"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m3_23.png",
+      "width": 154,
+      "height": 221,
+      "rgba_sha256": "537380543db36d198f6c22dca0592f3a94ba63ed3f9cbe20d35698ba6fc363e4"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m3_24.png",
+      "width": 156,
+      "height": 220,
+      "rgba_sha256": "6995876e173275b1c92e2cc0ffa62d9dd5e42cf1c2755f9bcad001b1827dd53f"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m3_25.png",
+      "width": 159,
+      "height": 219,
+      "rgba_sha256": "0d6eb722f2661f38c44d2efbb27d74a2ab6a57e2e525290dd3e85fa219e94bef"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m3_26.png",
+      "width": 161,
+      "height": 219,
+      "rgba_sha256": "31eb818ad3414e38b72931e331f13475c8deb5d8741137663c25a27a9d265b6c"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m3_27.png",
+      "width": 164,
+      "height": 218,
+      "rgba_sha256": "542741e3bee22d24df93779ad72469c4a59336f74ad5e3dcb4b30aad0a572564"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m3_28.png",
+      "width": 165,
+      "height": 218,
+      "rgba_sha256": "fb4484da95d4271e8d76bf9a9d33cd287a197c6cb5efb2e0c1d66148121bfd71"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m3_29.png",
+      "width": 168,
+      "height": 217,
+      "rgba_sha256": "a1576e7e33f3e904111a588f2fcc707f593d883ff82851f0882f5fd5414a95bd"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m3_3.png",
+      "width": 105,
+      "height": 226,
+      "rgba_sha256": "0b964397561e7bf7b66a2a2d736445e07fedbb48ccd15993dfd306507477e717"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m3_30.png",
+      "width": 170,
+      "height": 216,
+      "rgba_sha256": "66cfb60068857deabd72e2cf2f0046f98ea9a8e63cd312f167d2aeb821bc13a3"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m3_31.png",
+      "width": 173,
+      "height": 215,
+      "rgba_sha256": "541e63f4ce01393280cb49b821343fe2f30d1df26b775c863988d3f522705a62"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m3_32.png",
+      "width": 175,
+      "height": 214,
+      "rgba_sha256": "13245488d2cda299db7dcdde0a888bce0eb346b47003575bc6a085bd9c9ac74e"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m3_33.png",
+      "width": 176,
+      "height": 214,
+      "rgba_sha256": "3302cc96a61ab91b1a22fd147ad9c29e1028635d7a52472108bda8610ee52a98"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m3_34.png",
+      "width": 178,
+      "height": 213,
+      "rgba_sha256": "c71c9351eff5f0ce6e577db1ce777c6378ceae59668dff293af07d4998f0cbc2"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m3_35.png",
+      "width": 181,
+      "height": 212,
+      "rgba_sha256": "a1f31ea683ea55c99ff45d1ef9e31762eb3e152d8f756962973e5b792ecf9ab6"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m3_36.png",
+      "width": 181,
+      "height": 211,
+      "rgba_sha256": "d58c69c944439dc23096730cc046dbcafb2717f9a4c730fab9ca5b67a433aea8"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m3_37.png",
+      "width": 183,
+      "height": 211,
+      "rgba_sha256": "e6c27f5f501e34a3b4f5a7a23ece340011f3256f45ca76190ec4bc121710d31d"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m3_38.png",
+      "width": 184,
+      "height": 210,
+      "rgba_sha256": "f3c3048700db9a2c0a3758196f96ea55b1695196885a624b1883dcc96e073e21"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m3_39.png",
+      "width": 186,
+      "height": 209,
+      "rgba_sha256": "b6bb381cecee969c385d36012103a4caf8c123b7856730441083df05b47b7698"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m3_4.png",
+      "width": 106,
+      "height": 226,
+      "rgba_sha256": "81e9aadd1fea024e1f19678c03ad9f8d5dd03d652c9a21f1ff40ad17eb837ca0"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m3_40.png",
+      "width": 186,
+      "height": 208,
+      "rgba_sha256": "55437d51ac715cc97a7c7aad0ee0ec6a7de963ca51473bcb25bd3220dd162dfb"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m3_41.png",
+      "width": 186,
+      "height": 207,
+      "rgba_sha256": "24a8d2e996d8c693ffc051e63dc2809d0d7439e24589261a0283d4b00aab1174"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m3_42.png",
+      "width": 187,
+      "height": 207,
+      "rgba_sha256": "5cb091cfa2bf78c1870dc45ddd8324b8c115fc74cb3089f16b80d80cd4d4effb"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m3_43.png",
+      "width": 187,
+      "height": 206,
+      "rgba_sha256": "f8960c859846a51c268e03d3b51a4a557d157601b4af93e12875d0bc07e67b22"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m3_44.png",
+      "width": 187,
+      "height": 206,
+      "rgba_sha256": "e037e8ec9397fa125c08a3df6f989ec4db4525bc551e19a7cf2e28a3f47b1989"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m3_45.png",
+      "width": 187,
+      "height": 205,
+      "rgba_sha256": "15627f93f1a03052cc15831d4ea65efc301a53bb7aeea30aed989c643dbd1fa5"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m3_46.png",
+      "width": 187,
+      "height": 204,
+      "rgba_sha256": "e5755702efba446d74980cee6ed4bf58b877e542585ea9dc211d2003be61551a"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m3_47.png",
+      "width": 187,
+      "height": 204,
+      "rgba_sha256": "c6184422ad85dd01d08de176061d50ffddec6413d827a5f1a04f2d02f7dca2b9"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m3_5.png",
+      "width": 108,
+      "height": 226,
+      "rgba_sha256": "3f97c1aa7522da14365bdbf777d2e68d60b601d23f694a6cfe94f5f470373dc1"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m3_6.png",
+      "width": 109,
+      "height": 226,
+      "rgba_sha256": "19b9d9ff055b99fe3a6a93e67dff68bffabb7af318dd12233f3a5c9669de859a"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m3_7.png",
+      "width": 111,
+      "height": 227,
+      "rgba_sha256": "c1761af7011d3956b9853d0577783573c0a2fe5b2d97916ec223970b0bdd9dee"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m3_8.png",
+      "width": 114,
+      "height": 227,
+      "rgba_sha256": "33602cd242517131bc8491164842c99cb037327f28b9a6dbd2397fea2098da33"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m3_9.png",
+      "width": 115,
+      "height": 227,
+      "rgba_sha256": "74be48f18d77f7d8bfe3e69feef9cd1e6428cf6af8b43a637369c5be043be1c9"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m4_1.png",
+      "width": 187,
+      "height": 204,
+      "rgba_sha256": "0e0b5a96d532d0471650db0967a2b1d9e206441a03aead92c467e3fe045e1ce9"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m4_10.png",
+      "width": 192,
+      "height": 201,
+      "rgba_sha256": "c10eb56a0bdf2de89bcadf01a4b0e50524025ac259e7e312bff1703ae33bd61a"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m4_11.png",
+      "width": 192,
+      "height": 200,
+      "rgba_sha256": "b00c090babc55280b4bdd73e1077c4c6f1c1bc30fad2e71eb26ec11d46799c99"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m4_12.png",
+      "width": 192,
+      "height": 200,
+      "rgba_sha256": "10216fed5bb6223788680d4d61dd82be75801459544ed6fc0e3d92a1a8043bb9"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m4_13.png",
+      "width": 192,
+      "height": 199,
+      "rgba_sha256": "3915b0abd52307280411351d70ea9516a23bddda82a939269c14d279cb5ef63d"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m4_14.png",
+      "width": 193,
+      "height": 197,
+      "rgba_sha256": "263acf4859fd2c69c4c793532fad997469085065c7c09fa2faefdde2790fa2e5"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m4_15.png",
+      "width": 193,
+      "height": 197,
+      "rgba_sha256": "6344e4f60695f74016328a8b9b5d44b9335d49ef900e62a8acf9b4ca501c0226"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m4_16.png",
+      "width": 193,
+      "height": 198,
+      "rgba_sha256": "d79baa6bac299dac46fc5611ddc6cca819f9260ed2ad956c2faf9ca86b56a1cd"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m4_17.png",
+      "width": 193,
+      "height": 198,
+      "rgba_sha256": "a17cd4c4ab0fbe24054536e6925ca4ccdd3d94b7a6d6e746d6352bfeae21b5f9"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m4_18.png",
+      "width": 193,
+      "height": 199,
+      "rgba_sha256": "902b5c50e8e2fd3a1f95c86ab362e63bf27277f1efbbd8b92eed1dc868db0109"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m4_19.png",
+      "width": 192,
+      "height": 200,
+      "rgba_sha256": "6b49b057fc0ea36c5f713bbbf579edf9b76ac26bb7a5b2ce1b1c3dc45e77c161"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m4_2.png",
+      "width": 187,
+      "height": 204,
+      "rgba_sha256": "090042bce348a0295c061a4ddc655c34a26277ca8e96f91fa2abc9d4ede9cb5f"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m4_20.png",
+      "width": 192,
+      "height": 200,
+      "rgba_sha256": "af94583aa89f34106ef80e698b4205a39180aeef0b786f3dbbfc974a5d002b63"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m4_21.png",
+      "width": 192,
+      "height": 201,
+      "rgba_sha256": "3a7e929b288dc7b74b81bcfa28e9434e56b19f062b125aa523e2b174e71b241c"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m4_22.png",
+      "width": 192,
+      "height": 202,
+      "rgba_sha256": "57e565a13820d8863a3e1be9420d73186ed7a4d585b74c9e2c04a78ebf1e3f81"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m4_23.png",
+      "width": 192,
+      "height": 204,
+      "rgba_sha256": "249041ebec6bb1ba482f476c6dd42286d404d7e6bf428006ac60782b28a01c3e"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m4_24.png",
+      "width": 192,
+      "height": 205,
+      "rgba_sha256": "10ca0fbd0bd0212da2b2c5aabd83285c343b21641d65a280931cc958e8952c84"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m4_25.png",
+      "width": 192,
+      "height": 206,
+      "rgba_sha256": "c6f6b111dc7a22e433bb2b459654a91adf9b67ab8c5eec51a5a6ea07d023723f"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m4_26.png",
+      "width": 192,
+      "height": 207,
+      "rgba_sha256": "71b544b95f1cce4d8f36cfe2b399bcbe6d79f43309875a266bcaf5ee3dd530bc"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m4_27.png",
+      "width": 193,
+      "height": 209,
+      "rgba_sha256": "70ff6a7570c0c2cabe3f789d554c16da2701ff811d96a15422cfe3e8a65d696b"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m4_28.png",
+      "width": 193,
+      "height": 211,
+      "rgba_sha256": "4665804f47c576e0b8a8214a5dbd2798d309fdc5f6d716455a50c4307344e8fb"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m4_29.png",
+      "width": 193,
+      "height": 212,
+      "rgba_sha256": "967f021fdba9f8de5a6ae0c8b7b560d1e6520348b70a1c74c7ff4050fe1dbb87"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m4_3.png",
+      "width": 187,
+      "height": 204,
+      "rgba_sha256": "6a4d266ce6bfb6b5d66010ffd5cbe56944d662014f2a323610442eaa6ed2638d"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m4_30.png",
+      "width": 193,
+      "height": 214,
+      "rgba_sha256": "9a898600ed9874c385e0c79f3d2964520e62be821cd2aa07199c1f222b225971"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m4_31.png",
+      "width": 195,
+      "height": 215,
+      "rgba_sha256": "277cfcb60178eeb238b9a3abcae51416e8af217cf5817f24418a39d4270284d9"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m4_32.png",
+      "width": 195,
+      "height": 216,
+      "rgba_sha256": "ceca135a74e7a64aaed88ba86a3d1a5e0d2a1323b39c6e183672c5aca01490d4"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m4_33.png",
+      "width": 195,
+      "height": 218,
+      "rgba_sha256": "bb910850f34cbe5623545a968d6347cde679a74c72e73347f369d8e2547753ec"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m4_34.png",
+      "width": 195,
+      "height": 219,
+      "rgba_sha256": "aaa2f38822ccd4cfc60e7df4a2f3c03e4e48a258b6b550bad5f1c1d4ed32887a"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m4_35.png",
+      "width": 197,
+      "height": 220,
+      "rgba_sha256": "c42d2813cba8940b918d155ac933d564dc58ce8039254b9d803e2bb7bf6d82ae"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m4_36.png",
+      "width": 197,
+      "height": 222,
+      "rgba_sha256": "1c5ec96fcb3f215fa0049abeb2e3e6ab56af9b0c5fc145cea60e48bd500cd0ef"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m4_37.png",
+      "width": 197,
+      "height": 222,
+      "rgba_sha256": "d3a581c31d7eeeafdbc4276e2dffe64225ceb65696aabea51cccb7b873fb1827"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m4_38.png",
+      "width": 197,
+      "height": 223,
+      "rgba_sha256": "a6634adc62f8503f89e0a854db065cdd9ab5d457fee06c5eb4bfcd3cf94ce684"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m4_39.png",
+      "width": 197,
+      "height": 224,
+      "rgba_sha256": "3421a97cc09ce943d2a4f83974ab8cf532ac4ec10ac5fb0480b6520222d7e16e"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m4_4.png",
+      "width": 189,
+      "height": 204,
+      "rgba_sha256": "1f47ef64f26449ff2f31c68c2953c38dfd3715b879270632214843add84486a4"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m4_40.png",
+      "width": 197,
+      "height": 225,
+      "rgba_sha256": "993d713e83ea55085aa539110a1454b35d07a6e643c8140690521502fe32a1c2"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m4_41.png",
+      "width": 197,
+      "height": 225,
+      "rgba_sha256": "0ed5b4823e5ce6d150fe9348a6ca1bac9b041ef5445c325ccfb0b29ac5709357"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m4_42.png",
+      "width": 197,
+      "height": 225,
+      "rgba_sha256": "0cdc3ba586699b0976bc8340551542fa5ff016b3274feb4af2f6e14bdb1b490f"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m4_43.png",
+      "width": 197,
+      "height": 225,
+      "rgba_sha256": "5e5040ddfd40d5becfa193179524084e426a51af5603181c63ed4a8083eb05eb"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m4_44.png",
+      "width": 197,
+      "height": 225,
+      "rgba_sha256": "5848d783af73e855f9bb984021e51e8b68e3d5e06f16742919917e64642866ef"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m4_45.png",
+      "width": 197,
+      "height": 225,
+      "rgba_sha256": "63b8e0bb792f730a7d96200796bf8ad8e444c58690d379f280c5b17f690f0925"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m4_46.png",
+      "width": 197,
+      "height": 226,
+      "rgba_sha256": "7d34d61c93cbd7777c774e02b4492348877705d84428de16008d38ceb9a1ae98"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m4_47.png",
+      "width": 197,
+      "height": 225,
+      "rgba_sha256": "e488cf70df068a85a893a6b77e3c34736bbfaa676b81f36e637130e0a84b612a"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m4_5.png",
+      "width": 189,
+      "height": 204,
+      "rgba_sha256": "a86e88b596b97d2c10ddca13769099ecd3839372520ff4ef892b760f7350f1ba"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m4_6.png",
+      "width": 189,
+      "height": 204,
+      "rgba_sha256": "6d098d43b650b329e95524a578d09e55c4a4b2bdccd1338f614090d48f4766d6"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m4_7.png",
+      "width": 190,
+      "height": 203,
+      "rgba_sha256": "59b57b589b92b46017a0b379aca49a241405f74e698d6eee3894000814863c17"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m4_8.png",
+      "width": 190,
+      "height": 202,
+      "rgba_sha256": "76a51efc4cfc6a9f36168ecb1f65dad47132deb5a61b003e2064167a5a467a7f"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m4_9.png",
+      "width": 190,
+      "height": 202,
+      "rgba_sha256": "5c76ff93867b3997a3e3022d6c82fca68e261755b2b0e5fc0c549843e204744c"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m5_1.png",
+      "width": 195,
+      "height": 225,
+      "rgba_sha256": "a7e4db37dce641ae90fcc0a9dbb20caeac763b7cc955d7986ea69fb032c7fd2d"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m5_10.png",
+      "width": 197,
+      "height": 227,
+      "rgba_sha256": "b9bf30ea924d487ee85bd54917d7570fd4ef3258437ef3185fcc9745ec2532ba"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m5_11.png",
+      "width": 197,
+      "height": 227,
+      "rgba_sha256": "ed876b12f046f7f887e2d69376f34fb2daca0670a9ea5fb9a7a006f4b792b264"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m5_12.png",
+      "width": 197,
+      "height": 227,
+      "rgba_sha256": "ba0b6110138e867857928b7509003df696f559e6ac3a85eb12bfb7886573fa9d"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m5_13.png",
+      "width": 197,
+      "height": 227,
+      "rgba_sha256": "a6e511dbe20a46d7ff9f2a40d861f2ff85ad2e5e0123013f6a6b6317e2870cfe"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m5_14.png",
+      "width": 197,
+      "height": 227,
+      "rgba_sha256": "a8488b86486dda702a39f1abddfdb8eaf8a79ec2875fc983d7efd5b034a597c2"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m5_15.png",
+      "width": 197,
+      "height": 226,
+      "rgba_sha256": "6f36068067718aeac922cb45858ca4d06d17f95dc90ac7bcfd894fe85255e0d0"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m5_16.png",
+      "width": 197,
+      "height": 226,
+      "rgba_sha256": "870b7890073730285cb77d1bb71265409b77c4562008687266bcbefb9a9fa198"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m5_17.png",
+      "width": 195,
+      "height": 225,
+      "rgba_sha256": "ba580f80ae5db6db81cfa1abe539febac03d1fd77f7dda523bec85099d3f8a75"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m5_18.png",
+      "width": 195,
+      "height": 225,
+      "rgba_sha256": "33309d66b0e9b51a6d3aefc9553daaa8f49b955ddcb153f79acd8165e58465d4"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m5_19.png",
+      "width": 195,
+      "height": 225,
+      "rgba_sha256": "c44355b790cf23b9c1dbf8f74a39ae5f4ddaa71465cebcfb03ce75731107d31f"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m5_2.png",
+      "width": 197,
+      "height": 226,
+      "rgba_sha256": "358cc99d20d7acc1ef1031b15fb4f6382343865e6551ee4082572c768c12aa85"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m5_20.png",
+      "width": 195,
+      "height": 224,
+      "rgba_sha256": "2f4d99fb5311797bcc2afd8567ce93ef6894c6868d3aa5348840a32f06c2b9bc"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m5_21.png",
+      "width": 193,
+      "height": 223,
+      "rgba_sha256": "a348c63cff13d8185cc83e9e3dda6d01684ebd9f705238b07a2cca2da1b054f6"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m5_22.png",
+      "width": 193,
+      "height": 223,
+      "rgba_sha256": "0f57ff89580b9c96884e906fdfa23c88ecf36eb213e55e3ed6b9993d6f590ff2"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m5_23.png",
+      "width": 193,
+      "height": 222,
+      "rgba_sha256": "465c5d6164d8a379116e587f08ae4f7d3c368e67df0d8dcc640f9fdd569b4e0d"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m5_24.png",
+      "width": 193,
+      "height": 222,
+      "rgba_sha256": "2cf1ba333a6dcbafabaa870ee04d97c7a90aa5c576c2e723fe6e09a1ac652903"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m5_25.png",
+      "width": 192,
+      "height": 222,
+      "rgba_sha256": "4a1aaca582086155af2ee1d3b6706a0fee18503ddac815366a7f6583f3189881"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m5_26.png",
+      "width": 192,
+      "height": 222,
+      "rgba_sha256": "7f8120b3ef8f5d3c213cd3cc2c34b2a242974b26135b6445696266f860253517"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m5_27.png",
+      "width": 192,
+      "height": 221,
+      "rgba_sha256": "6c63c30be3c52dab747d1c02e72fdd27de5c8161aac7cc47c7835c46dadca053"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m5_28.png",
+      "width": 192,
+      "height": 221,
+      "rgba_sha256": "3a8e5a16f5387d9ea787c99ae708c01c16e61cafb3d2769176c7009a2f31fe33"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m5_29.png",
+      "width": 192,
+      "height": 221,
+      "rgba_sha256": "8a3a43e6a8ee905a0913a81ff01e0586553569f8511892f3444bc174b2513c36"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m5_3.png",
+      "width": 197,
+      "height": 226,
+      "rgba_sha256": "3765861e4be81cf4ba07c7082f5e70042961069be9a932500dfb627ebe2e9fd1"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m5_30.png",
+      "width": 192,
+      "height": 221,
+      "rgba_sha256": "90e23d07b58c6866c2d4de027a4bec23067c3372ab78cbfaff5b6cd56d999ab5"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m5_31.png",
+      "width": 193,
+      "height": 220,
+      "rgba_sha256": "04c8cc1dccdfed6d18e87bb6159f10f23e1c0bc207450990403e87db9270a46d"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m5_32.png",
+      "width": 193,
+      "height": 220,
+      "rgba_sha256": "aa4b751482b8042d1b2730aab114c96cd2ace24c64f44e625c34664e0b054c3c"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m5_33.png",
+      "width": 193,
+      "height": 220,
+      "rgba_sha256": "f606ca10d64a0f7bffea50d3567331cc5e17f50129e3da47ea8a0b8dd099f347"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m5_34.png",
+      "width": 193,
+      "height": 220,
+      "rgba_sha256": "6a92f5cbee759d79272d60f6206c780232ddec6e513e15f7c9379907e70ff8c8"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m5_35.png",
+      "width": 193,
+      "height": 220,
+      "rgba_sha256": "9d0a78f52f91d6a4e163d476aa23dcee933e9b75bfda480594ec4bf150eff573"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m5_36.png",
+      "width": 193,
+      "height": 219,
+      "rgba_sha256": "271feefa54cd0b038a033b94e1a4586470ceed9c35433c056d469db840bb61e7"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m5_37.png",
+      "width": 193,
+      "height": 219,
+      "rgba_sha256": "c91d745e95879caf9d954771ddd23e40002a742b6ea10f1b8b567b6f04f18eb8"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m5_38.png",
+      "width": 193,
+      "height": 219,
+      "rgba_sha256": "2855cbfdc96981fa7bc46c341c748868d481461451c3428f890c65357a70b561"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m5_39.png",
+      "width": 193,
+      "height": 218,
+      "rgba_sha256": "3330974bd7d054a4622cb34b69397e20296c3258044c712375a63ffc9c9bff25"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m5_4.png",
+      "width": 197,
+      "height": 226,
+      "rgba_sha256": "ca170a0f7321c9fb9e53b2c78c793351221e2410be62403057a57097652a7470"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m5_40.png",
+      "width": 193,
+      "height": 218,
+      "rgba_sha256": "ae12bbbb2b34fac1ea3a656798d3842d88125d7eb1886a895c031d3d50bec8d3"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m5_41.png",
+      "width": 193,
+      "height": 218,
+      "rgba_sha256": "e7da287879fc55bdfaf1a071e044d1148068ad255703be1c366224e0c72c2fd7"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m5_42.png",
+      "width": 193,
+      "height": 218,
+      "rgba_sha256": "38472bad6c38cbd24f624be331e0dc4f1583832df71ed884a2d673e0a6f2c66e"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m5_43.png",
+      "width": 192,
+      "height": 217,
+      "rgba_sha256": "c15ebff820fceef1acbe9eb7c2307b40835ff4f5a7df7f1fa1f05898740efb10"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m5_44.png",
+      "width": 192,
+      "height": 217,
+      "rgba_sha256": "ee84e90f6f4e3577fdbd4aa4cd278610caea6ec9562bc6fe54662e1310ec3d1f"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m5_45.png",
+      "width": 192,
+      "height": 216,
+      "rgba_sha256": "6647e91ca91cc217de250c82ae59a73f12e1b01e975f778bd561bfe6ad8ff8d3"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m5_46.png",
+      "width": 192,
+      "height": 216,
+      "rgba_sha256": "9875edc7bce20baca0af2bb3eb0634aed009a6adf2cd70cb425bf93bab84abe0"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m5_47.png",
+      "width": 192,
+      "height": 216,
+      "rgba_sha256": "876d941e7e259d61d8352a13e526d2073d2407fdc307485949f225736ca85e66"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m5_5.png",
+      "width": 197,
+      "height": 226,
+      "rgba_sha256": "d2643c2e165c98e3d52d227fdc87d51e91024cbd77ddcc510ada5860c6935a15"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m5_6.png",
+      "width": 197,
+      "height": 226,
+      "rgba_sha256": "561e1699f6d6c8ce12b146d499a3e6e0b1068e1da2d66620aec8800d936a00ba"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m5_7.png",
+      "width": 197,
+      "height": 227,
+      "rgba_sha256": "12c7427e3e2fdeb455432cbcc30667b6f0e67003e8350979c1e0db9a197f2505"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m5_8.png",
+      "width": 197,
+      "height": 227,
+      "rgba_sha256": "0ac88c195784f76bc8afece4019253e0d7cd58a8b398dfb69c7830bb3011813e"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m5_9.png",
+      "width": 197,
+      "height": 227,
+      "rgba_sha256": "1f1c0b8c4d686b22bfe733a1948a86f29d2f2987816be6eff71e1a4ee0580b3f"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m6_1.png",
+      "width": 192,
+      "height": 216,
+      "rgba_sha256": "ad99a19851f6314dd72befbe2b7f5e52b7ccc204580ba6b90022920d5247475c"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m6_10.png",
+      "width": 192,
+      "height": 214,
+      "rgba_sha256": "9642f80aafbdee176503630d2593996ee61d4ee8b60399e355ff5144bdbf786a"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m6_11.png",
+      "width": 192,
+      "height": 214,
+      "rgba_sha256": "c19e8cceda02506db5aa510928c72fa1d4edcaa9cf1819f68c38caa4aa483aa8"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m6_12.png",
+      "width": 192,
+      "height": 214,
+      "rgba_sha256": "822e2019a103b9690b1ccf7ffb412466f9c492e6a431a7553ba4098ca973564a"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m6_13.png",
+      "width": 190,
+      "height": 213,
+      "rgba_sha256": "099f51394742d0e85afe2e7be5efb8f79c5900f8d384e6540987d9493fca7c4f"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m6_14.png",
+      "width": 190,
+      "height": 212,
+      "rgba_sha256": "b7003c92e884fcf0ec4eb966491e8a761d61e6a7d6731bb01d2efafa12f7d42b"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m6_15.png",
+      "width": 190,
+      "height": 211,
+      "rgba_sha256": "4dfe6dbbf2f3041f450474b992552977c9b95447cc164579cfae59ba25572a14"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m6_16.png",
+      "width": 189,
+      "height": 211,
+      "rgba_sha256": "360b60394f4ea9713e485a6d748d14713a89934f8c5535bad77a505608d3361d"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m6_17.png",
+      "width": 189,
+      "height": 210,
+      "rgba_sha256": "4a6e708c154b80c553d3b5fb768d12d2c231fc2b8a39c80a32adf7acb50326af"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m6_18.png",
+      "width": 189,
+      "height": 209,
+      "rgba_sha256": "fd9c9d29980ab28d9db2a7e6954d6ba45300de1e1db195acd97ba20e50beb41d"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m6_19.png",
+      "width": 187,
+      "height": 207,
+      "rgba_sha256": "7844550a03d38e061cc295cd55c4df033ff5a2d4c934005f748acf70e0636ec3"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m6_2.png",
+      "width": 192,
+      "height": 216,
+      "rgba_sha256": "72eb7a82dde995044e370e153a53082fe4a1e54b09e4b2ab93b7d11608b5a356"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m6_20.png",
+      "width": 187,
+      "height": 207,
+      "rgba_sha256": "232a69a737cad6502ac494612ed081c01a0ba852b1a814c56fe85ee03b6b5d49"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m6_21.png",
+      "width": 186,
+      "height": 206,
+      "rgba_sha256": "9a45e6d1d125b1099d5b36f3898b0feefd85a755cb002d135e2604dd5faee1a9"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m6_22.png",
+      "width": 186,
+      "height": 205,
+      "rgba_sha256": "3c2a24da1624c77aef42b22b0890e8825064cd8c7d9e427d8fd7d49952e05856"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m6_23.png",
+      "width": 186,
+      "height": 204,
+      "rgba_sha256": "c4fcca6d61f93d5649954a7bf090d05fff98e16b18178c0063193862335686ad"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m6_24.png",
+      "width": 184,
+      "height": 204,
+      "rgba_sha256": "1db815139285906cd18b5389f2be755e52ed16af40cc6527a578a3a6ac68bddb"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m6_25.png",
+      "width": 184,
+      "height": 206,
+      "rgba_sha256": "5e2ad9dea0450c2efaea45d79b9da36483694aa7b670365245278d6ce2155f6a"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m6_26.png",
+      "width": 184,
+      "height": 207,
+      "rgba_sha256": "db9d4261a2c8128bc984dec3acd8b36339ad478c57c6c08e24f89f35b9b2d3cc"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m6_27.png",
+      "width": 184,
+      "height": 209,
+      "rgba_sha256": "e37eaad4e2abd2588648d01b5f772c351bb538774d7ab73818369dccf081dd81"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m6_28.png",
+      "width": 183,
+      "height": 210,
+      "rgba_sha256": "d2330bac0d764a43055657d62e3ce459bf472d8c456e514c03677d3d33e73b86"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m6_29.png",
+      "width": 183,
+      "height": 211,
+      "rgba_sha256": "27ce882a45974eca9325cdf4940551d081d919760677bcfbfcde019f9f3c5502"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m6_3.png",
+      "width": 192,
+      "height": 216,
+      "rgba_sha256": "3d72239b83c498ce930fe63e758a2e27eca19b53d8bc3ff382d8053cab0d8fb0"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m6_30.png",
+      "width": 183,
+      "height": 213,
+      "rgba_sha256": "bee56d22b587198a11c127a028386c567037b64f6527914f179e16f3b943b293"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m6_31.png",
+      "width": 183,
+      "height": 214,
+      "rgba_sha256": "97aee47a28150d2661e32568f0d53e281710de27e69170513f631b74f0c4104a"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m6_32.png",
+      "width": 183,
+      "height": 216,
+      "rgba_sha256": "36fd4e2f6e47a5f473e1ccd5aecae307271ef4c748753250c729a80b445fd71f"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m6_33.png",
+      "width": 183,
+      "height": 218,
+      "rgba_sha256": "3632ce496b35769a055ae53aa768966474e50bf52bc32adabf1cfbfbc6704095"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m6_34.png",
+      "width": 183,
+      "height": 219,
+      "rgba_sha256": "60639819b3f198a6aee20ccbe22b1be7f59387405ae8fe63bba9e20261527eb7"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m6_35.png",
+      "width": 183,
+      "height": 220,
+      "rgba_sha256": "295bf8f672bb150ea902d5eb77699f934ba770c6b95c565ef99fac05ae988e91"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m6_36.png",
+      "width": 183,
+      "height": 222,
+      "rgba_sha256": "d441b1c1937ff4a0f1b1ae2296c07194d18fadc83bc0d6190ccdd42d853a7157"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m6_37.png",
+      "width": 183,
+      "height": 222,
+      "rgba_sha256": "8ec42cc4524dd647bba2272dbabb9ec2c77aecad1b2e87cad96b1987b1f42fdf"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m6_38.png",
+      "width": 183,
+      "height": 223,
+      "rgba_sha256": "5df5f606741e4876bf35808c7cc9b940975e7714f53168101c9f59d475e79ce1"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m6_39.png",
+      "width": 181,
+      "height": 224,
+      "rgba_sha256": "45cff8a5ea3ef70ed31e74d1288c5e9fc1d81d93089a5deecef4d48ba538e073"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m6_4.png",
+      "width": 192,
+      "height": 216,
+      "rgba_sha256": "360087377d326cf7b159a31a029fa088ab95f8e2e3b57834252595cfda6e1adc"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m6_40.png",
+      "width": 181,
+      "height": 225,
+      "rgba_sha256": "c462d591e4be41212a73bf1cd4480582a8c23a70ea53549f114479ed67527f42"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m6_41.png",
+      "width": 181,
+      "height": 225,
+      "rgba_sha256": "401c6252af63e58c95dbc0143555581964b7116793f5bb1b19c8bfabbb3ec3c5"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m6_42.png",
+      "width": 181,
+      "height": 225,
+      "rgba_sha256": "49cbb3431529b33fd32c6dc15018b3694687538ef64f8131c130394eb59334d7"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m6_43.png",
+      "width": 181,
+      "height": 225,
+      "rgba_sha256": "ff7e2c3bc8335f34c35a9ca6dca63bee1053bbd2b11d78bd49d779cf1c5e6e98"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m6_44.png",
+      "width": 181,
+      "height": 225,
+      "rgba_sha256": "b436818b5d129b26486739b86cad1c3bf73e44135486d347440d7808e8cd6357"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m6_45.png",
+      "width": 181,
+      "height": 225,
+      "rgba_sha256": "0ab8ad23c09e7a4fa6abcd5b8f12d5ebc54cb949fbf10b5ca6175acf19a70f78"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m6_46.png",
+      "width": 179,
+      "height": 226,
+      "rgba_sha256": "52ac2de43a18786fcb88bf1c80206b445b9390981fb507ea0ab6e0be765d4ad1"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m6_47.png",
+      "width": 179,
+      "height": 225,
+      "rgba_sha256": "bd10593a46a19874670ad5989450dd90a1230a3ffdd81578c66e7a2c22d45401"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m6_5.png",
+      "width": 192,
+      "height": 216,
+      "rgba_sha256": "c5b6a7701343a0fa199fdb00c00357a9f44adc499c0326de275094c0f87063bb"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m6_6.png",
+      "width": 192,
+      "height": 215,
+      "rgba_sha256": "3c39def40b479ec1bf620189981b1897aeab3c02aa01b8e2f1a6d3c3e04ce7cf"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m6_7.png",
+      "width": 192,
+      "height": 215,
+      "rgba_sha256": "3f85a9edc8ddd4c8a3a9c473c0ce904536c8c28d10e74a1036230f622c10b272"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m6_8.png",
+      "width": 192,
+      "height": 215,
+      "rgba_sha256": "14177554497439bf19787c00d9dde0889fc94bac67013a147c8d5ef4c29a8e88"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m6_9.png",
+      "width": 192,
+      "height": 215,
+      "rgba_sha256": "a1035ec365465bccd75c5d3785b5745f84846df33a3fdf8bb899c2aec8da883d"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m7_1.png",
+      "width": 179,
+      "height": 225,
+      "rgba_sha256": "d61d6fdf30d6d6dd48035d47459bd7aad6373d9335e26779022055e337781d6c"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m7_10.png",
+      "width": 184,
+      "height": 227,
+      "rgba_sha256": "50e8dc3031b635c4afb0cf27fe24e521863d6c2993d7a785aeb1708b2b199b73"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m7_11.png",
+      "width": 184,
+      "height": 227,
+      "rgba_sha256": "f38bfecd6b7a4877c68dc4bea259657ade9c1d1e5f746894ac93d314c789b668"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m7_12.png",
+      "width": 184,
+      "height": 227,
+      "rgba_sha256": "2997fb4f5d5494bad00e992642647c2d32f06d4daf00ec7fbbded23f5320eb8c"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m7_13.png",
+      "width": 184,
+      "height": 227,
+      "rgba_sha256": "1510667a8bc7b0c0b07823c110f7663e7b03b9cf14e6b722d0169488ecd87c84"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m7_14.png",
+      "width": 184,
+      "height": 227,
+      "rgba_sha256": "9ff951c2014a2a23845a6168bcc692ce2899d6e8a1c51d52b3a8bd68e9488321"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m7_15.png",
+      "width": 184,
+      "height": 226,
+      "rgba_sha256": "4d6bae4dfe336b049c71d6ecec1f6a92fb08a357ea0e5f6dd8be3dd791a211f7"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m7_16.png",
+      "width": 186,
+      "height": 226,
+      "rgba_sha256": "e9496462a75c1f09a602d140062dba6198cdb47b4a3ca5b9af8083244df40c16"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m7_17.png",
+      "width": 186,
+      "height": 225,
+      "rgba_sha256": "5bb1bfb872a5ebc06be5e2804964cfe234f5618cf03957c8ed7ac0cf5ade5b65"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m7_18.png",
+      "width": 186,
+      "height": 225,
+      "rgba_sha256": "6bcd1de0e1e5e840d388a04f60f52fe69ce7804cc197111ffaea7e1d838807ce"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m7_19.png",
+      "width": 186,
+      "height": 225,
+      "rgba_sha256": "665adddc630b45b15e6fba5972e67d4804b15b5e13355e5d568de49f26c7ef73"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m7_2.png",
+      "width": 179,
+      "height": 226,
+      "rgba_sha256": "7f6d152c1381e7208e845576682e883b18001ef306f73300576694fd7d017243"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m7_20.png",
+      "width": 186,
+      "height": 224,
+      "rgba_sha256": "b1bbcc016fa3238397a13ee7bc044a9832238efbab218d0a4be44a97b8daa7b3"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m7_21.png",
+      "width": 186,
+      "height": 224,
+      "rgba_sha256": "f3e4800d57ee26bfbd911cd57d6090be29d4bb6f0f352546eb90913cbdc22aec"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m7_22.png",
+      "width": 186,
+      "height": 223,
+      "rgba_sha256": "9138b73f906828eb6765a442a79333f1f47aea529a3297c933ceb13323a0c5de"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m7_23.png",
+      "width": 186,
+      "height": 222,
+      "rgba_sha256": "edcd57e7853cf5b400c5125764d1891f0e685a165bde5817df0230cf4b946e9c"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m7_24.png",
+      "width": 186,
+      "height": 222,
+      "rgba_sha256": "d80e8ff6e27ea0d49c4b4b3e36fc0e4f2df1f0802100cb52cb644c4f2739abbf"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m7_25.png",
+      "width": 186,
+      "height": 222,
+      "rgba_sha256": "664f19295c8b34fa9ceba9267c985d9de9e8c17c6f0c5a1c588483799ae11ee9"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m7_26.png",
+      "width": 186,
+      "height": 222,
+      "rgba_sha256": "ac4c26a364a339f2018410aa99edfbb5df85e3afff2ccc7945e3e186334cd337"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m7_27.png",
+      "width": 187,
+      "height": 222,
+      "rgba_sha256": "64dc135bcdb21b38a5ee6e475dc34caff0d1e8281e016627e7a01a03375cc699"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m7_28.png",
+      "width": 187,
+      "height": 222,
+      "rgba_sha256": "6516f93e30e5f2b605ddbf11188e25980a151453275365fa2f42db8fecff3eff"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m7_29.png",
+      "width": 187,
+      "height": 222,
+      "rgba_sha256": "518087cbca84df663bba87e9fc7f2562f2b50044e310e3ee118fab7662cff7ae"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m7_3.png",
+      "width": 181,
+      "height": 226,
+      "rgba_sha256": "97ef949a06635c1e1500366d962df1e6abb8b61aa85f201462c09335bc2a0f0d"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m7_30.png",
+      "width": 189,
+      "height": 222,
+      "rgba_sha256": "9306da5b1dd22dcc71746147deda4118b09f31563bccacd3bd86f2a72a4a7709"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m7_31.png",
+      "width": 189,
+      "height": 222,
+      "rgba_sha256": "8888f648ba091716161927fcfb3c300dcc6c091896cb158cd66b8ae611855f4d"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m7_32.png",
+      "width": 190,
+      "height": 222,
+      "rgba_sha256": "5d207cf34f7133695d15c8798f45074e034caf8e99f9598f59a5addb2a0a8582"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m7_33.png",
+      "width": 190,
+      "height": 222,
+      "rgba_sha256": "6762027a12fa28030bf8ed113099e89149900402a8d3329d25cebcd9ca8e3585"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m7_34.png",
+      "width": 190,
+      "height": 222,
+      "rgba_sha256": "6de9ead9b0b79d44104686690d0b07ad94755224739addb77eea077a73100fd4"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m7_35.png",
+      "width": 192,
+      "height": 222,
+      "rgba_sha256": "ddb983711c509642f83b910f057e0f13b1b06210f7b692ab1ee11ce3f0ba3561"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m7_36.png",
+      "width": 192,
+      "height": 222,
+      "rgba_sha256": "0819c2786df70c73aeae987c7363268a755338e16ad94d1d70f557dab275c1f4"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m7_37.png",
+      "width": 192,
+      "height": 222,
+      "rgba_sha256": "98fa57695fbfbbab34a6cf4db2dc7af0e2bb7fbe224bfc9a90dddfb1db165aef"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m7_38.png",
+      "width": 193,
+      "height": 222,
+      "rgba_sha256": "7c7d6804754d61150c3ec9f16a6f485bc547b3457f4aba1bc609fb7bcdbe8214"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m7_39.png",
+      "width": 193,
+      "height": 222,
+      "rgba_sha256": "8a9e5a10f0ad89a62e501e3e71cf6c337c76cba25bdaf4d44f40c8c02edd4b64"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m7_4.png",
+      "width": 181,
+      "height": 226,
+      "rgba_sha256": "21a23faa4d48f905dd34031a36f8128e2d95ac9f86ca463774cb01290e6e7d0b"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m7_40.png",
+      "width": 193,
+      "height": 221,
+      "rgba_sha256": "b4851d08841bf5c04e7b5d580e144ad4e9783b57bdc52d0e9b452bbbada8178c"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m7_41.png",
+      "width": 193,
+      "height": 221,
+      "rgba_sha256": "8531630f8c5d23d23490f82b121ed7caaba24377854140954b71dff1c769eb3c"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m7_42.png",
+      "width": 193,
+      "height": 221,
+      "rgba_sha256": "8988e8afe661ac700e1f6c17016b6836a639cfe0df159c154bfb8fbc0dc211b6"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m7_43.png",
+      "width": 193,
+      "height": 220,
+      "rgba_sha256": "423b1bd9ae298fb6f323ad8ecfe2daf1602717f0678a0a45790fe51e495cd4b5"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m7_44.png",
+      "width": 193,
+      "height": 220,
+      "rgba_sha256": "fbbb2eae0039e412859d3c570911fc7fabbe11443a1bf0e8e2957be14126fa11"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m7_45.png",
+      "width": 193,
+      "height": 220,
+      "rgba_sha256": "63fcf3c0516eea3687896ea00354f47eb22dfd8a75fdd3b27bc443bcbe449eed"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m7_46.png",
+      "width": 193,
+      "height": 219,
+      "rgba_sha256": "45bebe66068d087a969200eabade0c27b9c62594e2c7dfcf7c3b16ba02beb8b0"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m7_47.png",
+      "width": 193,
+      "height": 219,
+      "rgba_sha256": "16666272384b435f211a3e1eba1c0bc2ffe8d852a6faf14af84fdd75f387966e"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m7_5.png",
+      "width": 181,
+      "height": 226,
+      "rgba_sha256": "99f2487bae21bc39462198c7497af46dd5003b6af3782421a44a740b212ff961"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m7_6.png",
+      "width": 181,
+      "height": 226,
+      "rgba_sha256": "d19b5ee4298db510e1a4a981652a1071c33928cb52890b05b5bf19e3af21d248"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m7_7.png",
+      "width": 183,
+      "height": 227,
+      "rgba_sha256": "8c9e9ec6bf188e3890571a7b0563a1cd8a42445507a1e87cc25b4d2d83069553"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m7_8.png",
+      "width": 183,
+      "height": 227,
+      "rgba_sha256": "d81f39768d92681c48b2da280f37446abb792c0dd2c70fa640990074c3f0cfc8"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m7_9.png",
+      "width": 183,
+      "height": 227,
+      "rgba_sha256": "b89db51e3d3a4497e8fb84303675b9136331f7d0293c90cfc6ce67e9fb66de10"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m8_1.png",
+      "width": 193,
+      "height": 219,
+      "rgba_sha256": "d736fe873be28b2027f6476e702c4a0ef6f212c6372eddcb1ed7d8bcf633788e"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m8_10.png",
+      "width": 195,
+      "height": 219,
+      "rgba_sha256": "658747bb83c2997b6874ea2dc8f64a6bd81ca3fe2f029adf5e8c6f36a807c3d8"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m8_11.png",
+      "width": 195,
+      "height": 218,
+      "rgba_sha256": "c5e8d322354b6c5256bef927e58aa8d24b47e7d370356901aaf20309be1222be"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m8_12.png",
+      "width": 195,
+      "height": 218,
+      "rgba_sha256": "994472df24121811c9444e5c8740bd8428535b2a3aa1aa7d2eac1f5b66f545dd"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m8_13.png",
+      "width": 195,
+      "height": 218,
+      "rgba_sha256": "52f7a7beff33d6f41bcd22edcc4652b654f162a97a66298aaa335ec7489bd5af"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m8_14.png",
+      "width": 195,
+      "height": 218,
+      "rgba_sha256": "c2798b9b5db7ee334dee3922fe15ce5f833889ecf85246242f52d792d598ab9c"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m8_15.png",
+      "width": 195,
+      "height": 217,
+      "rgba_sha256": "4763bd2b27854c4a8f4ae29ce3fb1a851df6a933d85bd6421e3b6f314fcf9131"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m8_16.png",
+      "width": 195,
+      "height": 216,
+      "rgba_sha256": "e3e874311aefe23d0089dab4447c13831d6ea9feb58b7f095993ec60f336e742"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m8_17.png",
+      "width": 195,
+      "height": 215,
+      "rgba_sha256": "b6540c37e66ed3211166d55b41938948ba1ff345479ff6bc9d6938bc3974ff7a"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m8_18.png",
+      "width": 193,
+      "height": 214,
+      "rgba_sha256": "843451e1c0ed68cd93b9b7da2cc7697d1c956bb7a62d03f7c0f43ae3a11fb316"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m8_19.png",
+      "width": 193,
+      "height": 214,
+      "rgba_sha256": "8ce71c296c2e716a62a6d43976d073b52141554bd1b81f08113059f4aedabb67"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m8_2.png",
+      "width": 193,
+      "height": 219,
+      "rgba_sha256": "25982709eb6ad65b1c8da1298b9322fb8bb6b55577d803b5da02d9aae5e29ba0"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m8_20.png",
+      "width": 193,
+      "height": 213,
+      "rgba_sha256": "039b094c32c8744303db35bd089a7c0dfe49d16ba4c68145c52bcc2083fa18f1"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m8_21.png",
+      "width": 193,
+      "height": 212,
+      "rgba_sha256": "d0f10260055a1ca2dd56ed75ac78e1ecbf8fd52a0f38a1041675ac77142c032d"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m8_22.png",
+      "width": 193,
+      "height": 211,
+      "rgba_sha256": "83267d9f0a3e06f4fd90efc88f77d82f2288f7125deac87f3547131a97710aae"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m8_23.png",
+      "width": 193,
+      "height": 211,
+      "rgba_sha256": "79c7a1241cf5937e0d8411a2d039c3c2135dfecb8b6ec6f90d1534999f6a1361"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m8_24.png",
+      "width": 193,
+      "height": 211,
+      "rgba_sha256": "e630708690c76e35c0f12f12431ffa2b0fe9faedba84e654be630171fca5c57a"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m8_25.png",
+      "width": 193,
+      "height": 210,
+      "rgba_sha256": "599944b02bb1e6934f83b18e4153d3644908d2a146a4dfd43efddd159ab44dc1"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m8_26.png",
+      "width": 193,
+      "height": 210,
+      "rgba_sha256": "1fdb6d8365c763a56232f41297afcdcf1e86dbd58b52e738c29b89c9d92b2dac"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m8_27.png",
+      "width": 193,
+      "height": 209,
+      "rgba_sha256": "7cd19f8b4a7e7482a4984abd0625a8173dfdc99cca4bdb9d794918ed4c5612b6"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m8_28.png",
+      "width": 193,
+      "height": 210,
+      "rgba_sha256": "c2d6c549756dd6d32d91cde34025072ab0b326bd774ff560d1e7e9fbfcb888f1"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m8_29.png",
+      "width": 193,
+      "height": 211,
+      "rgba_sha256": "899860da3079cac0cb72c16e90ddbaaa806ce5a1dee0f6c2ed0b886a958b737b"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m8_3.png",
+      "width": 193,
+      "height": 219,
+      "rgba_sha256": "d165f39984548b64eb1b7462dc720869a83a02b2d021de4e0976ae42004003fb"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m8_30.png",
+      "width": 193,
+      "height": 213,
+      "rgba_sha256": "e63c2808fa91525a7eae0e952e3a3258dd33e1caa1f4249a476b79a2d0075744"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m8_31.png",
+      "width": 195,
+      "height": 214,
+      "rgba_sha256": "292a4024695467a4807ad4441adfd531049ed21ff12add5fadfc972342e1a8d6"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m8_32.png",
+      "width": 195,
+      "height": 216,
+      "rgba_sha256": "5951f0c29fe7b7a3bc737a48aefecb56a628ce3d39b328f7b181b49210248b02"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m8_33.png",
+      "width": 195,
+      "height": 218,
+      "rgba_sha256": "d9aed1e2dd2e91d10168d0984090c2c57365e3860e35b0c2423849140e66b271"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m8_34.png",
+      "width": 195,
+      "height": 218,
+      "rgba_sha256": "ad0bf363e49ca04075f70941561b9afedb9b7ec5184db53d43c53edc3d3a5912"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m8_35.png",
+      "width": 197,
+      "height": 220,
+      "rgba_sha256": "f698aec2eb3bc3f5cfc5956ac2d7629152ad0f39d499c89fab3b963475e12adf"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m8_36.png",
+      "width": 197,
+      "height": 221,
+      "rgba_sha256": "d0a47a15cfb6dd19901618bbf996a45935e2a3b386330bdfae0746686af232bf"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m8_37.png",
+      "width": 197,
+      "height": 222,
+      "rgba_sha256": "cc50b5e76a943c49f5633872b10650fa941a8b6d6a513c616390ffc4e240f985"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m8_38.png",
+      "width": 197,
+      "height": 223,
+      "rgba_sha256": "628cb192c798b266694546e3f463ae7ce56fe30bab35b9563f2eecd1dafc8da2"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m8_39.png",
+      "width": 197,
+      "height": 224,
+      "rgba_sha256": "4c564204b7392e7f90354b912e7a31dd66223d06d4e282dd4c37fb9910fc61a6"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m8_4.png",
+      "width": 193,
+      "height": 219,
+      "rgba_sha256": "f80ce670c9ac8baf8cae3ce7301afc35e926df82f1f70c5a0bdaa6c2e4b5eae3"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m8_40.png",
+      "width": 197,
+      "height": 225,
+      "rgba_sha256": "0e3fd5201cc0418af11ffcbc7915a6d887b0eb02b81a2fe32e7a51b1e78f4c0b"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m8_41.png",
+      "width": 197,
+      "height": 225,
+      "rgba_sha256": "be2c8c9877565930a578c0f8d37d804e9a6f5a1edffcd89b804e5d75d99527dc"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m8_42.png",
+      "width": 197,
+      "height": 225,
+      "rgba_sha256": "36aec3b41e7378d6d62523d65c9231d706d95108041b9e2f8c81a48ea26e334c"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m8_43.png",
+      "width": 197,
+      "height": 225,
+      "rgba_sha256": "25766722ca513812aaea19d9b797d63db0255120ef46173ce0c22f8806818987"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m8_44.png",
+      "width": 197,
+      "height": 225,
+      "rgba_sha256": "bb9e01d3d8a3647c2415a7de31a784f756ccac55d0ab0e41be5f2b04b62545de"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m8_45.png",
+      "width": 197,
+      "height": 225,
+      "rgba_sha256": "460c13525c15748f06ad4702d6fd081513046ed56467deb511604b2bb2979bae"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m8_46.png",
+      "width": 197,
+      "height": 226,
+      "rgba_sha256": "56c59be937729a8a68008fdb5d188c4e8c6450e0324524d42f6ae9fad13519bb"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m8_47.png",
+      "width": 197,
+      "height": 225,
+      "rgba_sha256": "d7e63cdcddaa5f65a163578605ffbea53aa7109ed96d024cb8669db2360d5745"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m8_5.png",
+      "width": 193,
+      "height": 219,
+      "rgba_sha256": "00181ebcd21d971d63e1b6053d0e354d6e7eb247507a91e460908b57925f7156"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m8_6.png",
+      "width": 193,
+      "height": 219,
+      "rgba_sha256": "348e2ffdc8b82ce15194f02e37ca8b91c239056f75196fc95047349079cde08c"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m8_7.png",
+      "width": 193,
+      "height": 219,
+      "rgba_sha256": "7b7f3bba5014fd91b6c6ca5c840964c2b107a49cf424f9b25aa44b526f7bb805"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m8_8.png",
+      "width": 195,
+      "height": 219,
+      "rgba_sha256": "3659cd1d825f6301639daf1fdb2638dafe5ec701b94c79f9c333bd003b54c839"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m8_9.png",
+      "width": 195,
+      "height": 219,
+      "rgba_sha256": "89d644e82344a40740f70ad52c725895e2bc88cf7ed0244c1ff3263ff27a0e77"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m9_1.png",
+      "width": 195,
+      "height": 225,
+      "rgba_sha256": "a68d96b4d6a1d0c0244680703815e861d1a7827ce6084b7a975292e530412ed2"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m9_10.png",
+      "width": 197,
+      "height": 227,
+      "rgba_sha256": "963e9b7ffd410e05bcc636fe3024255ea7a6a1d32a2feba0ce62df4732ce529e"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m9_11.png",
+      "width": 197,
+      "height": 227,
+      "rgba_sha256": "618a6b34d38eed77507c58d9e35e929d7139a9fd6a7ec4ec474407a61b4b9444"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m9_12.png",
+      "width": 197,
+      "height": 227,
+      "rgba_sha256": "f645471b04f60d50d9b3c28a3679ea49a45379855876919083f233b86d985968"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m9_13.png",
+      "width": 197,
+      "height": 227,
+      "rgba_sha256": "835df6ce41456e8b8f17d8dae05d664d3b9cf26c5557d4fab5e2de275791008b"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m9_14.png",
+      "width": 197,
+      "height": 227,
+      "rgba_sha256": "abddeb0a16eacfb70da10dad1502d857145c63f90307d3a1a80039cec5da54ec"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m9_15.png",
+      "width": 197,
+      "height": 226,
+      "rgba_sha256": "d11bff8de2a6125340ac48e4132e5e5e1ac22e970965209ed02fa0bdcebdc767"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m9_16.png",
+      "width": 197,
+      "height": 226,
+      "rgba_sha256": "ad82115ff2c9499bb2af512960d1cde035e0a2d56a33b6a40e224e3e6cba2165"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m9_17.png",
+      "width": 195,
+      "height": 225,
+      "rgba_sha256": "6a385dc0669d04506935c7330c15f354b5ac1e3ad7575ed8de6d3e2edb5a974d"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m9_18.png",
+      "width": 195,
+      "height": 225,
+      "rgba_sha256": "20be88cde8eb7e26975f6bd6d06ba4209b8fa040af9b6b4b12fca4cd8d2f6b74"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m9_19.png",
+      "width": 195,
+      "height": 225,
+      "rgba_sha256": "d1494b31ac3116a010bb918751b3954fd4e2c4cf38bb4d2e70a4e6a2a2081a9e"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m9_2.png",
+      "width": 197,
+      "height": 226,
+      "rgba_sha256": "6b2c95fa5b207692bf5aba783a79024dcc2522f91d12c0fb8893526df9a05572"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m9_20.png",
+      "width": 195,
+      "height": 224,
+      "rgba_sha256": "34387313927c38c5fbea57d7d99d42bd8fd6831e7b19192e479a6f5f7bd2299f"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m9_21.png",
+      "width": 193,
+      "height": 224,
+      "rgba_sha256": "5a94d697efd54ff1ed8fa18614009eee1754b3ea50d078acb48a78612453dcfc"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m9_22.png",
+      "width": 193,
+      "height": 223,
+      "rgba_sha256": "84419f788a1f87b091fe14932032db2f6cec9c24bb900288bf4ef7f1a47ab1ad"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m9_23.png",
+      "width": 193,
+      "height": 223,
+      "rgba_sha256": "c4117f0e98e706ca10b0641fe42d09b88bd91f48d98ec6cd58d669c8620cd58a"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m9_24.png",
+      "width": 193,
+      "height": 222,
+      "rgba_sha256": "5f605a12b2c45cbf1874f5bd6cccecd76281f2df3388c60b8c140846fe49181b"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m9_25.png",
+      "width": 193,
+      "height": 222,
+      "rgba_sha256": "3d9e611e231052521234337f683dc73deac21b34332ee36fd62b6f03fb96d134"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m9_26.png",
+      "width": 193,
+      "height": 222,
+      "rgba_sha256": "ccd7319177e0cb29a909d695235f17859e60069bd8a11d24a861dee53d5afe59"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m9_27.png",
+      "width": 193,
+      "height": 222,
+      "rgba_sha256": "7e990d35b5db595231cd71b773b31e248a9ab8899dd1da4e5398b9602c196bfd"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m9_28.png",
+      "width": 193,
+      "height": 222,
+      "rgba_sha256": "ff1807d33900a43a9e7fb296e2631249dd6bae5ca4bc77c2dc8d9ab12a1ec6f9"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m9_29.png",
+      "width": 193,
+      "height": 222,
+      "rgba_sha256": "de906325a90466367989caeb7a8939ef93a06e6ebaac25db0518f63806288039"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m9_3.png",
+      "width": 197,
+      "height": 226,
+      "rgba_sha256": "6c446b82ec1acf51481ddb16986b3c14aaf6452435502c7047820e5858be9dfe"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m9_30.png",
+      "width": 193,
+      "height": 222,
+      "rgba_sha256": "476fef4952d1413366a593378b748b52fe072cf7ac7d819b1196db268268b1cd"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m9_31.png",
+      "width": 193,
+      "height": 222,
+      "rgba_sha256": "b22ade28b578355fe59dff4df2ed4bf29b01012851a7cde67adab54d0ed3b15c"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m9_32.png",
+      "width": 193,
+      "height": 222,
+      "rgba_sha256": "347ab7266ee9e429623aa139cc9783d27f65da87d114dfba7269ae98b6166589"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m9_33.png",
+      "width": 193,
+      "height": 223,
+      "rgba_sha256": "30d78a118f967bc8588d115053c3c8515bf590761d8e96d56ad9c57406f7dfee"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m9_34.png",
+      "width": 194,
+      "height": 223,
+      "rgba_sha256": "1bff60b4563d5dc1cfdaa34dfef969a6c65b6e1abd96ed9b56131f93ddfc23bf"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m9_35.png",
+      "width": 195,
+      "height": 223,
+      "rgba_sha256": "a74c860499619146c17e3fc2a4107200f8ec8bdd13e6527a693dfa84b9d9e4b1"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m9_36.png",
+      "width": 195,
+      "height": 223,
+      "rgba_sha256": "e0ca197ed637c396f274b41154f871bf3f227d42f8f1a6308f072eff90316af0"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m9_37.png",
+      "width": 195,
+      "height": 223,
+      "rgba_sha256": "1833fe794793f377af900a688d924d73ffca054177acb4dbf267dc11ed0c4338"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m9_38.png",
+      "width": 195,
+      "height": 223,
+      "rgba_sha256": "b63ddc5ec5648ed7f355432afb216b106dd6ad640d159b38c67ac3e720aec126"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m9_39.png",
+      "width": 195,
+      "height": 223,
+      "rgba_sha256": "07f7d0685cb3a20bd0a96affdfb0dbb101bec5f79adbfe5dca976286d968026f"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m9_4.png",
+      "width": 197,
+      "height": 226,
+      "rgba_sha256": "04f5ca1f03f9b92afc2187ea60575c5dd1b7373ffb8fc3db20034772c86f01de"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m9_40.png",
+      "width": 195,
+      "height": 223,
+      "rgba_sha256": "04a8c198d24a0f65c76b875f9dfbbee8faddbe5fca61f955ceff684bfc559caa"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m9_41.png",
+      "width": 195,
+      "height": 222,
+      "rgba_sha256": "e07cfa5d989e0fad24344fbe5381c669d2e29c76b58d9da36438ac0427cb2c64"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m9_42.png",
+      "width": 195,
+      "height": 222,
+      "rgba_sha256": "e197cf6d8ba797a5c4ce2e045538167e10224a36c5a55fecd92471a62348d13a"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m9_43.png",
+      "width": 195,
+      "height": 222,
+      "rgba_sha256": "2f868269b6b040c55d7a1e800896795b21f453d4e4d47afd08d56ef19518c2aa"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m9_44.png",
+      "width": 193,
+      "height": 222,
+      "rgba_sha256": "2df4faeffadfdf6f61db15258e15029aee77cacea71ddf46f1a3d2ad62651257"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m9_45.png",
+      "width": 193,
+      "height": 222,
+      "rgba_sha256": "eb21f0a543ef546e2bc5b756d25230bf1afde2384d045f8dd2a9ac25c7b28156"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m9_46.png",
+      "width": 193,
+      "height": 222,
+      "rgba_sha256": "6b60045964426ecc1016f8c88f5e2c45df431d9451cf3d75cb18d0b94279ec57"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m9_47.png",
+      "width": 193,
+      "height": 222,
+      "rgba_sha256": "5f46c93a360f06b6d0a96c0570bacda611553586a9a18e76edc70e05a2a4ded2"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m9_5.png",
+      "width": 197,
+      "height": 226,
+      "rgba_sha256": "6d52ca699e7a660dd0666f86335677aa31cbb9b9fc2836ff05e54c3e725fb7ba"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m9_6.png",
+      "width": 197,
+      "height": 226,
+      "rgba_sha256": "5344e3766e04f34ca637fdd40c8e808203c95e9f140674107b75d35183f22eb7"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m9_7.png",
+      "width": 197,
+      "height": 227,
+      "rgba_sha256": "d16007a192e4b9b9fa82fa80996aa9bf28201e3c866fbf35a280c75fd87e33eb"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m9_8.png",
+      "width": 197,
+      "height": 227,
+      "rgba_sha256": "275c02d3ecc51d5cced8ae8d5f884f1ee3a847a498cc4694b57330651efac743"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_m9_9.png",
+      "width": 197,
+      "height": 227,
+      "rgba_sha256": "c53deedaba1ec99b146bc94489bb620a0d7322738e30745383c11819bec419ab"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_num0.png",
+      "width": 80,
+      "height": 52,
+      "rgba_sha256": "ef1bd9072731178acb892149bdde7d7100b8a2786b6b120e041cae5574f787b7"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_num3.png",
+      "width": 80,
+      "height": 52,
+      "rgba_sha256": "8855f717de7f1b13958feb821904b9a03295b26c0f1b3b8ad0fe99cfe8915774"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_num6.png",
+      "width": 80,
+      "height": 52,
+      "rgba_sha256": "011e29dc95944539b2c1f9753bf1119a16bd70a393418fa8ddb71284344f7c7d"
+    },
+    {
+      "path": "res/drawable-nodpi/bloom_num9.png",
+      "width": 80,
+      "height": 52,
+      "rgba_sha256": "804939d04bde032d43ccf36cc11a31af4b30bd5fb9e801684ae95af7486b0cfa"
+    },
+    {
+      "path": "res/drawable-nodpi/preview.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "78b1ed7844e86864e4710fe3f4bd886b4153c46d72596c93eabc2ae0e969da34"
+    },
+    {
+      "path": "res/drawable-nodpi/spark_fill.png",
+      "width": 50,
+      "height": 50,
+      "rgba_sha256": "1a2cf203d61c220104be3e515c0acd7a21dfe9a26955a9b0a6bf3543623c92b0"
+    },
+    {
+      "path": "res/drawable-nodpi/spark_halo.png",
+      "width": 50,
+      "height": 50,
+      "rgba_sha256": "029e2b9e0f15766931bc7f281ccc3f3f40679d58a4f9fdd87160d96c6b9fc10a"
+    }
+  ],
+  "source_outputs": [
+    {
+      "path": "res/raw/watchface.xml",
+      "sha256": "0f315b43f9da4be6939a440abc2fcfda2175058216c3fcb136624a9817ec5215"
+    }
+  ]
+}

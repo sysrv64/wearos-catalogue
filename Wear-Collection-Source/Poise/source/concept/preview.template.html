@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Poise · Digital study</title>
+<style>
+*{box-sizing:border-box}body{background:#121214;color:#ffffff;color-scheme:dark;font:15px/1.48 system-ui,sans-serif;margin:0;min-height:100svh;display:grid;place-items:center}
+main{max-width:540px;width:100%;padding:22px 22px 28px}
+header,section,.row{display:flex;align-items:center;justify-content:space-between;gap:8px}
+h1{font-weight:640;font-size:25px;letter-spacing:-1px;margin:0}button{font:inherit;font-size:14px;cursor:pointer;color:#ccccce;border:none;border-radius:10px;padding:10px 12px;background:#27272a;font-weight:550}
+button[aria-pressed=true]{background:#f4f4f6;color:#101012}
+#face{aspect-ratio:1;display:block;width:min(100%,55svh);margin:20px auto 24px;border-radius:50%;touch-action:none;-webkit-user-select:none;user-select:none;background:#000;box-shadow:0 12px 24px #0005;cursor:ns-resize}
+output{font-variant-numeric:tabular-nums;font-size:16px;color:#e4e4e7}input{accent-color:#ff473d;width:100%;margin:12px 0;display:block;cursor:pointer;height:26px}
+small,summary{font-size:13px;color:#a7a7aa}summary{cursor:pointer}
+p{color:#cccccf;margin:8px 0 12px;font-size:14px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;color:#cccccf}
+.row{gap:4px}section button{padding:10px 14px}details{margin-top:12px}
+@media(max-width:360px){main{padding:16px}section button{font-size:13px;padding:10px 9px}}
+</style>
+<main>
+<header><h1>Poise</h1><button id="aod" aria-pressed="false">Always on</button></header>
+<canvas id="face" width="960" height="960" tabindex="0" aria-label="Digital watch. Drag up to advance through one minute."></canvas>
+<section>
+<div class="row"><button id="demo">Demo</button><button id="live">Live</button><button id="pause">Pause</button></div>
+<output aria-live="off"></output>
+</section>
+<input type="range" min="0" max="86399" step="1" id="scrub" aria-label="Time of day">
+<p>__DESC__</p>
+<small>Drag up on the face to move through a minute. Use the slider to change the time of day.</small>
+<details><summary>Credits &amp; licence</summary>
+<p>Independent concept inspired by the original OnePlus Watch. Inter by The Inter Project Authors. This offline study uses variable outlines.</p>
+<pre><!--LICENSES--></pre></details>
+</main>
+<script>
+'use strict'
+/*VECTOR*/
+const el=id=>document.getElementById(id)
+const face=el('face'),ctx=face.getContext('2d'),slide=el('scrub'),out=document.querySelector('output')
+let mode='pause',time=times.Poise,ambient=false,drag=null,base=time,start=performance.now(),last=''
+function switchTo(m){
+ mode=m;last='';base=time;start=performance.now()
+ for(const k of ['demo','live','pause'])el(k).setAttribute('aria-pressed',m===k)
+}
+for (const k of ['demo','live','pause'])el(k).onclick=()=>switchTo(mode==='pause'&&k==='pause'?'play':k)
+slide.oninput=()=>{time=Number(slide.value);switchTo('pause')}
+el('aod').onclick=()=>{ambient=!ambient;el('aod').setAttribute('aria-pressed',ambient)}
+face.oncontextmenu=e=>e.preventDefault()
+face.onpointerdown=e=>{
+ if(ambient)return
+ switchTo('pause')
+ drag={id:e.pointerId,y:e.clientY,minute:floor(time/60)*60,s:time%60}
+ face.setPointerCapture(e.pointerId)
+}
+face.onpointermove=e=>{
+ if(!drag||drag.id!==e.pointerId)return
+ const ds=(drag.y-e.clientY)*90/face.clientHeight
+ time=drag.minute+max(0,min(59.99,drag.s+ds))
+}
+face.onlostpointercapture=face.onpointercancel=face.onpointerup=face.onblur=()=>{drag=null}
+face.onkeydown=e=>{
+ if(!['ArrowUp','ArrowDown',' '].includes(e.key))return
+ e.preventDefault()
+ if(e.key===' ')el('pause').click()
+ else{
+ switchTo('pause')
+ time=mod(time+(e.key==='ArrowUp'?1:-1)*(ambient?60:1),86400)
+ }
+}
+function run(now){
+ const elapsed=max(0,now-start)/1000
+ if(mode==='demo')time=story('Poise',elapsed%15).time
+ if(mode==='live'){const d=new Date();time=d.getHours()*3600+d.getMinutes()*60+d.getSeconds()+d.getMilliseconds()/1000}
+ if(mode==='play')time=mod(base+elapsed,86400)
+ const stamp=(ambient?floor(time/60):time)+'/'+ambient
+ if(stamp!==last){
+ draw(ctx,face.width,{time,ambient});last=stamp
+ const value=two(floor(time/3600))+':'+two(floor(time/60)%60)+(ambient?'':':'+two(floor(time)%60))
+ out.textContent=value;slide.value=floor(time);slide.setAttribute('aria-valuetext',value)
+ el('pause').textContent=mode==='pause'?'Play':'Pause'
+ }
+ requestAnimationFrame(run)
+}
+init().then(()=>{switchTo(matchMedia('(prefers-reduced-motion: reduce)').matches?'pause':'demo');run(performance.now())})
+</script></html>

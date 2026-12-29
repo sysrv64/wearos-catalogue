@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="app_name">Mitosis</string>
+  <string name="cfg_membrane">Membrane motion</string>
+  <string name="cfg_membrane_living">Living membrane</string>
+  <string name="cfg_membrane_steady">Steady membrane</string>
+  <string name="cfg_readings">Readings</string>
+  <string name="cfg_readings_both">Date and heart rate</string>
+  <string name="cfg_readings_date">Date only</string>
+  <string name="cfg_readings_pulse">Heart rate only</string>
+  <string name="cfg_readings_none">No readings</string>
+  <string name="cfg_ambient">Always-on display</string>
+  <string name="cfg_ambient_cells">AOD: Cell outlines</string>
+  <string name="cfg_ambient_quiet">AOD: No cell outlines</string>
+  <string name="cfg_palette">Color palette</string>
+  <string name="cfg_palette_original">Chlorophyll</string>
+  <string name="cfg_palette_aurora">Aurora</string>
+  <string name="cfg_palette_coral">Coral</string>
+  <string name="slot_0">Upper right</string>
+  <string name="slot_1">Lower left</string>
+  <string name="palette_extra_palette_xanthic">Xanthic</string>
+  <string name="palette_extra_palette_plasma">Violet plasma</string>
+</resources>

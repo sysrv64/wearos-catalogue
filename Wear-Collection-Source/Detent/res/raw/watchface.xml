@@ -1,0 +1,835 @@
+<?xml version='1.0' encoding='utf-8'?>
+<WatchFace width="480" height="480">
+  <Metadata key="CLOCK_TYPE" value="ANALOG" />
+  <Metadata key="PREVIEW_TIME" value="10:08:38" />
+  <UserConfigurations>
+    <ListConfiguration id="palette" displayName="palette" defaultValue="carbon">
+      <ListOption id="carbon" displayName="carbon" icon="editor_palette_carbon" />
+      <ListOption id="atlantic" displayName="atlantic" icon="editor_palette_atlantic" />
+      <ListOption id="moss" displayName="moss" icon="editor_palette_moss" />
+      <ListOption id="bronze" displayName="palette_extra_palette_bronze" />
+      <ListOption id="petrol" displayName="palette_extra_palette_petrol" />
+      <ListOption id="custom_accents" displayName="palette_extra_palette_custom_accents" />
+    </ListConfiguration>
+    <ColorConfiguration id="accent_palette" displayName="accent_palette_label" defaultValue="original">
+      <ColorOption id="original" displayName="accent_palette_original" colors="#FFEDC9" />
+      <ColorOption id="polar" displayName="accent_palette_polar" colors="#E1F7FF" />
+      <ColorOption id="ruby" displayName="accent_palette_ruby" colors="#FFD8DB" />
+      <ColorOption id="ivory" displayName="accent_palette_ivory" colors="#FFF4DE" />
+      <ColorOption id="jade" displayName="accent_palette_jade" colors="#D3FFDF" />
+    </ColorConfiguration>
+  </UserConfigurations>
+  <Scene backgroundColor="#000000">
+    <Group name="ActiveMechanism" x="0" y="0" width="480" height="480" alpha="255">
+      <Variant mode="AMBIENT" target="alpha" value="0" />
+      <Condition>
+        <Expressions>
+          <Expression name="p0">[CONFIGURATION.palette] == "carbon"</Expression>
+          <Expression name="p1">[CONFIGURATION.palette] == "atlantic"</Expression>
+          <Expression name="p2">[CONFIGURATION.palette] == "moss"</Expression>
+          <Expression name="p0_x_bronze">[CONFIGURATION.palette] == "bronze"</Expression>
+          <Expression name="p0_x_petrol">[CONFIGURATION.palette] == "petrol"</Expression>
+          <Expression name="p0_x_custom_accents">[CONFIGURATION.palette] == "custom_accents"</Expression>
+        </Expressions>
+        <Compare expression="p0">
+          <PartImage x="0" y="0" width="480" height="480">
+            <Image resource="plate_0" />
+          </PartImage>
+        </Compare>
+        <Compare expression="p1">
+          <PartImage x="0" y="0" width="480" height="480">
+            <Image resource="plate_1" />
+          </PartImage>
+        </Compare>
+        <Compare expression="p2">
+          <PartImage x="0" y="0" width="480" height="480">
+            <Image resource="plate_2" />
+          </PartImage>
+        </Compare>
+        <Compare expression="p0_x_bronze">
+          <PartImage x="0" y="0" width="480" height="480">
+            <Image resource="plate_0" />
+            <ImageFilters>
+              <HsbFilter hueRotate="318" saturate="1" brightness="1" />
+            </ImageFilters>
+          </PartImage>
+        </Compare>
+        <Compare expression="p0_x_petrol">
+          <PartImage x="0" y="0" width="480" height="480">
+            <Image resource="plate_0" />
+            <ImageFilters>
+              <HsbFilter hueRotate="122" saturate="1" brightness="1" />
+            </ImageFilters>
+          </PartImage>
+        </Compare>
+        <Compare expression="p0_x_custom_accents">
+          <PartImage x="0" y="0" width="480" height="480">
+            <Image resource="plate_0" />
+          </PartImage>
+        </Compare>
+      </Condition>
+      <PartImage x="0" y="0" width="480" height="480">
+        <Image resource="ring_chrome" />
+      </PartImage>
+      <PartImage x="0" y="0" width="480" height="480" pivotX="0.500000000000" pivotY="0.500000000000">
+        <Transform target="angle" value="(((clamp((([MILLISECOND]/1000.0)-0.858)/(0.954-0.858),0.0,1.0)*clamp((([MILLISECOND]/1000.0)-0.858)/(0.954-0.858),0.0,1.0)*(3.0-2.0*clamp((([MILLISECOND]/1000.0)-0.858)/(0.954-0.858),0.0,1.0)))%1.0)*6.0)" />
+        <Image resource="ring_teeth" />
+      </PartImage>
+      <Condition>
+        <Expressions>
+          <Expression name="p0">[CONFIGURATION.palette] == "carbon"</Expression>
+          <Expression name="p1">[CONFIGURATION.palette] == "atlantic"</Expression>
+          <Expression name="p2">[CONFIGURATION.palette] == "moss"</Expression>
+          <Expression name="p0_x_bronze">[CONFIGURATION.palette] == "bronze"</Expression>
+          <Expression name="p0_x_petrol">[CONFIGURATION.palette] == "petrol"</Expression>
+          <Expression name="p0_x_custom_accents">[CONFIGURATION.palette] == "custom_accents"</Expression>
+        </Expressions>
+        <Compare expression="p0">
+          <Group name="EnamelTooth_0" x="0" y="0" width="480" height="480" pivotX="0.5" pivotY="0.5">
+            <Transform target="angle" value="(([SECOND]+(clamp((([MILLISECOND]/1000.0)-0.858)/(0.954-0.858),0.0,1.0)*clamp((([MILLISECOND]/1000.0)-0.858)/(0.954-0.858),0.0,1.0)*(3.0-2.0*clamp((([MILLISECOND]/1000.0)-0.858)/(0.954-0.858),0.0,1.0))))*6.0)" />
+            <PartImage x="225" y="5" width="30" height="33">
+              <Image resource="mark_0" />
+            </PartImage>
+          </Group>
+        </Compare>
+        <Compare expression="p1">
+          <Group name="EnamelTooth_1" x="0" y="0" width="480" height="480" pivotX="0.5" pivotY="0.5">
+            <Transform target="angle" value="(([SECOND]+(clamp((([MILLISECOND]/1000.0)-0.858)/(0.954-0.858),0.0,1.0)*clamp((([MILLISECOND]/1000.0)-0.858)/(0.954-0.858),0.0,1.0)*(3.0-2.0*clamp((([MILLISECOND]/1000.0)-0.858)/(0.954-0.858),0.0,1.0))))*6.0)" />
+            <PartImage x="225" y="5" width="30" height="33">
+              <Image resource="mark_1" />
+            </PartImage>
+          </Group>
+        </Compare>
+        <Compare expression="p2">
+          <Group name="EnamelTooth_2" x="0" y="0" width="480" height="480" pivotX="0.5" pivotY="0.5">
+            <Transform target="angle" value="(([SECOND]+(clamp((([MILLISECOND]/1000.0)-0.858)/(0.954-0.858),0.0,1.0)*clamp((([MILLISECOND]/1000.0)-0.858)/(0.954-0.858),0.0,1.0)*(3.0-2.0*clamp((([MILLISECOND]/1000.0)-0.858)/(0.954-0.858),0.0,1.0))))*6.0)" />
+            <PartImage x="225" y="5" width="30" height="33">
+              <Image resource="mark_2" />
+            </PartImage>
+          </Group>
+        </Compare>
+        <Compare expression="p0_x_bronze">
+          <Group name="EnamelTooth_0_bronze" x="0" y="0" width="480" height="480" pivotX="0.5" pivotY="0.5">
+            <Transform target="angle" value="(([SECOND]+(clamp((([MILLISECOND]/1000.0)-0.858)/(0.954-0.858),0.0,1.0)*clamp((([MILLISECOND]/1000.0)-0.858)/(0.954-0.858),0.0,1.0)*(3.0-2.0*clamp((([MILLISECOND]/1000.0)-0.858)/(0.954-0.858),0.0,1.0))))*6.0)" />
+            <PartImage x="225" y="5" width="30" height="33">
+              <Image resource="mark_0" />
+              <ImageFilters>
+                <HsbFilter hueRotate="318" saturate="1" brightness="1" />
+              </ImageFilters>
+            </PartImage>
+          </Group>
+        </Compare>
+        <Compare expression="p0_x_petrol">
+          <Group name="EnamelTooth_0_petrol" x="0" y="0" width="480" height="480" pivotX="0.5" pivotY="0.5">
+            <Transform target="angle" value="(([SECOND]+(clamp((([MILLISECOND]/1000.0)-0.858)/(0.954-0.858),0.0,1.0)*clamp((([MILLISECOND]/1000.0)-0.858)/(0.954-0.858),0.0,1.0)*(3.0-2.0*clamp((([MILLISECOND]/1000.0)-0.858)/(0.954-0.858),0.0,1.0))))*6.0)" />
+            <PartImage x="225" y="5" width="30" height="33">
+              <Image resource="mark_0" />
+              <ImageFilters>
+                <HsbFilter hueRotate="122" saturate="1" brightness="1" />
+              </ImageFilters>
+            </PartImage>
+          </Group>
+        </Compare>
+        <Compare expression="p0_x_custom_accents">
+          <Group name="EnamelTooth_0_custom_accents" x="0" y="0" width="480" height="480" pivotX="0.5" pivotY="0.5">
+            <Transform target="angle" value="(([SECOND]+(clamp((([MILLISECOND]/1000.0)-0.858)/(0.954-0.858),0.0,1.0)*clamp((([MILLISECOND]/1000.0)-0.858)/(0.954-0.858),0.0,1.0)*(3.0-2.0*clamp((([MILLISECOND]/1000.0)-0.858)/(0.954-0.858),0.0,1.0))))*6.0)" />
+            <PartImage x="225" y="5" width="30" height="33">
+              <Image resource="mark_0" />
+            </PartImage>
+          </Group>
+        </Compare>
+      </Condition>
+      <PartImage x="188" y="386" width="80" height="61">
+        <Image resource="lever_bed" />
+      </PartImage>
+      <Condition>
+        <Expressions>
+          <Expression name="f0">(round(clamp(((clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)*clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)*(3.0-2.0*clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)))-(clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)*clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)*(3.0-2.0*clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)))),0.0,1.0)*16.0)) == 0</Expression>
+          <Expression name="f1">(round(clamp(((clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)*clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)*(3.0-2.0*clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)))-(clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)*clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)*(3.0-2.0*clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)))),0.0,1.0)*16.0)) == 1</Expression>
+          <Expression name="f2">(round(clamp(((clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)*clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)*(3.0-2.0*clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)))-(clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)*clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)*(3.0-2.0*clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)))),0.0,1.0)*16.0)) == 2</Expression>
+          <Expression name="f3">(round(clamp(((clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)*clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)*(3.0-2.0*clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)))-(clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)*clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)*(3.0-2.0*clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)))),0.0,1.0)*16.0)) == 3</Expression>
+          <Expression name="f4">(round(clamp(((clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)*clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)*(3.0-2.0*clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)))-(clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)*clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)*(3.0-2.0*clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)))),0.0,1.0)*16.0)) == 4</Expression>
+          <Expression name="f5">(round(clamp(((clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)*clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)*(3.0-2.0*clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)))-(clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)*clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)*(3.0-2.0*clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)))),0.0,1.0)*16.0)) == 5</Expression>
+          <Expression name="f6">(round(clamp(((clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)*clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)*(3.0-2.0*clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)))-(clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)*clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)*(3.0-2.0*clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)))),0.0,1.0)*16.0)) == 6</Expression>
+          <Expression name="f7">(round(clamp(((clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)*clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)*(3.0-2.0*clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)))-(clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)*clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)*(3.0-2.0*clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)))),0.0,1.0)*16.0)) == 7</Expression>
+          <Expression name="f8">(round(clamp(((clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)*clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)*(3.0-2.0*clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)))-(clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)*clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)*(3.0-2.0*clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)))),0.0,1.0)*16.0)) == 8</Expression>
+          <Expression name="f9">(round(clamp(((clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)*clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)*(3.0-2.0*clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)))-(clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)*clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)*(3.0-2.0*clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)))),0.0,1.0)*16.0)) == 9</Expression>
+          <Expression name="f10">(round(clamp(((clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)*clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)*(3.0-2.0*clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)))-(clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)*clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)*(3.0-2.0*clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)))),0.0,1.0)*16.0)) == 10</Expression>
+          <Expression name="f11">(round(clamp(((clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)*clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)*(3.0-2.0*clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)))-(clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)*clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)*(3.0-2.0*clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)))),0.0,1.0)*16.0)) == 11</Expression>
+          <Expression name="f12">(round(clamp(((clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)*clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)*(3.0-2.0*clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)))-(clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)*clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)*(3.0-2.0*clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)))),0.0,1.0)*16.0)) == 12</Expression>
+          <Expression name="f13">(round(clamp(((clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)*clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)*(3.0-2.0*clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)))-(clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)*clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)*(3.0-2.0*clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)))),0.0,1.0)*16.0)) == 13</Expression>
+          <Expression name="f14">(round(clamp(((clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)*clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)*(3.0-2.0*clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)))-(clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)*clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)*(3.0-2.0*clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)))),0.0,1.0)*16.0)) == 14</Expression>
+          <Expression name="f15">(round(clamp(((clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)*clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)*(3.0-2.0*clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)))-(clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)*clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)*(3.0-2.0*clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)))),0.0,1.0)*16.0)) == 15</Expression>
+          <Expression name="f16">(round(clamp(((clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)*clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)*(3.0-2.0*clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)))-(clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)*clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)*(3.0-2.0*clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)))),0.0,1.0)*16.0)) == 16</Expression>
+        </Expressions>
+        <Compare expression="f0">
+          <PartImage x="214" y="383" width="44" height="57">
+            <Image resource="return_0" />
+          </PartImage>
+        </Compare>
+        <Compare expression="f1">
+          <PartImage x="214" y="383" width="44" height="57">
+            <Image resource="return_1" />
+          </PartImage>
+        </Compare>
+        <Compare expression="f2">
+          <PartImage x="214" y="383" width="44" height="57">
+            <Image resource="return_2" />
+          </PartImage>
+        </Compare>
+        <Compare expression="f3">
+          <PartImage x="214" y="383" width="44" height="57">
+            <Image resource="return_3" />
+          </PartImage>
+        </Compare>
+        <Compare expression="f4">
+          <PartImage x="214" y="383" width="44" height="57">
+            <Image resource="return_4" />
+          </PartImage>
+        </Compare>
+        <Compare expression="f5">
+          <PartImage x="214" y="383" width="44" height="57">
+            <Image resource="return_5" />
+          </PartImage>
+        </Compare>
+        <Compare expression="f6">
+          <PartImage x="214" y="383" width="44" height="57">
+            <Image resource="return_6" />
+          </PartImage>
+        </Compare>
+        <Compare expression="f7">
+          <PartImage x="214" y="383" width="44" height="57">
+            <Image resource="return_7" />
+          </PartImage>
+        </Compare>
+        <Compare expression="f8">
+          <PartImage x="214" y="383" width="44" height="57">
+            <Image resource="return_8" />
+          </PartImage>
+        </Compare>
+        <Compare expression="f9">
+          <PartImage x="214" y="383" width="44" height="57">
+            <Image resource="return_9" />
+          </PartImage>
+        </Compare>
+        <Compare expression="f10">
+          <PartImage x="214" y="383" width="44" height="57">
+            <Image resource="return_10" />
+          </PartImage>
+        </Compare>
+        <Compare expression="f11">
+          <PartImage x="214" y="383" width="44" height="57">
+            <Image resource="return_11" />
+          </PartImage>
+        </Compare>
+        <Compare expression="f12">
+          <PartImage x="214" y="383" width="44" height="57">
+            <Image resource="return_12" />
+          </PartImage>
+        </Compare>
+        <Compare expression="f13">
+          <PartImage x="214" y="383" width="44" height="57">
+            <Image resource="return_13" />
+          </PartImage>
+        </Compare>
+        <Compare expression="f14">
+          <PartImage x="214" y="383" width="44" height="57">
+            <Image resource="return_14" />
+          </PartImage>
+        </Compare>
+        <Compare expression="f15">
+          <PartImage x="214" y="383" width="44" height="57">
+            <Image resource="return_15" />
+          </PartImage>
+        </Compare>
+        <Compare expression="f16">
+          <PartImage x="214" y="383" width="44" height="57">
+            <Image resource="return_16" />
+          </PartImage>
+        </Compare>
+      </Condition>
+      <PartImage x="244" y="406" width="16" height="16">
+        <Image resource="lever_pin" />
+      </PartImage>
+      <PartImage x="192" y="383" width="70" height="78" pivotX="0.142857142857" pivotY="0.435897435897">
+        <Transform target="angle" value="(-24.0*((clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)*clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)*(3.0-2.0*clamp((([MILLISECOND]/1000.0)-0.760)/(0.858-0.760),0.0,1.0)))-(clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)*clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)*(3.0-2.0*clamp((([MILLISECOND]/1000.0)-0.954)/(1.0-0.954),0.0,1.0)))))" />
+        <Image resource="lever_pawl" />
+      </PartImage>
+      <PartImage x="173" y="276" width="134" height="134">
+        <Image resource="cavity" />
+      </PartImage>
+      <Group name="BalanceAperture" x="174" y="277" width="132" height="132">
+        <PartDraw x="0" y="0" width="132" height="132" renderMode="MASK">
+          <Ellipse x="7" y="7" width="118" height="118">
+            <Transform target="x" value="7.4" />
+            <Transform target="y" value="7.4" />
+            <Transform target="width" value="117.2" />
+            <Transform target="height" value="117.2" />
+            <Fill color="#FFFFFF" />
+          </Ellipse>
+        </PartDraw>
+        <PartImage x="0" y="11" width="56" height="56" pivotX="0.500000000000" pivotY="0.500000000000">
+          <Transform target="angle" value="((([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+(clamp((([MILLISECOND]/1000.0)-0.858)/(0.954-0.858),0.0,1.0)*clamp((([MILLISECOND]/1000.0)-0.858)/(0.954-0.858),0.0,1.0)*(3.0-2.0*clamp((([MILLISECOND]/1000.0)-0.858)/(0.954-0.858),0.0,1.0))))%24.0)*15.0)" />
+          <Image resource="cog_left" />
+        </PartImage>
+        <PartImage x="72" y="62" width="62" height="62" pivotX="0.500000000000" pivotY="0.500000000000">
+          <Transform target="angle" value="(-(([HOUR_0_23]*3600+[MINUTE]*60+[SECOND]+(clamp((([MILLISECOND]/1000.0)-0.858)/(0.954-0.858),0.0,1.0)*clamp((([MILLISECOND]/1000.0)-0.858)/(0.954-0.858),0.0,1.0)*(3.0-2.0*clamp((([MILLISECOND]/1000.0)-0.858)/(0.954-0.858),0.0,1.0))))%27.0)*360.0/27.0)" />
+          <Image resource="cog_right" />
+        </PartImage>
+        <PartImage x="24" y="24" width="84" height="84">
+          <Image resource="spring_back" />
+        </PartImage>
+        <Condition>
+          <Expressions>
+            <Expression name="f0">(round(clamp(((72.0*sin(rad(720.0*([MILLISECOND]/1000.0))))+72.0)/6.0,0.0,24.0))) == 0</Expression>
+            <Expression name="f1">(round(clamp(((72.0*sin(rad(720.0*([MILLISECOND]/1000.0))))+72.0)/6.0,0.0,24.0))) == 1</Expression>
+            <Expression name="f2">(round(clamp(((72.0*sin(rad(720.0*([MILLISECOND]/1000.0))))+72.0)/6.0,0.0,24.0))) == 2</Expression>
+            <Expression name="f3">(round(clamp(((72.0*sin(rad(720.0*([MILLISECOND]/1000.0))))+72.0)/6.0,0.0,24.0))) == 3</Expression>
+            <Expression name="f4">(round(clamp(((72.0*sin(rad(720.0*([MILLISECOND]/1000.0))))+72.0)/6.0,0.0,24.0))) == 4</Expression>
+            <Expression name="f5">(round(clamp(((72.0*sin(rad(720.0*([MILLISECOND]/1000.0))))+72.0)/6.0,0.0,24.0))) == 5</Expression>
+            <Expression name="f6">(round(clamp(((72.0*sin(rad(720.0*([MILLISECOND]/1000.0))))+72.0)/6.0,0.0,24.0))) == 6</Expression>
+            <Expression name="f7">(round(clamp(((72.0*sin(rad(720.0*([MILLISECOND]/1000.0))))+72.0)/6.0,0.0,24.0))) == 7</Expression>
+            <Expression name="f8">(round(clamp(((72.0*sin(rad(720.0*([MILLISECOND]/1000.0))))+72.0)/6.0,0.0,24.0))) == 8</Expression>
+            <Expression name="f9">(round(clamp(((72.0*sin(rad(720.0*([MILLISECOND]/1000.0))))+72.0)/6.0,0.0,24.0))) == 9</Expression>
+            <Expression name="f10">(round(clamp(((72.0*sin(rad(720.0*([MILLISECOND]/1000.0))))+72.0)/6.0,0.0,24.0))) == 10</Expression>
+            <Expression name="f11">(round(clamp(((72.0*sin(rad(720.0*([MILLISECOND]/1000.0))))+72.0)/6.0,0.0,24.0))) == 11</Expression>
+            <Expression name="f12">(round(clamp(((72.0*sin(rad(720.0*([MILLISECOND]/1000.0))))+72.0)/6.0,0.0,24.0))) == 12</Expression>
+            <Expression name="f13">(round(clamp(((72.0*sin(rad(720.0*([MILLISECOND]/1000.0))))+72.0)/6.0,0.0,24.0))) == 13</Expression>
+            <Expression name="f14">(round(clamp(((72.0*sin(rad(720.0*([MILLISECOND]/1000.0))))+72.0)/6.0,0.0,24.0))) == 14</Expression>
+            <Expression name="f15">(round(clamp(((72.0*sin(rad(720.0*([MILLISECOND]/1000.0))))+72.0)/6.0,0.0,24.0))) == 15</Expression>
+            <Expression name="f16">(round(clamp(((72.0*sin(rad(720.0*([MILLISECOND]/1000.0))))+72.0)/6.0,0.0,24.0))) == 16</Expression>
+            <Expression name="f17">(round(clamp(((72.0*sin(rad(720.0*([MILLISECOND]/1000.0))))+72.0)/6.0,0.0,24.0))) == 17</Expression>
+            <Expression name="f18">(round(clamp(((72.0*sin(rad(720.0*([MILLISECOND]/1000.0))))+72.0)/6.0,0.0,24.0))) == 18</Expression>
+            <Expression name="f19">(round(clamp(((72.0*sin(rad(720.0*([MILLISECOND]/1000.0))))+72.0)/6.0,0.0,24.0))) == 19</Expression>
+            <Expression name="f20">(round(clamp(((72.0*sin(rad(720.0*([MILLISECOND]/1000.0))))+72.0)/6.0,0.0,24.0))) == 20</Expression>
+            <Expression name="f21">(round(clamp(((72.0*sin(rad(720.0*([MILLISECOND]/1000.0))))+72.0)/6.0,0.0,24.0))) == 21</Expression>
+            <Expression name="f22">(round(clamp(((72.0*sin(rad(720.0*([MILLISECOND]/1000.0))))+72.0)/6.0,0.0,24.0))) == 22</Expression>
+            <Expression name="f23">(round(clamp(((72.0*sin(rad(720.0*([MILLISECOND]/1000.0))))+72.0)/6.0,0.0,24.0))) == 23</Expression>
+            <Expression name="f24">(round(clamp(((72.0*sin(rad(720.0*([MILLISECOND]/1000.0))))+72.0)/6.0,0.0,24.0))) == 24</Expression>
+          </Expressions>
+          <Compare expression="f0">
+            <PartImage x="29" y="29" width="74" height="74">
+              <Image resource="spring_0" />
+            </PartImage>
+          </Compare>
+          <Compare expression="f1">
+            <PartImage x="29" y="29" width="74" height="74">
+              <Image resource="spring_1" />
+            </PartImage>
+          </Compare>
+          <Compare expression="f2">
+            <PartImage x="29" y="29" width="74" height="74">
+              <Image resource="spring_2" />
+            </PartImage>
+          </Compare>
+          <Compare expression="f3">
+            <PartImage x="29" y="29" width="74" height="74">
+              <Image resource="spring_3" />
+            </PartImage>
+          </Compare>
+          <Compare expression="f4">
+            <PartImage x="29" y="29" width="74" height="74">
+              <Image resource="spring_4" />
+            </PartImage>
+          </Compare>
+          <Compare expression="f5">
+            <PartImage x="29" y="29" width="74" height="74">
+              <Image resource="spring_5" />
+            </PartImage>
+          </Compare>
+          <Compare expression="f6">
+            <PartImage x="29" y="29" width="74" height="74">
+              <Image resource="spring_6" />
+            </PartImage>
+          </Compare>
+          <Compare expression="f7">
+            <PartImage x="29" y="29" width="74" height="74">
+              <Image resource="spring_7" />
+            </PartImage>
+          </Compare>
+          <Compare expression="f8">
+            <PartImage x="29" y="29" width="74" height="74">
+              <Image resource="spring_8" />
+            </PartImage>
+          </Compare>
+          <Compare expression="f9">
+            <PartImage x="29" y="29" width="74" height="74">
+              <Image resource="spring_9" />
+            </PartImage>
+          </Compare>
+          <Compare expression="f10">
+            <PartImage x="29" y="29" width="74" height="74">
+              <Image resource="spring_10" />
+            </PartImage>
+          </Compare>
+          <Compare expression="f11">
+            <PartImage x="29" y="29" width="74" height="74">
+              <Image resource="spring_11" />
+            </PartImage>
+          </Compare>
+          <Compare expression="f12">
+            <PartImage x="29" y="29" width="74" height="74">
+              <Image resource="spring_12" />
+            </PartImage>
+          </Compare>
+          <Compare expression="f13">
+            <PartImage x="29" y="29" width="74" height="74">
+              <Image resource="spring_13" />
+            </PartImage>
+          </Compare>
+          <Compare expression="f14">
+            <PartImage x="29" y="29" width="74" height="74">
+              <Image resource="spring_14" />
+            </PartImage>
+          </Compare>
+          <Compare expression="f15">
+            <PartImage x="29" y="29" width="74" height="74">
+              <Image resource="spring_15" />
+            </PartImage>
+          </Compare>
+          <Compare expression="f16">
+            <PartImage x="29" y="29" width="74" height="74">
+              <Image resource="spring_16" />
+            </PartImage>
+          </Compare>
+          <Compare expression="f17">
+            <PartImage x="29" y="29" width="74" height="74">
+              <Image resource="spring_17" />
+            </PartImage>
+          </Compare>
+          <Compare expression="f18">
+            <PartImage x="29" y="29" width="74" height="74">
+              <Image resource="spring_18" />
+            </PartImage>
+          </Compare>
+          <Compare expression="f19">
+            <PartImage x="29" y="29" width="74" height="74">
+              <Image resource="spring_19" />
+            </PartImage>
+          </Compare>
+          <Compare expression="f20">
+            <PartImage x="29" y="29" width="74" height="74">
+              <Image resource="spring_20" />
+            </PartImage>
+          </Compare>
+          <Compare expression="f21">
+            <PartImage x="29" y="29" width="74" height="74">
+              <Image resource="spring_21" />
+            </PartImage>
+          </Compare>
+          <Compare expression="f22">
+            <PartImage x="29" y="29" width="74" height="74">
+              <Image resource="spring_22" />
+            </PartImage>
+          </Compare>
+          <Compare expression="f23">
+            <PartImage x="29" y="29" width="74" height="74">
+              <Image resource="spring_23" />
+            </PartImage>
+          </Compare>
+          <Compare expression="f24">
+            <PartImage x="29" y="29" width="74" height="74">
+              <Image resource="spring_24" />
+            </PartImage>
+          </Compare>
+        </Condition>
+        <PartImage x="13" y="13" width="106" height="106">
+          <Image resource="rim" />
+        </PartImage>
+        <PartImage x="12" y="12" width="108" height="108" pivotX="0.500000000000" pivotY="0.500000000000">
+          <Transform target="angle" value="(72.0*sin(rad(720.0*([MILLISECOND]/1000.0))))" />
+          <Image resource="spokes" />
+        </PartImage>
+      </Group>
+      <PartImage x="160" y="323" width="160" height="40">
+        <Image resource="bridge" />
+      </PartImage>
+    </Group>
+    <ComplicationSlot slotId="1" displayName="provider" x="186" y="263" width="108" height="22" supportedTypes="SHORT_TEXT MONOCHROMATIC_IMAGE EMPTY" isCustomizable="TRUE">
+      <DefaultProviderPolicy defaultSystemProvider="EMPTY" defaultSystemProviderType="EMPTY" />
+      <BoundingRoundBox x="0" y="0" width="108" height="22" cornerRadius="11" />
+      <Variant mode="AMBIENT" target="alpha" value="0" />
+      <Complication type="SHORT_TEXT">
+        <Condition>
+          <Expressions>
+            <Expression name="p0">[CONFIGURATION.palette] == "carbon"</Expression>
+            <Expression name="p1">[CONFIGURATION.palette] == "atlantic"</Expression>
+            <Expression name="p2">[CONFIGURATION.palette] == "moss"</Expression>
+            <Expression name="p0_x_bronze">[CONFIGURATION.palette] == "bronze"</Expression>
+            <Expression name="p0_x_petrol">[CONFIGURATION.palette] == "petrol"</Expression>
+            <Expression name="p0_x_custom_accents">[CONFIGURATION.palette] == "custom_accents"</Expression>
+          </Expressions>
+          <Compare expression="p0">
+            <PartText x="0" y="0" width="108" height="22">
+              <Text align="CENTER" maxLines="1">
+                <Font family="SYNC_TO_DEVICE" size="14" color="#FFEDC9">
+                  <Template>%s<Parameter expression="[COMPLICATION.TEXT]" />
+                  </Template>
+                </Font>
+              </Text>
+            </PartText>
+          </Compare>
+          <Compare expression="p1">
+            <PartText x="0" y="0" width="108" height="22">
+              <Text align="CENTER" maxLines="1">
+                <Font family="SYNC_TO_DEVICE" size="14" color="#EAF8FF">
+                  <Template>%s<Parameter expression="[COMPLICATION.TEXT]" />
+                  </Template>
+                </Font>
+              </Text>
+            </PartText>
+          </Compare>
+          <Compare expression="p2">
+            <PartText x="0" y="0" width="108" height="22">
+              <Text align="CENTER" maxLines="1">
+                <Font family="SYNC_TO_DEVICE" size="14" color="#FFF1CA">
+                  <Template>%s<Parameter expression="[COMPLICATION.TEXT]" />
+                  </Template>
+                </Font>
+              </Text>
+            </PartText>
+          </Compare>
+          <Compare expression="p0_x_bronze">
+            <PartText x="0" y="0" width="108" height="22">
+              <Text align="CENTER" maxLines="1">
+                <Font family="SYNC_TO_DEVICE" size="14" color="#FFC9CB">
+                  <Template>%s<Parameter expression="[COMPLICATION.TEXT]" />
+                  </Template>
+                </Font>
+              </Text>
+            </PartText>
+          </Compare>
+          <Compare expression="p0_x_petrol">
+            <PartText x="0" y="0" width="108" height="22">
+              <Text align="CENTER" maxLines="1">
+                <Font family="SYNC_TO_DEVICE" size="14" color="#C9FFEF">
+                  <Template>%s<Parameter expression="[COMPLICATION.TEXT]" />
+                  </Template>
+                </Font>
+              </Text>
+            </PartText>
+          </Compare>
+          <Compare expression="p0_x_custom_accents">
+            <PartText x="0" y="0" width="108" height="22">
+              <Text align="CENTER" maxLines="1">
+                <Font family="SYNC_TO_DEVICE" size="14" color="[CONFIGURATION.accent_palette.0]">
+                  <Template>%s<Parameter expression="[COMPLICATION.TEXT]" />
+                  </Template>
+                </Font>
+              </Text>
+            </PartText>
+          </Compare>
+        </Condition>
+      </Complication>
+      <Complication type="MONOCHROMATIC_IMAGE">
+        <Condition>
+          <Expressions>
+            <Expression name="p0">[CONFIGURATION.palette] == "carbon"</Expression>
+            <Expression name="p1">[CONFIGURATION.palette] == "atlantic"</Expression>
+            <Expression name="p2">[CONFIGURATION.palette] == "moss"</Expression>
+            <Expression name="p0_x_bronze">[CONFIGURATION.palette] == "bronze"</Expression>
+            <Expression name="p0_x_petrol">[CONFIGURATION.palette] == "petrol"</Expression>
+            <Expression name="p0_x_custom_accents">[CONFIGURATION.palette] == "custom_accents"</Expression>
+          </Expressions>
+          <Compare expression="p0">
+            <PartImage x="44" y="1" width="20" height="20" tintColor="#FFEDC9">
+              <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p1">
+            <PartImage x="44" y="1" width="20" height="20" tintColor="#EAF8FF">
+              <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p2">
+            <PartImage x="44" y="1" width="20" height="20" tintColor="#FFF1CA">
+              <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p0_x_bronze">
+            <PartImage x="44" y="1" width="20" height="20" tintColor="#FFC9CB">
+              <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p0_x_petrol">
+            <PartImage x="44" y="1" width="20" height="20" tintColor="#C9FFEF">
+              <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p0_x_custom_accents">
+            <PartImage x="44" y="1" width="20" height="20" tintColor="[CONFIGURATION.accent_palette.0]">
+              <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+            </PartImage>
+          </Compare>
+        </Condition>
+      </Complication>
+      <Complication type="EMPTY" />
+    </ComplicationSlot>
+    <Group name="ActiveHands" x="0" y="0" width="480" height="480" alpha="255">
+      <Variant mode="AMBIENT" target="alpha" value="0" />
+      <Condition>
+        <Expressions>
+          <Expression name="p0">[CONFIGURATION.palette] == "carbon"</Expression>
+          <Expression name="p1">[CONFIGURATION.palette] == "atlantic"</Expression>
+          <Expression name="p2">[CONFIGURATION.palette] == "moss"</Expression>
+          <Expression name="p0_x_bronze">[CONFIGURATION.palette] == "bronze"</Expression>
+          <Expression name="p0_x_petrol">[CONFIGURATION.palette] == "petrol"</Expression>
+          <Expression name="p0_x_custom_accents">[CONFIGURATION.palette] == "custom_accents"</Expression>
+        </Expressions>
+        <Compare expression="p0">
+          <Group name="NormalizedBranch_0001" x="0" y="0" width="480" height="480">
+            <PartImage x="219" y="110" width="42" height="163" pivotX="0.500000000000" pivotY="0.797546012270">
+              <Transform target="angle" value="([HOUR_0_11]*30.0+[MINUTE]*0.5+[SECOND_MILLISECOND]/120.0)" />
+              <Image resource="hour_0" />
+            </PartImage>
+            <PartImage x="224" y="43" width="32" height="230" pivotX="0.500000000000" pivotY="0.856521739130">
+              <Transform target="angle" value="([MINUTE]*6.0+[SECOND_MILLISECOND]/10.0)" />
+              <Image resource="minute_0" />
+            </PartImage>
+            <PartImage x="225" y="225" width="30" height="30">
+              <Image resource="hub_0" />
+            </PartImage>
+          </Group>
+        </Compare>
+        <Compare expression="p1">
+          <Group name="NormalizedBranch_0002" x="0" y="0" width="480" height="480">
+            <PartImage x="219" y="110" width="42" height="163" pivotX="0.500000000000" pivotY="0.797546012270">
+              <Transform target="angle" value="([HOUR_0_11]*30.0+[MINUTE]*0.5+[SECOND_MILLISECOND]/120.0)" />
+              <Image resource="hour_1" />
+            </PartImage>
+            <PartImage x="224" y="43" width="32" height="230" pivotX="0.500000000000" pivotY="0.856521739130">
+              <Transform target="angle" value="([MINUTE]*6.0+[SECOND_MILLISECOND]/10.0)" />
+              <Image resource="minute_1" />
+            </PartImage>
+            <PartImage x="225" y="225" width="30" height="30">
+              <Image resource="hub_1" />
+            </PartImage>
+          </Group>
+        </Compare>
+        <Compare expression="p2">
+          <Group name="NormalizedBranch_0003" x="0" y="0" width="480" height="480">
+            <PartImage x="219" y="110" width="42" height="163" pivotX="0.500000000000" pivotY="0.797546012270">
+              <Transform target="angle" value="([HOUR_0_11]*30.0+[MINUTE]*0.5+[SECOND_MILLISECOND]/120.0)" />
+              <Image resource="hour_2" />
+            </PartImage>
+            <PartImage x="224" y="43" width="32" height="230" pivotX="0.500000000000" pivotY="0.856521739130">
+              <Transform target="angle" value="([MINUTE]*6.0+[SECOND_MILLISECOND]/10.0)" />
+              <Image resource="minute_2" />
+            </PartImage>
+            <PartImage x="225" y="225" width="30" height="30">
+              <Image resource="hub_2" />
+            </PartImage>
+          </Group>
+        </Compare>
+        <Compare expression="p0_x_bronze">
+          <Group name="NormalizedBranch_0001_bronze" x="0" y="0" width="480" height="480">
+            <PartImage x="219" y="110" width="42" height="163" pivotX="0.500000000000" pivotY="0.797546012270">
+              <Transform target="angle" value="([HOUR_0_11]*30.0+[MINUTE]*0.5+[SECOND_MILLISECOND]/120.0)" />
+              <Image resource="hour_0" />
+              <ImageFilters>
+                <HsbFilter hueRotate="318" saturate="1" brightness="1" />
+              </ImageFilters>
+            </PartImage>
+            <PartImage x="224" y="43" width="32" height="230" pivotX="0.500000000000" pivotY="0.856521739130">
+              <Transform target="angle" value="([MINUTE]*6.0+[SECOND_MILLISECOND]/10.0)" />
+              <Image resource="minute_0" />
+              <ImageFilters>
+                <HsbFilter hueRotate="318" saturate="1" brightness="1" />
+              </ImageFilters>
+            </PartImage>
+            <PartImage x="225" y="225" width="30" height="30">
+              <Image resource="hub_0" />
+              <ImageFilters>
+                <HsbFilter hueRotate="318" saturate="1" brightness="1" />
+              </ImageFilters>
+            </PartImage>
+          </Group>
+        </Compare>
+        <Compare expression="p0_x_petrol">
+          <Group name="NormalizedBranch_0001_petrol" x="0" y="0" width="480" height="480">
+            <PartImage x="219" y="110" width="42" height="163" pivotX="0.500000000000" pivotY="0.797546012270">
+              <Transform target="angle" value="([HOUR_0_11]*30.0+[MINUTE]*0.5+[SECOND_MILLISECOND]/120.0)" />
+              <Image resource="hour_0" />
+              <ImageFilters>
+                <HsbFilter hueRotate="122" saturate="1" brightness="1" />
+              </ImageFilters>
+            </PartImage>
+            <PartImage x="224" y="43" width="32" height="230" pivotX="0.500000000000" pivotY="0.856521739130">
+              <Transform target="angle" value="([MINUTE]*6.0+[SECOND_MILLISECOND]/10.0)" />
+              <Image resource="minute_0" />
+              <ImageFilters>
+                <HsbFilter hueRotate="122" saturate="1" brightness="1" />
+              </ImageFilters>
+            </PartImage>
+            <PartImage x="225" y="225" width="30" height="30">
+              <Image resource="hub_0" />
+              <ImageFilters>
+                <HsbFilter hueRotate="122" saturate="1" brightness="1" />
+              </ImageFilters>
+            </PartImage>
+          </Group>
+        </Compare>
+        <Compare expression="p0_x_custom_accents">
+          <Group name="NormalizedBranch_0001_custom_accents" x="0" y="0" width="480" height="480">
+            <PartImage x="219" y="110" width="42" height="163" pivotX="0.500000000000" pivotY="0.797546012270">
+              <Transform target="angle" value="([HOUR_0_11]*30.0+[MINUTE]*0.5+[SECOND_MILLISECOND]/120.0)" />
+              <Image resource="hour_0" />
+            </PartImage>
+            <PartImage x="224" y="43" width="32" height="230" pivotX="0.500000000000" pivotY="0.856521739130">
+              <Transform target="angle" value="([MINUTE]*6.0+[SECOND_MILLISECOND]/10.0)" />
+              <Image resource="minute_0" />
+            </PartImage>
+            <PartImage x="225" y="225" width="30" height="30">
+              <Image resource="hub_0" />
+            </PartImage>
+          </Group>
+        </Compare>
+      </Condition>
+    </Group>
+    <Group name="Ambient" x="0" y="0" width="480" height="480" alpha="0">
+      <Variant mode="AMBIENT" target="alpha" value="255" />
+      <Condition>
+        <Expressions>
+          <Expression name="p0">[CONFIGURATION.palette] == "carbon"</Expression>
+          <Expression name="p1">[CONFIGURATION.palette] == "atlantic"</Expression>
+          <Expression name="p2">[CONFIGURATION.palette] == "moss"</Expression>
+          <Expression name="p0_x_bronze">[CONFIGURATION.palette] == "bronze"</Expression>
+          <Expression name="p0_x_petrol">[CONFIGURATION.palette] == "petrol"</Expression>
+          <Expression name="p0_x_custom_accents">[CONFIGURATION.palette] == "custom_accents"</Expression>
+        </Expressions>
+        <Compare expression="p0">
+          <Group name="NormalizedBranch_0004" x="0" y="0" width="480" height="480">
+            <PartImage x="0" y="0" width="480" height="480">
+              <Image resource="aod_0" />
+            </PartImage>
+            <PartImage x="221" y="111" width="38" height="157" pivotX="0.500000000000" pivotY="0.821656050955">
+              <Transform target="angle" value="([HOUR_0_11]*30.0+[MINUTE]*0.5)" />
+              <Image resource="aod_hour_0" />
+            </PartImage>
+            <PartImage x="226" y="44" width="28" height="225" pivotX="0.500000000000" pivotY="0.871111111111">
+              <Transform target="angle" value="([MINUTE]*6.0)" />
+              <Image resource="aod_minute_0" />
+            </PartImage>
+            <PartImage x="231" y="231" width="18" height="18">
+              <Image resource="aod_hub_0" />
+            </PartImage>
+          </Group>
+        </Compare>
+        <Compare expression="p1">
+          <Group name="NormalizedBranch_0005" x="0" y="0" width="480" height="480">
+            <PartImage x="0" y="0" width="480" height="480">
+              <Image resource="aod_1" />
+            </PartImage>
+            <PartImage x="221" y="111" width="38" height="157" pivotX="0.500000000000" pivotY="0.821656050955">
+              <Transform target="angle" value="([HOUR_0_11]*30.0+[MINUTE]*0.5)" />
+              <Image resource="aod_hour_1" />
+            </PartImage>
+            <PartImage x="226" y="44" width="28" height="225" pivotX="0.500000000000" pivotY="0.871111111111">
+              <Transform target="angle" value="([MINUTE]*6.0)" />
+              <Image resource="aod_minute_1" />
+            </PartImage>
+            <PartImage x="231" y="231" width="18" height="18">
+              <Image resource="aod_hub_1" />
+            </PartImage>
+          </Group>
+        </Compare>
+        <Compare expression="p2">
+          <Group name="NormalizedBranch_0006" x="0" y="0" width="480" height="480">
+            <PartImage x="0" y="0" width="480" height="480">
+              <Image resource="aod_2" />
+            </PartImage>
+            <PartImage x="221" y="111" width="38" height="157" pivotX="0.500000000000" pivotY="0.821656050955">
+              <Transform target="angle" value="([HOUR_0_11]*30.0+[MINUTE]*0.5)" />
+              <Image resource="aod_hour_2" />
+            </PartImage>
+            <PartImage x="226" y="44" width="28" height="225" pivotX="0.500000000000" pivotY="0.871111111111">
+              <Transform target="angle" value="([MINUTE]*6.0)" />
+              <Image resource="aod_minute_2" />
+            </PartImage>
+            <PartImage x="231" y="231" width="18" height="18">
+              <Image resource="aod_hub_2" />
+            </PartImage>
+          </Group>
+        </Compare>
+        <Compare expression="p0_x_bronze">
+          <Group name="NormalizedBranch_0004_bronze" x="0" y="0" width="480" height="480">
+            <PartImage x="0" y="0" width="480" height="480">
+              <Image resource="aod_0" />
+              <ImageFilters>
+                <HsbFilter hueRotate="318" saturate="1" brightness="1" />
+              </ImageFilters>
+            </PartImage>
+            <PartImage x="221" y="111" width="38" height="157" pivotX="0.500000000000" pivotY="0.821656050955">
+              <Transform target="angle" value="([HOUR_0_11]*30.0+[MINUTE]*0.5)" />
+              <Image resource="aod_hour_0" />
+              <ImageFilters>
+                <HsbFilter hueRotate="318" saturate="1" brightness="1" />
+              </ImageFilters>
+            </PartImage>
+            <PartImage x="226" y="44" width="28" height="225" pivotX="0.500000000000" pivotY="0.871111111111">
+              <Transform target="angle" value="([MINUTE]*6.0)" />
+              <Image resource="aod_minute_0" />
+              <ImageFilters>
+                <HsbFilter hueRotate="318" saturate="1" brightness="1" />
+              </ImageFilters>
+            </PartImage>
+            <PartImage x="231" y="231" width="18" height="18">
+              <Image resource="aod_hub_0" />
+              <ImageFilters>
+                <HsbFilter hueRotate="318" saturate="1" brightness="1" />
+              </ImageFilters>
+            </PartImage>
+          </Group>
+        </Compare>
+        <Compare expression="p0_x_petrol">
+          <Group name="NormalizedBranch_0004_petrol" x="0" y="0" width="480" height="480">
+            <PartImage x="0" y="0" width="480" height="480">
+              <Image resource="aod_0" />
+              <ImageFilters>
+                <HsbFilter hueRotate="122" saturate="1" brightness="1" />
+              </ImageFilters>
+            </PartImage>
+            <PartImage x="221" y="111" width="38" height="157" pivotX="0.500000000000" pivotY="0.821656050955">
+              <Transform target="angle" value="([HOUR_0_11]*30.0+[MINUTE]*0.5)" />
+              <Image resource="aod_hour_0" />
+              <ImageFilters>
+                <HsbFilter hueRotate="122" saturate="1" brightness="1" />
+              </ImageFilters>
+            </PartImage>
+            <PartImage x="226" y="44" width="28" height="225" pivotX="0.500000000000" pivotY="0.871111111111">
+              <Transform target="angle" value="([MINUTE]*6.0)" />
+              <Image resource="aod_minute_0" />
+              <ImageFilters>
+                <HsbFilter hueRotate="122" saturate="1" brightness="1" />
+              </ImageFilters>
+            </PartImage>
+            <PartImage x="231" y="231" width="18" height="18">
+              <Image resource="aod_hub_0" />
+              <ImageFilters>
+                <HsbFilter hueRotate="122" saturate="1" brightness="1" />
+              </ImageFilters>
+            </PartImage>
+          </Group>
+        </Compare>
+        <Compare expression="p0_x_custom_accents">
+          <Group name="NormalizedBranch_0004_custom_accents" x="0" y="0" width="480" height="480">
+            <PartImage x="0" y="0" width="480" height="480">
+              <Image resource="aod_0" />
+            </PartImage>
+            <PartImage x="221" y="111" width="38" height="157" pivotX="0.500000000000" pivotY="0.821656050955">
+              <Transform target="angle" value="([HOUR_0_11]*30.0+[MINUTE]*0.5)" />
+              <Image resource="aod_hour_0" />
+            </PartImage>
+            <PartImage x="226" y="44" width="28" height="225" pivotX="0.500000000000" pivotY="0.871111111111">
+              <Transform target="angle" value="([MINUTE]*6.0)" />
+              <Image resource="aod_minute_0" />
+            </PartImage>
+            <PartImage x="231" y="231" width="18" height="18">
+              <Image resource="aod_hub_0" />
+            </PartImage>
+          </Group>
+        </Compare>
+      </Condition>
+    </Group>
+  </Scene>
+</WatchFace>

@@ -1,0 +1,1197 @@
+<WatchFace width="480" height="480">
+  <Metadata key="CLOCK_TYPE" value="DIGITAL" />
+  <Metadata key="PREVIEW_TIME" value="20:48:30" />
+  <BitmapFonts>
+    <BitmapFont name="raster_seconds">
+      <Word name="00" resource="ras_seconds_0" width="46" height="30" />
+      <Word name="01" resource="ras_seconds_1" width="46" height="30" />
+      <Word name="02" resource="ras_seconds_2" width="46" height="30" />
+      <Word name="03" resource="ras_seconds_3" width="46" height="30" />
+      <Word name="04" resource="ras_seconds_4" width="46" height="30" />
+      <Word name="05" resource="ras_seconds_5" width="46" height="30" />
+      <Word name="06" resource="ras_seconds_6" width="46" height="30" />
+      <Word name="07" resource="ras_seconds_7" width="46" height="30" />
+      <Word name="08" resource="ras_seconds_8" width="46" height="30" />
+      <Word name="09" resource="ras_seconds_9" width="46" height="30" />
+      <Word name="10" resource="ras_seconds_10" width="46" height="30" />
+      <Word name="11" resource="ras_seconds_11" width="46" height="30" />
+      <Word name="12" resource="ras_seconds_12" width="46" height="30" />
+      <Word name="13" resource="ras_seconds_13" width="46" height="30" />
+      <Word name="14" resource="ras_seconds_14" width="46" height="30" />
+      <Word name="15" resource="ras_seconds_15" width="46" height="30" />
+      <Word name="16" resource="ras_seconds_16" width="46" height="30" />
+      <Word name="17" resource="ras_seconds_17" width="46" height="30" />
+      <Word name="18" resource="ras_seconds_18" width="46" height="30" />
+      <Word name="19" resource="ras_seconds_19" width="46" height="30" />
+      <Word name="20" resource="ras_seconds_20" width="46" height="30" />
+      <Word name="21" resource="ras_seconds_21" width="46" height="30" />
+      <Word name="22" resource="ras_seconds_22" width="46" height="30" />
+      <Word name="23" resource="ras_seconds_23" width="46" height="30" />
+      <Word name="24" resource="ras_seconds_24" width="46" height="30" />
+      <Word name="25" resource="ras_seconds_25" width="46" height="30" />
+      <Word name="26" resource="ras_seconds_26" width="46" height="30" />
+      <Word name="27" resource="ras_seconds_27" width="46" height="30" />
+      <Word name="28" resource="ras_seconds_28" width="46" height="30" />
+      <Word name="29" resource="ras_seconds_29" width="46" height="30" />
+      <Word name="30" resource="ras_seconds_30" width="46" height="30" />
+      <Word name="31" resource="ras_seconds_31" width="46" height="30" />
+      <Word name="32" resource="ras_seconds_32" width="46" height="30" />
+      <Word name="33" resource="ras_seconds_33" width="46" height="30" />
+      <Word name="34" resource="ras_seconds_34" width="46" height="30" />
+      <Word name="35" resource="ras_seconds_35" width="46" height="30" />
+      <Word name="36" resource="ras_seconds_36" width="46" height="30" />
+      <Word name="37" resource="ras_seconds_37" width="46" height="30" />
+      <Word name="38" resource="ras_seconds_38" width="46" height="30" />
+      <Word name="39" resource="ras_seconds_39" width="46" height="30" />
+      <Word name="40" resource="ras_seconds_40" width="46" height="30" />
+      <Word name="41" resource="ras_seconds_41" width="46" height="30" />
+      <Word name="42" resource="ras_seconds_42" width="46" height="30" />
+      <Word name="43" resource="ras_seconds_43" width="46" height="30" />
+      <Word name="44" resource="ras_seconds_44" width="46" height="30" />
+      <Word name="45" resource="ras_seconds_45" width="46" height="30" />
+      <Word name="46" resource="ras_seconds_46" width="46" height="30" />
+      <Word name="47" resource="ras_seconds_47" width="46" height="30" />
+      <Word name="48" resource="ras_seconds_48" width="46" height="30" />
+      <Word name="49" resource="ras_seconds_49" width="46" height="30" />
+      <Word name="50" resource="ras_seconds_50" width="46" height="30" />
+      <Word name="51" resource="ras_seconds_51" width="46" height="30" />
+      <Word name="52" resource="ras_seconds_52" width="46" height="30" />
+      <Word name="53" resource="ras_seconds_53" width="46" height="30" />
+      <Word name="54" resource="ras_seconds_54" width="46" height="30" />
+      <Word name="55" resource="ras_seconds_55" width="46" height="30" />
+      <Word name="56" resource="ras_seconds_56" width="46" height="30" />
+      <Word name="57" resource="ras_seconds_57" width="46" height="30" />
+      <Word name="58" resource="ras_seconds_58" width="46" height="30" />
+      <Word name="59" resource="ras_seconds_59" width="46" height="30" />
+    </BitmapFont>
+  </BitmapFonts>
+  <UserConfigurations>
+    <ColorConfiguration id="palette" displayName="palette" defaultValue="original">
+      <ColorOption id="original" displayName="original" colors="#F4F4EE #FF4919 #BCBCB9 #88898B" />
+      <ColorOption id="snow" displayName="snow" colors="#EBF6FF #73C4FD #B7C8D5 #8396A5" />
+      <ColorOption id="acid" displayName="acid" colors="#F1F6DF #C8F94B #BBC4A8 #8A9975" />
+      <ColorOption id="paper" displayName="paper" colors="#FFF5DD #F3BC66 #CDC2AE #A19580" />
+      <ColorOption id="rose" displayName="rose" colors="#FFF0F7 #F688B4 #D6B9CB #A18C9D" />
+      <ColorOption id="orchid" displayName="orchid" colors="#F2EAFF #C7A0FA #C9BCD9 #9A89AE" />
+      <ColorOption id="mono" displayName="mono" colors="#F5F5F5 #C6C6C6 #B8B8B8 #8E8E8E" />
+    </ColorConfiguration>
+  </UserConfigurations>
+  <Scene backgroundColor="#000000">
+    <Group name="Active" x="0" y="0" width="480" height="480" alpha="255">
+      <Variant mode="AMBIENT" target="alpha" value="0" />
+      <Group name="DotMatrix" x="0" y="0" width="480" height="480" tintColor="[CONFIGURATION.palette.0]">
+        <PartDraw name="DotClip" x="0" y="0" width="480" height="480" renderMode="MASK">
+          <Rectangle x="0" y="0" width="480" height="480">
+            <Transform target="y" value="(69+342*[SECOND_MILLISECOND]/60)+4" />
+            <Transform target="height" value="480-((69+342*[SECOND_MILLISECOND]/60)+4)" />
+            <Fill color="#FFFFFF" />
+          </Rectangle>
+        </PartDraw>
+        <Group name="DotHourTens" x="0" y="0" width="480" height="480">
+          <Condition>
+            <Expressions>
+              <Expression name="choice_0">(floor([HOUR_0_23]/10)) == 0</Expression>
+              <Expression name="choice_1">(floor([HOUR_0_23]/10)) == 1</Expression>
+              <Expression name="choice_2">(floor([HOUR_0_23]/10)) == 2</Expression>
+            </Expressions>
+            <Compare expression="choice_0">
+              <PartImage name="DotHourTens_0" x="104" y="67" width="134" height="168">
+                <Image resource="ras_dot_0" />
+              </PartImage>
+            </Compare>
+            <Compare expression="choice_1">
+              <PartImage name="DotHourTens_1" x="104" y="67" width="134" height="168">
+                <Image resource="ras_dot_1" />
+              </PartImage>
+            </Compare>
+            <Compare expression="choice_2">
+              <PartImage name="DotHourTens_2" x="104" y="67" width="134" height="168">
+                <Image resource="ras_dot_2" />
+              </PartImage>
+            </Compare>
+          </Condition>
+        </Group>
+        <Group name="DotHourOnes" x="0" y="0" width="480" height="480">
+          <Condition>
+            <Expressions>
+              <Expression name="choice_0">([HOUR_0_23]%10) == 0</Expression>
+              <Expression name="choice_1">([HOUR_0_23]%10) == 1</Expression>
+              <Expression name="choice_2">([HOUR_0_23]%10) == 2</Expression>
+              <Expression name="choice_3">([HOUR_0_23]%10) == 3</Expression>
+              <Expression name="choice_4">([HOUR_0_23]%10) == 4</Expression>
+              <Expression name="choice_5">([HOUR_0_23]%10) == 5</Expression>
+              <Expression name="choice_6">([HOUR_0_23]%10) == 6</Expression>
+              <Expression name="choice_7">([HOUR_0_23]%10) == 7</Expression>
+              <Expression name="choice_8">([HOUR_0_23]%10) == 8</Expression>
+              <Expression name="choice_9">([HOUR_0_23]%10) == 9</Expression>
+            </Expressions>
+            <Compare expression="choice_0">
+              <PartImage name="DotHourOnes_0" x="242" y="67" width="134" height="168">
+                <Image resource="ras_dot_0" />
+              </PartImage>
+            </Compare>
+            <Compare expression="choice_1">
+              <PartImage name="DotHourOnes_1" x="242" y="67" width="134" height="168">
+                <Image resource="ras_dot_1" />
+              </PartImage>
+            </Compare>
+            <Compare expression="choice_2">
+              <PartImage name="DotHourOnes_2" x="242" y="67" width="134" height="168">
+                <Image resource="ras_dot_2" />
+              </PartImage>
+            </Compare>
+            <Compare expression="choice_3">
+              <PartImage name="DotHourOnes_3" x="242" y="67" width="134" height="168">
+                <Image resource="ras_dot_3" />
+              </PartImage>
+            </Compare>
+            <Compare expression="choice_4">
+              <PartImage name="DotHourOnes_4" x="242" y="67" width="134" height="168">
+                <Image resource="ras_dot_4" />
+              </PartImage>
+            </Compare>
+            <Compare expression="choice_5">
+              <PartImage name="DotHourOnes_5" x="242" y="67" width="134" height="168">
+                <Image resource="ras_dot_5" />
+              </PartImage>
+            </Compare>
+            <Compare expression="choice_6">
+              <PartImage name="DotHourOnes_6" x="242" y="67" width="134" height="168">
+                <Image resource="ras_dot_6" />
+              </PartImage>
+            </Compare>
+            <Compare expression="choice_7">
+              <PartImage name="DotHourOnes_7" x="242" y="67" width="134" height="168">
+                <Image resource="ras_dot_7" />
+              </PartImage>
+            </Compare>
+            <Compare expression="choice_8">
+              <PartImage name="DotHourOnes_8" x="242" y="67" width="134" height="168">
+                <Image resource="ras_dot_8" />
+              </PartImage>
+            </Compare>
+            <Compare expression="choice_9">
+              <PartImage name="DotHourOnes_9" x="242" y="67" width="134" height="168">
+                <Image resource="ras_dot_9" />
+              </PartImage>
+            </Compare>
+          </Condition>
+        </Group>
+        <Group name="DotMinuteTens" x="0" y="0" width="480" height="480">
+          <Condition>
+            <Expressions>
+              <Expression name="choice_0">(floor([MINUTE]/10)) == 0</Expression>
+              <Expression name="choice_1">(floor([MINUTE]/10)) == 1</Expression>
+              <Expression name="choice_2">(floor([MINUTE]/10)) == 2</Expression>
+              <Expression name="choice_3">(floor([MINUTE]/10)) == 3</Expression>
+              <Expression name="choice_4">(floor([MINUTE]/10)) == 4</Expression>
+              <Expression name="choice_5">(floor([MINUTE]/10)) == 5</Expression>
+            </Expressions>
+            <Compare expression="choice_0">
+              <PartImage name="DotMinuteTens_0" x="104" y="245" width="134" height="168">
+                <Image resource="ras_dot_0" />
+              </PartImage>
+            </Compare>
+            <Compare expression="choice_1">
+              <PartImage name="DotMinuteTens_1" x="104" y="245" width="134" height="168">
+                <Image resource="ras_dot_1" />
+              </PartImage>
+            </Compare>
+            <Compare expression="choice_2">
+              <PartImage name="DotMinuteTens_2" x="104" y="245" width="134" height="168">
+                <Image resource="ras_dot_2" />
+              </PartImage>
+            </Compare>
+            <Compare expression="choice_3">
+              <PartImage name="DotMinuteTens_3" x="104" y="245" width="134" height="168">
+                <Image resource="ras_dot_3" />
+              </PartImage>
+            </Compare>
+            <Compare expression="choice_4">
+              <PartImage name="DotMinuteTens_4" x="104" y="245" width="134" height="168">
+                <Image resource="ras_dot_4" />
+              </PartImage>
+            </Compare>
+            <Compare expression="choice_5">
+              <PartImage name="DotMinuteTens_5" x="104" y="245" width="134" height="168">
+                <Image resource="ras_dot_5" />
+              </PartImage>
+            </Compare>
+          </Condition>
+        </Group>
+        <Group name="DotMinuteOnes" x="0" y="0" width="480" height="480">
+          <Condition>
+            <Expressions>
+              <Expression name="choice_0">([MINUTE]%10) == 0</Expression>
+              <Expression name="choice_1">([MINUTE]%10) == 1</Expression>
+              <Expression name="choice_2">([MINUTE]%10) == 2</Expression>
+              <Expression name="choice_3">([MINUTE]%10) == 3</Expression>
+              <Expression name="choice_4">([MINUTE]%10) == 4</Expression>
+              <Expression name="choice_5">([MINUTE]%10) == 5</Expression>
+              <Expression name="choice_6">([MINUTE]%10) == 6</Expression>
+              <Expression name="choice_7">([MINUTE]%10) == 7</Expression>
+              <Expression name="choice_8">([MINUTE]%10) == 8</Expression>
+              <Expression name="choice_9">([MINUTE]%10) == 9</Expression>
+            </Expressions>
+            <Compare expression="choice_0">
+              <PartImage name="DotMinuteOnes_0" x="242" y="245" width="134" height="168">
+                <Image resource="ras_dot_0" />
+              </PartImage>
+            </Compare>
+            <Compare expression="choice_1">
+              <PartImage name="DotMinuteOnes_1" x="242" y="245" width="134" height="168">
+                <Image resource="ras_dot_1" />
+              </PartImage>
+            </Compare>
+            <Compare expression="choice_2">
+              <PartImage name="DotMinuteOnes_2" x="242" y="245" width="134" height="168">
+                <Image resource="ras_dot_2" />
+              </PartImage>
+            </Compare>
+            <Compare expression="choice_3">
+              <PartImage name="DotMinuteOnes_3" x="242" y="245" width="134" height="168">
+                <Image resource="ras_dot_3" />
+              </PartImage>
+            </Compare>
+            <Compare expression="choice_4">
+              <PartImage name="DotMinuteOnes_4" x="242" y="245" width="134" height="168">
+                <Image resource="ras_dot_4" />
+              </PartImage>
+            </Compare>
+            <Compare expression="choice_5">
+              <PartImage name="DotMinuteOnes_5" x="242" y="245" width="134" height="168">
+                <Image resource="ras_dot_5" />
+              </PartImage>
+            </Compare>
+            <Compare expression="choice_6">
+              <PartImage name="DotMinuteOnes_6" x="242" y="245" width="134" height="168">
+                <Image resource="ras_dot_6" />
+              </PartImage>
+            </Compare>
+            <Compare expression="choice_7">
+              <PartImage name="DotMinuteOnes_7" x="242" y="245" width="134" height="168">
+                <Image resource="ras_dot_7" />
+              </PartImage>
+            </Compare>
+            <Compare expression="choice_8">
+              <PartImage name="DotMinuteOnes_8" x="242" y="245" width="134" height="168">
+                <Image resource="ras_dot_8" />
+              </PartImage>
+            </Compare>
+            <Compare expression="choice_9">
+              <PartImage name="DotMinuteOnes_9" x="242" y="245" width="134" height="168">
+                <Image resource="ras_dot_9" />
+              </PartImage>
+            </Compare>
+          </Condition>
+        </Group>
+      </Group>
+      <Group name="SolidGlyphs" x="0" y="0" width="480" height="480" tintColor="[CONFIGURATION.palette.0]">
+        <PartDraw name="SolidClip" x="0" y="0" width="480" height="480" renderMode="MASK">
+          <Rectangle x="0" y="0" width="480" height="480">
+            <Transform target="height" value="clamp((69+342*[SECOND_MILLISECOND]/60)-4,0,480)" />
+            <Fill color="#FFFFFF" />
+          </Rectangle>
+        </PartDraw>
+        <Group name="SolidHourTens" x="0" y="0" width="480" height="480">
+          <Condition>
+            <Expressions>
+              <Expression name="choice_0">(floor([HOUR_0_23]/10)) == 0</Expression>
+              <Expression name="choice_1">(floor([HOUR_0_23]/10)) == 1</Expression>
+              <Expression name="choice_2">(floor([HOUR_0_23]/10)) == 2</Expression>
+            </Expressions>
+            <Compare expression="choice_0">
+              <PartImage name="SolidHourTens_0" x="105" y="67" width="134" height="168">
+                <Image resource="ras_solid_0" />
+              </PartImage>
+            </Compare>
+            <Compare expression="choice_1">
+              <PartImage name="SolidHourTens_1" x="105" y="67" width="134" height="168">
+                <Image resource="ras_solid_1" />
+              </PartImage>
+            </Compare>
+            <Compare expression="choice_2">
+              <PartImage name="SolidHourTens_2" x="105" y="67" width="134" height="168">
+                <Image resource="ras_solid_2" />
+              </PartImage>
+            </Compare>
+          </Condition>
+        </Group>
+        <Group name="SolidHourOnes" x="0" y="0" width="480" height="480">
+          <Condition>
+            <Expressions>
+              <Expression name="choice_0">([HOUR_0_23]%10) == 0</Expression>
+              <Expression name="choice_1">([HOUR_0_23]%10) == 1</Expression>
+              <Expression name="choice_2">([HOUR_0_23]%10) == 2</Expression>
+              <Expression name="choice_3">([HOUR_0_23]%10) == 3</Expression>
+              <Expression name="choice_4">([HOUR_0_23]%10) == 4</Expression>
+              <Expression name="choice_5">([HOUR_0_23]%10) == 5</Expression>
+              <Expression name="choice_6">([HOUR_0_23]%10) == 6</Expression>
+              <Expression name="choice_7">([HOUR_0_23]%10) == 7</Expression>
+              <Expression name="choice_8">([HOUR_0_23]%10) == 8</Expression>
+              <Expression name="choice_9">([HOUR_0_23]%10) == 9</Expression>
+            </Expressions>
+            <Compare expression="choice_0">
+              <PartImage name="SolidHourOnes_0" x="241" y="67" width="134" height="168">
+                <Transform target="x" value="241.594594595" />
+                <Image resource="ras_solid_0" />
+              </PartImage>
+            </Compare>
+            <Compare expression="choice_1">
+              <PartImage name="SolidHourOnes_1" x="241" y="67" width="134" height="168">
+                <Transform target="x" value="241.594594595" />
+                <Image resource="ras_solid_1" />
+              </PartImage>
+            </Compare>
+            <Compare expression="choice_2">
+              <PartImage name="SolidHourOnes_2" x="241" y="67" width="134" height="168">
+                <Transform target="x" value="241.594594595" />
+                <Image resource="ras_solid_2" />
+              </PartImage>
+            </Compare>
+            <Compare expression="choice_3">
+              <PartImage name="SolidHourOnes_3" x="241" y="67" width="134" height="168">
+                <Transform target="x" value="241.594594595" />
+                <Image resource="ras_solid_3" />
+              </PartImage>
+            </Compare>
+            <Compare expression="choice_4">
+              <PartImage name="SolidHourOnes_4" x="241" y="67" width="134" height="168">
+                <Transform target="x" value="241.594594595" />
+                <Image resource="ras_solid_4" />
+              </PartImage>
+            </Compare>
+            <Compare expression="choice_5">
+              <PartImage name="SolidHourOnes_5" x="241" y="67" width="134" height="168">
+                <Transform target="x" value="241.594594595" />
+                <Image resource="ras_solid_5" />
+              </PartImage>
+            </Compare>
+            <Compare expression="choice_6">
+              <PartImage name="SolidHourOnes_6" x="241" y="67" width="134" height="168">
+                <Transform target="x" value="241.594594595" />
+                <Image resource="ras_solid_6" />
+              </PartImage>
+            </Compare>
+            <Compare expression="choice_7">
+              <PartImage name="SolidHourOnes_7" x="241" y="67" width="134" height="168">
+                <Transform target="x" value="241.594594595" />
+                <Image resource="ras_solid_7" />
+              </PartImage>
+            </Compare>
+            <Compare expression="choice_8">
+              <PartImage name="SolidHourOnes_8" x="241" y="67" width="134" height="168">
+                <Transform target="x" value="241.594594595" />
+                <Image resource="ras_solid_8" />
+              </PartImage>
+            </Compare>
+            <Compare expression="choice_9">
+              <PartImage name="SolidHourOnes_9" x="241" y="67" width="134" height="168">
+                <Transform target="x" value="241.594594595" />
+                <Image resource="ras_solid_9" />
+              </PartImage>
+            </Compare>
+          </Condition>
+        </Group>
+        <Group name="SolidMinuteTens" x="0" y="0" width="480" height="480">
+          <Condition>
+            <Expressions>
+              <Expression name="choice_0">(floor([MINUTE]/10)) == 0</Expression>
+              <Expression name="choice_1">(floor([MINUTE]/10)) == 1</Expression>
+              <Expression name="choice_2">(floor([MINUTE]/10)) == 2</Expression>
+              <Expression name="choice_3">(floor([MINUTE]/10)) == 3</Expression>
+              <Expression name="choice_4">(floor([MINUTE]/10)) == 4</Expression>
+              <Expression name="choice_5">(floor([MINUTE]/10)) == 5</Expression>
+            </Expressions>
+            <Compare expression="choice_0">
+              <PartImage name="SolidMinuteTens_0" x="105" y="245" width="134" height="168">
+                <Image resource="ras_solid_0" />
+              </PartImage>
+            </Compare>
+            <Compare expression="choice_1">
+              <PartImage name="SolidMinuteTens_1" x="105" y="245" width="134" height="168">
+                <Image resource="ras_solid_1" />
+              </PartImage>
+            </Compare>
+            <Compare expression="choice_2">
+              <PartImage name="SolidMinuteTens_2" x="105" y="245" width="134" height="168">
+                <Image resource="ras_solid_2" />
+              </PartImage>
+            </Compare>
+            <Compare expression="choice_3">
+              <PartImage name="SolidMinuteTens_3" x="105" y="245" width="134" height="168">
+                <Image resource="ras_solid_3" />
+              </PartImage>
+            </Compare>
+            <Compare expression="choice_4">
+              <PartImage name="SolidMinuteTens_4" x="105" y="245" width="134" height="168">
+                <Image resource="ras_solid_4" />
+              </PartImage>
+            </Compare>
+            <Compare expression="choice_5">
+              <PartImage name="SolidMinuteTens_5" x="105" y="245" width="134" height="168">
+                <Image resource="ras_solid_5" />
+              </PartImage>
+            </Compare>
+          </Condition>
+        </Group>
+        <Group name="SolidMinuteOnes" x="0" y="0" width="480" height="480">
+          <Condition>
+            <Expressions>
+              <Expression name="choice_0">([MINUTE]%10) == 0</Expression>
+              <Expression name="choice_1">([MINUTE]%10) == 1</Expression>
+              <Expression name="choice_2">([MINUTE]%10) == 2</Expression>
+              <Expression name="choice_3">([MINUTE]%10) == 3</Expression>
+              <Expression name="choice_4">([MINUTE]%10) == 4</Expression>
+              <Expression name="choice_5">([MINUTE]%10) == 5</Expression>
+              <Expression name="choice_6">([MINUTE]%10) == 6</Expression>
+              <Expression name="choice_7">([MINUTE]%10) == 7</Expression>
+              <Expression name="choice_8">([MINUTE]%10) == 8</Expression>
+              <Expression name="choice_9">([MINUTE]%10) == 9</Expression>
+            </Expressions>
+            <Compare expression="choice_0">
+              <PartImage name="SolidMinuteOnes_0" x="241" y="245" width="134" height="168">
+                <Transform target="x" value="241.594594595" />
+                <Image resource="ras_solid_0" />
+              </PartImage>
+            </Compare>
+            <Compare expression="choice_1">
+              <PartImage name="SolidMinuteOnes_1" x="241" y="245" width="134" height="168">
+                <Transform target="x" value="241.594594595" />
+                <Image resource="ras_solid_1" />
+              </PartImage>
+            </Compare>
+            <Compare expression="choice_2">
+              <PartImage name="SolidMinuteOnes_2" x="241" y="245" width="134" height="168">
+                <Transform target="x" value="241.594594595" />
+                <Image resource="ras_solid_2" />
+              </PartImage>
+            </Compare>
+            <Compare expression="choice_3">
+              <PartImage name="SolidMinuteOnes_3" x="241" y="245" width="134" height="168">
+                <Transform target="x" value="241.594594595" />
+                <Image resource="ras_solid_3" />
+              </PartImage>
+            </Compare>
+            <Compare expression="choice_4">
+              <PartImage name="SolidMinuteOnes_4" x="241" y="245" width="134" height="168">
+                <Transform target="x" value="241.594594595" />
+                <Image resource="ras_solid_4" />
+              </PartImage>
+            </Compare>
+            <Compare expression="choice_5">
+              <PartImage name="SolidMinuteOnes_5" x="241" y="245" width="134" height="168">
+                <Transform target="x" value="241.594594595" />
+                <Image resource="ras_solid_5" />
+              </PartImage>
+            </Compare>
+            <Compare expression="choice_6">
+              <PartImage name="SolidMinuteOnes_6" x="241" y="245" width="134" height="168">
+                <Transform target="x" value="241.594594595" />
+                <Image resource="ras_solid_6" />
+              </PartImage>
+            </Compare>
+            <Compare expression="choice_7">
+              <PartImage name="SolidMinuteOnes_7" x="241" y="245" width="134" height="168">
+                <Transform target="x" value="241.594594595" />
+                <Image resource="ras_solid_7" />
+              </PartImage>
+            </Compare>
+            <Compare expression="choice_8">
+              <PartImage name="SolidMinuteOnes_8" x="241" y="245" width="134" height="168">
+                <Transform target="x" value="241.594594595" />
+                <Image resource="ras_solid_8" />
+              </PartImage>
+            </Compare>
+            <Compare expression="choice_9">
+              <PartImage name="SolidMinuteOnes_9" x="241" y="245" width="134" height="168">
+                <Transform target="x" value="241.594594595" />
+                <Image resource="ras_solid_9" />
+              </PartImage>
+            </Compare>
+          </Condition>
+        </Group>
+      </Group>
+      <Group name="ScanLine" x="0" y="0" width="480" height="480" tintColor="[CONFIGURATION.palette.1]">
+        <PartDraw name="ScannerStroke" x="0" y="0" width="480" height="480">
+          <Line startX="23" startY="240" endX="457" endY="240">
+            <Transform target="startX" value="240-sqrt(217*217-((69+342*[SECOND_MILLISECOND]/60)-240)*((69+342*[SECOND_MILLISECOND]/60)-240))" />
+            <Transform target="endX" value="240+sqrt(217*217-((69+342*[SECOND_MILLISECOND]/60)-240)*((69+342*[SECOND_MILLISECOND]/60)-240))" />
+            <Transform target="startY" value="(69+342*[SECOND_MILLISECOND]/60)" />
+            <Transform target="endY" value="(69+342*[SECOND_MILLISECOND]/60)" />
+            <Stroke color="#FFFFFF" thickness="4" cap="BUTT" />
+          </Line>
+          <Ellipse x="17" y="234" width="12" height="12">
+            <Transform target="x" value="240-sqrt(217*217-((69+342*[SECOND_MILLISECOND]/60)-240)*((69+342*[SECOND_MILLISECOND]/60)-240))-6" />
+            <Transform target="y" value="(69+342*[SECOND_MILLISECOND]/60)-6" />
+            <Fill color="#FFFFFF" />
+          </Ellipse>
+          <Ellipse x="451" y="234" width="12" height="12">
+            <Transform target="x" value="240+sqrt(217*217-((69+342*[SECOND_MILLISECOND]/60)-240)*((69+342*[SECOND_MILLISECOND]/60)-240))-6" />
+            <Transform target="y" value="(69+342*[SECOND_MILLISECOND]/60)-6" />
+            <Fill color="#FFFFFF" />
+          </Ellipse>
+        </PartDraw>
+      </Group>
+      <Group name="Seconds" x="0" y="0" width="480" height="480" tintColor="[CONFIGURATION.palette.1]">
+        <Group name="SecondsDigits" x="0" y="0" width="480" height="480">
+          <PartText name="SecondWord" x="217" y="425" width="46" height="30">
+            <Text align="CENTER" maxLines="1">
+              <BitmapFont family="raster_seconds" size="30" color="#FFFFFF">
+                <Template>%s<Parameter expression="subText(&quot;000102030405060708091011121314151617181920212223242526272829303132333435363738394041424344454647484950515253545556575859&quot;,[SECOND]*2,[SECOND]*2+2)" />
+                </Template>
+              </BitmapFont>
+            </Text>
+          </PartText>
+        </Group>
+      </Group>
+    </Group>
+    <Group name="AmbientOutline" x="0" y="0" width="480" height="480" alpha="0" tintColor="[CONFIGURATION.palette.2]">
+      <Variant mode="AMBIENT" target="alpha" value="255" />
+      <Group name="OutlineHourTens" x="0" y="0" width="480" height="480">
+        <Condition>
+          <Expressions>
+            <Expression name="choice_0">(floor([HOUR_0_23]/10)) == 0</Expression>
+            <Expression name="choice_1">(floor([HOUR_0_23]/10)) == 1</Expression>
+            <Expression name="choice_2">(floor([HOUR_0_23]/10)) == 2</Expression>
+          </Expressions>
+          <Compare expression="choice_0">
+            <PartImage name="OutlineHourTens_0" x="105" y="67" width="134" height="168">
+              <Image resource="ras_outline_0" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_1">
+            <PartImage name="OutlineHourTens_1" x="105" y="67" width="134" height="168">
+              <Image resource="ras_outline_1" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_2">
+            <PartImage name="OutlineHourTens_2" x="105" y="67" width="134" height="168">
+              <Image resource="ras_outline_2" />
+            </PartImage>
+          </Compare>
+        </Condition>
+      </Group>
+      <Group name="OutlineHourOnes" x="0" y="0" width="480" height="480">
+        <Condition>
+          <Expressions>
+            <Expression name="choice_0">([HOUR_0_23]%10) == 0</Expression>
+            <Expression name="choice_1">([HOUR_0_23]%10) == 1</Expression>
+            <Expression name="choice_2">([HOUR_0_23]%10) == 2</Expression>
+            <Expression name="choice_3">([HOUR_0_23]%10) == 3</Expression>
+            <Expression name="choice_4">([HOUR_0_23]%10) == 4</Expression>
+            <Expression name="choice_5">([HOUR_0_23]%10) == 5</Expression>
+            <Expression name="choice_6">([HOUR_0_23]%10) == 6</Expression>
+            <Expression name="choice_7">([HOUR_0_23]%10) == 7</Expression>
+            <Expression name="choice_8">([HOUR_0_23]%10) == 8</Expression>
+            <Expression name="choice_9">([HOUR_0_23]%10) == 9</Expression>
+          </Expressions>
+          <Compare expression="choice_0">
+            <PartImage name="OutlineHourOnes_0" x="241" y="67" width="134" height="168">
+              <Transform target="x" value="241.594594595" />
+              <Image resource="ras_outline_0" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_1">
+            <PartImage name="OutlineHourOnes_1" x="241" y="67" width="134" height="168">
+              <Transform target="x" value="241.594594595" />
+              <Image resource="ras_outline_1" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_2">
+            <PartImage name="OutlineHourOnes_2" x="241" y="67" width="134" height="168">
+              <Transform target="x" value="241.594594595" />
+              <Image resource="ras_outline_2" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_3">
+            <PartImage name="OutlineHourOnes_3" x="241" y="67" width="134" height="168">
+              <Transform target="x" value="241.594594595" />
+              <Image resource="ras_outline_3" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_4">
+            <PartImage name="OutlineHourOnes_4" x="241" y="67" width="134" height="168">
+              <Transform target="x" value="241.594594595" />
+              <Image resource="ras_outline_4" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_5">
+            <PartImage name="OutlineHourOnes_5" x="241" y="67" width="134" height="168">
+              <Transform target="x" value="241.594594595" />
+              <Image resource="ras_outline_5" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_6">
+            <PartImage name="OutlineHourOnes_6" x="241" y="67" width="134" height="168">
+              <Transform target="x" value="241.594594595" />
+              <Image resource="ras_outline_6" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_7">
+            <PartImage name="OutlineHourOnes_7" x="241" y="67" width="134" height="168">
+              <Transform target="x" value="241.594594595" />
+              <Image resource="ras_outline_7" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_8">
+            <PartImage name="OutlineHourOnes_8" x="241" y="67" width="134" height="168">
+              <Transform target="x" value="241.594594595" />
+              <Image resource="ras_outline_8" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_9">
+            <PartImage name="OutlineHourOnes_9" x="241" y="67" width="134" height="168">
+              <Transform target="x" value="241.594594595" />
+              <Image resource="ras_outline_9" />
+            </PartImage>
+          </Compare>
+        </Condition>
+      </Group>
+      <Group name="OutlineMinuteTens" x="0" y="0" width="480" height="480">
+        <Condition>
+          <Expressions>
+            <Expression name="choice_0">(floor([MINUTE]/10)) == 0</Expression>
+            <Expression name="choice_1">(floor([MINUTE]/10)) == 1</Expression>
+            <Expression name="choice_2">(floor([MINUTE]/10)) == 2</Expression>
+            <Expression name="choice_3">(floor([MINUTE]/10)) == 3</Expression>
+            <Expression name="choice_4">(floor([MINUTE]/10)) == 4</Expression>
+            <Expression name="choice_5">(floor([MINUTE]/10)) == 5</Expression>
+          </Expressions>
+          <Compare expression="choice_0">
+            <PartImage name="OutlineMinuteTens_0" x="105" y="245" width="134" height="168">
+              <Image resource="ras_outline_0" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_1">
+            <PartImage name="OutlineMinuteTens_1" x="105" y="245" width="134" height="168">
+              <Image resource="ras_outline_1" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_2">
+            <PartImage name="OutlineMinuteTens_2" x="105" y="245" width="134" height="168">
+              <Image resource="ras_outline_2" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_3">
+            <PartImage name="OutlineMinuteTens_3" x="105" y="245" width="134" height="168">
+              <Image resource="ras_outline_3" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_4">
+            <PartImage name="OutlineMinuteTens_4" x="105" y="245" width="134" height="168">
+              <Image resource="ras_outline_4" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_5">
+            <PartImage name="OutlineMinuteTens_5" x="105" y="245" width="134" height="168">
+              <Image resource="ras_outline_5" />
+            </PartImage>
+          </Compare>
+        </Condition>
+      </Group>
+      <Group name="OutlineMinuteOnes" x="0" y="0" width="480" height="480">
+        <Condition>
+          <Expressions>
+            <Expression name="choice_0">([MINUTE]%10) == 0</Expression>
+            <Expression name="choice_1">([MINUTE]%10) == 1</Expression>
+            <Expression name="choice_2">([MINUTE]%10) == 2</Expression>
+            <Expression name="choice_3">([MINUTE]%10) == 3</Expression>
+            <Expression name="choice_4">([MINUTE]%10) == 4</Expression>
+            <Expression name="choice_5">([MINUTE]%10) == 5</Expression>
+            <Expression name="choice_6">([MINUTE]%10) == 6</Expression>
+            <Expression name="choice_7">([MINUTE]%10) == 7</Expression>
+            <Expression name="choice_8">([MINUTE]%10) == 8</Expression>
+            <Expression name="choice_9">([MINUTE]%10) == 9</Expression>
+          </Expressions>
+          <Compare expression="choice_0">
+            <PartImage name="OutlineMinuteOnes_0" x="241" y="245" width="134" height="168">
+              <Transform target="x" value="241.594594595" />
+              <Image resource="ras_outline_0" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_1">
+            <PartImage name="OutlineMinuteOnes_1" x="241" y="245" width="134" height="168">
+              <Transform target="x" value="241.594594595" />
+              <Image resource="ras_outline_1" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_2">
+            <PartImage name="OutlineMinuteOnes_2" x="241" y="245" width="134" height="168">
+              <Transform target="x" value="241.594594595" />
+              <Image resource="ras_outline_2" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_3">
+            <PartImage name="OutlineMinuteOnes_3" x="241" y="245" width="134" height="168">
+              <Transform target="x" value="241.594594595" />
+              <Image resource="ras_outline_3" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_4">
+            <PartImage name="OutlineMinuteOnes_4" x="241" y="245" width="134" height="168">
+              <Transform target="x" value="241.594594595" />
+              <Image resource="ras_outline_4" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_5">
+            <PartImage name="OutlineMinuteOnes_5" x="241" y="245" width="134" height="168">
+              <Transform target="x" value="241.594594595" />
+              <Image resource="ras_outline_5" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_6">
+            <PartImage name="OutlineMinuteOnes_6" x="241" y="245" width="134" height="168">
+              <Transform target="x" value="241.594594595" />
+              <Image resource="ras_outline_6" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_7">
+            <PartImage name="OutlineMinuteOnes_7" x="241" y="245" width="134" height="168">
+              <Transform target="x" value="241.594594595" />
+              <Image resource="ras_outline_7" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_8">
+            <PartImage name="OutlineMinuteOnes_8" x="241" y="245" width="134" height="168">
+              <Transform target="x" value="241.594594595" />
+              <Image resource="ras_outline_8" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_9">
+            <PartImage name="OutlineMinuteOnes_9" x="241" y="245" width="134" height="168">
+              <Transform target="x" value="241.594594595" />
+              <Image resource="ras_outline_9" />
+            </PartImage>
+          </Compare>
+        </Condition>
+      </Group>
+    </Group>
+    <Group name="CalendarActive" x="0" y="0" width="480" height="480" alpha="255" tintColor="[CONFIGURATION.palette.0]">
+      <Variant mode="AMBIENT" target="alpha" value="0" />
+      <Group name="CalendarActiveWeekday" x="0" y="0" width="480" height="480">
+        <Condition>
+          <Expressions>
+            <Expression name="choice_1">([DAY_OF_WEEK]) == 1</Expression>
+            <Expression name="choice_2">([DAY_OF_WEEK]) == 2</Expression>
+            <Expression name="choice_3">([DAY_OF_WEEK]) == 3</Expression>
+            <Expression name="choice_4">([DAY_OF_WEEK]) == 4</Expression>
+            <Expression name="choice_5">([DAY_OF_WEEK]) == 5</Expression>
+            <Expression name="choice_6">([DAY_OF_WEEK]) == 6</Expression>
+            <Expression name="choice_7">([DAY_OF_WEEK]) == 7</Expression>
+          </Expressions>
+          <Compare expression="choice_1">
+            <PartImage name="CalendarActiveWeekday_1" x="185" y="29" width="110" height="26">
+              <Image resource="ras_weekday_1" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_2">
+            <PartImage name="CalendarActiveWeekday_2" x="185" y="29" width="110" height="26">
+              <Image resource="ras_weekday_2" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_3">
+            <PartImage name="CalendarActiveWeekday_3" x="185" y="29" width="110" height="26">
+              <Image resource="ras_weekday_3" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_4">
+            <PartImage name="CalendarActiveWeekday_4" x="185" y="29" width="110" height="26">
+              <Image resource="ras_weekday_4" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_5">
+            <PartImage name="CalendarActiveWeekday_5" x="185" y="29" width="110" height="26">
+              <Image resource="ras_weekday_5" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_6">
+            <PartImage name="CalendarActiveWeekday_6" x="185" y="29" width="110" height="26">
+              <Image resource="ras_weekday_6" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_7">
+            <PartImage name="CalendarActiveWeekday_7" x="185" y="29" width="110" height="26">
+              <Image resource="ras_weekday_7" />
+            </PartImage>
+          </Compare>
+        </Condition>
+      </Group>
+      <Group name="CalendarActiveDateTens" x="0" y="0" width="480" height="480">
+        <Condition>
+          <Expressions>
+            <Expression name="choice_0">(floor([DAY]/10)) == 0</Expression>
+            <Expression name="choice_1">(floor([DAY]/10)) == 1</Expression>
+            <Expression name="choice_2">(floor([DAY]/10)) == 2</Expression>
+            <Expression name="choice_3">(floor([DAY]/10)) == 3</Expression>
+          </Expressions>
+          <Compare expression="choice_0">
+            <PartImage name="CalendarActiveDateTens_0" x="185" y="29" width="110" height="26">
+              <Image resource="ras_date_tens_0" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_1">
+            <PartImage name="CalendarActiveDateTens_1" x="185" y="29" width="110" height="26">
+              <Image resource="ras_date_tens_1" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_2">
+            <PartImage name="CalendarActiveDateTens_2" x="185" y="29" width="110" height="26">
+              <Image resource="ras_date_tens_2" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_3">
+            <PartImage name="CalendarActiveDateTens_3" x="185" y="29" width="110" height="26">
+              <Image resource="ras_date_tens_3" />
+            </PartImage>
+          </Compare>
+        </Condition>
+      </Group>
+      <Group name="CalendarActiveDateOnes" x="0" y="0" width="480" height="480">
+        <Condition>
+          <Expressions>
+            <Expression name="choice_0">([DAY]%10) == 0</Expression>
+            <Expression name="choice_1">([DAY]%10) == 1</Expression>
+            <Expression name="choice_2">([DAY]%10) == 2</Expression>
+            <Expression name="choice_3">([DAY]%10) == 3</Expression>
+            <Expression name="choice_4">([DAY]%10) == 4</Expression>
+            <Expression name="choice_5">([DAY]%10) == 5</Expression>
+            <Expression name="choice_6">([DAY]%10) == 6</Expression>
+            <Expression name="choice_7">([DAY]%10) == 7</Expression>
+            <Expression name="choice_8">([DAY]%10) == 8</Expression>
+            <Expression name="choice_9">([DAY]%10) == 9</Expression>
+          </Expressions>
+          <Compare expression="choice_0">
+            <PartImage name="CalendarActiveDateOnes_0" x="185" y="29" width="110" height="26">
+              <Image resource="ras_date_ones_0" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_1">
+            <PartImage name="CalendarActiveDateOnes_1" x="185" y="29" width="110" height="26">
+              <Image resource="ras_date_ones_1" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_2">
+            <PartImage name="CalendarActiveDateOnes_2" x="185" y="29" width="110" height="26">
+              <Image resource="ras_date_ones_2" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_3">
+            <PartImage name="CalendarActiveDateOnes_3" x="185" y="29" width="110" height="26">
+              <Image resource="ras_date_ones_3" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_4">
+            <PartImage name="CalendarActiveDateOnes_4" x="185" y="29" width="110" height="26">
+              <Image resource="ras_date_ones_4" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_5">
+            <PartImage name="CalendarActiveDateOnes_5" x="185" y="29" width="110" height="26">
+              <Image resource="ras_date_ones_5" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_6">
+            <PartImage name="CalendarActiveDateOnes_6" x="185" y="29" width="110" height="26">
+              <Image resource="ras_date_ones_6" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_7">
+            <PartImage name="CalendarActiveDateOnes_7" x="185" y="29" width="110" height="26">
+              <Image resource="ras_date_ones_7" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_8">
+            <PartImage name="CalendarActiveDateOnes_8" x="185" y="29" width="110" height="26">
+              <Image resource="ras_date_ones_8" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_9">
+            <PartImage name="CalendarActiveDateOnes_9" x="185" y="29" width="110" height="26">
+              <Image resource="ras_date_ones_9" />
+            </PartImage>
+          </Compare>
+        </Condition>
+      </Group>
+    </Group>
+    <Group name="CalendarAmbient" x="0" y="0" width="480" height="480" alpha="0" tintColor="[CONFIGURATION.palette.3]">
+      <Variant mode="AMBIENT" target="alpha" value="255" />
+      <Group name="CalendarAmbientWeekday" x="0" y="0" width="480" height="480">
+        <Condition>
+          <Expressions>
+            <Expression name="choice_1">([DAY_OF_WEEK]) == 1</Expression>
+            <Expression name="choice_2">([DAY_OF_WEEK]) == 2</Expression>
+            <Expression name="choice_3">([DAY_OF_WEEK]) == 3</Expression>
+            <Expression name="choice_4">([DAY_OF_WEEK]) == 4</Expression>
+            <Expression name="choice_5">([DAY_OF_WEEK]) == 5</Expression>
+            <Expression name="choice_6">([DAY_OF_WEEK]) == 6</Expression>
+            <Expression name="choice_7">([DAY_OF_WEEK]) == 7</Expression>
+          </Expressions>
+          <Compare expression="choice_1">
+            <PartImage name="CalendarAmbientWeekday_1" x="185" y="29" width="110" height="26">
+              <Image resource="ras_weekday_1" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_2">
+            <PartImage name="CalendarAmbientWeekday_2" x="185" y="29" width="110" height="26">
+              <Image resource="ras_weekday_2" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_3">
+            <PartImage name="CalendarAmbientWeekday_3" x="185" y="29" width="110" height="26">
+              <Image resource="ras_weekday_3" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_4">
+            <PartImage name="CalendarAmbientWeekday_4" x="185" y="29" width="110" height="26">
+              <Image resource="ras_weekday_4" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_5">
+            <PartImage name="CalendarAmbientWeekday_5" x="185" y="29" width="110" height="26">
+              <Image resource="ras_weekday_5" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_6">
+            <PartImage name="CalendarAmbientWeekday_6" x="185" y="29" width="110" height="26">
+              <Image resource="ras_weekday_6" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_7">
+            <PartImage name="CalendarAmbientWeekday_7" x="185" y="29" width="110" height="26">
+              <Image resource="ras_weekday_7" />
+            </PartImage>
+          </Compare>
+        </Condition>
+      </Group>
+      <Group name="CalendarAmbientDateTens" x="0" y="0" width="480" height="480">
+        <Condition>
+          <Expressions>
+            <Expression name="choice_0">(floor([DAY]/10)) == 0</Expression>
+            <Expression name="choice_1">(floor([DAY]/10)) == 1</Expression>
+            <Expression name="choice_2">(floor([DAY]/10)) == 2</Expression>
+            <Expression name="choice_3">(floor([DAY]/10)) == 3</Expression>
+          </Expressions>
+          <Compare expression="choice_0">
+            <PartImage name="CalendarAmbientDateTens_0" x="185" y="29" width="110" height="26">
+              <Image resource="ras_date_tens_0" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_1">
+            <PartImage name="CalendarAmbientDateTens_1" x="185" y="29" width="110" height="26">
+              <Image resource="ras_date_tens_1" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_2">
+            <PartImage name="CalendarAmbientDateTens_2" x="185" y="29" width="110" height="26">
+              <Image resource="ras_date_tens_2" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_3">
+            <PartImage name="CalendarAmbientDateTens_3" x="185" y="29" width="110" height="26">
+              <Image resource="ras_date_tens_3" />
+            </PartImage>
+          </Compare>
+        </Condition>
+      </Group>
+      <Group name="CalendarAmbientDateOnes" x="0" y="0" width="480" height="480">
+        <Condition>
+          <Expressions>
+            <Expression name="choice_0">([DAY]%10) == 0</Expression>
+            <Expression name="choice_1">([DAY]%10) == 1</Expression>
+            <Expression name="choice_2">([DAY]%10) == 2</Expression>
+            <Expression name="choice_3">([DAY]%10) == 3</Expression>
+            <Expression name="choice_4">([DAY]%10) == 4</Expression>
+            <Expression name="choice_5">([DAY]%10) == 5</Expression>
+            <Expression name="choice_6">([DAY]%10) == 6</Expression>
+            <Expression name="choice_7">([DAY]%10) == 7</Expression>
+            <Expression name="choice_8">([DAY]%10) == 8</Expression>
+            <Expression name="choice_9">([DAY]%10) == 9</Expression>
+          </Expressions>
+          <Compare expression="choice_0">
+            <PartImage name="CalendarAmbientDateOnes_0" x="185" y="29" width="110" height="26">
+              <Image resource="ras_date_ones_0" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_1">
+            <PartImage name="CalendarAmbientDateOnes_1" x="185" y="29" width="110" height="26">
+              <Image resource="ras_date_ones_1" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_2">
+            <PartImage name="CalendarAmbientDateOnes_2" x="185" y="29" width="110" height="26">
+              <Image resource="ras_date_ones_2" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_3">
+            <PartImage name="CalendarAmbientDateOnes_3" x="185" y="29" width="110" height="26">
+              <Image resource="ras_date_ones_3" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_4">
+            <PartImage name="CalendarAmbientDateOnes_4" x="185" y="29" width="110" height="26">
+              <Image resource="ras_date_ones_4" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_5">
+            <PartImage name="CalendarAmbientDateOnes_5" x="185" y="29" width="110" height="26">
+              <Image resource="ras_date_ones_5" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_6">
+            <PartImage name="CalendarAmbientDateOnes_6" x="185" y="29" width="110" height="26">
+              <Image resource="ras_date_ones_6" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_7">
+            <PartImage name="CalendarAmbientDateOnes_7" x="185" y="29" width="110" height="26">
+              <Image resource="ras_date_ones_7" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_8">
+            <PartImage name="CalendarAmbientDateOnes_8" x="185" y="29" width="110" height="26">
+              <Image resource="ras_date_ones_8" />
+            </PartImage>
+          </Compare>
+          <Compare expression="choice_9">
+            <PartImage name="CalendarAmbientDateOnes_9" x="185" y="29" width="110" height="26">
+              <Image resource="ras_date_ones_9" />
+            </PartImage>
+          </Compare>
+        </Condition>
+      </Group>
+    </Group>
+    <ComplicationSlot name="OptionalReading" slotId="1" displayName="provider" x="300" y="34" width="60" height="20" supportedTypes="SHORT_TEXT RANGED_VALUE MONOCHROMATIC_IMAGE EMPTY" isCustomizable="TRUE">
+      <DefaultProviderPolicy defaultSystemProvider="EMPTY" defaultSystemProviderType="EMPTY" />
+      <BoundingRoundBox x="0" y="0" width="60" height="20" cornerRadius="10" />
+      <Variant mode="AMBIENT" target="alpha" value="0" />
+      <Complication type="SHORT_TEXT">
+        <PartText x="0" y="0" width="60" height="20">
+          <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+            <Font family="SYNC_TO_DEVICE" size="13" color="[CONFIGURATION.palette.1]">
+              <Template>%s<Parameter expression="[COMPLICATION.TEXT]" />
+              </Template>
+            </Font>
+          </Text>
+        </PartText>
+      </Complication>
+      <Complication type="RANGED_VALUE">
+        <PartText x="0" y="0" width="60" height="20">
+          <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+            <Font family="SYNC_TO_DEVICE" size="13" color="[CONFIGURATION.palette.1]">
+              <Template>%s<Parameter expression="textLength([COMPLICATION.TEXT])&gt;0 ? [COMPLICATION.TEXT] : numberFormat(&quot;0.##&quot;,[COMPLICATION.RANGED_VALUE_VALUE])" />
+              </Template>
+            </Font>
+          </Text>
+        </PartText>
+      </Complication>
+      <Complication type="MONOCHROMATIC_IMAGE">
+        <PartImage x="21" y="1" width="18" height="18" tintColor="[CONFIGURATION.palette.1]">
+          <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+        </PartImage>
+      </Complication>
+      <Complication type="EMPTY">
+        <Group name="EmptyProvider" x="0" y="0" width="60" height="20" alpha="0" />
+      </Complication>
+    </ComplicationSlot>
+    <ComplicationSlot name="OptionalReading2" slotId="2" displayName="provider_top_left" x="120" y="34" width="60" height="20" supportedTypes="SHORT_TEXT RANGED_VALUE MONOCHROMATIC_IMAGE EMPTY" isCustomizable="TRUE">
+      <DefaultProviderPolicy defaultSystemProvider="EMPTY" defaultSystemProviderType="EMPTY" />
+      <BoundingRoundBox x="0" y="0" width="60" height="20" cornerRadius="10" />
+      <Variant mode="AMBIENT" target="alpha" value="0" />
+      <Complication type="SHORT_TEXT">
+        <PartText x="0" y="0" width="60" height="20">
+          <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+            <Font family="SYNC_TO_DEVICE" size="13" color="[CONFIGURATION.palette.1]">
+              <Template>%s<Parameter expression="[COMPLICATION.TEXT]" />
+              </Template>
+            </Font>
+          </Text>
+        </PartText>
+      </Complication>
+      <Complication type="RANGED_VALUE">
+        <PartText x="0" y="0" width="60" height="20">
+          <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+            <Font family="SYNC_TO_DEVICE" size="13" color="[CONFIGURATION.palette.1]">
+              <Template>%s<Parameter expression="textLength([COMPLICATION.TEXT])&gt;0 ? [COMPLICATION.TEXT] : numberFormat(&quot;0.##&quot;,[COMPLICATION.RANGED_VALUE_VALUE])" />
+              </Template>
+            </Font>
+          </Text>
+        </PartText>
+      </Complication>
+      <Complication type="MONOCHROMATIC_IMAGE">
+        <PartImage x="21" y="1" width="18" height="18" tintColor="[CONFIGURATION.palette.1]">
+          <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+        </PartImage>
+      </Complication>
+      <Complication type="EMPTY">
+        <Group name="EmptyProvider2" x="0" y="0" width="60" height="20" alpha="0" />
+      </Complication>
+    </ComplicationSlot>
+    <ComplicationSlot name="OptionalReading3" slotId="3" displayName="provider_bottom_left" x="120" y="426" width="60" height="20" supportedTypes="SHORT_TEXT RANGED_VALUE MONOCHROMATIC_IMAGE EMPTY" isCustomizable="TRUE">
+      <DefaultProviderPolicy defaultSystemProvider="EMPTY" defaultSystemProviderType="EMPTY" />
+      <BoundingRoundBox x="0" y="0" width="60" height="20" cornerRadius="10" />
+      <Variant mode="AMBIENT" target="alpha" value="0" />
+      <Complication type="SHORT_TEXT">
+        <PartText x="0" y="0" width="60" height="20">
+          <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+            <Font family="SYNC_TO_DEVICE" size="13" color="[CONFIGURATION.palette.1]">
+              <Template>%s<Parameter expression="[COMPLICATION.TEXT]" />
+              </Template>
+            </Font>
+          </Text>
+        </PartText>
+      </Complication>
+      <Complication type="RANGED_VALUE">
+        <PartText x="0" y="0" width="60" height="20">
+          <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+            <Font family="SYNC_TO_DEVICE" size="13" color="[CONFIGURATION.palette.1]">
+              <Template>%s<Parameter expression="textLength([COMPLICATION.TEXT])&gt;0 ? [COMPLICATION.TEXT] : numberFormat(&quot;0.##&quot;,[COMPLICATION.RANGED_VALUE_VALUE])" />
+              </Template>
+            </Font>
+          </Text>
+        </PartText>
+      </Complication>
+      <Complication type="MONOCHROMATIC_IMAGE">
+        <PartImage x="21" y="1" width="18" height="18" tintColor="[CONFIGURATION.palette.1]">
+          <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+        </PartImage>
+      </Complication>
+      <Complication type="EMPTY">
+        <Group name="EmptyProvider3" x="0" y="0" width="60" height="20" alpha="0" />
+      </Complication>
+    </ComplicationSlot>
+    <ComplicationSlot name="OptionalReading4" slotId="4" displayName="provider_bottom_right" x="300" y="426" width="60" height="20" supportedTypes="SHORT_TEXT RANGED_VALUE MONOCHROMATIC_IMAGE EMPTY" isCustomizable="TRUE">
+      <DefaultProviderPolicy defaultSystemProvider="EMPTY" defaultSystemProviderType="EMPTY" />
+      <BoundingRoundBox x="0" y="0" width="60" height="20" cornerRadius="10" />
+      <Variant mode="AMBIENT" target="alpha" value="0" />
+      <Complication type="SHORT_TEXT">
+        <PartText x="0" y="0" width="60" height="20">
+          <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+            <Font family="SYNC_TO_DEVICE" size="13" color="[CONFIGURATION.palette.1]">
+              <Template>%s<Parameter expression="[COMPLICATION.TEXT]" />
+              </Template>
+            </Font>
+          </Text>
+        </PartText>
+      </Complication>
+      <Complication type="RANGED_VALUE">
+        <PartText x="0" y="0" width="60" height="20">
+          <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+            <Font family="SYNC_TO_DEVICE" size="13" color="[CONFIGURATION.palette.1]">
+              <Template>%s<Parameter expression="textLength([COMPLICATION.TEXT])&gt;0 ? [COMPLICATION.TEXT] : numberFormat(&quot;0.##&quot;,[COMPLICATION.RANGED_VALUE_VALUE])" />
+              </Template>
+            </Font>
+          </Text>
+        </PartText>
+      </Complication>
+      <Complication type="MONOCHROMATIC_IMAGE">
+        <PartImage x="21" y="1" width="18" height="18" tintColor="[CONFIGURATION.palette.1]">
+          <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+        </PartImage>
+      </Complication>
+      <Complication type="EMPTY">
+        <Group name="EmptyProvider4" x="0" y="0" width="60" height="20" alpha="0" />
+      </Complication>
+    </ComplicationSlot>
+  </Scene>
+</WatchFace>

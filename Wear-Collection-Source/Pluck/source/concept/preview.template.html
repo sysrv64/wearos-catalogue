@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>__NAME__ / Dial study</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100svh;display:grid;place-items:center;background:#131314;color:#f4f4ee;font:15px/1.5 system-ui,sans-serif}
+main{width:min(90vw,470px);padding:22px 0}
+header,nav,.bar{display:flex;align-items:center;justify-content:space-between;gap:8px}
+h1{font-size:30px;line-height:1.1;font-weight:580;letter-spacing:-1px;margin:0}h1:before{content:'';display:inline-block;width:14px;height:14px;background:#ff4919;border-radius:50%;margin:0 12px 3px 0}
+button{cursor:pointer;color:#eee;border:none;background:#28282a;border-radius:3px;font:14px monospace;padding:14px}
+button[aria-pressed=true]{color:#0a0a0a;background:#ff5829}
+button:focus-visible{outline:2px solid white;outline-offset:2px}
+nav{gap:2px}nav button{flex:1;padding:13px 3px;font-size:13px}
+#face{display:block;width:min(90vw,53svh,460px);margin:24px auto;aspect-ratio:1;border-radius:50%;box-shadow:0 0 0 1px #313133;padding:0;background:black}
+canvas{width:100%;height:100%;display:block}
+.bar{margin:16px 0 12px}
+output{font:14px monospace}input{min-width:0;flex:1;accent-color:#ff4919}
+p,details{color:#bbb;font-size:13px;margin:10px 0}summary{cursor:pointer}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:12px/1.4 monospace}
+</style>
+<main>
+<header><h1>__NAME__</h1><button id="aod" aria-pressed="false">AOD</button></header>
+<button id="face" aria-label="Switch always-on view"><canvas width="960" height="960"></canvas></button>
+<nav><button id="demo">Demo</button><button id="live">Live</button><button id="slow">Slow</button><button id="turn">Unison</button><button id="pause">Pause</button></nav>
+<div class="bar"><input type="range" id="scrub" min="0" max="86399.99" step="0.01" aria-label="Time of day"><output></output></div>
+<p style="color:#f4f4ee">Drag along the rim to pluck the markers. Tap the centre for AOD.</p><p>__DESC__</p>
+<details><summary>Information &amp; licences</summary><p>Drag to set the time. Tap the centre to toggle ambient mode. Live uses device time. Demo plays a 15-second time lapse. Slow shows two neighbouring reeds at one fifth speed. Unison brings the hands together and pauses at exact alignment. The pick retracts during fast travel. Independent design study.</p><pre><!--LICENSES--></pre></details>
+</main>
+<script>
+/*VECTOR*/
+const dial='__NAME__',get=id=>document.getElementById(id)
+const cv=document.querySelector('canvas'),ctx=cv.getContext('2d'),scrub=get('scrub')
+let mode='demo',start=performance.now(),state={time:times[dial]},override=null,previous=''
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches
+if(reduced)mode='pause'
+function setMode(next){
+ mode=next
+ if(next==='demo'){start=performance.now();override=null}
+ else if(next==='turn'||next==='slow'){start=performance.now();override=false}
+ else if(next==='pause'){state={...state,video:false};override=state.ambient>=.5}
+ for(const opt of ['demo','live','slow','turn','pause'])get(opt).setAttribute('aria-pressed',opt===mode)
+ previous=''
+}
+function toggle(){override=!(state.ambient>=.5);previous=''}
+// Each touched marker rings independently of clock time.
+const touches = new Map()
+let dragging=null,lastKey=null
+function strum(e){
+ const box=cv.getBoundingClientRect()
+ const x=((e.clientX-box.left)/box.width-.5)*480
+ const y=((e.clientY-box.top)/box.height-.5)*480
+ if(Math.hypot(x,y)<118){lastKey=null;return}
+ const index=mod(Math.round(Math.atan2(x,-y)/pitch),60)
+ const delta=lastKey===null?1:mod(index-lastKey+30,60)-30
+ const count=lastKey===null||Math.abs(delta)>9?1:Math.abs(delta)
+ const dir=delta<0?-1:1
+ for(let j=0;j<count;j++)touches.set(mod(index-dir*j,60),{at:performance.now()-j*6,dir})
+ lastKey=index
+}
+cv.onpointerdown=e=>{
+ if(e.button!==0||dragging!==null)return
+ const b=cv.getBoundingClientRect()
+ const r=Math.hypot(e.clientX-b.left-b.width/2,e.clientY-b.top-b.height/2)/b.width
+ if(r<.27||state.ambient>.05||r>.5)return
+ dragging=e.pointerId
+ cv.setPointerCapture(dragging)
+ strum(e)
+}
+cv.onpointermove=e=>{if(e.pointerId===dragging)strum(e)}
+cv.onlostpointercapture=()=>{dragging=lastKey=null}
+get('face').onclick=e=>{
+ const b=cv.getBoundingClientRect()
+ if(e.detail===0 || state.ambient>.05 || Math.hypot(e.clientX-b.left-b.width/2,e.clientY-b.top-b.height/2)<.27*b.width)toggle()
+}
+get('aod').onclick=toggle
+
+for(const id of ['demo','live','slow','turn','pause'])get(id).onclick=()=>setMode(id)
+scrub.oninput=()=>{setMode('pause');state.time=Number(scrub.value);state.action=1}
+function step(now){
+ if(mode==='demo')state=story(dial,Math.max(0,now-start)/1000%15)
+ if(mode==='turn'){
+ const u=((now-start)/1000)%8
+ state={time:meeting-460+460*ramp(u,0,3.3)+460*ramp(u,4.7,8),ambient:0,action:0}
+ }
+ if(mode==='slow')state={time:times.Pluck-.55+((now-start)/5000)%1.95,ambient:0}
+ if(mode==='live'){
+ const d=new Date()
+ state={time:3600*d.getHours()+60*d.getMinutes()+d.getSeconds()+d.getMilliseconds()/1000,weekday:names[(d.getDay()+6)%7],date:d.getDate(),ambient:0}
+ }
+ if(override!==null)state.ambient=Number(override)
+ const k=state.ambient===1?Math.floor(state.time/60)+'a'+state.date:state.time+'-'+state.ambient
+ const touch=new Map()
+ for(const [i,{at,dir}] of touches){
+   const age=Math.max(0,(now-at)/1000)
+   if(age>1.3){touches.delete(i);previous=''}
+   else touch.set(i,{age,dir})
+ }
+ if(k!==previous||(touch.size>0&&state.ambient<1)){
+ previous=k
+ draw(ctx,cv.width,{...state,face:dial,video:false,touch})
+ const t=Math.floor(state.time)
+ const stamp=two(Math.floor(t/3600)%24)+':'+two(Math.floor(t/60)%60)+(state.ambient>=.5?'':':'+two(t%60))
+ get('aod').setAttribute('aria-pressed',state.ambient>=.5)
+ document.querySelector('output').textContent=stamp
+ cv.setAttribute('aria-label',dial+' '+stamp)
+ if(mode!=='pause')scrub.value=state.time
+ }
+ requestAnimationFrame(step)
+}
+setMode(mode);scrub.value=state.time;requestAnimationFrame(step)
+</script>
+</html>

@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "high-pass",
+  "name": "High Pass",
+  "kind": "analog watch face concept",
+  "idea": "A minute is a crossing of a mountain ridge. The red point reaches the summit at 30 seconds and changes direction at the end of each minute.",
+  "description": "Two faceted hands float above a silver-green alpine relief. The ridge doubles as a seconds scale. Each bead marks a ten-second interval. The small register at six gives the current second and the direction of travel.",
+  "how_to_read": "Read the hour and minute normally. Even minutes run from left to right. Odd minutes run from right to left. The red trail shows the part already covered in this minute.",
+  "motion": "The marker follows the smoothed silhouette of the same procedural terrain that appears on the dial. Each half of the ridge takes 30 seconds. The old trail fades for 800 ms after a reversal.",
+  "aod": "A black field, 12 indices, a bicolour twelve, two outlined hands and a fine engraved ridge. Minutes only.",
+  "demo": "15 seconds of accelerated time with a short real-time interval around the summit and the reversal. Hold the active dial in the offline preview to see through the hands.",
+  "data": "Time only. The mountain is fictional and does not use elevation, GPS or fitness data.",
+  "assets": {"active":"HighPass-Active.png","ambient":"HighPass-AOD.png","animation":"HighPass.mp4","interactive":"HighPass.html"},
+  "credits": {"code_and_art":"High Pass contributors, MIT. Shared rendering helpers from Overlap and Lustre, MIT.","type":"Inter, The Inter Project Authors, SIL OFL 1.1. Custom vector 12.","inspiration":"OnePlus Watch 3 and 4. Independent concept."}
+}

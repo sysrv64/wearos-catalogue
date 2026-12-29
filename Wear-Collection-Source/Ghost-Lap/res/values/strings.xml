@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="app_name">Ghost Lap</string>
+  <string name="mode">Track mode</string>
+  <string name="race">Race the pace</string>
+  <string name="solo">Solo steps</string>
+  <string name="goal">Daily step goal</string>
+  <string name="system">Watch goal</string>
+  <string name="goal5">5,000 steps</string>
+  <string name="goal75">7,500 steps</string>
+  <string name="goal10">10,000 steps</string>
+  <string name="goal15">15,000 steps</string>
+  <string name="optional_data">Optional data</string>
+  <string name="palette">Palette</string>
+  <string name="lime">Lime / Ice</string>
+  <string name="ember">Ember / Sky</string>
+  <string name="mint">Mint / Violet</string>
+  <string name="palette_extra_palette_citrus">Citrus / rose</string>
+  <string name="palette_extra_palette_ocean">Ocean / gold</string>
+  <string name="palette_extra_palette_custom_accents">Custom accents</string>
+  <string name="accent_palette_label">Custom accents</string>
+  <string name="accent_palette_original">As designed</string>
+  <string name="accent_palette_ember">Ember / sky</string>
+  <string name="accent_palette_marine">Marine / lilac</string>
+  <string name="accent_palette_rose">Rose / citrus</string>
+  <string name="accent_palette_frost">Frost / amber</string>
+</resources>

@@ -1,0 +1,359 @@
+{
+  "schema": 1,
+  "face": "Overlap",
+  "entrypoint": "generate-assets.py",
+  "files": [
+    {
+      "path": "res/drawable-nodpi/overlap_bezel_0.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "0d2e0366e83db253c0eb081f68beb27fe68a02e4d025a2347d710705d1d4baf9"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_bezel_1.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "628e31703d25fd623bbcb9ab05a381a2d99247de8a6efc1659db1e9f1ed9a8b8"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_card.png",
+      "width": 336,
+      "height": 108,
+      "rgba_sha256": "2d819f35afe7af1fb48a23e00b4ea8b334908c14e0e877f5533e4247fd545f86"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_colon_0.png",
+      "width": 62,
+      "height": 328,
+      "rgba_sha256": "c26ea68f43538f2d73f0fd77b6739b4867046db91621a625711e14789f84d204"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_colon_1.png",
+      "width": 62,
+      "height": 328,
+      "rgba_sha256": "9a0a7aab398a96109179115e9d1d3781f98ab393f1b975233c212f45ddc33946"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_common_m240_fill.png",
+      "width": 288,
+      "height": 60,
+      "rgba_sha256": "a9fe0ac0f20962d3056c1cff0893d568387614ea9755b0536563c882b89c6e75"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_common_m240_stroke.png",
+      "width": 288,
+      "height": 60,
+      "rgba_sha256": "315be5c46afafd2a891b8d2af18a20c88480e3642e8d477818ee5dd7cd008a9c"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_common_m300_fill.png",
+      "width": 288,
+      "height": 60,
+      "rgba_sha256": "38bcb9708b9a4b63ccf625f3b17f841f1f0933b1786c14aab685f6de3c1ddffe"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_common_m300_stroke.png",
+      "width": 288,
+      "height": 60,
+      "rgba_sha256": "233cce318f4a2a30b66d9054782e74ae2f432a7434b60f21028722f753628f85"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_common_m60_fill.png",
+      "width": 288,
+      "height": 60,
+      "rgba_sha256": "5a5d4f0608c5b62edfcde99b4298aff60a6597bf039a7bd52302271076b1a316"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_common_m60_stroke.png",
+      "width": 288,
+      "height": 60,
+      "rgba_sha256": "91ff825cbfbf4b22097aea072a2a25ff3917d748b775147cc5f236470d83d86f"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_common_p240_fill.png",
+      "width": 288,
+      "height": 60,
+      "rgba_sha256": "1e52321710b14e7384b5dcadf87e98b8e13a03fffa1090189fe5613c207bc168"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_common_p240_stroke.png",
+      "width": 288,
+      "height": 60,
+      "rgba_sha256": "3f5cab61b9433aa8a99eb83d4857b48f053144f0e5e860ba233875ad5e32aa1e"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_digit_0_0.png",
+      "width": 160,
+      "height": 328,
+      "rgba_sha256": "5c58f01161fe2e2a736aac09ec02afeca2c553f4f7b85b9e4b3e2db57d6c9e42"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_digit_0_1.png",
+      "width": 160,
+      "height": 328,
+      "rgba_sha256": "51c41c7fbd82687dbc25a9fa6b9299f6d68492f76da03da7c8817434fd738009"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_digit_0_2.png",
+      "width": 160,
+      "height": 328,
+      "rgba_sha256": "b31cd2f6594a964661e6a5dfc1631fd8459e1ed9f1c8c5decc1503b96deb7b6a"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_digit_0_3.png",
+      "width": 160,
+      "height": 328,
+      "rgba_sha256": "ee6fc65fd7229fa251ca9aa5863f37d2c374c147bf5605a68eb12d21731f3e1f"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_digit_0_4.png",
+      "width": 160,
+      "height": 328,
+      "rgba_sha256": "2cdd4fa1998ca8d726773a5b44b85b841f4ae3b9eecc467bd8100106b6bbff3a"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_digit_0_5.png",
+      "width": 160,
+      "height": 328,
+      "rgba_sha256": "6055ad903a17a39620ef068a564ce13511cdeade562bcd8dc8732492cb65bd7c"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_digit_0_6.png",
+      "width": 160,
+      "height": 328,
+      "rgba_sha256": "6c3ff591e6b33f40c05e04fce0c81d9966348fb4e933ace7c4af70e8530855bd"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_digit_0_7.png",
+      "width": 160,
+      "height": 328,
+      "rgba_sha256": "8f9a6622332d2f8d14ef792429d96b2f859fac225e174f843a61cd1917cdb94e"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_digit_0_8.png",
+      "width": 160,
+      "height": 328,
+      "rgba_sha256": "a000f967ca2c3d2935a8039c1aaf9f79a9ceaad26bbf9511468eb6b056410bab"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_digit_0_9.png",
+      "width": 160,
+      "height": 328,
+      "rgba_sha256": "a8ce4eb20b4d2ba81cb3cf4ad6d1caf946bd4918cdc8fc5d4a45c8401920a267"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_digit_1_0.png",
+      "width": 160,
+      "height": 328,
+      "rgba_sha256": "cc405d20c2aa06fd291dfd0ce6781cc36d82639d6e225431ac7faf7d0333a98e"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_digit_1_1.png",
+      "width": 160,
+      "height": 328,
+      "rgba_sha256": "4eb7fc0e79e20cd50fc46db708815b4c5169d29585b21f8c7253158bd49ec90b"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_digit_1_2.png",
+      "width": 160,
+      "height": 328,
+      "rgba_sha256": "64f4cbc9608be2a472794cab2f4b6af45432fc5533a052a6f48f838ec353455f"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_digit_1_3.png",
+      "width": 160,
+      "height": 328,
+      "rgba_sha256": "a09300b2b98a027cb61731d3ca4fcbf1500aafbf0f3ba225aae97001baafa233"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_digit_1_4.png",
+      "width": 160,
+      "height": 328,
+      "rgba_sha256": "b53f925498fcaed2ad37d11a2aab40fa83b47cc31d98502b6790779b700b30eb"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_digit_1_5.png",
+      "width": 160,
+      "height": 328,
+      "rgba_sha256": "2494af7e6a032ea789ae8361025941bf2c7849975e84985ff009c98013a21d8d"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_digit_1_6.png",
+      "width": 160,
+      "height": 328,
+      "rgba_sha256": "1dcc6ff04a566ab42cd2ec6234d21de6a1afd034e77a4b81f46f2bf5c4c57ec7"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_digit_1_7.png",
+      "width": 160,
+      "height": 328,
+      "rgba_sha256": "9e6e46450fd0fbb8eb0fd47c1f0d692b29f3a2e656ab1c5d8d6fa12d33e36329"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_digit_1_8.png",
+      "width": 160,
+      "height": 328,
+      "rgba_sha256": "567572af7fbd7ddb53bba2d27cbcc8967823636aa265a1d8335be26463d25454"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_digit_1_9.png",
+      "width": 160,
+      "height": 328,
+      "rgba_sha256": "c7a23ad9693d40af9c086a0c0b41daabb6488fbab3972ef84c390ea5cfbec79b"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_grid_0.png",
+      "width": 288,
+      "height": 60,
+      "rgba_sha256": "ce58d06f20111ae7c7b9baa42feb8438018b83c113a6ddb46fdceb8ddf6d6c6d"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_grid_1.png",
+      "width": 288,
+      "height": 60,
+      "rgba_sha256": "3123a8be2d5ac648c2342067ed756dd18807ebb7f61f2b09e91efc54417e2451"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_home_0_fill.png",
+      "width": 288,
+      "height": 60,
+      "rgba_sha256": "bb58181dc0d760e5165bd7b400849de6eb06b11f097ab4b16c30e6a62f49952b"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_home_0_stroke.png",
+      "width": 288,
+      "height": 60,
+      "rgba_sha256": "4f9997da875554d4c82a1c8f6671f60abe93a12fa8ead1b637224cf297b0304e"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_home_1_stroke.png",
+      "width": 288,
+      "height": 60,
+      "rgba_sha256": "e0b8b6610554f397b520b867023dcccbf309c73bbe6086610f3a8ca42c803743"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_peer_0_fall_fill.png",
+      "width": 288,
+      "height": 60,
+      "rgba_sha256": "6b35692e5f68fe9ae4d4cdcddf5eff33e92b198c1cd278edcb0ea0ed43d49248"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_peer_0_fall_stroke.png",
+      "width": 288,
+      "height": 60,
+      "rgba_sha256": "e5cc24d80f73a69d82533b7e45fec640e21f00dc27f55c864d7031ce51f73cf4"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_peer_0_m240_fill.png",
+      "width": 288,
+      "height": 60,
+      "rgba_sha256": "0d753f60d3a01a423b5d84ae94da9a4f596bd53ed9044a3c2ccdb6f5fca98371"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_peer_0_m240_stroke.png",
+      "width": 288,
+      "height": 60,
+      "rgba_sha256": "9a694727c9c57b4984df82bdfaa9211be64ffe66a83e33294289419fad70d92e"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_peer_0_m300_fill.png",
+      "width": 288,
+      "height": 60,
+      "rgba_sha256": "f4d6aacafca2e67a7e92ae99dd889b04564551300f20ed120175068ba0d3e4d1"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_peer_0_m300_stroke.png",
+      "width": 288,
+      "height": 60,
+      "rgba_sha256": "faf36e2a2475db752b95a1362fa9917db2afa2e1d88722dc3a7afaf349bdda92"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_peer_0_m60_fill.png",
+      "width": 288,
+      "height": 60,
+      "rgba_sha256": "d043714c48f6b7d57fc90a831f78dcd9cfb822ee52ae3f36aa8c6b5ad89debc0"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_peer_0_m60_stroke.png",
+      "width": 288,
+      "height": 60,
+      "rgba_sha256": "2d0dc6759a17a6de548b589ffb7a614ef744b8871949753d6182d15b79eaf0c1"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_peer_0_p240_fill.png",
+      "width": 288,
+      "height": 60,
+      "rgba_sha256": "caeeecce9693440133266a3c241cf036cd2ce1b84123245aa40d4f162e7f60e5"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_peer_0_p240_stroke.png",
+      "width": 288,
+      "height": 60,
+      "rgba_sha256": "af3e1fb72115f2296ecfd97a9be1f549533e113f51246ca6ec856b26be21e7a1"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_peer_0_spring_fill.png",
+      "width": 288,
+      "height": 60,
+      "rgba_sha256": "00594816f839600e2a1772066860017bcb4f7483deb697297df6fbb9174bfc09"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_peer_0_spring_stroke.png",
+      "width": 288,
+      "height": 60,
+      "rgba_sha256": "0ea7e22a0a3835d43027c677c10c947b96cff5a0bddd289321de45d18977d2fa"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_peer_1_fall_stroke.png",
+      "width": 288,
+      "height": 60,
+      "rgba_sha256": "4ce4137b1fec1e3b73b0a34189a65438915aee7390865a1112d048e2b8293b01"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_peer_1_m240_stroke.png",
+      "width": 288,
+      "height": 60,
+      "rgba_sha256": "a9a01a4eef2d56e5f7e48efe35f29a580fc0661fcd31ff09e1cfbae8d1bf3479"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_peer_1_m300_stroke.png",
+      "width": 288,
+      "height": 60,
+      "rgba_sha256": "7812238d65cee1cb944d0cd8c640938b90207228c31add3c3fcf299b5439a213"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_peer_1_m60_stroke.png",
+      "width": 288,
+      "height": 60,
+      "rgba_sha256": "db563fbffda7f521480c3506c186265242fa7ee5d268f5f329eba6186fb6f46e"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_peer_1_p240_stroke.png",
+      "width": 288,
+      "height": 60,
+      "rgba_sha256": "0dfc0578ce0be40823628a9ec69cf9eb656ec1be4786b1ecc94aa14d15fc428b"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_peer_1_spring_stroke.png",
+      "width": 288,
+      "height": 60,
+      "rgba_sha256": "e68aa5d75216255b73b9e1af8caec6e54897459226600ec3e9eaf965c99e7302"
+    },
+    {
+      "path": "res/drawable-nodpi/overlap_phone.png",
+      "width": 26,
+      "height": 26,
+      "rgba_sha256": "590b5e323000c6fc14d369a656394a5a9aa23c51b850c99cfc1d910705bf278c"
+    },
+    {
+      "path": "res/drawable-nodpi/preview.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "89ac91139d99e5854badaf18f7c793fbdbb144971ba4565e0d7ce4e903d17dd0"
+    },
+    {
+      "path": "res/font/overlap_inter.ttf",
+      "sha256": "fa9526ac6fd482815fc835ca23add2e6abb6f2fcb3ca7c19c480f74123680432"
+    }
+  ]
+}

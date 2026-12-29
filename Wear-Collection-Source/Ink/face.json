@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "id": "ink",
+  "name": "Ink",
+  "idea": "The seconds hand writes the dial. Every 15 seconds it fills one numeral. The next minute it traces the same strokes to erase them.",
+  "description": "Four large outlined numerals, a short red hour hand, a long white minute hand and a small red nib on a black field. The numerals are original Bézier centre lines.",
+  "aod": "The outlines stay dim and stationary. Both hands advance once per minute. No nib or ink motion.",
+  "kind": "watchface",
+  "summary": "Outlined Bézier numerals fill and erase as a red nib traces a measured two-minute path.",
+  "how_to_read": "The nib moves through 12, 3, 6 and 9 in that order. On even minutes each numeral gains a white fill. On odd minutes it returns to an outline. Hold for exact minute ticks.",
+  "motion": "The ink path uses source-derived cropped masks at eight samples per second; native hour and minute angles remain continuous. An optional native minute-scale setting replaces browser-only long press.",
+  "package_id": "studio.sysrv.quartet.ink",
+  "original_work_license": "GPL-3.0-or-later",
+  "third_party_licenses": "Original MIT study and attribution retained; no fonts or vendor artwork.",
+  "platform": {
+    "watch_face_format": 4,
+    "min_sdk": 36,
+    "target_sdk": 36,
+    "version_code": 1,
+    "version_name": "1.0.0"
+  },
+  "files": {
+    "source": "source/generate.py",
+    "concept_source": "source/concept/studio.cjs",
+    "watchface": "res/raw/watchface.xml",
+    "readme": "README.md",
+    "manifest": "AndroidManifest.xml",
+    "picker_preview": "res/drawable-nodpi/preview.png",
+    "asset_generator": "generate-assets.py",
+    "generated_asset_manifest": "generated-assets.json",
+    "semantic_contract": "source/verity-contract.xml"
+  },
+  "editor": {
+    "native_watch_face_editor": true,
+    "settings": [
+      {
+        "id": "palette",
+        "label": "Palette",
+        "type": "ColorConfiguration",
+        "default": "original",
+        "options": [
+          {
+            "id": "original",
+            "label": "Original",
+            "colors": "#F5F6F8 #B2B4B9 #FF1928 #FFFFFF #DC3033"
+          },
+          {
+            "id": "frost",
+            "label": "Frost",
+            "colors": "#F1F7FB #A0ABB3 #48BFE8 #FFFFFF #31A4C9"
+          },
+          {
+            "id": "amber",
+            "label": "Amber",
+            "colors": "#FCF6E8 #B7B1A4 #F2A347 #FFFFFF #BA7D37"
+          },
+          {
+            "id": "mono",
+            "label": "Mono",
+            "colors": "#F5F6F8 #B2B4B9 #A6A6A6 #FFFFFF #8D8D8D"
+          },
+          {
+            "id": "iris",
+            "label": "Iris",
+            "colors": "#F6EEFF #C0B1CF #C5A0FF #FFF9FF #9978D3"
+          },
+          {
+            "id": "jade",
+            "label": "Jade",
+            "colors": "#EBFFF6 #9CBEB2 #54DBAD #FFFFFF #329F80"
+          },
+          {
+            "id": "rose",
+            "label": "Rose",
+            "colors": "#FFF1F6 #C5ADB8 #FF7AA7 #FFFFFF #CD5880"
+          }
+        ]
+      },
+      {
+        "id": "minute_scale",
+        "label": "Minute scale",
+        "type": "ListConfiguration",
+        "default": "hidden",
+        "options": [
+          {
+            "id": "hidden",
+            "label": "Hidden"
+          },
+          {
+            "id": "visible",
+            "label": "Visible"
+          }
+        ]
+      }
+    ],
+    "complication_slots": [
+      {
+        "slot_id": "1",
+        "label": "Optional data",
+        "supported_types": [
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "310",
+          "y": "116",
+          "width": "62",
+          "height": "22"
+        },
+        "bounds": {
+          "type": "BoundingRoundBox",
+          "x": "0",
+          "y": "0",
+          "width": "62",
+          "height": "22",
+          "cornerRadius": "11"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      },
+      {
+        "slot_id": "2",
+        "label": "Top left optional data",
+        "supported_types": [
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "108",
+          "y": "116",
+          "width": "62",
+          "height": "22"
+        },
+        "bounds": {
+          "type": "BoundingRoundBox",
+          "x": "0",
+          "y": "0",
+          "width": "62",
+          "height": "22",
+          "cornerRadius": "11"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      },
+      {
+        "slot_id": "3",
+        "label": "Bottom left optional data",
+        "supported_types": [
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "108",
+          "y": "342",
+          "width": "62",
+          "height": "22"
+        },
+        "bounds": {
+          "type": "BoundingRoundBox",
+          "x": "0",
+          "y": "0",
+          "width": "62",
+          "height": "22",
+          "cornerRadius": "11"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      },
+      {
+        "slot_id": "4",
+        "label": "Bottom right optional data",
+        "supported_types": [
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "310",
+          "y": "342",
+          "width": "62",
+          "height": "22"
+        },
+        "bounds": {
+          "type": "BoundingRoundBox",
+          "x": "0",
+          "y": "0",
+          "width": "62",
+          "height": "22",
+          "cornerRadius": "11"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      }
+    ]
+  },
+  "author": "kerneldroid (sysrv64)"
+}

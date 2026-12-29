@@ -1,0 +1,1938 @@
+<WffContract version="1">
+  <Scenario id="fixture-0-l" mode="ACTIVE" time="00:00:00.000" date="2026-11-01">
+    <Set name="DAY_OF_WEEK" type="number" value="1" />
+    <Set name="DAY" type="number" value="1" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[starts-with(@name,'Reed_')]" count="53" />
+    <Visible select="//Group[starts-with(@name,'Moving_')]" count="7" />
+    <Visible select="//Group[@name='Plectrum']" count="1" />
+    <Visible select="//Group[@name='Jaw_l' or @name='Jaw_r']" count="2" />
+    <Visible select="//Group[@name='MinuteHand']" count="1" />
+    <Reference name="lhour" equals="0" epsilon="0.00001" />
+    <Reference name="llong" equals="0" epsilon="0.00001" />
+    <Reference name="lopen" equals="1" epsilon="0.00001" />
+    <Reference name="lsite" equals="0" epsilon="0" />
+    <Resources select="//Group[@name='DateStamp']//Image" equals="pluck_calendar_1_1" />
+    <Visible select="//Group[@name='Side']" count="0" />
+    <Reference name="lr0idx" equals="55" epsilon="0" />
+    <Reference name="lr0len" equals="30" epsilon="0.00001" />
+    <Reference name="lr0deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr0glow" equals="0" epsilon="0.0001" />
+    <Reference name="lr0x8" equals="240" epsilon="0.0001" />
+    <Reference name="lr0y8" equals="48" epsilon="0.0001" />
+    <Reference name="lr0x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr0y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr1idx" equals="56" epsilon="0" />
+    <Reference name="lr1len" equals="35.9204731743766" epsilon="0.00001" />
+    <Reference name="lr1deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr1glow" equals="0.039163895098987066" epsilon="0.0001" />
+    <Reference name="lr1x8" equals="240" epsilon="0.0001" />
+    <Reference name="lr1y8" equals="50.96023658718829" epsilon="0.0001" />
+    <Reference name="lr1x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr1y16" equals="32.99999999999997" epsilon="0.0001" />
+    <Reference name="lr2idx" equals="57" epsilon="0" />
+    <Reference name="lr2len" equals="51.42047317437648" epsilon="0.00001" />
+    <Reference name="lr2deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr2glow" equals="0.08803683258237255" epsilon="0.0001" />
+    <Reference name="lr2x8" equals="240" epsilon="0.0001" />
+    <Reference name="lr2y8" equals="58.71023658718815" epsilon="0.0001" />
+    <Reference name="lr2x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr2y16" equals="32.99999999999983" epsilon="0.0001" />
+    <Reference name="lr3idx" equals="58" epsilon="0" />
+    <Reference name="lr3len" equals="70.57952682562333" epsilon="0.00001" />
+    <Reference name="lr3deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr3glow" equals="0.19789869908361465" epsilon="0.0001" />
+    <Reference name="lr3x8" equals="240" epsilon="0.0001" />
+    <Reference name="lr3y8" equals="68.28976341281165" epsilon="0.0001" />
+    <Reference name="lr3x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr3y16" equals="32.99999999999997" epsilon="0.0001" />
+    <Reference name="lr4idx" equals="59" epsilon="0" />
+    <Reference name="lr4len" equals="86.07952682562328" epsilon="0.00001" />
+    <Reference name="lr4deflection" equals="-0.06121747999236817" epsilon="0.0001" />
+    <Reference name="lr4glow" equals="0.4448580662229411" epsilon="0.0001" />
+    <Reference name="lr4x8" equals="239.98085459182855" epsilon="0.0001" />
+    <Reference name="lr4y8" equals="76.03976880888413" epsilon="0.0001" />
+    <Reference name="lr4x16" equals="239.93875262865998" epsilon="0.0001" />
+    <Reference name="lr4y16" equals="33.000026121777836" epsilon="0.0001" />
+    <Reference name="lr5idx" equals="0" epsilon="0" />
+    <Reference name="lr5len" equals="92" epsilon="0.00001" />
+    <Reference name="lr5deflection" equals="11.5" epsilon="0.0001" />
+    <Reference name="lr5glow" equals="1" epsilon="0.0001" />
+    <Reference name="lr5x8" equals="243.5965576171875" epsilon="0.0001" />
+    <Reference name="lr5y8" equals="79.1787353789868" epsilon="0.0001" />
+    <Reference name="lr5x16" equals="251.505615234375" epsilon="0.0001" />
+    <Reference name="lr5y16" equals="33.86836326727209" epsilon="0.0001" />
+    <Reference name="lr6idx" equals="1" epsilon="0" />
+    <Reference name="lr6len" equals="86.07952682562336" epsilon="0.00001" />
+    <Reference name="lr6deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr6glow" equals="0" epsilon="0.0001" />
+    <Reference name="lr6x8" equals="240" epsilon="0.0001" />
+    <Reference name="lr6y8" equals="76.03976341281168" epsilon="0.0001" />
+    <Reference name="lr6x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr6y16" equals="33" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="fixture-0-a" mode="AMBIENT" time="00:00:00.000" date="2026-11-01">
+    <Set name="DAY_OF_WEEK" type="number" value="1" />
+    <Set name="DAY" type="number" value="1" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[starts-with(@name,'Reed_')]" count="60" />
+    <Visible select="//Group[starts-with(@name,'Moving_')]" count="0" />
+    <Visible select="//Group[@name='Plectrum']" count="0" />
+    <Visible select="//Group[@name='Jaw_l' or @name='Jaw_r']" count="2" />
+    <Visible select="//Group[@name='MinuteHand']" count="1" />
+    <Reference name="ahour" equals="0" epsilon="0.00001" />
+    <Reference name="along" equals="0" epsilon="0.00001" />
+    <Reference name="aopen" equals="1" epsilon="0.00001" />
+    <Reference name="asite" equals="0" epsilon="0" />
+    <Resources select="//Group[@name='DateStamp']//Image" equals="pluck_calendar_1_1" />
+    <Visible select="//Group[@name='Side']" count="0" />
+  </Scenario>
+  <Scenario id="fixture-1-l" mode="ACTIVE" time="00:00:00.001" date="2026-12-29">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[starts-with(@name,'Reed_')]" count="53" />
+    <Visible select="//Group[starts-with(@name,'Moving_')]" count="7" />
+    <Visible select="//Group[@name='Plectrum']" count="1" />
+    <Visible select="//Group[@name='Jaw_l' or @name='Jaw_r']" count="2" />
+    <Visible select="//Group[@name='MinuteHand']" count="1" />
+    <Reference name="lhour" equals="1.4544410433286078e-7" epsilon="0.00001" />
+    <Reference name="llong" equals="0.0000017453292519943294" epsilon="0.00001" />
+    <Reference name="lopen" equals="0.9999999999851867" epsilon="0.00001" />
+    <Reference name="lsite" equals="0" epsilon="0" />
+    <Resources select="//Group[@name='DateStamp']//Image" equals="pluck_calendar_3_29" />
+    <Visible select="//Group[@name='Side']" count="0" />
+    <Reference name="lr0idx" equals="55" epsilon="0" />
+    <Reference name="lr0len" equals="30" epsilon="0.00001" />
+    <Reference name="lr0deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr0glow" equals="0" epsilon="0.0001" />
+    <Reference name="lr0x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr0y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr1idx" equals="56" epsilon="0" />
+    <Reference name="lr1len" equals="35.9204731743766" epsilon="0.00001" />
+    <Reference name="lr1deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr1glow" equals="0.03913206786991337" epsilon="0.0001" />
+    <Reference name="lr1x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr1y16" equals="32.99999999999997" epsilon="0.0001" />
+    <Reference name="lr2idx" equals="57" epsilon="0" />
+    <Reference name="lr2len" equals="51.42047317437648" epsilon="0.00001" />
+    <Reference name="lr2deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr2glow" equals="0.08796555162066776" epsilon="0.0001" />
+    <Reference name="lr2x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr2y16" equals="32.99999999999983" epsilon="0.0001" />
+    <Reference name="lr3idx" equals="58" epsilon="0" />
+    <Reference name="lr3len" equals="70.57952682562333" epsilon="0.00001" />
+    <Reference name="lr3deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr3glow" equals="0.1977384660405005" epsilon="0.0001" />
+    <Reference name="lr3x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr3y16" equals="32.99999999999997" epsilon="0.0001" />
+    <Reference name="lr4idx" equals="59" epsilon="0" />
+    <Reference name="lr4len" equals="86.07952682562328" epsilon="0.00001" />
+    <Reference name="lr4deflection" equals="-0.06361736301225453" epsilon="0.0001" />
+    <Reference name="lr4glow" equals="0.44449787708559535" epsilon="0.0001" />
+    <Reference name="lr4x16" equals="239.9363515738222" epsilon="0.0001" />
+    <Reference name="lr4y16" equals="33.00002821000547" epsilon="0.0001" />
+    <Reference name="lr5idx" equals="0" epsilon="0" />
+    <Reference name="lr5len" equals="92" epsilon="0.00001" />
+    <Reference name="lr5deflection" equals="11.496460522445172" epsilon="0.0001" />
+    <Reference name="lr5glow" equals="0.9991903279614406" epsilon="0.0001" />
+    <Reference name="lr5x16" equals="251.50207402855963" epsilon="0.0001" />
+    <Reference name="lr5y16" equals="33.86782515825459" epsilon="0.0001" />
+    <Reference name="lr6idx" equals="1" epsilon="0" />
+    <Reference name="lr6len" equals="86.07952682562336" epsilon="0.00001" />
+    <Reference name="lr6deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr6glow" equals="0" epsilon="0.0001" />
+    <Reference name="lr6x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr6y16" equals="33" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="fixture-1-a" mode="AMBIENT" time="00:00:00.001" date="2026-12-29">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[starts-with(@name,'Reed_')]" count="60" />
+    <Visible select="//Group[starts-with(@name,'Moving_')]" count="0" />
+    <Visible select="//Group[@name='Plectrum']" count="0" />
+    <Visible select="//Group[@name='Jaw_l' or @name='Jaw_r']" count="2" />
+    <Visible select="//Group[@name='MinuteHand']" count="1" />
+    <Reference name="ahour" equals="0" epsilon="0.00001" />
+    <Reference name="along" equals="0" epsilon="0.00001" />
+    <Reference name="aopen" equals="1" epsilon="0.00001" />
+    <Reference name="asite" equals="0" epsilon="0" />
+    <Resources select="//Group[@name='DateStamp']//Image" equals="pluck_calendar_3_29" />
+    <Visible select="//Group[@name='Side']" count="0" />
+  </Scenario>
+  <Scenario id="fixture-2-l" mode="ACTIVE" time="00:00:00.035" date="2026-01-31">
+    <Set name="DAY_OF_WEEK" type="number" value="7" />
+    <Set name="DAY" type="number" value="31" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[starts-with(@name,'Reed_')]" count="53" />
+    <Visible select="//Group[starts-with(@name,'Moving_')]" count="7" />
+    <Visible select="//Group[@name='Plectrum']" count="1" />
+    <Visible select="//Group[@name='Jaw_l' or @name='Jaw_r']" count="2" />
+    <Visible select="//Group[@name='MinuteHand']" count="1" />
+    <Reference name="lhour" equals="0.000005090543651650128" epsilon="0.00001" />
+    <Reference name="llong" equals="0.00006108652381980153" epsilon="0.00001" />
+    <Reference name="lopen" equals="0.9999999818553978" epsilon="0.00001" />
+    <Reference name="lsite" equals="0" epsilon="0" />
+    <Resources select="//Group[@name='DateStamp']//Image" equals="pluck_calendar_7_31" />
+    <Visible select="//Group[@name='Side']" count="0" />
+    <Reference name="lr0idx" equals="55" epsilon="0" />
+    <Reference name="lr0len" equals="30" epsilon="0.00001" />
+    <Reference name="lr0deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr0glow" equals="0" epsilon="0.0001" />
+    <Reference name="lr0x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr0y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr1idx" equals="56" epsilon="0" />
+    <Reference name="lr1len" equals="35.9204731743766" epsilon="0.00001" />
+    <Reference name="lr1deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr1glow" equals="0.037932549606350105" epsilon="0.0001" />
+    <Reference name="lr1x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr1y16" equals="32.99999999999997" epsilon="0.0001" />
+    <Reference name="lr2idx" equals="57" epsilon="0" />
+    <Reference name="lr2len" equals="51.42047317437648" epsilon="0.00001" />
+    <Reference name="lr2deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr2glow" equals="0.08557603499873499" epsilon="0.0001" />
+    <Reference name="lr2x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr2y16" equals="32.99999999999983" epsilon="0.0001" />
+    <Reference name="lr3idx" equals="58" epsilon="0" />
+    <Reference name="lr3len" equals="70.57952682562333" epsilon="0.00001" />
+    <Reference name="lr3deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr3glow" equals="0.19236705254176167" epsilon="0.0001" />
+    <Reference name="lr3x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr3y16" equals="32.99999999999997" epsilon="0.0001" />
+    <Reference name="lr4idx" equals="59" epsilon="0" />
+    <Reference name="lr4len" equals="86.07952682562328" epsilon="0.00001" />
+    <Reference name="lr4deflection" equals="-0.09092771808269981" epsilon="0.0001" />
+    <Reference name="lr4glow" equals="0.4324234337820385" epsilon="0.0001" />
+    <Reference name="lr4x16" equals="239.90902788361745" epsilon="0.0001" />
+    <Reference name="lr4y16" equals="33.000057629457814" epsilon="0.0001" />
+    <Reference name="lr5idx" equals="0" epsilon="0" />
+    <Reference name="lr5len" equals="92" epsilon="0.00001" />
+    <Reference name="lr5deflection" equals="7.77843288197149" epsilon="0.0001" />
+    <Reference name="lr5glow" equals="0.9720480904247086" epsilon="0.0001" />
+    <Reference name="lr5x16" equals="247.78223094490215" epsilon="0.0001" />
+    <Reference name="lr5y16" equals="33.39580885194661" epsilon="0.0001" />
+    <Reference name="lr6idx" equals="1" epsilon="0" />
+    <Reference name="lr6len" equals="86.07952682562336" epsilon="0.00001" />
+    <Reference name="lr6deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr6glow" equals="0" epsilon="0.0001" />
+    <Reference name="lr6x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr6y16" equals="33" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="fixture-2-a" mode="AMBIENT" time="00:00:00.035" date="2026-01-31">
+    <Set name="DAY_OF_WEEK" type="number" value="7" />
+    <Set name="DAY" type="number" value="31" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[starts-with(@name,'Reed_')]" count="60" />
+    <Visible select="//Group[starts-with(@name,'Moving_')]" count="0" />
+    <Visible select="//Group[@name='Plectrum']" count="0" />
+    <Visible select="//Group[@name='Jaw_l' or @name='Jaw_r']" count="2" />
+    <Visible select="//Group[@name='MinuteHand']" count="1" />
+    <Reference name="ahour" equals="0" epsilon="0.00001" />
+    <Reference name="along" equals="0" epsilon="0.00001" />
+    <Reference name="aopen" equals="1" epsilon="0.00001" />
+    <Reference name="asite" equals="0" epsilon="0" />
+    <Resources select="//Group[@name='DateStamp']//Image" equals="pluck_calendar_7_31" />
+    <Visible select="//Group[@name='Side']" count="0" />
+  </Scenario>
+  <Scenario id="fixture-3-l" mode="ACTIVE" time="00:00:00.100" date="2026-11-01">
+    <Set name="DAY_OF_WEEK" type="number" value="1" />
+    <Set name="DAY" type="number" value="1" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[starts-with(@name,'Reed_')]" count="53" />
+    <Visible select="//Group[starts-with(@name,'Moving_')]" count="7" />
+    <Visible select="//Group[@name='Plectrum']" count="1" />
+    <Visible select="//Group[@name='Jaw_l' or @name='Jaw_r']" count="2" />
+    <Visible select="//Group[@name='MinuteHand']" count="1" />
+    <Reference name="lhour" equals="0.000014544410433286079" epsilon="0.00001" />
+    <Reference name="llong" equals="0.00017453292519943296" epsilon="0.00001" />
+    <Reference name="lopen" equals="0.999999851895063" epsilon="0.00001" />
+    <Reference name="lsite" equals="0" epsilon="0" />
+    <Resources select="//Group[@name='DateStamp']//Image" equals="pluck_calendar_1_1" />
+    <Visible select="//Group[@name='Side']" count="0" />
+    <Reference name="lr0idx" equals="55" epsilon="0" />
+    <Reference name="lr0len" equals="30" epsilon="0.00001" />
+    <Reference name="lr0deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr0glow" equals="0" epsilon="0.0001" />
+    <Reference name="lr0x8" equals="240" epsilon="0.0001" />
+    <Reference name="lr0y8" equals="48" epsilon="0.0001" />
+    <Reference name="lr0x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr0y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr1idx" equals="56" epsilon="0" />
+    <Reference name="lr1len" equals="35.9204731743766" epsilon="0.00001" />
+    <Reference name="lr1deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr1glow" equals="0.03510542947688904" epsilon="0.0001" />
+    <Reference name="lr1x8" equals="240" epsilon="0.0001" />
+    <Reference name="lr1y8" equals="50.96023658718829" epsilon="0.0001" />
+    <Reference name="lr1x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr1y16" equals="32.99999999999997" epsilon="0.0001" />
+    <Reference name="lr2idx" equals="57" epsilon="0" />
+    <Reference name="lr2len" equals="51.42047317437648" epsilon="0.00001" />
+    <Reference name="lr2deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr2glow" equals="0.08118701162222898" epsilon="0.0001" />
+    <Reference name="lr2x8" equals="240" epsilon="0.0001" />
+    <Reference name="lr2y8" equals="58.71023658718815" epsilon="0.0001" />
+    <Reference name="lr2x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr2y16" equals="32.99999999999983" epsilon="0.0001" />
+    <Reference name="lr3idx" equals="58" epsilon="0" />
+    <Reference name="lr3len" equals="70.57952682562333" epsilon="0.00001" />
+    <Reference name="lr3deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr3glow" equals="0.1825009318400041" epsilon="0.0001" />
+    <Reference name="lr3x8" equals="240" epsilon="0.0001" />
+    <Reference name="lr3y8" equals="68.28976341281165" epsilon="0.0001" />
+    <Reference name="lr3x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr3y16" equals="32.99999999999997" epsilon="0.0001" />
+    <Reference name="lr4idx" equals="59" epsilon="0" />
+    <Reference name="lr4len" equals="86.07952682562328" epsilon="0.00001" />
+    <Reference name="lr4deflection" equals="0.00525532604941253" epsilon="0.0001" />
+    <Reference name="lr4glow" equals="0.4102453022590435" epsilon="0.0001" />
+    <Reference name="lr4x8" equals="240.00164357242903" epsilon="0.0001" />
+    <Reference name="lr4y8" equals="76.03976345257891" epsilon="0.0001" />
+    <Reference name="lr4x16" equals="240.0052578921266" epsilon="0.0001" />
+    <Reference name="lr4y16" equals="33.00000019250896" epsilon="0.0001" />
+    <Reference name="lr5idx" equals="0" epsilon="0" />
+    <Reference name="lr5len" equals="92" epsilon="0.00001" />
+    <Reference name="lr5deflection" equals="-5.06657660142969" epsilon="0.0001" />
+    <Reference name="lr5glow" equals="0.9221936914446123" epsilon="0.0001" />
+    <Reference name="lr5x8" equals="238.41545785487514" epsilon="0.0001" />
+    <Reference name="lr5y8" equals="79.0346046095361" epsilon="0.0001" />
+    <Reference name="lr5x16" equals="234.93094948421415" epsilon="0.0001" />
+    <Reference name="lr5y16" equals="33.167632708142634" epsilon="0.0001" />
+    <Reference name="lr6idx" equals="1" epsilon="0" />
+    <Reference name="lr6len" equals="86.07952682562336" epsilon="0.00001" />
+    <Reference name="lr6deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr6glow" equals="0" epsilon="0.0001" />
+    <Reference name="lr6x8" equals="240" epsilon="0.0001" />
+    <Reference name="lr6y8" equals="76.03976341281168" epsilon="0.0001" />
+    <Reference name="lr6x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr6y16" equals="33" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="fixture-3-a" mode="AMBIENT" time="00:00:00.100" date="2026-11-01">
+    <Set name="DAY_OF_WEEK" type="number" value="1" />
+    <Set name="DAY" type="number" value="1" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[starts-with(@name,'Reed_')]" count="60" />
+    <Visible select="//Group[starts-with(@name,'Moving_')]" count="0" />
+    <Visible select="//Group[@name='Plectrum']" count="0" />
+    <Visible select="//Group[@name='Jaw_l' or @name='Jaw_r']" count="2" />
+    <Visible select="//Group[@name='MinuteHand']" count="1" />
+    <Reference name="ahour" equals="0" epsilon="0.00001" />
+    <Reference name="along" equals="0" epsilon="0.00001" />
+    <Reference name="aopen" equals="1" epsilon="0.00001" />
+    <Reference name="asite" equals="0" epsilon="0" />
+    <Resources select="//Group[@name='DateStamp']//Image" equals="pluck_calendar_1_1" />
+    <Visible select="//Group[@name='Side']" count="0" />
+  </Scenario>
+  <Scenario id="fixture-4-l" mode="ACTIVE" time="00:00:00.320" date="2026-12-29">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[starts-with(@name,'Reed_')]" count="53" />
+    <Visible select="//Group[starts-with(@name,'Moving_')]" count="7" />
+    <Visible select="//Group[@name='Plectrum']" count="1" />
+    <Visible select="//Group[@name='Jaw_l' or @name='Jaw_r']" count="2" />
+    <Visible select="//Group[@name='MinuteHand']" count="1" />
+    <Reference name="lhour" equals="0.00004654211338651546" epsilon="0.00001" />
+    <Reference name="llong" equals="0.0005585053606381855" epsilon="0.00001" />
+    <Reference name="lopen" equals="0.9999984838997821" epsilon="0.00001" />
+    <Reference name="lsite" equals="0" epsilon="0" />
+    <Resources select="//Group[@name='DateStamp']//Image" equals="pluck_calendar_3_29" />
+    <Visible select="//Group[@name='Side']" count="0" />
+    <Reference name="lr0idx" equals="55" epsilon="0" />
+    <Reference name="lr0len" equals="30" epsilon="0.00001" />
+    <Reference name="lr0deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr0glow" equals="0" epsilon="0.0001" />
+    <Reference name="lr0x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr0y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr1idx" equals="56" epsilon="0" />
+    <Reference name="lr1len" equals="35.9204731743766" epsilon="0.00001" />
+    <Reference name="lr1deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr1glow" equals="0.02291809009518991" epsilon="0.0001" />
+    <Reference name="lr1x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr1y16" equals="32.99999999999997" epsilon="0.0001" />
+    <Reference name="lr2idx" equals="57" epsilon="0" />
+    <Reference name="lr2len" equals="51.42047317437648" epsilon="0.00001" />
+    <Reference name="lr2deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr2glow" equals="0.06793526585095308" epsilon="0.0001" />
+    <Reference name="lr2x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr2y16" equals="32.99999999999983" epsilon="0.0001" />
+    <Reference name="lr3idx" equals="58" epsilon="0" />
+    <Reference name="lr3len" equals="70.57952682562333" epsilon="0.00001" />
+    <Reference name="lr3deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr3glow" equals="0.15271222668334677" epsilon="0.0001" />
+    <Reference name="lr3x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr3y16" equals="32.99999999999997" epsilon="0.0001" />
+    <Reference name="lr4idx" equals="59" epsilon="0" />
+    <Reference name="lr4len" equals="86.07952682562328" epsilon="0.00001" />
+    <Reference name="lr4deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr4glow" equals="0.343283034024643" epsilon="0.0001" />
+    <Reference name="lr4x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr4y16" equals="32.999999999999915" epsilon="0.0001" />
+    <Reference name="lr5idx" equals="0" epsilon="0" />
+    <Reference name="lr5len" equals="92" epsilon="0.00001" />
+    <Reference name="lr5deflection" equals="0.5570076537280619" epsilon="0.0001" />
+    <Reference name="lr5glow" equals="0.7716686738745304" epsilon="0.0001" />
+    <Reference name="lr5x16" equals="240.55727963012149" epsilon="0.0001" />
+    <Reference name="lr5y16" equals="33.00202345212688" epsilon="0.0001" />
+    <Reference name="lr6idx" equals="1" epsilon="0" />
+    <Reference name="lr6len" equals="86.07952682562336" epsilon="0.00001" />
+    <Reference name="lr6deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr6glow" equals="0" epsilon="0.0001" />
+    <Reference name="lr6x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr6y16" equals="33" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="fixture-4-a" mode="AMBIENT" time="00:00:00.320" date="2026-12-29">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[starts-with(@name,'Reed_')]" count="60" />
+    <Visible select="//Group[starts-with(@name,'Moving_')]" count="0" />
+    <Visible select="//Group[@name='Plectrum']" count="0" />
+    <Visible select="//Group[@name='Jaw_l' or @name='Jaw_r']" count="2" />
+    <Visible select="//Group[@name='MinuteHand']" count="1" />
+    <Reference name="ahour" equals="0" epsilon="0.00001" />
+    <Reference name="along" equals="0" epsilon="0.00001" />
+    <Reference name="aopen" equals="1" epsilon="0.00001" />
+    <Reference name="asite" equals="0" epsilon="0" />
+    <Resources select="//Group[@name='DateStamp']//Image" equals="pluck_calendar_3_29" />
+    <Visible select="//Group[@name='Side']" count="0" />
+  </Scenario>
+  <Scenario id="fixture-5-l" mode="ACTIVE" time="00:00:00.999" date="2026-01-31">
+    <Set name="DAY_OF_WEEK" type="number" value="7" />
+    <Set name="DAY" type="number" value="31" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[starts-with(@name,'Reed_')]" count="53" />
+    <Visible select="//Group[starts-with(@name,'Moving_')]" count="7" />
+    <Visible select="//Group[@name='Plectrum']" count="1" />
+    <Visible select="//Group[@name='Jaw_l' or @name='Jaw_r']" count="2" />
+    <Visible select="//Group[@name='MinuteHand']" count="1" />
+    <Reference name="lhour" equals="0.00014529866022852794" epsilon="0.00001" />
+    <Reference name="llong" equals="0.0017435839227423354" epsilon="0.00001" />
+    <Reference name="lopen" equals="0.9999852387999508" epsilon="0.00001" />
+    <Reference name="lsite" equals="0" epsilon="0" />
+    <Resources select="//Group[@name='DateStamp']//Image" equals="pluck_calendar_7_31" />
+    <Visible select="//Group[@name='Side']" count="0" />
+    <Reference name="lr0idx" equals="55" epsilon="0" />
+    <Reference name="lr0len" equals="30" epsilon="0.00001" />
+    <Reference name="lr0deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr0glow" equals="0" epsilon="0.0001" />
+    <Reference name="lr0x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr0y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr1idx" equals="56" epsilon="0" />
+    <Reference name="lr1len" equals="35.9204731743766" epsilon="0.00001" />
+    <Reference name="lr1deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr1glow" equals="5.22746044533738e-8" epsilon="0.0001" />
+    <Reference name="lr1x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr1y16" equals="32.99999999999997" epsilon="0.0001" />
+    <Reference name="lr2idx" equals="57" epsilon="0" />
+    <Reference name="lr2len" equals="51.42047317437648" epsilon="0.00001" />
+    <Reference name="lr2deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr2glow" equals="0.039195630705202544" epsilon="0.0001" />
+    <Reference name="lr2x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr2y16" equals="32.99999999999983" epsilon="0.0001" />
+    <Reference name="lr3idx" equals="58" epsilon="0" />
+    <Reference name="lr3len" equals="70.57952682562333" epsilon="0.00001" />
+    <Reference name="lr3deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr3glow" equals="0.08810817130504635" epsilon="0.0001" />
+    <Reference name="lr3x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr3y16" equals="32.99999999999997" epsilon="0.0001" />
+    <Reference name="lr4idx" equals="59" epsilon="0" />
+    <Reference name="lr4len" equals="86.07952682562328" epsilon="0.00001" />
+    <Reference name="lr4deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr4glow" equals="0.19805906196807238" epsilon="0.0001" />
+    <Reference name="lr4x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr4y16" equals="32.999999999999915" epsilon="0.0001" />
+    <Reference name="lr5idx" equals="0" epsilon="0" />
+    <Reference name="lr5len" equals="92" epsilon="0.00001" />
+    <Reference name="lr5deflection" equals="0.1207107008338903" epsilon="0.0001" />
+    <Reference name="lr5glow" equals="0.44521854723168264" epsilon="0.0001" />
+    <Reference name="lr5x16" equals="240.1207696416058" epsilon="0.0001" />
+    <Reference name="lr5y16" equals="33.000095028888325" epsilon="0.0001" />
+    <Reference name="lr6idx" equals="1" epsilon="0" />
+    <Reference name="lr6len" equals="86.07952682562336" epsilon="0.00001" />
+    <Reference name="lr6deflection" equals="10.178323010690127" epsilon="0.0001" />
+    <Reference name="lr6glow" equals="0.9999864698349394" epsilon="0.0001" />
+    <Reference name="lr6x16" equals="250.18329289497268" epsilon="0.0001" />
+    <Reference name="lr6y16" equals="33.726496445728685" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="fixture-5-a" mode="AMBIENT" time="00:00:00.999" date="2026-01-31">
+    <Set name="DAY_OF_WEEK" type="number" value="7" />
+    <Set name="DAY" type="number" value="31" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[starts-with(@name,'Reed_')]" count="60" />
+    <Visible select="//Group[starts-with(@name,'Moving_')]" count="0" />
+    <Visible select="//Group[@name='Plectrum']" count="0" />
+    <Visible select="//Group[@name='Jaw_l' or @name='Jaw_r']" count="2" />
+    <Visible select="//Group[@name='MinuteHand']" count="1" />
+    <Reference name="ahour" equals="0" epsilon="0.00001" />
+    <Reference name="along" equals="0" epsilon="0.00001" />
+    <Reference name="aopen" equals="1" epsilon="0.00001" />
+    <Reference name="asite" equals="0" epsilon="0" />
+    <Resources select="//Group[@name='DateStamp']//Image" equals="pluck_calendar_7_31" />
+    <Visible select="//Group[@name='Side']" count="0" />
+  </Scenario>
+  <Scenario id="fixture-6-l" mode="ACTIVE" time="00:00:01.000" date="2026-11-01">
+    <Set name="DAY_OF_WEEK" type="number" value="1" />
+    <Set name="DAY" type="number" value="1" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[starts-with(@name,'Reed_')]" count="53" />
+    <Visible select="//Group[starts-with(@name,'Moving_')]" count="7" />
+    <Visible select="//Group[@name='Plectrum']" count="1" />
+    <Visible select="//Group[@name='Jaw_l' or @name='Jaw_r']" count="2" />
+    <Visible select="//Group[@name='MinuteHand']" count="1" />
+    <Reference name="lhour" equals="0.0001454441043328608" epsilon="0.00001" />
+    <Reference name="llong" equals="0.0017453292519943296" epsilon="0.00001" />
+    <Reference name="lopen" equals="0.9999852092551517" epsilon="0.00001" />
+    <Reference name="lsite" equals="0" epsilon="0" />
+    <Resources select="//Group[@name='DateStamp']//Image" equals="pluck_calendar_1_1" />
+    <Visible select="//Group[@name='Side']" count="0" />
+    <Reference name="lr0idx" equals="56" epsilon="0" />
+    <Reference name="lr0len" equals="35.9204731743766" epsilon="0.00001" />
+    <Reference name="lr0deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr0glow" equals="0" epsilon="0.0001" />
+    <Reference name="lr0x8" equals="240" epsilon="0.0001" />
+    <Reference name="lr0y8" equals="50.96023658718829" epsilon="0.0001" />
+    <Reference name="lr0x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr0y16" equals="32.99999999999997" epsilon="0.0001" />
+    <Reference name="lr1idx" equals="57" epsilon="0" />
+    <Reference name="lr1len" equals="51.42047317437648" epsilon="0.00001" />
+    <Reference name="lr1deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr1glow" equals="0.039163895098987066" epsilon="0.0001" />
+    <Reference name="lr1x8" equals="240" epsilon="0.0001" />
+    <Reference name="lr1y8" equals="58.71023658718815" epsilon="0.0001" />
+    <Reference name="lr1x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr1y16" equals="32.99999999999983" epsilon="0.0001" />
+    <Reference name="lr2idx" equals="58" epsilon="0" />
+    <Reference name="lr2len" equals="70.57952682562333" epsilon="0.00001" />
+    <Reference name="lr2deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr2glow" equals="0.08803683258237255" epsilon="0.0001" />
+    <Reference name="lr2x8" equals="240" epsilon="0.0001" />
+    <Reference name="lr2y8" equals="68.28976341281165" epsilon="0.0001" />
+    <Reference name="lr2x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr2y16" equals="32.99999999999997" epsilon="0.0001" />
+    <Reference name="lr3idx" equals="59" epsilon="0" />
+    <Reference name="lr3len" equals="86.07952682562328" epsilon="0.00001" />
+    <Reference name="lr3deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr3glow" equals="0.19789869908361465" epsilon="0.0001" />
+    <Reference name="lr3x8" equals="240" epsilon="0.0001" />
+    <Reference name="lr3y8" equals="76.0397634128116" epsilon="0.0001" />
+    <Reference name="lr3x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr3y16" equals="32.999999999999915" epsilon="0.0001" />
+    <Reference name="lr4idx" equals="0" epsilon="0" />
+    <Reference name="lr4len" equals="92" epsilon="0.00001" />
+    <Reference name="lr4deflection" equals="0.122944273031558" epsilon="0.0001" />
+    <Reference name="lr4glow" equals="0.4448580662229411" epsilon="0.0001" />
+    <Reference name="lr4x8" equals="240.038450101014" epsilon="0.0001" />
+    <Reference name="lr4y8" equals="79.00002036365086" epsilon="0.0001" />
+    <Reference name="lr4x16" equals="240.12300430441488" epsilon="0.0001" />
+    <Reference name="lr4y16" equals="33.00009857816383" epsilon="0.0001" />
+    <Reference name="lr5idx" equals="1" epsilon="0" />
+    <Reference name="lr5len" equals="86.07952682562336" epsilon="0.00001" />
+    <Reference name="lr5deflection" equals="10.2" epsilon="0.0001" />
+    <Reference name="lr5glow" equals="1" epsilon="0.0001" />
+    <Reference name="lr5x8" equals="243.189990234375" epsilon="0.0001" />
+    <Reference name="lr5y8" equals="76.18999558264272" epsilon="0.0001" />
+    <Reference name="lr5x16" equals="250.20498046875" epsilon="0.0001" />
+    <Reference name="lr5y16" equals="33.72961324237488" epsilon="0.0001" />
+    <Reference name="lr6idx" equals="2" epsilon="0" />
+    <Reference name="lr6len" equals="70.57952682562336" epsilon="0.00001" />
+    <Reference name="lr6deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr6glow" equals="0" epsilon="0.0001" />
+    <Reference name="lr6x8" equals="240" epsilon="0.0001" />
+    <Reference name="lr6y8" equals="68.28976341281168" epsilon="0.0001" />
+    <Reference name="lr6x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr6y16" equals="33" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="fixture-6-a" mode="AMBIENT" time="00:00:01.000" date="2026-11-01">
+    <Set name="DAY_OF_WEEK" type="number" value="1" />
+    <Set name="DAY" type="number" value="1" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[starts-with(@name,'Reed_')]" count="60" />
+    <Visible select="//Group[starts-with(@name,'Moving_')]" count="0" />
+    <Visible select="//Group[@name='Plectrum']" count="0" />
+    <Visible select="//Group[@name='Jaw_l' or @name='Jaw_r']" count="2" />
+    <Visible select="//Group[@name='MinuteHand']" count="1" />
+    <Reference name="ahour" equals="0" epsilon="0.00001" />
+    <Reference name="along" equals="0" epsilon="0.00001" />
+    <Reference name="aopen" equals="1" epsilon="0.00001" />
+    <Reference name="asite" equals="0" epsilon="0" />
+    <Resources select="//Group[@name='DateStamp']//Image" equals="pluck_calendar_1_1" />
+    <Visible select="//Group[@name='Side']" count="0" />
+  </Scenario>
+  <Scenario id="fixture-7-l" mode="ACTIVE" time="00:00:04.900" date="2026-12-29">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[starts-with(@name,'Reed_')]" count="53" />
+    <Visible select="//Group[starts-with(@name,'Moving_')]" count="7" />
+    <Visible select="//Group[@name='Plectrum']" count="1" />
+    <Visible select="//Group[@name='Jaw_l' or @name='Jaw_r']" count="2" />
+    <Visible select="//Group[@name='MinuteHand']" count="1" />
+    <Reference name="lhour" equals="0.0007126761112310179" epsilon="0.00001" />
+    <Reference name="llong" equals="0.008552113334772215" epsilon="0.00001" />
+    <Reference name="lopen" equals="0.9996469289506011" epsilon="0.00001" />
+    <Reference name="lsite" equals="0" epsilon="0" />
+    <Resources select="//Group[@name='DateStamp']//Image" equals="pluck_calendar_3_29" />
+    <Visible select="//Group[@name='Side']" count="0" />
+    <Reference name="lr0idx" equals="59" epsilon="0" />
+    <Reference name="lr0len" equals="86.07952682562328" epsilon="0.00001" />
+    <Reference name="lr0deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr0glow" equals="0" epsilon="0.0001" />
+    <Reference name="lr0x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr0y16" equals="32.999999999999915" epsilon="0.0001" />
+    <Reference name="lr1idx" equals="0" epsilon="0" />
+    <Reference name="lr1len" equals="92" epsilon="0.00001" />
+    <Reference name="lr1deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr1glow" equals="0.0005289848482281271" epsilon="0.0001" />
+    <Reference name="lr1x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr1y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr2idx" equals="1" epsilon="0" />
+    <Reference name="lr2len" equals="86.07952682562336" epsilon="0.00001" />
+    <Reference name="lr2deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr2glow" equals="0.04246818804153497" epsilon="0.0001" />
+    <Reference name="lr2x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr2y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr3idx" equals="2" epsilon="0" />
+    <Reference name="lr3len" equals="70.57952682562336" epsilon="0.00001" />
+    <Reference name="lr3deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr3glow" equals="0.09546457907824467" epsilon="0.0001" />
+    <Reference name="lr3x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr3y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr4idx" equals="3" epsilon="0" />
+    <Reference name="lr4len" equals="51.42047317437663" epsilon="0.00001" />
+    <Reference name="lr4deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr4glow" equals="0.21459558975469373" epsilon="0.0001" />
+    <Reference name="lr4x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr4y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr5idx" equals="4" epsilon="0" />
+    <Reference name="lr5len" equals="35.92047317437663" epsilon="0.00001" />
+    <Reference name="lr5deflection" equals="-0.02696954704138075" epsilon="0.0001" />
+    <Reference name="lr5glow" equals="0.4823911401151237" epsilon="0.0001" />
+    <Reference name="lr5x16" equals="239.9730172842345" epsilon="0.0001" />
+    <Reference name="lr5y16" equals="33.000012149459934" epsilon="0.0001" />
+    <Reference name="lr6idx" equals="5" epsilon="0" />
+    <Reference name="lr6len" equals="30" epsilon="0.00001" />
+    <Reference name="lr6deflection" equals="9.332301069023167" epsilon="0.0001" />
+    <Reference name="lr6glow" equals="0.9068029839941343" epsilon="0.0001" />
+    <Reference name="lr6x16" equals="249.33685785665452" epsilon="0.0001" />
+    <Reference name="lr6y16" equals="34.82159233603895" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="fixture-7-a" mode="AMBIENT" time="00:00:04.900" date="2026-12-29">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[starts-with(@name,'Reed_')]" count="60" />
+    <Visible select="//Group[starts-with(@name,'Moving_')]" count="0" />
+    <Visible select="//Group[@name='Plectrum']" count="0" />
+    <Visible select="//Group[@name='Jaw_l' or @name='Jaw_r']" count="2" />
+    <Visible select="//Group[@name='MinuteHand']" count="1" />
+    <Reference name="ahour" equals="0" epsilon="0.00001" />
+    <Reference name="along" equals="0" epsilon="0.00001" />
+    <Reference name="aopen" equals="1" epsilon="0.00001" />
+    <Reference name="asite" equals="0" epsilon="0" />
+    <Resources select="//Group[@name='DateStamp']//Image" equals="pluck_calendar_3_29" />
+    <Visible select="//Group[@name='Side']" count="0" />
+  </Scenario>
+  <Scenario id="fixture-8-l" mode="ACTIVE" time="00:00:05.200" date="2026-01-31">
+    <Set name="DAY_OF_WEEK" type="number" value="7" />
+    <Set name="DAY" type="number" value="31" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[starts-with(@name,'Reed_')]" count="53" />
+    <Visible select="//Group[starts-with(@name,'Moving_')]" count="7" />
+    <Visible select="//Group[@name='Plectrum']" count="1" />
+    <Visible select="//Group[@name='Jaw_l' or @name='Jaw_r']" count="2" />
+    <Visible select="//Group[@name='MinuteHand']" count="1" />
+    <Reference name="lhour" equals="0.0007563093425308761" epsilon="0.00001" />
+    <Reference name="llong" equals="0.009075712110370514" epsilon="0.00001" />
+    <Reference name="lopen" equals="0.9996025502987013" epsilon="0.00001" />
+    <Reference name="lsite" equals="0" epsilon="0" />
+    <Resources select="//Group[@name='DateStamp']//Image" equals="pluck_calendar_7_31" />
+    <Visible select="//Group[@name='Side']" count="0" />
+    <Reference name="lr0idx" equals="0" epsilon="0" />
+    <Reference name="lr0len" equals="92" epsilon="0.00001" />
+    <Reference name="lr0deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr0glow" equals="0" epsilon="0.0001" />
+    <Reference name="lr0x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr0y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr1idx" equals="1" epsilon="0" />
+    <Reference name="lr1len" equals="86.07952682562336" epsilon="0.00001" />
+    <Reference name="lr1deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr1glow" equals="0.029842704749732864" epsilon="0.0001" />
+    <Reference name="lr1x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr1y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr2idx" equals="2" epsilon="0" />
+    <Reference name="lr2len" equals="70.57952682562336" epsilon="0.00001" />
+    <Reference name="lr2deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr2glow" equals="0.07487014994525958" epsilon="0.0001" />
+    <Reference name="lr2x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr2y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr3idx" equals="3" epsilon="0" />
+    <Reference name="lr3len" equals="51.42047317437663" epsilon="0.00001" />
+    <Reference name="lr3deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr3glow" equals="0.16830120802561396" epsilon="0.0001" />
+    <Reference name="lr3x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr3y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr4idx" equals="4" epsilon="0" />
+    <Reference name="lr4len" equals="35.92047317437663" epsilon="0.00001" />
+    <Reference name="lr4deflection" equals="0.00031666193848575947" epsilon="0.0001" />
+    <Reference name="lr4glow" equals="0.37832562968807587" epsilon="0.0001" />
+    <Reference name="lr4x16" equals="240.00031681655858" epsilon="0.0001" />
+    <Reference name="lr4y16" equals="33.000000001675005" epsilon="0.0001" />
+    <Reference name="lr5idx" equals="5" epsilon="0" />
+    <Reference name="lr5len" equals="30" epsilon="0.00001" />
+    <Reference name="lr5deflection" equals="-0.5633047946266487" epsilon="0.0001" />
+    <Reference name="lr5glow" equals="0.850441204540231" epsilon="0.0001" />
+    <Reference name="lr5x16" equals="239.4364201542041" epsilon="0.0001" />
+    <Reference name="lr5y16" equals="33.006347210372695" epsilon="0.0001" />
+    <Reference name="lr6idx" equals="6" epsilon="0" />
+    <Reference name="lr6len" equals="35.92047317437663" epsilon="0.00001" />
+    <Reference name="lr6deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr6glow" equals="0" epsilon="0.0001" />
+    <Reference name="lr6x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr6y16" equals="33" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="fixture-8-a" mode="AMBIENT" time="00:00:05.200" date="2026-01-31">
+    <Set name="DAY_OF_WEEK" type="number" value="7" />
+    <Set name="DAY" type="number" value="31" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[starts-with(@name,'Reed_')]" count="60" />
+    <Visible select="//Group[starts-with(@name,'Moving_')]" count="0" />
+    <Visible select="//Group[@name='Plectrum']" count="0" />
+    <Visible select="//Group[@name='Jaw_l' or @name='Jaw_r']" count="2" />
+    <Visible select="//Group[@name='MinuteHand']" count="1" />
+    <Reference name="ahour" equals="0" epsilon="0.00001" />
+    <Reference name="along" equals="0" epsilon="0.00001" />
+    <Reference name="aopen" equals="1" epsilon="0.00001" />
+    <Reference name="asite" equals="0" epsilon="0" />
+    <Resources select="//Group[@name='DateStamp']//Image" equals="pluck_calendar_7_31" />
+    <Visible select="//Group[@name='Side']" count="0" />
+  </Scenario>
+  <Scenario id="fixture-9-l" mode="ACTIVE" time="00:00:09.990" date="2026-11-01">
+    <Set name="DAY_OF_WEEK" type="number" value="1" />
+    <Set name="DAY" type="number" value="1" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[starts-with(@name,'Reed_')]" count="53" />
+    <Visible select="//Group[starts-with(@name,'Moving_')]" count="7" />
+    <Visible select="//Group[@name='Plectrum']" count="1" />
+    <Visible select="//Group[@name='Jaw_l' or @name='Jaw_r']" count="2" />
+    <Visible select="//Group[@name='MinuteHand']" count="1" />
+    <Reference name="lhour" equals="0.0014529866022852795" epsilon="0.00001" />
+    <Reference name="llong" equals="0.017435839227423353" epsilon="0.00001" />
+    <Reference name="lopen" equals="0.998543569640801" epsilon="0.00001" />
+    <Reference name="lsite" equals="0" epsilon="0" />
+    <Resources select="//Group[@name='DateStamp']//Image" equals="pluck_calendar_1_1" />
+    <Visible select="//Group[@name='Side']" count="0" />
+    <Reference name="lr0idx" equals="4" epsilon="0" />
+    <Reference name="lr0len" equals="35.92047317437663" epsilon="0.00001" />
+    <Reference name="lr0deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr0glow" equals="0" epsilon="0.0001" />
+    <Reference name="lr0x8" equals="240" epsilon="0.0001" />
+    <Reference name="lr0y8" equals="50.96023658718832" epsilon="0.0001" />
+    <Reference name="lr0x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr0y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr1idx" equals="5" epsilon="0" />
+    <Reference name="lr1len" equals="30" epsilon="0.00001" />
+    <Reference name="lr1deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr1glow" equals="0.000005234092550477078" epsilon="0.0001" />
+    <Reference name="lr1x8" equals="240" epsilon="0.0001" />
+    <Reference name="lr1y8" equals="48" epsilon="0.0001" />
+    <Reference name="lr1x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr1y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr2idx" equals="6" epsilon="0" />
+    <Reference name="lr2len" equals="35.92047317437663" epsilon="0.00001" />
+    <Reference name="lr2deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr2glow" equals="0.03948241089678644" epsilon="0.0001" />
+    <Reference name="lr2x8" equals="240" epsilon="0.0001" />
+    <Reference name="lr2y8" equals="50.96023658718832" epsilon="0.0001" />
+    <Reference name="lr2x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr2y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr3idx" equals="7" epsilon="0" />
+    <Reference name="lr3len" equals="51.420473174376625" epsilon="0.00001" />
+    <Reference name="lr3deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr3glow" equals="0.08875282678812839" epsilon="0.0001" />
+    <Reference name="lr3x8" equals="240" epsilon="0.0001" />
+    <Reference name="lr3y8" equals="58.71023658718832" epsilon="0.0001" />
+    <Reference name="lr3x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr3y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr4idx" equals="8" epsilon="0" />
+    <Reference name="lr4len" equals="70.57952682562336" epsilon="0.00001" />
+    <Reference name="lr4deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr4glow" equals="0.1995081881771473" epsilon="0.0001" />
+    <Reference name="lr4x8" equals="240" epsilon="0.0001" />
+    <Reference name="lr4y8" equals="68.28976341281168" epsilon="0.0001" />
+    <Reference name="lr4x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr4y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr5idx" equals="9" epsilon="0" />
+    <Reference name="lr5len" equals="86.07952682562336" epsilon="0.00001" />
+    <Reference name="lr5deflection" equals="-0.03254104430603016" epsilon="0.0001" />
+    <Reference name="lr5glow" equals="0.4484760496107618" epsilon="0.0001" />
+    <Reference name="lr5x8" equals="239.98982297906346" epsilon="0.0001" />
+    <Reference name="lr5y8" equals="76.03976493753069" epsilon="0.0001" />
+    <Reference name="lr5x16" equals="239.96744306651217" epsilon="0.0001" />
+    <Reference name="lr5y16" equals="33.000007380992116" epsilon="0.0001" />
+    <Reference name="lr6idx" equals="10" epsilon="0" />
+    <Reference name="lr6len" equals="92" epsilon="0.00001" />
+    <Reference name="lr6deflection" equals="11.2832301069025" epsilon="0.0001" />
+    <Reference name="lr6glow" equals="0.9989474774362102" epsilon="0.0001" />
+    <Reference name="lr6x8" equals="243.52876410325734" epsilon="0.0001" />
+    <Reference name="lr6y8" equals="79.17204025043549" epsilon="0.0001" />
+    <Reference name="lr6x16" equals="251.28873949660314" epsilon="0.0001" />
+    <Reference name="lr6y16" equals="33.83572145981802" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="fixture-9-a" mode="AMBIENT" time="00:00:09.990" date="2026-11-01">
+    <Set name="DAY_OF_WEEK" type="number" value="1" />
+    <Set name="DAY" type="number" value="1" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[starts-with(@name,'Reed_')]" count="60" />
+    <Visible select="//Group[starts-with(@name,'Moving_')]" count="0" />
+    <Visible select="//Group[@name='Plectrum']" count="0" />
+    <Visible select="//Group[@name='Jaw_l' or @name='Jaw_r']" count="2" />
+    <Visible select="//Group[@name='MinuteHand']" count="1" />
+    <Reference name="ahour" equals="0" epsilon="0.00001" />
+    <Reference name="along" equals="0" epsilon="0.00001" />
+    <Reference name="aopen" equals="1" epsilon="0.00001" />
+    <Reference name="asite" equals="0" epsilon="0" />
+    <Resources select="//Group[@name='DateStamp']//Image" equals="pluck_calendar_1_1" />
+    <Visible select="//Group[@name='Side']" count="0" />
+  </Scenario>
+  <Scenario id="fixture-10-l" mode="ACTIVE" time="00:00:14.001" date="2026-12-29">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[starts-with(@name,'Reed_')]" count="53" />
+    <Visible select="//Group[starts-with(@name,'Moving_')]" count="7" />
+    <Visible select="//Group[@name='Plectrum']" count="1" />
+    <Visible select="//Group[@name='Jaw_l' or @name='Jaw_r']" count="2" />
+    <Visible select="//Group[@name='MinuteHand']" count="1" />
+    <Reference name="lhour" equals="0.002036362904764384" epsilon="0.00001" />
+    <Reference name="llong" equals="0.024436354857172608" epsilon="0.00001" />
+    <Reference name="lopen" equals="0.9971565232835042" epsilon="0.00001" />
+    <Reference name="lsite" equals="0" epsilon="0" />
+    <Resources select="//Group[@name='DateStamp']//Image" equals="pluck_calendar_3_29" />
+    <Visible select="//Group[@name='Side']" count="0" />
+    <Reference name="lr0idx" equals="9" epsilon="0" />
+    <Reference name="lr0len" equals="86.07952682562336" epsilon="0.00001" />
+    <Reference name="lr0deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr0glow" equals="0" epsilon="0.0001" />
+    <Reference name="lr0x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr0y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr1idx" equals="10" epsilon="0" />
+    <Reference name="lr1len" equals="92" epsilon="0.00001" />
+    <Reference name="lr1deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr1glow" equals="0.03913206786991315" epsilon="0.0001" />
+    <Reference name="lr1x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr1y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr2idx" equals="11" epsilon="0" />
+    <Reference name="lr2len" equals="86.07952682562339" epsilon="0.00001" />
+    <Reference name="lr2deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr2glow" equals="0.08796555162066726" epsilon="0.0001" />
+    <Reference name="lr2x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr2y16" equals="33.00000000000003" epsilon="0.0001" />
+    <Reference name="lr3idx" equals="12" epsilon="0" />
+    <Reference name="lr3len" equals="70.57952682562338" epsilon="0.00001" />
+    <Reference name="lr3deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr3glow" equals="0.19773846604049936" epsilon="0.0001" />
+    <Reference name="lr3x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr3y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr4idx" equals="13" epsilon="0" />
+    <Reference name="lr4len" equals="51.42047317437664" epsilon="0.00001" />
+    <Reference name="lr4deflection" equals="0.02946898036303055" epsilon="0.0001" />
+    <Reference name="lr4glow" equals="0.4444978770855928" epsilon="0.0001" />
+    <Reference name="lr4x16" equals="240.0294833695136" epsilon="0.0001" />
+    <Reference name="lr4y16" equals="33.00001013318155" epsilon="0.0001" />
+    <Reference name="lr5idx" equals="14" epsilon="0" />
+    <Reference name="lr5len" equals="35.92047317437664" epsilon="0.00001" />
+    <Reference name="lr5deflection" equals="10.186179700827305" epsilon="0.0001" />
+    <Reference name="lr5glow" equals="0.9991903279614406" epsilon="0.0001" />
+    <Reference name="lr5x16" equals="250.19115342138434" epsilon="0.0001" />
+    <Reference name="lr5y16" equals="34.797908329996545" epsilon="0.0001" />
+    <Reference name="lr6idx" equals="15" epsilon="0" />
+    <Reference name="lr6len" equals="30" epsilon="0.00001" />
+    <Reference name="lr6deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr6glow" equals="0" epsilon="0.0001" />
+    <Reference name="lr6x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr6y16" equals="33" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="fixture-10-a" mode="AMBIENT" time="00:00:14.001" date="2026-12-29">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[starts-with(@name,'Reed_')]" count="60" />
+    <Visible select="//Group[starts-with(@name,'Moving_')]" count="0" />
+    <Visible select="//Group[@name='Plectrum']" count="0" />
+    <Visible select="//Group[@name='Jaw_l' or @name='Jaw_r']" count="2" />
+    <Visible select="//Group[@name='MinuteHand']" count="1" />
+    <Reference name="ahour" equals="0" epsilon="0.00001" />
+    <Reference name="along" equals="0" epsilon="0.00001" />
+    <Reference name="aopen" equals="1" epsilon="0.00001" />
+    <Reference name="asite" equals="0" epsilon="0" />
+    <Resources select="//Group[@name='DateStamp']//Image" equals="pluck_calendar_3_29" />
+    <Visible select="//Group[@name='Side']" count="0" />
+  </Scenario>
+  <Scenario id="fixture-11-l" mode="ACTIVE" time="00:00:19.990" date="2026-01-31">
+    <Set name="DAY_OF_WEEK" type="number" value="7" />
+    <Set name="DAY" type="number" value="31" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[starts-with(@name,'Reed_')]" count="53" />
+    <Visible select="//Group[starts-with(@name,'Moving_')]" count="7" />
+    <Visible select="//Group[@name='Plectrum']" count="1" />
+    <Visible select="//Group[@name='Jaw_l' or @name='Jaw_r']" count="2" />
+    <Visible select="//Group[@name='MinuteHand']" count="1" />
+    <Reference name="lhour" equals="0.002907427645613887" epsilon="0.00001" />
+    <Reference name="llong" equals="0.034889131747366645" epsilon="0.00001" />
+    <Reference name="lopen" equals="0.9942561303910387" epsilon="0.00001" />
+    <Reference name="lsite" equals="0" epsilon="0" />
+    <Resources select="//Group[@name='DateStamp']//Image" equals="pluck_calendar_7_31" />
+    <Visible select="//Group[@name='Side']" count="0" />
+    <Reference name="lr0idx" equals="14" epsilon="0" />
+    <Reference name="lr0len" equals="35.92047317437664" epsilon="0.00001" />
+    <Reference name="lr0deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr0glow" equals="0" epsilon="0.0001" />
+    <Reference name="lr0x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr0y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr1idx" equals="15" epsilon="0" />
+    <Reference name="lr1len" equals="30" epsilon="0.00001" />
+    <Reference name="lr1deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr1glow" equals="0.0000052340925504927376" epsilon="0.0001" />
+    <Reference name="lr1x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr1y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr2idx" equals="16" epsilon="0" />
+    <Reference name="lr2len" equals="35.920473174376625" epsilon="0.00001" />
+    <Reference name="lr2deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr2glow" equals="0.0394824108967869" epsilon="0.0001" />
+    <Reference name="lr2x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr2y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr3idx" equals="17" epsilon="0" />
+    <Reference name="lr3len" equals="51.42047317437661" epsilon="0.00001" />
+    <Reference name="lr3deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr3glow" equals="0.0887528267881294" epsilon="0.0001" />
+    <Reference name="lr3x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr3y16" equals="32.99999999999997" epsilon="0.0001" />
+    <Reference name="lr4idx" equals="18" epsilon="0" />
+    <Reference name="lr4len" equals="70.57952682562336" epsilon="0.00001" />
+    <Reference name="lr4deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr4glow" equals="0.1995081881771496" epsilon="0.0001" />
+    <Reference name="lr4x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr4y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr5idx" equals="19" epsilon="0" />
+    <Reference name="lr5len" equals="86.07952682562336" epsilon="0.00001" />
+    <Reference name="lr5deflection" equals="-0.03254104430598402" epsilon="0.0001" />
+    <Reference name="lr5glow" equals="0.4484760496107669" epsilon="0.0001" />
+    <Reference name="lr5x16" equals="239.96744306651223" epsilon="0.0001" />
+    <Reference name="lr5y16" equals="33.000007380992116" epsilon="0.0001" />
+    <Reference name="lr6idx" equals="20" epsilon="0" />
+    <Reference name="lr6len" equals="92" epsilon="0.00001" />
+    <Reference name="lr6deflection" equals="11.283230106902193" epsilon="0.0001" />
+    <Reference name="lr6glow" equals="0.9989474774362072" epsilon="0.0001" />
+    <Reference name="lr6x16" equals="251.28873949660283" epsilon="0.0001" />
+    <Reference name="lr6y16" equals="33.83572145981802" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="fixture-11-a" mode="AMBIENT" time="00:00:19.990" date="2026-01-31">
+    <Set name="DAY_OF_WEEK" type="number" value="7" />
+    <Set name="DAY" type="number" value="31" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[starts-with(@name,'Reed_')]" count="60" />
+    <Visible select="//Group[starts-with(@name,'Moving_')]" count="0" />
+    <Visible select="//Group[@name='Plectrum']" count="0" />
+    <Visible select="//Group[@name='Jaw_l' or @name='Jaw_r']" count="2" />
+    <Visible select="//Group[@name='MinuteHand']" count="1" />
+    <Reference name="ahour" equals="0" epsilon="0.00001" />
+    <Reference name="along" equals="0" epsilon="0.00001" />
+    <Reference name="aopen" equals="1" epsilon="0.00001" />
+    <Reference name="asite" equals="0" epsilon="0" />
+    <Resources select="//Group[@name='DateStamp']//Image" equals="pluck_calendar_7_31" />
+    <Visible select="//Group[@name='Side']" count="0" />
+  </Scenario>
+  <Scenario id="fixture-12-l" mode="ACTIVE" time="00:00:28.300" date="2026-11-01">
+    <Set name="DAY_OF_WEEK" type="number" value="1" />
+    <Set name="DAY" type="number" value="1" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[starts-with(@name,'Reed_')]" count="53" />
+    <Visible select="//Group[starts-with(@name,'Moving_')]" count="7" />
+    <Visible select="//Group[@name='Plectrum']" count="1" />
+    <Visible select="//Group[@name='Jaw_l' or @name='Jaw_r']" count="2" />
+    <Visible select="//Group[@name='MinuteHand']" count="1" />
+    <Reference name="lhour" equals="0.004116068152619961" epsilon="0.00001" />
+    <Reference name="llong" equals="0.049392817831439534" epsilon="0.00001" />
+    <Reference name="lopen" equals="0.9886340118569981" epsilon="0.00001" />
+    <Reference name="lsite" equals="0" epsilon="0" />
+    <Resources select="//Group[@name='DateStamp']//Image" equals="pluck_calendar_1_1" />
+    <Visible select="//Group[@name='Side']" count="0" />
+    <Reference name="lr0idx" equals="23" epsilon="0" />
+    <Reference name="lr0len" equals="51.420473174376646" epsilon="0.00001" />
+    <Reference name="lr0deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr0glow" equals="0" epsilon="0.0001" />
+    <Reference name="lr0x8" equals="240" epsilon="0.0001" />
+    <Reference name="lr0y8" equals="58.71023658718832" epsilon="0.0001" />
+    <Reference name="lr0x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr0y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr1idx" equals="24" epsilon="0" />
+    <Reference name="lr1len" equals="35.92047317437664" epsilon="0.00001" />
+    <Reference name="lr1deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr1glow" equals="0.02408065979886702" epsilon="0.0001" />
+    <Reference name="lr1x8" equals="240" epsilon="0.0001" />
+    <Reference name="lr1y8" equals="50.96023658718832" epsilon="0.0001" />
+    <Reference name="lr1x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr1y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr2idx" equals="25" epsilon="0" />
+    <Reference name="lr2len" equals="30" epsilon="0.00001" />
+    <Reference name="lr2deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr2glow" equals="0.06904477995703057" epsilon="0.0001" />
+    <Reference name="lr2x8" equals="240" epsilon="0.0001" />
+    <Reference name="lr2y8" equals="48" epsilon="0.0001" />
+    <Reference name="lr2x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr2y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr3idx" equals="26" epsilon="0" />
+    <Reference name="lr3len" equals="35.92047317437662" epsilon="0.00001" />
+    <Reference name="lr3deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr3glow" equals="0.15520631230372856" epsilon="0.0001" />
+    <Reference name="lr3x8" equals="240" epsilon="0.0001" />
+    <Reference name="lr3y8" equals="50.96023658718829" epsilon="0.0001" />
+    <Reference name="lr3x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr3y16" equals="32.99999999999997" epsilon="0.0001" />
+    <Reference name="lr4idx" equals="27" epsilon="0" />
+    <Reference name="lr4len" equals="51.42047317437661" epsilon="0.00001" />
+    <Reference name="lr4deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr4glow" equals="0.34888950901015414" epsilon="0.0001" />
+    <Reference name="lr4x8" equals="240" epsilon="0.0001" />
+    <Reference name="lr4y8" equals="58.71023658718829" epsilon="0.0001" />
+    <Reference name="lr4x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr4y16" equals="32.99999999999997" epsilon="0.0001" />
+    <Reference name="lr5idx" equals="28" epsilon="0" />
+    <Reference name="lr5len" equals="70.57952682562335" epsilon="0.00001" />
+    <Reference name="lr5deflection" equals="-1.4244412375682745" epsilon="0.0001" />
+    <Reference name="lr5glow" equals="0.7842715137715582" epsilon="0.0001" />
+    <Reference name="lr5x8" equals="239.5545143492859" epsilon="0.0001" />
+    <Reference name="lr5y8" equals="68.29332687955107" epsilon="0.0001" />
+    <Reference name="lr5x16" equals="238.5748632344837" epsilon="0.0001" />
+    <Reference name="lr5y16" equals="33.01725193372215" epsilon="0.0001" />
+    <Reference name="lr6idx" equals="29" epsilon="0" />
+    <Reference name="lr6len" equals="86.07952682562336" epsilon="0.00001" />
+    <Reference name="lr6deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr6glow" equals="0" epsilon="0.0001" />
+    <Reference name="lr6x8" equals="240" epsilon="0.0001" />
+    <Reference name="lr6y8" equals="76.03976341281168" epsilon="0.0001" />
+    <Reference name="lr6x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr6y16" equals="33" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="fixture-12-a" mode="AMBIENT" time="00:00:28.300" date="2026-11-01">
+    <Set name="DAY_OF_WEEK" type="number" value="1" />
+    <Set name="DAY" type="number" value="1" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[starts-with(@name,'Reed_')]" count="60" />
+    <Visible select="//Group[starts-with(@name,'Moving_')]" count="0" />
+    <Visible select="//Group[@name='Plectrum']" count="0" />
+    <Visible select="//Group[@name='Jaw_l' or @name='Jaw_r']" count="2" />
+    <Visible select="//Group[@name='MinuteHand']" count="1" />
+    <Reference name="ahour" equals="0" epsilon="0.00001" />
+    <Reference name="along" equals="0" epsilon="0.00001" />
+    <Reference name="aopen" equals="1" epsilon="0.00001" />
+    <Reference name="asite" equals="0" epsilon="0" />
+    <Resources select="//Group[@name='DateStamp']//Image" equals="pluck_calendar_1_1" />
+    <Visible select="//Group[@name='Side']" count="0" />
+  </Scenario>
+  <Scenario id="fixture-13-l" mode="ACTIVE" time="00:00:59.999" date="2026-12-29">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[starts-with(@name,'Reed_')]" count="53" />
+    <Visible select="//Group[starts-with(@name,'Moving_')]" count="7" />
+    <Visible select="//Group[@name='Plectrum']" count="1" />
+    <Visible select="//Group[@name='Jaw_l' or @name='Jaw_r']" count="2" />
+    <Visible select="//Group[@name='MinuteHand']" count="1" />
+    <Reference name="lhour" equals="0.008726500815867315" epsilon="0.00001" />
+    <Reference name="llong" equals="0.10471800979040778" epsilon="0.00001" />
+    <Reference name="lopen" equals="0.95141558364447" epsilon="0.00001" />
+    <Reference name="lsite" equals="0" epsilon="0" />
+    <Resources select="//Group[@name='DateStamp']//Image" equals="pluck_calendar_3_29" />
+    <Visible select="//Group[@name='Side']" count="0" />
+    <Reference name="lr0idx" equals="54" epsilon="0" />
+    <Reference name="lr0len" equals="35.92047317437665" epsilon="0.00001" />
+    <Reference name="lr0deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr0glow" equals="0" epsilon="0.0001" />
+    <Reference name="lr0x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr0y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr1idx" equals="55" epsilon="0" />
+    <Reference name="lr1len" equals="30" epsilon="0.00001" />
+    <Reference name="lr1deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr1glow" equals="5.227460445530991e-8" epsilon="0.0001" />
+    <Reference name="lr1x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr1y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr2idx" equals="56" epsilon="0" />
+    <Reference name="lr2len" equals="35.9204731743766" epsilon="0.00001" />
+    <Reference name="lr2deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr2glow" equals="0.03919563070520277" epsilon="0.0001" />
+    <Reference name="lr2x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr2y16" equals="32.99999999999997" epsilon="0.0001" />
+    <Reference name="lr3idx" equals="57" epsilon="0" />
+    <Reference name="lr3len" equals="51.42047317437648" epsilon="0.00001" />
+    <Reference name="lr3deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr3glow" equals="0.08810817130504686" epsilon="0.0001" />
+    <Reference name="lr3x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr3y16" equals="32.99999999999983" epsilon="0.0001" />
+    <Reference name="lr4idx" equals="58" epsilon="0" />
+    <Reference name="lr4len" equals="70.57952682562333" epsilon="0.00001" />
+    <Reference name="lr4deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr4glow" equals="0.19805906196807355" epsilon="0.0001" />
+    <Reference name="lr4x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr4y16" equals="32.99999999999997" epsilon="0.0001" />
+    <Reference name="lr5idx" equals="59" epsilon="0" />
+    <Reference name="lr5len" equals="86.07952682562328" epsilon="0.00001" />
+    <Reference name="lr5deflection" equals="-0.058728596566400816" epsilon="0.0001" />
+    <Reference name="lr5glow" equals="0.44521854723168264" epsilon="0.0001" />
+    <Reference name="lr5x16" equals="239.94124272736104" epsilon="0.0001" />
+    <Reference name="lr5y16" equals="33.0000240409195" epsilon="0.0001" />
+    <Reference name="lr6idx" equals="0" epsilon="0" />
+    <Reference name="lr6len" equals="92" epsilon="0.00001" />
+    <Reference name="lr6deflection" equals="11.478323010690128" epsilon="0.0001" />
+    <Reference name="lr6glow" equals="0.9999893542219582" epsilon="0.0001" />
+    <Reference name="lr6x16" equals="251.4839276605977" epsilon="0.0001" />
+    <Reference name="lr6y16" equals="33.86507037177384" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="fixture-13-a" mode="AMBIENT" time="00:00:59.999" date="2026-12-29">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[starts-with(@name,'Reed_')]" count="60" />
+    <Visible select="//Group[starts-with(@name,'Moving_')]" count="0" />
+    <Visible select="//Group[@name='Plectrum']" count="0" />
+    <Visible select="//Group[@name='Jaw_l' or @name='Jaw_r']" count="2" />
+    <Visible select="//Group[@name='MinuteHand']" count="1" />
+    <Reference name="ahour" equals="0" epsilon="0.00001" />
+    <Reference name="along" equals="0" epsilon="0.00001" />
+    <Reference name="aopen" equals="1" epsilon="0.00001" />
+    <Reference name="asite" equals="0" epsilon="0" />
+    <Resources select="//Group[@name='DateStamp']//Image" equals="pluck_calendar_3_29" />
+    <Visible select="//Group[@name='Side']" count="0" />
+  </Scenario>
+  <Scenario id="fixture-14-l" mode="ACTIVE" time="00:01:00.000" date="2026-01-31">
+    <Set name="DAY_OF_WEEK" type="number" value="7" />
+    <Set name="DAY" type="number" value="31" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[starts-with(@name,'Reed_')]" count="53" />
+    <Visible select="//Group[starts-with(@name,'Moving_')]" count="7" />
+    <Visible select="//Group[@name='Plectrum']" count="1" />
+    <Visible select="//Group[@name='Jaw_l' or @name='Jaw_r']" count="2" />
+    <Visible select="//Group[@name='MinuteHand']" count="1" />
+    <Reference name="lhour" equals="0.008726646259971648" epsilon="0.00001" />
+    <Reference name="llong" equals="0.10471975511965977" epsilon="0.00001" />
+    <Reference name="lopen" equals="0.951414043118769" epsilon="0.00001" />
+    <Reference name="lsite" equals="0" epsilon="0" />
+    <Resources select="//Group[@name='DateStamp']//Image" equals="pluck_calendar_7_31" />
+    <Visible select="//Group[@name='Side']" count="0" />
+    <Reference name="lr0idx" equals="55" epsilon="0" />
+    <Reference name="lr0len" equals="30" epsilon="0.00001" />
+    <Reference name="lr0deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr0glow" equals="0" epsilon="0.0001" />
+    <Reference name="lr0x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr0y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr1idx" equals="56" epsilon="0" />
+    <Reference name="lr1len" equals="35.9204731743766" epsilon="0.00001" />
+    <Reference name="lr1deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr1glow" equals="0.039163895098987066" epsilon="0.0001" />
+    <Reference name="lr1x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr1y16" equals="32.99999999999997" epsilon="0.0001" />
+    <Reference name="lr2idx" equals="57" epsilon="0" />
+    <Reference name="lr2len" equals="51.42047317437648" epsilon="0.00001" />
+    <Reference name="lr2deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr2glow" equals="0.08803683258237255" epsilon="0.0001" />
+    <Reference name="lr2x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr2y16" equals="32.99999999999983" epsilon="0.0001" />
+    <Reference name="lr3idx" equals="58" epsilon="0" />
+    <Reference name="lr3len" equals="70.57952682562333" epsilon="0.00001" />
+    <Reference name="lr3deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr3glow" equals="0.19789869908361465" epsilon="0.0001" />
+    <Reference name="lr3x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr3y16" equals="32.99999999999997" epsilon="0.0001" />
+    <Reference name="lr4idx" equals="59" epsilon="0" />
+    <Reference name="lr4len" equals="86.07952682562328" epsilon="0.00001" />
+    <Reference name="lr4deflection" equals="-0.06121747999236817" epsilon="0.0001" />
+    <Reference name="lr4glow" equals="0.4448580662229411" epsilon="0.0001" />
+    <Reference name="lr4x16" equals="239.93875262865998" epsilon="0.0001" />
+    <Reference name="lr4y16" equals="33.000026121777836" epsilon="0.0001" />
+    <Reference name="lr5idx" equals="0" epsilon="0" />
+    <Reference name="lr5len" equals="92" epsilon="0.00001" />
+    <Reference name="lr5deflection" equals="11.5" epsilon="0.0001" />
+    <Reference name="lr5glow" equals="1" epsilon="0.0001" />
+    <Reference name="lr5x16" equals="251.505615234375" epsilon="0.0001" />
+    <Reference name="lr5y16" equals="33.86836326727209" epsilon="0.0001" />
+    <Reference name="lr6idx" equals="1" epsilon="0" />
+    <Reference name="lr6len" equals="86.07952682562336" epsilon="0.00001" />
+    <Reference name="lr6deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr6glow" equals="0" epsilon="0.0001" />
+    <Reference name="lr6x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr6y16" equals="33" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="fixture-14-a" mode="AMBIENT" time="00:01:00.000" date="2026-01-31">
+    <Set name="DAY_OF_WEEK" type="number" value="7" />
+    <Set name="DAY" type="number" value="31" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[starts-with(@name,'Reed_')]" count="60" />
+    <Visible select="//Group[starts-with(@name,'Moving_')]" count="0" />
+    <Visible select="//Group[@name='Plectrum']" count="0" />
+    <Visible select="//Group[@name='Jaw_l' or @name='Jaw_r']" count="2" />
+    <Visible select="//Group[@name='MinuteHand']" count="1" />
+    <Reference name="ahour" equals="0.008726646259971648" epsilon="0.00001" />
+    <Reference name="along" equals="0.10471975511965977" epsilon="0.00001" />
+    <Reference name="aopen" equals="0.951414043118769" epsilon="0.00001" />
+    <Reference name="asite" equals="0" epsilon="0" />
+    <Resources select="//Group[@name='DateStamp']//Image" equals="pluck_calendar_7_31" />
+    <Visible select="//Group[@name='Side']" count="0" />
+  </Scenario>
+  <Scenario id="fixture-15-l" mode="ACTIVE" time="01:00:00.000" date="2026-11-01">
+    <Set name="DAY_OF_WEEK" type="number" value="1" />
+    <Set name="DAY" type="number" value="1" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[starts-with(@name,'Reed_')]" count="53" />
+    <Visible select="//Group[starts-with(@name,'Moving_')]" count="7" />
+    <Visible select="//Group[@name='Plectrum']" count="1" />
+    <Visible select="//Group[@name='Jaw_l' or @name='Jaw_r']" count="2" />
+    <Visible select="//Group[@name='MinuteHand']" count="1" />
+    <Reference name="lhour" equals="0.5235987755982988" epsilon="0.00001" />
+    <Reference name="llong" equals="0" epsilon="0.00001" />
+    <Reference name="lopen" equals="0.18263162932382537" epsilon="0.00001" />
+    <Reference name="lsite" equals="0" epsilon="0" />
+    <Resources select="//Group[@name='DateStamp']//Image" equals="pluck_calendar_1_1" />
+    <Visible select="//Group[@name='Side']" count="0" />
+    <Reference name="lr0idx" equals="55" epsilon="0" />
+    <Reference name="lr0len" equals="30" epsilon="0.00001" />
+    <Reference name="lr0deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr0glow" equals="0" epsilon="0.0001" />
+    <Reference name="lr0x8" equals="240" epsilon="0.0001" />
+    <Reference name="lr0y8" equals="48" epsilon="0.0001" />
+    <Reference name="lr0x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr0y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr1idx" equals="56" epsilon="0" />
+    <Reference name="lr1len" equals="35.9204731743766" epsilon="0.00001" />
+    <Reference name="lr1deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr1glow" equals="0.039163895098987066" epsilon="0.0001" />
+    <Reference name="lr1x8" equals="240" epsilon="0.0001" />
+    <Reference name="lr1y8" equals="50.96023658718829" epsilon="0.0001" />
+    <Reference name="lr1x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr1y16" equals="32.99999999999997" epsilon="0.0001" />
+    <Reference name="lr2idx" equals="57" epsilon="0" />
+    <Reference name="lr2len" equals="51.42047317437648" epsilon="0.00001" />
+    <Reference name="lr2deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr2glow" equals="0.08803683258237255" epsilon="0.0001" />
+    <Reference name="lr2x8" equals="240" epsilon="0.0001" />
+    <Reference name="lr2y8" equals="58.71023658718815" epsilon="0.0001" />
+    <Reference name="lr2x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr2y16" equals="32.99999999999983" epsilon="0.0001" />
+    <Reference name="lr3idx" equals="58" epsilon="0" />
+    <Reference name="lr3len" equals="70.57952682562333" epsilon="0.00001" />
+    <Reference name="lr3deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr3glow" equals="0.19789869908361465" epsilon="0.0001" />
+    <Reference name="lr3x8" equals="240" epsilon="0.0001" />
+    <Reference name="lr3y8" equals="68.28976341281165" epsilon="0.0001" />
+    <Reference name="lr3x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr3y16" equals="32.99999999999997" epsilon="0.0001" />
+    <Reference name="lr4idx" equals="59" epsilon="0" />
+    <Reference name="lr4len" equals="86.07952682562328" epsilon="0.00001" />
+    <Reference name="lr4deflection" equals="-0.06121747999236817" epsilon="0.0001" />
+    <Reference name="lr4glow" equals="0.4448580662229411" epsilon="0.0001" />
+    <Reference name="lr4x8" equals="239.98085459182855" epsilon="0.0001" />
+    <Reference name="lr4y8" equals="76.03976880888413" epsilon="0.0001" />
+    <Reference name="lr4x16" equals="239.93875262865998" epsilon="0.0001" />
+    <Reference name="lr4y16" equals="33.000026121777836" epsilon="0.0001" />
+    <Reference name="lr5idx" equals="0" epsilon="0" />
+    <Reference name="lr5len" equals="92" epsilon="0.00001" />
+    <Reference name="lr5deflection" equals="11.5" epsilon="0.0001" />
+    <Reference name="lr5glow" equals="1" epsilon="0.0001" />
+    <Reference name="lr5x8" equals="243.5965576171875" epsilon="0.0001" />
+    <Reference name="lr5y8" equals="79.1787353789868" epsilon="0.0001" />
+    <Reference name="lr5x16" equals="251.505615234375" epsilon="0.0001" />
+    <Reference name="lr5y16" equals="33.86836326727209" epsilon="0.0001" />
+    <Reference name="lr6idx" equals="1" epsilon="0" />
+    <Reference name="lr6len" equals="86.07952682562336" epsilon="0.00001" />
+    <Reference name="lr6deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr6glow" equals="0" epsilon="0.0001" />
+    <Reference name="lr6x8" equals="240" epsilon="0.0001" />
+    <Reference name="lr6y8" equals="76.03976341281168" epsilon="0.0001" />
+    <Reference name="lr6x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr6y16" equals="33" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="fixture-15-a" mode="AMBIENT" time="01:00:00.000" date="2026-11-01">
+    <Set name="DAY_OF_WEEK" type="number" value="1" />
+    <Set name="DAY" type="number" value="1" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[starts-with(@name,'Reed_')]" count="60" />
+    <Visible select="//Group[starts-with(@name,'Moving_')]" count="0" />
+    <Visible select="//Group[@name='Plectrum']" count="0" />
+    <Visible select="//Group[@name='Jaw_l' or @name='Jaw_r']" count="2" />
+    <Visible select="//Group[@name='MinuteHand']" count="1" />
+    <Reference name="ahour" equals="0.5235987755982988" epsilon="0.00001" />
+    <Reference name="along" equals="0" epsilon="0.00001" />
+    <Reference name="aopen" equals="0.18263162932382537" epsilon="0.00001" />
+    <Reference name="asite" equals="0" epsilon="0" />
+    <Resources select="//Group[@name='DateStamp']//Image" equals="pluck_calendar_1_1" />
+    <Visible select="//Group[@name='Side']" count="0" />
+  </Scenario>
+  <Scenario id="fixture-16-l" mode="ACTIVE" time="10:09:19.990" date="2026-12-29">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[starts-with(@name,'Reed_')]" count="53" />
+    <Visible select="//Group[starts-with(@name,'Moving_')]" count="7" />
+    <Visible select="//Group[@name='Plectrum']" count="1" />
+    <Visible select="//Group[@name='Jaw_l' or @name='Jaw_r']" count="2" />
+    <Visible select="//Group[@name='MinuteHand']" count="1" />
+    <Reference name="lhour" equals="5.317434999968347" epsilon="0.00001" />
+    <Reference name="llong" equals="0.977366927824301" epsilon="0.00001" />
+    <Reference name="lopen" equals="0" epsilon="0.00001" />
+    <Reference name="lsite" equals="0" epsilon="0" />
+    <Resources select="//Group[@name='DateStamp']//Image" equals="pluck_calendar_3_29" />
+    <Visible select="//Group[@name='Side']" count="0" />
+    <Reference name="lr0idx" equals="14" epsilon="0" />
+    <Reference name="lr0len" equals="35.92047317437664" epsilon="0.00001" />
+    <Reference name="lr0deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr0glow" equals="0" epsilon="0.0001" />
+    <Reference name="lr0x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr0y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr1idx" equals="15" epsilon="0" />
+    <Reference name="lr1len" equals="30" epsilon="0.00001" />
+    <Reference name="lr1deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr1glow" equals="0.0000052340925526210095" epsilon="0.0001" />
+    <Reference name="lr1x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr1y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr2idx" equals="16" epsilon="0" />
+    <Reference name="lr2len" equals="35.920473174376625" epsilon="0.00001" />
+    <Reference name="lr2deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr2glow" equals="0.03948241089685187" epsilon="0.0001" />
+    <Reference name="lr2x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr2y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr3idx" equals="17" epsilon="0" />
+    <Reference name="lr3len" equals="51.42047317437661" epsilon="0.00001" />
+    <Reference name="lr3deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr3glow" equals="0.08875282678827548" epsilon="0.0001" />
+    <Reference name="lr3x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr3y16" equals="32.99999999999997" epsilon="0.0001" />
+    <Reference name="lr4idx" equals="18" epsilon="0" />
+    <Reference name="lr4len" equals="70.57952682562336" epsilon="0.00001" />
+    <Reference name="lr4deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr4glow" equals="0.19950818817747798" epsilon="0.0001" />
+    <Reference name="lr4x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr4y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr5idx" equals="19" epsilon="0" />
+    <Reference name="lr5len" equals="86.07952682562336" epsilon="0.00001" />
+    <Reference name="lr5deflection" equals="-0.03254104429935021" epsilon="0.0001" />
+    <Reference name="lr5glow" equals="0.44847604961150517" epsilon="0.0001" />
+    <Reference name="lr5x16" equals="239.96744306651885" epsilon="0.0001" />
+    <Reference name="lr5y16" equals="33.000007380992116" epsilon="0.0001" />
+    <Reference name="lr6idx" equals="20" epsilon="0" />
+    <Reference name="lr6len" equals="92" epsilon="0.00001" />
+    <Reference name="lr6deflection" equals="11.283230106858142" epsilon="0.0001" />
+    <Reference name="lr6glow" equals="0.9989474774357822" epsilon="0.0001" />
+    <Reference name="lr6x16" equals="251.28873949655875" epsilon="0.0001" />
+    <Reference name="lr6y16" equals="33.83572145981134" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="fixture-16-a" mode="AMBIENT" time="10:09:19.990" date="2026-12-29">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[starts-with(@name,'Reed_')]" count="60" />
+    <Visible select="//Group[starts-with(@name,'Moving_')]" count="0" />
+    <Visible select="//Group[@name='Plectrum']" count="0" />
+    <Visible select="//Group[@name='Jaw_l' or @name='Jaw_r']" count="2" />
+    <Visible select="//Group[@name='MinuteHand']" count="1" />
+    <Reference name="ahour" equals="5.314527572322733" epsilon="0.00001" />
+    <Reference name="along" equals="0.9424777960769379" epsilon="0.00001" />
+    <Reference name="aopen" equals="0" epsilon="0.00001" />
+    <Reference name="asite" equals="0" epsilon="0" />
+    <Resources select="//Group[@name='DateStamp']//Image" equals="pluck_calendar_3_29" />
+    <Visible select="//Group[@name='Side']" count="0" />
+  </Scenario>
+  <Scenario id="fixture-17-l" mode="ACTIVE" time="10:54:32.727" date="2026-01-31">
+    <Set name="DAY_OF_WEEK" type="number" value="7" />
+    <Set name="DAY" type="number" value="31" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[starts-with(@name,'Reed_')]" count="53" />
+    <Visible select="//Group[starts-with(@name,'Moving_')]" count="7" />
+    <Visible select="//Group[@name='Plectrum']" count="1" />
+    <Visible select="//Group[@name='Jaw_l' or @name='Jaw_r']" count="2" />
+    <Visible select="//Group[@name='MinuteHand']" count="1" />
+    <Reference name="lhour" equals="5.711986603223958" epsilon="0.00001" />
+    <Reference name="llong" equals="5.711986166891644" epsilon="0.00001" />
+    <Reference name="lopen" equals="0.9999999999988988" epsilon="0.00001" />
+    <Reference name="lsite" equals="0" epsilon="0" />
+    <Resources select="//Group[@name='DateStamp']//Image" equals="pluck_calendar_7_31" />
+    <Visible select="//Group[@name='Side']" count="0" />
+    <Reference name="lr0idx" equals="27" epsilon="0" />
+    <Reference name="lr0len" equals="51.42047317437661" epsilon="0.00001" />
+    <Reference name="lr0deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr0glow" equals="0" epsilon="0.0001" />
+    <Reference name="lr0x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr0y16" equals="32.99999999999997" epsilon="0.0001" />
+    <Reference name="lr1idx" equals="28" epsilon="0" />
+    <Reference name="lr1len" equals="70.57952682562335" epsilon="0.00001" />
+    <Reference name="lr1deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr1glow" equals="0.003975051315903293" epsilon="0.0001" />
+    <Reference name="lr1x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr1y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr2idx" equals="29" epsilon="0" />
+    <Reference name="lr2len" equals="86.07952682562336" epsilon="0.00001" />
+    <Reference name="lr2deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr2glow" equals="0.048856394907680525" epsilon="0.0001" />
+    <Reference name="lr2x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr2y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr3idx" equals="30" epsilon="0" />
+    <Reference name="lr3len" equals="92" epsilon="0.00001" />
+    <Reference name="lr3deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr3glow" equals="0.10982468031319474" epsilon="0.0001" />
+    <Reference name="lr3x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr3y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr4idx" equals="31" epsilon="0" />
+    <Reference name="lr4len" equals="86.07952682562339" epsilon="0.00001" />
+    <Reference name="lr4deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr4glow" equals="0.2468757760102207" epsilon="0.0001" />
+    <Reference name="lr4x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr4y16" equals="33.00000000000003" epsilon="0.0001" />
+    <Reference name="lr5idx" equals="32" epsilon="0" />
+    <Reference name="lr5len" equals="70.57952682562339" epsilon="0.00001" />
+    <Reference name="lr5deflection" equals="0.2774849883194935" epsilon="0.0001" />
+    <Reference name="lr5glow" equals="0.5549540286103268" epsilon="0.0001" />
+    <Reference name="lr5x16" equals="240.27762047903644" epsilon="0.0001" />
+    <Reference name="lr5y16" equals="33.000654567945105" epsilon="0.0001" />
+    <Reference name="lr6idx" equals="33" epsilon="0" />
+    <Reference name="lr6len" equals="51.42047317437665" epsilon="0.00001" />
+    <Reference name="lr6deflection" equals="4.282181918410195" epsilon="0.0001" />
+    <Reference name="lr6glow" equals="0.3807634948640266" epsilon="0.0001" />
+    <Reference name="lr6x16" equals="244.28427282755004" epsilon="0.0001" />
+    <Reference name="lr6y16" equals="33.214606649328005" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="fixture-17-a" mode="AMBIENT" time="10:54:32.727" date="2026-01-31">
+    <Set name="DAY_OF_WEEK" type="number" value="7" />
+    <Set name="DAY" type="number" value="31" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[starts-with(@name,'Reed_')]" count="60" />
+    <Visible select="//Group[starts-with(@name,'Moving_')]" count="0" />
+    <Visible select="//Group[@name='Plectrum']" count="0" />
+    <Visible select="//Group[@name='Jaw_l' or @name='Jaw_r']" count="2" />
+    <Visible select="//Group[@name='MinuteHand']" count="1" />
+    <Reference name="ahour" equals="5.707226654021458" epsilon="0.00001" />
+    <Reference name="along" equals="5.654866776461628" epsilon="0.00001" />
+    <Reference name="aopen" equals="0.9849036900768214" epsilon="0.00001" />
+    <Reference name="asite" equals="0" epsilon="0" />
+    <Resources select="//Group[@name='DateStamp']//Image" equals="pluck_calendar_7_31" />
+    <Visible select="//Group[@name='Side']" count="0" />
+  </Scenario>
+  <Scenario id="fixture-18-l" mode="ACTIVE" time="10:54:20.727" date="2026-11-01">
+    <Set name="DAY_OF_WEEK" type="number" value="1" />
+    <Set name="DAY" type="number" value="1" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[starts-with(@name,'Reed_')]" count="53" />
+    <Visible select="//Group[starts-with(@name,'Moving_')]" count="7" />
+    <Visible select="//Group[@name='Plectrum']" count="1" />
+    <Visible select="//Group[@name='Jaw_l' or @name='Jaw_r']" count="2" />
+    <Visible select="//Group[@name='MinuteHand']" count="1" />
+    <Reference name="lhour" equals="5.710241273971965" epsilon="0.00001" />
+    <Reference name="llong" equals="5.691042215867712" epsilon="0.00001" />
+    <Reference name="lopen" equals="0.9979047963162936" epsilon="0.00001" />
+    <Reference name="lsite" equals="0" epsilon="0" />
+    <Resources select="//Group[@name='DateStamp']//Image" equals="pluck_calendar_1_1" />
+    <Visible select="//Group[@name='Side']" count="0" />
+    <Reference name="lr0idx" equals="15" epsilon="0" />
+    <Reference name="lr0len" equals="30" epsilon="0.00001" />
+    <Reference name="lr0deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr0glow" equals="0" epsilon="0.0001" />
+    <Reference name="lr0x8" equals="240" epsilon="0.0001" />
+    <Reference name="lr0y8" equals="48" epsilon="0.0001" />
+    <Reference name="lr0x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr0y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr1idx" equals="16" epsilon="0" />
+    <Reference name="lr1len" equals="35.920473174376625" epsilon="0.00001" />
+    <Reference name="lr1deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr1glow" equals="0.003975051315903293" epsilon="0.0001" />
+    <Reference name="lr1x8" equals="240" epsilon="0.0001" />
+    <Reference name="lr1y8" equals="50.96023658718832" epsilon="0.0001" />
+    <Reference name="lr1x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr1y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr2idx" equals="17" epsilon="0" />
+    <Reference name="lr2len" equals="51.42047317437661" epsilon="0.00001" />
+    <Reference name="lr2deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr2glow" equals="0.048856394907680525" epsilon="0.0001" />
+    <Reference name="lr2x8" equals="240" epsilon="0.0001" />
+    <Reference name="lr2y8" equals="58.71023658718829" epsilon="0.0001" />
+    <Reference name="lr2x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr2y16" equals="32.99999999999997" epsilon="0.0001" />
+    <Reference name="lr3idx" equals="18" epsilon="0" />
+    <Reference name="lr3len" equals="70.57952682562336" epsilon="0.00001" />
+    <Reference name="lr3deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr3glow" equals="0.10982468031319474" epsilon="0.0001" />
+    <Reference name="lr3x8" equals="240" epsilon="0.0001" />
+    <Reference name="lr3y8" equals="68.28976341281168" epsilon="0.0001" />
+    <Reference name="lr3x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr3y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr4idx" equals="19" epsilon="0" />
+    <Reference name="lr4len" equals="86.07952682562336" epsilon="0.00001" />
+    <Reference name="lr4deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr4glow" equals="0.2468757760102207" epsilon="0.0001" />
+    <Reference name="lr4x8" equals="240" epsilon="0.0001" />
+    <Reference name="lr4y8" equals="76.03976341281168" epsilon="0.0001" />
+    <Reference name="lr4x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr4y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr5idx" equals="20" epsilon="0" />
+    <Reference name="lr5len" equals="92" epsilon="0.00001" />
+    <Reference name="lr5deflection" equals="0.2141086234647562" epsilon="0.0001" />
+    <Reference name="lr5glow" equals="0.5549540286103268" epsilon="0.0001" />
+    <Reference name="lr5x8" equals="240.06696121744588" epsilon="0.0001" />
+    <Reference name="lr5y8" equals="79.00006176005476" epsilon="0.0001" />
+    <Reference name="lr5x16" equals="240.21421316869106" epsilon="0.0001" />
+    <Reference name="lr5y16" equals="33.000298973786784" epsilon="0.0001" />
+    <Reference name="lr6idx" equals="21" epsilon="0" />
+    <Reference name="lr6len" equals="86.07952682562339" epsilon="0.00001" />
+    <Reference name="lr6deflection" equals="4.282181918410195" epsilon="0.0001" />
+    <Reference name="lr6glow" equals="0.3807634948640266" epsilon="0.0001" />
+    <Reference name="lr6x8" equals="241.33922730407312" epsilon="0.0001" />
+    <Reference name="lr6y8" equals="76.06617983172993" epsilon="0.0001" />
+    <Reference name="lr6x16" equals="244.28427282755004" epsilon="0.0001" />
+    <Reference name="lr6y16" equals="33.12795092124267" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="fixture-18-a" mode="AMBIENT" time="10:54:20.727" date="2026-11-01">
+    <Set name="DAY_OF_WEEK" type="number" value="1" />
+    <Set name="DAY" type="number" value="1" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[starts-with(@name,'Reed_')]" count="60" />
+    <Visible select="//Group[starts-with(@name,'Moving_')]" count="0" />
+    <Visible select="//Group[@name='Plectrum']" count="0" />
+    <Visible select="//Group[@name='Jaw_l' or @name='Jaw_r']" count="2" />
+    <Visible select="//Group[@name='MinuteHand']" count="1" />
+    <Reference name="ahour" equals="5.707226654021458" epsilon="0.00001" />
+    <Reference name="along" equals="5.654866776461628" epsilon="0.00001" />
+    <Reference name="aopen" equals="0.9849036900768214" epsilon="0.00001" />
+    <Reference name="asite" equals="0" epsilon="0" />
+    <Resources select="//Group[@name='DateStamp']//Image" equals="pluck_calendar_1_1" />
+    <Visible select="//Group[@name='Side']" count="0" />
+  </Scenario>
+  <Scenario id="fixture-19-l" mode="ACTIVE" time="10:54:44.727" date="2026-12-29">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[starts-with(@name,'Reed_')]" count="53" />
+    <Visible select="//Group[starts-with(@name,'Moving_')]" count="7" />
+    <Visible select="//Group[@name='Plectrum']" count="1" />
+    <Visible select="//Group[@name='Jaw_l' or @name='Jaw_r']" count="2" />
+    <Visible select="//Group[@name='MinuteHand']" count="1" />
+    <Reference name="lhour" equals="5.7137319324759535" epsilon="0.00001" />
+    <Reference name="llong" equals="5.7329301179155765" epsilon="0.00001" />
+    <Reference name="lopen" equals="0.9979049850572437" epsilon="0.00001" />
+    <Reference name="lsite" equals="0" epsilon="0" />
+    <Resources select="//Group[@name='DateStamp']//Image" equals="pluck_calendar_3_29" />
+    <Visible select="//Group[@name='Side']" count="0" />
+    <Reference name="lr0idx" equals="39" epsilon="0" />
+    <Reference name="lr0len" equals="86.07952682562336" epsilon="0.00001" />
+    <Reference name="lr0deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr0glow" equals="0" epsilon="0.0001" />
+    <Reference name="lr0x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr0y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr1idx" equals="40" epsilon="0" />
+    <Reference name="lr1len" equals="92" epsilon="0.00001" />
+    <Reference name="lr1deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr1glow" equals="0.003975051315903293" epsilon="0.0001" />
+    <Reference name="lr1x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr1y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr2idx" equals="41" epsilon="0" />
+    <Reference name="lr2len" equals="86.07952682562345" epsilon="0.00001" />
+    <Reference name="lr2deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr2glow" equals="0.048856394907680525" epsilon="0.0001" />
+    <Reference name="lr2x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr2y16" equals="33.000000000000085" epsilon="0.0001" />
+    <Reference name="lr3idx" equals="42" epsilon="0" />
+    <Reference name="lr3len" equals="70.57952682562339" epsilon="0.00001" />
+    <Reference name="lr3deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr3glow" equals="0.10982468031319474" epsilon="0.0001" />
+    <Reference name="lr3x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr3y16" equals="33.00000000000003" epsilon="0.0001" />
+    <Reference name="lr4idx" equals="43" epsilon="0" />
+    <Reference name="lr4len" equals="51.42047317437667" epsilon="0.00001" />
+    <Reference name="lr4deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr4glow" equals="0.2468757760102207" epsilon="0.0001" />
+    <Reference name="lr4x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr4y16" equals="33.00000000000003" epsilon="0.0001" />
+    <Reference name="lr5idx" equals="44" epsilon="0" />
+    <Reference name="lr5len" equals="35.92047317437672" epsilon="0.00001" />
+    <Reference name="lr5deflection" equals="0.09951511148058338" epsilon="0.0001" />
+    <Reference name="lr5glow" equals="0.5549540286103268" epsilon="0.0001" />
+    <Reference name="lr5x16" equals="240.09956370284362" epsilon="0.0001" />
+    <Reference name="lr5y16" equals="33.000165420397536" epsilon="0.0001" />
+    <Reference name="lr6idx" equals="45" epsilon="0" />
+    <Reference name="lr6len" equals="30" epsilon="0.00001" />
+    <Reference name="lr6deflection" equals="5.582181918410195" epsilon="0.0001" />
+    <Reference name="lr6glow" equals="0.47811690017600283" epsilon="0.0001" />
+    <Reference name="lr6x16" equals="245.58490759317505" epsilon="0.0001" />
+    <Reference name="lr6y16" equals="33.63277903480014" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="fixture-19-a" mode="AMBIENT" time="10:54:44.727" date="2026-12-29">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[starts-with(@name,'Reed_')]" count="60" />
+    <Visible select="//Group[starts-with(@name,'Moving_')]" count="0" />
+    <Visible select="//Group[@name='Plectrum']" count="0" />
+    <Visible select="//Group[@name='Jaw_l' or @name='Jaw_r']" count="2" />
+    <Visible select="//Group[@name='MinuteHand']" count="1" />
+    <Reference name="ahour" equals="5.707226654021458" epsilon="0.00001" />
+    <Reference name="along" equals="5.654866776461628" epsilon="0.00001" />
+    <Reference name="aopen" equals="0.9849036900768214" epsilon="0.00001" />
+    <Reference name="asite" equals="0" epsilon="0" />
+    <Resources select="//Group[@name='DateStamp']//Image" equals="pluck_calendar_3_29" />
+    <Visible select="//Group[@name='Side']" count="0" />
+  </Scenario>
+  <Scenario id="fixture-20-l" mode="ACTIVE" time="06:34:32.111" date="2026-01-31">
+    <Set name="DAY_OF_WEEK" type="number" value="7" />
+    <Set name="DAY" type="number" value="31" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[starts-with(@name,'Reed_')]" count="53" />
+    <Visible select="//Group[starts-with(@name,'Moving_')]" count="7" />
+    <Visible select="//Group[@name='Plectrum']" count="1" />
+    <Visible select="//Group[@name='Jaw_l' or @name='Jaw_r']" count="2" />
+    <Visible select="//Group[@name='MinuteHand']" count="1" />
+    <Reference name="lhour" equals="3.4429689820630616" epsilon="0.00001" />
+    <Reference name="llong" equals="3.6165159416792236" epsilon="0.00001" />
+    <Reference name="lopen" equals="0.8537109446044184" epsilon="0.00001" />
+    <Reference name="lsite" equals="1" epsilon="0" />
+    <Resources select="//Group[@name='DateStamp']//Image" equals="pluck_calendar_7_31" />
+    <Visible select="//Group[@name='Side']" count="0" />
+    <Reference name="lr0idx" equals="27" epsilon="0" />
+    <Reference name="lr0len" equals="51.42047317437661" epsilon="0.00001" />
+    <Reference name="lr0deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr0glow" equals="0" epsilon="0.0001" />
+    <Reference name="lr0x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr0y16" equals="32.99999999999997" epsilon="0.0001" />
+    <Reference name="lr1idx" equals="28" epsilon="0" />
+    <Reference name="lr1len" equals="70.57952682562335" epsilon="0.00001" />
+    <Reference name="lr1deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr1glow" equals="0.03457109930408307" epsilon="0.0001" />
+    <Reference name="lr1x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr1y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr2idx" equals="29" epsilon="0" />
+    <Reference name="lr2len" equals="86.07952682562336" epsilon="0.00001" />
+    <Reference name="lr2deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr2glow" equals="0.08046684843995984" epsilon="0.0001" />
+    <Reference name="lr2x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr2y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr3idx" equals="30" epsilon="0" />
+    <Reference name="lr3len" equals="92" epsilon="0.00001" />
+    <Reference name="lr3deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr3glow" equals="0.18088207127087091" epsilon="0.0001" />
+    <Reference name="lr3x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr3y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr4idx" equals="31" epsilon="0" />
+    <Reference name="lr4len" equals="86.07952682562339" epsilon="0.00001" />
+    <Reference name="lr4deflection" equals="0.015298668787879534" epsilon="0.0001" />
+    <Reference name="lr4glow" equals="0.40660625265637346" epsilon="0.0001" />
+    <Reference name="lr4x16" equals="240.015306138841" epsilon="0.0001" />
+    <Reference name="lr4y16" equals="33.000001631394696" epsilon="0.0001" />
+    <Reference name="lr5idx" equals="32" epsilon="0" />
+    <Reference name="lr5len" equals="70.57952682562339" epsilon="0.00001" />
+    <Reference name="lr5deflection" equals="-4.922302048051633" epsilon="0.0001" />
+    <Reference name="lr5glow" equals="0.9140134427788531" epsilon="0.0001" />
+    <Reference name="lr5x16" equals="235.07529448415147" epsilon="0.0001" />
+    <Reference name="lr5y16" equals="33.206403904221986" epsilon="0.0001" />
+    <Reference name="lr6idx" equals="33" epsilon="0" />
+    <Reference name="lr6len" equals="51.42047317437665" epsilon="0.00001" />
+    <Reference name="lr6deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr6glow" equals="0" epsilon="0.0001" />
+    <Reference name="lr6x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr6y16" equals="33" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="fixture-20-a" mode="AMBIENT" time="06:34:32.111" date="2026-01-31">
+    <Set name="DAY_OF_WEEK" type="number" value="7" />
+    <Set name="DAY" type="number" value="31" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[starts-with(@name,'Reed_')]" count="60" />
+    <Visible select="//Group[starts-with(@name,'Moving_')]" count="0" />
+    <Visible select="//Group[@name='Plectrum']" count="0" />
+    <Visible select="//Group[@name='Jaw_l' or @name='Jaw_r']" count="2" />
+    <Visible select="//Group[@name='MinuteHand']" count="1" />
+    <Reference name="ahour" equals="3.4382986264288293" epsilon="0.00001" />
+    <Reference name="along" equals="3.560471674068432" epsilon="0.00001" />
+    <Reference name="aopen" equals="0.923392661358243" epsilon="0.00001" />
+    <Reference name="asite" equals="1" epsilon="0" />
+    <Resources select="//Group[@name='DateStamp']//Image" equals="pluck_calendar_7_31" />
+    <Visible select="//Group[@name='Side']" count="0" />
+  </Scenario>
+  <Scenario id="fixture-21-l" mode="ACTIVE" time="11:59:59.999" date="2026-11-01">
+    <Set name="DAY_OF_WEEK" type="number" value="1" />
+    <Set name="DAY" type="number" value="1" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[starts-with(@name,'Reed_')]" count="53" />
+    <Visible select="//Group[starts-with(@name,'Moving_')]" count="7" />
+    <Visible select="//Group[@name='Plectrum']" count="1" />
+    <Visible select="//Group[@name='Jaw_l' or @name='Jaw_r']" count="2" />
+    <Visible select="//Group[@name='MinuteHand']" count="1" />
+    <Reference name="lhour" equals="6.283185161735482" epsilon="0.00001" />
+    <Reference name="llong" equals="6.283183561850341" epsilon="0.00001" />
+    <Reference name="lopen" equals="0.9999999999851867" epsilon="0.00001" />
+    <Reference name="lsite" equals="0" epsilon="0" />
+    <Resources select="//Group[@name='DateStamp']//Image" equals="pluck_calendar_1_1" />
+    <Visible select="//Group[@name='Side']" count="0" />
+    <Reference name="lr0idx" equals="54" epsilon="0" />
+    <Reference name="lr0len" equals="35.92047317437665" epsilon="0.00001" />
+    <Reference name="lr0deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr0glow" equals="0" epsilon="0.0001" />
+    <Reference name="lr0x8" equals="240" epsilon="0.0001" />
+    <Reference name="lr0y8" equals="50.96023658718832" epsilon="0.0001" />
+    <Reference name="lr0x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr0y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr1idx" equals="55" epsilon="0" />
+    <Reference name="lr1len" equals="30" epsilon="0.00001" />
+    <Reference name="lr1deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr1glow" equals="5.227460409509816e-8" epsilon="0.0001" />
+    <Reference name="lr1x8" equals="240" epsilon="0.0001" />
+    <Reference name="lr1y8" equals="48" epsilon="0.0001" />
+    <Reference name="lr1x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr1y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr2idx" equals="56" epsilon="0" />
+    <Reference name="lr2len" equals="35.9204731743766" epsilon="0.00001" />
+    <Reference name="lr2deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr2glow" equals="0.03919563070509358" epsilon="0.0001" />
+    <Reference name="lr2x8" equals="240" epsilon="0.0001" />
+    <Reference name="lr2y8" equals="50.96023658718829" epsilon="0.0001" />
+    <Reference name="lr2x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr2y16" equals="32.99999999999997" epsilon="0.0001" />
+    <Reference name="lr3idx" equals="57" epsilon="0" />
+    <Reference name="lr3len" equals="51.42047317437648" epsilon="0.00001" />
+    <Reference name="lr3deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr3glow" equals="0.0881081713048014" epsilon="0.0001" />
+    <Reference name="lr3x8" equals="240" epsilon="0.0001" />
+    <Reference name="lr3y8" equals="58.71023658718815" epsilon="0.0001" />
+    <Reference name="lr3x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr3y16" equals="32.99999999999983" epsilon="0.0001" />
+    <Reference name="lr4idx" equals="58" epsilon="0" />
+    <Reference name="lr4len" equals="70.57952682562333" epsilon="0.00001" />
+    <Reference name="lr4deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr4glow" equals="0.1980590619675218" epsilon="0.0001" />
+    <Reference name="lr4x8" equals="240" epsilon="0.0001" />
+    <Reference name="lr4y8" equals="68.28976341281165" epsilon="0.0001" />
+    <Reference name="lr4x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr4y16" equals="32.99999999999997" epsilon="0.0001" />
+    <Reference name="lr5idx" equals="59" epsilon="0" />
+    <Reference name="lr5len" equals="86.07952682562328" epsilon="0.00001" />
+    <Reference name="lr5deflection" equals="-0.058728596575111945" epsilon="0.0001" />
+    <Reference name="lr5glow" equals="0.4452185472304424" epsilon="0.0001" />
+    <Reference name="lr5x8" equals="239.981632975534" epsilon="0.0001" />
+    <Reference name="lr5y8" equals="76.03976837903357" epsilon="0.0001" />
+    <Reference name="lr5x16" equals="239.94124272735235" epsilon="0.0001" />
+    <Reference name="lr5y16" equals="33.0000240409195" epsilon="0.0001" />
+    <Reference name="lr6idx" equals="0" epsilon="0" />
+    <Reference name="lr6len" equals="92" epsilon="0.00001" />
+    <Reference name="lr6deflection" equals="11.478323010764674" epsilon="0.0001" />
+    <Reference name="lr6glow" equals="0.9999893542220314" epsilon="0.0001" />
+    <Reference name="lr6x8" equals="243.58977826581776" epsilon="0.0001" />
+    <Reference name="lr6y8" equals="79.178060060555" epsilon="0.0001" />
+    <Reference name="lr6x16" equals="251.48392766067226" epsilon="0.0001" />
+    <Reference name="lr6y16" equals="33.86507037178518" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="fixture-21-a" mode="AMBIENT" time="11:59:59.999" date="2026-11-01">
+    <Set name="DAY_OF_WEEK" type="number" value="1" />
+    <Set name="DAY" type="number" value="1" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[starts-with(@name,'Reed_')]" count="60" />
+    <Visible select="//Group[starts-with(@name,'Moving_')]" count="0" />
+    <Visible select="//Group[@name='Plectrum']" count="0" />
+    <Visible select="//Group[@name='Jaw_l' or @name='Jaw_r']" count="2" />
+    <Visible select="//Group[@name='MinuteHand']" count="1" />
+    <Reference name="ahour" equals="6.274458660919614" epsilon="0.00001" />
+    <Reference name="along" equals="6.178465552059926" epsilon="0.00001" />
+    <Reference name="aopen" equals="0.9514140431187679" epsilon="0.00001" />
+    <Reference name="asite" equals="0" epsilon="0" />
+    <Resources select="//Group[@name='DateStamp']//Image" equals="pluck_calendar_1_1" />
+    <Visible select="//Group[@name='Side']" count="0" />
+  </Scenario>
+  <Scenario id="fixture-22-l" mode="ACTIVE" time="12:00:00.000" date="2026-12-29">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[starts-with(@name,'Reed_')]" count="53" />
+    <Visible select="//Group[starts-with(@name,'Moving_')]" count="7" />
+    <Visible select="//Group[@name='Plectrum']" count="1" />
+    <Visible select="//Group[@name='Jaw_l' or @name='Jaw_r']" count="2" />
+    <Visible select="//Group[@name='MinuteHand']" count="1" />
+    <Reference name="lhour" equals="0" epsilon="0.00001" />
+    <Reference name="llong" equals="0" epsilon="0.00001" />
+    <Reference name="lopen" equals="1" epsilon="0.00001" />
+    <Reference name="lsite" equals="0" epsilon="0" />
+    <Resources select="//Group[@name='DateStamp']//Image" equals="pluck_calendar_3_29" />
+    <Visible select="//Group[@name='Side']" count="0" />
+    <Reference name="lr0idx" equals="55" epsilon="0" />
+    <Reference name="lr0len" equals="30" epsilon="0.00001" />
+    <Reference name="lr0deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr0glow" equals="0" epsilon="0.0001" />
+    <Reference name="lr0x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr0y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr1idx" equals="56" epsilon="0" />
+    <Reference name="lr1len" equals="35.9204731743766" epsilon="0.00001" />
+    <Reference name="lr1deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr1glow" equals="0.039163895098987066" epsilon="0.0001" />
+    <Reference name="lr1x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr1y16" equals="32.99999999999997" epsilon="0.0001" />
+    <Reference name="lr2idx" equals="57" epsilon="0" />
+    <Reference name="lr2len" equals="51.42047317437648" epsilon="0.00001" />
+    <Reference name="lr2deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr2glow" equals="0.08803683258237255" epsilon="0.0001" />
+    <Reference name="lr2x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr2y16" equals="32.99999999999983" epsilon="0.0001" />
+    <Reference name="lr3idx" equals="58" epsilon="0" />
+    <Reference name="lr3len" equals="70.57952682562333" epsilon="0.00001" />
+    <Reference name="lr3deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr3glow" equals="0.19789869908361465" epsilon="0.0001" />
+    <Reference name="lr3x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr3y16" equals="32.99999999999997" epsilon="0.0001" />
+    <Reference name="lr4idx" equals="59" epsilon="0" />
+    <Reference name="lr4len" equals="86.07952682562328" epsilon="0.00001" />
+    <Reference name="lr4deflection" equals="-0.06121747999236817" epsilon="0.0001" />
+    <Reference name="lr4glow" equals="0.4448580662229411" epsilon="0.0001" />
+    <Reference name="lr4x16" equals="239.93875262865998" epsilon="0.0001" />
+    <Reference name="lr4y16" equals="33.000026121777836" epsilon="0.0001" />
+    <Reference name="lr5idx" equals="0" epsilon="0" />
+    <Reference name="lr5len" equals="92" epsilon="0.00001" />
+    <Reference name="lr5deflection" equals="11.5" epsilon="0.0001" />
+    <Reference name="lr5glow" equals="1" epsilon="0.0001" />
+    <Reference name="lr5x16" equals="251.505615234375" epsilon="0.0001" />
+    <Reference name="lr5y16" equals="33.86836326727209" epsilon="0.0001" />
+    <Reference name="lr6idx" equals="1" epsilon="0" />
+    <Reference name="lr6len" equals="86.07952682562336" epsilon="0.00001" />
+    <Reference name="lr6deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr6glow" equals="0" epsilon="0.0001" />
+    <Reference name="lr6x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr6y16" equals="33" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="fixture-22-a" mode="AMBIENT" time="12:00:00.000" date="2026-12-29">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[starts-with(@name,'Reed_')]" count="60" />
+    <Visible select="//Group[starts-with(@name,'Moving_')]" count="0" />
+    <Visible select="//Group[@name='Plectrum']" count="0" />
+    <Visible select="//Group[@name='Jaw_l' or @name='Jaw_r']" count="2" />
+    <Visible select="//Group[@name='MinuteHand']" count="1" />
+    <Reference name="ahour" equals="0" epsilon="0.00001" />
+    <Reference name="along" equals="0" epsilon="0.00001" />
+    <Reference name="aopen" equals="1" epsilon="0.00001" />
+    <Reference name="asite" equals="0" epsilon="0" />
+    <Resources select="//Group[@name='DateStamp']//Image" equals="pluck_calendar_3_29" />
+    <Visible select="//Group[@name='Side']" count="0" />
+  </Scenario>
+  <Scenario id="fixture-23-l" mode="ACTIVE" time="23:59:59.999" date="2026-01-31">
+    <Set name="DAY_OF_WEEK" type="number" value="7" />
+    <Set name="DAY" type="number" value="31" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[starts-with(@name,'Reed_')]" count="53" />
+    <Visible select="//Group[starts-with(@name,'Moving_')]" count="7" />
+    <Visible select="//Group[@name='Plectrum']" count="1" />
+    <Visible select="//Group[@name='Jaw_l' or @name='Jaw_r']" count="2" />
+    <Visible select="//Group[@name='MinuteHand']" count="1" />
+    <Reference name="lhour" equals="6.283185161735481" epsilon="0.00001" />
+    <Reference name="llong" equals="6.283183561850327" epsilon="0.00001" />
+    <Reference name="lopen" equals="0.9999999999851867" epsilon="0.00001" />
+    <Reference name="lsite" equals="0" epsilon="0" />
+    <Resources select="//Group[@name='DateStamp']//Image" equals="pluck_calendar_7_31" />
+    <Visible select="//Group[@name='Side']" count="0" />
+    <Reference name="lr0idx" equals="54" epsilon="0" />
+    <Reference name="lr0len" equals="35.92047317437665" epsilon="0.00001" />
+    <Reference name="lr0deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr0glow" equals="0" epsilon="0.0001" />
+    <Reference name="lr0x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr0y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr1idx" equals="55" epsilon="0" />
+    <Reference name="lr1len" equals="30" epsilon="0.00001" />
+    <Reference name="lr1deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr1glow" equals="5.227460485619121e-8" epsilon="0.0001" />
+    <Reference name="lr1x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr1y16" equals="33" epsilon="0.0001" />
+    <Reference name="lr2idx" equals="56" epsilon="0" />
+    <Reference name="lr2len" equals="35.9204731743766" epsilon="0.00001" />
+    <Reference name="lr2deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr2glow" equals="0.039195630705324586" epsilon="0.0001" />
+    <Reference name="lr2x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr2y16" equals="32.99999999999997" epsilon="0.0001" />
+    <Reference name="lr3idx" equals="57" epsilon="0" />
+    <Reference name="lr3len" equals="51.42047317437648" epsilon="0.00001" />
+    <Reference name="lr3deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr3glow" equals="0.08810817130532067" epsilon="0.0001" />
+    <Reference name="lr3x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr3y16" equals="32.99999999999983" epsilon="0.0001" />
+    <Reference name="lr4idx" equals="58" epsilon="0" />
+    <Reference name="lr4len" equals="70.57952682562333" epsilon="0.00001" />
+    <Reference name="lr4deflection" equals="0" epsilon="0.0001" />
+    <Reference name="lr4glow" equals="0.19805906196868905" epsilon="0.0001" />
+    <Reference name="lr4x16" equals="240" epsilon="0.0001" />
+    <Reference name="lr4y16" equals="32.99999999999997" epsilon="0.0001" />
+    <Reference name="lr5idx" equals="59" epsilon="0" />
+    <Reference name="lr5len" equals="86.07952682562328" epsilon="0.00001" />
+    <Reference name="lr5deflection" equals="-0.05872859655668181" epsilon="0.0001" />
+    <Reference name="lr5glow" equals="0.44521854723306636" epsilon="0.0001" />
+    <Reference name="lr5x16" equals="239.9412427273708" epsilon="0.0001" />
+    <Reference name="lr5y16" equals="33.0000240409195" epsilon="0.0001" />
+    <Reference name="lr6idx" equals="0" epsilon="0" />
+    <Reference name="lr6len" equals="92" epsilon="0.00001" />
+    <Reference name="lr6deflection" equals="11.478323010606955" epsilon="0.0001" />
+    <Reference name="lr6glow" equals="0.9999893542218766" epsilon="0.0001" />
+    <Reference name="lr6x16" equals="251.48392766051447" epsilon="0.0001" />
+    <Reference name="lr6y16" equals="33.86507037176125" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="fixture-23-a" mode="AMBIENT" time="23:59:59.999" date="2026-01-31">
+    <Set name="DAY_OF_WEEK" type="number" value="7" />
+    <Set name="DAY" type="number" value="31" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[starts-with(@name,'Reed_')]" count="60" />
+    <Visible select="//Group[starts-with(@name,'Moving_')]" count="0" />
+    <Visible select="//Group[@name='Plectrum']" count="0" />
+    <Visible select="//Group[@name='Jaw_l' or @name='Jaw_r']" count="2" />
+    <Visible select="//Group[@name='MinuteHand']" count="1" />
+    <Reference name="ahour" equals="6.274458660919614" epsilon="0.00001" />
+    <Reference name="along" equals="6.178465552059926" epsilon="0.00001" />
+    <Reference name="aopen" equals="0.9514140431187679" epsilon="0.00001" />
+    <Reference name="asite" equals="0" epsilon="0" />
+    <Resources select="//Group[@name='DateStamp']//Image" equals="pluck_calendar_7_31" />
+    <Visible select="//Group[@name='Side']" count="0" />
+  </Scenario>
+</WffContract>

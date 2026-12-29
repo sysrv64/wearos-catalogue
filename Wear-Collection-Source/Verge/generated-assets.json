@@ -1,0 +1,1695 @@
+{
+  "schema": 1,
+  "files": [
+    {
+      "path": "res/drawable-nodpi/preview.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "bcdcb7ebc86b548a80f82cb6dd73db7fa513f846cf83d6a48ba8119fb0f3ad5f",
+      "original_bytes": 181085
+    },
+    {
+      "path": "res/drawable-nodpi/verge_ambient_ring.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "7d9ebf429052396f8633aa532e22303e100a089feccd141dc11d2d72a1ac152b",
+      "original_bytes": 8813
+    },
+    {
+      "path": "res/drawable-nodpi/verge_aod_hour.png",
+      "width": 48,
+      "height": 255,
+      "rgba_sha256": "31769138103a0dd8b1b10b9b0e92c79b9299d79e2728e6005713848ce3da5284",
+      "original_bytes": 1066
+    },
+    {
+      "path": "res/drawable-nodpi/verge_aod_minute.png",
+      "width": 48,
+      "height": 255,
+      "rgba_sha256": "c9e0fc677eec7aaf9fe5e04801bbfd920ad721648cb0e9a3684b94e099816c71",
+      "original_bytes": 815
+    },
+    {
+      "path": "res/drawable-nodpi/verge_bead.png",
+      "width": 38,
+      "height": 38,
+      "rgba_sha256": "8926cd0052b6e02b77f5091bf8679b095694989799b65e3985de351c1f96c5ff",
+      "original_bytes": 1942
+    },
+    {
+      "path": "res/drawable-nodpi/verge_colon.png",
+      "width": 16,
+      "height": 40,
+      "rgba_sha256": "2a1afb2695621db2f35cd5a8975ddec67890301bb71959851edc9afedfb35126",
+      "original_bytes": 294
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_1.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "e2c48a7cfa7901d6d20830796cdebaeb9b00eb70e9f7d22cf73be712c31fae6a",
+      "original_bytes": 832
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_10.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "547f5d2634e1dd3ec9e07f82341f280f0a13162c12bda0c4c8fd63e0ce484e1c",
+      "original_bytes": 743
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_11.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "d0084cd4f75c338740d8e571390084494fa13adb29fea1c0959ae9d710924440",
+      "original_bytes": 640
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_12.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "4be4e0b345bfb4b4e351593535c03bcf67455ad56082bbbdaba12ac6fd6c2925",
+      "original_bytes": 742
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_13.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "aa72adf78ce8e84f174213d816100378347570d1bfeec002b3bba6312d4edd27",
+      "original_bytes": 758
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_14.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "45be4a82d2c41f8c369b7678d78583c97833aee29b89c958340718a5a71a9e51",
+      "original_bytes": 696
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_15.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "469da0bfababa82aefb374ccbe617659324a61434057d491724d7f93707e54e3",
+      "original_bytes": 803
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_16.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "6bc45552b5b7e4efec100c9565e2b76169b1fb21ecb59a589a341c54f0675416",
+      "original_bytes": 803
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_17.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "2e3cbadc565631ae9e9140b9f4e8c6f60dd93d09ede06d61b3fc042c3a464aad",
+      "original_bytes": 619
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_18.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "d14a5b5dd518c9f98166027f877a2ac767be5a697a8378c02e1cc3a29917277c",
+      "original_bytes": 779
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_19.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "7398d1afbd99b74dd7eaa6fb00876b1020613524b21fcbd159fb11cdbaefc160",
+      "original_bytes": 782
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_2.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "72ff3b3686f69cbe3dac091708fb747802254eb27e6991b56b19628824ab774e",
+      "original_bytes": 834
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_20.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "22f234b859c61d3c296a4b7792df7f6d63566ab27f2f12bbfe150997b9c2f465",
+      "original_bytes": 823
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_21.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "3c6c1a0f2a59b9771658193a7c03d11e5c5b99f7287d964adb2cf750759ce195",
+      "original_bytes": 717
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_22.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "1a4cd3527b226e1bd1cf5ac4f59b26e72ccbb0e0fa65f7f0d862c47f02abc1f6",
+      "original_bytes": 777
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_23.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "8feda7a3f56fc57bf2f7435ee29a27680171d03c539b97b308878dce0c9b26c2",
+      "original_bytes": 837
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_24.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "128a2237435a1cd4f3d68b91a7eaf1df8c0aae310dcc0c43de78722f511a825c",
+      "original_bytes": 790
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_25.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "b4494d8c0f82e86afd26be8c0a6a5e6e9f4661c8b6ad5bdc6053d5943e7532d2",
+      "original_bytes": 812
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_26.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "326707f1de5aa5780a1557d704be98a5bbbe3bccf4c375c209d9ff40b30465a3",
+      "original_bytes": 865
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_27.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "6711d3b6191f0c3caf3437c0753c78dfbccdf6ebf5dc0f649765889b62e541e5",
+      "original_bytes": 742
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_28.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "15c2d179800c32714d18f71c69149c80348164013ff55e70fd53cc132bbd2ba4",
+      "original_bytes": 846
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_29.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "ff9b6c07aeb5050e4576532c23a25c078d12cdf671bdbf4894e31cce6f0f8408",
+      "original_bytes": 883
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_3.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "daf0dd7ab986a8a502afde1b61844c5de262263dfd414c7cf8a44366e4b8b222",
+      "original_bytes": 916
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_30.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "35f8a1b739a80a0eadec56b8a6f8e25c658e6a183b22a4ebd591a180d5cad8f0",
+      "original_bytes": 891
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_31.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "d6a4640fa7cc40af3292fd6803483416760c10faddad2193835f6b40ce9ef639",
+      "original_bytes": 754
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_32.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "6fa41501226144adfdd18c613b5e89829d60c569c270bd2b8013aa8720165f1c",
+      "original_bytes": 820
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_33.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "f08211993bc0a4b486c465862a2a786016a8439ba710f65a1c00b9407805ab47",
+      "original_bytes": 891
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_34.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "3218674da449a52a40be4d2c1fd103b1d16c4fd1b734652ed0d9647a8d8e39eb",
+      "original_bytes": 876
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_35.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "20c13048ecefa4620d8273d7741fbe4635a74a40e2349b98e19ed1ab755e2915",
+      "original_bytes": 873
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_36.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "1e4b1c268b2173959ba03e643bdded5ed7f20786302626fe10e2ba2fed2393ab",
+      "original_bytes": 882
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_37.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "a16755bb0deb49e1e69059457cc09ba757d1cc17fa3d5e40b3ea8b7019ce0cba",
+      "original_bytes": 807
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_38.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "a50a4074b706377d7b3e176db936ba58279395be47be1ffb7692e8b023d35e15",
+      "original_bytes": 877
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_39.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "65e1cd686b9f17aa19d2f5a82f24c79a33c168b50d1cf67dc387da08b5f384f3",
+      "original_bytes": 910
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_4.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "ffe5e5874b4ac24170aaefdb612c1ac4242ca2c021bc2b6fcb35272cdaf30651",
+      "original_bytes": 786
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_40.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "31c127ff7ad476a79d1b25c9eb50ef6a0938de81ee53cebfe8bf2940c6f0bcc4",
+      "original_bytes": 811
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_41.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "0b5c04b08bb1255920691e878489f6a81504783663e70968481fea1f5d4bed8b",
+      "original_bytes": 746
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_42.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "c0902ae726f8fe3d44493de761e750b7903fbc5082b80bb509a92c8142dd9016",
+      "original_bytes": 778
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_43.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "fdb76cf56936daa66a3425cb805d2450d7e668a2253973bd73f50427b9a34c53",
+      "original_bytes": 837
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_44.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "20eeeea405e2d55dd6880b44c2f14c0090428495fca45ba0833bdf696bb26278",
+      "original_bytes": 728
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_45.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "bc7267422db6795991b222fea3d8839014e4afa4ffda5d0d8b900b79fe501692",
+      "original_bytes": 774
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_46.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "64b56c4074d8c6f59de7251b4a4a84f8bccc7bc532702158e5d49c3dc3545cae",
+      "original_bytes": 802
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_47.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "9fd4532c246c163ddcb3c7dbc9fd3687853d1d59df648de93c822a740eea2349",
+      "original_bytes": 730
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_48.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "3ad0a0aadd639e4b74f9fa59cfd4676d88bd25b83b4acd316b836974bf37db6d",
+      "original_bytes": 832
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_49.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "06b7a10792259e5f909330517a9f1cb233b577c536f9eeaf3ea1c039608e0fcc",
+      "original_bytes": 888
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_5.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "92d0ee9014a2ad66f598b748e647f965d3ea2e4e2b99d34aaf30c1e3affe1107",
+      "original_bytes": 879
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_50.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "9a8c4554da4107699fb9f5106536170808b53d18a180b8fc535dee7206e2b4e3",
+      "original_bytes": 869
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_51.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "4281e589d4be6014e93c23df409acd5d8161491c9815f0bec176d27e97376a05",
+      "original_bytes": 723
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_52.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "4ed83b3be08ec6daed64885d35d4f021b703047196c1394f19e2b8c08660d272",
+      "original_bytes": 835
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_53.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "1d173b97844d75e1743ff5d00ec0ef3a64b923807110549558979d4d976dff03",
+      "original_bytes": 882
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_54.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "99bdb896bd2cc9b152cbff2849bf712584e06a351a44435a056295b5a5400e89",
+      "original_bytes": 822
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_55.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "624f797c2e22083e3c59508032332aba5ddd6acdfb3598587a6aeab17336f18c",
+      "original_bytes": 826
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_56.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "c2ec6710c848f006de58cafe14f165516e1476a49abba3f7a990df56e6a312f5",
+      "original_bytes": 866
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_57.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "dbf29b13314b2aa842e8e7ab6b60ddccdafeb1d59e50165ed6299e39105e6cbd",
+      "original_bytes": 760
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_58.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "7cec0f7edf7284d2a5ed86d9fe87bcf73acd00d26f9f0ae1e94494de9f05736b",
+      "original_bytes": 862
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_59.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "ed218d208338e1f8ebe956b363f253684ee0ef2580b15910c26283e5bec5c3ff",
+      "original_bytes": 887
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_6.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "39478f2cc52e149486631a40efb3a0c936e6712b6f92cb606409f0403b281057",
+      "original_bytes": 952
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_60.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "42e243932ad7beedb8eb1acc04227e7c88024a159012cf2b6629501245596ed0",
+      "original_bytes": 975
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_7.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "43888392f4de5654c34d8f61813a6723f41b8d4c12d3dce38fa4c54b677103c2",
+      "original_bytes": 779
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_8.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "b479b567f6390a7564613889b24b3f619d1476b30b2c77396ea46f92f8cd63a7",
+      "original_bytes": 923
+    },
+    {
+      "path": "res/drawable-nodpi/verge_count_9.png",
+      "width": 64,
+      "height": 28,
+      "rgba_sha256": "9a7df2dd4eb20f2c5b50fa849178a9f764f776fe4acfb70e202497b151908b3f",
+      "original_bytes": 948
+    },
+    {
+      "path": "res/drawable-nodpi/verge_counter_haze.png",
+      "width": 170,
+      "height": 170,
+      "rgba_sha256": "b49ebee93ee3c703198c8401e46bcceb5459292552fbedc55dfd3059802fb931",
+      "original_bytes": 18354
+    },
+    {
+      "path": "res/drawable-nodpi/verge_day_1.png",
+      "width": 42,
+      "height": 22,
+      "rgba_sha256": "45cbe5a319de190a422654cf03fd4fd56bd711ecdcdcc3dedb0481d1b6346b66",
+      "original_bytes": 453
+    },
+    {
+      "path": "res/drawable-nodpi/verge_day_10.png",
+      "width": 42,
+      "height": 22,
+      "rgba_sha256": "d5f4901c9f2f358daf84cdff8146d9b051973b067ad1ed1d3f532117898fc472",
+      "original_bytes": 413
+    },
+    {
+      "path": "res/drawable-nodpi/verge_day_11.png",
+      "width": 42,
+      "height": 22,
+      "rgba_sha256": "8eb55ed58ef1deadafaa67b97267bcaf987a9402bd63d9db1249043662e758b8",
+      "original_bytes": 285
+    },
+    {
+      "path": "res/drawable-nodpi/verge_day_12.png",
+      "width": 42,
+      "height": 22,
+      "rgba_sha256": "fbb086977aac0866bea6de4b7e7ec9cefc4d8ecd50817cf6420ba6443b615fae",
+      "original_bytes": 388
+    },
+    {
+      "path": "res/drawable-nodpi/verge_day_13.png",
+      "width": 42,
+      "height": 22,
+      "rgba_sha256": "11304054921e29f7d8f3eb39ca2e90f1e634cc1433776e312d06e03ac3927efc",
+      "original_bytes": 480
+    },
+    {
+      "path": "res/drawable-nodpi/verge_day_14.png",
+      "width": 42,
+      "height": 22,
+      "rgba_sha256": "d6c561a03c1df7ddf91ac416a18b18ec3c458599fdc059d484108084b2fc6d4e",
+      "original_bytes": 384
+    },
+    {
+      "path": "res/drawable-nodpi/verge_day_15.png",
+      "width": 42,
+      "height": 22,
+      "rgba_sha256": "7c241d24783e07ccae270c302939e7e444b0a1c6ec9eaca1ecf59939ad0b60f4",
+      "original_bytes": 466
+    },
+    {
+      "path": "res/drawable-nodpi/verge_day_16.png",
+      "width": 42,
+      "height": 22,
+      "rgba_sha256": "0087ecf2f5339a8ecd8dbd9a3f7ebdef80d1c2fc3d50c5c6346a9807e8dbf0dc",
+      "original_bytes": 465
+    },
+    {
+      "path": "res/drawable-nodpi/verge_day_17.png",
+      "width": 42,
+      "height": 22,
+      "rgba_sha256": "4ccd7b2a87d379a400ca742eb25adcdc9453153cfc4f022173bf694cf779857f",
+      "original_bytes": 378
+    },
+    {
+      "path": "res/drawable-nodpi/verge_day_18.png",
+      "width": 42,
+      "height": 22,
+      "rgba_sha256": "d1bee6e85fa8614f055b0723392d85c515961fbcb32fb9962caa0d3954a56c28",
+      "original_bytes": 473
+    },
+    {
+      "path": "res/drawable-nodpi/verge_day_19.png",
+      "width": 42,
+      "height": 22,
+      "rgba_sha256": "3631cb28ce0a4842070ae03401864a2189241ea2d286ca21a27fae28ab9a4ed9",
+      "original_bytes": 501
+    },
+    {
+      "path": "res/drawable-nodpi/verge_day_2.png",
+      "width": 42,
+      "height": 22,
+      "rgba_sha256": "e983d7b0d1135731b7933d337c405e59a73f36a7ba3c6e48b3557141e6897e7c",
+      "original_bytes": 549
+    },
+    {
+      "path": "res/drawable-nodpi/verge_day_20.png",
+      "width": 42,
+      "height": 22,
+      "rgba_sha256": "ea69704e52cb24acaf400e857bb10e79e4db93d3f8edc6584611054568e1139d",
+      "original_bytes": 544
+    },
+    {
+      "path": "res/drawable-nodpi/verge_day_21.png",
+      "width": 42,
+      "height": 22,
+      "rgba_sha256": "f42ef3451f5e75dd78d425b7b8acffecca3c5f6fa49d607b66c357fd4f7bdd70",
+      "original_bytes": 418
+    },
+    {
+      "path": "res/drawable-nodpi/verge_day_22.png",
+      "width": 42,
+      "height": 22,
+      "rgba_sha256": "d5b0b40066f560639a3ea942bd11d743a96114628a54574b3c70833f4ef6e072",
+      "original_bytes": 475
+    },
+    {
+      "path": "res/drawable-nodpi/verge_day_23.png",
+      "width": 42,
+      "height": 22,
+      "rgba_sha256": "9f920df9f7f6e521de10d93b955c51c2c513a7a622480092f228a24e2dfc24c5",
+      "original_bytes": 521
+    },
+    {
+      "path": "res/drawable-nodpi/verge_day_24.png",
+      "width": 42,
+      "height": 22,
+      "rgba_sha256": "c1c3912ec72db8fc392b1fb8c5468f4a35bb4ab8be74f9b042cfa0af7bded23d",
+      "original_bytes": 470
+    },
+    {
+      "path": "res/drawable-nodpi/verge_day_25.png",
+      "width": 42,
+      "height": 22,
+      "rgba_sha256": "573b919529400c0ab42b115b2e77335408ba1b4223818cb272626523a74a2cbf",
+      "original_bytes": 509
+    },
+    {
+      "path": "res/drawable-nodpi/verge_day_26.png",
+      "width": 42,
+      "height": 22,
+      "rgba_sha256": "64ea50d7ef2960d91feabb4c64dd53b936820ad1c11fb35615f6ffde76dc6f98",
+      "original_bytes": 525
+    },
+    {
+      "path": "res/drawable-nodpi/verge_day_27.png",
+      "width": 42,
+      "height": 22,
+      "rgba_sha256": "820e923d8d3180adf369350da634a8e293a44505dcfbc5a76c6d2abc72098686",
+      "original_bytes": 438
+    },
+    {
+      "path": "res/drawable-nodpi/verge_day_28.png",
+      "width": 42,
+      "height": 22,
+      "rgba_sha256": "6acd0eabca34bc5a3998c95c81406617958ec9c6ec6fb3e3a68ff8ead9e8923b",
+      "original_bytes": 555
+    },
+    {
+      "path": "res/drawable-nodpi/verge_day_29.png",
+      "width": 42,
+      "height": 22,
+      "rgba_sha256": "4301c8d59d1973693f57ca271518a80dabd4afae02fbd5954ea619ce41e858fe",
+      "original_bytes": 548
+    },
+    {
+      "path": "res/drawable-nodpi/verge_day_3.png",
+      "width": 42,
+      "height": 22,
+      "rgba_sha256": "89de9dbb715ca3b65a75a886ff37583b808711955e378dc3c08e64808bb3d4c3",
+      "original_bytes": 557
+    },
+    {
+      "path": "res/drawable-nodpi/verge_day_30.png",
+      "width": 42,
+      "height": 22,
+      "rgba_sha256": "860b6300c0b62af3e66941dd969d6150dae1c6350dca2626f412fffa722aa0d5",
+      "original_bytes": 580
+    },
+    {
+      "path": "res/drawable-nodpi/verge_day_31.png",
+      "width": 42,
+      "height": 22,
+      "rgba_sha256": "dcb9218a7202feed64e84e33c58ca124215fd2cb19e828edecc4701fb49b3049",
+      "original_bytes": 477
+    },
+    {
+      "path": "res/drawable-nodpi/verge_day_4.png",
+      "width": 42,
+      "height": 22,
+      "rgba_sha256": "6cc236bca355d130bf2bf63c4de19d90e48a1f3520173d377892dca7ada9ceee",
+      "original_bytes": 494
+    },
+    {
+      "path": "res/drawable-nodpi/verge_day_5.png",
+      "width": 42,
+      "height": 22,
+      "rgba_sha256": "e1f757739da4e19cfc8608115b7963572948b6e1f521ac3a60cfc100bd785f41",
+      "original_bytes": 571
+    },
+    {
+      "path": "res/drawable-nodpi/verge_day_6.png",
+      "width": 42,
+      "height": 22,
+      "rgba_sha256": "326263bbaa5f8ac39b932b042cf611a2b07dfeb9364d62a5b9ca294ce07fb82a",
+      "original_bytes": 609
+    },
+    {
+      "path": "res/drawable-nodpi/verge_day_7.png",
+      "width": 42,
+      "height": 22,
+      "rgba_sha256": "32d08d540a4f828db4eb74a3af24fe45b6b63c3fbba4b95726a319eaab21820f",
+      "original_bytes": 460
+    },
+    {
+      "path": "res/drawable-nodpi/verge_day_8.png",
+      "width": 42,
+      "height": 22,
+      "rgba_sha256": "8ab50686db38fe84d37aaab0ddf804092f0b4c0f72d757402ce06b53ebd13d98",
+      "original_bytes": 591
+    },
+    {
+      "path": "res/drawable-nodpi/verge_day_9.png",
+      "width": 42,
+      "height": 22,
+      "rgba_sha256": "304e1d2a4d3f74419fd7d85b35b6ee20819a2a19a7e2dfee06b9e84ff4e0b403",
+      "original_bytes": 582
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_0.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "1d31af57ff3dce6fc9747d495d84441d1bf665ef75e068530d829127c7f9e2ef",
+      "original_bytes": 93650
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_1.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "ec101e9aa7ba52acc5ac5242d591248726521a163cc2bd475b79aa17c23085b7",
+      "original_bytes": 92591
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_10.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "ae34078527186c1b83bc2f29e0dc779404073a84c653266341a829ac3ebed1d1",
+      "original_bytes": 102564
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_11.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "c0d6a2017a4ff805da5e91ca2c303d5ec28148ddc3c09eb7dbbb571de23feba1",
+      "original_bytes": 103006
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_12.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "edb0415389ec874f51b074190356c831b4ba14044e7819634e2c68b10a62dd88",
+      "original_bytes": 103615
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_13.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "4163e17fa52966abde41cb557eb88c51610806f0dc02584a7b5acbe8e63189a8",
+      "original_bytes": 104517
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_14.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "6e3195553daaaa8d1b7fa4c4501b96a296897b28fd3147a45ff91d4f6aef3766",
+      "original_bytes": 105729
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_15.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "3a13793e8465ba055cc6912464a0cdd806fa488c60456af157b8cba56a694fad",
+      "original_bytes": 106885
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_16.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "ddb8c0241fc1d0e3466aa1d19df12d1a7c334426e342522c95f9f6639c06bb0d",
+      "original_bytes": 108247
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_17.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "30220bb805d1314d4a9d273ce4152e6e67d65acddd2aa65e49e534ef0251a122",
+      "original_bytes": 109128
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_18.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "0c2432a21536cca1bf3722e9dea3f0fe26ef1627c4a8a7cd08190dfc75e8c0e0",
+      "original_bytes": 110202
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_19.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "068d328ed6e0f4889dc92f1f4b65145f0ea8d456b3f37c8303f80c580d2cc357",
+      "original_bytes": 111349
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_2.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "70a6576b9c846f7fcf91c97ce19d417e2e474baf77679b3451c4bb698a168007",
+      "original_bytes": 89702
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_20.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "060c6433b0f92370892948e1cd671050ab7cd94e0e6caa4aca93e387f18951b8",
+      "original_bytes": 112242
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_21.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "fe6161b9aceb419de18e0a8a18d0890b9228489df0d0ff7b3f6f0dedd3762da0",
+      "original_bytes": 113134
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_22.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "2006e32d6c7bb803ba4053cf839894b7ea225db519ac549c6598a1b73ccdd5dd",
+      "original_bytes": 114035
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_23.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "910f1afc3869ae460d772371c749f2f38357d5598331e23db0727b1e8bd39ab7",
+      "original_bytes": 114585
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_24.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "439747990384a19e70a261e89ade8987073d371b64a5007d655524eb90a4d848",
+      "original_bytes": 114714
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_25.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "644b0244c5c3a27dfb53570387c21e1575acc3ddde4925798f355fbc80c6abbe",
+      "original_bytes": 114144
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_26.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "58183f3b747e75b19b7493486a20166fe052d6d36c1bee5d1674927bf2ae6980",
+      "original_bytes": 113765
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_27.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "9a5843aef1385856bff32642cb8e1393eb8dd6a72fc9929a04c2c5aa242c236e",
+      "original_bytes": 113084
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_28.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "37c350224b377c61494822a9a0fe7fefb4d6c707e9c93b87a5090eadb5eae40b",
+      "original_bytes": 112339
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_29.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "5eb38a6af6aa6d46d899e939f33024609c11e4957c0457bf46cc6ada13b05fbc",
+      "original_bytes": 111808
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_3.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "76f5b26fa46d234e9f82e0e6d6d19611bb8bc53b1968bd577a375955923f8b48",
+      "original_bytes": 87803
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_30.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "2b5b359b6c3360fc6b6fc96a1b86933663d2d618d6d0b04bebb4d192556c8d68",
+      "original_bytes": 111357
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_31.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "ecf0bb747cd843e41073310d147692fc1a9f5beb09e973efe710aaf83fb2a006",
+      "original_bytes": 110434
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_32.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "527f35bdef1fd8e914681f08acd615fff130c2e2d8debe627abd9985a7049225",
+      "original_bytes": 109753
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_33.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "cc36e9686256ef07218537897b7558871a692dc6283eb4aebbe1482b574dd928",
+      "original_bytes": 109492
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_34.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "fbb67c0cf160aa1540b2e49ef0b3e4049d62bc51a8b3db75dfbef3d6260bda81",
+      "original_bytes": 108425
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_35.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "fd89daa173d35e222d54b15bc29e1562443f5d3a4799da97e7dd01ab4c6465e0",
+      "original_bytes": 108066
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_36.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "4243e18e7ad3db44c836fe3e4e1bcfb90203d404f1ccc194f3113ce1add58900",
+      "original_bytes": 108010
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_37.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "733fd0f3e3bcfe0a152f0cb92628545fe08559dae5e9d80494d135c5ec30f0eb",
+      "original_bytes": 108145
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_38.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "a7b94be6dd0c1f57a842c0ffe69d3fc93fe4c8faad44c5e7568bb2787c4d0c32",
+      "original_bytes": 108480
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_39.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "dc7f39991d18d9e2f1be1772b8d8943efbfdbb4527bb0faf2b6bbdcb9f21a139",
+      "original_bytes": 108443
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_4.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "4f51278d4eacbbaf3cb10c8ac83251dfe736451f376ce7d82a017e2682e59aef",
+      "original_bytes": 103600
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_40.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "6a5f80d7d65a0e9823b4618178b8671970bcfcab5add89bb44b21c331f0b688e",
+      "original_bytes": 108495
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_41.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "e55429c9d7d32723cf721beab0795a851a6f02d6f0295ee9a6ee3df5e166d492",
+      "original_bytes": 108863
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_42.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "5abec23af0b22bf10102dc399e4b1558f51dd6333b97d8998929fcf9eb9feb2a",
+      "original_bytes": 109163
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_43.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "f0caf9dd6cbfe334b2ed3f6f6e2debfc534b0077158128ecd35a77ec10efaeb7",
+      "original_bytes": 109978
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_44.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "cce92ad5bdcbea238528437dffe3d83fc3f3b8def71e919004ae8a67d255a6a4",
+      "original_bytes": 110382
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_45.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "58d855345d86f2d5f32b72ca862ea35c47b1181ab732169447b6840420adf33a",
+      "original_bytes": 111097
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_46.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "7c6228da7ac61d49b30a4e2253c174ff2306843ac8c1a557129db691cc498e61",
+      "original_bytes": 111518
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_47.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "30814d4837b5132929a24f0fedb845fffa8194919688d1072aec29ef4c31e8a0",
+      "original_bytes": 111444
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_48.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "a12dbf1c43678820d648e40fb6fd2a8ce63e7685ca53259d46a1cd17ba66b3d2",
+      "original_bytes": 112061
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_49.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "bd5ef69867088ccdb7b86bb0e3ae18914592decccef9fb6be3342eea2c21335e",
+      "original_bytes": 111908
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_5.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "f4cb8cb02107100fbca6aec3acbd9bd713b13114b96349a0ca506ae094071d69",
+      "original_bytes": 102629
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_50.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "22f64139068bf5604fbde43f1fa597299284a7f0720edefb8ca0b57361b7631f",
+      "original_bytes": 112056
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_51.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "de9e6191ad0a4dae76dac3bd9ccf4f1f89e3760ed3ab4e412498e2129a82c8b5",
+      "original_bytes": 112000
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_52.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "3a955b772344a614df226f36e84d8882c5344c0c73f3f01cfa488b986ddde320",
+      "original_bytes": 112015
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_53.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "85d6fe4fbb54dd4dee5f593b758b5451f5a6ebadd021b6f51c5dccfe29c3881b",
+      "original_bytes": 112040
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_54.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "dc5e11603652e1b411e2fbb0004d28fcce7046eb4841ac4846f071e596dad19e",
+      "original_bytes": 111470
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_55.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "82ce3ec06eabb96022bb5d7de237d62ed1b93d49972678602aa1141e784b3066",
+      "original_bytes": 111052
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_56.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "813a4c26c9c7259ee0214e736088462890a59fd8ac053742a427679bb6fcd579",
+      "original_bytes": 110260
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_57.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "645bb3b3ce9dd9d88880b2e3434811a21d1d5127da2f739a5aaf344a2468206a",
+      "original_bytes": 109049
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_58.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "afec7213b1b39efc00218997013c376ae2124b9fa1dfbfbd83e77a35b67f58b0",
+      "original_bytes": 108096
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_59.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "ffd8ba78b0562ba99808d7dcbbea0f167ac54519d44ddcab75edb1f1b4b3cb3b",
+      "original_bytes": 106630
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_6.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "e9ac680b888388e282bd763604bb495689bcd320902eef94c63138b29d9b538a",
+      "original_bytes": 102067
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_60.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "49c0595e639717ff70fb10a8f75c33c55d7ba744ebbaf31f752a69d5bf44bb6c",
+      "original_bytes": 104820
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_61.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "718c7f749c0336aff93cf164dfadae597f7e7148c9a401efd1b079a701a9f627",
+      "original_bytes": 102776
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_62.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "69df74399a63662378a88456459a842a6b89275f3cf95183fb24173dec73d9a6",
+      "original_bytes": 100799
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_63.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "27658b29889f25b8e862c50a6803eba5211db863567189770ea9d3827d460d14",
+      "original_bytes": 99150
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_64.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "be6a816d434fb32c76cce6db0fe72159ef0dc3c57449f5eef9f95a4b43891246",
+      "original_bytes": 97836
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_65.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "eb32ab99a4554e3c0a747a6a467a624a445d09eb0a61c86778427164ac178eb9",
+      "original_bytes": 96371
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_7.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "96a24b65b3c3fa6fb2444a2c8853e02ea7aa06cb363c9b4138c28b3a160c9a63",
+      "original_bytes": 101937
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_8.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "afb7877578ad043acf351848152a54c8a2e8338e50fa539b297b257d2712094b",
+      "original_bytes": 101953
+    },
+    {
+      "path": "res/drawable-nodpi/verge_field_9.png",
+      "width": 420,
+      "height": 420,
+      "rgba_sha256": "03c09af48b2d53d1638be717c9640ac8d3e21ce4a9064f537cfe422a317bdaae",
+      "original_bytes": 102157
+    },
+    {
+      "path": "res/drawable-nodpi/verge_flash.png",
+      "width": 96,
+      "height": 96,
+      "rgba_sha256": "8461a35dccf3351a32e9e3363fd632897336755a8307f0b9758d503879b2aa98",
+      "original_bytes": 9350
+    },
+    {
+      "path": "res/drawable-nodpi/verge_hour.png",
+      "width": 48,
+      "height": 255,
+      "rgba_sha256": "e711611c8eab2c4499bb2b61aa1560b4712d3250cd806261e87a7ab0c8993771",
+      "original_bytes": 1884
+    },
+    {
+      "path": "res/drawable-nodpi/verge_hub.png",
+      "width": 28,
+      "height": 28,
+      "rgba_sha256": "1d031962735c9478951cbfb007ad108d39b9d351ece88d8a165a5d079259fc18",
+      "original_bytes": 794
+    },
+    {
+      "path": "res/drawable-nodpi/verge_hub_aod.png",
+      "width": 28,
+      "height": 28,
+      "rgba_sha256": "a5d7834640be5c892a337ffa600b114a86e058841bab2d84d0a814a537c56932",
+      "original_bytes": 930
+    },
+    {
+      "path": "res/drawable-nodpi/verge_hub_haze.png",
+      "width": 140,
+      "height": 140,
+      "rgba_sha256": "17458dfd4f7f1087b914d90bbbf331d69f0a677e6c173e8e928783a3fd535289",
+      "original_bytes": 12584
+    },
+    {
+      "path": "res/drawable-nodpi/verge_label_haze.png",
+      "width": 200,
+      "height": 200,
+      "rgba_sha256": "fb10713ccf9fcba8f435c8bba8e2d9c0d90ff4e088f2f024f1081881cbd38c4e",
+      "original_bytes": 21803
+    },
+    {
+      "path": "res/drawable-nodpi/verge_minute.png",
+      "width": 48,
+      "height": 255,
+      "rgba_sha256": "5eb017944b9aed3d0b9dbaabbf9b9b273b540209ddb558ef763d0ba98a43efc9",
+      "original_bytes": 1867
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_0.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "bf5202bd4418df1fcdb057b43c039384f6683dc36b39aef7ec3aca957a6da8a9",
+      "original_bytes": 1108
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_1.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "044586016feecae78f8b0f3acd581ccd2eecc33db4cff00480e6a2cadcbb20bd",
+      "original_bytes": 885
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_10.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "01620cac7a8b67d8630614b8d50c0272d62fe4bcc9219a5893a18acd4b6604ce",
+      "original_bytes": 869
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_11.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "69065ab931fc788e679b2b29189ea0ed653a53bf1c9ec144975b0d821759289a",
+      "original_bytes": 477
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_12.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "95fb8f3aac9bbe7532a77debfe936ae04f40230d805ea94c5fae8ebb957656af",
+      "original_bytes": 820
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_13.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "c055bbee50d3ff8edd2a0fd06a1b88e5f5fe9e72074ce2c4a2f65edfc22aa1cd",
+      "original_bytes": 943
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_14.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "ba440c5c6459c9db38fcd4551140a21192d52ccfe5c621e28897bf39040a5a73",
+      "original_bytes": 688
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_15.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "ddaaf97c69fdc73f05ef97d25a1119b90e6852f10cea9c98a17d834e6bb746fb",
+      "original_bytes": 844
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_16.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "be26efb09d5516bbf6c5afeaf07fd52549a20dbba28b1a3b50c6278d8c69f3bc",
+      "original_bytes": 985
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_17.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "d40e86bced67d951566c48871d973d801762e85381f70177323038235e46b779",
+      "original_bytes": 650
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_18.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "6aee8971843618701472c1cd3c11ae599c10e0350217f2eb6a520b92b0dc0c2b",
+      "original_bytes": 1026
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_19.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "b62b5742bb22c63ed210ddf13b3362a32e5ae424e433043fec2ec8db08c848e7",
+      "original_bytes": 1004
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_2.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "ba70e78d38b0ea588dbddb6bb0406c2a4a3776be1387e7522c65e9ab35188be3",
+      "original_bytes": 1167
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_20.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "923fb00b9a2207a023057b71236c1ad1ed42aa7780d328bf21ddde8fb3cf15c4",
+      "original_bytes": 1138
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_21.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "ab5589a8d0bc3c81e896f19d32a383cb2b3c1cd666aeb9ab66005e02387779d7",
+      "original_bytes": 758
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_22.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "0f4faf9c7cef8b9a8914ccd93a725dd2287f161cbd35c3b68f7c951c42930b56",
+      "original_bytes": 928
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_23.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "ed00dd6b1a9c975fe94b8266a0e1a7349b38d2c5bb3b4f802fe75674bbe131e2",
+      "original_bytes": 1137
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_24.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "844719ce26dff2a1ee143eb1a291e1a152141f1fdb609806d3c4cffcde69acf6",
+      "original_bytes": 899
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_25.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "9d5c44181aac6ce3b7aa9e5a80a55a9f785db7b1f70b260ce5fa985d82546604",
+      "original_bytes": 1029
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_26.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "210614e9472ab1c3a5afa9f5dd9931b7c72cec7fbb0aa100ea10f53d46c229f9",
+      "original_bytes": 1205
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_27.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "4ca8027be17737cdb032d13fdcfee08e0d1d30505c3a50abcc85975c8c5ffbdf",
+      "original_bytes": 841
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_28.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "1da07b7cd31459e59727c192218f0a137a80e6ea96011baa628fcef108d0cb65",
+      "original_bytes": 1167
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_29.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "d00e7ef510af75e50ad520971ba3cffc7923b5e35321561cc94efe2c04f7525e",
+      "original_bytes": 1152
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_3.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "d169dea2215f95d559b001fd23990c891934d51ee070d52deeb031670a616fc4",
+      "original_bytes": 1274
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_30.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "4585867c1eb39bdcf9b63072d36616a1e50055cdd6648f1a9492006f59bc74cc",
+      "original_bytes": 1197
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_31.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "5d34cbd22f02db591c1a1742fb155811ab6da0b11f49c2871827ea56892b1dcf",
+      "original_bytes": 929
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_32.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "f322ee399d365ef4d0028928fdbdfa90ac9455a6fe3309c0195465ac0faf404a",
+      "original_bytes": 1127
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_33.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "13f5aa1705565dfd1d7601d391bde91cbcb999b5bc8e548ffe5a322b496e0fe0",
+      "original_bytes": 1217
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_34.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "13dd3aa08448f936bc60bbd664046bb2018920dddc5ac629d032a6ee53be849c",
+      "original_bytes": 1071
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_35.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "a3c6172ba005994f4e07b2c33de7a4bd714abd51188f1c6c5f0a4b5a97920672",
+      "original_bytes": 1153
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_36.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "085f182ab8085e05a00570a2457ebd2841dc759bf0b61f2d8134038204307b73",
+      "original_bytes": 1277
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_37.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "71c7e3f217f3b025876687097d2ae03f4cd53e3ac9739e205a2b869666e0a7c0",
+      "original_bytes": 977
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_38.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "14f92cd385833da55bdfc10643da20e30f0cb75b217305cfb3e8a5cb6b696f8b",
+      "original_bytes": 1261
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_39.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "dbf9689a87826ccd759ef7e570f612e0b3d1a95155fbf6a192710768916bf5fa",
+      "original_bytes": 1309
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_4.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "8284c6a8cc84f2d30308d9c72525333f704661eff554146bb650b28d219b479e",
+      "original_bytes": 1060
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_40.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "b64bf1b190336409551de0f5e91df40393d84c8928c3bdeceb072d279a3613a6",
+      "original_bytes": 1050
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_41.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "e65eab6c2cd1491c6f2decf09bd09856be1a09cb012d1b90919e2b8768c76f38",
+      "original_bytes": 695
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_42.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "93d28ad79f8e36eb3fda68e9d170ac74abf4d5e512430d451c8a6f029ba8e925",
+      "original_bytes": 893
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_43.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "36bad8240f11926cd3d7698fd57a151869f618d0d3f19da0aeeb0c448a8be0d1",
+      "original_bytes": 1091
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_44.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "b650709e709497e9efe4e54a36d9a041fae27c10e122cfa9d7f4d09d6441b5fd",
+      "original_bytes": 781
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_45.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "a3385e6efbe214e4c33cb1fb5d20d2421f62dbb075ceb71fbd1b7038a65ab0e1",
+      "original_bytes": 981
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_46.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "6cd3e2aaaa251cf961bb04b32bbc72419485512a61fcabfb52c9941298e4ff49",
+      "original_bytes": 1090
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_47.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "d8d254df644e8f215cdf0f59bf5638d581bab8fd8d7b3fc3c625f20630407cce",
+      "original_bytes": 772
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_48.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "7f1d996323f28f32d23228619056a733569b2753a9dd9aa7b944268c108dce23",
+      "original_bytes": 1127
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_49.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "1ed397aea7318d8bbae6b994f7793adb2647824eccff2d0f51a360d523c0876f",
+      "original_bytes": 1146
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_5.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "1ab6ae0dcd2457f1c4c4d35b7ac31ba5820441d642ab02981c5e7cef87550e9f",
+      "original_bytes": 1195
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_50.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "abbd8f4ef03515a0a4074f66d377f592306a834c2f25327697d1372bb68af829",
+      "original_bytes": 1160
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_51.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "67e62ef4b0501b7c739ce2c254a2189d3d98838ea5c1afae37dfe88a0069b166",
+      "original_bytes": 821
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_52.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "74dca7dce134111d433ad932398d8c5908c5eb131b155ca11433267aa61ab298",
+      "original_bytes": 1037
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_53.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "dea1bb60fd152bdbf8b96e76f80c73cb7614e84574c1313e788cf1737b9125d1",
+      "original_bytes": 1182
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_54.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "8638951a111bfb0248797b8da3e8ba1b91c91a75409eeadbfebb692ec63e4f73",
+      "original_bytes": 961
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_55.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "a301e863003d47ed5621e24b2cd32a9332f4c35160c1f0e7a701701c5a52a841",
+      "original_bytes": 1018
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_56.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "928815f63df430bd7e3f4b2608b0b56011ef5e6730b74660c438e82949b6a606",
+      "original_bytes": 1194
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_57.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "f4932bb3b04f37d4fafad3759749332c7fde98cfc6a64ca8dc3102bd868e1eee",
+      "original_bytes": 850
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_58.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "3a14f1c63a805156bd430ee1ba65ee3f9272bf77c214968f4fd63e554deb38d8",
+      "original_bytes": 1215
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_59.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "66515f8ce8519deda16613f8fdff757a0811d2c040653142701010ac147e4c44",
+      "original_bytes": 1205
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_6.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "99973e5e30965cfcc4e60fa9a1d43b87ec20d3e0c9d15586c0e0df2d4069e1cc",
+      "original_bytes": 1269
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_7.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "6d865ba73738476eae7edd0183cdfa2d682ef481b5949c986cc30548f37f11c2",
+      "original_bytes": 953
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_8.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "68cf5583a19639b4365c6fa287dcad76fa08d829b581a610744cbf352e607af3",
+      "original_bytes": 1285
+    },
+    {
+      "path": "res/drawable-nodpi/verge_pair_9.png",
+      "width": 64,
+      "height": 40,
+      "rgba_sha256": "1456e8b493444a4204e761d7c347e0f085d42dde6b029e1961a4018823741565",
+      "original_bytes": 1302
+    },
+    {
+      "path": "res/drawable-nodpi/verge_sphere_l.png",
+      "width": 26,
+      "height": 26,
+      "rgba_sha256": "f1da7bc368aeee44350ade8cc33f3353892d4964aad7bb884368ac32fdabf91e",
+      "original_bytes": 604
+    },
+    {
+      "path": "res/drawable-nodpi/verge_sphere_r.png",
+      "width": 26,
+      "height": 26,
+      "rgba_sha256": "cfbdeb50872b3d28775456bcec3d3a1f16be8405c075893f2f908866827c5c25",
+      "original_bytes": 606
+    },
+    {
+      "path": "res/drawable-nodpi/verge_week_1.png",
+      "width": 54,
+      "height": 22,
+      "rgba_sha256": "04f661fe7c4cbd531092d729edcd462d139ec8ab883a37f30fc2b29eac619b3d",
+      "original_bytes": 737
+    },
+    {
+      "path": "res/drawable-nodpi/verge_week_2.png",
+      "width": 54,
+      "height": 22,
+      "rgba_sha256": "6bc538265ab53272cf4668a96efdf37a02ad174c68aa21531da5f8e89e15bc16",
+      "original_bytes": 803
+    },
+    {
+      "path": "res/drawable-nodpi/verge_week_3.png",
+      "width": 54,
+      "height": 22,
+      "rgba_sha256": "f5086698d89ddd4f3c8cf924fc60a60a37e73e92bea58f995169dfa4d067a65c",
+      "original_bytes": 424
+    },
+    {
+      "path": "res/drawable-nodpi/verge_week_4.png",
+      "width": 54,
+      "height": 22,
+      "rgba_sha256": "4adfbef338c900079f6fdb251c2a5424c093b365da8657e4c84adba5386fd2eb",
+      "original_bytes": 734
+    },
+    {
+      "path": "res/drawable-nodpi/verge_week_5.png",
+      "width": 54,
+      "height": 22,
+      "rgba_sha256": "8921a57a1265784fbe076d2685ad5bdb13879952b1e31219110dd7d0abb1f2c7",
+      "original_bytes": 395
+    },
+    {
+      "path": "res/drawable-nodpi/verge_week_6.png",
+      "width": 54,
+      "height": 22,
+      "rgba_sha256": "a10fdd788f337b8f2900e8d3f469969bc7c6c31094b0737c7246c5b594510884",
+      "original_bytes": 441
+    },
+    {
+      "path": "res/drawable-nodpi/verge_week_7.png",
+      "width": 54,
+      "height": 22,
+      "rgba_sha256": "b13af54bc2ece16ce7072bb6f7ebb86ed3268d869619c786a0b040e3e444ac38",
+      "original_bytes": 653
+    }
+  ],
+  "source_outputs": [
+    {
+      "path": "res/raw/watchface.xml",
+      "sha256": "babfd7f18821f9fa18057ac105aec387a86ef6bd6c1b01a371319c01df5ec10e"
+    },
+    {
+      "path": "source/verity-contract.xml",
+      "sha256": "458036c9d8c874874faa352b27382e217492c4b7362f03a06ad988142f8e1837"
+    }
+  ]
+}

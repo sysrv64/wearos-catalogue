@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "peek",
+  "name": "Peek",
+  "kind": "concept",
+  "idea": "Let a cat track the passage of time with its eyes.",
+  "description": "A black cat rests its paws on the time. Its tail carries a bright pink tip that draws the gaze across the dial.",
+  "how_to_read": "Read the large digital numerals. The tail is a motion cue rather than an exact seconds scale.",
+  "motion": "The pupils and tail share the same periodic motion.",
+  "aod": null,
+  "files": {
+    "source": "source/05-Peek.js",
+    "vector": "05-Peek.svg",
+    "active": "05-Peek.png",
+    "renderer": "render.js"
+  },
+  "concept_number": 5,
+  "development": {
+    "edit": "Tune the swing coordinate and the pupil and tail geometry in Peek(h, m, s).",
+    "command_from_root": "cd Ideas && node check.js && node render.js",
+    "next_step": "Try a sleeping cat for the ambient state with the numerals left clear.",
+    "test": "Inspect both ends of the swing and verify the paws never cover the time."
+  }
+}

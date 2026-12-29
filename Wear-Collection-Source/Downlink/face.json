@@ -1,0 +1,305 @@
+{
+  "schema_version": 1,
+  "id": "downlink",
+  "name": "Downlink",
+  "kind": "watchface",
+  "idea": "Imagine the watch receives its time as a satellite transmission.",
+  "description": "Live native digital clock and calendar in an original phosphor-green orbital terminal; satellite, globe and beacon animate decoratively.",
+  "summary": "A phosphor-green orbital terminal with a live digital clock, calendar and animated satellite.",
+  "how_to_read": "Read the central digital time. The globe and signal pulses are an illustration.",
+  "motion": "Original source orbit replay loops in both directions; globe gently rotates over a minute, beacon and cursor pulse.",
+  "aod": "Dim original digits and a static globe outline, without animated elements.",
+  "files": {
+    "source": "source/generate_faces.py",
+    "generator": "source/generate_faces.py",
+    "watchface": "res/raw/watchface.xml",
+    "readme": "README.md",
+    "manifest": "AndroidManifest.xml",
+    "picker_preview": "res/drawable-nodpi/preview.png",
+    "asset_generator": "generate-assets.py",
+    "generated_asset_manifest": "generated-assets.json"
+  },
+  "concept_number": 7,
+  "package_id": "studio.wearquartet.downlink",
+  "wff_version": 4,
+  "api_min": 36,
+  "concept_reference": {
+    "idea": "Imagine the watch receives its time as a satellite transmission.",
+    "motion": "The satellite crosses the sky while a projected map rotates and the signal pulses.",
+    "description": "A phosphor-green terminal places a satellite above a rotating globe. All signal and orbital activity is scripted.",
+    "development": {
+      "edit": "Edit frame() in display.js, the projection in world.js and glow in phosphor.cpp.",
+      "command_from_root": "bash Ideas/07-Downlink/source/render.sh --video",
+      "next_step": "Try an alternate pass angle while keeping the satellite clear of the numerals.",
+      "test": "Check minute rollover with the brightest pulse and compare the ambient contrast."
+    },
+    "how_to_read": "Read the central digital time. The globe and signal pulses are an illustration.",
+    "aod": "The dim time stays visible with simplified graphics and no active broadcast animation."
+  },
+  "implementation": {
+    "time": "System hour/minute with 12/24-hour mode; live weekday, date and month",
+    "animation": "Original display.js satellite/stars/pulses and phosphor.cpp, 96-frame 4 fps continuous back-and-forth orbit; source world geometry sampled 24 states over a minute with vivid beacon rings. Time/date remain live, not baked in.",
+    "aod": "Exact static original AOD starfield, outline satellite and wireframe globe; original dim digits and 12px colon. No second-driven artwork in AOD.",
+    "note": "Satellite and map are artistic, not live telemetry. No permission or network.",
+    "restoration": "CRT shader scanlines, luminance and halo are real source-rasterized layers, supersampled at 2x and individual dynamic digit/date assets use original glyph outlines. WFF animation may skip frames and differs in phase from live seconds."
+  },
+  "development": {
+    "edit": "Edit source/generate_faces.py or the declarative WFF XML. Read the project README for dependencies and resource regeneration.",
+    "command_from_root": "cd Downlink && npm ci && node source/wff_layers.js && python3 source/make_font.py && python3 source/generate_faces.py && python3 source/previews.py",
+    "next_step": "After changing the source, rebuild Downlink with the collection build.py and validate on a watch.",
+    "test": "Check minute rollover with the brightest pulse and compare the ambient contrast."
+  },
+  "original_brief": {
+    "idea": "Imagine the watch receives its time as a satellite transmission.",
+    "description": "A phosphor-green terminal places a satellite above a rotating globe. All signal and orbital activity is scripted.",
+    "how_to_read": "Read the central digital time. The globe and signal pulses are an illustration.",
+    "motion": "The satellite crosses the sky while a projected map rotates and the signal pulses.",
+    "aod": "The dim time stays visible with simplified graphics and no active broadcast animation.",
+    "development": {
+      "edit": "Edit frame() in display.js, the projection in world.js and glow in phosphor.cpp.",
+      "command_from_root": "bash Ideas/07-Downlink/source/render.sh --video",
+      "next_step": "Try an alternate pass angle while keeping the satellite clear of the numerals.",
+      "test": "Check minute rollover with the brightest pulse and compare the ambient contrast."
+    }
+  },
+  "platform": {
+    "format": "WFF 4",
+    "min_sdk": 36,
+    "target_sdk": 36,
+    "distribution": "Test-signed resource-only APK",
+    "version_code": 5,
+    "version_name": "1.3.1"
+  },
+  "preview_note": "The supplied PNGs are source-derived render proofs with fixture data, not screenshots from a physical watch.",
+  "revision": "1.3 — native palettes, editor customization and live data slots",
+  "customization": {
+    "native_editor": true,
+    "settings": {
+      "phosphor": {
+        "default": "original",
+        "options": {
+          "original": "Original green",
+          "amber": "Amber time digits",
+          "ice": "Ice blue time digits"
+        },
+        "applies": "Active and ambient clock; original shader halo preserved."
+      },
+      "orbit": {
+        "default": "live",
+        "options": {
+          "live": "Animated sweep",
+          "still": "Still satellite at representative phase"
+        },
+        "applies": "Active only; AOD already static."
+      },
+      "globe": {
+        "default": "live",
+        "options": {
+          "live": "Animated globe",
+          "still": "Still globe",
+          "hidden": "Hide globe"
+        },
+        "applies": "Active and ambient visibility; ambient globe always static."
+      },
+      "status": {
+        "default": "calendar",
+        "options": {
+          "calendar": "Calendar from local watch date",
+          "battery": "Real system battery percentage",
+          "none": "Hidden"
+        },
+        "applies": "Empty terminal slot uses calendar / battery / hidden. Selecting a native source replaces line automatically. No status in ambient."
+      },
+      "metric_icon": {
+        "default": "provider",
+        "options": {
+          "provider": "Use provider icon",
+          "generic": "Generic Material Symbols monitoring icon",
+          "hidden": "Hide text-metric icon"
+        },
+        "applies": "Short text and ranged value; icon-only data always use provider icon."
+      }
+    },
+    "all_default_preservation": "Default active and ambient source proof hashes byte-identical to revision 3; native EMPTY slot renders original built-in content.",
+    "verification": "Official WFF4 validator / memory evaluator / signature and alignment PASS. Simulated provider proofs only; physical watch editor and live sources not tested.",
+    "native_complications": {
+      "types": [
+        "SHORT_TEXT",
+        "RANGED_VALUE",
+        "MONOCHROMATIC_IMAGE",
+        "EMPTY"
+      ],
+      "slots": [
+        {
+          "id": 0,
+          "name": "Terminal metric",
+          "bounds": [
+            90,
+            270,
+            300,
+            54
+          ],
+          "empty": "Original configured status (calendar, battery, or hidden)",
+          "ambient": "Hidden, preserving original AOD"
+        }
+      ],
+      "data": "The selected installed Wear OS provider controls actual value, text, title, units, icon, permission and tap intent. Range display uses provider MIN/MAX for bounded progress. Weather, heart rate and other sources depend on system/device/provider support. No simulated data in runtime.",
+      "fallback": "Actual provider icon by default; optional official Material Symbols monitoring fallback via editor; no false metric-specific icon. Text uses SYNC_TO_DEVICE Unicode font."
+    }
+  },
+  "editor": {
+    "native_watch_face_editor": true,
+    "settings": [
+      {
+        "id": "phosphor",
+        "label": "Time phosphor",
+        "type": "ListConfiguration",
+        "default": "original",
+        "options": [
+          {
+            "id": "original",
+            "label": "Original green"
+          },
+          {
+            "id": "amber",
+            "label": "Amber"
+          },
+          {
+            "id": "ice",
+            "label": "Ice blue"
+          },
+          {
+            "id": "amethyst",
+            "label": "Violet phosphor"
+          },
+          {
+            "id": "copper",
+            "label": "Copper phosphor"
+          }
+        ]
+      },
+      {
+        "id": "orbit",
+        "label": "Satellite motion",
+        "type": "ListConfiguration",
+        "default": "live",
+        "options": [
+          {
+            "id": "live",
+            "label": "Animated sweep"
+          },
+          {
+            "id": "still",
+            "label": "Still satellite"
+          }
+        ]
+      },
+      {
+        "id": "globe",
+        "label": "Globe display",
+        "type": "ListConfiguration",
+        "default": "live",
+        "options": [
+          {
+            "id": "live",
+            "label": "Animated globe"
+          },
+          {
+            "id": "still",
+            "label": "Still globe"
+          },
+          {
+            "id": "hidden",
+            "label": "Hidden"
+          }
+        ]
+      },
+      {
+        "id": "status",
+        "label": "Empty terminal status",
+        "type": "ListConfiguration",
+        "default": "calendar",
+        "options": [
+          {
+            "id": "calendar",
+            "label": "Calendar"
+          },
+          {
+            "id": "battery",
+            "label": "Battery"
+          },
+          {
+            "id": "none",
+            "label": "Hidden"
+          }
+        ]
+      },
+      {
+        "id": "metric_icon",
+        "label": "Metric icon",
+        "type": "ListConfiguration",
+        "default": "provider",
+        "options": [
+          {
+            "id": "provider",
+            "label": "Provider icon"
+          },
+          {
+            "id": "generic",
+            "label": "Generic metric icon"
+          },
+          {
+            "id": "hidden",
+            "label": "Hide text-metric icon"
+          }
+        ]
+      }
+    ],
+    "complication_slots": [
+      {
+        "slot_id": "0",
+        "label": "Terminal metric",
+        "supported_types": [
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "90",
+          "y": "270",
+          "width": "300",
+          "height": "54"
+        },
+        "bounds": {
+          "type": "BoundingBox",
+          "x": "0",
+          "y": "0",
+          "width": "300",
+          "height": "54"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      }
+    ]
+  },
+  "data_sources": {
+    "provider_selection": "Wear OS native editor complication provider selection; availability depends on device and installed providers.",
+    "sample_values": "Software proof fixture only; runtime never fabricates provider readings."
+  },
+  "distribution": "Buildable source tree; APK and authored render proofs are provided separately.",
+  "original_work_license": "GPL-3.0-or-later",
+  "third_party_licenses": "See ../../Licenses/README.md",
+  "palette_upgrade": {
+    "authored_palette_options": 4,
+    "native_role_bindings": 0,
+    "native_control": null,
+    "native_roles": [],
+    "custom_mode": false,
+    "artwork_mode": "Authored native HSB/color variants; no added raster copies or inferred RGB editing."
+  },
+  "author": "kerneldroid (sysrv64)"
+}

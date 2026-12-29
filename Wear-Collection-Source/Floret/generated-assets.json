@@ -1,0 +1,369 @@
+{
+  "schema": 1,
+  "face": "Floret",
+  "entrypoint": "generate-assets.py",
+  "hash_definition": "SHA-256 of contiguous, unpremultiplied Pillow RGBA bytes, left to right, top to bottom. Width and height are checked separately.",
+  "renderer": {
+    "verified_os": "Debian GNU/Linux 13 (trixie), x86_64",
+    "python": "3.12.16",
+    "librsvg": "2.60.0",
+    "cairo": "1.18.4",
+    "glib": "2.84.4",
+    "pillow": "13.0.0",
+    "install": "apt-get update && apt-get install -y --no-install-recommends python3 python3-pil librsvg2-2 libcairo2 libglib2.0-0t64 tzdata"
+  },
+  "files": [
+    {
+      "path": "res/drawable-nodpi/hour_1.png",
+      "width": 54,
+      "height": 34,
+      "rgba_sha256": "e23ef01a509761ae2817774b4eded8d2ee5ceb922cddfe2417f54435bd72c05e",
+      "original_bytes": 319
+    },
+    {
+      "path": "res/drawable-nodpi/hour_10.png",
+      "width": 54,
+      "height": 34,
+      "rgba_sha256": "d59b73b765895f3a17c02400ecc41b983b163d7029de7595bd8b354bfb0f96b1",
+      "original_bytes": 758
+    },
+    {
+      "path": "res/drawable-nodpi/hour_11.png",
+      "width": 54,
+      "height": 34,
+      "rgba_sha256": "3f0c8dd8c3cddfdc2e8e025f69672b820bfc1e5e1835bae9b8c797b848926769",
+      "original_bytes": 518
+    },
+    {
+      "path": "res/drawable-nodpi/hour_12.png",
+      "width": 54,
+      "height": 34,
+      "rgba_sha256": "bee4ef02cc6ee84635a76c8434d5bec405b3e2f131ecdbfca1cab5acf3c931f0",
+      "original_bytes": 701
+    },
+    {
+      "path": "res/drawable-nodpi/hour_2.png",
+      "width": 54,
+      "height": 34,
+      "rgba_sha256": "be4ceef693ebf2ffc83ddbeb654bd7564914217dfb5d9d9ff5923cb068f0db8f",
+      "original_bytes": 502
+    },
+    {
+      "path": "res/drawable-nodpi/hour_3.png",
+      "width": 54,
+      "height": 34,
+      "rgba_sha256": "2379ddd480d617fe9074e1d6ce5476b51eb72ff832028d4c1e46c03b556e153a",
+      "original_bytes": 596
+    },
+    {
+      "path": "res/drawable-nodpi/hour_4.png",
+      "width": 54,
+      "height": 34,
+      "rgba_sha256": "809c1fb11b06eb62fbce0ef6aab1ef35af9551d6b8641932e1f60e17fbb9af9d",
+      "original_bytes": 527
+    },
+    {
+      "path": "res/drawable-nodpi/hour_5.png",
+      "width": 54,
+      "height": 34,
+      "rgba_sha256": "655572ab1ba14d410b4e39838cd74a8b8269879153c69966ca535326f4569331",
+      "original_bytes": 550
+    },
+    {
+      "path": "res/drawable-nodpi/hour_6.png",
+      "width": 54,
+      "height": 34,
+      "rgba_sha256": "8dfc54f571f774959a182f9f5ecc6cdf24319f7d038aa36254248f44d9d87b57",
+      "original_bytes": 557
+    },
+    {
+      "path": "res/drawable-nodpi/hour_7.png",
+      "width": 54,
+      "height": 34,
+      "rgba_sha256": "7a0c21030d426373cc9718055ee6ac6b5f34b0e5ed3cb2d63f0a30423052cb78",
+      "original_bytes": 385
+    },
+    {
+      "path": "res/drawable-nodpi/hour_8.png",
+      "width": 54,
+      "height": 34,
+      "rgba_sha256": "c4c879a83f033d834ad27b7980e14184d248f7ed3737d2ada723dac568b65784",
+      "original_bytes": 630
+    },
+    {
+      "path": "res/drawable-nodpi/hour_9.png",
+      "width": 54,
+      "height": 34,
+      "rgba_sha256": "8ed29f94cb048af122c1b8bb87db9a5e28408348b99868bfbecfb0308596b96a",
+      "original_bytes": 555
+    },
+    {
+      "path": "res/drawable-nodpi/metric_fallback.png",
+      "width": 96,
+      "height": 96,
+      "rgba_sha256": "f15c96be0653b0996d91964efa7a8a9bbddcb78d5be8c648638177342abfbcb0",
+      "original_bytes": 822
+    },
+    {
+      "path": "res/drawable-nodpi/petal_0.png",
+      "width": 76,
+      "height": 224,
+      "rgba_sha256": "b4926ae98b13477c0d430a3a10081a74c8c030421de10dbf1c1b88e5662f1e74",
+      "original_bytes": 2186
+    },
+    {
+      "path": "res/drawable-nodpi/petal_1.png",
+      "width": 76,
+      "height": 224,
+      "rgba_sha256": "dab886f5c688fea16087bbc61be746969dd3a4f0a101ea6be8b0635ad604b9ab",
+      "original_bytes": 2188
+    },
+    {
+      "path": "res/drawable-nodpi/petal_10.png",
+      "width": 76,
+      "height": 224,
+      "rgba_sha256": "db7a3be3d569d0fd778cca5d258db0ab49b69ea5263c7a78f3dfcf7ace261b92",
+      "original_bytes": 2082
+    },
+    {
+      "path": "res/drawable-nodpi/petal_11.png",
+      "width": 76,
+      "height": 224,
+      "rgba_sha256": "1a0612b43b39f4fed34ba596b2e05c1c0fe60d1099812eae383b69d3ece8b2d0",
+      "original_bytes": 2104
+    },
+    {
+      "path": "res/drawable-nodpi/petal_12.png",
+      "width": 76,
+      "height": 224,
+      "rgba_sha256": "5c42aab9f364c56cc744544921ade00307275c9800aaa6fabed68886b99031ea",
+      "original_bytes": 2061
+    },
+    {
+      "path": "res/drawable-nodpi/petal_13.png",
+      "width": 76,
+      "height": 224,
+      "rgba_sha256": "3f7a373d082a33752b0bd96f12d54e27d650bdfdc036d69e2e937b3f3040eb2d",
+      "original_bytes": 2028
+    },
+    {
+      "path": "res/drawable-nodpi/petal_14.png",
+      "width": 76,
+      "height": 224,
+      "rgba_sha256": "43a3aff42c4baeb4641847ec89939b9d8d3f57809a45ffa8121a260f9fbdbdd7",
+      "original_bytes": 1979
+    },
+    {
+      "path": "res/drawable-nodpi/petal_15.png",
+      "width": 76,
+      "height": 224,
+      "rgba_sha256": "e40c75699f05eba470f6e38aa4ff39d4d018b9524d3cd7afd080bd0499b24497",
+      "original_bytes": 2002
+    },
+    {
+      "path": "res/drawable-nodpi/petal_16.png",
+      "width": 76,
+      "height": 224,
+      "rgba_sha256": "fea109391a54e100029b0e3db3374bfea5b4eeb1302708f74049635bf42e3f7f",
+      "original_bytes": 1992
+    },
+    {
+      "path": "res/drawable-nodpi/petal_17.png",
+      "width": 76,
+      "height": 224,
+      "rgba_sha256": "56b26130a6885ff36dcfd29cb49e511024cb2fdbceb4307a2a2eda0002d66be5",
+      "original_bytes": 1920
+    },
+    {
+      "path": "res/drawable-nodpi/petal_18.png",
+      "width": 76,
+      "height": 224,
+      "rgba_sha256": "4753ce4697a0fe98abf0d2172bfffffabcce4962eef5475c40108886f422a728",
+      "original_bytes": 1913
+    },
+    {
+      "path": "res/drawable-nodpi/petal_19.png",
+      "width": 76,
+      "height": 224,
+      "rgba_sha256": "d2099d37f7356a7472d285cbb532be8aad9bcba669324e2d17ec5119e311fa36",
+      "original_bytes": 1915
+    },
+    {
+      "path": "res/drawable-nodpi/petal_2.png",
+      "width": 76,
+      "height": 224,
+      "rgba_sha256": "d32d17e5fe913068c05c4317d617a5f870e680b898183392bcc2a296caf0ca1d",
+      "original_bytes": 2223
+    },
+    {
+      "path": "res/drawable-nodpi/petal_20.png",
+      "width": 76,
+      "height": 224,
+      "rgba_sha256": "57d7c0e013d7dba9755fac6dcd0d8101803c86135299ac8ccfcdb2b4c12159c1",
+      "original_bytes": 1880
+    },
+    {
+      "path": "res/drawable-nodpi/petal_21.png",
+      "width": 76,
+      "height": 224,
+      "rgba_sha256": "4090509834b5d7e4013ae35b3a095bbca62b2c375982c1938f50bc6297759ae2",
+      "original_bytes": 1941
+    },
+    {
+      "path": "res/drawable-nodpi/petal_22.png",
+      "width": 76,
+      "height": 224,
+      "rgba_sha256": "51646324b0480fcdbd315efed31b0c779fa13552c05b0ba161ef516dc106c59d",
+      "original_bytes": 1912
+    },
+    {
+      "path": "res/drawable-nodpi/petal_23.png",
+      "width": 76,
+      "height": 224,
+      "rgba_sha256": "cc5694cd95faf646b0b8b12d84fcd65e3328fa758821debd7ec220a4975adb97",
+      "original_bytes": 1856
+    },
+    {
+      "path": "res/drawable-nodpi/petal_24.png",
+      "width": 76,
+      "height": 224,
+      "rgba_sha256": "ab34dba567a003c98d9c9d1bd46bafe05aa80c6724c47b43de49bf2f8252c6ef",
+      "original_bytes": 1826
+    },
+    {
+      "path": "res/drawable-nodpi/petal_25.png",
+      "width": 76,
+      "height": 224,
+      "rgba_sha256": "f29fe81348b0a3ea78685e1a514502444b2a74f95052bd3bbfb5cde97d65dc29",
+      "original_bytes": 1804
+    },
+    {
+      "path": "res/drawable-nodpi/petal_26.png",
+      "width": 76,
+      "height": 224,
+      "rgba_sha256": "b2f17af45d2fdc9cfa2617b4f1f169924290f9da6fef5afbd1f15eb1bc5a8190",
+      "original_bytes": 1731
+    },
+    {
+      "path": "res/drawable-nodpi/petal_27.png",
+      "width": 76,
+      "height": 224,
+      "rgba_sha256": "bdd3f35a917c81e412f82d18464c33e3c19bd43425b270f097db99119783b4be",
+      "original_bytes": 1769
+    },
+    {
+      "path": "res/drawable-nodpi/petal_28.png",
+      "width": 76,
+      "height": 224,
+      "rgba_sha256": "ccda7c5200cabc7f2ff5c7157b9abc7e9d128e636bf7894c036a750f3e434140",
+      "original_bytes": 1774
+    },
+    {
+      "path": "res/drawable-nodpi/petal_29.png",
+      "width": 76,
+      "height": 224,
+      "rgba_sha256": "925de57f0a4baf02b0b89a0ce71b3f4379957b3561f4ff2ca034bac80687c6e9",
+      "original_bytes": 1811
+    },
+    {
+      "path": "res/drawable-nodpi/petal_3.png",
+      "width": 76,
+      "height": 224,
+      "rgba_sha256": "073ecc727265f8a531d7a72b27a772a378b58b1fd6d5dd3445283b667602c630",
+      "original_bytes": 2155
+    },
+    {
+      "path": "res/drawable-nodpi/petal_30.png",
+      "width": 76,
+      "height": 224,
+      "rgba_sha256": "7c866f95eadc1c5cc31454f3496d5d847323a9406a13f966708108da207f0a28",
+      "original_bytes": 1759
+    },
+    {
+      "path": "res/drawable-nodpi/petal_4.png",
+      "width": 76,
+      "height": 224,
+      "rgba_sha256": "9826d5c4533e9c8e4e528466f575f512b30804d3a8941a1d7e914cb780a1507a",
+      "original_bytes": 2172
+    },
+    {
+      "path": "res/drawable-nodpi/petal_5.png",
+      "width": 76,
+      "height": 224,
+      "rgba_sha256": "b114976e426f85253f5cb61110781ece1f70bf664730ac59d06205fd97a68948",
+      "original_bytes": 2152
+    },
+    {
+      "path": "res/drawable-nodpi/petal_6.png",
+      "width": 76,
+      "height": 224,
+      "rgba_sha256": "5afc53db119abd7c38a484b5ebac9be85bc678c965db27068f2936fcfffac36e",
+      "original_bytes": 2096
+    },
+    {
+      "path": "res/drawable-nodpi/petal_7.png",
+      "width": 76,
+      "height": 224,
+      "rgba_sha256": "2aa64181b3ca71cc6c4020c39184bff4dfecc1c5bf586fba0a5365f45f6334f5",
+      "original_bytes": 2092
+    },
+    {
+      "path": "res/drawable-nodpi/petal_8.png",
+      "width": 76,
+      "height": 224,
+      "rgba_sha256": "49ab7acdd1a819bfacfed7079962c4e5bb7e144eb9a486830cb48366e6367f76",
+      "original_bytes": 2008
+    },
+    {
+      "path": "res/drawable-nodpi/petal_9.png",
+      "width": 76,
+      "height": 224,
+      "rgba_sha256": "93f8418cca163a3689015474d14b24a0e1422b000e82180576805c49eaaa9d30",
+      "original_bytes": 2040
+    },
+    {
+      "path": "res/drawable-nodpi/petal_hour.png",
+      "width": 76,
+      "height": 224,
+      "rgba_sha256": "98806c1e8cc8297e91b93a7803663594d003adb9c5e3118993275e2388dbd141",
+      "original_bytes": 2335
+    },
+    {
+      "path": "res/drawable-nodpi/preview.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "1c9963a2ae58d526cd5f94a31bb14cb542e801784ca16065f9422aa396207f5d",
+      "original_bytes": 47076
+    }
+  ],
+  "retained": [
+    {
+      "path": "source/symbols/battery_full.svg",
+      "reason": "Original licensed vector data, rasterization input or source-derived provider fixture glyph. Not a generated runtime PNG."
+    },
+    {
+      "path": "source/symbols/calendar_today.svg",
+      "reason": "Original licensed vector data, rasterization input or source-derived provider fixture glyph. Not a generated runtime PNG."
+    },
+    {
+      "path": "source/symbols/directions_walk.svg",
+      "reason": "Original licensed vector data, rasterization input or source-derived provider fixture glyph. Not a generated runtime PNG."
+    },
+    {
+      "path": "source/symbols/favorite.svg",
+      "reason": "Original licensed vector data, rasterization input or source-derived provider fixture glyph. Not a generated runtime PNG."
+    },
+    {
+      "path": "source/symbols/monitoring.svg",
+      "reason": "Original licensed vector data, rasterization input or source-derived provider fixture glyph. Not a generated runtime PNG."
+    },
+    {
+      "path": "source/symbols/thermostat.svg",
+      "reason": "Original licensed vector data, rasterization input or source-derived provider fixture glyph. Not a generated runtime PNG."
+    },
+    {
+      "path": "source/outlines.json",
+      "reason": "Original typeface outline/control-point cache, required authored geometry input (licensed SIL OFL). No generated PNG embedding."
+    }
+  ]
+}

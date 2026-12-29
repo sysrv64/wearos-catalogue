@@ -1,0 +1,15 @@
+<resources>
+  <string name="app_name">Raster</string>
+  <string name="palette">Ink palette</string>
+  <string name="original">Original</string>
+  <string name="snow">Cool cyan</string>
+  <string name="acid">Acid lime</string>
+  <string name="provider">Optional reading</string>
+  <string name="paper">Paper</string>
+  <string name="rose">Rose</string>
+  <string name="orchid">Orchid</string>
+  <string name="mono">Mono</string>
+<string name="provider_top_left">Optional top left reading</string>
+<string name="provider_bottom_left">Optional bottom left reading</string>
+<string name="provider_bottom_right">Optional bottom right reading</string>
+</resources>

@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Inlay · Watch face study</title>
+<style>
+*{box-sizing:border-box}body{--accent:#a0b2ff;background:#17171c;color:#f5f5fb;color-scheme:dark;font:15px/1.45 system-ui,sans-serif;margin:0;min-height:100svh;display:grid;place-items:center}
+main{max-width:510px;width:100%;padding:21px 23px 28px}
+header,section,.row,#tones{display:flex;align-items:center;justify-content:space-between;gap:8px}
+h1{font-weight:680;font-size:29px;letter-spacing:-1.3px;margin:0}
+button{font:inherit;font-size:14px;cursor:pointer;color:#e2e2ea;border:none;border-radius:26px;padding:11px 15px;background:#303038;font-weight:550;transition:background .18s,border-radius .24s;touch-action:manipulation}
+button[aria-pressed=true]{background:var(--accent);border-radius:14px;color:#111118}
+#face{aspect-ratio:1;display:block;width:min(100%,51svh);margin:21px auto 18px;border-radius:50%;-webkit-user-select:none;user-select:none;background:#000;cursor:pointer;touch-action:manipulation}
+output{font-variant-numeric:tabular-nums;font-size:18px;font-weight:550;color:var(--accent)}
+input{accent-color:var(--accent);width:100%;margin:9px 0 12px;display:block;cursor:pointer;height:30px}
+small,summary{font-size:13px;color:#b3b3bf}summary{cursor:pointer}
+p{color:#e0e0ec;margin:8px 0;font-size:14px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;color:#ccc}
+.row{gap:4px}details{margin-top:16px}#tones{justify-content:center;gap:14px;margin-bottom:19px}
+#tones button{width:36px;height:36px;padding:0;border-radius:50%;background:linear-gradient(135deg,var(--a) 50%,var(--b) 50%);position:relative}
+#tones button[aria-pressed=true]{outline:2px solid var(--a);outline-offset:3px;border-radius:12px}
+#tones button:after{content:"";position:absolute;top:11px;left:11px;width:14px;height:14px;border-radius:50%;box-shadow:0 0 0 2px #17171c;background:var(--c)}
+@media(max-width:365px){main{padding:16px}section button{font-size:13px;padding:10px 11px}}
+</style>
+<main>
+<header><h1>Inlay</h1><button id="aod" aria-pressed="false">Always on</button></header>
+<canvas id="face" width="1060" height="1060" tabindex="0" role="button" aria-label="Advance one minute"></canvas>
+<div id="tones" role="group" aria-label="Colour palette"></div>
+<section>
+<div class="row"><button id="demo">Demo</button><button id="live">Live</button><button id="pause">Pause</button></div>
+<output aria-live="off"></output>
+</section>
+<input type="range" min="0" max="1439" step="1" id="scrub" aria-label="Time of day">
+<p>__DESC__</p>
+<small>Tap the dial to step one minute forward. Drag the slider to try a different time. Demo skips ahead to show the transitions.</small>
+<details><summary>Credits &amp; licence</summary>
+<p>Independent design study. Google Sans Flex by The Google Sans Flex Authors.</p>
+<pre><!--LICENSES--></pre></details>
+</main>
+<script>
+'use strict'
+/*VECTOR*/
+const el=id=>document.getElementById(id)
+const face=el('face'),ctx=face.getContext('2d'),slide=el('scrub'),out=document.querySelector('output')
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches
+let mode='pause',time=times.Inlay,ambient=false,palette=0,day=new Date(2026,11,29)
+let start=performance.now(),last='',previous=609
+function switchTo(m){
+ if(m==='demo')day=new Date(2026,11,29)
+ mode=m;last='';start=performance.now()
+ for(const k of ['demo','live','pause'])el(k).setAttribute('aria-pressed',m===k)
+}
+for(const [i,label] of ['Iris','Sprout','Guava','Glacier'].entries()){
+ const btn=document.createElement('button')
+ btn.title=label;btn.setAttribute('aria-label',label)
+ btn.setAttribute('aria-pressed',i===palette)
+ for(const [j,k] of ['a','b','c'].entries())btn.style.setProperty('--'+k,palettes[i][j])
+ btn.onclick=()=>{
+  palette=i;last=''
+  document.body.style.setProperty('--accent',palettes[i][1])
+  for(const peer of el('tones').children)peer.setAttribute('aria-pressed',peer===btn)
+ }
+ el('tones').append(btn)
+}
+for(const k of ['demo','live','pause'])el(k).onclick=()=>switchTo(k)
+slide.oninput=()=>{time=Number(slide.value)*60;switchTo('pause')}
+el('aod').onclick=()=>{ambient=!ambient;last='';el('aod').setAttribute('aria-pressed',ambient)}
+function step(delta=1){
+ previous=floor(time/60)
+ const next=previous+delta
+ day=new Date(day.getFullYear(),day.getMonth(),day.getDate()+floor(next/1440))
+ time=mod(next,1440)*60
+ switchTo('step')
+}
+face.onclick=()=>step()
+face.onkeydown=e=>{
+ if(!['ArrowUp','ArrowDown','ArrowLeft','ArrowRight',' ','Enter'].includes(e.key))return
+ e.preventDefault()
+ step(['ArrowDown','ArrowLeft'].includes(e.key)?-1:1)
+}
+function run(now){
+ const elapsed=max(0,now-start)/1000
+ let scene={}
+ if(mode==='demo'){scene=story('Inlay',elapsed%15);time=scene.time}
+ if(mode==='live'){day=new Date();time=day.getHours()*3600+day.getMinutes()*60+day.getSeconds()+day.getMilliseconds()/1000}
+ if(mode==='step'){scene={previous,phase:clamp(elapsed/.66)};if(elapsed>=.66)switchTo('pause')}
+ const phase=ambient||mode==='pause'||(reduced&&mode!=='demo')?1:(scene.phase??clamp(time%60/.66))
+ const stamp=[day.getDate(),floor(time/60),phase,ambient,palette].join('/')
+ if(stamp!==last){
+   draw(ctx,face.width,{time,ambient,date:day,palette,previous:scene.previous,phase})
+   last=stamp
+   const value=two(floor(time/3600))+':'+two(floor(time/60)%60)
+   out.textContent=value;slide.value=floor(time/60);slide.setAttribute('aria-valuetext',value)
+   face.setAttribute('aria-label',value+' · '+day.toDateString()+'. Advance one minute')
+ }
+ requestAnimationFrame(run)
+}
+init().then(()=>{switchTo(reduced?'pause':'demo');run(performance.now())})
+</script></html>

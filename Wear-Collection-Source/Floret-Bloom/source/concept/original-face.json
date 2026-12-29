@@ -1,0 +1,17 @@
+{
+ "name": "Floret",
+ "idea": "One petal per hour. The longest holds the hour hand. The light hand marks minutes and a spark follows the flower’s edge once a minute.",
+ "description": "A dial that grows with the day. Each hour adds a lobe opposite the hour hand. After twelve petals, the flower folds back to a single drop.",
+ "type": "Original analog watch face study inspired by Material 3 Expressive",
+ "time": "Local time, 12-hour analog dial",
+ "motion": "Twelve silhouettes. In live mode the seconds spark keeps its true angular position and moves aside visually under the minute hand. A new shape settles over 1.16 seconds at the hour.",
+ "ambient": "Hollow flower and hour hand, a solid minute hand, stationary within the minute. No seconds spark.",
+ "palettes": ["Violet", "Peony", "Mint", "Apricot"],
+ "demo": "15-second loop of 12 selected readings, starting at 10:09. Accelerated transitions. Live shows local time.",
+ "grid": 480,
+ "player": "Floret.html",
+ "source": "../source/studio.cjs",
+ "renders": ["Floret.png", "Floret-Hours.png", "Floret-Active.png", "Floret-AOD.png", "Floret-Five.png", "Floret-Seven.png", "Floret.mp4"],
+ "credits": "Independent design. Google Sans Flex by The Google Sans Flex Authors. No affiliation with Google.",
+ "licenses": {"sourceAndArtwork":"MIT", "fontAndOutlines":"OFL-1.1"}
+}

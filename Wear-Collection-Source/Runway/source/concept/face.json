@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "runway",
+  "name": "Runway",
+  "kind": "Digital interval watch face",
+  "idea": "Read the next interval down the road. Each stripe is one second. Cross the lit gate to change between running and walking.",
+  "description": "A curved neon track projects twenty seconds ahead of the wearer. Lime means run and cyan means walk. The new colour appears on the far side of the gate before the pace changes.",
+  "reading": "24-hour clock at the centre. Current interval and remaining time above. Live starts a repeating 60-second run and 30-second walk.",
+  "ambient": "Dim time, weekday and date over a fine road outline. No live interval graphics in ambient mode.",
+  "preview": "09:27:53",
+  "files": ["Runway-Active.png","Runway-Gate.png","Runway-AOD.png","Runway.mp4","Runway.html"],
+  "source": "../source/studio.cjs",
+  "license": "MIT for original artwork, custom clock numerals and code. Inter and its outlines are under SIL OFL 1.1.",
+  "inspiration": "Xiaomi Watch 5 sports faces with condensed numerals."
+}

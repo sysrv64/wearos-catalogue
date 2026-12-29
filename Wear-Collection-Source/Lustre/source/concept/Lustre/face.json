@@ -1,0 +1,12 @@
+{
+  "name":"Lustre",
+  "kind":"analog",
+  "idea":"Twelve curved folds mark the hours. The one at the minute hand fans into five narrow folds so you can read individual minutes along the edge.",
+  "description":"A moving reflection follows the seconds needle. The pleats meet at the central pinion and return to exact time bearings on the outer edge. The fine folds fade between adjacent sectors at a five-minute boundary.",
+  "aod":"Reduce the colour field to a faint edge light, keep both hands and suppress the seconds needle. Minute updates.",
+  "choices":["Bloom","Lagoon","Ember"],
+  "preview_time":"10:08:37.2",
+  "source":"../source/studio.cjs",
+  "player":"Lustre.html",
+  "license":"MIT for the original design and code."
+}

@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "id": "sling",
+  "name": "Sling",
+  "kind": "watchface",
+  "idea": "Turn the space between two hands into a track for the seconds.",
+  "description": "Two numbered badges travel around a dial. A flexible ribbon joins them while the date and a reading move into open space.",
+  "summary": "Hour and minute badges orbit on a flexible ribbon, clearing space for date and live readings.",
+  "how_to_read": "Read the larger badge for the hour and the smaller one for the minute.",
+  "motion": "The hour retreats when the badges approach. The seconds bead can use the rim if the ribbon gets too short.",
+  "aod": "Thin outlines, numbers and hour marks stay visible.",
+  "files": {
+    "source": "face.js",
+    "watchface": "res/raw/watchface.xml",
+    "readme": "README.md",
+    "manifest": "AndroidManifest.xml",
+    "picker_preview": "res/drawable-nodpi/preview.png",
+    "asset_generator": "generate-assets.py",
+    "generated_asset_manifest": "generated-assets.json"
+  },
+  "platform": {
+    "format": "WFF 4",
+    "min_sdk": 36,
+    "target_sdk": 36,
+    "distribution": "WFF4 test-signed APK v2; new debug certificate (older original signature not available)",
+    "version_code": 5,
+    "version_name": "1.3.3"
+  },
+  "editor": {
+    "native_watch_face_editor": true,
+    "settings": [
+      {
+        "id": "palette",
+        "label": "Palette",
+        "type": "ColorConfiguration",
+        "default": "c0",
+        "options": [
+          {
+            "id": "c0",
+            "label": "Mint",
+            "colors": "#A2F5D9 #A4C9FF #E0FCF5 #233A54 #142F28"
+          },
+          {
+            "id": "c1",
+            "label": "Orchid",
+            "colors": "#DBB7FF #FFC2E4 #FBEDFF #522C42 #291D38"
+          },
+          {
+            "id": "c2",
+            "label": "Marigold",
+            "colors": "#FFDF91 #FFA18C #FFF0DA #522A1D #382C17"
+          },
+          {
+            "id": "c3",
+            "label": "Pool",
+            "colors": "#A1DAFF #8CECCF #ECFAFF #163D38 #132D41"
+          },
+          {
+            "id": "c4",
+            "label": "Dahlia",
+            "colors": "#F9C1DA #BDAAFF #FFF1F8 #4A305B #382031"
+          },
+          {
+            "id": "c5",
+            "label": "Citrus",
+            "colors": "#E5EF91 #FFCE91 #FFFAD9 #554229 #354016"
+          },
+          {
+            "id": "c6",
+            "label": "Glacier",
+            "colors": "#8BEBDD #B8E0FF #EDFFFC #243C59 #143738"
+          }
+        ]
+      },
+      {
+        "id": "bridge",
+        "label": "Connection",
+        "type": "ListConfiguration",
+        "default": "ribbon",
+        "options": [
+          {
+            "id": "ribbon",
+            "label": "Ribbon"
+          },
+          {
+            "id": "fine",
+            "label": "Fine line"
+          },
+          {
+            "id": "none",
+            "label": "None"
+          }
+        ]
+      },
+      {
+        "id": "seconds",
+        "label": "Seconds",
+        "type": "ListConfiguration",
+        "default": "ride",
+        "options": [
+          {
+            "id": "ride",
+            "label": "Along the ribbon"
+          },
+          {
+            "id": "rim",
+            "label": "At the edge"
+          },
+          {
+            "id": "off",
+            "label": "Off"
+          }
+        ]
+      },
+      {
+        "id": "scale",
+        "label": "Minute marks",
+        "type": "ListConfiguration",
+        "default": "full",
+        "options": [
+          {
+            "id": "full",
+            "label": "All"
+          },
+          {
+            "id": "hours",
+            "label": "Hours only"
+          }
+        ]
+      },
+      {
+        "id": "reading",
+        "label": "Extra dial",
+        "type": "ListConfiguration",
+        "default": "pulse",
+        "options": [
+          {
+            "id": "pulse",
+            "label": "Heart rate"
+          },
+          {
+            "id": "steps",
+            "label": "Steps"
+          },
+          {
+            "id": "battery",
+            "label": "Battery"
+          },
+          {
+            "id": "off",
+            "label": "Off"
+          }
+        ]
+      },
+      {
+        "id": "calendar",
+        "label": "Floating date",
+        "type": "ListConfiguration",
+        "default": "yes",
+        "options": [
+          {
+            "id": "yes",
+            "label": "Show"
+          },
+          {
+            "id": "no",
+            "label": "Hide"
+          }
+        ]
+      },
+      {
+        "id": "data_panel",
+        "label": "Live data panel",
+        "type": "ListConfiguration",
+        "default": "original",
+        "options": [
+          {
+            "id": "original",
+            "label": "Original layout"
+          },
+          {
+            "id": "weather",
+            "label": "Weather temperature"
+          },
+          {
+            "id": "heart",
+            "label": "Heart rate"
+          },
+          {
+            "id": "steps",
+            "label": "Daily steps"
+          },
+          {
+            "id": "battery",
+            "label": "Battery"
+          },
+          {
+            "id": "provider",
+            "label": "Choose a complication"
+          }
+        ]
+      }
+    ],
+    "complication_slots": [
+      {
+        "slot_id": "0",
+        "label": "Live data source",
+        "supported_types": [
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "162",
+          "y": "390",
+          "width": "156",
+          "height": "52"
+        },
+        "bounds": {
+          "type": "BoundingBox",
+          "x": "0",
+          "y": "0",
+          "width": "156",
+          "height": "52"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      }
+    ]
+  },
+  "development": {
+    "edit": "Adjust the badge positions and ribbon in face.js. Keep the collision rules when resizing the badges.",
+    "command_from_root": "npm run generate && npm test",
+    "next_step": "Try a wider minute badge and tune the distance at which the bead moves to the rim.",
+    "test": "Inspect 12:00, 12:01 and 06:30 with a long step count and date enabled."
+  },
+  "complications": [
+    {
+      "slot_id": 0,
+      "default": "EMPTY",
+      "native_editor": true,
+      "supported_types": [
+        "SHORT_TEXT",
+        "RANGED_VALUE",
+        "MONOCHROMATIC_IMAGE",
+        "EMPTY"
+      ],
+      "appearance": "Select Choose a complication in Live data panel; then select the source in the native editor. Original layout remains default. Active mode only."
+    }
+  ],
+  "data_panel": {
+    "sources": [
+      "WEATHER.IS_AVAILABLE/IS_ERROR/TEMPERATURE/TEMPERATURE_UNIT",
+      "HEART_RATE",
+      "STEP_COUNT",
+      "BATTERY_PERCENT",
+      "COMPLICATION.*"
+    ],
+    "availability": "Unavailable values use --. Weather unit follows device; stale available forecast flagged !. No invented provider labels or units.",
+    "source_icons": "Material Symbols Outlined, Apache-2.0, Google LLC",
+    "fixture_proofs": "data-*.png are host examples, not device screenshots"
+  },
+  "package_id": "studio.sysrv.quartet.sling",
+  "revision": "1.3 — native provider slot",
+  "data_sources": {
+    "provider_selection": "Wear OS native editor complication provider selection; availability depends on device and installed providers.",
+    "sample_values": "Software proof fixture only; runtime never fabricates provider readings."
+  },
+  "distribution": "Buildable source tree; APK and authored render proofs are provided separately.",
+  "original_work_license": "GPL-3.0-or-later",
+  "third_party_licenses": "See ../../Licenses/README.md",
+  "author": "kerneldroid (sysrv64)"
+}

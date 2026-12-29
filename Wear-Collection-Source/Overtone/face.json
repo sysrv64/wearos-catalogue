@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "id": "overtone",
+  "name": "Overtone",
+  "idea": "Let the wave carry the charge. Its bright loop climbs the right side of the dial as the battery fills.",
+  "description": "An original ribbon of light inspired by Xperia Z drifts around a two-line clock inspired by Xperia X. Four custom drawn digits sit above a compact English date.",
+  "how_to_read": "Hours above minutes in 24-hour format. The knot sits low at empty, halfway up at 50 percent and high at full charge. This is a qualitative indicator.",
+  "motion": "The folds oscillate in a 60-second cycle around a charge-dependent anchor. Only the simulated charge changes the anchor height.",
+  "aod": "Three stationary threads, a dimmed clock, the date and the same charge anchor. No glow or animated oscillation.",
+  "kind": "watchface",
+  "package_id": "studio.sysrv.quartet.overtone",
+  "summary": "An original luminous ribbon with a bright loop that rises with real battery charge.",
+  "files": {
+    "source": "source/generate.py",
+    "watchface": "res/raw/watchface.xml",
+    "manifest": "AndroidManifest.xml",
+    "picker_preview": "res/drawable-nodpi/preview.png",
+    "asset_generator": "generate-assets.py",
+    "generated_asset_manifest": "generated-assets.json",
+    "concept_source": "source/concept/Overtone.cjs",
+    "native_qa": "source/verify-native.py",
+    "readme": "README.md"
+  },
+  "platform": {
+    "watch_face_format": 4,
+    "min_sdk": 36,
+    "target_sdk": 36,
+    "version_code": 2,
+    "version_name": "1.0.1"
+  },
+  "implementation": {
+    "format": "Native resource-only WFF4, no executable logic in watchface APK",
+    "runtime_data": "HOUR_0_23, MINUTE, DAY_OF_WEEK, DAY, MONTH, SECOND_MILLISECOND, BATTERY_PERCENT. No simulated battery, no provider values fabricated.",
+    "typography": "Original custom four-digit paths and Lato uppercase date cache, source-rendered independently from imagery.",
+    "animation": "Exact moving bright central loop compiled to native dynamic cubic segment endpoints; diffuse source silk uses 11 charge bins and 12 cyclic phase poses, continuous bilinear alpha interpolation with exact charge-anchor correction. Ambient uses three native stationary cubic strokes with live anchor.",
+    "quality": "Finite raster pose interpolation is an approximation for diffuse ribbons; native bright knot and ambient line endpoints derived from the original model; original artwork and palettes retained. Unsupported battery hides the charge cue rather than displaying fabricated data.",
+    "preview": "Original approved demo rendered by retained source, not hardware."
+  },
+  "editor": {
+    "settings": [
+      {
+        "id": "palette",
+        "label": "Palette",
+        "type": "ListConfiguration",
+        "default": "violet",
+        "options": [
+          {
+            "id": "violet",
+            "label": "Violet"
+          },
+          {
+            "id": "azure",
+            "label": "Azure"
+          },
+          {
+            "id": "crimson",
+            "label": "Crimson"
+          },
+          {
+            "id": "jade",
+            "label": "Jade overtone"
+          },
+          {
+            "id": "custom_accents",
+            "label": "Custom accents"
+          }
+        ]
+      },
+      {
+        "id": "accent_palette",
+        "label": "Custom accents",
+        "type": "ColorConfiguration",
+        "default": "original",
+        "options": [
+          {
+            "id": "original",
+            "label": "As designed",
+            "colors": "#F5EAFF #12051D"
+          },
+          {
+            "id": "frost",
+            "label": "Frost",
+            "colors": "#E4F7FF #071C29"
+          },
+          {
+            "id": "copper",
+            "label": "Copper",
+            "colors": "#FFDBAE #30170C"
+          },
+          {
+            "id": "jade",
+            "label": "Jade",
+            "colors": "#D1F8E4 #0B271F"
+          },
+          {
+            "id": "rose",
+            "label": "Rose",
+            "colors": "#FFE1EA #2C1022"
+          }
+        ]
+      }
+    ],
+    "complication_slots": [
+      {
+        "slot_id": "1",
+        "label": "Optional reading",
+        "supported_types": [
+          "SHORT_TEXT",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "138",
+          "y": "28",
+          "width": "82",
+          "height": "26"
+        },
+        "bounds": {
+          "type": "BoundingRoundBox",
+          "x": "0",
+          "y": "0",
+          "width": "82",
+          "height": "26",
+          "cornerRadius": "13"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      }
+    ]
+  },
+  "original_work_license": "GPL-3.0-or-later",
+  "third_party_licenses": "Lato outline cache SIL-OFL-1.1; exact original credits and OFL restored via catalogue Licenses index; node canvas is a generator-only MIT dependency.",
+  "palette_upgrade": {
+    "authored_palette_options": 4,
+    "native_role_bindings": 4,
+    "native_control": "accent_palette",
+    "native_roles": [
+      "Signal stroke",
+      "Signal background"
+    ],
+    "custom_mode": true,
+    "artwork_mode": "Authored native HSB/color variants; no added raster copies or inferred RGB editing."
+  },
+  "author": "kerneldroid (sysrv64)"
+}

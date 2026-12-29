@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "id": "shear",
+  "name": "Shear",
+  "kind": "watchface",
+  "idea": "A single cut through a numeral carries the minute and the passing seconds.",
+  "description": "The hour stays upright. Its two halves slide along a narrow cut. The angle of that cut is the minute hand. Two small digits identify its reading end. A point travels along the cut once a minute.",
+  "summary": "A finely cut numeral carries the minute angle while a small point travels along the cut.",
+  "how_to_read": "Read the large hour, then the two digits at the tip. The point starts at the opposite edge at zero seconds and reaches the minute digits at the end of the minute.",
+  "motion": "Each minute the halves draw level and slip past one another again as the cut advances six degrees. At the hour the central numeral changes. Ambient transitions interpolate corresponding vertices of two weights of Google Sans Flex.",
+  "aod": "The dot disappears, the line becomes stationary within the minute, and the hour thins to weight 245. Paper switches to a black background. Mono keeps its neutral line.",
+  "files": {
+    "generator": "source/generate.py",
+    "concept_source": "source/Shear.cjs",
+    "outlines": "source/letters.json",
+    "watchface": "res/raw/watchface.xml",
+    "manifest": "AndroidManifest.xml",
+    "build": "build.py",
+    "readme": "README.md",
+    "qa_check": "source/check.py",
+    "source": "source/generate.py",
+    "picker_preview": "res/drawable-nodpi/preview.png",
+    "asset_generator": "generate-assets.py",
+    "generated_asset_manifest": "generated-assets.json"
+  },
+  "demo": {
+    "time": "10:09:49",
+    "clock": "12h",
+    "palettes": [
+      "Signal",
+      "Paper",
+      "Mono"
+    ],
+    "fps": 60,
+    "duration_seconds": 15,
+    "size": [
+      1080,
+      1080
+    ]
+  },
+  "development": {
+    "edit": "Edit palettes, split() for the cut, label() for optical spacing, frame() for the seconds track and story() for the two preview shots.",
+    "command_from_root": "python3 source/generate.py && python3 source/check.py",
+    "test": "python3 source/check.py; official WFF4 validator and memory estimator",
+    "next_step": "Verify vendor mask rendering, native complication editor and transition timing on a physical Wear OS watch."
+  },
+  "package_id": "studio.sysrv.quartet.shear",
+  "version_code": 1,
+  "version_name": "1.0",
+  "platform": {
+    "format": "WFF4",
+    "min_sdk": 36,
+    "target_sdk": 36,
+    "distribution": "Resource-only test APK"
+  },
+  "editor": {
+    "native_watch_face_editor": true,
+    "settings": [
+      {
+        "id": "palette",
+        "label": "Color palette",
+        "type": "ListConfiguration",
+        "default": "signal",
+        "options": [
+          {
+            "id": "signal",
+            "label": "Signal"
+          },
+          {
+            "id": "paper",
+            "label": "Paper"
+          },
+          {
+            "id": "mono",
+            "label": "Mono"
+          },
+          {
+            "id": "electric",
+            "label": "Electric blue"
+          },
+          {
+            "id": "acid",
+            "label": "Acid green"
+          },
+          {
+            "id": "custom_accents",
+            "label": "Custom accents"
+          }
+        ]
+      },
+      {
+        "id": "accent_palette",
+        "label": "Custom accents",
+        "type": "ColorConfiguration",
+        "default": "original",
+        "options": [
+          {
+            "id": "original",
+            "label": "As designed",
+            "colors": "#F7F4EC #AA4129 #FF5028 #323131 #605D5B"
+          },
+          {
+            "id": "cyan",
+            "label": "Cyan",
+            "colors": "#E5FAFF #2B789B #43D3FF #243D49 #46616F"
+          },
+          {
+            "id": "lime",
+            "label": "Lime",
+            "colors": "#F6FFE9 #688E36 #B1E431 #344124 #576B3C"
+          },
+          {
+            "id": "violet",
+            "label": "Violet",
+            "colors": "#F8EFFF #8D4CBA #D993FF #42304A #63516D"
+          },
+          {
+            "id": "amber",
+            "label": "Amber",
+            "colors": "#FFF7E5 #A87329 #FFC05E #453820 #685842"
+          }
+        ]
+      }
+    ],
+    "complication_slots": [
+      {
+        "slot_id": "1",
+        "label": "Adaptive upper data",
+        "supported_types": [
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "GOAL_PROGRESS",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "96",
+          "y": "54",
+          "width": "288",
+          "height": "62"
+        },
+        "bounds": {
+          "type": "BoundingBox",
+          "x": "0",
+          "y": "0",
+          "width": "288",
+          "height": "62"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      },
+      {
+        "slot_id": "2",
+        "label": "Adaptive lower data",
+        "supported_types": [
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "GOAL_PROGRESS",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "96",
+          "y": "364",
+          "width": "288",
+          "height": "62"
+        },
+        "bounds": {
+          "type": "BoundingBox",
+          "x": "0",
+          "y": "0",
+          "width": "288",
+          "height": "62"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      }
+    ]
+  },
+  "implementation": "WFF4 paired renderMode=MASK groups, genuine source numeral outlines, native SECOND_MILLISECOND-driven smoothstep minute reconvergence and hour/minute transitions. Static AOD with original fine weight, exact palette and slit. System-native AOD alpha crossfade rather than intermediate outline morph.",
+  "original_brief": {
+    "idea": "A single cut through a numeral carries the minute and the passing seconds.",
+    "description": "The hour stays upright. Its two halves slide along a narrow cut. The angle of that cut is the minute hand. Two small digits identify its reading end. A point travels along the cut once a minute.",
+    "how_to_read": "Read the large hour, then the two digits at the tip. The point starts at the opposite edge at zero seconds and reaches the minute digits at the end of the minute.",
+    "motion": "Each minute the halves draw level and slip past one another again as the cut advances six degrees. At the hour the central numeral changes. Ambient transitions interpolate corresponding vertices of two weights of Google Sans Flex.",
+    "aod": "The dot disappears, the line becomes stationary within the minute, and the hour thins to weight 245. Paper switches to a black background. Mono keeps its neutral line.",
+    "development": {
+      "edit": "Edit palettes, split() for the cut, label() for optical spacing, frame() for the seconds track and story() for the two preview shots.",
+      "command_from_root": "npm install --prefix source && node source/Shear.cjs --video",
+      "test": "node source/test.cjs",
+      "next_step": "Evaluate mask support and cache size on the target platform. Check screen margins and ambient power use on a physical OLED watch."
+    },
+    "demo": {
+      "time": "10:09:49",
+      "clock": "12h",
+      "palettes": [
+        "Signal",
+        "Paper",
+        "Mono"
+      ],
+      "fps": 60,
+      "duration_seconds": 15,
+      "size": [
+        1080,
+        1080
+      ]
+    }
+  },
+  "data_sources": {
+    "provider_selection": "Wear OS native data provider selection; availability depends on installed compatible providers.",
+    "sample_values": "Software proof fixtures, not actual runtime measurements."
+  },
+  "original_work_license": "GPL-3.0-or-later",
+  "third_party_licenses": "See ../../Licenses/README.md",
+  "palette_upgrade": {
+    "authored_palette_options": 216,
+    "native_role_bindings": 210,
+    "native_control": "accent_palette",
+    "native_roles": [
+      "Time",
+      "Secondary accent",
+      "Active accent",
+      "Track",
+      "Muted labels"
+    ],
+    "custom_mode": true,
+    "artwork_mode": "Authored native HSB/color variants; no added raster copies or inferred RGB editing."
+  },
+  "author": "kerneldroid (sysrv64)"
+}

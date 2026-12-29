@@ -1,0 +1,2286 @@
+<?xml version='1.0' encoding='utf-8'?>
+<WatchFace width="480" height="480" clipShape="CIRCLE">
+  <Metadata key="CLOCK_TYPE" value="ANALOG" />
+  <Metadata key="PREVIEW_TIME" value="10:08:31" />
+  <UserConfigurations>
+    <ColorConfiguration id="palette" displayName="palette" defaultValue="original">
+      <ColorOption id="original" displayName="original" colors="#F7FBFF #ACCCFF #D8E9FF #A3B0C9" />
+      <ColorOption id="frost" displayName="frost" colors="#F7FBFF #A4E8EE #D7F5FF #B0CCD2" />
+      <ColorOption id="orchid" displayName="orchid" colors="#F7FBFF #D5BFFA #DCD2FF #BDB3DA" />
+      <ColorOption id="coral" displayName="coral" colors="#FFF4EE #FFC2AE #FFE2D6 #C9A99E" />
+      <ColorOption id="jade" displayName="jade" colors="#E9FFF6 #91E4CA #D8F9E9 #A4C9BB" />
+      <ColorOption id="amber" displayName="amber" colors="#FFF9EC #F6D58A #FFEBC0 #C8BA99" />
+      <ColorOption id="moon" displayName="moon" colors="#F3F7FF #BDC3D9 #E0E4F3 #A9AEC1" />
+    </ColorConfiguration>
+    <ListConfiguration id="date" displayName="date" defaultValue="shown">
+      <ListOption id="shown" displayName="shown" />
+      <ListOption id="hidden" displayName="hidden" />
+    </ListConfiguration>
+    <ListConfiguration id="counter" displayName="counter" defaultValue="shown">
+      <ListOption id="shown" displayName="shown" />
+      <ListOption id="hidden" displayName="hidden" />
+    </ListConfiguration>
+  </UserConfigurations>
+  <Scene backgroundColor="#000000">
+    <Group name="Schedule" x="0" y="0" width="480" height="480">
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" />
+          <Transform target="startX" value="(((([HOUR_0_11]*60+[MINUTE]) &gt;= 0 &amp;&amp; ([HOUR_0_11]*60+[MINUTE]) &lt;= 9) || (([HOUR_0_11]*60+[MINUTE]) &gt;= 21 &amp;&amp; ([HOUR_0_11]*60+[MINUTE]) &lt;= 69) || (([HOUR_0_11]*60+[MINUTE]) &gt;= 81 &amp;&amp; ([HOUR_0_11]*60+[MINUTE]) &lt;= 93) || (([HOUR_0_11]*60+[MINUTE]) &gt;= 293 &amp;&amp; ([HOUR_0_11]*60+[MINUTE]) &lt;= 307) || (([HOUR_0_11]*60+[MINUTE]) &gt;= 353 &amp;&amp; ([HOUR_0_11]*60+[MINUTE]) &lt;= 367) || (([HOUR_0_11]*60+[MINUTE]) &gt;= 413 &amp;&amp; ([HOUR_0_11]*60+[MINUTE]) &lt;= 427) || (([HOUR_0_11]*60+[MINUTE]) &gt;= 473 &amp;&amp; ([HOUR_0_11]*60+[MINUTE]) &lt;= 487) || (([HOUR_0_11]*60+[MINUTE]) &gt;= 533 &amp;&amp; ([HOUR_0_11]*60+[MINUTE]) &lt;= 547) || (([HOUR_0_11]*60+[MINUTE]) &gt;= 593 &amp;&amp; ([HOUR_0_11]*60+[MINUTE]) &lt;= 607) || (([HOUR_0_11]*60+[MINUTE]) &gt;= 626 &amp;&amp; ([HOUR_0_11]*60+[MINUTE]) &lt;= 669) || (([HOUR_0_11]*60+[MINUTE]) &gt;= 681 &amp;&amp; ([HOUR_0_11]*60+[MINUTE]) &lt;= 719)) ? 3 : (((([HOUR_0_11]*60+[MINUTE]) &gt;= 10 &amp;&amp; ([HOUR_0_11]*60+[MINUTE]) &lt;= 20) || (([HOUR_0_11]*60+[MINUTE]) &gt;= 70 &amp;&amp; ([HOUR_0_11]*60+[MINUTE]) &lt;= 80) || (([HOUR_0_11]*60+[MINUTE]) &gt;= 113 &amp;&amp; ([HOUR_0_11]*60+[MINUTE]) &lt;= 127) || (([HOUR_0_11]*60+[MINUTE]) &gt;= 173 &amp;&amp; ([HOUR_0_11]*60+[MINUTE]) &lt;= 187) || (([HOUR_0_11]*60+[MINUTE]) &gt;= 233 &amp;&amp; ([HOUR_0_11]*60+[MINUTE]) &lt;= 247) || (([HOUR_0_11]*60+[MINUTE]) &gt;= 670 &amp;&amp; ([HOUR_0_11]*60+[MINUTE]) &lt;= 680)) ? 2 : 0))" />
+          <Reference name="verge_n0" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" />
+          <Transform target="startX" value="((((([HOUR_0_11]*60+[MINUTE]+719)%720) &gt;= 0 &amp;&amp; (([HOUR_0_11]*60+[MINUTE]+719)%720) &lt;= 9) || ((([HOUR_0_11]*60+[MINUTE]+719)%720) &gt;= 21 &amp;&amp; (([HOUR_0_11]*60+[MINUTE]+719)%720) &lt;= 69) || ((([HOUR_0_11]*60+[MINUTE]+719)%720) &gt;= 81 &amp;&amp; (([HOUR_0_11]*60+[MINUTE]+719)%720) &lt;= 93) || ((([HOUR_0_11]*60+[MINUTE]+719)%720) &gt;= 293 &amp;&amp; (([HOUR_0_11]*60+[MINUTE]+719)%720) &lt;= 307) || ((([HOUR_0_11]*60+[MINUTE]+719)%720) &gt;= 353 &amp;&amp; (([HOUR_0_11]*60+[MINUTE]+719)%720) &lt;= 367) || ((([HOUR_0_11]*60+[MINUTE]+719)%720) &gt;= 413 &amp;&amp; (([HOUR_0_11]*60+[MINUTE]+719)%720) &lt;= 427) || ((([HOUR_0_11]*60+[MINUTE]+719)%720) &gt;= 473 &amp;&amp; (([HOUR_0_11]*60+[MINUTE]+719)%720) &lt;= 487) || ((([HOUR_0_11]*60+[MINUTE]+719)%720) &gt;= 533 &amp;&amp; (([HOUR_0_11]*60+[MINUTE]+719)%720) &lt;= 547) || ((([HOUR_0_11]*60+[MINUTE]+719)%720) &gt;= 593 &amp;&amp; (([HOUR_0_11]*60+[MINUTE]+719)%720) &lt;= 607) || ((([HOUR_0_11]*60+[MINUTE]+719)%720) &gt;= 626 &amp;&amp; (([HOUR_0_11]*60+[MINUTE]+719)%720) &lt;= 669) || ((([HOUR_0_11]*60+[MINUTE]+719)%720) &gt;= 681 &amp;&amp; (([HOUR_0_11]*60+[MINUTE]+719)%720) &lt;= 719)) ? 3 : ((((([HOUR_0_11]*60+[MINUTE]+719)%720) &gt;= 10 &amp;&amp; (([HOUR_0_11]*60+[MINUTE]+719)%720) &lt;= 20) || ((([HOUR_0_11]*60+[MINUTE]+719)%720) &gt;= 70 &amp;&amp; (([HOUR_0_11]*60+[MINUTE]+719)%720) &lt;= 80) || ((([HOUR_0_11]*60+[MINUTE]+719)%720) &gt;= 113 &amp;&amp; (([HOUR_0_11]*60+[MINUTE]+719)%720) &lt;= 127) || ((([HOUR_0_11]*60+[MINUTE]+719)%720) &gt;= 173 &amp;&amp; (([HOUR_0_11]*60+[MINUTE]+719)%720) &lt;= 187) || ((([HOUR_0_11]*60+[MINUTE]+719)%720) &gt;= 233 &amp;&amp; (([HOUR_0_11]*60+[MINUTE]+719)%720) &lt;= 247) || ((([HOUR_0_11]*60+[MINUTE]+719)%720) &gt;= 670 &amp;&amp; (([HOUR_0_11]*60+[MINUTE]+719)%720) &lt;= 680)) ? 2 : 0))" />
+          <Reference name="verge_p0" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" />
+          <Transform target="startX" value="(((([HOUR_0_11]*60+[MINUTE]) &gt;= 281 &amp;&amp; ([HOUR_0_11]*60+[MINUTE]) &lt;= 289) || (([HOUR_0_11]*60+[MINUTE]) &gt;= 341 &amp;&amp; ([HOUR_0_11]*60+[MINUTE]) &lt;= 349) || (([HOUR_0_11]*60+[MINUTE]) &gt;= 401 &amp;&amp; ([HOUR_0_11]*60+[MINUTE]) &lt;= 409) || (([HOUR_0_11]*60+[MINUTE]) &gt;= 503 &amp;&amp; ([HOUR_0_11]*60+[MINUTE]) &lt;= 517) || (([HOUR_0_11]*60+[MINUTE]) &gt;= 563 &amp;&amp; ([HOUR_0_11]*60+[MINUTE]) &lt;= 577)) ? 3 : (((([HOUR_0_11]*60+[MINUTE]) &gt;= 23 &amp;&amp; ([HOUR_0_11]*60+[MINUTE]) &lt;= 37) || (([HOUR_0_11]*60+[MINUTE]) &gt;= 83 &amp;&amp; ([HOUR_0_11]*60+[MINUTE]) &lt;= 97) || (([HOUR_0_11]*60+[MINUTE]) &gt;= 143 &amp;&amp; ([HOUR_0_11]*60+[MINUTE]) &lt;= 157) || (([HOUR_0_11]*60+[MINUTE]) &gt;= 203 &amp;&amp; ([HOUR_0_11]*60+[MINUTE]) &lt;= 217) || (([HOUR_0_11]*60+[MINUTE]) &gt;= 263 &amp;&amp; ([HOUR_0_11]*60+[MINUTE]) &lt;= 280) || (([HOUR_0_11]*60+[MINUTE]) &gt;= 290 &amp;&amp; ([HOUR_0_11]*60+[MINUTE]) &lt;= 340) || (([HOUR_0_11]*60+[MINUTE]) &gt;= 350 &amp;&amp; ([HOUR_0_11]*60+[MINUTE]) &lt;= 400) || (([HOUR_0_11]*60+[MINUTE]) &gt;= 410 &amp;&amp; ([HOUR_0_11]*60+[MINUTE]) &lt;= 457) || (([HOUR_0_11]*60+[MINUTE]) &gt;= 623 &amp;&amp; ([HOUR_0_11]*60+[MINUTE]) &lt;= 637) || (([HOUR_0_11]*60+[MINUTE]) &gt;= 683 &amp;&amp; ([HOUR_0_11]*60+[MINUTE]) &lt;= 697)) ? 2 : (((([HOUR_0_11]*60+[MINUTE]) &gt;= 0 &amp;&amp; ([HOUR_0_11]*60+[MINUTE]) &lt;= 22) || (([HOUR_0_11]*60+[MINUTE]) &gt;= 38 &amp;&amp; ([HOUR_0_11]*60+[MINUTE]) &lt;= 82) || (([HOUR_0_11]*60+[MINUTE]) &gt;= 98 &amp;&amp; ([HOUR_0_11]*60+[MINUTE]) &lt;= 142) || (([HOUR_0_11]*60+[MINUTE]) &gt;= 158 &amp;&amp; ([HOUR_0_11]*60+[MINUTE]) &lt;= 202) || (([HOUR_0_11]*60+[MINUTE]) &gt;= 218 &amp;&amp; ([HOUR_0_11]*60+[MINUTE]) &lt;= 262) || (([HOUR_0_11]*60+[MINUTE]) &gt;= 458 &amp;&amp; ([HOUR_0_11]*60+[MINUTE]) &lt;= 502) || (([HOUR_0_11]*60+[MINUTE]) &gt;= 518 &amp;&amp; ([HOUR_0_11]*60+[MINUTE]) &lt;= 562) || (([HOUR_0_11]*60+[MINUTE]) &gt;= 578 &amp;&amp; ([HOUR_0_11]*60+[MINUTE]) &lt;= 622) || (([HOUR_0_11]*60+[MINUTE]) &gt;= 638 &amp;&amp; ([HOUR_0_11]*60+[MINUTE]) &lt;= 682) || (([HOUR_0_11]*60+[MINUTE]) &gt;= 698 &amp;&amp; ([HOUR_0_11]*60+[MINUTE]) &lt;= 719)) ? 1 : 0)))" />
+          <Reference name="verge_n1" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" />
+          <Transform target="startX" value="((((([HOUR_0_11]*60+[MINUTE]+719)%720) &gt;= 281 &amp;&amp; (([HOUR_0_11]*60+[MINUTE]+719)%720) &lt;= 289) || ((([HOUR_0_11]*60+[MINUTE]+719)%720) &gt;= 341 &amp;&amp; (([HOUR_0_11]*60+[MINUTE]+719)%720) &lt;= 349) || ((([HOUR_0_11]*60+[MINUTE]+719)%720) &gt;= 401 &amp;&amp; (([HOUR_0_11]*60+[MINUTE]+719)%720) &lt;= 409) || ((([HOUR_0_11]*60+[MINUTE]+719)%720) &gt;= 503 &amp;&amp; (([HOUR_0_11]*60+[MINUTE]+719)%720) &lt;= 517) || ((([HOUR_0_11]*60+[MINUTE]+719)%720) &gt;= 563 &amp;&amp; (([HOUR_0_11]*60+[MINUTE]+719)%720) &lt;= 577)) ? 3 : ((((([HOUR_0_11]*60+[MINUTE]+719)%720) &gt;= 23 &amp;&amp; (([HOUR_0_11]*60+[MINUTE]+719)%720) &lt;= 37) || ((([HOUR_0_11]*60+[MINUTE]+719)%720) &gt;= 83 &amp;&amp; (([HOUR_0_11]*60+[MINUTE]+719)%720) &lt;= 97) || ((([HOUR_0_11]*60+[MINUTE]+719)%720) &gt;= 143 &amp;&amp; (([HOUR_0_11]*60+[MINUTE]+719)%720) &lt;= 157) || ((([HOUR_0_11]*60+[MINUTE]+719)%720) &gt;= 203 &amp;&amp; (([HOUR_0_11]*60+[MINUTE]+719)%720) &lt;= 217) || ((([HOUR_0_11]*60+[MINUTE]+719)%720) &gt;= 263 &amp;&amp; (([HOUR_0_11]*60+[MINUTE]+719)%720) &lt;= 280) || ((([HOUR_0_11]*60+[MINUTE]+719)%720) &gt;= 290 &amp;&amp; (([HOUR_0_11]*60+[MINUTE]+719)%720) &lt;= 340) || ((([HOUR_0_11]*60+[MINUTE]+719)%720) &gt;= 350 &amp;&amp; (([HOUR_0_11]*60+[MINUTE]+719)%720) &lt;= 400) || ((([HOUR_0_11]*60+[MINUTE]+719)%720) &gt;= 410 &amp;&amp; (([HOUR_0_11]*60+[MINUTE]+719)%720) &lt;= 457) || ((([HOUR_0_11]*60+[MINUTE]+719)%720) &gt;= 623 &amp;&amp; (([HOUR_0_11]*60+[MINUTE]+719)%720) &lt;= 637) || ((([HOUR_0_11]*60+[MINUTE]+719)%720) &gt;= 683 &amp;&amp; (([HOUR_0_11]*60+[MINUTE]+719)%720) &lt;= 697)) ? 2 : ((((([HOUR_0_11]*60+[MINUTE]+719)%720) &gt;= 0 &amp;&amp; (([HOUR_0_11]*60+[MINUTE]+719)%720) &lt;= 22) || ((([HOUR_0_11]*60+[MINUTE]+719)%720) &gt;= 38 &amp;&amp; (([HOUR_0_11]*60+[MINUTE]+719)%720) &lt;= 82) || ((([HOUR_0_11]*60+[MINUTE]+719)%720) &gt;= 98 &amp;&amp; (([HOUR_0_11]*60+[MINUTE]+719)%720) &lt;= 142) || ((([HOUR_0_11]*60+[MINUTE]+719)%720) &gt;= 158 &amp;&amp; (([HOUR_0_11]*60+[MINUTE]+719)%720) &lt;= 202) || ((([HOUR_0_11]*60+[MINUTE]+719)%720) &gt;= 218 &amp;&amp; (([HOUR_0_11]*60+[MINUTE]+719)%720) &lt;= 262) || ((([HOUR_0_11]*60+[MINUTE]+719)%720) &gt;= 458 &amp;&amp; (([HOUR_0_11]*60+[MINUTE]+719)%720) &lt;= 502) || ((([HOUR_0_11]*60+[MINUTE]+719)%720) &gt;= 518 &amp;&amp; (([HOUR_0_11]*60+[MINUTE]+719)%720) &lt;= 562) || ((([HOUR_0_11]*60+[MINUTE]+719)%720) &gt;= 578 &amp;&amp; (([HOUR_0_11]*60+[MINUTE]+719)%720) &lt;= 622) || ((([HOUR_0_11]*60+[MINUTE]+719)%720) &gt;= 638 &amp;&amp; (([HOUR_0_11]*60+[MINUTE]+719)%720) &lt;= 682) || ((([HOUR_0_11]*60+[MINUTE]+719)%720) &gt;= 698 &amp;&amp; (([HOUR_0_11]*60+[MINUTE]+719)%720) &lt;= 719)) ? 1 : 0)))" />
+          <Reference name="verge_p1" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+    </Group>
+    <Group name="Active" x="0" y="0" width="480" height="480" alpha="255">
+      <Variant mode="AMBIENT" target="alpha" value="0" />
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" />
+          <Transform target="startX" value="([MINUTE]+[SECOND_MILLISECOND]/60-(60-[SECOND_MILLISECOND])/2)*6" />
+          <Reference name="verge_left" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" />
+          <Transform target="startX" value="([MINUTE]+[SECOND_MILLISECOND]/60+(60-[SECOND_MILLISECOND])/2)*6" />
+          <Reference name="verge_right" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" />
+          <Transform target="startX" value="60-[SECOND_MILLISECOND]" />
+          <Reference name="verge_gap" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" />
+          <Transform target="startX" value="60-[SECOND]" />
+          <Reference name="verge_countdown" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+      <Group name="OpticalRibs" x="0" y="0" width="480" height="480">
+        <Transform target="angle" value="[MINUTE]*6" />
+        <Group name="FieldSample" x="0" y="0" width="480" height="480">
+          <Condition>
+            <Expressions>
+              <Expression name="o0">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 0</Expression>
+              <Expression name="o1">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 1</Expression>
+              <Expression name="o2">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 2</Expression>
+              <Expression name="o3">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 3</Expression>
+              <Expression name="o4">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 4</Expression>
+              <Expression name="o5">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 5</Expression>
+              <Expression name="o6">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 6</Expression>
+              <Expression name="o7">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 7</Expression>
+              <Expression name="o8">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 8</Expression>
+              <Expression name="o9">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 9</Expression>
+              <Expression name="o10">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 10</Expression>
+              <Expression name="o11">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 11</Expression>
+              <Expression name="o12">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 12</Expression>
+              <Expression name="o13">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 13</Expression>
+              <Expression name="o14">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 14</Expression>
+              <Expression name="o15">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 15</Expression>
+              <Expression name="o16">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 16</Expression>
+              <Expression name="o17">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 17</Expression>
+              <Expression name="o18">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 18</Expression>
+              <Expression name="o19">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 19</Expression>
+              <Expression name="o20">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 20</Expression>
+              <Expression name="o21">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 21</Expression>
+              <Expression name="o22">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 22</Expression>
+              <Expression name="o23">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 23</Expression>
+              <Expression name="o24">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 24</Expression>
+              <Expression name="o25">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 25</Expression>
+              <Expression name="o26">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 26</Expression>
+              <Expression name="o27">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 27</Expression>
+              <Expression name="o28">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 28</Expression>
+              <Expression name="o29">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 29</Expression>
+              <Expression name="o30">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 30</Expression>
+              <Expression name="o31">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 31</Expression>
+              <Expression name="o32">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 32</Expression>
+              <Expression name="o33">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 33</Expression>
+              <Expression name="o34">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 34</Expression>
+              <Expression name="o35">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 35</Expression>
+              <Expression name="o36">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 36</Expression>
+              <Expression name="o37">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 37</Expression>
+              <Expression name="o38">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 38</Expression>
+              <Expression name="o39">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 39</Expression>
+              <Expression name="o40">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 40</Expression>
+              <Expression name="o41">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 41</Expression>
+              <Expression name="o42">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 42</Expression>
+              <Expression name="o43">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 43</Expression>
+              <Expression name="o44">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 44</Expression>
+              <Expression name="o45">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 45</Expression>
+              <Expression name="o46">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 46</Expression>
+              <Expression name="o47">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 47</Expression>
+              <Expression name="o48">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 48</Expression>
+              <Expression name="o49">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 49</Expression>
+              <Expression name="o50">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 50</Expression>
+              <Expression name="o51">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 51</Expression>
+              <Expression name="o52">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 52</Expression>
+              <Expression name="o53">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 53</Expression>
+              <Expression name="o54">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 54</Expression>
+              <Expression name="o55">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 55</Expression>
+              <Expression name="o56">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 56</Expression>
+              <Expression name="o57">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 57</Expression>
+              <Expression name="o58">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 58</Expression>
+              <Expression name="o59">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 59</Expression>
+              <Expression name="o60">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 60</Expression>
+              <Expression name="o61">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 61</Expression>
+              <Expression name="o62">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 62</Expression>
+              <Expression name="o63">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 63</Expression>
+              <Expression name="o64">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 64</Expression>
+              <Expression name="o65">(([SECOND_MILLISECOND] &lt; 2 ? floor([SECOND_MILLISECOND]*4) : [SECOND]+6)) == 65</Expression>
+            </Expressions>
+            <Compare expression="o0">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_0" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o1">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_1" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o2">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_2" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o3">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_3" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o4">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_4" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o5">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_5" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o6">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_6" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o7">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_7" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o8">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_8" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o9">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_9" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o10">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_10" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o11">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_11" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o12">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_12" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o13">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_13" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o14">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_14" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o15">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_15" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o16">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_16" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o17">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_17" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o18">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_18" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o19">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_19" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o20">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_20" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o21">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_21" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o22">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_22" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o23">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_23" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o24">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_24" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o25">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_25" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o26">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_26" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o27">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_27" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o28">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_28" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o29">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_29" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o30">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_30" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o31">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_31" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o32">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_32" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o33">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_33" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o34">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_34" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o35">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_35" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o36">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_36" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o37">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_37" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o38">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_38" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o39">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_39" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o40">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_40" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o41">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_41" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o42">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_42" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o43">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_43" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o44">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_44" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o45">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_45" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o46">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_46" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o47">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_47" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o48">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_48" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o49">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_49" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o50">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_50" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o51">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_51" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o52">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_52" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o53">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_53" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o54">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_54" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o55">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_55" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o56">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_56" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o57">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_57" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o58">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_58" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o59">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_59" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o60">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_60" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o61">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_61" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o62">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_62" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o63">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_63" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o64">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_64" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o65">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="verge_field_65" />
+              </PartImage>
+            </Compare>
+          </Condition>
+        </Group>
+      </Group>
+      <Group name="WaveLeft" x="0" y="0" width="480" height="480">
+        <Transform target="angle" value="[REFERENCE.verge_left]" />
+        <Transform target="alpha" value="255*(clamp(([SECOND_MILLISECOND]-0.85)/0.32,0,1)*clamp(([SECOND_MILLISECOND]-0.85)/0.32,0,1)*(3-2*clamp(([SECOND_MILLISECOND]-0.85)/0.32,0,1)))" />
+        <PartImage x="221" y="10" width="38" height="38">
+          <Image resource="verge_bead" />
+        </PartImage>
+      </Group>
+      <Group name="WaveRight" x="0" y="0" width="480" height="480">
+        <Transform target="angle" value="[REFERENCE.verge_right]" />
+        <Transform target="alpha" value="255*(clamp(([SECOND_MILLISECOND]-0.85)/0.32,0,1)*clamp(([SECOND_MILLISECOND]-0.85)/0.32,0,1)*(3-2*clamp(([SECOND_MILLISECOND]-0.85)/0.32,0,1)))" />
+        <PartImage x="221" y="10" width="38" height="38">
+          <Image resource="verge_bead" />
+        </PartImage>
+      </Group>
+      <Group name="HubPulse" x="0" y="0" width="480" height="480">
+        <Transform target="angle" value="[MINUTE]*6" />
+        <Transform target="alpha" value="255*(1-(clamp(([SECOND_MILLISECOND]-0.98)/0.26,0,1)*clamp(([SECOND_MILLISECOND]-0.98)/0.26,0,1)*(3-2*clamp(([SECOND_MILLISECOND]-0.98)/0.26,0,1))))" />
+        <PartImage x="192" y="-19" width="96" height="96">
+          <Image resource="verge_flash" />
+          <Transform target="y" value="-19+422*(clamp(([SECOND_MILLISECOND]-0.04)/1.02,0,1)*clamp(([SECOND_MILLISECOND]-0.04)/1.02,0,1)*(3-2*clamp(([SECOND_MILLISECOND]-0.04)/1.02,0,1)))" />
+        </PartImage>
+      </Group>
+      <Group name="ClockReadout" x="0" y="0" width="480" height="480">
+        <Transform target="alpha" value="([REFERENCE.verge_n0] == [REFERENCE.verge_p0] ? 255 : 255*abs(2*(clamp(([SECOND_MILLISECOND]-0)/0.35,0,1)*clamp(([SECOND_MILLISECOND]-0)/0.35,0,1)*(3-2*clamp(([SECOND_MILLISECOND]-0)/0.35,0,1)))-1))" />
+        <Transform target="x" value="(([SECOND_MILLISECOND] &lt; .175 &amp;&amp; [REFERENCE.verge_n0] != [REFERENCE.verge_p0]) ? [REFERENCE.verge_p0] : [REFERENCE.verge_n0]) == 2 ? -118 : ((([SECOND_MILLISECOND] &lt; .175 &amp;&amp; [REFERENCE.verge_n0] != [REFERENCE.verge_p0]) ? [REFERENCE.verge_p0] : [REFERENCE.verge_n0]) == 3 ? 118 : 0)" />
+        <Transform target="y" value="(((([SECOND_MILLISECOND] &lt; .175 &amp;&amp; [REFERENCE.verge_n0] != [REFERENCE.verge_p0]) ? [REFERENCE.verge_p0] : [REFERENCE.verge_n0]) == 0 ? 117 : ((([SECOND_MILLISECOND] &lt; .175 &amp;&amp; [REFERENCE.verge_n0] != [REFERENCE.verge_p0]) ? [REFERENCE.verge_p0] : [REFERENCE.verge_n0]) == 1 ? 342 : 240))-240)-((([SECOND_MILLISECOND] &lt; .175 &amp;&amp; [REFERENCE.verge_n0] != [REFERENCE.verge_p0]) ? [REFERENCE.verge_p0] : [REFERENCE.verge_n0]) &gt;= 2 ? .73 : 1)*(117-240)" />
+        <Transform target="scaleX" value="((([SECOND_MILLISECOND] &lt; .175 &amp;&amp; [REFERENCE.verge_n0] != [REFERENCE.verge_p0]) ? [REFERENCE.verge_p0] : [REFERENCE.verge_n0]) &gt;= 2 ? .73 : 1)" />
+        <Transform target="scaleY" value="((([SECOND_MILLISECOND] &lt; .175 &amp;&amp; [REFERENCE.verge_n0] != [REFERENCE.verge_p0]) ? [REFERENCE.verge_p0] : [REFERENCE.verge_n0]) &gt;= 2 ? .73 : 1)" />
+        <PartImage x="140" y="12" width="200" height="200">
+          <Image resource="verge_label_haze" />
+        </PartImage>
+        <Group name="HourPair" x="0" y="0" width="480" height="480">
+          <Condition>
+            <Expressions>
+              <Expression name="o0">([HOUR_0_23]) == 0</Expression>
+              <Expression name="o1">([HOUR_0_23]) == 1</Expression>
+              <Expression name="o2">([HOUR_0_23]) == 2</Expression>
+              <Expression name="o3">([HOUR_0_23]) == 3</Expression>
+              <Expression name="o4">([HOUR_0_23]) == 4</Expression>
+              <Expression name="o5">([HOUR_0_23]) == 5</Expression>
+              <Expression name="o6">([HOUR_0_23]) == 6</Expression>
+              <Expression name="o7">([HOUR_0_23]) == 7</Expression>
+              <Expression name="o8">([HOUR_0_23]) == 8</Expression>
+              <Expression name="o9">([HOUR_0_23]) == 9</Expression>
+              <Expression name="o10">([HOUR_0_23]) == 10</Expression>
+              <Expression name="o11">([HOUR_0_23]) == 11</Expression>
+              <Expression name="o12">([HOUR_0_23]) == 12</Expression>
+              <Expression name="o13">([HOUR_0_23]) == 13</Expression>
+              <Expression name="o14">([HOUR_0_23]) == 14</Expression>
+              <Expression name="o15">([HOUR_0_23]) == 15</Expression>
+              <Expression name="o16">([HOUR_0_23]) == 16</Expression>
+              <Expression name="o17">([HOUR_0_23]) == 17</Expression>
+              <Expression name="o18">([HOUR_0_23]) == 18</Expression>
+              <Expression name="o19">([HOUR_0_23]) == 19</Expression>
+              <Expression name="o20">([HOUR_0_23]) == 20</Expression>
+              <Expression name="o21">([HOUR_0_23]) == 21</Expression>
+              <Expression name="o22">([HOUR_0_23]) == 22</Expression>
+              <Expression name="o23">([HOUR_0_23]) == 23</Expression>
+            </Expressions>
+            <Compare expression="o0">
+              <PartImage x="177" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_0" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o1">
+              <PartImage x="177" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_1" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o2">
+              <PartImage x="177" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_2" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o3">
+              <PartImage x="177" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_3" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o4">
+              <PartImage x="177" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_4" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o5">
+              <PartImage x="177" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_5" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o6">
+              <PartImage x="177" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_6" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o7">
+              <PartImage x="177" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_7" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o8">
+              <PartImage x="177" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_8" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o9">
+              <PartImage x="177" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_9" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o10">
+              <PartImage x="177" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_10" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o11">
+              <PartImage x="177" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_11" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o12">
+              <PartImage x="177" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_12" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o13">
+              <PartImage x="177" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_13" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o14">
+              <PartImage x="177" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_14" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o15">
+              <PartImage x="177" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_15" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o16">
+              <PartImage x="177" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_16" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o17">
+              <PartImage x="177" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_17" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o18">
+              <PartImage x="177" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_18" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o19">
+              <PartImage x="177" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_19" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o20">
+              <PartImage x="177" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_20" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o21">
+              <PartImage x="177" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_21" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o22">
+              <PartImage x="177" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_22" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o23">
+              <PartImage x="177" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_23" />
+              </PartImage>
+            </Compare>
+          </Condition>
+        </Group>
+        <PartImage x="232" y="86" width="16" height="40" tintColor="[CONFIGURATION.palette.0]">
+          <Image resource="verge_colon" />
+        </PartImage>
+        <Group name="MinutePair" x="0" y="0" width="480" height="480">
+          <Condition>
+            <Expressions>
+              <Expression name="o0">([MINUTE]) == 0</Expression>
+              <Expression name="o1">([MINUTE]) == 1</Expression>
+              <Expression name="o2">([MINUTE]) == 2</Expression>
+              <Expression name="o3">([MINUTE]) == 3</Expression>
+              <Expression name="o4">([MINUTE]) == 4</Expression>
+              <Expression name="o5">([MINUTE]) == 5</Expression>
+              <Expression name="o6">([MINUTE]) == 6</Expression>
+              <Expression name="o7">([MINUTE]) == 7</Expression>
+              <Expression name="o8">([MINUTE]) == 8</Expression>
+              <Expression name="o9">([MINUTE]) == 9</Expression>
+              <Expression name="o10">([MINUTE]) == 10</Expression>
+              <Expression name="o11">([MINUTE]) == 11</Expression>
+              <Expression name="o12">([MINUTE]) == 12</Expression>
+              <Expression name="o13">([MINUTE]) == 13</Expression>
+              <Expression name="o14">([MINUTE]) == 14</Expression>
+              <Expression name="o15">([MINUTE]) == 15</Expression>
+              <Expression name="o16">([MINUTE]) == 16</Expression>
+              <Expression name="o17">([MINUTE]) == 17</Expression>
+              <Expression name="o18">([MINUTE]) == 18</Expression>
+              <Expression name="o19">([MINUTE]) == 19</Expression>
+              <Expression name="o20">([MINUTE]) == 20</Expression>
+              <Expression name="o21">([MINUTE]) == 21</Expression>
+              <Expression name="o22">([MINUTE]) == 22</Expression>
+              <Expression name="o23">([MINUTE]) == 23</Expression>
+              <Expression name="o24">([MINUTE]) == 24</Expression>
+              <Expression name="o25">([MINUTE]) == 25</Expression>
+              <Expression name="o26">([MINUTE]) == 26</Expression>
+              <Expression name="o27">([MINUTE]) == 27</Expression>
+              <Expression name="o28">([MINUTE]) == 28</Expression>
+              <Expression name="o29">([MINUTE]) == 29</Expression>
+              <Expression name="o30">([MINUTE]) == 30</Expression>
+              <Expression name="o31">([MINUTE]) == 31</Expression>
+              <Expression name="o32">([MINUTE]) == 32</Expression>
+              <Expression name="o33">([MINUTE]) == 33</Expression>
+              <Expression name="o34">([MINUTE]) == 34</Expression>
+              <Expression name="o35">([MINUTE]) == 35</Expression>
+              <Expression name="o36">([MINUTE]) == 36</Expression>
+              <Expression name="o37">([MINUTE]) == 37</Expression>
+              <Expression name="o38">([MINUTE]) == 38</Expression>
+              <Expression name="o39">([MINUTE]) == 39</Expression>
+              <Expression name="o40">([MINUTE]) == 40</Expression>
+              <Expression name="o41">([MINUTE]) == 41</Expression>
+              <Expression name="o42">([MINUTE]) == 42</Expression>
+              <Expression name="o43">([MINUTE]) == 43</Expression>
+              <Expression name="o44">([MINUTE]) == 44</Expression>
+              <Expression name="o45">([MINUTE]) == 45</Expression>
+              <Expression name="o46">([MINUTE]) == 46</Expression>
+              <Expression name="o47">([MINUTE]) == 47</Expression>
+              <Expression name="o48">([MINUTE]) == 48</Expression>
+              <Expression name="o49">([MINUTE]) == 49</Expression>
+              <Expression name="o50">([MINUTE]) == 50</Expression>
+              <Expression name="o51">([MINUTE]) == 51</Expression>
+              <Expression name="o52">([MINUTE]) == 52</Expression>
+              <Expression name="o53">([MINUTE]) == 53</Expression>
+              <Expression name="o54">([MINUTE]) == 54</Expression>
+              <Expression name="o55">([MINUTE]) == 55</Expression>
+              <Expression name="o56">([MINUTE]) == 56</Expression>
+              <Expression name="o57">([MINUTE]) == 57</Expression>
+              <Expression name="o58">([MINUTE]) == 58</Expression>
+              <Expression name="o59">([MINUTE]) == 59</Expression>
+            </Expressions>
+            <Compare expression="o0">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_0" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o1">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_1" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o2">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_2" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o3">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_3" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o4">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_4" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o5">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_5" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o6">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_6" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o7">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_7" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o8">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_8" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o9">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_9" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o10">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_10" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o11">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_11" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o12">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_12" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o13">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_13" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o14">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_14" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o15">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_15" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o16">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_16" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o17">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_17" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o18">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_18" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o19">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_19" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o20">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_20" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o21">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_21" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o22">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_22" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o23">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_23" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o24">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_24" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o25">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_25" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o26">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_26" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o27">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_27" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o28">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_28" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o29">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_29" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o30">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_30" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o31">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_31" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o32">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_32" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o33">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_33" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o34">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_34" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o35">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_35" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o36">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_36" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o37">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_37" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o38">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_38" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o39">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_39" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o40">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_40" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o41">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_41" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o42">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_42" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o43">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_43" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o44">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_44" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o45">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_45" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o46">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_46" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o47">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_47" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o48">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_48" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o49">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_49" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o50">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_50" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o51">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_51" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o52">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_52" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o53">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_53" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o54">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_54" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o55">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_55" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o56">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_56" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o57">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_57" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o58">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_58" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o59">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.0]">
+                <Image resource="verge_pair_59" />
+              </PartImage>
+            </Compare>
+          </Condition>
+        </Group>
+        <Group name="DateStamp" x="0" y="0" width="480" height="480">
+          <Transform target="alpha" value="[CONFIGURATION.date] == &quot;shown&quot; ? 255 : 0" />
+          <Group name="WeekdayMask" x="0" y="0" width="480" height="480">
+            <Condition>
+              <Expressions>
+                <Expression name="o1">([DAY_OF_WEEK]) == 1</Expression>
+                <Expression name="o2">([DAY_OF_WEEK]) == 2</Expression>
+                <Expression name="o3">([DAY_OF_WEEK]) == 3</Expression>
+                <Expression name="o4">([DAY_OF_WEEK]) == 4</Expression>
+                <Expression name="o5">([DAY_OF_WEEK]) == 5</Expression>
+                <Expression name="o6">([DAY_OF_WEEK]) == 6</Expression>
+                <Expression name="o7">([DAY_OF_WEEK]) == 7</Expression>
+              </Expressions>
+              <Compare expression="o1">
+                <PartImage x="192" y="131" width="54" height="22" tintColor="[CONFIGURATION.palette.1]">
+                  <Image resource="verge_week_1" />
+                </PartImage>
+              </Compare>
+              <Compare expression="o2">
+                <PartImage x="192" y="131" width="54" height="22" tintColor="[CONFIGURATION.palette.1]">
+                  <Image resource="verge_week_2" />
+                </PartImage>
+              </Compare>
+              <Compare expression="o3">
+                <PartImage x="192" y="131" width="54" height="22" tintColor="[CONFIGURATION.palette.1]">
+                  <Image resource="verge_week_3" />
+                </PartImage>
+              </Compare>
+              <Compare expression="o4">
+                <PartImage x="192" y="131" width="54" height="22" tintColor="[CONFIGURATION.palette.1]">
+                  <Image resource="verge_week_4" />
+                </PartImage>
+              </Compare>
+              <Compare expression="o5">
+                <PartImage x="192" y="131" width="54" height="22" tintColor="[CONFIGURATION.palette.1]">
+                  <Image resource="verge_week_5" />
+                </PartImage>
+              </Compare>
+              <Compare expression="o6">
+                <PartImage x="192" y="131" width="54" height="22" tintColor="[CONFIGURATION.palette.1]">
+                  <Image resource="verge_week_6" />
+                </PartImage>
+              </Compare>
+              <Compare expression="o7">
+                <PartImage x="192" y="131" width="54" height="22" tintColor="[CONFIGURATION.palette.1]">
+                  <Image resource="verge_week_7" />
+                </PartImage>
+              </Compare>
+            </Condition>
+          </Group>
+          <Group name="DayMask" x="0" y="0" width="480" height="480">
+            <Condition>
+              <Expressions>
+                <Expression name="o1">([DAY]) == 1</Expression>
+                <Expression name="o2">([DAY]) == 2</Expression>
+                <Expression name="o3">([DAY]) == 3</Expression>
+                <Expression name="o4">([DAY]) == 4</Expression>
+                <Expression name="o5">([DAY]) == 5</Expression>
+                <Expression name="o6">([DAY]) == 6</Expression>
+                <Expression name="o7">([DAY]) == 7</Expression>
+                <Expression name="o8">([DAY]) == 8</Expression>
+                <Expression name="o9">([DAY]) == 9</Expression>
+                <Expression name="o10">([DAY]) == 10</Expression>
+                <Expression name="o11">([DAY]) == 11</Expression>
+                <Expression name="o12">([DAY]) == 12</Expression>
+                <Expression name="o13">([DAY]) == 13</Expression>
+                <Expression name="o14">([DAY]) == 14</Expression>
+                <Expression name="o15">([DAY]) == 15</Expression>
+                <Expression name="o16">([DAY]) == 16</Expression>
+                <Expression name="o17">([DAY]) == 17</Expression>
+                <Expression name="o18">([DAY]) == 18</Expression>
+                <Expression name="o19">([DAY]) == 19</Expression>
+                <Expression name="o20">([DAY]) == 20</Expression>
+                <Expression name="o21">([DAY]) == 21</Expression>
+                <Expression name="o22">([DAY]) == 22</Expression>
+                <Expression name="o23">([DAY]) == 23</Expression>
+                <Expression name="o24">([DAY]) == 24</Expression>
+                <Expression name="o25">([DAY]) == 25</Expression>
+                <Expression name="o26">([DAY]) == 26</Expression>
+                <Expression name="o27">([DAY]) == 27</Expression>
+                <Expression name="o28">([DAY]) == 28</Expression>
+                <Expression name="o29">([DAY]) == 29</Expression>
+                <Expression name="o30">([DAY]) == 30</Expression>
+                <Expression name="o31">([DAY]) == 31</Expression>
+              </Expressions>
+              <Compare expression="o1">
+                <PartImage x="246" y="131" width="42" height="22" tintColor="[CONFIGURATION.palette.1]">
+                  <Image resource="verge_day_1" />
+                </PartImage>
+              </Compare>
+              <Compare expression="o2">
+                <PartImage x="246" y="131" width="42" height="22" tintColor="[CONFIGURATION.palette.1]">
+                  <Image resource="verge_day_2" />
+                </PartImage>
+              </Compare>
+              <Compare expression="o3">
+                <PartImage x="246" y="131" width="42" height="22" tintColor="[CONFIGURATION.palette.1]">
+                  <Image resource="verge_day_3" />
+                </PartImage>
+              </Compare>
+              <Compare expression="o4">
+                <PartImage x="246" y="131" width="42" height="22" tintColor="[CONFIGURATION.palette.1]">
+                  <Image resource="verge_day_4" />
+                </PartImage>
+              </Compare>
+              <Compare expression="o5">
+                <PartImage x="246" y="131" width="42" height="22" tintColor="[CONFIGURATION.palette.1]">
+                  <Image resource="verge_day_5" />
+                </PartImage>
+              </Compare>
+              <Compare expression="o6">
+                <PartImage x="246" y="131" width="42" height="22" tintColor="[CONFIGURATION.palette.1]">
+                  <Image resource="verge_day_6" />
+                </PartImage>
+              </Compare>
+              <Compare expression="o7">
+                <PartImage x="246" y="131" width="42" height="22" tintColor="[CONFIGURATION.palette.1]">
+                  <Image resource="verge_day_7" />
+                </PartImage>
+              </Compare>
+              <Compare expression="o8">
+                <PartImage x="246" y="131" width="42" height="22" tintColor="[CONFIGURATION.palette.1]">
+                  <Image resource="verge_day_8" />
+                </PartImage>
+              </Compare>
+              <Compare expression="o9">
+                <PartImage x="246" y="131" width="42" height="22" tintColor="[CONFIGURATION.palette.1]">
+                  <Image resource="verge_day_9" />
+                </PartImage>
+              </Compare>
+              <Compare expression="o10">
+                <PartImage x="246" y="131" width="42" height="22" tintColor="[CONFIGURATION.palette.1]">
+                  <Image resource="verge_day_10" />
+                </PartImage>
+              </Compare>
+              <Compare expression="o11">
+                <PartImage x="246" y="131" width="42" height="22" tintColor="[CONFIGURATION.palette.1]">
+                  <Image resource="verge_day_11" />
+                </PartImage>
+              </Compare>
+              <Compare expression="o12">
+                <PartImage x="246" y="131" width="42" height="22" tintColor="[CONFIGURATION.palette.1]">
+                  <Image resource="verge_day_12" />
+                </PartImage>
+              </Compare>
+              <Compare expression="o13">
+                <PartImage x="246" y="131" width="42" height="22" tintColor="[CONFIGURATION.palette.1]">
+                  <Image resource="verge_day_13" />
+                </PartImage>
+              </Compare>
+              <Compare expression="o14">
+                <PartImage x="246" y="131" width="42" height="22" tintColor="[CONFIGURATION.palette.1]">
+                  <Image resource="verge_day_14" />
+                </PartImage>
+              </Compare>
+              <Compare expression="o15">
+                <PartImage x="246" y="131" width="42" height="22" tintColor="[CONFIGURATION.palette.1]">
+                  <Image resource="verge_day_15" />
+                </PartImage>
+              </Compare>
+              <Compare expression="o16">
+                <PartImage x="246" y="131" width="42" height="22" tintColor="[CONFIGURATION.palette.1]">
+                  <Image resource="verge_day_16" />
+                </PartImage>
+              </Compare>
+              <Compare expression="o17">
+                <PartImage x="246" y="131" width="42" height="22" tintColor="[CONFIGURATION.palette.1]">
+                  <Image resource="verge_day_17" />
+                </PartImage>
+              </Compare>
+              <Compare expression="o18">
+                <PartImage x="246" y="131" width="42" height="22" tintColor="[CONFIGURATION.palette.1]">
+                  <Image resource="verge_day_18" />
+                </PartImage>
+              </Compare>
+              <Compare expression="o19">
+                <PartImage x="246" y="131" width="42" height="22" tintColor="[CONFIGURATION.palette.1]">
+                  <Image resource="verge_day_19" />
+                </PartImage>
+              </Compare>
+              <Compare expression="o20">
+                <PartImage x="246" y="131" width="42" height="22" tintColor="[CONFIGURATION.palette.1]">
+                  <Image resource="verge_day_20" />
+                </PartImage>
+              </Compare>
+              <Compare expression="o21">
+                <PartImage x="246" y="131" width="42" height="22" tintColor="[CONFIGURATION.palette.1]">
+                  <Image resource="verge_day_21" />
+                </PartImage>
+              </Compare>
+              <Compare expression="o22">
+                <PartImage x="246" y="131" width="42" height="22" tintColor="[CONFIGURATION.palette.1]">
+                  <Image resource="verge_day_22" />
+                </PartImage>
+              </Compare>
+              <Compare expression="o23">
+                <PartImage x="246" y="131" width="42" height="22" tintColor="[CONFIGURATION.palette.1]">
+                  <Image resource="verge_day_23" />
+                </PartImage>
+              </Compare>
+              <Compare expression="o24">
+                <PartImage x="246" y="131" width="42" height="22" tintColor="[CONFIGURATION.palette.1]">
+                  <Image resource="verge_day_24" />
+                </PartImage>
+              </Compare>
+              <Compare expression="o25">
+                <PartImage x="246" y="131" width="42" height="22" tintColor="[CONFIGURATION.palette.1]">
+                  <Image resource="verge_day_25" />
+                </PartImage>
+              </Compare>
+              <Compare expression="o26">
+                <PartImage x="246" y="131" width="42" height="22" tintColor="[CONFIGURATION.palette.1]">
+                  <Image resource="verge_day_26" />
+                </PartImage>
+              </Compare>
+              <Compare expression="o27">
+                <PartImage x="246" y="131" width="42" height="22" tintColor="[CONFIGURATION.palette.1]">
+                  <Image resource="verge_day_27" />
+                </PartImage>
+              </Compare>
+              <Compare expression="o28">
+                <PartImage x="246" y="131" width="42" height="22" tintColor="[CONFIGURATION.palette.1]">
+                  <Image resource="verge_day_28" />
+                </PartImage>
+              </Compare>
+              <Compare expression="o29">
+                <PartImage x="246" y="131" width="42" height="22" tintColor="[CONFIGURATION.palette.1]">
+                  <Image resource="verge_day_29" />
+                </PartImage>
+              </Compare>
+              <Compare expression="o30">
+                <PartImage x="246" y="131" width="42" height="22" tintColor="[CONFIGURATION.palette.1]">
+                  <Image resource="verge_day_30" />
+                </PartImage>
+              </Compare>
+              <Compare expression="o31">
+                <PartImage x="246" y="131" width="42" height="22" tintColor="[CONFIGURATION.palette.1]">
+                  <Image resource="verge_day_31" />
+                </PartImage>
+              </Compare>
+            </Condition>
+          </Group>
+        </Group>
+      </Group>
+      <Group name="CounterReadout" x="0" y="0" width="480" height="480">
+        <Transform target="alpha" value="[CONFIGURATION.counter] == &quot;shown&quot; ? ([REFERENCE.verge_n1] == [REFERENCE.verge_p1] ? 255 : 255*abs(2*(clamp(([SECOND_MILLISECOND]-0)/0.35,0,1)*clamp(([SECOND_MILLISECOND]-0)/0.35,0,1)*(3-2*clamp(([SECOND_MILLISECOND]-0)/0.35,0,1)))-1)) : 0" />
+        <Transform target="x" value="(([SECOND_MILLISECOND] &lt; .175 &amp;&amp; [REFERENCE.verge_n1] != [REFERENCE.verge_p1]) ? [REFERENCE.verge_p1] : [REFERENCE.verge_n1]) == 2 ? -118 : ((([SECOND_MILLISECOND] &lt; .175 &amp;&amp; [REFERENCE.verge_n1] != [REFERENCE.verge_p1]) ? [REFERENCE.verge_p1] : [REFERENCE.verge_n1]) == 3 ? 118 : 0)" />
+        <Transform target="y" value="(((([SECOND_MILLISECOND] &lt; .175 &amp;&amp; [REFERENCE.verge_n1] != [REFERENCE.verge_p1]) ? [REFERENCE.verge_p1] : [REFERENCE.verge_n1]) == 0 ? 117 : ((([SECOND_MILLISECOND] &lt; .175 &amp;&amp; [REFERENCE.verge_n1] != [REFERENCE.verge_p1]) ? [REFERENCE.verge_p1] : [REFERENCE.verge_n1]) == 1 ? 342 : 240))-240)-((([SECOND_MILLISECOND] &lt; .175 &amp;&amp; [REFERENCE.verge_n1] != [REFERENCE.verge_p1]) ? [REFERENCE.verge_p1] : [REFERENCE.verge_n1]) &gt;= 2 ? .73 : 1)*(342-240)" />
+        <Transform target="scaleX" value="((([SECOND_MILLISECOND] &lt; .175 &amp;&amp; [REFERENCE.verge_n1] != [REFERENCE.verge_p1]) ? [REFERENCE.verge_p1] : [REFERENCE.verge_n1]) &gt;= 2 ? .73 : 1)" />
+        <Transform target="scaleY" value="((([SECOND_MILLISECOND] &lt; .175 &amp;&amp; [REFERENCE.verge_n1] != [REFERENCE.verge_p1]) ? [REFERENCE.verge_p1] : [REFERENCE.verge_n1]) &gt;= 2 ? .73 : 1)" />
+        <PartImage x="155" y="250" width="170" height="170">
+          <Image resource="verge_counter_haze" />
+        </PartImage>
+        <PartImage x="227" y="312" width="26" height="26">
+          <Image resource="verge_sphere_l" />
+          <Transform target="x" value="227+(-0.4)*[REFERENCE.verge_gap]" />
+        </PartImage>
+        <PartImage x="227" y="312" width="26" height="26">
+          <Image resource="verge_sphere_r" />
+          <Transform target="x" value="227+(0.4)*[REFERENCE.verge_gap]" />
+        </PartImage>
+        <Group name="CountdownMask" x="0" y="0" width="480" height="480">
+          <Condition>
+            <Expressions>
+              <Expression name="o1">([REFERENCE.verge_countdown]) == 1</Expression>
+              <Expression name="o2">([REFERENCE.verge_countdown]) == 2</Expression>
+              <Expression name="o3">([REFERENCE.verge_countdown]) == 3</Expression>
+              <Expression name="o4">([REFERENCE.verge_countdown]) == 4</Expression>
+              <Expression name="o5">([REFERENCE.verge_countdown]) == 5</Expression>
+              <Expression name="o6">([REFERENCE.verge_countdown]) == 6</Expression>
+              <Expression name="o7">([REFERENCE.verge_countdown]) == 7</Expression>
+              <Expression name="o8">([REFERENCE.verge_countdown]) == 8</Expression>
+              <Expression name="o9">([REFERENCE.verge_countdown]) == 9</Expression>
+              <Expression name="o10">([REFERENCE.verge_countdown]) == 10</Expression>
+              <Expression name="o11">([REFERENCE.verge_countdown]) == 11</Expression>
+              <Expression name="o12">([REFERENCE.verge_countdown]) == 12</Expression>
+              <Expression name="o13">([REFERENCE.verge_countdown]) == 13</Expression>
+              <Expression name="o14">([REFERENCE.verge_countdown]) == 14</Expression>
+              <Expression name="o15">([REFERENCE.verge_countdown]) == 15</Expression>
+              <Expression name="o16">([REFERENCE.verge_countdown]) == 16</Expression>
+              <Expression name="o17">([REFERENCE.verge_countdown]) == 17</Expression>
+              <Expression name="o18">([REFERENCE.verge_countdown]) == 18</Expression>
+              <Expression name="o19">([REFERENCE.verge_countdown]) == 19</Expression>
+              <Expression name="o20">([REFERENCE.verge_countdown]) == 20</Expression>
+              <Expression name="o21">([REFERENCE.verge_countdown]) == 21</Expression>
+              <Expression name="o22">([REFERENCE.verge_countdown]) == 22</Expression>
+              <Expression name="o23">([REFERENCE.verge_countdown]) == 23</Expression>
+              <Expression name="o24">([REFERENCE.verge_countdown]) == 24</Expression>
+              <Expression name="o25">([REFERENCE.verge_countdown]) == 25</Expression>
+              <Expression name="o26">([REFERENCE.verge_countdown]) == 26</Expression>
+              <Expression name="o27">([REFERENCE.verge_countdown]) == 27</Expression>
+              <Expression name="o28">([REFERENCE.verge_countdown]) == 28</Expression>
+              <Expression name="o29">([REFERENCE.verge_countdown]) == 29</Expression>
+              <Expression name="o30">([REFERENCE.verge_countdown]) == 30</Expression>
+              <Expression name="o31">([REFERENCE.verge_countdown]) == 31</Expression>
+              <Expression name="o32">([REFERENCE.verge_countdown]) == 32</Expression>
+              <Expression name="o33">([REFERENCE.verge_countdown]) == 33</Expression>
+              <Expression name="o34">([REFERENCE.verge_countdown]) == 34</Expression>
+              <Expression name="o35">([REFERENCE.verge_countdown]) == 35</Expression>
+              <Expression name="o36">([REFERENCE.verge_countdown]) == 36</Expression>
+              <Expression name="o37">([REFERENCE.verge_countdown]) == 37</Expression>
+              <Expression name="o38">([REFERENCE.verge_countdown]) == 38</Expression>
+              <Expression name="o39">([REFERENCE.verge_countdown]) == 39</Expression>
+              <Expression name="o40">([REFERENCE.verge_countdown]) == 40</Expression>
+              <Expression name="o41">([REFERENCE.verge_countdown]) == 41</Expression>
+              <Expression name="o42">([REFERENCE.verge_countdown]) == 42</Expression>
+              <Expression name="o43">([REFERENCE.verge_countdown]) == 43</Expression>
+              <Expression name="o44">([REFERENCE.verge_countdown]) == 44</Expression>
+              <Expression name="o45">([REFERENCE.verge_countdown]) == 45</Expression>
+              <Expression name="o46">([REFERENCE.verge_countdown]) == 46</Expression>
+              <Expression name="o47">([REFERENCE.verge_countdown]) == 47</Expression>
+              <Expression name="o48">([REFERENCE.verge_countdown]) == 48</Expression>
+              <Expression name="o49">([REFERENCE.verge_countdown]) == 49</Expression>
+              <Expression name="o50">([REFERENCE.verge_countdown]) == 50</Expression>
+              <Expression name="o51">([REFERENCE.verge_countdown]) == 51</Expression>
+              <Expression name="o52">([REFERENCE.verge_countdown]) == 52</Expression>
+              <Expression name="o53">([REFERENCE.verge_countdown]) == 53</Expression>
+              <Expression name="o54">([REFERENCE.verge_countdown]) == 54</Expression>
+              <Expression name="o55">([REFERENCE.verge_countdown]) == 55</Expression>
+              <Expression name="o56">([REFERENCE.verge_countdown]) == 56</Expression>
+              <Expression name="o57">([REFERENCE.verge_countdown]) == 57</Expression>
+              <Expression name="o58">([REFERENCE.verge_countdown]) == 58</Expression>
+              <Expression name="o59">([REFERENCE.verge_countdown]) == 59</Expression>
+              <Expression name="o60">([REFERENCE.verge_countdown]) == 60</Expression>
+            </Expressions>
+            <Compare expression="o1">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_1" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o2">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_2" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o3">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_3" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o4">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_4" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o5">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_5" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o6">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_6" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o7">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_7" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o8">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_8" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o9">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_9" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o10">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_10" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o11">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_11" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o12">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_12" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o13">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_13" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o14">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_14" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o15">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_15" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o16">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_16" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o17">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_17" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o18">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_18" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o19">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_19" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o20">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_20" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o21">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_21" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o22">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_22" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o23">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_23" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o24">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_24" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o25">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_25" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o26">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_26" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o27">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_27" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o28">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_28" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o29">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_29" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o30">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_30" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o31">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_31" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o32">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_32" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o33">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_33" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o34">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_34" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o35">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_35" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o36">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_36" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o37">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_37" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o38">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_38" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o39">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_39" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o40">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_40" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o41">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_41" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o42">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_42" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o43">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_43" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o44">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_44" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o45">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_45" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o46">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_46" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o47">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_47" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o48">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_48" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o49">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_49" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o50">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_50" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o51">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_51" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o52">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_52" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o53">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_53" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o54">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_54" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o55">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_55" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o56">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_56" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o57">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_57" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o58">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_58" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o59">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_59" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o60">
+              <PartImage x="208" y="345" width="64" height="28" tintColor="[CONFIGURATION.palette.2]">
+                <Image resource="verge_count_60" />
+              </PartImage>
+            </Compare>
+          </Condition>
+        </Group>
+      </Group>
+      <PartImage x="170" y="170" width="140" height="140">
+        <Image resource="verge_hub_haze" />
+      </PartImage>
+      <Group name="MinuteHand" x="0" y="0" width="480" height="480">
+        <Transform target="angle" value="[MINUTE]*6+6*(clamp(([SECOND_MILLISECOND]-59.84)/0.16,0,1)*clamp(([SECOND_MILLISECOND]-59.84)/0.16,0,1)*(3-2*clamp(([SECOND_MILLISECOND]-59.84)/0.16,0,1)))" />
+        <PartImage x="216" y="5" width="48" height="255">
+          <Image resource="verge_minute" />
+        </PartImage>
+      </Group>
+      <Group name="HourHand" x="0" y="0" width="480" height="480">
+        <Transform target="angle" value="[HOUR_0_11]*30+[MINUTE]*0.5+[SECOND_MILLISECOND]/120" />
+        <PartImage x="216" y="5" width="48" height="255">
+          <Image resource="verge_hour" />
+        </PartImage>
+      </Group>
+      <PartImage x="226" y="226" width="28" height="28">
+        <Image resource="verge_hub" />
+      </PartImage>
+    </Group>
+    <Group name="Ambient" x="0" y="0" width="480" height="480" alpha="0">
+      <Variant mode="AMBIENT" target="alpha" value="255" />
+      <PartImage x="0" y="0" width="480" height="480">
+        <Image resource="verge_ambient_ring" />
+      </PartImage>
+      <Group name="AmbientClock" x="0" y="0" width="480" height="480">
+        <Transform target="x" value="[REFERENCE.verge_n0] == 2 ? -118 : ([REFERENCE.verge_n0] == 3 ? 118 : 0)" />
+        <Transform target="y" value="(([REFERENCE.verge_n0] == 0 ? 117 : ([REFERENCE.verge_n0] == 1 ? 342 : 240))-240)-([REFERENCE.verge_n0] &gt;= 2 ? .73 : 1)*(106-240)" />
+        <Transform target="scaleX" value="([REFERENCE.verge_n0] &gt;= 2 ? .73 : 1)" />
+        <Transform target="scaleY" value="([REFERENCE.verge_n0] &gt;= 2 ? .73 : 1)" />
+        <Group name="HourPair" x="0" y="0" width="480" height="480">
+          <Condition>
+            <Expressions>
+              <Expression name="o0">([HOUR_0_23]) == 0</Expression>
+              <Expression name="o1">([HOUR_0_23]) == 1</Expression>
+              <Expression name="o2">([HOUR_0_23]) == 2</Expression>
+              <Expression name="o3">([HOUR_0_23]) == 3</Expression>
+              <Expression name="o4">([HOUR_0_23]) == 4</Expression>
+              <Expression name="o5">([HOUR_0_23]) == 5</Expression>
+              <Expression name="o6">([HOUR_0_23]) == 6</Expression>
+              <Expression name="o7">([HOUR_0_23]) == 7</Expression>
+              <Expression name="o8">([HOUR_0_23]) == 8</Expression>
+              <Expression name="o9">([HOUR_0_23]) == 9</Expression>
+              <Expression name="o10">([HOUR_0_23]) == 10</Expression>
+              <Expression name="o11">([HOUR_0_23]) == 11</Expression>
+              <Expression name="o12">([HOUR_0_23]) == 12</Expression>
+              <Expression name="o13">([HOUR_0_23]) == 13</Expression>
+              <Expression name="o14">([HOUR_0_23]) == 14</Expression>
+              <Expression name="o15">([HOUR_0_23]) == 15</Expression>
+              <Expression name="o16">([HOUR_0_23]) == 16</Expression>
+              <Expression name="o17">([HOUR_0_23]) == 17</Expression>
+              <Expression name="o18">([HOUR_0_23]) == 18</Expression>
+              <Expression name="o19">([HOUR_0_23]) == 19</Expression>
+              <Expression name="o20">([HOUR_0_23]) == 20</Expression>
+              <Expression name="o21">([HOUR_0_23]) == 21</Expression>
+              <Expression name="o22">([HOUR_0_23]) == 22</Expression>
+              <Expression name="o23">([HOUR_0_23]) == 23</Expression>
+            </Expressions>
+            <Compare expression="o0">
+              <PartImage x="177" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_0" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o1">
+              <PartImage x="177" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_1" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o2">
+              <PartImage x="177" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_2" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o3">
+              <PartImage x="177" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_3" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o4">
+              <PartImage x="177" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_4" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o5">
+              <PartImage x="177" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_5" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o6">
+              <PartImage x="177" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_6" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o7">
+              <PartImage x="177" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_7" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o8">
+              <PartImage x="177" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_8" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o9">
+              <PartImage x="177" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_9" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o10">
+              <PartImage x="177" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_10" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o11">
+              <PartImage x="177" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_11" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o12">
+              <PartImage x="177" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_12" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o13">
+              <PartImage x="177" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_13" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o14">
+              <PartImage x="177" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_14" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o15">
+              <PartImage x="177" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_15" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o16">
+              <PartImage x="177" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_16" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o17">
+              <PartImage x="177" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_17" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o18">
+              <PartImage x="177" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_18" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o19">
+              <PartImage x="177" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_19" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o20">
+              <PartImage x="177" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_20" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o21">
+              <PartImage x="177" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_21" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o22">
+              <PartImage x="177" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_22" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o23">
+              <PartImage x="177" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_23" />
+              </PartImage>
+            </Compare>
+          </Condition>
+        </Group>
+        <PartImage x="232" y="86" width="16" height="40" tintColor="[CONFIGURATION.palette.3]">
+          <Image resource="verge_colon" />
+        </PartImage>
+        <Group name="MinutePair" x="0" y="0" width="480" height="480">
+          <Condition>
+            <Expressions>
+              <Expression name="o0">([MINUTE]) == 0</Expression>
+              <Expression name="o1">([MINUTE]) == 1</Expression>
+              <Expression name="o2">([MINUTE]) == 2</Expression>
+              <Expression name="o3">([MINUTE]) == 3</Expression>
+              <Expression name="o4">([MINUTE]) == 4</Expression>
+              <Expression name="o5">([MINUTE]) == 5</Expression>
+              <Expression name="o6">([MINUTE]) == 6</Expression>
+              <Expression name="o7">([MINUTE]) == 7</Expression>
+              <Expression name="o8">([MINUTE]) == 8</Expression>
+              <Expression name="o9">([MINUTE]) == 9</Expression>
+              <Expression name="o10">([MINUTE]) == 10</Expression>
+              <Expression name="o11">([MINUTE]) == 11</Expression>
+              <Expression name="o12">([MINUTE]) == 12</Expression>
+              <Expression name="o13">([MINUTE]) == 13</Expression>
+              <Expression name="o14">([MINUTE]) == 14</Expression>
+              <Expression name="o15">([MINUTE]) == 15</Expression>
+              <Expression name="o16">([MINUTE]) == 16</Expression>
+              <Expression name="o17">([MINUTE]) == 17</Expression>
+              <Expression name="o18">([MINUTE]) == 18</Expression>
+              <Expression name="o19">([MINUTE]) == 19</Expression>
+              <Expression name="o20">([MINUTE]) == 20</Expression>
+              <Expression name="o21">([MINUTE]) == 21</Expression>
+              <Expression name="o22">([MINUTE]) == 22</Expression>
+              <Expression name="o23">([MINUTE]) == 23</Expression>
+              <Expression name="o24">([MINUTE]) == 24</Expression>
+              <Expression name="o25">([MINUTE]) == 25</Expression>
+              <Expression name="o26">([MINUTE]) == 26</Expression>
+              <Expression name="o27">([MINUTE]) == 27</Expression>
+              <Expression name="o28">([MINUTE]) == 28</Expression>
+              <Expression name="o29">([MINUTE]) == 29</Expression>
+              <Expression name="o30">([MINUTE]) == 30</Expression>
+              <Expression name="o31">([MINUTE]) == 31</Expression>
+              <Expression name="o32">([MINUTE]) == 32</Expression>
+              <Expression name="o33">([MINUTE]) == 33</Expression>
+              <Expression name="o34">([MINUTE]) == 34</Expression>
+              <Expression name="o35">([MINUTE]) == 35</Expression>
+              <Expression name="o36">([MINUTE]) == 36</Expression>
+              <Expression name="o37">([MINUTE]) == 37</Expression>
+              <Expression name="o38">([MINUTE]) == 38</Expression>
+              <Expression name="o39">([MINUTE]) == 39</Expression>
+              <Expression name="o40">([MINUTE]) == 40</Expression>
+              <Expression name="o41">([MINUTE]) == 41</Expression>
+              <Expression name="o42">([MINUTE]) == 42</Expression>
+              <Expression name="o43">([MINUTE]) == 43</Expression>
+              <Expression name="o44">([MINUTE]) == 44</Expression>
+              <Expression name="o45">([MINUTE]) == 45</Expression>
+              <Expression name="o46">([MINUTE]) == 46</Expression>
+              <Expression name="o47">([MINUTE]) == 47</Expression>
+              <Expression name="o48">([MINUTE]) == 48</Expression>
+              <Expression name="o49">([MINUTE]) == 49</Expression>
+              <Expression name="o50">([MINUTE]) == 50</Expression>
+              <Expression name="o51">([MINUTE]) == 51</Expression>
+              <Expression name="o52">([MINUTE]) == 52</Expression>
+              <Expression name="o53">([MINUTE]) == 53</Expression>
+              <Expression name="o54">([MINUTE]) == 54</Expression>
+              <Expression name="o55">([MINUTE]) == 55</Expression>
+              <Expression name="o56">([MINUTE]) == 56</Expression>
+              <Expression name="o57">([MINUTE]) == 57</Expression>
+              <Expression name="o58">([MINUTE]) == 58</Expression>
+              <Expression name="o59">([MINUTE]) == 59</Expression>
+            </Expressions>
+            <Compare expression="o0">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_0" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o1">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_1" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o2">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_2" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o3">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_3" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o4">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_4" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o5">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_5" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o6">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_6" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o7">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_7" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o8">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_8" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o9">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_9" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o10">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_10" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o11">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_11" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o12">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_12" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o13">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_13" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o14">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_14" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o15">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_15" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o16">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_16" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o17">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_17" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o18">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_18" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o19">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_19" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o20">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_20" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o21">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_21" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o22">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_22" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o23">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_23" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o24">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_24" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o25">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_25" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o26">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_26" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o27">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_27" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o28">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_28" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o29">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_29" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o30">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_30" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o31">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_31" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o32">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_32" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o33">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_33" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o34">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_34" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o35">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_35" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o36">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_36" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o37">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_37" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o38">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_38" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o39">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_39" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o40">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_40" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o41">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_41" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o42">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_42" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o43">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_43" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o44">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_44" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o45">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_45" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o46">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_46" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o47">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_47" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o48">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_48" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o49">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_49" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o50">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_50" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o51">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_51" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o52">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_52" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o53">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_53" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o54">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_54" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o55">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_55" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o56">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_56" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o57">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_57" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o58">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_58" />
+              </PartImage>
+            </Compare>
+            <Compare expression="o59">
+              <PartImage x="239" y="86" width="64" height="40" tintColor="[CONFIGURATION.palette.3]">
+                <Image resource="verge_pair_59" />
+              </PartImage>
+            </Compare>
+          </Condition>
+        </Group>
+      </Group>
+      <Group name="AmbientMinute" x="0" y="0" width="480" height="480">
+        <Transform target="angle" value="[MINUTE]*6" />
+        <PartImage x="216" y="5" width="48" height="255">
+          <Image resource="verge_aod_minute" />
+        </PartImage>
+      </Group>
+      <Group name="AmbientHour" x="0" y="0" width="480" height="480">
+        <Transform target="angle" value="[HOUR_0_11]*30+[MINUTE]*0.5" />
+        <PartImage x="216" y="5" width="48" height="255">
+          <Image resource="verge_aod_hour" />
+        </PartImage>
+      </Group>
+      <PartImage x="226" y="226" width="28" height="28">
+        <Image resource="verge_hub_aod" />
+      </PartImage>
+    </Group>
+    <ComplicationSlot slotId="1" displayName="provider" x="204" y="380" width="72" height="28" supportedTypes="SHORT_TEXT RANGED_VALUE MONOCHROMATIC_IMAGE EMPTY" isCustomizable="TRUE">
+      <DefaultProviderPolicy defaultSystemProvider="EMPTY" defaultSystemProviderType="EMPTY" />
+      <BoundingRoundBox x="0" y="0" width="72" height="28" cornerRadius="14" />
+      <Variant mode="AMBIENT" target="alpha" value="0" />
+      <Complication type="SHORT_TEXT">
+        <Condition>
+          <Expressions>
+            <Expression name="clear">[CONFIGURATION.counter] == "hidden" &amp;&amp; [REFERENCE.verge_n0] != 1 &amp;&amp; cos([MINUTE]*0.10471975511965977) &gt; -0.76</Expression>
+          </Expressions>
+          <Compare expression="clear">
+            <PartText x="0" y="0" width="72" height="28">
+              <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+                <Font family="SYNC_TO_DEVICE" size="16" color="[CONFIGURATION.palette.0]">
+                  <Template>%s<Parameter expression="[COMPLICATION.TEXT]" />
+                  </Template>
+                </Font>
+              </Text>
+            </PartText>
+          </Compare>
+        </Condition>
+      </Complication>
+      <Complication type="RANGED_VALUE">
+        <Condition>
+          <Expressions>
+            <Expression name="clear">[CONFIGURATION.counter] == "hidden" &amp;&amp; [REFERENCE.verge_n0] != 1 &amp;&amp; cos([MINUTE]*0.10471975511965977) &gt; -0.76</Expression>
+          </Expressions>
+          <Compare expression="clear">
+            <PartText x="0" y="0" width="72" height="28">
+              <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+                <Font family="SYNC_TO_DEVICE" size="16" color="[CONFIGURATION.palette.0]">
+                  <Template>%s<Parameter expression="textLength([COMPLICATION.TEXT])&gt;0 ? [COMPLICATION.TEXT] : numberFormat(&quot;0.##&quot;,[COMPLICATION.RANGED_VALUE_VALUE])" />
+                  </Template>
+                </Font>
+              </Text>
+            </PartText>
+          </Compare>
+        </Condition>
+      </Complication>
+      <Complication type="MONOCHROMATIC_IMAGE">
+        <Condition>
+          <Expressions>
+            <Expression name="clear">[CONFIGURATION.counter] == "hidden" &amp;&amp; [REFERENCE.verge_n0] != 1 &amp;&amp; cos([MINUTE]*0.10471975511965977) &gt; -0.76</Expression>
+          </Expressions>
+          <Compare expression="clear">
+            <PartImage x="24" y="2" width="24" height="24" tintColor="[CONFIGURATION.palette.0]">
+              <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+            </PartImage>
+          </Compare>
+        </Condition>
+      </Complication>
+      <Complication type="EMPTY" />
+    </ComplicationSlot>
+  </Scene>
+</WatchFace>

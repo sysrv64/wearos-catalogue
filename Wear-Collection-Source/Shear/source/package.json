@@ -1,0 +1,12 @@
+{
+  "name": "shear-watch-study",
+  "private": true,
+  "version": "1.0.0",
+  "description": "One moving cut tells the time",
+  "scripts": {
+    "test": "node test.cjs",
+    "stills": "node Shear.cjs",
+    "movie": "node Shear.cjs --video"
+  },
+  "dependencies": { "sharp": "0.35.6" }
+}

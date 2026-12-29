@@ -1,0 +1,250 @@
+name: Generate and validate Wear faces
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+
+concurrency:
+  group: wear-faces-${{ github.ref }}
+  cancel-in-progress: ${{ !startsWith(github.ref, 'refs/tags/') }}
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    container:
+      image: python:3.12.16-slim-trixie@sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76
+    steps:
+      - name: Install renderer and build prerequisites
+        shell: bash
+        run: |
+          # Signed Debian snapshot, fixed renderer packages. Update intentionally.
+          rm -f /etc/apt/sources.list /etc/apt/sources.list.d/debian.sources
+          cat >/etc/apt/sources.list.d/wear-snapshot.sources <<'EOF'
+          Types: deb
+          URIs: https://snapshot.debian.org/archive/debian/20261228T000000Z/
+          Suites: trixie trixie-updates
+          Components: main
+          Signed-By: /usr/share/keyrings/debian-archive-keyring.gpg
+          Check-Valid-Until: no
+
+          Types: deb
+          URIs: https://snapshot.debian.org/archive/debian-security/20261228T000000Z/
+          Suites: trixie-security
+          Components: main
+          Signed-By: /usr/share/keyrings/debian-archive-keyring.gpg
+          Check-Valid-Until: no
+          EOF
+          apt-get update
+          apt-get install -y --no-install-recommends ca-certificates openssl curl git unzip g++ openjdk-21-jdk-headless inkscape imagemagick libcairo2 librsvg2-2 libglib2.0-0t64 fonts-dejavu-core fontconfig tzdata
+          python --version
+          inkscape --version
+          convert --version
+          g++ --version
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Install pinned Python dependencies
+        run: python -m pip install --no-deps -r ci/requirements.txt
+      - name: Download and verify pinned tools
+        run: python ci/bootstrap.py --out "$RUNNER_TEMP/wear-tools"
+      - name: Validate optional pinned toolkit configuration
+        env:
+          TOOLKIT_REPO: ${{ vars.WEARHYST_TOOLKIT_REPO }}
+          TOOLKIT_REF: ${{ vars.WEARHYST_TOOLKIT_REF }}
+          EXACT_WEBP: ${{ vars.WEARHYST_EXACT_WEBP }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "$TOOLKIT_REPO" && -z "$TOOLKIT_REF" ]];then
+            [[ -z "$EXACT_WEBP" || "$EXACT_WEBP" == false ]] || { echo "WebP requires a pinned toolkit"; exit 2; }
+            echo "No toolkit pinned; retaining authored resources."
+          else
+            [[ "$TOOLKIT_REPO" =~ ^[a-zA-Z0-9_.-]+/[a-zA-Z0-9_.-]+$ && "$TOOLKIT_REF" =~ ^[a-fA-F0-9]{40}$ ]] || { echo "Toolkit repo and immutable 40-digit commit required"; exit 2; }
+            [[ -z "$EXACT_WEBP" || "$EXACT_WEBP" == true || "$EXACT_WEBP" == false ]] || exit 2
+          fi
+      - name: Checkout pinned Wearhyst toolkit
+        if: vars.WEARHYST_TOOLKIT_REPO != '' && vars.WEARHYST_TOOLKIT_REF != ''
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: ${{ vars.WEARHYST_TOOLKIT_REPO }}
+          ref: ${{ vars.WEARHYST_TOOLKIT_REF }}
+          path: .wearhyst-toolkit
+          persist-credentials: false
+      - name: Compile pinned Tuck JVM CLI
+        if: vars.WEARHYST_TOOLKIT_REPO != '' && vars.WEARHYST_TOOLKIT_REF != ''
+        env:
+          TOOLKIT_REF: ${{ vars.WEARHYST_TOOLKIT_REF }}
+          EXACT_WEBP: ${{ vars.WEARHYST_EXACT_WEBP }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$(git -C .wearhyst-toolkit rev-parse HEAD)" == "${TOOLKIT_REF,,}" ]]
+          python .wearhyst-toolkit/scripts/bootstrap-verification.py "$RUNNER_TEMP/toolkit-host"
+          K="$RUNNER_TEMP/toolkit-host/kotlin"
+          java -Xmx1g -cp "$K/*" org.jetbrains.kotlin.cli.jvm.K2JVMCompiler -no-stdlib -no-reflect -classpath "$K/kotlin-stdlib.jar" -jvm-target 17 -d "$RUNNER_TEMP/tuck.jar" .wearhyst-toolkit/tools/Tuck/src/main/kotlin/studio/sysrv/wearopt/*.kt
+          decoder="$RUNNER_TEMP/toolkit-host/imageio"
+          (cd "$decoder";sha256sum -c --status "$GITHUB_WORKSPACE/.wearhyst-toolkit/tools/Verity/imageio.sha256")
+          cp="$RUNNER_TEMP/tuck.jar:$K/kotlin-stdlib.jar"
+          while read -r hash name;do cp="$cp:$decoder/$name";done < .wearhyst-toolkit/tools/Verity/imageio.sha256
+          echo "WEARHYST_TUCK_CLASSPATH=$cp" >> "$GITHUB_ENV"
+          if [[ "$EXACT_WEBP" == true ]];then
+            archive="$RUNNER_TEMP/libwebp.tar.gz"
+            if curl -fsSL --retry 3 https://storage.googleapis.com/downloads.webmproject.org/releases/webp/libwebp-1.6.0-linux-x86-64.tar.gz -o "$archive";then
+              # A downloaded but mismatched archive is a security failure, never executed.
+              echo "1c5ffab71efecefa0e3c23516c3a3a1dccb45cc310ae1095c6f14ae268e38067  $archive" | sha256sum -c -
+              tar -xzf "$archive" -C "$RUNNER_TEMP" libwebp-1.6.0-linux-x86-64/bin/cwebp libwebp-1.6.0-linux-x86-64/bin/dwebp
+              echo "WEARHYST_WEBP_DIR=$RUNNER_TEMP/libwebp-1.6.0-linux-x86-64/bin" >> "$GITHUB_ENV"
+            else
+              echo "Official WebP tools unavailable; Tuck will retain verified PNG encoding."
+            fi
+          else
+            echo "Tuck will perform verified PNG-only optimization."
+          fi
+      - name: Clean per-face regeneration and WFF verification
+        shell: bash
+        run: bash ci/build.sh "$RUNNER_TEMP/wear-tools" "$RUNNER_TEMP/wear-build"
+      - name: Upload validated test APKs and verification reports
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: wear-faces-test-apks
+          path: |
+            ${{ runner.temp }}/wear-build/apks/*.apk
+            ${{ runner.temp }}/wear-build/verification/results.json
+            ${{ runner.temp }}/wear-build/optimized/optimizer-report.json
+            ${{ runner.temp }}/wear-build/optimized/tuck-proof.tsv
+          if-no-files-found: error
+      - name: Package signed Wearhyst catalogue
+        if: startsWith(github.ref, 'refs/tags/v')
+        shell: bash
+        env:
+          CATALOGUE_KEY: ${{ secrets.WEARHYST_CATALOGUE_PEM }}
+          WEARHYST_CATALOGUE_PASSWORD: ${{ secrets.WEARHYST_CATALOGUE_PASSWORD }}
+        run: |
+          set -euo pipefail
+          umask 077
+          if [[ -z "$CATALOGUE_KEY" ]]; then
+            echo "::error::WEARHYST_CATALOGUE_PEM secret is not configured; refusing to publish unsigned catalogue."
+            exit 1
+          fi
+          key="$RUNNER_TEMP/wh-sign.pem"
+          dist="$RUNNER_TEMP/release-dist"
+          verify_dir="$RUNNER_TEMP/whc-verify"
+          trap 'rm -f "$key"; rm -rf "$verify_dir"' EXIT
+          printf '%s\n' "$CATALOGUE_KEY" > "$key"
+          chmod 600 "$key"
+          unset CATALOGUE_KEY
+          passargs=(-passin pass:)
+          if [[ -n "${WEARHYST_CATALOGUE_PASSWORD:-}" ]]; then
+            passargs=(-passin env:WEARHYST_CATALOGUE_PASSWORD)
+          fi
+          openssl pkey -in "$key" "${passargs[@]}" -pubout -outform DER | cmp - publisher/catalogue_key.der
+          tools="$RUNNER_TEMP/wear-tools"
+          tree="$RUNNER_TEMP/wear-build/authoring"
+          if [[ -d "$RUNNER_TEMP/wear-build/optimized" ]]; then
+            tree="$RUNNER_TEMP/wear-build/optimized"
+          fi
+          rm -rf "$dist"
+          mkdir -p "$dist" "$verify_dir"
+          python publisher/publish_catalogue.py "$tree" "$RUNNER_TEMP/published" --compatibility publisher/compatibility.json
+          revision=$((GITHUB_RUN_NUMBER+13)) # rev14 minimum; independent of manager version
+          whc="$dist/wearhyst-$revision.whc"
+          python publisher/wearhyst.py "$tree" "$RUNNER_TEMP/published" "$tools/android-16/aapt2" "$tools/android-36/android.jar" "$key" "$whc" "$revision"
+          rm -f "$key"
+          unset WEARHYST_CATALOGUE_PASSWORD
+          # Verify WHC1 signature immediately against the pinned public key
+          python - "$whc" "$verify_dir" <<'PY'
+          import sys, zipfile
+          from pathlib import Path
+          whc, out = Path(sys.argv[1]), Path(sys.argv[2])
+          with zipfile.ZipFile(whc) as z:
+              (out / "WHC1").write_bytes(z.read("WHC1"))
+              (out / "signature.der").write_bytes(z.read("signature.der"))
+          PY
+          openssl dgst -sha256 -verify publisher/catalogue_key.der -keyform DER \
+            -signature "$verify_dir/signature.der" "$verify_dir/WHC1"
+          (
+            cd "$dist"
+            sha256sum -- wearhyst-*.whc > SHA256SUMS.txt
+            sha256sum -c SHA256SUMS.txt
+          )
+      - name: Clean up signing material
+        if: always()
+        shell: bash
+        run: rm -f "$RUNNER_TEMP/wh-sign.pem"
+      - name: Upload signed catalogue bundle
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: startsWith(github.ref, 'refs/tags/v')
+        with:
+          name: signed-catalogue
+          path: ${{ runner.temp }}/release-dist/
+          if-no-files-found: error
+          retention-days: 7
+  attest:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      id-token: write
+      attestations: write
+    steps:
+      - name: Download signed catalogue bundle
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: signed-catalogue
+          path: dist/
+      - name: Verify checksums before attestation
+        run: |
+          set -euo pipefail
+          (cd dist && sha256sum -c SHA256SUMS.txt)
+      - name: Attest signed catalogue and checksums
+        id: provenance
+        uses: actions/attest@508db95dd578ae2727ebd6217d5ba78e4fbda05d # v4.2.1
+        with:
+          subject-path: |
+            dist/wearhyst-*.whc
+            dist/SHA256SUMS.txt
+      - name: Stage provenance bundle
+        env:
+          BUNDLE_PATH: ${{ steps.provenance.outputs.bundle-path }}
+        run: cp -- "$BUNDLE_PATH" dist/catalogue-provenance.sigstore.json
+      - name: Upload attested catalogue bundle
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: signed-catalogue-attested
+          path: dist/
+          if-no-files-found: error
+          retention-days: 7
+  publish:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: attest
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - name: Download attested catalogue bundle
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: signed-catalogue-attested
+          path: dist/
+      - name: Verify checksums before publish
+        run: |
+          set -euo pipefail
+          (cd dist && sha256sum -c SHA256SUMS.txt)
+      - name: Create draft release, upload assets, then publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          set -euo pipefail
+          flags=()
+          if [[ "$TAG" =~ -(alpha|beta|rc) ]]; then
+            flags+=(--prerelease)
+          fi
+          gh release create "$TAG" dist/wearhyst-*.whc dist/SHA256SUMS.txt dist/catalogue-provenance.sigstore.json \
+            --repo "$GITHUB_REPOSITORY" --verify-tag --draft "${flags[@]}" \
+            --title "Wear OS Catalogue $TAG" --generate-notes
+          gh release edit "$TAG" --repo "$GITHUB_REPOSITORY" --draft=false

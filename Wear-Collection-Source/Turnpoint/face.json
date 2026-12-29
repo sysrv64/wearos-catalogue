@@ -1,0 +1,312 @@
+{
+  "schema_version": 1,
+  "id": "turnpoint",
+  "name": "Turnpoint",
+  "idea": "A rotating minute dial with a live phone journey instrument and two watch sensors.",
+  "kind": "watchface",
+  "description": "The precision dial rotates with real local time. A compact readout displays navigator-reported progress or explicitly labeled time estimate, not route directions.",
+  "summary": "Rotating minute dial and configurable gauges with optional real journey progress.",
+  "how_to_read": "The fixed index reads the rotating minute dial; the native digital clock and independent sensor gauges remain available. ROUTE is reported progress and TIME a time estimate, with ETA from the phone when available.",
+  "motion": "The rotating minute scale follows the system clock; the journey readout reflects current companion data.",
+  "aod": "Reduced dial and native time, with a thin progress indicator only while fresh data is available.",
+  "files": {
+    "source": "source/generate.py",
+    "watchface": "res/raw/watchface.xml",
+    "asset_entrypoint": "generate-assets.py",
+    "asset_manifest": "generated-assets.json",
+    "font_builder": "source/fonts.py",
+    "preview_generator": "source/preview.cjs",
+    "layout_qa": "source/layout_test.py",
+    "concept_source": "source/concept/Turnpoint.cjs",
+    "asset_generator": "generate-assets.py",
+    "generated_asset_manifest": "generated-assets.json",
+    "manifest": "AndroidManifest.xml",
+    "picker_preview": "res/drawable-nodpi/preview.png",
+    "readme": "README.md",
+    "native_numeric_glyph_builder": "source/numeric_glyphs.py",
+    "native_readout_qa": "source/text_test.py"
+  },
+  "development": {
+    "edit": "Edit the canonical runtime XML or original art generator and apply tools/migrate-phone-data.py; see README.md.",
+    "test": "Check native active/AOD clock and companion slot data present, missing, and fresh/expired states; verify physically.",
+    "command_from_root": "python3 build.py Turnpoint"
+  },
+  "concept_reference": {
+    "schema_version": 1,
+    "id": "turnpoint",
+    "name": "Turnpoint",
+    "kind": "concept",
+    "idea": "How much farther can I walk and still get home on time? Let two hands open like dividers on the way out and close on the way back.",
+    "description": "A rotating minute scale keeps the present and the estimated return time symmetric around noon. The arc between them measures the time needed to retrace the route. The arc from the forecast to the flag measures spare time.",
+    "how_to_read": "The large digital time and solid hand show now. The house and hollow hand show the estimated arrival home. The flag marks the deadline. The U-turn readout is the remaining outbound allowance. After the turn it becomes a countdown to home.",
+    "motion": "The scale rotates beneath the hands. When the hollow hand reaches the deadline flag, the turn cue appears. The hands close together on the return leg and the readouts move to the sides.",
+    "aod": "Freeze at the minute, omit the outer countdown and minor half-minute ticks, outline the timer and reduce the two gauges to icons and numbers.",
+    "files": {
+      "source": "source/Turnpoint.cjs",
+      "active": "Turnpoint-Active.png",
+      "aod": "Turnpoint-AOD.png",
+      "animation": "Turnpoint.mp4",
+      "variants": [
+        "Turnpoint-Mono.png",
+        "Turnpoint-Mono-AOD.png",
+        "Turnpoint-Ivory.png",
+        "Turnpoint-Ivory-AOD.png"
+      ],
+      "states": [
+        "Turnpoint-Turn.png",
+        "Turnpoint-Return.png",
+        "Turnpoint-Home.png"
+      ],
+      "vectors": [
+        "Turnpoint-Active.svg",
+        "Turnpoint-AOD.svg"
+      ],
+      "guide": "README.md"
+    },
+    "demo": {
+      "start": "09:29",
+      "now": "09:49",
+      "eta_if_turning_now": "10:09",
+      "turn": "09:52",
+      "deadline": "10:15",
+      "simulated": true,
+      "battery_percent": 84,
+      "pulse_bpm": 72,
+      "palettes": [
+        "Glacier",
+        "Ivory",
+        "Mono"
+      ],
+      "fps": 60,
+      "duration_seconds": 15
+    },
+    "development": {
+      "edit": "Configure start, by and turned in walk. Edit trip() to change the prediction, frame() to edit the dial and story() for the accelerated film.",
+      "test": "node source/test.cjs",
+      "command_from_root": "npm install --prefix source && node source/Turnpoint.cjs --video",
+      "next_step": "Supply real walk timing and a user-confirmed turnaround. Allow a reserve for delays and show uncertain or unavailable estimates."
+    }
+  },
+  "original_brief": "How much farther can I walk and still get home on time? Let two hands open like dividers on the way out and close on the way back.",
+  "package_id": "studio.sysrv.quartet.turnpoint",
+  "platform": {
+    "watch_face_format": 4,
+    "min_sdk": 36,
+    "target_sdk": 36,
+    "version_code": 4,
+    "version_name": "1.0.3"
+  },
+  "implementation": {
+    "clock": "The precision dial rotates with real local time. A compact readout displays navigator-reported progress or explicitly labeled time estimate, not route directions.",
+    "data": "The fixed index reads the rotating minute dial; the native digital clock and independent sensor gauges remain available. ROUTE is reported progress and TIME a time estimate, with ETA from the phone when available.",
+    "aod": "Reduced dial and native time, with a thin progress indicator only while fresh data is available.",
+    "source": "Native WFF scene and deterministic migration of legacy authoring source."
+  },
+  "original_work_license": "GPL-3.0-or-later",
+  "third_party_licenses": "See ../../Licenses/README.md",
+  "data_sources": {
+    "provider_selection": "Native Wear OS complication provider selection. The dedicated phone slot defaults to the Wearhyst companion when available, otherwise EMPTY. Other slots remain optional.",
+    "sample_values": "Original concept proof fixtures are artwork provenance only, never runtime readings."
+  },
+  "editor": {
+    "native_watch_face_editor": true,
+    "settings": [
+      {
+        "id": "palette",
+        "label": "Palette",
+        "type": "ListConfiguration",
+        "default": "glacier",
+        "options": [
+          {
+            "id": "glacier",
+            "label": "Glacier"
+          },
+          {
+            "id": "ivory",
+            "label": "Ivory"
+          },
+          {
+            "id": "mono",
+            "label": "Mono"
+          },
+          {
+            "id": "forest",
+            "label": "Forest route"
+          },
+          {
+            "id": "copper",
+            "label": "Copper route"
+          },
+          {
+            "id": "custom_accents",
+            "label": "Custom accents"
+          }
+        ]
+      },
+      {
+        "id": "instrument_left",
+        "label": "Left instrument",
+        "type": "ListConfiguration",
+        "default": "pulse",
+        "options": [
+          {
+            "id": "pulse",
+            "label": "Heart rate"
+          },
+          {
+            "id": "battery",
+            "label": "Battery"
+          },
+          {
+            "id": "steps",
+            "label": "Steps and goal"
+          },
+          {
+            "id": "weather",
+            "label": "Current temperature"
+          },
+          {
+            "id": "none",
+            "label": "Off"
+          }
+        ]
+      },
+      {
+        "id": "instrument_right",
+        "label": "Right instrument",
+        "type": "ListConfiguration",
+        "default": "battery",
+        "options": [
+          {
+            "id": "pulse",
+            "label": "Heart rate"
+          },
+          {
+            "id": "battery",
+            "label": "Battery"
+          },
+          {
+            "id": "steps",
+            "label": "Steps and goal"
+          },
+          {
+            "id": "weather",
+            "label": "Current temperature"
+          },
+          {
+            "id": "none",
+            "label": "Off"
+          }
+        ]
+      },
+      {
+        "id": "accent_palette",
+        "label": "Custom accents",
+        "type": "ColorConfiguration",
+        "default": "original",
+        "options": [
+          {
+            "id": "original",
+            "label": "As designed",
+            "colors": "#F0F4FF #B6E7FF #B6B3FF #8394CC #333954"
+          },
+          {
+            "id": "mint",
+            "label": "Mint",
+            "colors": "#EEFFF5 #ADE8D9 #D3E8A2 #7FAAA0 #29473D"
+          },
+          {
+            "id": "copper",
+            "label": "Copper",
+            "colors": "#FFF3E4 #FFCE9D #F3B8CE #B18670 #50372B"
+          },
+          {
+            "id": "rose",
+            "label": "Rose",
+            "colors": "#FFF1F5 #FFC0DC #D4B7F8 #BF849F #543347"
+          },
+          {
+            "id": "steel",
+            "label": "Steel",
+            "colors": "#F6F8FC #D3E8FF #C8D3ED #8D9EB5 #354355"
+          }
+        ]
+      }
+    ],
+    "complication_slots": [
+      {
+        "slot_id": "1",
+        "label": "Optional provider",
+        "supported_types": [
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "197",
+          "y": "353",
+          "width": "86",
+          "height": "25"
+        },
+        "bounds": {
+          "type": "BoundingRoundBox",
+          "x": "0",
+          "y": "0",
+          "width": "86",
+          "height": "25",
+          "cornerRadius": "12"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      },
+      {
+        "slot_id": "2",
+        "label": "Phone journey progress",
+        "supported_types": [
+          "RANGED_VALUE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "0",
+          "y": "0",
+          "width": "480",
+          "height": "480"
+        },
+        "bounds": {
+          "type": "BoundingBox",
+          "x": "120",
+          "y": "131",
+          "width": "240",
+          "height": "77"
+        },
+        "default_policy": {
+          "primaryProvider": "studio.sysrv.wearhyst/studio.sysrv.wearhyst.runtime.JourneyDataSource",
+          "primaryProviderType": "RANGED_VALUE",
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      }
+    ]
+  },
+  "palette_upgrade": {
+    "authored_palette_options": 3,
+    "native_role_bindings": 592,
+    "native_control": "accent_palette",
+    "native_roles": [
+      "Primary route time",
+      "Current position",
+      "Target position",
+      "Outer scale",
+      "Track"
+    ],
+    "custom_mode": true,
+    "artwork_mode": "Authored native HSB/color variants; no added raster copies or inferred RGB editing."
+  },
+  "author": "kerneldroid (sysrv64)",
+  "preview_note": "Neutral source-art picker without connected-phone data; host WFF layout visually compared, not a physical screenshot. Illustrative battery reading 84 and unavailable heart rate."
+}

@@ -1,0 +1,1365 @@
+<WatchFace width="480" height="480">
+  <Metadata key="CLOCK_TYPE" value="ANALOG" />
+  <Metadata key="PREVIEW_TIME" value="10:22:37" />
+  <UserConfigurations>
+    <ColorConfiguration id="palette" displayName="palette" defaultValue="c0">
+      <ColorOption id="c0" displayName="tone_0" colors="#D4F793 #F3FFE2 #FFAE85 #485238 #1C240E" />
+      <ColorOption id="c1" displayName="tone_1" colors="#93D7FF #EBF3FF #FFD391 #344E65 #11263A" />
+      <ColorOption id="c2" displayName="tone_2" colors="#DBBCFF #FFF0FF #9FF5DF #514562 #251834" />
+      <ColorOption id="c3" displayName="tone_3" colors="#FFD09F #FFF8E8 #FF9393 #624A36 #312113" />
+      <ColorOption id="c4" displayName="tone_4" colors="#F8BCD7 #FFF1F7 #C4BAFF #584255 #2F1C2C" />
+      <ColorOption id="c5" displayName="tone_5" colors="#A3EDDC #ECF9FF #FFC99E #355862 #162D32" />
+      <ColorOption id="c6" displayName="tone_6" colors="#FFD16B #FFF5D5 #EFABB9 #634D3A #382617" />
+    </ColorConfiguration>
+    <ListConfiguration id="scale" displayName="scale" defaultValue="full">
+      <ListOption id="full" displayName="scale_full" />
+      <ListOption id="hours" displayName="scale_hours" />
+    </ListConfiguration>
+    <ListConfiguration id="seconds" displayName="seconds" defaultValue="sweep">
+      <ListOption id="sweep" displayName="seconds_sweep" />
+      <ListOption id="dot" displayName="seconds_dot" />
+      <ListOption id="off" displayName="seconds_off" />
+    </ListConfiguration>
+    <ListConfiguration id="readings" displayName="readings" defaultValue="health">
+      <ListOption id="health" displayName="readings_health" />
+      <ListOption id="clock" displayName="readings_clock" />
+      <ListOption id="power" displayName="readings_power" />
+      <ListOption id="empty" displayName="readings_empty" />
+    </ListConfiguration>
+    <ListConfiguration id="calendar" displayName="calendar" defaultValue="on">
+      <ListOption id="on" displayName="calendar_on" />
+      <ListOption id="off" displayName="calendar_off" />
+    </ListConfiguration>
+    <ListConfiguration id="data_panel" displayName="data_panel" defaultValue="original">
+      <ListOption id="original" displayName="data_panel_original" />
+      <ListOption id="weather" displayName="data_panel_weather" />
+      <ListOption id="heart" displayName="data_panel_heart" />
+      <ListOption id="steps" displayName="data_panel_steps" />
+      <ListOption id="battery" displayName="data_panel_battery" />
+      <ListOption id="provider" displayName="data_panel_provider" />
+    </ListConfiguration>
+  </UserConfigurations>
+  <Scene backgroundColor="#000000">
+    <PartDraw x="0" y="0" width="480" height="480">
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="[HOUR_0_11] * 30 + [MINUTE] * 0.5" />
+        <Reference name="hr" source="startX" defaultValue="0" />
+      </Line>
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="[MINUTE] * 6" />
+        <Reference name="mn" source="startX" defaultValue="0" />
+      </Line>
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="abs((([REFERENCE.hr] - [REFERENCE.mn] + 540) % 360) - 180)" />
+        <Reference name="gap" source="startX" defaultValue="0" />
+      </Line>
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="240 + (92) * sin(rad([REFERENCE.hr]))" />
+        <Reference name="hour0" source="startX" defaultValue="0" />
+      </Line>
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="240 - (92) * cos(rad([REFERENCE.hr]))" />
+        <Reference name="hour1" source="startX" defaultValue="0" />
+      </Line>
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="240 + (92) * sin(rad([REFERENCE.mn]))" />
+        <Reference name="minute0" source="startX" defaultValue="0" />
+      </Line>
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="240 - (92) * cos(rad([REFERENCE.mn]))" />
+        <Reference name="minute1" source="startX" defaultValue="0" />
+      </Line>
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="((pow((325) - ([REFERENCE.hour0]), 2) + pow((124) - ([REFERENCE.hour1]), 2)) &gt; 18769 &amp;&amp; (pow((325) - ([REFERENCE.minute0]), 2) + pow((124) - ([REFERENCE.minute1]), 2)) &gt; 18769) ? 0 : ((pow((157) - ([REFERENCE.hour0]), 2) + pow((124) - ([REFERENCE.hour1]), 2)) &gt; 18769 &amp;&amp; (pow((157) - ([REFERENCE.minute0]), 2) + pow((124) - ([REFERENCE.minute1]), 2)) &gt; 18769) ? 1 : ((pow((324) - ([REFERENCE.hour0]), 2) + pow((355) - ([REFERENCE.hour1]), 2)) &gt; 18769 &amp;&amp; (pow((324) - ([REFERENCE.minute0]), 2) + pow((355) - ([REFERENCE.minute1]), 2)) &gt; 18769) ? 2 : ((pow((155) - ([REFERENCE.hour0]), 2) + pow((355) - ([REFERENCE.hour1]), 2)) &gt; 18769 &amp;&amp; (pow((155) - ([REFERENCE.minute0]), 2) + pow((355) - ([REFERENCE.minute1]), 2)) &gt; 18769) ? 3 : ((pow((240) - ([REFERENCE.hour0]), 2) + pow((96) - ([REFERENCE.hour1]), 2)) &gt; 18769 &amp;&amp; (pow((240) - ([REFERENCE.minute0]), 2) + pow((96) - ([REFERENCE.minute1]), 2)) &gt; 18769) ? 4 : ((pow((240) - ([REFERENCE.hour0]), 2) + pow((384) - ([REFERENCE.hour1]), 2)) &gt; 18769 &amp;&amp; (pow((240) - ([REFERENCE.minute0]), 2) + pow((384) - ([REFERENCE.minute1]), 2)) &gt; 18769) ? 5 : ((pow((96) - ([REFERENCE.hour0]), 2) + pow((240) - ([REFERENCE.hour1]), 2)) &gt; 18769 &amp;&amp; (pow((96) - ([REFERENCE.minute0]), 2) + pow((240) - ([REFERENCE.minute1]), 2)) &gt; 18769) ? 6 : ((pow((384) - ([REFERENCE.hour0]), 2) + pow((240) - ([REFERENCE.hour1]), 2)) &gt; 18769 &amp;&amp; (pow((384) - ([REFERENCE.minute0]), 2) + pow((240) - ([REFERENCE.minute1]), 2)) &gt; 18769) ? 7 : -1" />
+        <Reference name="dateslot" source="startX" defaultValue="0" />
+      </Line>
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="[REFERENCE.dateslot] == 0 ? 325 : [REFERENCE.dateslot] == 1 ? 157 : [REFERENCE.dateslot] == 2 ? 324 : [REFERENCE.dateslot] == 3 ? 155 : [REFERENCE.dateslot] == 4 ? 240 : [REFERENCE.dateslot] == 5 ? 240 : [REFERENCE.dateslot] == 6 ? 96 : [REFERENCE.dateslot] == 7 ? 384 : 240" />
+        <Reference name="date0" source="startX" defaultValue="0" />
+      </Line>
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="[REFERENCE.dateslot] == 0 ? 124 : [REFERENCE.dateslot] == 1 ? 124 : [REFERENCE.dateslot] == 2 ? 355 : [REFERENCE.dateslot] == 3 ? 355 : [REFERENCE.dateslot] == 4 ? 96 : [REFERENCE.dateslot] == 5 ? 384 : [REFERENCE.dateslot] == 6 ? 240 : [REFERENCE.dateslot] == 7 ? 240 : 240" />
+        <Reference name="date1" source="startX" defaultValue="0" />
+      </Line>
+    </PartDraw>
+    <Group name="Active" x="0" y="0" width="480" height="480" alpha="255" pivotX="0.5" pivotY="0.5">
+      <Localization locales="en_US" calendar="GREGORIAN" />
+      <Variant mode="AMBIENT" target="alpha" value="0" duration="0.4" interpolation="EASE_IN_OUT" />
+      <Transform target="scaleX" value="[CONFIGURATION.data_panel] == &quot;original&quot; ? 1 : 0.78" />
+      <Transform target="scaleY" value="[CONFIGURATION.data_panel] == &quot;original&quot; ? 1 : 0.78" />
+      <Transform target="y" value="[CONFIGURATION.data_panel] == &quot;original&quot; ? 0 : -44" />
+      <PartText x="218" y="5" width="45" height="48" alpha="255">
+        <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+          <Font family="q_lower" size="27.93" color="[CONFIGURATION.palette.1]">
+            <Template>%s<Parameter expression="&quot;12&quot;" /></Template>
+          </Font>
+        </Text>
+      </PartText>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.scale] == "full"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0001" x="0" y="0" width="480" height="480">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="283.5327" y="23.7857" width="4" height="4">
+              <Fill color="[CONFIGURATION.palette.3]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="305.6747" y="29.7186" width="4" height="4">
+              <Fill color="[CONFIGURATION.palette.3]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="327.0753" y="37.9335" width="4" height="4">
+              <Fill color="[CONFIGURATION.palette.3]" />
+            </Ellipse>
+          </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Line startX="344.5" startY="59.0007" endX="350.5" endY="48.6084">
+          <Stroke color="[CONFIGURATION.palette.3]" thickness="6" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.scale] == "full"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0002" x="0" y="0" width="480" height="480">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="366.725" y="60.8253" width="4" height="4">
+              <Fill color="[CONFIGURATION.palette.3]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="384.5396" y="75.2513" width="4" height="4">
+              <Fill color="[CONFIGURATION.palette.3]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="400.7487" y="91.4604" width="4" height="4">
+              <Fill color="[CONFIGURATION.palette.3]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="415.1747" y="109.275" width="4" height="4">
+              <Fill color="[CONFIGURATION.palette.3]" />
+            </Ellipse>
+          </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Line startX="420.9993" startY="135.5" endX="431.3916" endY="129.5">
+          <Stroke color="[CONFIGURATION.palette.3]" thickness="6" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.scale] == "full"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0003" x="0" y="0" width="480" height="480">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="438.0665" y="148.9247" width="4" height="4">
+              <Fill color="[CONFIGURATION.palette.3]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="446.2814" y="170.3253" width="4" height="4">
+              <Fill color="[CONFIGURATION.palette.3]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="452.2143" y="192.4673" width="4" height="4">
+              <Fill color="[CONFIGURATION.palette.3]" />
+            </Ellipse>
+          </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <PartText x="429" y="216" width="45" height="48" alpha="255">
+        <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+          <Font family="q_lower" size="27.93" color="[CONFIGURATION.palette.1]">
+            <Template>%s<Parameter expression="&quot;3&quot;" /></Template>
+          </Font>
+        </Text>
+      </PartText>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.scale] == "full"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0004" x="0" y="0" width="480" height="480">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="452.2143" y="283.5327" width="4" height="4">
+              <Fill color="[CONFIGURATION.palette.3]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="446.2814" y="305.6747" width="4" height="4">
+              <Fill color="[CONFIGURATION.palette.3]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="438.0665" y="327.0753" width="4" height="4">
+              <Fill color="[CONFIGURATION.palette.3]" />
+            </Ellipse>
+          </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Line startX="420.9993" startY="344.5" endX="431.3916" endY="350.5">
+          <Stroke color="[CONFIGURATION.palette.3]" thickness="6" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.scale] == "full"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0005" x="0" y="0" width="480" height="480">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="415.1747" y="366.725" width="4" height="4">
+              <Fill color="[CONFIGURATION.palette.3]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="400.7487" y="384.5396" width="4" height="4">
+              <Fill color="[CONFIGURATION.palette.3]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="384.5396" y="400.7487" width="4" height="4">
+              <Fill color="[CONFIGURATION.palette.3]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="366.725" y="415.1747" width="4" height="4">
+              <Fill color="[CONFIGURATION.palette.3]" />
+            </Ellipse>
+          </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Line startX="344.5" startY="420.9993" endX="350.5" endY="431.3916">
+          <Stroke color="[CONFIGURATION.palette.3]" thickness="6" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.scale] == "full"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0006" x="0" y="0" width="480" height="480">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="327.0753" y="438.0665" width="4" height="4">
+              <Fill color="[CONFIGURATION.palette.3]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="305.6747" y="446.2814" width="4" height="4">
+              <Fill color="[CONFIGURATION.palette.3]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="283.5327" y="452.2143" width="4" height="4">
+              <Fill color="[CONFIGURATION.palette.3]" />
+            </Ellipse>
+          </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <PartText x="218" y="427" width="45" height="48" alpha="255">
+        <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+          <Font family="q_lower" size="27.93" color="[CONFIGURATION.palette.1]">
+            <Template>%s<Parameter expression="&quot;6&quot;" /></Template>
+          </Font>
+        </Text>
+      </PartText>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.scale] == "full"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0007" x="0" y="0" width="480" height="480">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="192.4673" y="452.2143" width="4" height="4">
+              <Fill color="[CONFIGURATION.palette.3]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="170.3253" y="446.2814" width="4" height="4">
+              <Fill color="[CONFIGURATION.palette.3]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="148.9247" y="438.0665" width="4" height="4">
+              <Fill color="[CONFIGURATION.palette.3]" />
+            </Ellipse>
+          </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Line startX="135.5" startY="420.9993" endX="129.5" endY="431.3916">
+          <Stroke color="[CONFIGURATION.palette.3]" thickness="6" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.scale] == "full"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0008" x="0" y="0" width="480" height="480">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="109.275" y="415.1747" width="4" height="4">
+              <Fill color="[CONFIGURATION.palette.3]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="91.4604" y="400.7487" width="4" height="4">
+              <Fill color="[CONFIGURATION.palette.3]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="75.2513" y="384.5396" width="4" height="4">
+              <Fill color="[CONFIGURATION.palette.3]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="60.8253" y="366.725" width="4" height="4">
+              <Fill color="[CONFIGURATION.palette.3]" />
+            </Ellipse>
+          </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Line startX="59.0007" startY="344.5" endX="48.6084" endY="350.5">
+          <Stroke color="[CONFIGURATION.palette.3]" thickness="6" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.scale] == "full"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0009" x="0" y="0" width="480" height="480">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="37.9335" y="327.0753" width="4" height="4">
+              <Fill color="[CONFIGURATION.palette.3]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="29.7186" y="305.6747" width="4" height="4">
+              <Fill color="[CONFIGURATION.palette.3]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="23.7857" y="283.5327" width="4" height="4">
+              <Fill color="[CONFIGURATION.palette.3]" />
+            </Ellipse>
+          </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <PartText x="7" y="216" width="45" height="48" alpha="255">
+        <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+          <Font family="q_lower" size="27.93" color="[CONFIGURATION.palette.1]">
+            <Template>%s<Parameter expression="&quot;9&quot;" /></Template>
+          </Font>
+        </Text>
+      </PartText>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.scale] == "full"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0010" x="0" y="0" width="480" height="480">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="23.7857" y="192.4673" width="4" height="4">
+              <Fill color="[CONFIGURATION.palette.3]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="29.7186" y="170.3253" width="4" height="4">
+              <Fill color="[CONFIGURATION.palette.3]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="37.9335" y="148.9247" width="4" height="4">
+              <Fill color="[CONFIGURATION.palette.3]" />
+            </Ellipse>
+          </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Line startX="59.0007" startY="135.5" endX="48.6084" endY="129.5">
+          <Stroke color="[CONFIGURATION.palette.3]" thickness="6" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.scale] == "full"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0011" x="0" y="0" width="480" height="480">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="60.8253" y="109.275" width="4" height="4">
+              <Fill color="[CONFIGURATION.palette.3]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="75.2513" y="91.4604" width="4" height="4">
+              <Fill color="[CONFIGURATION.palette.3]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="91.4604" y="75.2513" width="4" height="4">
+              <Fill color="[CONFIGURATION.palette.3]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="109.275" y="60.8253" width="4" height="4">
+              <Fill color="[CONFIGURATION.palette.3]" />
+            </Ellipse>
+          </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Line startX="135.5" startY="59.0007" endX="129.5" endY="48.6084">
+          <Stroke color="[CONFIGURATION.palette.3]" thickness="6" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.scale] == "full"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0012" x="0" y="0" width="480" height="480">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="148.9247" y="37.9335" width="4" height="4">
+              <Fill color="[CONFIGURATION.palette.3]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="170.3253" y="29.7186" width="4" height="4">
+              <Fill color="[CONFIGURATION.palette.3]" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="192.4673" y="23.7857" width="4" height="4">
+              <Fill color="[CONFIGURATION.palette.3]" />
+            </Ellipse>
+          </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[REFERENCE.gap] &gt;= 115</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0013" x="0" y="0" width="480" height="480">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="0" y="0" width="184" height="184">
+              <Fill color="[CONFIGURATION.palette.4]" />
+              <Transform target="x" value="([REFERENCE.hour0]) - 92" />
+              <Transform target="y" value="([REFERENCE.hour1]) - 92" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="0" y="0" width="184" height="184">
+              <Stroke color="[CONFIGURATION.palette.0]" thickness="14" cap="ROUND" />
+              <Transform target="x" value="([REFERENCE.hour0]) - 92" />
+              <Transform target="y" value="([REFERENCE.hour1]) - 92" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="0" y="0" width="184" height="184">
+              <Stroke color="#000000" thickness="14" cap="ROUND" />
+              <Transform target="x" value="([REFERENCE.minute0]) - 92" />
+              <Transform target="y" value="([REFERENCE.minute1]) - 92" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="0" y="0" width="184" height="184">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="4.5" cap="ROUND" />
+              <Transform target="x" value="([REFERENCE.minute0]) - 92" />
+              <Transform target="y" value="([REFERENCE.minute1]) - 92" />
+            </Ellipse>
+          </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.gap] &gt;= 115) &amp;&amp; ([CONFIGURATION.seconds] == "sweep")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="240" startY="240" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.2]" thickness="2.4" cap="ROUND" />
+              <Transform target="endX" value="240 + (194) * sin(rad([SECOND] * 6))" />
+              <Transform target="endY" value="240 - (194) * cos(rad([SECOND] * 6))" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.gap] &gt;= 115) &amp;&amp; ([CONFIGURATION.readings] == "health")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0014" x="0" y="0" width="480" height="480">
+          <PartText x="0" y="0" width="104" height="74" alpha="255">
+            <Transform target="x" value="([REFERENCE.hour0]) - 52" />
+            <Transform target="y" value="(([REFERENCE.hour1]) - 17) - 37" />
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+              <Font family="q_lower" size="46.09" color="[CONFIGURATION.palette.0]">
+                <Template>%s<Parameter expression="(clamp([HEART_RATE],0,240) &gt; 0 ? numberFormat(&quot;0&quot;, round(clamp([HEART_RATE],0,240))) : &quot;--&quot;)" /></Template>
+              </Font>
+            </Text>
+          </PartText>
+          <PartImage x="0" y="0" width="41" height="41" tintColor="[CONFIGURATION.palette.0]">
+            <Transform target="x" value="([REFERENCE.hour0]) - 20.5" />
+            <Transform target="y" value="(([REFERENCE.hour1]) + 26) - 20.5" />
+            <Image resource="heart" />
+          </PartImage>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.gap] &gt;= 115) &amp;&amp; ([CONFIGURATION.readings] == "power")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0015" x="0" y="0" width="480" height="480">
+          <PartText x="0" y="0" width="104" height="74" alpha="255">
+            <Transform target="x" value="([REFERENCE.hour0]) - 52" />
+            <Transform target="y" value="(([REFERENCE.hour1]) - 17) - 37" />
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+              <Font family="q_lower" size="46.09" color="[CONFIGURATION.palette.0]">
+                <Template>%s<Parameter expression="([BATTERY_PERCENT] &gt;= 0 ? numberFormat(&quot;0&quot;, [BATTERY_PERCENT]) : &quot;--&quot;)" /></Template>
+              </Font>
+            </Text>
+          </PartText>
+          <PartImage x="0" y="0" width="41" height="41" tintColor="[CONFIGURATION.palette.0]">
+            <Transform target="x" value="([REFERENCE.hour0]) - 20.5" />
+            <Transform target="y" value="(([REFERENCE.hour1]) + 26) - 20.5" />
+            <Image resource="bolt" />
+          </PartImage>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.gap] &gt;= 115) &amp;&amp; ([CONFIGURATION.readings] == "health")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0016" x="0" y="0" width="480" height="480">
+          <PartText x="0" y="0" width="122" height="60" alpha="255">
+            <Transform target="x" value="([REFERENCE.minute0]) - 61" />
+            <Transform target="y" value="(([REFERENCE.minute1]) - 16) - 30" />
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+              <Font family="q_lower" size="35.5" color="[CONFIGURATION.palette.1]">
+                <Template>%s<Parameter expression="([STEP_COUNT] &gt;= 0 ? numberFormat(&quot;0&quot;, [STEP_COUNT]) : &quot;--&quot;)" /></Template>
+              </Font>
+            </Text>
+          </PartText>
+          <PartImage x="0" y="0" width="39" height="39" tintColor="[CONFIGURATION.palette.1]">
+            <Transform target="x" value="([REFERENCE.minute0]) - 19.5" />
+            <Transform target="y" value="(([REFERENCE.minute1]) + 25) - 19.5" />
+            <Image resource="steps" />
+          </PartImage>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.gap] &gt;= 115) &amp;&amp; ([CONFIGURATION.readings] == "power")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0017" x="0" y="0" width="480" height="480">
+          <PartText x="0" y="0" width="122" height="60" alpha="255">
+            <Transform target="x" value="([REFERENCE.minute0]) - 61" />
+            <Transform target="y" value="(([REFERENCE.minute1]) - 16) - 30" />
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+              <Font family="q_lower" size="35.5" color="[CONFIGURATION.palette.1]">
+                <Template>%s<Parameter expression="([STEP_COUNT] &gt;= 0 ? numberFormat(&quot;0&quot;, [STEP_COUNT]) : &quot;--&quot;)" /></Template>
+              </Font>
+            </Text>
+          </PartText>
+          <PartImage x="0" y="0" width="39" height="39" tintColor="[CONFIGURATION.palette.1]">
+            <Transform target="x" value="([REFERENCE.minute0]) - 19.5" />
+            <Transform target="y" value="(([REFERENCE.minute1]) + 25) - 19.5" />
+            <Image resource="steps" />
+          </PartImage>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.gap] &gt;= 115) &amp;&amp; ([CONFIGURATION.readings] == "clock")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0018" x="0" y="0" width="480" height="480">
+          <PartText x="0" y="0" width="125" height="114" alpha="255">
+            <Transform target="x" value="([REFERENCE.hour0]) - 62.5" />
+            <Transform target="y" value="([REFERENCE.hour1]) - 57" />
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+              <Font family="q_soft" size="72.63" color="[CONFIGURATION.palette.0]">
+                <Template>%s<Parameter expression="[HOUR_1_12]" /></Template>
+              </Font>
+            </Text>
+          </PartText>
+          <PartText x="0" y="0" width="127" height="102" alpha="255">
+            <Transform target="x" value="([REFERENCE.minute0]) - 63.5" />
+            <Transform target="y" value="([REFERENCE.minute1]) - 51" />
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+              <Font family="q_clock" size="64.25" color="[CONFIGURATION.palette.1]">
+                <Template>%s<Parameter expression="numberFormat(&quot;00&quot;, [MINUTE])" /></Template>
+              </Font>
+            </Text>
+          </PartText>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[REFERENCE.gap] &lt; 115</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0019" x="0" y="0" width="480" height="480">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="0" y="0" width="104" height="104">
+              <Stroke color="[CONFIGURATION.palette.0]" thickness="12" cap="ROUND" />
+              <Transform target="x" value="(240 + (52) * sin(rad([REFERENCE.hr]))) - 52" />
+              <Transform target="y" value="(240 - (52) * cos(rad([REFERENCE.hr]))) - 52" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="0" y="0" width="184" height="184">
+              <Stroke color="#000000" thickness="11" cap="ROUND" />
+              <Transform target="x" value="([REFERENCE.minute0]) - 92" />
+              <Transform target="y" value="([REFERENCE.minute1]) - 92" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="0" y="0" width="184" height="184">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="4.5" cap="ROUND" />
+              <Transform target="x" value="([REFERENCE.minute0]) - 92" />
+              <Transform target="y" value="([REFERENCE.minute1]) - 92" />
+            </Ellipse>
+          </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.gap] &lt; 115) &amp;&amp; ([CONFIGURATION.seconds] == "sweep")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="240" startY="240" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.2]" thickness="2.4" cap="ROUND" />
+              <Transform target="endX" value="240 + (194) * sin(rad([SECOND] * 6))" />
+              <Transform target="endY" value="240 - (194) * cos(rad([SECOND] * 6))" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[REFERENCE.gap] &lt; 115</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0020" x="0" y="0" width="480" height="480">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="0" y="0" width="22" height="22">
+              <Fill color="#000000" />
+              <Transform target="x" value="(240 + (104) * sin(rad([REFERENCE.hr]))) - 11" />
+              <Transform target="y" value="(240 - (104) * cos(rad([REFERENCE.hr]))) - 11" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="0" y="0" width="14" height="14">
+              <Fill color="[CONFIGURATION.palette.0]" />
+              <Transform target="x" value="(240 + (104) * sin(rad([REFERENCE.hr]))) - 7" />
+              <Transform target="y" value="(240 - (104) * cos(rad([REFERENCE.hr]))) - 7" />
+            </Ellipse>
+          </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[REFERENCE.gap] &gt;= 115</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0021" x="0" y="0" width="480" height="480">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="0" startY="0" endX="0" endY="0">
+              <Stroke color="[CONFIGURATION.palette.0]" thickness="7" cap="ROUND" />
+              <Transform target="startX" value="240 + (184) * sin(rad([REFERENCE.hr]))" />
+              <Transform target="startY" value="240 - (184) * cos(rad([REFERENCE.hr]))" />
+              <Transform target="endX" value="240 + ((abs((([REFERENCE.hr] + 45) % 90) - 45) &lt; 6 ? 194 : 218)) * sin(rad([REFERENCE.hr]))" />
+              <Transform target="endY" value="240 - ((abs((([REFERENCE.hr] + 45) % 90) - 45) &lt; 6 ? 194 : 218)) * cos(rad([REFERENCE.hr]))" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="0" y="0" width="32" height="32">
+              <Fill color="#000000" />
+              <Transform target="x" value="(240 + (184) * sin(rad([REFERENCE.hr]))) - 16" />
+              <Transform target="y" value="(240 - (184) * cos(rad([REFERENCE.hr]))) - 16" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="0" y="0" width="24" height="24">
+              <Fill color="[CONFIGURATION.palette.0]" />
+              <Transform target="x" value="(240 + (184) * sin(rad([REFERENCE.hr]))) - 12" />
+              <Transform target="y" value="(240 - (184) * cos(rad([REFERENCE.hr]))) - 12" />
+            </Ellipse>
+          </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="[CONFIGURATION.palette.1]" thickness="4" cap="ROUND" />
+          <Transform target="startX" value="240 + (184) * sin(rad([REFERENCE.mn]))" />
+          <Transform target="startY" value="240 - (184) * cos(rad([REFERENCE.mn]))" />
+          <Transform target="endX" value="240 + ((abs((([REFERENCE.mn] + 45) % 90) - 45) &lt; 6 ? 194 : 218)) * sin(rad([REFERENCE.mn]))" />
+          <Transform target="endY" value="240 - ((abs((([REFERENCE.mn] + 45) % 90) - 45) &lt; 6 ? 194 : 218)) * cos(rad([REFERENCE.mn]))" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Ellipse x="0" y="0" width="24" height="24">
+          <Fill color="#000000" />
+          <Transform target="x" value="(240 + (184) * sin(rad([REFERENCE.mn]))) - 12" />
+          <Transform target="y" value="(240 - (184) * cos(rad([REFERENCE.mn]))) - 12" />
+        </Ellipse>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Ellipse x="0" y="0" width="16" height="16">
+          <Fill color="[CONFIGURATION.palette.1]" />
+          <Transform target="x" value="(240 + (184) * sin(rad([REFERENCE.mn]))) - 8" />
+          <Transform target="y" value="(240 - (184) * cos(rad([REFERENCE.mn]))) - 8" />
+        </Ellipse>
+      </PartDraw>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[REFERENCE.gap] &gt;= 115 &amp;&amp; [REFERENCE.dateslot] &gt;= 0 &amp;&amp; [CONFIGURATION.calendar] == "on"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0022" x="0" y="0" width="480" height="480">
+          <PartText x="0" y="0" width="57" height="40" alpha="255">
+            <Transform target="x" value="([REFERENCE.date0]) - 28.5" />
+            <Transform target="y" value="([REFERENCE.date1] - 20) - 20" />
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+              <Font family="q_tiny" size="22.35" color="[CONFIGURATION.palette.0]">
+                <Template>%s<Parameter expression="(([DAY_OF_WEEK] - 1) == 0 ? &quot;SUN&quot; : ([DAY_OF_WEEK] - 1) == 1 ? &quot;MON&quot; : ([DAY_OF_WEEK] - 1) == 2 ? &quot;TUE&quot; : ([DAY_OF_WEEK] - 1) == 3 ? &quot;WED&quot; : ([DAY_OF_WEEK] - 1) == 4 ? &quot;THU&quot; : ([DAY_OF_WEEK] - 1) == 5 ? &quot;FRI&quot; : &quot;SAT&quot;)" /></Template>
+              </Font>
+            </Text>
+          </PartText>
+          <PartText x="0" y="0" width="62" height="68" alpha="255">
+            <Transform target="x" value="([REFERENCE.date0]) - 31" />
+            <Transform target="y" value="([REFERENCE.date1] + 14) - 34" />
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+              <Font family="q_lower" size="41.9" color="[CONFIGURATION.palette.1]">
+                <Template>%s<Parameter expression="[DAY]" /></Template>
+              </Font>
+            </Text>
+          </PartText>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.seconds] != "off"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="0" y="0" width="13" height="13">
+              <Fill color="[CONFIGURATION.palette.2]" />
+              <Transform target="x" value="(240 + (194) * sin(rad([SECOND] * 6))) - 6.5" />
+              <Transform target="y" value="(240 - (194) * cos(rad([SECOND] * 6))) - 6.5" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Ellipse x="229" y="229" width="22" height="22">
+          <Fill color="#000000" />
+        </Ellipse>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Ellipse x="233.5" y="233.5" width="13" height="13">
+          <Fill color="[CONFIGURATION.palette.2]" />
+        </Ellipse>
+      </PartDraw>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.gap] &lt; 115) &amp;&amp; ([CONFIGURATION.readings] == "health" || [CONFIGURATION.readings] == "power")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0023" x="0" y="0" width="480" height="480">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="0" y="0" width="76" height="76">
+              <Fill color="[CONFIGURATION.palette.4]" />
+              <Transform target="x" value="(240 + (145) * sin(rad(([REFERENCE.hr] + 0.5 * ((([REFERENCE.mn] - [REFERENCE.hr] + 540) % 360) - 180) + 180) + 56))) - 38" />
+              <Transform target="y" value="(240 - (145) * cos(rad(([REFERENCE.hr] + 0.5 * ((([REFERENCE.mn] - [REFERENCE.hr] + 540) % 360) - 180) + 180) + 56))) - 38" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="0" y="0" width="76" height="76">
+              <Fill color="#000000" />
+              <Transform target="x" value="(240 + (145) * sin(rad(([REFERENCE.hr] + 0.5 * ((([REFERENCE.mn] - [REFERENCE.hr] + 540) % 360) - 180) + 180) - 56))) - 38" />
+              <Transform target="y" value="(240 - (145) * cos(rad(([REFERENCE.hr] + 0.5 * ((([REFERENCE.mn] - [REFERENCE.hr] + 540) % 360) - 180) + 180) - 56))) - 38" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="0" y="0" width="76" height="76">
+              <Stroke color="[CONFIGURATION.palette.3]" thickness="2" cap="ROUND" />
+              <Transform target="x" value="(240 + (145) * sin(rad(([REFERENCE.hr] + 0.5 * ((([REFERENCE.mn] - [REFERENCE.hr] + 540) % 360) - 180) + 180) - 56))) - 38" />
+              <Transform target="y" value="(240 - (145) * cos(rad(([REFERENCE.hr] + 0.5 * ((([REFERENCE.mn] - [REFERENCE.hr] + 540) % 360) - 180) + 180) - 56))) - 38" />
+            </Ellipse>
+          </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.gap] &lt; 115) &amp;&amp; ([CONFIGURATION.readings] == "health")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0024" x="0" y="0" width="480" height="480">
+          <PartText x="0" y="0" width="64" height="52" alpha="255">
+            <Transform target="x" value="(240 + (145) * sin(rad(([REFERENCE.hr] + 0.5 * ((([REFERENCE.mn] - [REFERENCE.hr] + 540) % 360) - 180) + 180) + 56))) - 32" />
+            <Transform target="y" value="((240 - (145) * cos(rad(([REFERENCE.hr] + 0.5 * ((([REFERENCE.mn] - [REFERENCE.hr] + 540) % 360) - 180) + 180) + 56))) - 11) - 26" />
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+              <Font family="q_lower" size="30.73" color="[CONFIGURATION.palette.0]">
+                <Template>%s<Parameter expression="(clamp([HEART_RATE],0,240) &gt; 0 ? numberFormat(&quot;0&quot;, round(clamp([HEART_RATE],0,240))) : &quot;--&quot;)" /></Template>
+              </Font>
+            </Text>
+          </PartText>
+          <PartImage x="0" y="0" width="28" height="28" tintColor="[CONFIGURATION.palette.0]">
+            <Transform target="x" value="(240 + (145) * sin(rad(([REFERENCE.hr] + 0.5 * ((([REFERENCE.mn] - [REFERENCE.hr] + 540) % 360) - 180) + 180) + 56))) - 14" />
+            <Transform target="y" value="((240 - (145) * cos(rad(([REFERENCE.hr] + 0.5 * ((([REFERENCE.mn] - [REFERENCE.hr] + 540) % 360) - 180) + 180) + 56))) + 18) - 14" />
+            <Image resource="heart" />
+          </PartImage>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.gap] &lt; 115) &amp;&amp; ([CONFIGURATION.readings] == "power")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0025" x="0" y="0" width="480" height="480">
+          <PartText x="0" y="0" width="64" height="52" alpha="255">
+            <Transform target="x" value="(240 + (145) * sin(rad(([REFERENCE.hr] + 0.5 * ((([REFERENCE.mn] - [REFERENCE.hr] + 540) % 360) - 180) + 180) + 56))) - 32" />
+            <Transform target="y" value="((240 - (145) * cos(rad(([REFERENCE.hr] + 0.5 * ((([REFERENCE.mn] - [REFERENCE.hr] + 540) % 360) - 180) + 180) + 56))) - 11) - 26" />
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+              <Font family="q_lower" size="30.73" color="[CONFIGURATION.palette.0]">
+                <Template>%s<Parameter expression="([BATTERY_PERCENT] &gt;= 0 ? numberFormat(&quot;0&quot;, [BATTERY_PERCENT]) : &quot;--&quot;)" /></Template>
+              </Font>
+            </Text>
+          </PartText>
+          <PartImage x="0" y="0" width="28" height="28" tintColor="[CONFIGURATION.palette.0]">
+            <Transform target="x" value="(240 + (145) * sin(rad(([REFERENCE.hr] + 0.5 * ((([REFERENCE.mn] - [REFERENCE.hr] + 540) % 360) - 180) + 180) + 56))) - 14" />
+            <Transform target="y" value="((240 - (145) * cos(rad(([REFERENCE.hr] + 0.5 * ((([REFERENCE.mn] - [REFERENCE.hr] + 540) % 360) - 180) + 180) + 56))) + 18) - 14" />
+            <Image resource="bolt" />
+          </PartImage>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.gap] &lt; 115) &amp;&amp; ([CONFIGURATION.readings] == "health")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0026" x="0" y="0" width="480" height="480">
+          <PartText x="0" y="0" width="65" height="42" alpha="255">
+            <Transform target="x" value="(240 + (145) * sin(rad(([REFERENCE.hr] + 0.5 * ((([REFERENCE.mn] - [REFERENCE.hr] + 540) % 360) - 180) + 180) - 56))) - 32.5" />
+            <Transform target="y" value="((240 - (145) * cos(rad(([REFERENCE.hr] + 0.5 * ((([REFERENCE.mn] - [REFERENCE.hr] + 540) % 360) - 180) + 180) - 56))) - 11) - 21" />
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+              <Font family="q_lower" size="24.05" color="[CONFIGURATION.palette.1]">
+                <Template>%s<Parameter expression="([STEP_COUNT] &gt;= 0 ? numberFormat(&quot;0&quot;, [STEP_COUNT]) : &quot;--&quot;)" /></Template>
+              </Font>
+            </Text>
+          </PartText>
+          <PartImage x="0" y="0" width="26" height="26" tintColor="[CONFIGURATION.palette.1]">
+            <Transform target="x" value="(240 + (145) * sin(rad(([REFERENCE.hr] + 0.5 * ((([REFERENCE.mn] - [REFERENCE.hr] + 540) % 360) - 180) + 180) - 56))) - 13" />
+            <Transform target="y" value="((240 - (145) * cos(rad(([REFERENCE.hr] + 0.5 * ((([REFERENCE.mn] - [REFERENCE.hr] + 540) % 360) - 180) + 180) - 56))) + 17) - 13" />
+            <Image resource="steps" />
+          </PartImage>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.gap] &lt; 115) &amp;&amp; ([CONFIGURATION.readings] == "power")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0027" x="0" y="0" width="480" height="480">
+          <PartText x="0" y="0" width="65" height="42" alpha="255">
+            <Transform target="x" value="(240 + (145) * sin(rad(([REFERENCE.hr] + 0.5 * ((([REFERENCE.mn] - [REFERENCE.hr] + 540) % 360) - 180) + 180) - 56))) - 32.5" />
+            <Transform target="y" value="((240 - (145) * cos(rad(([REFERENCE.hr] + 0.5 * ((([REFERENCE.mn] - [REFERENCE.hr] + 540) % 360) - 180) + 180) - 56))) - 11) - 21" />
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+              <Font family="q_lower" size="24.05" color="[CONFIGURATION.palette.1]">
+                <Template>%s<Parameter expression="([STEP_COUNT] &gt;= 0 ? numberFormat(&quot;0&quot;, [STEP_COUNT]) : &quot;--&quot;)" /></Template>
+              </Font>
+            </Text>
+          </PartText>
+          <PartImage x="0" y="0" width="26" height="26" tintColor="[CONFIGURATION.palette.1]">
+            <Transform target="x" value="(240 + (145) * sin(rad(([REFERENCE.hr] + 0.5 * ((([REFERENCE.mn] - [REFERENCE.hr] + 540) % 360) - 180) + 180) - 56))) - 13" />
+            <Transform target="y" value="((240 - (145) * cos(rad(([REFERENCE.hr] + 0.5 * ((([REFERENCE.mn] - [REFERENCE.hr] + 540) % 360) - 180) + 180) - 56))) + 17) - 13" />
+            <Image resource="steps" />
+          </PartImage>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([REFERENCE.gap] &lt; 115) &amp;&amp; ([CONFIGURATION.calendar] == "on")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0028" x="0" y="0" width="480" height="480">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <RoundRectangle x="0" y="0" width="96" height="31" cornerRadiusX="15.5" cornerRadiusY="15.5">
+              <Fill color="#000000" />
+              <Transform target="x" value="(240 + (110) * sin(rad(([REFERENCE.hr] + 0.5 * ((([REFERENCE.mn] - [REFERENCE.hr] + 540) % 360) - 180) + 180)))) - 48" />
+              <Transform target="y" value="(240 - (110) * cos(rad(([REFERENCE.hr] + 0.5 * ((([REFERENCE.mn] - [REFERENCE.hr] + 540) % 360) - 180) + 180))) + 43) - 15.5" />
+            </RoundRectangle>
+          </PartDraw>
+          <PartText x="0" y="0" width="89" height="38" alpha="255">
+            <Transform target="x" value="(240 + (110) * sin(rad(([REFERENCE.hr] + 0.5 * ((([REFERENCE.mn] - [REFERENCE.hr] + 540) % 360) - 180) + 180)))) - 44.5" />
+            <Transform target="y" value="(240 - (110) * cos(rad(([REFERENCE.hr] + 0.5 * ((([REFERENCE.mn] - [REFERENCE.hr] + 540) % 360) - 180) + 180))) + 43) - 19" />
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+              <Font family="q_tiny" size="20.95" color="[CONFIGURATION.palette.0]">
+                <Template>%s %s<Parameter expression="(([DAY_OF_WEEK] - 1) == 0 ? &quot;SUN&quot; : ([DAY_OF_WEEK] - 1) == 1 ? &quot;MON&quot; : ([DAY_OF_WEEK] - 1) == 2 ? &quot;TUE&quot; : ([DAY_OF_WEEK] - 1) == 3 ? &quot;WED&quot; : ([DAY_OF_WEEK] - 1) == 4 ? &quot;THU&quot; : ([DAY_OF_WEEK] - 1) == 5 ? &quot;FRI&quot; : &quot;SAT&quot;)" /><Parameter expression="[DAY]" /></Template>
+              </Font>
+            </Text>
+          </PartText>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[REFERENCE.gap] &lt; 115</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0029" x="0" y="0" width="480" height="480">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <RoundRectangle x="0" y="0" width="132" height="52" cornerRadiusX="26" cornerRadiusY="26">
+              <Fill color="[CONFIGURATION.palette.4]" />
+              <Transform target="x" value="(240 + (110) * sin(rad(([REFERENCE.hr] + 0.5 * ((([REFERENCE.mn] - [REFERENCE.hr] + 540) % 360) - 180) + 180)))) - 66" />
+              <Transform target="y" value="(240 - (110) * cos(rad(([REFERENCE.hr] + 0.5 * ((([REFERENCE.mn] - [REFERENCE.hr] + 540) % 360) - 180) + 180)))) - 26" />
+            </RoundRectangle>
+          </PartDraw>
+          <PartText x="0" y="0" width="118" height="64" alpha="255">
+            <Transform target="x" value="(240 + (110) * sin(rad(([REFERENCE.hr] + 0.5 * ((([REFERENCE.mn] - [REFERENCE.hr] + 540) % 360) - 180) + 180)))) - 59" />
+            <Transform target="y" value="(240 - (110) * cos(rad(([REFERENCE.hr] + 0.5 * ((([REFERENCE.mn] - [REFERENCE.hr] + 540) % 360) - 180) + 180)))) - 32" />
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+              <Font family="q_lower" size="39.11" color="[CONFIGURATION.palette.1]">
+                <Template>%s:%s<Parameter expression="numberFormat(&quot;00&quot;, ([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]))" /><Parameter expression="numberFormat(&quot;00&quot;, [MINUTE])" /></Template>
+              </Font>
+            </Text>
+          </PartText>
+          </Group>
+        </Compare>
+      </Condition>
+    </Group>
+    <Group name="Ambient" x="0" y="0" width="480" height="480" alpha="0">
+      <Localization locales="en_US" calendar="GREGORIAN" />
+      <Variant mode="AMBIENT" target="alpha" value="255" duration="0.4" interpolation="EASE_IN_OUT" />
+      <PartText x="218" y="5" width="45" height="48" alpha="255">
+        <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+          <Font family="q_lower" size="27.93" color="#A8ACA0">
+            <Template>%s<Parameter expression="&quot;12&quot;" /></Template>
+          </Font>
+        </Text>
+      </PartText>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Line startX="344.5" startY="59.0007" endX="350.5" endY="48.6084">
+          <Stroke color="#788072" thickness="4" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Line startX="420.9993" startY="135.5" endX="431.3916" endY="129.5">
+          <Stroke color="#788072" thickness="4" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <PartText x="429" y="216" width="45" height="48" alpha="255">
+        <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+          <Font family="q_lower" size="27.93" color="#A8ACA0">
+            <Template>%s<Parameter expression="&quot;3&quot;" /></Template>
+          </Font>
+        </Text>
+      </PartText>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Line startX="420.9993" startY="344.5" endX="431.3916" endY="350.5">
+          <Stroke color="#788072" thickness="4" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Line startX="344.5" startY="420.9993" endX="350.5" endY="431.3916">
+          <Stroke color="#788072" thickness="4" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <PartText x="218" y="427" width="45" height="48" alpha="255">
+        <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+          <Font family="q_lower" size="27.93" color="#A8ACA0">
+            <Template>%s<Parameter expression="&quot;6&quot;" /></Template>
+          </Font>
+        </Text>
+      </PartText>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Line startX="135.5" startY="420.9993" endX="129.5" endY="431.3916">
+          <Stroke color="#788072" thickness="4" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Line startX="59.0007" startY="344.5" endX="48.6084" endY="350.5">
+          <Stroke color="#788072" thickness="4" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <PartText x="7" y="216" width="45" height="48" alpha="255">
+        <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+          <Font family="q_lower" size="27.93" color="#A8ACA0">
+            <Template>%s<Parameter expression="&quot;9&quot;" /></Template>
+          </Font>
+        </Text>
+      </PartText>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Line startX="59.0007" startY="135.5" endX="48.6084" endY="129.5">
+          <Stroke color="#788072" thickness="4" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Line startX="135.5" startY="59.0007" endX="129.5" endY="48.6084">
+          <Stroke color="#788072" thickness="4" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Ellipse x="0" y="0" width="118" height="118">
+          <Stroke color="#A6B599" thickness="4" cap="ROUND" />
+          <Transform target="x" value="(240 + (59) * sin(rad([REFERENCE.hr]))) - 59" />
+          <Transform target="y" value="(240 - (59) * cos(rad([REFERENCE.hr]))) - 59" />
+        </Ellipse>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Ellipse x="0" y="0" width="184" height="184">
+          <Stroke color="#B1B6AB" thickness="2" cap="ROUND" />
+          <Transform target="x" value="([REFERENCE.minute0]) - 92" />
+          <Transform target="y" value="([REFERENCE.minute1]) - 92" />
+        </Ellipse>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Ellipse x="0" y="0" width="16" height="16">
+          <Fill color="#BAC7A7" />
+          <Transform target="x" value="(240 + (118) * sin(rad([REFERENCE.hr]))) - 8" />
+          <Transform target="y" value="(240 - (118) * cos(rad([REFERENCE.hr]))) - 8" />
+        </Ellipse>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Ellipse x="0" y="0" width="10" height="10">
+          <Fill color="#CBD0C2" />
+          <Transform target="x" value="(240 + (184) * sin(rad([REFERENCE.mn]))) - 5" />
+          <Transform target="y" value="(240 - (184) * cos(rad([REFERENCE.mn]))) - 5" />
+        </Ellipse>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Ellipse x="236" y="236" width="8" height="8">
+          <Fill color="#ADBBA4" />
+        </Ellipse>
+      </PartDraw>
+    </Group>
+    <Group x="162" y="390" width="156" height="52" name="LiveData" alpha="255">
+      <Variant mode="AMBIENT" target="alpha" value="0" />
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.data_panel] == "heart"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0030" x="0" y="0" width="156" height="52">
+          <PartDraw x="0" y="0" width="156" height="52">
+            <RoundRectangle x="0" y="0" width="156" height="52" cornerRadiusX="26" cornerRadiusY="26">
+              <Fill color="[CONFIGURATION.palette.4]" />
+            </RoundRectangle>
+          </PartDraw>
+          <PartImage x="11" y="12" width="28" height="28" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="ms_favorite" />
+          </PartImage>
+          <PartText x="45" y="1" width="105" height="50">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+              <Font family="SYNC_TO_DEVICE" size="26" weight="BOLD" color="[CONFIGURATION.palette.0]">
+                <Template>%s<Parameter expression="clamp([HEART_RATE],0,240) &gt; 0 ? numberFormat(&quot;0&quot;, round(clamp([HEART_RATE],0,240))) : &quot;--&quot;" /></Template>
+              </Font>
+            </Text>
+          </PartText>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.data_panel] == "steps"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0031" x="0" y="0" width="156" height="52">
+          <PartDraw x="0" y="0" width="156" height="52">
+            <RoundRectangle x="0" y="0" width="156" height="52" cornerRadiusX="26" cornerRadiusY="26">
+              <Fill color="[CONFIGURATION.palette.4]" />
+            </RoundRectangle>
+          </PartDraw>
+          <PartImage x="11" y="12" width="28" height="28" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="ms_directions_walk" />
+          </PartImage>
+          <PartText x="45" y="1" width="105" height="50">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+              <Font family="SYNC_TO_DEVICE" size="26" weight="BOLD" color="[CONFIGURATION.palette.0]">
+                <Template>%s<Parameter expression="[STEP_COUNT] &gt;= 0 ? numberFormat(&quot;0&quot;, [STEP_COUNT]) : &quot;--&quot;" /></Template>
+              </Font>
+            </Text>
+          </PartText>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.data_panel] == "battery"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0032" x="0" y="0" width="156" height="52">
+          <PartDraw x="0" y="0" width="156" height="52">
+            <RoundRectangle x="0" y="0" width="156" height="52" cornerRadiusX="26" cornerRadiusY="26">
+              <Fill color="[CONFIGURATION.palette.4]" />
+            </RoundRectangle>
+          </PartDraw>
+          <PartImage x="11" y="12" width="28" height="28" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="ms_battery_full" />
+          </PartImage>
+          <PartText x="45" y="1" width="105" height="50">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+              <Font family="SYNC_TO_DEVICE" size="26" weight="BOLD" color="[CONFIGURATION.palette.0]">
+                <Template>%s%s<Parameter expression="[BATTERY_PERCENT] &gt;= 0 &amp;&amp; [BATTERY_PERCENT] &lt;= 100 ? numberFormat(&quot;0&quot;, [BATTERY_PERCENT]) : &quot;--&quot;" /><Parameter expression="[BATTERY_PERCENT] &gt;= 0 &amp;&amp; [BATTERY_PERCENT] &lt;= 100 ? &quot;%&quot; : &quot;&quot;" /></Template>
+              </Font>
+            </Text>
+          </PartText>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.data_panel] == "weather"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0033" x="0" y="0" width="156" height="52">
+          <Condition>
+            <Expressions>
+              <Expression name="show">[WEATHER.IS_AVAILABLE]</Expression>
+            </Expressions>
+            <Compare expression="show">
+              <Group name="NormalizedBranch_0034" x="0" y="0" width="156" height="52">
+              <PartDraw x="0" y="0" width="156" height="52">
+                <RoundRectangle x="0" y="0" width="156" height="52" cornerRadiusX="26" cornerRadiusY="26">
+                  <Fill color="[CONFIGURATION.palette.4]" />
+                </RoundRectangle>
+              </PartDraw>
+              <PartImage x="11" y="12" width="28" height="28" tintColor="[CONFIGURATION.palette.1]">
+                <Image resource="ms_thermostat" />
+              </PartImage>
+              <PartText x="45" y="1" width="105" height="50">
+                <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+                  <Font family="SYNC_TO_DEVICE" size="26" weight="BOLD" color="[CONFIGURATION.palette.0]">
+                    <Template>%s%s%s<Parameter expression="numberFormat(&quot;0&quot;, [WEATHER.TEMPERATURE])" /><Parameter expression="[WEATHER.TEMPERATURE_UNIT] == 1 ? &quot;°C&quot; : ([WEATHER.TEMPERATURE_UNIT] == 2 ? &quot;°F&quot; : &quot;°&quot;)" /><Parameter expression="[WEATHER.IS_ERROR] ? &quot;!&quot; : &quot;&quot;" /></Template>
+                  </Font>
+                </Text>
+              </PartText>
+              </Group>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="show">![WEATHER.IS_AVAILABLE]</Expression>
+            </Expressions>
+            <Compare expression="show">
+              <Group name="NormalizedBranch_0035" x="0" y="0" width="156" height="52">
+              <PartDraw x="0" y="0" width="156" height="52">
+                <RoundRectangle x="0" y="0" width="156" height="52" cornerRadiusX="26" cornerRadiusY="26">
+                  <Fill color="[CONFIGURATION.palette.4]" />
+                </RoundRectangle>
+              </PartDraw>
+              <PartImage x="11" y="12" width="28" height="28" tintColor="[CONFIGURATION.palette.1]">
+                <Image resource="ms_thermostat" />
+              </PartImage>
+              <PartText x="45" y="1" width="105" height="50">
+                <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+                  <Font family="SYNC_TO_DEVICE" size="26" weight="BOLD" color="[CONFIGURATION.palette.0]">
+                    <Template>%s<Parameter expression="&quot;--&quot;" /></Template>
+                  </Font>
+                </Text>
+              </PartText>
+              </Group>
+            </Compare>
+          </Condition>
+          </Group>
+        </Compare>
+      </Condition>
+    </Group>
+    <ComplicationSlot x="162" y="390" width="156" height="52" slotId="0" displayName="live_data_source" supportedTypes="SHORT_TEXT RANGED_VALUE MONOCHROMATIC_IMAGE EMPTY" isCustomizable="TRUE">
+      <BoundingBox x="0" y="0" width="156" height="52" />
+      <DefaultProviderPolicy defaultSystemProvider="EMPTY" defaultSystemProviderType="EMPTY" />
+      <Variant mode="AMBIENT" target="alpha" value="0" />
+      <Complication type="SHORT_TEXT">
+        <Condition>
+          <Expressions>
+            <Expression name="show">[CONFIGURATION.data_panel] == "provider"</Expression>
+          </Expressions>
+          <Compare expression="show">
+            <Group name="NormalizedBranch_0036" x="0" y="0" width="156" height="52">
+            <PartDraw x="0" y="0" width="156" height="52">
+              <RoundRectangle x="0" y="0" width="156" height="52" cornerRadiusX="26" cornerRadiusY="26">
+                <Fill color="[CONFIGURATION.palette.4]" />
+              </RoundRectangle>
+            </PartDraw>
+            <PartImage x="11" y="7" width="28" height="28" tintColor="[CONFIGURATION.palette.1]">
+              <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+            </PartImage>
+            <PartText x="45" y="0" width="105" height="30">
+              <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+                <Font family="SYNC_TO_DEVICE" size="25" weight="BOLD" color="[CONFIGURATION.palette.0]">
+                  <Template>%s<Parameter expression="[COMPLICATION.TEXT]" /></Template>
+                </Font>
+              </Text>
+            </PartText>
+            <PartText x="45" y="29" width="105" height="16">
+              <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+                <Font family="SYNC_TO_DEVICE" size="13" weight="BOLD" color="[CONFIGURATION.palette.1]">
+                  <Template>%s<Parameter expression="[COMPLICATION.TITLE]" /></Template>
+                </Font>
+              </Text>
+            </PartText>
+            </Group>
+          </Compare>
+        </Condition>
+      </Complication>
+      <Complication type="RANGED_VALUE">
+        <Condition>
+          <Expressions>
+            <Expression name="show">[CONFIGURATION.data_panel] == "provider"</Expression>
+          </Expressions>
+          <Compare expression="show">
+            <Group name="NormalizedBranch_0037" x="0" y="0" width="156" height="52">
+            <PartDraw x="0" y="0" width="156" height="52">
+              <RoundRectangle x="0" y="0" width="156" height="52" cornerRadiusX="26" cornerRadiusY="26">
+                <Fill color="[CONFIGURATION.palette.4]" />
+              </RoundRectangle>
+            </PartDraw>
+            <PartImage x="11" y="7" width="28" height="28" tintColor="[CONFIGURATION.palette.1]">
+              <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+            </PartImage>
+            <PartText x="45" y="0" width="105" height="30">
+              <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+                <Font family="SYNC_TO_DEVICE" size="25" weight="BOLD" color="[CONFIGURATION.palette.0]">
+                  <Template>%s<Parameter expression="[COMPLICATION.TEXT] != &quot;&quot; ? [COMPLICATION.TEXT] : numberFormat(&quot;0.#&quot;, [COMPLICATION.RANGED_VALUE_VALUE])" /></Template>
+                </Font>
+              </Text>
+            </PartText>
+            <PartText x="45" y="29" width="105" height="16">
+              <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+                <Font family="SYNC_TO_DEVICE" size="13" weight="BOLD" color="[CONFIGURATION.palette.1]">
+                  <Template>%s<Parameter expression="[COMPLICATION.TITLE]" /></Template>
+                </Font>
+              </Text>
+            </PartText>
+            <PartDraw x="0" y="0" width="156" height="52">
+              <Line startX="13" startY="47" endX="143" endY="47">
+                <Stroke color="#343434" thickness="3" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <Condition>
+              <Expressions>
+                <Expression name="show">[COMPLICATION.RANGED_VALUE_MAX] &gt; [COMPLICATION.RANGED_VALUE_MIN]</Expression>
+              </Expressions>
+              <Compare expression="show">
+                <PartDraw x="0" y="0" width="156" height="52">
+                  <Line startX="13" startY="47" endX="143" endY="47">
+                    <Stroke color="[CONFIGURATION.palette.1]" thickness="3" cap="ROUND" />
+                    <Transform target="endX" value="13 + 130 * ([COMPLICATION.RANGED_VALUE_MAX] &gt; [COMPLICATION.RANGED_VALUE_MIN] ? clamp(([COMPLICATION.RANGED_VALUE_VALUE]-[COMPLICATION.RANGED_VALUE_MIN])/([COMPLICATION.RANGED_VALUE_MAX]-[COMPLICATION.RANGED_VALUE_MIN]),0,1) : 0)" />
+                  </Line>
+                </PartDraw>
+              </Compare>
+            </Condition>
+            </Group>
+          </Compare>
+        </Condition>
+      </Complication>
+      <Complication type="MONOCHROMATIC_IMAGE">
+        <Condition>
+          <Expressions>
+            <Expression name="show">[CONFIGURATION.data_panel] == "provider"</Expression>
+          </Expressions>
+          <Compare expression="show">
+            <Group name="NormalizedBranch_0038" x="0" y="0" width="156" height="52">
+            <PartDraw x="0" y="0" width="156" height="52">
+              <RoundRectangle x="0" y="0" width="156" height="52" cornerRadiusX="26" cornerRadiusY="26">
+                <Fill color="[CONFIGURATION.palette.4]" />
+              </RoundRectangle>
+            </PartDraw>
+            <PartImage x="59" y="7" width="38" height="38" tintColor="[CONFIGURATION.palette.1]">
+              <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+            </PartImage>
+            </Group>
+          </Compare>
+        </Condition>
+      </Complication>
+      <Complication type="EMPTY">
+        <Condition>
+          <Expressions>
+            <Expression name="show">[CONFIGURATION.data_panel] == "provider"</Expression>
+          </Expressions>
+          <Compare expression="show">
+            <Group name="NormalizedBranch_0039" x="0" y="0" width="156" height="52">
+            <PartDraw x="0" y="0" width="156" height="52">
+              <RoundRectangle x="0" y="0" width="156" height="52" cornerRadiusX="26" cornerRadiusY="26">
+                <Fill color="[CONFIGURATION.palette.4]" />
+              </RoundRectangle>
+            </PartDraw>
+            <PartImage x="12" y="13" width="26" height="26" tintColor="[CONFIGURATION.palette.1]">
+              <Image resource="ms_monitoring" />
+            </PartImage>
+            <PartText x="45" y="1" width="105" height="50">
+              <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+                <Font family="SYNC_TO_DEVICE" size="16" weight="BOLD" color="[CONFIGURATION.palette.0]">
+                  <Template>%s<Parameter expression="&quot;SET DATA&quot;" /></Template>
+                </Font>
+              </Text>
+            </PartText>
+            </Group>
+          </Compare>
+        </Condition>
+      </Complication>
+    </ComplicationSlot>
+  </Scene>
+</WatchFace>

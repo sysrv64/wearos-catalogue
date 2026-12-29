@@ -1,0 +1,5826 @@
+{
+  "schema_version": 2,
+  "faces": [
+    {
+      "id": "daylight",
+      "name": "Daylight",
+      "settings": [
+        {
+          "id": "palette",
+          "label": "Palette",
+          "type": "ColorConfiguration",
+          "default": "c0",
+          "options": [
+            {
+              "id": "c0",
+              "label": "Apricot",
+              "colors": "#FFF2DC #FFAD7B #FFE6A1 #F59A8C #30151B"
+            },
+            {
+              "id": "c1",
+              "label": "Ice",
+              "colors": "#E1F6FF #83C9FF #BCFFED #BAADFF #112432"
+            },
+            {
+              "id": "c2",
+              "label": "Blossom",
+              "colors": "#FFF1FB #FC9FC9 #FFD1DE #CAA7FF #321529"
+            },
+            {
+              "id": "c3",
+              "label": "Meadow",
+              "colors": "#F3FFDD #B0D989 #E6FFA1 #7EDAB3 #162717"
+            },
+            {
+              "id": "c4",
+              "label": "Dusk",
+              "colors": "#F8E9FF #BFA5F2 #FFDBA8 #F6AECD #2B203B"
+            },
+            {
+              "id": "c5",
+              "label": "Firelight",
+              "colors": "#FFF5D9 #F5C465 #FFAA8C #B9D7F1 #392620"
+            },
+            {
+              "id": "c6",
+              "label": "Tide",
+              "colors": "#E7FFF5 #69DDC6 #DBFBC4 #95BDF6 #183235"
+            }
+          ]
+        },
+        {
+          "id": "city",
+          "label": "Solar city",
+          "type": "ListConfiguration",
+          "default": "auto",
+          "options": [
+            {
+              "id": "auto",
+              "label": "Time zone representative"
+            },
+            {
+              "id": "p0",
+              "label": "Almaty"
+            },
+            {
+              "id": "p1",
+              "label": "Astana"
+            },
+            {
+              "id": "p2",
+              "label": "Shymkent"
+            },
+            {
+              "id": "p3",
+              "label": "Aktobe"
+            },
+            {
+              "id": "p4",
+              "label": "Atyrau"
+            },
+            {
+              "id": "p5",
+              "label": "Bishkek"
+            },
+            {
+              "id": "p6",
+              "label": "Tashkent"
+            },
+            {
+              "id": "p7",
+              "label": "Moscow"
+            },
+            {
+              "id": "p8",
+              "label": "Saint Petersburg"
+            },
+            {
+              "id": "p9",
+              "label": "Yekaterinburg"
+            },
+            {
+              "id": "p10",
+              "label": "Novosibirsk"
+            },
+            {
+              "id": "p11",
+              "label": "Berlin"
+            },
+            {
+              "id": "p12",
+              "label": "London"
+            },
+            {
+              "id": "p13",
+              "label": "Paris"
+            },
+            {
+              "id": "p14",
+              "label": "Madrid"
+            },
+            {
+              "id": "p15",
+              "label": "Rome"
+            },
+            {
+              "id": "p16",
+              "label": "Kyiv"
+            },
+            {
+              "id": "p17",
+              "label": "Warsaw"
+            },
+            {
+              "id": "p18",
+              "label": "Helsinki"
+            },
+            {
+              "id": "p19",
+              "label": "Tromso"
+            },
+            {
+              "id": "p20",
+              "label": "Istanbul"
+            },
+            {
+              "id": "p21",
+              "label": "Dubai"
+            },
+            {
+              "id": "p22",
+              "label": "Delhi"
+            },
+            {
+              "id": "p23",
+              "label": "Bangkok"
+            },
+            {
+              "id": "p24",
+              "label": "Singapore"
+            },
+            {
+              "id": "p25",
+              "label": "Beijing"
+            },
+            {
+              "id": "p26",
+              "label": "Shanghai"
+            },
+            {
+              "id": "p27",
+              "label": "Tokyo"
+            },
+            {
+              "id": "p28",
+              "label": "Seoul"
+            },
+            {
+              "id": "p29",
+              "label": "Sydney"
+            },
+            {
+              "id": "p30",
+              "label": "Auckland"
+            },
+            {
+              "id": "p31",
+              "label": "New York"
+            },
+            {
+              "id": "p32",
+              "label": "Chicago"
+            },
+            {
+              "id": "p33",
+              "label": "Denver"
+            },
+            {
+              "id": "p34",
+              "label": "Los Angeles"
+            },
+            {
+              "id": "p35",
+              "label": "San Francisco"
+            },
+            {
+              "id": "p36",
+              "label": "Toronto"
+            },
+            {
+              "id": "p37",
+              "label": "Mexico City"
+            },
+            {
+              "id": "p38",
+              "label": "Sao Paulo"
+            },
+            {
+              "id": "p39",
+              "label": "Cairo"
+            },
+            {
+              "id": "p40",
+              "label": "Cape Town"
+            },
+            {
+              "id": "p41",
+              "label": "Johannesburg"
+            }
+          ]
+        },
+        {
+          "id": "plot",
+          "label": "Sky chart",
+          "type": "ListConfiguration",
+          "default": "bars",
+          "options": [
+            {
+              "id": "bars",
+              "label": "Daylight bars"
+            },
+            {
+              "id": "points",
+              "label": "Dotted horizon"
+            }
+          ]
+        },
+        {
+          "id": "calendar",
+          "label": "Date",
+          "type": "ListConfiguration",
+          "default": "yes",
+          "options": [
+            {
+              "id": "yes",
+              "label": "Show"
+            },
+            {
+              "id": "no",
+              "label": "Hide"
+            }
+          ]
+        },
+        {
+          "id": "data_panel",
+          "label": "Live data panel",
+          "type": "ListConfiguration",
+          "default": "original",
+          "options": [
+            {
+              "id": "original",
+              "label": "Original layout"
+            },
+            {
+              "id": "weather",
+              "label": "Weather temperature"
+            },
+            {
+              "id": "heart",
+              "label": "Heart rate"
+            },
+            {
+              "id": "steps",
+              "label": "Daily steps"
+            },
+            {
+              "id": "battery",
+              "label": "Battery"
+            },
+            {
+              "id": "provider",
+              "label": "Choose a complication"
+            }
+          ]
+        }
+      ],
+      "complication_slots": [
+        {
+          "slot_id": "0",
+          "label": "Live data source",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "156",
+            "y": "365",
+            "width": "168",
+            "height": "56"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "0",
+            "y": "0",
+            "width": "168",
+            "height": "56"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "sling",
+      "name": "Sling",
+      "settings": [
+        {
+          "id": "palette",
+          "label": "Palette",
+          "type": "ColorConfiguration",
+          "default": "c0",
+          "options": [
+            {
+              "id": "c0",
+              "label": "Mint",
+              "colors": "#A2F5D9 #A4C9FF #E0FCF5 #233A54 #142F28"
+            },
+            {
+              "id": "c1",
+              "label": "Orchid",
+              "colors": "#DBB7FF #FFC2E4 #FBEDFF #522C42 #291D38"
+            },
+            {
+              "id": "c2",
+              "label": "Marigold",
+              "colors": "#FFDF91 #FFA18C #FFF0DA #522A1D #382C17"
+            },
+            {
+              "id": "c3",
+              "label": "Pool",
+              "colors": "#A1DAFF #8CECCF #ECFAFF #163D38 #132D41"
+            },
+            {
+              "id": "c4",
+              "label": "Dahlia",
+              "colors": "#F9C1DA #BDAAFF #FFF1F8 #4A305B #382031"
+            },
+            {
+              "id": "c5",
+              "label": "Citrus",
+              "colors": "#E5EF91 #FFCE91 #FFFAD9 #554229 #354016"
+            },
+            {
+              "id": "c6",
+              "label": "Glacier",
+              "colors": "#8BEBDD #B8E0FF #EDFFFC #243C59 #143738"
+            }
+          ]
+        },
+        {
+          "id": "bridge",
+          "label": "Connection",
+          "type": "ListConfiguration",
+          "default": "ribbon",
+          "options": [
+            {
+              "id": "ribbon",
+              "label": "Ribbon"
+            },
+            {
+              "id": "fine",
+              "label": "Fine line"
+            },
+            {
+              "id": "none",
+              "label": "None"
+            }
+          ]
+        },
+        {
+          "id": "seconds",
+          "label": "Seconds",
+          "type": "ListConfiguration",
+          "default": "ride",
+          "options": [
+            {
+              "id": "ride",
+              "label": "Along the ribbon"
+            },
+            {
+              "id": "rim",
+              "label": "At the edge"
+            },
+            {
+              "id": "off",
+              "label": "Off"
+            }
+          ]
+        },
+        {
+          "id": "scale",
+          "label": "Minute marks",
+          "type": "ListConfiguration",
+          "default": "full",
+          "options": [
+            {
+              "id": "full",
+              "label": "All"
+            },
+            {
+              "id": "hours",
+              "label": "Hours only"
+            }
+          ]
+        },
+        {
+          "id": "reading",
+          "label": "Extra dial",
+          "type": "ListConfiguration",
+          "default": "pulse",
+          "options": [
+            {
+              "id": "pulse",
+              "label": "Heart rate"
+            },
+            {
+              "id": "steps",
+              "label": "Steps"
+            },
+            {
+              "id": "battery",
+              "label": "Battery"
+            },
+            {
+              "id": "off",
+              "label": "Off"
+            }
+          ]
+        },
+        {
+          "id": "calendar",
+          "label": "Floating date",
+          "type": "ListConfiguration",
+          "default": "yes",
+          "options": [
+            {
+              "id": "yes",
+              "label": "Show"
+            },
+            {
+              "id": "no",
+              "label": "Hide"
+            }
+          ]
+        },
+        {
+          "id": "data_panel",
+          "label": "Live data panel",
+          "type": "ListConfiguration",
+          "default": "original",
+          "options": [
+            {
+              "id": "original",
+              "label": "Original layout"
+            },
+            {
+              "id": "weather",
+              "label": "Weather temperature"
+            },
+            {
+              "id": "heart",
+              "label": "Heart rate"
+            },
+            {
+              "id": "steps",
+              "label": "Daily steps"
+            },
+            {
+              "id": "battery",
+              "label": "Battery"
+            },
+            {
+              "id": "provider",
+              "label": "Choose a complication"
+            }
+          ]
+        }
+      ],
+      "complication_slots": [
+        {
+          "slot_id": "0",
+          "label": "Live data source",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "162",
+            "y": "390",
+            "width": "156",
+            "height": "52"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "0",
+            "y": "0",
+            "width": "156",
+            "height": "52"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "folio",
+      "name": "Folio",
+      "settings": [
+        {
+          "id": "palette",
+          "label": "Palette",
+          "type": "ColorConfiguration",
+          "default": "c0",
+          "options": [
+            {
+              "id": "c0",
+              "label": "Lilac",
+              "colors": "#F3E8FF #D4B9FF #FFB5CE #282130 #281341"
+            },
+            {
+              "id": "c1",
+              "label": "Lagoon",
+              "colors": "#DEF8FA #8EDDDD #FFC795 #182C32 #062D34"
+            },
+            {
+              "id": "c2",
+              "label": "Honey",
+              "colors": "#FFF7E1 #F6D883 #FFA991 #332915 #322000"
+            },
+            {
+              "id": "c3",
+              "label": "Rose",
+              "colors": "#FFE8EE #FFBAD5 #B4E3F9 #37202C #390E20"
+            },
+            {
+              "id": "c4",
+              "label": "Forest",
+              "colors": "#EDF9DB #B8DB92 #F1C98A #202E24 #263E24"
+            },
+            {
+              "id": "c5",
+              "label": "Dusk",
+              "colors": "#F4E9FF #BCAEF9 #F6B4CE #2D273F #302047"
+            },
+            {
+              "id": "c6",
+              "label": "Graphite",
+              "colors": "#F3F5F7 #BBC8D1 #A3DDE3 #242A30 #19272C"
+            }
+          ]
+        },
+        {
+          "id": "markers",
+          "label": "Week markers",
+          "type": "ListConfiguration",
+          "default": "bookends",
+          "options": [
+            {
+              "id": "bookends",
+              "label": "Monday and Friday"
+            },
+            {
+              "id": "rest",
+              "label": "Saturday and Sunday"
+            },
+            {
+              "id": "none",
+              "label": "None"
+            }
+          ]
+        },
+        {
+          "id": "track",
+          "label": "Seconds",
+          "type": "ListConfiguration",
+          "default": "ticks",
+          "options": [
+            {
+              "id": "ticks",
+              "label": "Ticks"
+            },
+            {
+              "id": "arc",
+              "label": "Continuous"
+            },
+            {
+              "id": "off",
+              "label": "Off"
+            }
+          ]
+        },
+        {
+          "id": "window",
+          "label": "Day strip",
+          "type": "ListConfiguration",
+          "default": "week",
+          "options": [
+            {
+              "id": "week",
+              "label": "Seven days"
+            },
+            {
+              "id": "near",
+              "label": "Three days"
+            }
+          ]
+        },
+        {
+          "id": "data_panel",
+          "label": "Live data panel",
+          "type": "ListConfiguration",
+          "default": "original",
+          "options": [
+            {
+              "id": "original",
+              "label": "Original layout"
+            },
+            {
+              "id": "weather",
+              "label": "Weather temperature"
+            },
+            {
+              "id": "heart",
+              "label": "Heart rate"
+            },
+            {
+              "id": "steps",
+              "label": "Daily steps"
+            },
+            {
+              "id": "battery",
+              "label": "Battery"
+            },
+            {
+              "id": "provider",
+              "label": "Choose a complication"
+            }
+          ]
+        }
+      ],
+      "complication_slots": [
+        {
+          "slot_id": "0",
+          "label": "Live data source",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "211",
+            "y": "389",
+            "width": "124",
+            "height": "52"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "0",
+            "y": "0",
+            "width": "124",
+            "height": "52"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "orbit",
+      "name": "Orbit",
+      "settings": [
+        {
+          "id": "palette",
+          "label": "Palette",
+          "type": "ColorConfiguration",
+          "default": "c0",
+          "options": [
+            {
+              "id": "c0",
+              "label": "Sprout",
+              "colors": "#D4F793 #F3FFE2 #FFAE85 #485238 #1C240E"
+            },
+            {
+              "id": "c1",
+              "label": "Fjord",
+              "colors": "#93D7FF #EBF3FF #FFD391 #344E65 #11263A"
+            },
+            {
+              "id": "c2",
+              "label": "Quartz",
+              "colors": "#DBBCFF #FFF0FF #9FF5DF #514562 #251834"
+            },
+            {
+              "id": "c3",
+              "label": "Biscuit",
+              "colors": "#FFD09F #FFF8E8 #FF9393 #624A36 #312113"
+            },
+            {
+              "id": "c4",
+              "label": "Dahlia",
+              "colors": "#F8BCD7 #FFF1F7 #C4BAFF #584255 #2F1C2C"
+            },
+            {
+              "id": "c5",
+              "label": "Glacier",
+              "colors": "#A3EDDC #ECF9FF #FFC99E #355862 #162D32"
+            },
+            {
+              "id": "c6",
+              "label": "Solar",
+              "colors": "#FFD16B #FFF5D5 #EFABB9 #634D3A #382617"
+            }
+          ]
+        },
+        {
+          "id": "scale",
+          "label": "Minute marks",
+          "type": "ListConfiguration",
+          "default": "full",
+          "options": [
+            {
+              "id": "full",
+              "label": "All"
+            },
+            {
+              "id": "hours",
+              "label": "Hours only"
+            }
+          ]
+        },
+        {
+          "id": "seconds",
+          "label": "Seconds",
+          "type": "ListConfiguration",
+          "default": "sweep",
+          "options": [
+            {
+              "id": "sweep",
+              "label": "Hand"
+            },
+            {
+              "id": "dot",
+              "label": "Dot"
+            },
+            {
+              "id": "off",
+              "label": "Off"
+            }
+          ]
+        },
+        {
+          "id": "readings",
+          "label": "Inside the rings",
+          "type": "ListConfiguration",
+          "default": "health",
+          "options": [
+            {
+              "id": "health",
+              "label": "Heart and steps"
+            },
+            {
+              "id": "clock",
+              "label": "Hour and minute"
+            },
+            {
+              "id": "power",
+              "label": "Battery and steps"
+            },
+            {
+              "id": "empty",
+              "label": "No data"
+            }
+          ]
+        },
+        {
+          "id": "calendar",
+          "label": "Floating date",
+          "type": "ListConfiguration",
+          "default": "on",
+          "options": [
+            {
+              "id": "on",
+              "label": "Show"
+            },
+            {
+              "id": "off",
+              "label": "Hide"
+            }
+          ]
+        },
+        {
+          "id": "data_panel",
+          "label": "Live data panel",
+          "type": "ListConfiguration",
+          "default": "original",
+          "options": [
+            {
+              "id": "original",
+              "label": "Original layout"
+            },
+            {
+              "id": "weather",
+              "label": "Weather temperature"
+            },
+            {
+              "id": "heart",
+              "label": "Heart rate"
+            },
+            {
+              "id": "steps",
+              "label": "Daily steps"
+            },
+            {
+              "id": "battery",
+              "label": "Battery"
+            },
+            {
+              "id": "provider",
+              "label": "Choose a complication"
+            }
+          ]
+        }
+      ],
+      "complication_slots": [
+        {
+          "slot_id": "0",
+          "label": "Live data source",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "162",
+            "y": "390",
+            "width": "156",
+            "height": "52"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "0",
+            "y": "0",
+            "width": "156",
+            "height": "52"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "floret",
+      "name": "Floret",
+      "settings": [
+        {
+          "id": "palette",
+          "label": "Color palette",
+          "type": "ListConfiguration",
+          "default": "original",
+          "options": [
+            {
+              "id": "original",
+              "label": "Rose & apricot"
+            },
+            {
+              "id": "p1",
+              "label": "Glacier"
+            },
+            {
+              "id": "p2",
+              "label": "Meadow"
+            },
+            {
+              "id": "orchid",
+              "label": "Orchid & honey"
+            },
+            {
+              "id": "teal",
+              "label": "Teal & iris"
+            },
+            {
+              "id": "custom_accents",
+              "label": "Custom accents"
+            }
+          ]
+        },
+        {
+          "id": "motion",
+          "label": "Motion",
+          "type": "ListConfiguration",
+          "default": "animated",
+          "options": [
+            {
+              "id": "animated",
+              "label": "Animated"
+            },
+            {
+              "id": "still",
+              "label": "Still"
+            }
+          ]
+        },
+        {
+          "id": "accent_palette",
+          "label": "Custom accents",
+          "type": "ColorConfiguration",
+          "default": "original",
+          "options": [
+            {
+              "id": "original",
+              "label": "As designed",
+              "colors": "#FFF2F4 #CDAFBE #574452 #FFAC5E"
+            },
+            {
+              "id": "moonglow",
+              "label": "Moonglow",
+              "colors": "#FFF8E8 #D8C392 #504B3C #FFE1A0"
+            },
+            {
+              "id": "ice",
+              "label": "Ice blue",
+              "colors": "#E5F7FF #BCD3E7 #394B5D #9DE7F5"
+            },
+            {
+              "id": "iris",
+              "label": "Iris",
+              "colors": "#F7E9FF #D4B8D8 #513C62 #D7B6FF"
+            },
+            {
+              "id": "spring",
+              "label": "Spring",
+              "colors": "#F0FFE1 #C0D6AD #3E5743 #B7E777"
+            }
+          ]
+        }
+      ],
+      "complication_slots": [
+        {
+          "slot_id": "1",
+          "label": "Center data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "GOAL_PROGRESS",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "164",
+            "y": "204",
+            "width": "152",
+            "height": "72"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "152",
+            "height": "72",
+            "cornerRadius": "36.0"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "pleat",
+      "name": "Pleat",
+      "settings": [
+        {
+          "id": "palette",
+          "label": "Color palette",
+          "type": "ListConfiguration",
+          "default": "original",
+          "options": [
+            {
+              "id": "original",
+              "label": "Lilac & indigo"
+            },
+            {
+              "id": "p1",
+              "label": "Ember"
+            },
+            {
+              "id": "p2",
+              "label": "Tide"
+            },
+            {
+              "id": "amethyst",
+              "label": "Amethyst"
+            },
+            {
+              "id": "moss",
+              "label": "Moss"
+            },
+            {
+              "id": "custom_accents",
+              "label": "Custom accents"
+            }
+          ]
+        },
+        {
+          "id": "motion",
+          "label": "Motion",
+          "type": "ListConfiguration",
+          "default": "animated",
+          "options": [
+            {
+              "id": "animated",
+              "label": "Animated"
+            },
+            {
+              "id": "still",
+              "label": "Still"
+            }
+          ]
+        },
+        {
+          "id": "accent_palette",
+          "label": "Custom accents",
+          "type": "ColorConfiguration",
+          "default": "original",
+          "options": [
+            {
+              "id": "original",
+              "label": "As designed",
+              "colors": "#DFCCFF #7980FF #D4F87B #5E5275 #3E4980"
+            },
+            {
+              "id": "sandstone",
+              "label": "Sandstone",
+              "colors": "#F6D9B4 #D38B72 #C7DF9D #756246 #733D35"
+            },
+            {
+              "id": "ice",
+              "label": "Frost",
+              "colors": "#D5ECFC #72C4D8 #E9F5BC #4F6375 #36616B"
+            },
+            {
+              "id": "orchid",
+              "label": "Orchid",
+              "colors": "#F4C6E7 #BB9CFF #EED687 #75566B #57467C"
+            },
+            {
+              "id": "jade",
+              "label": "Jade",
+              "colors": "#DCE7BC #69C8A5 #E6C790 #646B43 #30664F"
+            }
+          ]
+        }
+      ],
+      "complication_slots": [
+        {
+          "slot_id": "1",
+          "label": "Upper data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "GOAL_PROGRESS",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "316",
+            "y": "64",
+            "width": "104",
+            "height": "78"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "104",
+            "height": "78",
+            "cornerRadius": "39.0"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "duet",
+      "name": "Duet",
+      "settings": [
+        {
+          "id": "palette",
+          "label": "Color palette",
+          "type": "ListConfiguration",
+          "default": "original",
+          "options": [
+            {
+              "id": "original",
+              "label": "Ice & sun"
+            },
+            {
+              "id": "p1",
+              "label": "Orchid & jade"
+            },
+            {
+              "id": "p2",
+              "label": "Graphite & coral"
+            },
+            {
+              "id": "sunset",
+              "label": "Sunset & ink"
+            },
+            {
+              "id": "forest",
+              "label": "Forest & copper"
+            },
+            {
+              "id": "custom_accents",
+              "label": "Custom accents"
+            }
+          ]
+        },
+        {
+          "id": "hour_format",
+          "label": "Hour format",
+          "type": "ListConfiguration",
+          "default": "device",
+          "options": [
+            {
+              "id": "device",
+              "label": "Use device setting"
+            },
+            {
+              "id": "h24",
+              "label": "24-hour"
+            },
+            {
+              "id": "h12",
+              "label": "12-hour"
+            }
+          ]
+        },
+        {
+          "id": "accent_palette",
+          "label": "Custom accents",
+          "type": "ColorConfiguration",
+          "default": "original",
+          "options": [
+            {
+              "id": "original",
+              "label": "As designed",
+              "colors": "#AED8FF #FFD659 #FFF4E2 #0E172C #291B0B"
+            },
+            {
+              "id": "amethyst",
+              "label": "Amethyst & mint",
+              "colors": "#E8C5FF #8DEBD1 #FFF6E5 #261A38 #102F29"
+            },
+            {
+              "id": "marine",
+              "label": "Marine & saffron",
+              "colors": "#8FE6F2 #FFE09B #FFF5E8 #0D2C37 #38260D"
+            },
+            {
+              "id": "berry",
+              "label": "Berry & citron",
+              "colors": "#FFC3D1 #E6F7A4 #F8F4E9 #381927 #283318"
+            },
+            {
+              "id": "graphite",
+              "label": "Graphite",
+              "colors": "#D5DFEA #D6E6FF #FFFFFF #202B35 #17232E"
+            }
+          ]
+        },
+        {
+          "id": "peer_zone",
+          "label": "Other clock",
+          "type": "ListConfiguration",
+          "default": "london",
+          "options": [
+            {
+              "id": "london",
+              "label": "London"
+            },
+            {
+              "id": "berlin",
+              "label": "Berlin"
+            },
+            {
+              "id": "new_york",
+              "label": "New York"
+            },
+            {
+              "id": "los_angeles",
+              "label": "Los Angeles"
+            },
+            {
+              "id": "almaty",
+              "label": "Almaty"
+            },
+            {
+              "id": "dubai",
+              "label": "Dubai"
+            },
+            {
+              "id": "delhi",
+              "label": "Delhi"
+            },
+            {
+              "id": "tokyo",
+              "label": "Tokyo"
+            },
+            {
+              "id": "sydney",
+              "label": "Sydney"
+            },
+            {
+              "id": "cape_town",
+              "label": "Cape Town"
+            },
+            {
+              "id": "sao_paulo",
+              "label": "São Paulo"
+            },
+            {
+              "id": "reykjavik",
+              "label": "Reykjavik"
+            },
+            {
+              "id": "utc",
+              "label": "UTC"
+            }
+          ]
+        }
+      ],
+      "complication_slots": [
+        {
+          "slot_id": "1",
+          "label": "Upper data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "GOAL_PROGRESS",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "280",
+            "y": "70",
+            "width": "132",
+            "height": "78"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "132",
+            "height": "78",
+            "cornerRadius": "39.0"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "2",
+          "label": "Lower data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "GOAL_PROGRESS",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "280",
+            "y": "332",
+            "width": "132",
+            "height": "78"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "132",
+            "height": "78",
+            "cornerRadius": "39.0"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "vernier",
+      "name": "Vernier",
+      "settings": [
+        {
+          "id": "scale",
+          "label": "Minute scale",
+          "type": "ListConfiguration",
+          "default": "full",
+          "options": [
+            {
+              "id": "full",
+              "label": "Numbered"
+            },
+            {
+              "id": "ticks",
+              "label": "Ticks only"
+            }
+          ]
+        },
+        {
+          "id": "calendar",
+          "label": "Calendar",
+          "type": "ListConfiguration",
+          "default": "show",
+          "options": [
+            {
+              "id": "show",
+              "label": "Show weekday and date"
+            },
+            {
+              "id": "hide",
+              "label": "Hide calendar"
+            }
+          ]
+        },
+        {
+          "id": "ambient",
+          "label": "Always-on display",
+          "type": "ListConfiguration",
+          "default": "full",
+          "options": [
+            {
+              "id": "full",
+              "label": "AOD: Full scale",
+              "icon": "editor_aod_full"
+            },
+            {
+              "id": "quiet",
+              "label": "AOD: Minimal scale",
+              "icon": "editor_aod_quiet"
+            }
+          ]
+        },
+        {
+          "id": "palette",
+          "label": "Color palette",
+          "type": "ListConfiguration",
+          "default": "original",
+          "options": [
+            {
+              "id": "original",
+              "label": "Mint instrument",
+              "icon": "palette_original"
+            },
+            {
+              "id": "cobalt",
+              "label": "Glacier",
+              "icon": "palette_cobalt"
+            },
+            {
+              "id": "amber",
+              "label": "Amber",
+              "icon": "palette_amber"
+            },
+            {
+              "id": "teal",
+              "label": "Teal instrument"
+            },
+            {
+              "id": "rose",
+              "label": "Rose instrument"
+            }
+          ]
+        }
+      ],
+      "complication_slots": [
+        {
+          "slot_id": "0",
+          "label": "Top data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "GOAL_PROGRESS",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "195",
+            "y": "10",
+            "width": "90",
+            "height": "32"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "0",
+            "y": "0",
+            "width": "90",
+            "height": "32"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "1",
+          "label": "Bottom data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "GOAL_PROGRESS",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "192",
+            "y": "436",
+            "width": "96",
+            "height": "32"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "0",
+            "y": "0",
+            "width": "96",
+            "height": "32"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "peek",
+      "name": "Peek",
+      "settings": [
+        {
+          "id": "eyes",
+          "label": "Eye movement",
+          "type": "ListConfiguration",
+          "default": "tracking",
+          "options": [
+            {
+              "id": "tracking",
+              "label": "Follow tail"
+            },
+            {
+              "id": "still",
+              "label": "Look ahead"
+            }
+          ]
+        },
+        {
+          "id": "tail",
+          "label": "Tail",
+          "type": "ListConfiguration",
+          "default": "swing",
+          "options": [
+            {
+              "id": "swing",
+              "label": "Animated"
+            },
+            {
+              "id": "still",
+              "label": "At rest"
+            },
+            {
+              "id": "hidden",
+              "label": "Hidden"
+            }
+          ]
+        },
+        {
+          "id": "ambient",
+          "label": "Always-on display",
+          "type": "ListConfiguration",
+          "default": "sleep",
+          "options": [
+            {
+              "id": "sleep",
+              "label": "AOD: Sleeping cat",
+              "icon": "editor_aod_sleep"
+            },
+            {
+              "id": "quiet",
+              "label": "AOD: No character",
+              "icon": "editor_aod_quiet"
+            }
+          ]
+        },
+        {
+          "id": "palette",
+          "label": "Color palette",
+          "type": "ListConfiguration",
+          "default": "original",
+          "options": [
+            {
+              "id": "original",
+              "label": "Lilac cat",
+              "icon": "palette_original"
+            },
+            {
+              "id": "marine",
+              "label": "Marine cat",
+              "icon": "palette_marine"
+            },
+            {
+              "id": "orchid",
+              "label": "Orchid cat",
+              "icon": "palette_orchid"
+            },
+            {
+              "id": "moss",
+              "label": "Moss cat"
+            },
+            {
+              "id": "apricot",
+              "label": "Apricot cat"
+            }
+          ]
+        }
+      ],
+      "complication_slots": [
+        {
+          "slot_id": "0",
+          "label": "Above ears",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "GOAL_PROGRESS",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "184",
+            "y": "28",
+            "width": "112",
+            "height": "44"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "0",
+            "y": "0",
+            "width": "112",
+            "height": "44"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "1",
+          "label": "Between paws",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "GOAL_PROGRESS",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "184",
+            "y": "204",
+            "width": "112",
+            "height": "40"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "0",
+            "y": "0",
+            "width": "112",
+            "height": "40"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "mitosis",
+      "name": "Mitosis",
+      "settings": [
+        {
+          "id": "membrane",
+          "label": "Membrane motion",
+          "type": "ListConfiguration",
+          "default": "living",
+          "options": [
+            {
+              "id": "living",
+              "label": "Living membrane"
+            },
+            {
+              "id": "steady",
+              "label": "Steady membrane"
+            }
+          ]
+        },
+        {
+          "id": "readings",
+          "label": "Readings",
+          "type": "ListConfiguration",
+          "default": "both",
+          "options": [
+            {
+              "id": "both",
+              "label": "Date and heart rate"
+            },
+            {
+              "id": "date",
+              "label": "Date only"
+            },
+            {
+              "id": "pulse",
+              "label": "Heart rate only"
+            },
+            {
+              "id": "none",
+              "label": "No readings"
+            }
+          ]
+        },
+        {
+          "id": "ambient",
+          "label": "Always-on display",
+          "type": "ListConfiguration",
+          "default": "cells",
+          "options": [
+            {
+              "id": "cells",
+              "label": "AOD: Cell outlines",
+              "icon": "editor_aod_cells"
+            },
+            {
+              "id": "quiet",
+              "label": "AOD: No cell outlines",
+              "icon": "editor_aod_quiet"
+            }
+          ]
+        },
+        {
+          "id": "palette",
+          "label": "Color palette",
+          "type": "ListConfiguration",
+          "default": "original",
+          "options": [
+            {
+              "id": "original",
+              "label": "Chlorophyll",
+              "icon": "palette_original"
+            },
+            {
+              "id": "aurora",
+              "label": "Aurora",
+              "icon": "palette_aurora"
+            },
+            {
+              "id": "coral",
+              "label": "Coral",
+              "icon": "palette_coral"
+            },
+            {
+              "id": "xanthic",
+              "label": "Xanthic"
+            },
+            {
+              "id": "plasma",
+              "label": "Violet plasma"
+            }
+          ]
+        }
+      ],
+      "complication_slots": [
+        {
+          "slot_id": "0",
+          "label": "Upper right",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "GOAL_PROGRESS",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "246",
+            "y": "28",
+            "width": "90",
+            "height": "32"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "0",
+            "y": "0",
+            "width": "90",
+            "height": "32"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "1",
+          "label": "Lower left",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "GOAL_PROGRESS",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "142",
+            "y": "418",
+            "width": "90",
+            "height": "32"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "0",
+            "y": "0",
+            "width": "90",
+            "height": "32"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "downlink",
+      "name": "Downlink",
+      "settings": [
+        {
+          "id": "phosphor",
+          "label": "Time phosphor",
+          "type": "ListConfiguration",
+          "default": "original",
+          "options": [
+            {
+              "id": "original",
+              "label": "Original green"
+            },
+            {
+              "id": "amber",
+              "label": "Amber"
+            },
+            {
+              "id": "ice",
+              "label": "Ice blue"
+            },
+            {
+              "id": "amethyst",
+              "label": "Violet phosphor"
+            },
+            {
+              "id": "copper",
+              "label": "Copper phosphor"
+            }
+          ]
+        },
+        {
+          "id": "orbit",
+          "label": "Satellite motion",
+          "type": "ListConfiguration",
+          "default": "live",
+          "options": [
+            {
+              "id": "live",
+              "label": "Animated sweep"
+            },
+            {
+              "id": "still",
+              "label": "Still satellite"
+            }
+          ]
+        },
+        {
+          "id": "globe",
+          "label": "Globe display",
+          "type": "ListConfiguration",
+          "default": "live",
+          "options": [
+            {
+              "id": "live",
+              "label": "Animated globe"
+            },
+            {
+              "id": "still",
+              "label": "Still globe"
+            },
+            {
+              "id": "hidden",
+              "label": "Hidden"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "label": "Empty terminal status",
+          "type": "ListConfiguration",
+          "default": "calendar",
+          "options": [
+            {
+              "id": "calendar",
+              "label": "Calendar"
+            },
+            {
+              "id": "battery",
+              "label": "Battery"
+            },
+            {
+              "id": "none",
+              "label": "Hidden"
+            }
+          ]
+        },
+        {
+          "id": "metric_icon",
+          "label": "Metric icon",
+          "type": "ListConfiguration",
+          "default": "provider",
+          "options": [
+            {
+              "id": "provider",
+              "label": "Provider icon"
+            },
+            {
+              "id": "generic",
+              "label": "Generic metric icon"
+            },
+            {
+              "id": "hidden",
+              "label": "Hide text-metric icon"
+            }
+          ]
+        }
+      ],
+      "complication_slots": [
+        {
+          "slot_id": "0",
+          "label": "Terminal metric",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "90",
+            "y": "270",
+            "width": "300",
+            "height": "54"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "0",
+            "y": "0",
+            "width": "300",
+            "height": "54"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "pli",
+      "name": "PLI",
+      "settings": [
+        {
+          "id": "paper",
+          "label": "Paper tone",
+          "type": "ListConfiguration",
+          "default": "ivory",
+          "options": [
+            {
+              "id": "ivory",
+              "label": "Original ivory"
+            },
+            {
+              "id": "warm",
+              "label": "Warm parchment"
+            },
+            {
+              "id": "cool",
+              "label": "Cool porcelain"
+            },
+            {
+              "id": "rose_paper",
+              "label": "Rose paper"
+            },
+            {
+              "id": "mint_paper",
+              "label": "Mint paper"
+            }
+          ]
+        },
+        {
+          "id": "pigment",
+          "label": "Crease pigment",
+          "type": "ListConfiguration",
+          "default": "red",
+          "options": [
+            {
+              "id": "red",
+              "label": "Original vermilion"
+            },
+            {
+              "id": "blue",
+              "label": "Cobalt blue"
+            },
+            {
+              "id": "green",
+              "label": "Jade green"
+            },
+            {
+              "id": "violet",
+              "label": "Violet ink"
+            },
+            {
+              "id": "ochre",
+              "label": "Ochre ink"
+            }
+          ]
+        },
+        {
+          "id": "timer",
+          "label": "Countdown display",
+          "type": "ListConfiguration",
+          "default": "full",
+          "options": [
+            {
+              "id": "full",
+              "label": "Rim and count"
+            },
+            {
+              "id": "rim",
+              "label": "Rim only"
+            },
+            {
+              "id": "off",
+              "label": "Clock only"
+            }
+          ]
+        },
+        {
+          "id": "calendar",
+          "label": "Date",
+          "type": "ListConfiguration",
+          "default": "show",
+          "options": [
+            {
+              "id": "show",
+              "label": "Show"
+            },
+            {
+              "id": "hide",
+              "label": "Hide"
+            }
+          ]
+        },
+        {
+          "id": "metric_icon",
+          "label": "Metric icon",
+          "type": "ListConfiguration",
+          "default": "provider",
+          "options": [
+            {
+              "id": "provider",
+              "label": "Provider icon"
+            },
+            {
+              "id": "generic",
+              "label": "Generic metric icon"
+            },
+            {
+              "id": "hidden",
+              "label": "Hide text-metric icon"
+            }
+          ]
+        }
+      ],
+      "complication_slots": [
+        {
+          "slot_id": "0",
+          "label": "Optional timer or metric",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "160",
+            "y": "300",
+            "width": "160",
+            "height": "28"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "0",
+            "y": "0",
+            "width": "160",
+            "height": "28"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "1",
+          "label": "Date or primary metric",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "135",
+            "y": "96",
+            "width": "210",
+            "height": "56"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "0",
+            "y": "0",
+            "width": "210",
+            "height": "56"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "2",
+          "label": "Phone deadline",
+          "supported_types": [
+            "RANGED_VALUE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "0",
+            "y": "0",
+            "width": "480",
+            "height": "480"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "168",
+            "y": "333",
+            "width": "144",
+            "height": "59"
+          },
+          "default_policy": {
+            "primaryProvider": "studio.sysrv.wearhyst/studio.sysrv.wearhyst.runtime.DeadlineDataSource",
+            "primaryProviderType": "RANGED_VALUE",
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "nodal",
+      "name": "Nodal",
+      "settings": [
+        {
+          "id": "field_color",
+          "label": "Field colour",
+          "type": "ListConfiguration",
+          "default": "original",
+          "options": [
+            {
+              "id": "original",
+              "label": "Original spectrum"
+            },
+            {
+              "id": "ice",
+              "label": "Ice blue"
+            },
+            {
+              "id": "amber",
+              "label": "Amber"
+            },
+            {
+              "id": "orchid",
+              "label": "Orchid field"
+            },
+            {
+              "id": "copper",
+              "label": "Copper field"
+            }
+          ]
+        },
+        {
+          "id": "density",
+          "label": "Particle field",
+          "type": "ListConfiguration",
+          "default": "full",
+          "options": [
+            {
+              "id": "full",
+              "label": "Full field"
+            },
+            {
+              "id": "quiet",
+              "label": "Quiet field"
+            },
+            {
+              "id": "none",
+              "label": "Digits only"
+            }
+          ]
+        },
+        {
+          "id": "tracer",
+          "label": "Seconds tracer",
+          "type": "ListConfiguration",
+          "default": "on",
+          "options": [
+            {
+              "id": "on",
+              "label": "On"
+            },
+            {
+              "id": "off",
+              "label": "Off"
+            }
+          ]
+        },
+        {
+          "id": "hour_effect",
+          "label": "Hour change",
+          "type": "ListConfiguration",
+          "default": "on",
+          "options": [
+            {
+              "id": "on",
+              "label": "Particle rosette"
+            },
+            {
+              "id": "off",
+              "label": "Instant change"
+            }
+          ]
+        },
+        {
+          "id": "field_motion",
+          "label": "Field motion",
+          "type": "ListConfiguration",
+          "default": "live",
+          "options": [
+            {
+              "id": "live",
+              "label": "Rotating"
+            },
+            {
+              "id": "still",
+              "label": "Stationary"
+            }
+          ]
+        }
+      ],
+      "complication_slots": [
+        {
+          "slot_id": "101",
+          "label": "Upper data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "GOAL_PROGRESS",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "180",
+            "y": "54",
+            "width": "120",
+            "height": "48"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "120",
+            "height": "48",
+            "cornerRadius": "24.0"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "102",
+          "label": "Lower data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "GOAL_PROGRESS",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "180",
+            "y": "386",
+            "width": "120",
+            "height": "48"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "120",
+            "height": "48",
+            "cornerRadius": "24.0"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "flux",
+      "name": "Flux",
+      "settings": [
+        {
+          "id": "palette",
+          "label": "Palette",
+          "type": "ListConfiguration",
+          "default": "c0",
+          "options": [
+            {
+              "id": "c0",
+              "label": "Saffron"
+            },
+            {
+              "id": "c1",
+              "label": "Vermilion"
+            },
+            {
+              "id": "c2",
+              "label": "Ivory"
+            },
+            {
+              "id": "c3",
+              "label": "Lime"
+            },
+            {
+              "id": "cobalt",
+              "label": "Cobalt"
+            },
+            {
+              "id": "orchid",
+              "label": "Orchid"
+            }
+          ]
+        },
+        {
+          "id": "seconds_trail",
+          "label": "Seconds display",
+          "type": "ListConfiguration",
+          "default": "full",
+          "options": [
+            {
+              "id": "full",
+              "label": "Accumulating beads"
+            },
+            {
+              "id": "head",
+              "label": "Leading bead only"
+            },
+            {
+              "id": "none",
+              "label": "Hidden"
+            }
+          ]
+        },
+        {
+          "id": "rollover",
+          "label": "Minute rollover",
+          "type": "ListConfiguration",
+          "default": "flow",
+          "options": [
+            {
+              "id": "flow",
+              "label": "Inward flow"
+            },
+            {
+              "id": "reset",
+              "label": "Fade in place"
+            }
+          ]
+        },
+        {
+          "id": "ambient_ink",
+          "label": "Always-on brightness",
+          "type": "ListConfiguration",
+          "default": "normal",
+          "options": [
+            {
+              "id": "normal",
+              "label": "AOD: Original amber",
+              "icon": "editor_aod_normal"
+            },
+            {
+              "id": "muted",
+              "label": "AOD: Muted amber",
+              "icon": "editor_aod_muted"
+            }
+          ]
+        }
+      ],
+      "complication_slots": [
+        {
+          "slot_id": "101",
+          "label": "Upper-right data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "GOAL_PROGRESS",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "268",
+            "y": "114",
+            "width": "112",
+            "height": "48"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "112",
+            "height": "48",
+            "cornerRadius": "24.0"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "102",
+          "label": "Lower-left data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "GOAL_PROGRESS",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "100",
+            "y": "318",
+            "width": "112",
+            "height": "48"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "112",
+            "height": "48",
+            "cornerRadius": "24.0"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "ghost-lap",
+      "name": "Ghost Lap",
+      "settings": [
+        {
+          "id": "palette",
+          "label": "Palette",
+          "type": "ListConfiguration",
+          "default": "lime",
+          "options": [
+            {
+              "id": "lime",
+              "label": "Lime / Ice"
+            },
+            {
+              "id": "ember",
+              "label": "Ember / Sky"
+            },
+            {
+              "id": "mint",
+              "label": "Mint / Violet"
+            },
+            {
+              "id": "citrus",
+              "label": "Citrus / rose"
+            },
+            {
+              "id": "ocean",
+              "label": "Ocean / gold"
+            },
+            {
+              "id": "custom_accents",
+              "label": "Custom accents"
+            }
+          ]
+        },
+        {
+          "id": "mode",
+          "label": "Track mode",
+          "type": "ListConfiguration",
+          "default": "race",
+          "options": [
+            {
+              "id": "race",
+              "label": "Race the pace"
+            },
+            {
+              "id": "solo",
+              "label": "Solo steps"
+            }
+          ]
+        },
+        {
+          "id": "goal",
+          "label": "Daily step goal",
+          "type": "ListConfiguration",
+          "default": "system",
+          "options": [
+            {
+              "id": "system",
+              "label": "Watch goal"
+            },
+            {
+              "id": "goal5",
+              "label": "5,000 steps"
+            },
+            {
+              "id": "goal75",
+              "label": "7,500 steps"
+            },
+            {
+              "id": "goal10",
+              "label": "10,000 steps"
+            },
+            {
+              "id": "goal15",
+              "label": "15,000 steps"
+            }
+          ]
+        },
+        {
+          "id": "accent_palette",
+          "label": "Custom accents",
+          "type": "ColorConfiguration",
+          "default": "original",
+          "options": [
+            {
+              "id": "original",
+              "label": "As designed",
+              "colors": "#D6FF36 #64ADFF #F8FBFF #293320 #1E2B3C"
+            },
+            {
+              "id": "ember",
+              "label": "Ember / sky",
+              "colors": "#FFB344 #7DCBFF #FFF6DD #3D2B1A #233C50"
+            },
+            {
+              "id": "marine",
+              "label": "Marine / lilac",
+              "colors": "#71E9D8 #D5A6FF #F0FDFF #173D3D #35274D"
+            },
+            {
+              "id": "rose",
+              "label": "Rose / citrus",
+              "colors": "#FF8CA5 #C7F85C #FFF4F8 #41272D #363E20"
+            },
+            {
+              "id": "frost",
+              "label": "Frost / amber",
+              "colors": "#B7E8FF #FFD27B #EFFAFF #234051 #463920"
+            }
+          ]
+        }
+      ],
+      "complication_slots": [
+        {
+          "slot_id": "1",
+          "label": "Optional data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "177",
+            "y": "392",
+            "width": "126",
+            "height": "33"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "126",
+            "height": "33",
+            "cornerRadius": "16.5"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "sunshift",
+      "name": "Sunshift",
+      "settings": [
+        {
+          "id": "palette",
+          "label": "Palette",
+          "type": "ListConfiguration",
+          "default": "dark",
+          "options": [
+            {
+              "id": "dark",
+              "label": "Midnight blue"
+            },
+            {
+              "id": "light",
+              "label": "Ice"
+            },
+            {
+              "id": "graphite",
+              "label": "Graphite"
+            },
+            {
+              "id": "sandstone",
+              "label": "Sandstone"
+            },
+            {
+              "id": "violet",
+              "label": "Violet dusk"
+            },
+            {
+              "id": "forest",
+              "label": "Forest dawn"
+            }
+          ]
+        },
+        {
+          "id": "orientation",
+          "label": "Dial orientation",
+          "type": "ListConfiguration",
+          "default": "south",
+          "options": [
+            {
+              "id": "south",
+              "label": "North at bottom"
+            },
+            {
+              "id": "north",
+              "label": "North at top"
+            }
+          ]
+        },
+        {
+          "id": "seconds",
+          "label": "Seconds hand",
+          "type": "ListConfiguration",
+          "default": "seconds_on",
+          "options": [
+            {
+              "id": "seconds_on",
+              "label": "Show seconds"
+            },
+            {
+              "id": "seconds_off",
+              "label": "Hide seconds"
+            }
+          ]
+        },
+        {
+          "id": "solar_readouts",
+          "label": "Solar readouts",
+          "type": "ListConfiguration",
+          "default": "readouts_on",
+          "options": [
+            {
+              "id": "readouts_on",
+              "label": "Show altitude and sunset"
+            },
+            {
+              "id": "readouts_off",
+              "label": "Hide altitude and sunset"
+            }
+          ]
+        },
+        {
+          "id": "solar_location",
+          "label": "Solar reference city",
+          "type": "ListConfiguration",
+          "default": "auto",
+          "options": [
+            {
+              "id": "auto",
+              "label": "Automatic reference city"
+            },
+            {
+              "id": "none",
+              "label": "No solar location"
+            },
+            {
+              "id": "london",
+              "label": "London"
+            },
+            {
+              "id": "berlin",
+              "label": "Berlin"
+            },
+            {
+              "id": "new_york",
+              "label": "New York"
+            },
+            {
+              "id": "los_angeles",
+              "label": "Los Angeles"
+            },
+            {
+              "id": "almaty",
+              "label": "Almaty"
+            },
+            {
+              "id": "dubai",
+              "label": "Dubai"
+            },
+            {
+              "id": "delhi",
+              "label": "Delhi"
+            },
+            {
+              "id": "tokyo",
+              "label": "Tokyo"
+            },
+            {
+              "id": "sydney",
+              "label": "Sydney"
+            },
+            {
+              "id": "cape_town",
+              "label": "Cape Town"
+            },
+            {
+              "id": "sao_paulo",
+              "label": "São Paulo"
+            },
+            {
+              "id": "reykjavik",
+              "label": "Reykjavik"
+            }
+          ]
+        }
+      ],
+      "complication_slots": [
+        {
+          "slot_id": "1",
+          "label": "Optional data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "184",
+            "y": "4",
+            "width": "112",
+            "height": "26"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "112",
+            "height": "26",
+            "cornerRadius": "13.0"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "passage",
+      "name": "Passage",
+      "settings": [
+        {
+          "id": "palette",
+          "label": "Palette",
+          "type": "ColorConfiguration",
+          "default": "lemongrass",
+          "options": [
+            {
+              "id": "lemongrass",
+              "label": "Lemongrass",
+              "colors": "#F3F6E9 #D6ED89 #AECAB7 #5C6C4E #526051"
+            },
+            {
+              "id": "iris",
+              "label": "Iris",
+              "colors": "#F2F3FA #B7D8FF #D3BFF5 #516178 #4E5A60"
+            },
+            {
+              "id": "coral",
+              "label": "Coral",
+              "colors": "#FFF0EB #FFB6A3 #B9D9DD #785951 #64594E"
+            },
+            {
+              "id": "sage",
+              "label": "Sage",
+              "colors": "#F4FAE7 #B5DCA0 #A9DBC6 #526C51 #4F634F"
+            },
+            {
+              "id": "violet",
+              "label": "Violet",
+              "colors": "#F6F0FF #D3BCFF #E7B9C9 #665678 #5C5560"
+            },
+            {
+              "id": "glacier",
+              "label": "Glacier",
+              "colors": "#E8F7FE #8FD9ED #B7CDE5 #416678 #475D64"
+            },
+            {
+              "id": "sunset",
+              "label": "Sunset",
+              "colors": "#FFF4D7 #FFCF83 #E7B9A6 #7B613F #685B44"
+            }
+          ]
+        },
+        {
+          "id": "route",
+          "label": "Journey display",
+          "type": "ListConfiguration",
+          "default": "on",
+          "options": [
+            {
+              "id": "on",
+              "label": "Show live journey"
+            },
+            {
+              "id": "off",
+              "label": "Clock only"
+            }
+          ]
+        },
+        {
+          "id": "metric_icon",
+          "label": "Metric icon",
+          "type": "ListConfiguration",
+          "default": "provider",
+          "options": [
+            {
+              "id": "provider",
+              "label": "Provider icon"
+            },
+            {
+              "id": "generic",
+              "label": "Generic metric icon"
+            },
+            {
+              "id": "hidden",
+              "label": "Hide text-metric icon"
+            }
+          ]
+        }
+      ],
+      "complication_slots": [
+        {
+          "slot_id": "0",
+          "label": "Optional metric",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "182",
+            "y": "426",
+            "width": "116",
+            "height": "28"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "0",
+            "y": "0",
+            "width": "116",
+            "height": "28"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "1",
+          "label": "Top optional metric",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "182",
+            "y": "26",
+            "width": "116",
+            "height": "28"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "0",
+            "y": "0",
+            "width": "116",
+            "height": "28"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "2",
+          "label": "Phone journey progress",
+          "supported_types": [
+            "RANGED_VALUE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "0",
+            "y": "0",
+            "width": "480",
+            "height": "480"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "85",
+            "y": "223",
+            "width": "310",
+            "height": "32"
+          },
+          "default_policy": {
+            "primaryProvider": "studio.sysrv.wearhyst/studio.sysrv.wearhyst.runtime.JourneyDataSource",
+            "primaryProviderType": "RANGED_VALUE",
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "loupe",
+      "name": "Loupe",
+      "settings": [
+        {
+          "id": "palette",
+          "label": "Palette",
+          "type": "ListConfiguration",
+          "default": "glacier",
+          "options": [
+            {
+              "id": "glacier",
+              "label": "Glacier"
+            },
+            {
+              "id": "ivory",
+              "label": "Ivory"
+            },
+            {
+              "id": "mono",
+              "label": "Mono"
+            },
+            {
+              "id": "petrol",
+              "label": "Petrol"
+            },
+            {
+              "id": "rose",
+              "label": "Rose quartz"
+            },
+            {
+              "id": "custom_accents",
+              "label": "Custom accents"
+            }
+          ]
+        },
+        {
+          "id": "seconds",
+          "label": "Seconds drum",
+          "type": "ListConfiguration",
+          "default": "sec_on",
+          "options": [
+            {
+              "id": "sec_on",
+              "label": "Show seconds"
+            },
+            {
+              "id": "sec_off",
+              "label": "Hide seconds"
+            }
+          ]
+        },
+        {
+          "id": "instrument1",
+          "label": "Instrument 1",
+          "type": "ListConfiguration",
+          "default": "weather",
+          "options": [
+            {
+              "id": "weather",
+              "label": "Weather"
+            },
+            {
+              "id": "battery",
+              "label": "Battery"
+            },
+            {
+              "id": "date",
+              "label": "Date"
+            },
+            {
+              "id": "pulse",
+              "label": "Heart rate"
+            },
+            {
+              "id": "steps",
+              "label": "Steps"
+            },
+            {
+              "id": "none",
+              "label": "None"
+            }
+          ]
+        },
+        {
+          "id": "instrument2",
+          "label": "Instrument 2",
+          "type": "ListConfiguration",
+          "default": "battery",
+          "options": [
+            {
+              "id": "weather",
+              "label": "Weather"
+            },
+            {
+              "id": "battery",
+              "label": "Battery"
+            },
+            {
+              "id": "date",
+              "label": "Date"
+            },
+            {
+              "id": "pulse",
+              "label": "Heart rate"
+            },
+            {
+              "id": "steps",
+              "label": "Steps"
+            },
+            {
+              "id": "none",
+              "label": "None"
+            }
+          ]
+        },
+        {
+          "id": "instrument3",
+          "label": "Instrument 3",
+          "type": "ListConfiguration",
+          "default": "date",
+          "options": [
+            {
+              "id": "weather",
+              "label": "Weather"
+            },
+            {
+              "id": "battery",
+              "label": "Battery"
+            },
+            {
+              "id": "date",
+              "label": "Date"
+            },
+            {
+              "id": "pulse",
+              "label": "Heart rate"
+            },
+            {
+              "id": "steps",
+              "label": "Steps"
+            },
+            {
+              "id": "none",
+              "label": "None"
+            }
+          ]
+        },
+        {
+          "id": "instrument4",
+          "label": "Instrument 4",
+          "type": "ListConfiguration",
+          "default": "pulse",
+          "options": [
+            {
+              "id": "weather",
+              "label": "Weather"
+            },
+            {
+              "id": "battery",
+              "label": "Battery"
+            },
+            {
+              "id": "date",
+              "label": "Date"
+            },
+            {
+              "id": "pulse",
+              "label": "Heart rate"
+            },
+            {
+              "id": "steps",
+              "label": "Steps"
+            },
+            {
+              "id": "none",
+              "label": "None"
+            }
+          ]
+        },
+        {
+          "id": "accent_palette",
+          "label": "Custom accents",
+          "type": "ColorConfiguration",
+          "default": "original",
+          "options": [
+            {
+              "id": "original",
+              "label": "As designed",
+              "colors": "#F0F4FF #BCC6E7 #8394CC #B6B3FF #B6E7FF"
+            },
+            {
+              "id": "mint",
+              "label": "Mint",
+              "colors": "#F0FFF7 #BCDFCF #6DA69C #B4E5C4 #A3EBDC"
+            },
+            {
+              "id": "gold",
+              "label": "Gold",
+              "colors": "#FFF7E5 #E1C9AA #B29675 #EABA9B #FFE4A8"
+            },
+            {
+              "id": "rose",
+              "label": "Rose",
+              "colors": "#FFF2F5 #E5BACB #BB829C #F5A9CE #FFCDD2"
+            },
+            {
+              "id": "steel",
+              "label": "Steel",
+              "colors": "#F5F7FA #C9D3E0 #8E9DB2 #CBD6F5 #D4E5ED"
+            }
+          ]
+        }
+      ],
+      "complication_slots": [
+        {
+          "slot_id": "1",
+          "label": "Optional provider",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "183",
+            "y": "452",
+            "width": "114",
+            "height": "24"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "114",
+            "height": "24",
+            "cornerRadius": "12"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "shear",
+      "name": "Shear",
+      "settings": [
+        {
+          "id": "palette",
+          "label": "Color palette",
+          "type": "ListConfiguration",
+          "default": "signal",
+          "options": [
+            {
+              "id": "signal",
+              "label": "Signal"
+            },
+            {
+              "id": "paper",
+              "label": "Paper"
+            },
+            {
+              "id": "mono",
+              "label": "Mono"
+            },
+            {
+              "id": "electric",
+              "label": "Electric blue"
+            },
+            {
+              "id": "acid",
+              "label": "Acid green"
+            },
+            {
+              "id": "custom_accents",
+              "label": "Custom accents"
+            }
+          ]
+        },
+        {
+          "id": "accent_palette",
+          "label": "Custom accents",
+          "type": "ColorConfiguration",
+          "default": "original",
+          "options": [
+            {
+              "id": "original",
+              "label": "As designed",
+              "colors": "#F7F4EC #AA4129 #FF5028 #323131 #605D5B"
+            },
+            {
+              "id": "cyan",
+              "label": "Cyan",
+              "colors": "#E5FAFF #2B789B #43D3FF #243D49 #46616F"
+            },
+            {
+              "id": "lime",
+              "label": "Lime",
+              "colors": "#F6FFE9 #688E36 #B1E431 #344124 #576B3C"
+            },
+            {
+              "id": "violet",
+              "label": "Violet",
+              "colors": "#F8EFFF #8D4CBA #D993FF #42304A #63516D"
+            },
+            {
+              "id": "amber",
+              "label": "Amber",
+              "colors": "#FFF7E5 #A87329 #FFC05E #453820 #685842"
+            }
+          ]
+        }
+      ],
+      "complication_slots": [
+        {
+          "slot_id": "1",
+          "label": "Adaptive upper data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "GOAL_PROGRESS",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "96",
+            "y": "54",
+            "width": "288",
+            "height": "62"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "0",
+            "y": "0",
+            "width": "288",
+            "height": "62"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "2",
+          "label": "Adaptive lower data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "GOAL_PROGRESS",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "96",
+            "y": "364",
+            "width": "288",
+            "height": "62"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "0",
+            "y": "0",
+            "width": "288",
+            "height": "62"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "turnpoint",
+      "name": "Turnpoint",
+      "settings": [
+        {
+          "id": "palette",
+          "label": "Palette",
+          "type": "ListConfiguration",
+          "default": "glacier",
+          "options": [
+            {
+              "id": "glacier",
+              "label": "Glacier"
+            },
+            {
+              "id": "ivory",
+              "label": "Ivory"
+            },
+            {
+              "id": "mono",
+              "label": "Mono"
+            },
+            {
+              "id": "forest",
+              "label": "Forest route"
+            },
+            {
+              "id": "copper",
+              "label": "Copper route"
+            },
+            {
+              "id": "custom_accents",
+              "label": "Custom accents"
+            }
+          ]
+        },
+        {
+          "id": "instrument_left",
+          "label": "Left instrument",
+          "type": "ListConfiguration",
+          "default": "pulse",
+          "options": [
+            {
+              "id": "pulse",
+              "label": "Heart rate"
+            },
+            {
+              "id": "battery",
+              "label": "Battery"
+            },
+            {
+              "id": "steps",
+              "label": "Steps and goal"
+            },
+            {
+              "id": "weather",
+              "label": "Current temperature"
+            },
+            {
+              "id": "none",
+              "label": "Off"
+            }
+          ]
+        },
+        {
+          "id": "instrument_right",
+          "label": "Right instrument",
+          "type": "ListConfiguration",
+          "default": "battery",
+          "options": [
+            {
+              "id": "pulse",
+              "label": "Heart rate"
+            },
+            {
+              "id": "battery",
+              "label": "Battery"
+            },
+            {
+              "id": "steps",
+              "label": "Steps and goal"
+            },
+            {
+              "id": "weather",
+              "label": "Current temperature"
+            },
+            {
+              "id": "none",
+              "label": "Off"
+            }
+          ]
+        },
+        {
+          "id": "accent_palette",
+          "label": "Custom accents",
+          "type": "ColorConfiguration",
+          "default": "original",
+          "options": [
+            {
+              "id": "original",
+              "label": "As designed",
+              "colors": "#F0F4FF #B6E7FF #B6B3FF #8394CC #333954"
+            },
+            {
+              "id": "mint",
+              "label": "Mint",
+              "colors": "#EEFFF5 #ADE8D9 #D3E8A2 #7FAAA0 #29473D"
+            },
+            {
+              "id": "copper",
+              "label": "Copper",
+              "colors": "#FFF3E4 #FFCE9D #F3B8CE #B18670 #50372B"
+            },
+            {
+              "id": "rose",
+              "label": "Rose",
+              "colors": "#FFF1F5 #FFC0DC #D4B7F8 #BF849F #543347"
+            },
+            {
+              "id": "steel",
+              "label": "Steel",
+              "colors": "#F6F8FC #D3E8FF #C8D3ED #8D9EB5 #354355"
+            }
+          ]
+        }
+      ],
+      "complication_slots": [
+        {
+          "slot_id": "1",
+          "label": "Optional provider",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "197",
+            "y": "353",
+            "width": "86",
+            "height": "25"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "86",
+            "height": "25",
+            "cornerRadius": "12"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "2",
+          "label": "Phone journey progress",
+          "supported_types": [
+            "RANGED_VALUE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "0",
+            "y": "0",
+            "width": "480",
+            "height": "480"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "120",
+            "y": "131",
+            "width": "240",
+            "height": "77"
+          },
+          "default_policy": {
+            "primaryProvider": "studio.sysrv.wearhyst/studio.sysrv.wearhyst.runtime.JourneyDataSource",
+            "primaryProviderType": "RANGED_VALUE",
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "escapement",
+      "name": "Escapement",
+      "settings": [
+        {
+          "id": "palette",
+          "label": "Palette",
+          "type": "ListConfiguration",
+          "default": "sage",
+          "options": [
+            {
+              "id": "sage",
+              "label": "Sage"
+            },
+            {
+              "id": "steel",
+              "label": "Steel"
+            },
+            {
+              "id": "mono",
+              "label": "Monochrome"
+            },
+            {
+              "id": "custom_accents",
+              "label": "Custom accents"
+            }
+          ]
+        },
+        {
+          "id": "clock_format",
+          "label": "Time format",
+          "type": "ListConfiguration",
+          "default": "h24",
+          "options": [
+            {
+              "id": "h24",
+              "label": "24-hour"
+            },
+            {
+              "id": "device",
+              "label": "System"
+            },
+            {
+              "id": "h12",
+              "label": "12-hour"
+            }
+          ]
+        },
+        {
+          "id": "accent_palette",
+          "label": "Custom accents",
+          "type": "ColorConfiguration",
+          "default": "original",
+          "options": [
+            {
+              "id": "original",
+              "label": "As designed",
+              "colors": "#EFF1E8 #9BA9AF #66747A #B4CEAD #39454A"
+            },
+            {
+              "id": "copper",
+              "label": "Copper",
+              "colors": "#FFF0D6 #CAB4A0 #8D7564 #E8AE7B #4C3529"
+            },
+            {
+              "id": "glacier",
+              "label": "Glacier",
+              "colors": "#EAF7FF #A1BECF #5B8097 #9BCBDF #2A4354"
+            },
+            {
+              "id": "orchid",
+              "label": "Orchid",
+              "colors": "#FDF0FF #BEB0CC #817195 #D9A7EA #4C3757"
+            },
+            {
+              "id": "silver",
+              "label": "Silver",
+              "colors": "#F6F6F6 #B9BCC0 #767A80 #D0D3D8 #42464B"
+            }
+          ]
+        }
+      ],
+      "complication_slots": [
+        {
+          "slot_id": "1",
+          "label": "Optional reading",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "192",
+            "y": "265",
+            "width": "96",
+            "height": "36"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "96",
+            "height": "36",
+            "cornerRadius": "18"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "perch",
+      "name": "Perch",
+      "settings": [
+        {
+          "id": "palette",
+          "label": "Palette",
+          "type": "ListConfiguration",
+          "default": "sage",
+          "options": [
+            {
+              "id": "sage",
+              "label": "Sage"
+            },
+            {
+              "id": "mist",
+              "label": "Mist"
+            },
+            {
+              "id": "maple",
+              "label": "Maple"
+            },
+            {
+              "id": "dawn",
+              "label": "Apricot dawn"
+            },
+            {
+              "id": "fern",
+              "label": "Fern & honey"
+            },
+            {
+              "id": "custom_accents",
+              "label": "Custom accents"
+            }
+          ]
+        },
+        {
+          "id": "accent_palette",
+          "label": "Custom accents",
+          "type": "ColorConfiguration",
+          "default": "original",
+          "options": [
+            {
+              "id": "original",
+              "label": "As designed",
+              "colors": "#D87D4B #F4F1DB #FFCE7B #E5B590 #C2DFA1"
+            },
+            {
+              "id": "frost",
+              "label": "Frost",
+              "colors": "#8AAEC2 #E8F7FC #BEDFF4 #BDD0D8 #A8E0DA"
+            },
+            {
+              "id": "cinnamon",
+              "label": "Cinnamon",
+              "colors": "#BA774D #FFF1D9 #FFD395 #D6AA8E #DFBC81"
+            },
+            {
+              "id": "rose",
+              "label": "Rose",
+              "colors": "#C78097 #FCE8ED #FFE3AD #E8BBC7 #D1C1E7"
+            },
+            {
+              "id": "fern",
+              "label": "Fern",
+              "colors": "#869F54 #EFF4D5 #F4D18A #B6B68C #B5DE9D"
+            }
+          ]
+        }
+      ],
+      "complication_slots": [
+        {
+          "slot_id": "1",
+          "label": "Optional reading",
+          "supported_types": [
+            "SHORT_TEXT",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "266",
+            "y": "30",
+            "width": "58",
+            "height": "22"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "58",
+            "height": "22",
+            "cornerRadius": "11"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "carry",
+      "name": "Carry",
+      "settings": [
+        {
+          "id": "palette",
+          "label": "Color palette",
+          "type": "ColorConfiguration",
+          "default": "glacier",
+          "options": [
+            {
+              "id": "glacier",
+              "label": "Glacier",
+              "colors": "#F0F4FF #B6E7FF #B6B3FF #8394CC #333954"
+            },
+            {
+              "id": "ivory",
+              "label": "Ivory",
+              "colors": "#FFF6E4 #FFE4AC #BADEFF #A69FB9 #383344"
+            },
+            {
+              "id": "mono",
+              "label": "Mono",
+              "colors": "#FFFFFF #F1F5FF #D3D7E5 #9BA3B4 #343944"
+            },
+            {
+              "id": "sage",
+              "label": "Sage",
+              "colors": "#F3F8E8 #D3ECA8 #8FD7BF #88A18E #30483B"
+            },
+            {
+              "id": "dusk",
+              "label": "Dusk",
+              "colors": "#F8EDF9 #F4B9D5 #C6B0F2 #A68CBD #40314E"
+            },
+            {
+              "id": "coral",
+              "label": "Coral",
+              "colors": "#FFF0E4 #FFC2A3 #FFCA83 #B49E87 #493529"
+            },
+            {
+              "id": "deepsea",
+              "label": "Deep sea",
+              "colors": "#E1FAFC #8FE6EF #9EBBFF #7195B2 #263B52"
+            }
+          ]
+        }
+      ],
+      "complication_slots": [
+        {
+          "slot_id": "1",
+          "label": "Weather / custom data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "354",
+            "y": "196",
+            "width": "86",
+            "height": "88"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "86",
+            "height": "88",
+            "cornerRadius": "15"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "crosslight",
+      "name": "Crosslight",
+      "settings": [
+        {
+          "id": "palette",
+          "label": "Color palette",
+          "type": "ListConfiguration",
+          "default": "prism",
+          "options": [
+            {
+              "id": "prism",
+              "label": "Prism",
+              "authored_colors": "#09314C #FFD49A #EB4F78 #54D7C4 #3F123B"
+            },
+            {
+              "id": "ember",
+              "label": "Ember",
+              "authored_colors": "#151439 #FFB55B #F8515A #B6608F #3A2257"
+            },
+            {
+              "id": "glacier",
+              "label": "Glacier",
+              "authored_colors": "#0B1422 #C5FDE9 #358AA0 #336470 #0D233C"
+            },
+            {
+              "id": "lagoon",
+              "label": "Lagoon glass"
+            },
+            {
+              "id": "amethyst",
+              "label": "Amethyst glass"
+            }
+          ]
+        },
+        {
+          "id": "accent_palette",
+          "label": "Custom accents",
+          "type": "ColorConfiguration",
+          "default": "original",
+          "options": [
+            {
+              "id": "original",
+              "label": "As designed",
+              "colors": "#FFFFFF #D1DEE0 #9FAFB5"
+            },
+            {
+              "id": "pale_gold",
+              "label": "Pale gold",
+              "colors": "#FFF0CB #D8C5A3 #968A76"
+            },
+            {
+              "id": "polar",
+              "label": "Polar",
+              "colors": "#DFEEFF #B8D8E8 #88A2B2"
+            },
+            {
+              "id": "rose",
+              "label": "Dusk rose",
+              "colors": "#FCE5EE #DFC0CE #A692A0"
+            },
+            {
+              "id": "jade",
+              "label": "Jade mist",
+              "colors": "#DDF8E6 #A8D5C1 #86A59A"
+            }
+          ]
+        }
+      ],
+      "complication_slots": [
+        {
+          "slot_id": "1",
+          "label": "Optional data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "177",
+            "y": "261",
+            "width": "126",
+            "height": "52"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "126",
+            "height": "52",
+            "cornerRadius": "22"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "2",
+          "label": "Top optional data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "184",
+            "y": "30",
+            "width": "112",
+            "height": "32"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "112",
+            "height": "32",
+            "cornerRadius": "16"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "overtone",
+      "name": "Overtone",
+      "settings": [
+        {
+          "id": "palette",
+          "label": "Palette",
+          "type": "ListConfiguration",
+          "default": "violet",
+          "options": [
+            {
+              "id": "violet",
+              "label": "Violet"
+            },
+            {
+              "id": "azure",
+              "label": "Azure"
+            },
+            {
+              "id": "crimson",
+              "label": "Crimson"
+            },
+            {
+              "id": "jade",
+              "label": "Jade overtone"
+            },
+            {
+              "id": "custom_accents",
+              "label": "Custom accents"
+            }
+          ]
+        },
+        {
+          "id": "accent_palette",
+          "label": "Custom accents",
+          "type": "ColorConfiguration",
+          "default": "original",
+          "options": [
+            {
+              "id": "original",
+              "label": "As designed",
+              "colors": "#F5EAFF #12051D"
+            },
+            {
+              "id": "frost",
+              "label": "Frost",
+              "colors": "#E4F7FF #071C29"
+            },
+            {
+              "id": "copper",
+              "label": "Copper",
+              "colors": "#FFDBAE #30170C"
+            },
+            {
+              "id": "jade",
+              "label": "Jade",
+              "colors": "#D1F8E4 #0B271F"
+            },
+            {
+              "id": "rose",
+              "label": "Rose",
+              "colors": "#FFE1EA #2C1022"
+            }
+          ]
+        }
+      ],
+      "complication_slots": [
+        {
+          "slot_id": "1",
+          "label": "Optional reading",
+          "supported_types": [
+            "SHORT_TEXT",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "138",
+            "y": "28",
+            "width": "82",
+            "height": "26"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "82",
+            "height": "26",
+            "cornerRadius": "13"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "skyfold",
+      "name": "Skyfold",
+      "settings": [
+        {
+          "id": "palette",
+          "label": "Palette",
+          "type": "ColorConfiguration",
+          "default": "original",
+          "options": [
+            {
+              "id": "original",
+              "label": "Original",
+              "colors": "#F0F7FF #FFFFFF #BBCCD9 #889CB0 #A5B8CB"
+            },
+            {
+              "id": "warm",
+              "label": "Warm",
+              "colors": "#FFF5DC #FFF1D8 #E2D2B5 #AE9D80 #CEC0A5"
+            },
+            {
+              "id": "ice",
+              "label": "Ice",
+              "colors": "#DBF5FF #E7FBFF #B3DDEB #7899B0 #94C6DA"
+            },
+            {
+              "id": "dusk",
+              "label": "Dusk",
+              "colors": "#F6EEFF #FFF6FF #D1C2E2 #A28AB5 #C5AECF"
+            },
+            {
+              "id": "sage",
+              "label": "Sage",
+              "colors": "#EFFAE8 #F9FFF2 #C2D9B8 #8DAA87 #B0C6A7"
+            },
+            {
+              "id": "rose",
+              "label": "Rose",
+              "colors": "#FFF0F6 #FFF8F8 #E3C4D2 #AF8C9E #D1AEBF"
+            },
+            {
+              "id": "graphite",
+              "label": "Graphite",
+              "colors": "#F4F6F7 #FFFFFF #C7CDD2 #929AA3 #AAB3BB"
+            }
+          ]
+        },
+        {
+          "id": "weather_view",
+          "label": "Weather view",
+          "type": "ListConfiguration",
+          "default": "current",
+          "options": [
+            {
+              "id": "current",
+              "label": "Current weather"
+            },
+            {
+              "id": "forecast",
+              "label": "Three-hour forecast"
+            }
+          ]
+        },
+        {
+          "id": "motion",
+          "label": "Motion",
+          "type": "ListConfiguration",
+          "default": "full",
+          "options": [
+            {
+              "id": "full",
+              "label": "Flip and weather motion"
+            },
+            {
+              "id": "still",
+              "label": "Reduced motion"
+            }
+          ]
+        }
+      ],
+      "complication_slots": [
+        {
+          "slot_id": "0",
+          "label": "Optional complication",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "184",
+            "y": "20",
+            "width": "112",
+            "height": "25"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "112",
+            "height": "25",
+            "cornerRadius": "12"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "detent",
+      "name": "Detent",
+      "settings": [
+        {
+          "id": "palette",
+          "label": "Finish",
+          "type": "ListConfiguration",
+          "default": "carbon",
+          "options": [
+            {
+              "id": "carbon",
+              "label": "Carbon",
+              "icon": "editor_palette_carbon"
+            },
+            {
+              "id": "atlantic",
+              "label": "Atlantic",
+              "icon": "editor_palette_atlantic"
+            },
+            {
+              "id": "moss",
+              "label": "Moss",
+              "icon": "editor_palette_moss"
+            },
+            {
+              "id": "bronze",
+              "label": "Bronze"
+            },
+            {
+              "id": "petrol",
+              "label": "Petrol blue"
+            },
+            {
+              "id": "custom_accents",
+              "label": "Custom accents"
+            }
+          ]
+        },
+        {
+          "id": "accent_palette",
+          "label": "Custom accents",
+          "type": "ColorConfiguration",
+          "default": "original",
+          "options": [
+            {
+              "id": "original",
+              "label": "As designed",
+              "colors": "#FFEDC9"
+            },
+            {
+              "id": "polar",
+              "label": "Polar",
+              "colors": "#E1F7FF"
+            },
+            {
+              "id": "ruby",
+              "label": "Ruby glow",
+              "colors": "#FFD8DB"
+            },
+            {
+              "id": "ivory",
+              "label": "Ivory",
+              "colors": "#FFF4DE"
+            },
+            {
+              "id": "jade",
+              "label": "Jade",
+              "colors": "#D3FFDF"
+            }
+          ]
+        }
+      ],
+      "complication_slots": [
+        {
+          "slot_id": "1",
+          "label": "Optional reading",
+          "supported_types": [
+            "SHORT_TEXT",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "186",
+            "y": "263",
+            "width": "108",
+            "height": "22"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "108",
+            "height": "22",
+            "cornerRadius": "11"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "capstan",
+      "name": "Capstan",
+      "settings": [
+        {
+          "id": "palette",
+          "label": "Palette",
+          "type": "ColorConfiguration",
+          "default": "original",
+          "options": [
+            {
+              "id": "original",
+              "label": "Original",
+              "colors": "#F4F4EE #FF4919 #CCCAC8 #FF6B44 #88898B"
+            },
+            {
+              "id": "cyan",
+              "label": "Frost",
+              "colors": "#F0F4FF #48BDDB #BAC5D6 #73BBD2 #8997A9"
+            },
+            {
+              "id": "lime",
+              "label": "Phosphor",
+              "colors": "#F2F4E8 #C4D75B #C2C5B2 #B8C56C #90947E"
+            },
+            {
+              "id": "mono",
+              "label": "Mono",
+              "colors": "#F4F4EE #B8B8B5 #C7C7C5 #9E9E9C #88898B"
+            },
+            {
+              "id": "orchid",
+              "label": "Orchid",
+              "colors": "#F4EBF9 #D28CFF #D5C7DD #D19CF5 #918599"
+            },
+            {
+              "id": "ember",
+              "label": "Ember",
+              "colors": "#FFF2E5 #FFB34D #DDD1C1 #FFC47E #A09687"
+            },
+            {
+              "id": "ocean",
+              "label": "Ocean",
+              "colors": "#E6FBFB #45D9BC #BDDDDC #73D9CD #829E9D"
+            }
+          ]
+        }
+      ],
+      "complication_slots": [
+        {
+          "slot_id": "1",
+          "label": "Optional provider (when clear)",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "196",
+            "y": "412",
+            "width": "88",
+            "height": "28"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "88",
+            "height": "28",
+            "cornerRadius": "14"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "raster",
+      "name": "Raster",
+      "settings": [
+        {
+          "id": "palette",
+          "label": "Ink palette",
+          "type": "ColorConfiguration",
+          "default": "original",
+          "options": [
+            {
+              "id": "original",
+              "label": "Original",
+              "colors": "#F4F4EE #FF4919 #BCBCB9 #88898B"
+            },
+            {
+              "id": "snow",
+              "label": "Cool cyan",
+              "colors": "#EBF6FF #73C4FD #B7C8D5 #8396A5"
+            },
+            {
+              "id": "acid",
+              "label": "Acid lime",
+              "colors": "#F1F6DF #C8F94B #BBC4A8 #8A9975"
+            },
+            {
+              "id": "paper",
+              "label": "Paper",
+              "colors": "#FFF5DD #F3BC66 #CDC2AE #A19580"
+            },
+            {
+              "id": "rose",
+              "label": "Rose",
+              "colors": "#FFF0F7 #F688B4 #D6B9CB #A18C9D"
+            },
+            {
+              "id": "orchid",
+              "label": "Orchid",
+              "colors": "#F2EAFF #C7A0FA #C9BCD9 #9A89AE"
+            },
+            {
+              "id": "mono",
+              "label": "Mono",
+              "colors": "#F5F5F5 #C6C6C6 #B8B8B8 #8E8E8E"
+            }
+          ]
+        }
+      ],
+      "complication_slots": [
+        {
+          "slot_id": "1",
+          "label": "Optional reading",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "300",
+            "y": "34",
+            "width": "60",
+            "height": "20"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "60",
+            "height": "20",
+            "cornerRadius": "10"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "2",
+          "label": "Top left optional reading",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "120",
+            "y": "34",
+            "width": "60",
+            "height": "20"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "60",
+            "height": "20",
+            "cornerRadius": "10"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "3",
+          "label": "Bottom left optional reading",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "120",
+            "y": "426",
+            "width": "60",
+            "height": "20"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "60",
+            "height": "20",
+            "cornerRadius": "10"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "4",
+          "label": "Bottom right optional reading",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "300",
+            "y": "426",
+            "width": "60",
+            "height": "20"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "60",
+            "height": "20",
+            "cornerRadius": "10"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "hopper",
+      "name": "Hopper",
+      "settings": [
+        {
+          "id": "palette",
+          "label": "Palette",
+          "type": "ColorConfiguration",
+          "default": "original",
+          "options": [
+            {
+              "id": "original",
+              "label": "Original",
+              "colors": "#F4F4EE #FF4919 #696969 #A94125 #86878A"
+            },
+            {
+              "id": "cyan",
+              "label": "Frost",
+              "colors": "#F0F4FF #48BDDB #6E7483 #32778C #8997A9"
+            },
+            {
+              "id": "lime",
+              "label": "Phosphor",
+              "colors": "#F2F4E8 #C4D75B #6D756B #79893D #90947E"
+            },
+            {
+              "id": "mono",
+              "label": "Mono",
+              "colors": "#F4F4EE #B8B8B5 #696969 #777777 #86878A"
+            },
+            {
+              "id": "orchid",
+              "label": "Orchid",
+              "colors": "#F7EEFB #D7A0FF #77717F #8A599E #9C8FA6"
+            },
+            {
+              "id": "mango",
+              "label": "Mango",
+              "colors": "#FFF4DD #FFBD62 #777063 #A87B36 #9D9281"
+            },
+            {
+              "id": "jade",
+              "label": "Jade",
+              "colors": "#E8F9F1 #56D6B2 #65776F #2B8B72 #849C92"
+            }
+          ]
+        }
+      ],
+      "complication_slots": [
+        {
+          "slot_id": "1",
+          "label": "Optional provider above the hour",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "89",
+            "y": "171",
+            "width": "64",
+            "height": "20"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "64",
+            "height": "20",
+            "cornerRadius": "10"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "pluck",
+      "name": "Pluck",
+      "settings": [
+        {
+          "id": "palette",
+          "label": "Palette",
+          "type": "ColorConfiguration",
+          "default": "original",
+          "options": [
+            {
+              "id": "original",
+              "label": "Original",
+              "colors": "#F4F4EE #626368 #FF4919 #FF6235 #BABABA"
+            },
+            {
+              "id": "frost",
+              "label": "Frost",
+              "colors": "#F4F4EE #596971 #39C5F3 #63C6EA #BABABA"
+            },
+            {
+              "id": "acid",
+              "label": "Acid",
+              "colors": "#F4F4EE #62685A #BBD65A #B9CD72 #BABABA"
+            },
+            {
+              "id": "mono",
+              "label": "Mono",
+              "colors": "#F4F4EE #626368 #A8AAA7 #B1B3B0 #BABABA"
+            },
+            {
+              "id": "orchid",
+              "label": "Orchid",
+              "colors": "#F9F1FC #70647A #CD93FF #D9ABFF #C9BCCB"
+            },
+            {
+              "id": "mango",
+              "label": "Mango",
+              "colors": "#FFF5DF #716658 #F4B34D #FFC276 #C8BCA7"
+            },
+            {
+              "id": "emerald",
+              "label": "Emerald",
+              "colors": "#EDFAF4 #526D64 #4FDEB0 #7DE6C3 #B1C5BC"
+            }
+          ]
+        }
+      ],
+      "complication_slots": [
+        {
+          "slot_id": "1",
+          "label": "Optional provider (when clear)",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "154",
+            "y": "169",
+            "width": "52",
+            "height": "22"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "52",
+            "height": "22",
+            "cornerRadius": "11"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "overlap",
+      "name": "Overlap",
+      "settings": [
+        {
+          "id": "palette",
+          "label": "Color palette",
+          "type": "ColorConfiguration",
+          "default": "original",
+          "options": [
+            {
+              "id": "original",
+              "label": "Ice and amber",
+              "colors": "#63C8FF #FFB25C #54F6BC #1C90F7 #FF7B22"
+            },
+            {
+              "id": "orchid",
+              "label": "Orchid and lime",
+              "colors": "#CCAAFF #CFD77B #77E7E3 #945ED7 #8CA536"
+            },
+            {
+              "id": "coral",
+              "label": "Coral and sea",
+              "colors": "#FF927D #77D8E2 #D4F59E #E85F4D #339EAD"
+            },
+            {
+              "id": "tropic",
+              "label": "Tropic",
+              "colors": "#64E1D0 #F9CE78 #C1AEFC #2DA99A #C59035"
+            },
+            {
+              "id": "rose",
+              "label": "Rose and iris",
+              "colors": "#FF9EBB #B4ACF6 #95ECCF #D8598C #7860D4"
+            },
+            {
+              "id": "lemon",
+              "label": "Lemon and sky",
+              "colors": "#E7D76B #8FCDF7 #F5AF9A #ADA03A #387EB3"
+            },
+            {
+              "id": "frost",
+              "label": "Cool neon",
+              "colors": "#9CF0EF #92ADFF #F0C2FF #41A9AB #536BDA"
+            }
+          ]
+        },
+        {
+          "id": "city",
+          "label": "Other city",
+          "type": "ListConfiguration",
+          "default": "tokyo",
+          "options": [
+            {
+              "id": "tokyo",
+              "label": "Tokyo"
+            },
+            {
+              "id": "dubai",
+              "label": "Dubai"
+            },
+            {
+              "id": "london",
+              "label": "London"
+            }
+          ]
+        }
+      ],
+      "complication_slots": [
+        {
+          "slot_id": "1",
+          "label": "Optional data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "190",
+            "y": "422",
+            "width": "100",
+            "height": "28"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "100",
+            "height": "28",
+            "cornerRadius": "14"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "lustre",
+      "name": "Lustre",
+      "settings": [
+        {
+          "id": "palette",
+          "label": "Palette",
+          "type": "ListConfiguration",
+          "default": "bloom",
+          "options": [
+            {
+              "id": "bloom",
+              "label": "Bloom"
+            },
+            {
+              "id": "lagoon",
+              "label": "Lagoon"
+            },
+            {
+              "id": "ember",
+              "label": "Ember"
+            },
+            {
+              "id": "opal",
+              "label": "Opal"
+            },
+            {
+              "id": "violet",
+              "label": "Violet"
+            }
+          ]
+        },
+        {
+          "id": "needle",
+          "label": "Seconds needle",
+          "type": "ListConfiguration",
+          "default": "on",
+          "options": [
+            {
+              "id": "on",
+              "label": "Shown"
+            },
+            {
+              "id": "off",
+              "label": "Hidden"
+            }
+          ]
+        }
+      ],
+      "complication_slots": [
+        {
+          "slot_id": "101",
+          "label": "Bottom data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "GOAL_PROGRESS",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "190",
+            "y": "352",
+            "width": "100",
+            "height": "44"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "100",
+            "height": "44",
+            "cornerRadius": "22"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "high-pass",
+      "name": "High Pass",
+      "settings": [
+        {
+          "id": "route_accent",
+          "label": "Route accent",
+          "type": "ColorConfiguration",
+          "default": "original",
+          "options": [
+            {
+              "id": "original",
+              "label": "Original",
+              "colors": "#FF342E #550A0A #FF5449"
+            },
+            {
+              "id": "amber",
+              "label": "Amber",
+              "colors": "#F9B544 #65420D #FFD479"
+            },
+            {
+              "id": "ice",
+              "label": "Ice",
+              "colors": "#63D7FF #16495B #82DFFF"
+            },
+            {
+              "id": "alpine",
+              "label": "Alpine",
+              "colors": "#A6DB72 #324815 #D4F1A8"
+            },
+            {
+              "id": "orchid",
+              "label": "Orchid",
+              "colors": "#CC9DF7 #40235C #E6C6FF"
+            },
+            {
+              "id": "glacier",
+              "label": "Glacier",
+              "colors": "#F1F5FA #424C56 #FFFFFF"
+            },
+            {
+              "id": "coral",
+              "label": "Coral",
+              "colors": "#FF9179 #5A2523 #FFB8A8"
+            }
+          ]
+        }
+      ],
+      "complication_slots": [
+        {
+          "slot_id": "101",
+          "label": "Optional summit label provider",
+          "supported_types": [
+            "SHORT_TEXT",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "177",
+            "y": "91",
+            "width": "126",
+            "height": "30"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "126",
+            "height": "30",
+            "cornerRadius": "15"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "ink",
+      "name": "Ink",
+      "settings": [
+        {
+          "id": "palette",
+          "label": "Palette",
+          "type": "ColorConfiguration",
+          "default": "original",
+          "options": [
+            {
+              "id": "original",
+              "label": "Original",
+              "colors": "#F5F6F8 #B2B4B9 #FF1928 #FFFFFF #DC3033"
+            },
+            {
+              "id": "frost",
+              "label": "Frost",
+              "colors": "#F1F7FB #A0ABB3 #48BFE8 #FFFFFF #31A4C9"
+            },
+            {
+              "id": "amber",
+              "label": "Amber",
+              "colors": "#FCF6E8 #B7B1A4 #F2A347 #FFFFFF #BA7D37"
+            },
+            {
+              "id": "mono",
+              "label": "Mono",
+              "colors": "#F5F6F8 #B2B4B9 #A6A6A6 #FFFFFF #8D8D8D"
+            },
+            {
+              "id": "iris",
+              "label": "Iris",
+              "colors": "#F6EEFF #C0B1CF #C5A0FF #FFF9FF #9978D3"
+            },
+            {
+              "id": "jade",
+              "label": "Jade",
+              "colors": "#EBFFF6 #9CBEB2 #54DBAD #FFFFFF #329F80"
+            },
+            {
+              "id": "rose",
+              "label": "Rose",
+              "colors": "#FFF1F6 #C5ADB8 #FF7AA7 #FFFFFF #CD5880"
+            }
+          ]
+        },
+        {
+          "id": "minute_scale",
+          "label": "Minute scale",
+          "type": "ListConfiguration",
+          "default": "hidden",
+          "options": [
+            {
+              "id": "hidden",
+              "label": "Hidden"
+            },
+            {
+              "id": "visible",
+              "label": "Visible"
+            }
+          ]
+        }
+      ],
+      "complication_slots": [
+        {
+          "slot_id": "1",
+          "label": "Optional data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "310",
+            "y": "116",
+            "width": "62",
+            "height": "22"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "62",
+            "height": "22",
+            "cornerRadius": "11"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "2",
+          "label": "Top left optional data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "108",
+            "y": "116",
+            "width": "62",
+            "height": "22"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "62",
+            "height": "22",
+            "cornerRadius": "11"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "3",
+          "label": "Bottom left optional data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "108",
+            "y": "342",
+            "width": "62",
+            "height": "22"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "62",
+            "height": "22",
+            "cornerRadius": "11"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "4",
+          "label": "Bottom right optional data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "310",
+            "y": "342",
+            "width": "62",
+            "height": "22"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "62",
+            "height": "22",
+            "cornerRadius": "11"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "verge",
+      "name": "Verge",
+      "settings": [
+        {
+          "id": "palette",
+          "label": "Readout palette",
+          "type": "ColorConfiguration",
+          "default": "original",
+          "options": [
+            {
+              "id": "original",
+              "label": "Original",
+              "colors": "#F7FBFF #ACCCFF #D8E9FF #A3B0C9"
+            },
+            {
+              "id": "frost",
+              "label": "Frost",
+              "colors": "#F7FBFF #A4E8EE #D7F5FF #B0CCD2"
+            },
+            {
+              "id": "orchid",
+              "label": "Orchid",
+              "colors": "#F7FBFF #D5BFFA #DCD2FF #BDB3DA"
+            },
+            {
+              "id": "coral",
+              "label": "Coral",
+              "colors": "#FFF4EE #FFC2AE #FFE2D6 #C9A99E"
+            },
+            {
+              "id": "jade",
+              "label": "Jade",
+              "colors": "#E9FFF6 #91E4CA #D8F9E9 #A4C9BB"
+            },
+            {
+              "id": "amber",
+              "label": "Amber",
+              "colors": "#FFF9EC #F6D58A #FFEBC0 #C8BA99"
+            },
+            {
+              "id": "moon",
+              "label": "Moon",
+              "colors": "#F3F7FF #BDC3D9 #E0E4F3 #A9AEC1"
+            }
+          ]
+        },
+        {
+          "id": "date",
+          "label": "Date",
+          "type": "ListConfiguration",
+          "default": "shown",
+          "options": [
+            {
+              "id": "shown",
+              "label": "Shown"
+            },
+            {
+              "id": "hidden",
+              "label": "Hidden"
+            }
+          ]
+        },
+        {
+          "id": "counter",
+          "label": "Countdown and spheres",
+          "type": "ListConfiguration",
+          "default": "shown",
+          "options": [
+            {
+              "id": "shown",
+              "label": "Shown"
+            },
+            {
+              "id": "hidden",
+              "label": "Hidden"
+            }
+          ]
+        }
+      ],
+      "complication_slots": [
+        {
+          "slot_id": "1",
+          "label": "Optional provider (countdown hidden, path clear)",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "204",
+            "y": "380",
+            "width": "72",
+            "height": "28"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "72",
+            "height": "28",
+            "cornerRadius": "14"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "pip",
+      "name": "Pip",
+      "settings": [
+        {
+          "id": "palette",
+          "label": "Clock colours",
+          "type": "ColorConfiguration",
+          "default": "original",
+          "options": [
+            {
+              "id": "original",
+              "label": "Pearl",
+              "colors": "#FFF9E6 #FFDD67 #B3C2BF #B99456"
+            },
+            {
+              "id": "moonlight",
+              "label": "Moonlight",
+              "colors": "#EAF8FF #AED7FF #ADBFC8 #829FBF"
+            },
+            {
+              "id": "mint",
+              "label": "Mint",
+              "colors": "#E7FFE9 #A7F7C9 #A5CABB #7EAB97"
+            },
+            {
+              "id": "rose",
+              "label": "Rose pearl",
+              "colors": "#FFF1F8 #F8B7D2 #C9ACBC #B97C9A"
+            },
+            {
+              "id": "tide",
+              "label": "Tide",
+              "colors": "#E8FEFF #6EDBD8 #A0C7CA #52969A"
+            },
+            {
+              "id": "lavender",
+              "label": "Lavender",
+              "colors": "#F5EDFF #CCB7FB #B9B0D1 #927CB4"
+            },
+            {
+              "id": "apricot",
+              "label": "Apricot",
+              "colors": "#FFF4DE #FFC58C #CFC0A6 #A8865F"
+            }
+          ]
+        },
+        {
+          "id": "motion",
+          "label": "Otter motion",
+          "type": "ListConfiguration",
+          "default": "animated",
+          "options": [
+            {
+              "id": "animated",
+              "label": "Animated"
+            },
+            {
+              "id": "still",
+              "label": "Still"
+            }
+          ]
+        }
+      ],
+      "complication_slots": [
+        {
+          "slot_id": "1",
+          "label": "Optional upper data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "210",
+            "y": "110",
+            "width": "60",
+            "height": "22"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "60",
+            "height": "22",
+            "cornerRadius": "11"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "runway",
+      "name": "Runway",
+      "settings": [
+        {
+          "id": "palette",
+          "label": "Clock palette",
+          "type": "ColorConfiguration",
+          "default": "original",
+          "options": [
+            {
+              "id": "original",
+              "label": "Original",
+              "colors": "#F5FFEC #AAB9B4 #819279 #8C9A8B"
+            },
+            {
+              "id": "frost",
+              "label": "Frost",
+              "colors": "#EDF5FF #AEBEDF #8AA0B3 #8E9BAB"
+            },
+            {
+              "id": "warm",
+              "label": "Warm",
+              "colors": "#FFF1D9 #D0BD9F #99856B #B4A68B"
+            },
+            {
+              "id": "mono",
+              "label": "Mono",
+              "colors": "#F5F5F5 #B0B0B0 #8E8E8E #909090"
+            },
+            {
+              "id": "sage",
+              "label": "Sage",
+              "colors": "#F4FAE7 #B7CAB0 #869D7E #A0AC90"
+            },
+            {
+              "id": "rose",
+              "label": "Rose",
+              "colors": "#FFF0F6 #C7A8B7 #A38295 #B49AAA"
+            },
+            {
+              "id": "ocean",
+              "label": "Ocean",
+              "colors": "#E9FBFF #A9D0DB #779EAE #8BB2BC"
+            }
+          ]
+        }
+      ],
+      "complication_slots": [
+        {
+          "slot_id": "1",
+          "label": "Optional bottom data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "190",
+            "y": "449",
+            "width": "100",
+            "height": "22"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "100",
+            "height": "22",
+            "cornerRadius": "11"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "poise",
+      "name": "Poise",
+      "settings": [
+        {
+          "id": "palette",
+          "label": "Palette",
+          "type": "ColorConfiguration",
+          "default": "original",
+          "options": [
+            {
+              "id": "original",
+              "label": "Original",
+              "colors": "#F6F7F9 #FF1931 #606266 #BABEC2 #DF2638"
+            },
+            {
+              "id": "frost",
+              "label": "Frost",
+              "colors": "#F6F7F9 #52C9EF #52666E #B9C9CE #48B0CF"
+            },
+            {
+              "id": "amber",
+              "label": "Amber",
+              "colors": "#FEF8ED #FF9A37 #74624D #C7BDAA #E18D36"
+            },
+            {
+              "id": "mono",
+              "label": "Monochrome",
+              "colors": "#F3F4F4 #B6BABC #5D6162 #B9BDBE #A8ABAC"
+            },
+            {
+              "id": "orchid",
+              "label": "Orchid",
+              "colors": "#FAF1FF #D4A4FF #74657E #C9B9D1 #AE79D8"
+            },
+            {
+              "id": "jade",
+              "label": "Jade",
+              "colors": "#F0FFF8 #61DFB7 #526B61 #B6D0C5 #3EAD8B"
+            },
+            {
+              "id": "coral",
+              "label": "Coral",
+              "colors": "#FFF2EC #FF916F #775F58 #D4BDB4 #D4644B"
+            }
+          ]
+        },
+        {
+          "id": "motion",
+          "label": "Time motion",
+          "type": "ListConfiguration",
+          "default": "transfer",
+          "options": [
+            {
+              "id": "transfer",
+              "label": "Ink transfer"
+            },
+            {
+              "id": "balanced",
+              "label": "Balanced (still)"
+            }
+          ]
+        }
+      ],
+      "complication_slots": [
+        {
+          "slot_id": "1",
+          "label": "Top data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "192",
+            "y": "20",
+            "width": "96",
+            "height": "30"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "96",
+            "height": "30",
+            "cornerRadius": "15"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "2",
+          "label": "Bottom data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "192",
+            "y": "430",
+            "width": "96",
+            "height": "30"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "96",
+            "height": "30",
+            "cornerRadius": "15"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "inlay",
+      "name": "Inlay",
+      "settings": [
+        {
+          "id": "palette",
+          "label": "Palette",
+          "type": "ColorConfiguration",
+          "default": "original",
+          "options": [
+            {
+              "id": "original",
+              "label": "Periwinkle",
+              "colors": "#E6EDFF #A0B2FF #FFDE85 #3D2610"
+            },
+            {
+              "id": "mint",
+              "label": "Mint",
+              "colors": "#E3FBC0 #87DFBD #FFB3A2 #44212B"
+            },
+            {
+              "id": "rose",
+              "label": "Rose",
+              "colors": "#FFE1EC #FF90AB #FFF0A1 #402232"
+            },
+            {
+              "id": "violet",
+              "label": "Violet",
+              "colors": "#D6C5FF #A2E2FF #FFCBBE #392433"
+            },
+            {
+              "id": "saffron",
+              "label": "Saffron",
+              "colors": "#FFF3D6 #FFB36A #BDEADF #1C4234"
+            },
+            {
+              "id": "arctic",
+              "label": "Arctic",
+              "colors": "#E4FBFF #76D5E9 #DBD2FA #362B52"
+            },
+            {
+              "id": "stone",
+              "label": "Stone",
+              "colors": "#F4F2EA #B4B2AC #F8D575 #442F10"
+            }
+          ]
+        },
+        {
+          "id": "motion",
+          "label": "Minute motion",
+          "type": "ListConfiguration",
+          "default": "animated",
+          "options": [
+            {
+              "id": "animated",
+              "label": "Morph"
+            },
+            {
+              "id": "still",
+              "label": "Still"
+            }
+          ]
+        }
+      ],
+      "complication_slots": [
+        {
+          "slot_id": "1",
+          "label": "Optional top data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "210",
+            "y": "9",
+            "width": "60",
+            "height": "24"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "60",
+            "height": "24",
+            "cornerRadius": "12"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "2",
+          "label": "Optional bottom data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "198",
+            "y": "443",
+            "width": "84",
+            "height": "26"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "84",
+            "height": "26",
+            "cornerRadius": "13"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "3",
+          "label": "Optional left data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "13",
+            "y": "224",
+            "width": "50",
+            "height": "30"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "50",
+            "height": "30",
+            "cornerRadius": "15"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "4",
+          "label": "Optional right data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "417",
+            "y": "224",
+            "width": "50",
+            "height": "30"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "50",
+            "height": "30",
+            "cornerRadius": "15"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "floret-bloom",
+      "name": "Floret Bloom",
+      "settings": [
+        {
+          "id": "palette",
+          "label": "Palette",
+          "type": "ColorConfiguration",
+          "default": "original",
+          "options": [
+            {
+              "id": "original",
+              "label": "Violet",
+              "colors": "#B19AFB #E6DEFF #FFEA98 #342068"
+            },
+            {
+              "id": "peony",
+              "label": "Peony",
+              "colors": "#FF88B5 #FFD6E8 #E3FB98 #57173A"
+            },
+            {
+              "id": "mint",
+              "label": "Mint",
+              "colors": "#64D9AC #C2FFED #FFF0AD #0E4434"
+            },
+            {
+              "id": "apricot",
+              "label": "Apricot",
+              "colors": "#FFAB78 #FFDCC7 #B5F8F1 #742F23"
+            },
+            {
+              "id": "glacier",
+              "label": "Glacier",
+              "colors": "#85C8F2 #E1F2FF #FFE2AC #194263"
+            },
+            {
+              "id": "matcha",
+              "label": "Matcha",
+              "colors": "#B5D983 #EFF7D3 #FFC7D9 #344616"
+            },
+            {
+              "id": "dusk",
+              "label": "Dusk",
+              "colors": "#BFADC9 #F5E9F8 #FBD7A7 #46334E"
+            },
+            {
+              "id": "ochre",
+              "label": "Ochre",
+              "colors": "#EAC372 #FFF1CE #AEDCFD #5C3B0A"
+            }
+          ]
+        },
+        {
+          "id": "motion",
+          "label": "Hour transition",
+          "type": "ListConfiguration",
+          "default": "animated",
+          "options": [
+            {
+              "id": "animated",
+              "label": "Bloom morph"
+            },
+            {
+              "id": "still",
+              "label": "Instant change"
+            }
+          ]
+        }
+      ],
+      "complication_slots": [
+        {
+          "slot_id": "1",
+          "label": "Upper-right data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "396",
+            "y": "123",
+            "width": "42",
+            "height": "30"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "42",
+            "height": "30",
+            "cornerRadius": "15"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "2",
+          "label": "Lower-left data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "42",
+            "y": "327",
+            "width": "42",
+            "height": "30"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "42",
+            "height": "30",
+            "cornerRadius": "15"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    }
+  ]
+}

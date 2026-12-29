@@ -1,0 +1,14 @@
+{
+  "name": "wear-quartet",
+  "version": "1.0.0",
+  "description": "Four independent watch faces for Wear OS 6 and 7",
+  "scripts": {
+    "generate": "node tools/generate.js",
+    "test": "node tools/test.js"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "@resvg/resvg-js": "2.6.2"
+  },
+  "private": true
+}

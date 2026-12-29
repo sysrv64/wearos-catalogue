@@ -1,0 +1,83 @@
+{
+  "settings": [
+    {
+      "id": "palette",
+      "options": [
+        [
+          "dawn",
+          "Apricot dawn",
+          -35
+        ],
+        [
+          "fern",
+          "Fern & honey",
+          70
+        ]
+      ],
+      "mode": "transforms",
+      "filter_art": false,
+      "custom_mode": true
+    }
+  ],
+  "roles": [
+    "#D87D4B",
+    "#F4F1DB",
+    "#FFCE7B",
+    "#E5B590",
+    "#C2DFA1"
+  ],
+  "independent": false,
+  "role_labels": [
+    "Bird feathers",
+    "Time",
+    "Beak and glow",
+    "Fine contours",
+    "Leaf accent"
+  ],
+  "native_presets": [
+    [
+      "frost",
+      "Frost",
+      [
+        "#8AAEC2",
+        "#E8F7FC",
+        "#BEDFF4",
+        "#BDD0D8",
+        "#A8E0DA"
+      ]
+    ],
+    [
+      "cinnamon",
+      "Cinnamon",
+      [
+        "#BA774D",
+        "#FFF1D9",
+        "#FFD395",
+        "#D6AA8E",
+        "#DFBC81"
+      ]
+    ],
+    [
+      "rose",
+      "Rose",
+      [
+        "#C78097",
+        "#FCE8ED",
+        "#FFE3AD",
+        "#E8BBC7",
+        "#D1C1E7"
+      ]
+    ],
+    [
+      "fern",
+      "Fern",
+      [
+        "#869F54",
+        "#EFF4D5",
+        "#F4D18A",
+        "#B6B68C",
+        "#B5DE9D"
+      ]
+    ]
+  ]
+}

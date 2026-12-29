@@ -1,0 +1,83 @@
+{
+  "settings": [
+    {
+      "id": "palette",
+      "options": [
+        [
+          "sunset",
+          "Sunset & ink",
+          -45
+        ],
+        [
+          "forest",
+          "Forest & copper",
+          70
+        ]
+      ],
+      "mode": "transforms",
+      "filter_art": false,
+      "custom_mode": true
+    }
+  ],
+  "roles": [
+    "#AED8FF",
+    "#FFD659",
+    "#FFF4E2",
+    "#0E172C",
+    "#291B0B"
+  ],
+  "independent": false,
+  "role_labels": [
+    "Destination hour",
+    "Local hour",
+    "Minutes and data",
+    "Destination panel",
+    "Local panel"
+  ],
+  "native_presets": [
+    [
+      "amethyst",
+      "Amethyst & mint",
+      [
+        "#E8C5FF",
+        "#8DEBD1",
+        "#FFF6E5",
+        "#261A38",
+        "#102F29"
+      ]
+    ],
+    [
+      "marine",
+      "Marine & saffron",
+      [
+        "#8FE6F2",
+        "#FFE09B",
+        "#FFF5E8",
+        "#0D2C37",
+        "#38260D"
+      ]
+    ],
+    [
+      "berry",
+      "Berry & citron",
+      [
+        "#FFC3D1",
+        "#E6F7A4",
+        "#F8F4E9",
+        "#381927",
+        "#283318"
+      ]
+    ],
+    [
+      "graphite",
+      "Graphite",
+      [
+        "#D5DFEA",
+        "#D6E6FF",
+        "#FFFFFF",
+        "#202B35",
+        "#17232E"
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name":"detent-clock-study",
+  "version":"1.0.0",
+  "private":true,
+  "scripts":{"test":"node test.cjs","stills":"node Detent.cjs","movie":"node Detent.cjs --video"},
+  "dependencies":{"@napi-rs/canvas":"0.1.100"}
+}

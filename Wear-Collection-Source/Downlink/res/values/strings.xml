@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="app_name">Downlink</string>
+  <string name="setting_phosphor">Time phosphor</string>
+  <string name="phosphor_original">Original green</string>
+  <string name="phosphor_amber">Amber</string>
+  <string name="phosphor_ice">Ice blue</string>
+  <string name="setting_orbit">Satellite motion</string>
+  <string name="orbit_live">Animated sweep</string>
+  <string name="orbit_still">Still satellite</string>
+  <string name="setting_globe">Globe display</string>
+  <string name="globe_live">Animated globe</string>
+  <string name="globe_still">Still globe</string>
+  <string name="globe_hidden">Hidden</string>
+  <string name="setting_status">Empty terminal status</string>
+  <string name="status_calendar">Calendar</string>
+  <string name="status_battery">Battery</string>
+  <string name="status_none">Hidden</string>
+  <string name="setting_metric_icon">Metric icon</string>
+  <string name="metric_icon_provider">Provider icon</string>
+  <string name="metric_icon_generic">Generic metric icon</string>
+  <string name="metric_icon_hidden">Hide text-metric icon</string>
+  <string name="metric_status">Terminal metric</string>
+  <string name="palette_extra_phosphor_amethyst">Violet phosphor</string>
+  <string name="palette_extra_phosphor_copper">Copper phosphor</string>
+</resources>

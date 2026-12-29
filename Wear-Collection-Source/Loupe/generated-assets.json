@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "files": [
+    {
+      "path": "res/drawable-nodpi/battery_body.png",
+      "width": 128,
+      "height": 128,
+      "rgba_sha256": "90e8bc65c8bec96f14c0238d190acd56af52c7814c38f8361d783f48d5877488",
+      "original_bytes": 830
+    },
+    {
+      "path": "res/drawable-nodpi/battery_bolt.png",
+      "width": 128,
+      "height": 128,
+      "rgba_sha256": "87014ee85e10e4aee4c9d8a1ce14067237e9261952a9237e925ab0e8f2338d01",
+      "original_bytes": 918
+    },
+    {
+      "path": "res/drawable-nodpi/cloud_back.png",
+      "width": 128,
+      "height": 128,
+      "rgba_sha256": "3999b3efb7b772733aee9225100d5f9c7072e49d2da779f7b875b21fdee7093b",
+      "original_bytes": 1342
+    },
+    {
+      "path": "res/drawable-nodpi/cloud_front.png",
+      "width": 128,
+      "height": 128,
+      "rgba_sha256": "958b245cb9283f456e28ea9df8c612b9a450863b4d6b2661ff4d62f75730f507",
+      "original_bytes": 1451
+    },
+    {
+      "path": "res/drawable-nodpi/cloud_outline.png",
+      "width": 128,
+      "height": 128,
+      "rgba_sha256": "10ad849d83dc1e54696596db3298d741147132e147283bc10a4a4638726182c8",
+      "original_bytes": 2225
+    },
+    {
+      "path": "res/drawable-nodpi/directions_walk.png",
+      "width": 96,
+      "height": 96,
+      "rgba_sha256": "b20126677defc7c4a1b2f2e76210dccc7e8b525e271c1a9d37d7a151a1b049f1",
+      "original_bytes": 1582
+    },
+    {
+      "path": "res/drawable-nodpi/heart_mask.png",
+      "width": 128,
+      "height": 128,
+      "rgba_sha256": "ad92b440e454804a4f26a6846374cdc19972bc683e31da53bb4f73be16bc3b69",
+      "original_bytes": 1662
+    },
+    {
+      "path": "res/drawable-nodpi/preview.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "98675a7ca422b9647bab226e01ab4002a91a77e032d6e600ee4b401505d982ff",
+      "original_bytes": 126397
+    },
+    {
+      "path": "res/font/loupe_code.ttf",
+      "sha256": "067c9ccb3ed6660bed884261f149123834c83d90b9f27026baaf83bac1f9b016",
+      "original_bytes": 5432
+    },
+    {
+      "path": "res/font/loupe_index.ttf",
+      "sha256": "64d53f9ed69391f22ca381c829b74b79bb82c576f764cdf37ac3ff514b3bb696",
+      "original_bytes": 7252
+    },
+    {
+      "path": "res/font/loupe_lens.ttf",
+      "sha256": "f1e0e8c4b7b14006a993de95c8dd477a22e9c1a4af51f3713e549f0459f872b8",
+      "original_bytes": 7252
+    },
+    {
+      "path": "res/font/loupe_small.ttf",
+      "sha256": "54fdda98a8d0e7a8fecc3820f5813558b5549ef20c03e4a20f001a500e861a54",
+      "original_bytes": 7248
+    }
+  ],
+  "retained": []
+}

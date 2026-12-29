@@ -1,0 +1,9 @@
+<resources>
+ <string name="app_name">Ink</string><string name="palette">Palette</string><string name="original">Original</string><string name="frost">Frost</string><string name="amber">Amber</string><string name="mono">Mono</string><string name="minute_scale">Minute scale</string><string name="hidden">Hidden</string><string name="visible">Visible</string><string name="provider">Optional data</string>
+  <string name="iris">Iris</string>
+  <string name="jade">Jade</string>
+  <string name="rose">Rose</string>
+<string name="provider_top_left">Optional top left data</string>
+<string name="provider_bottom_left">Optional bottom left data</string>
+<string name="provider_bottom_right">Optional bottom right data</string>
+</resources>

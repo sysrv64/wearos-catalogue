@@ -1,0 +1,2342 @@
+<?xml version='1.0' encoding='utf-8'?>
+<WatchFace width="480" height="480">
+  <Metadata key="CLOCK_TYPE" value="ANALOG" />
+  <Metadata key="PREVIEW_TIME" value="10:08:53" />
+  <UserConfigurations>
+    <ListConfiguration id="palette" displayName="palette" defaultValue="c0">
+      <ListOption id="c0" displayName="saffron" />
+      <ListOption id="c1" displayName="vermilion" />
+      <ListOption id="c2" displayName="ivory" />
+      <ListOption id="c3" displayName="lime" />
+      <ListOption id="cobalt" displayName="palette_extra_palette_cobalt" />
+      <ListOption id="orchid" displayName="palette_extra_palette_orchid" />
+    </ListConfiguration>
+    <ListConfiguration id="seconds_trail" displayName="seconds_trail" defaultValue="full">
+      <ListOption id="full" displayName="seconds_trail_full" />
+      <ListOption id="head" displayName="seconds_trail_head" />
+      <ListOption id="none" displayName="seconds_trail_none" />
+    </ListConfiguration>
+    <ListConfiguration id="rollover" displayName="rollover" defaultValue="flow">
+      <ListOption id="flow" displayName="rollover_flow" />
+      <ListOption id="reset" displayName="rollover_reset" />
+    </ListConfiguration>
+    <ListConfiguration id="ambient_ink" displayName="ambient_ink" defaultValue="normal">
+      <ListOption id="normal" displayName="ambient_ink_normal" icon="editor_aod_normal" />
+      <ListOption id="muted" displayName="ambient_ink_muted" icon="editor_aod_muted" />
+    </ListConfiguration>
+  </UserConfigurations>
+  <Scene backgroundColor="#000000">
+    <Group name="Oil dial" x="0" y="0" width="480" height="480" alpha="255">
+      <Variant mode="AMBIENT" target="alpha" value="0" duration="0.4" interpolation="EASE_IN_OUT" />
+      <Condition>
+        <Expressions>
+          <Expression name="v0">[CONFIGURATION.palette] == "c0"</Expression>
+          <Expression name="v1">[CONFIGURATION.palette] == "c1"</Expression>
+          <Expression name="v2">[CONFIGURATION.palette] == "c2"</Expression>
+          <Expression name="v3">[CONFIGURATION.palette] == "c3"</Expression>
+          <Expression name="v0_x_cobalt">[CONFIGURATION.palette] == "cobalt"</Expression>
+          <Expression name="v0_x_orchid">[CONFIGURATION.palette] == "orchid"</Expression>
+        </Expressions>
+        <Compare expression="v0">
+          <PartImage x="0" y="0" width="480" height="480">
+            <Image resource="dial_0" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v1">
+          <PartImage x="0" y="0" width="480" height="480">
+            <Image resource="dial_1" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v2">
+          <PartImage x="0" y="0" width="480" height="480">
+            <Image resource="dial_2" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v3">
+          <PartImage x="0" y="0" width="480" height="480">
+            <Image resource="dial_3" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v0_x_cobalt">
+          <PartImage x="0" y="0" width="480" height="480">
+            <Image resource="dial_0" />
+            <ImageFilters>
+              <HsbFilter hueRotate="155" saturate="1" brightness="1" />
+            </ImageFilters>
+          </PartImage>
+        </Compare>
+        <Compare expression="v0_x_orchid">
+          <PartImage x="0" y="0" width="480" height="480">
+            <Image resource="dial_0" />
+            <ImageFilters>
+              <HsbFilter hueRotate="290" saturate="1" brightness="1" />
+            </ImageFilters>
+          </PartImage>
+        </Compare>
+      </Condition>
+    </Group>
+    <Group name="Ambient dial" x="0" y="0" width="480" height="480" alpha="0">
+      <Variant mode="AMBIENT" target="alpha" value="255" duration="0.4" interpolation="EASE_IN_OUT" />
+      <Group name="Ambient dial ink" x="0" y="0" width="480" height="480" alpha="255">
+        <Transform target="alpha" value="[CONFIGURATION.ambient_ink] == &quot;muted&quot; ? 142 : 255" />
+        <PartImage x="0" y="0" width="480" height="480">
+          <Image resource="ambient_dial" />
+        </PartImage>
+      </Group>
+    </Group>
+    <ComplicationSlot x="268" y="114" width="112" height="48" slotId="101" name="data_upper_right" displayName="data_upper_right" isCustomizable="TRUE" supportedTypes="SHORT_TEXT RANGED_VALUE MONOCHROMATIC_IMAGE GOAL_PROGRESS EMPTY">
+      <BoundingRoundBox x="0" y="0" width="112" height="48" cornerRadius="24.0" />
+      <DefaultProviderPolicy defaultSystemProvider="EMPTY" defaultSystemProviderType="EMPTY" />
+      <Complication type="EMPTY" />
+      <Complication type="SHORT_TEXT">
+        <Group name="data_upper_right active" x="0" y="0" width="112" height="48" alpha="255">
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <PartDraw x="0" y="0" width="112" height="48">
+            <RoundRectangle x="1" y="1" width="110" height="46" cornerRadiusX="23.0" cornerRadiusY="23.0">
+              <Fill color="#E9111215" />
+              </RoundRectangle>
+          <RoundRectangle x="1" y="1" width="110" height="46" cornerRadiusX="23.0" cornerRadiusY="23.0">
+              <Stroke color="#82725A" thickness="1.2" />
+            </RoundRectangle>
+          </PartDraw>
+          <Condition>
+            <Expressions>
+              <Expression name="regular_icon">[COMPLICATION.MONOCHROMATIC_IMAGE] != null</Expression>
+              <Expression name="generic_icon">[COMPLICATION.MONOCHROMATIC_IMAGE] == null</Expression>
+            </Expressions>
+            <Compare expression="regular_icon">
+              <PartImage x="8" y="13" width="22" height="22" tintColor="#FFE9C1">
+                <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+              </PartImage>
+            </Compare>
+            <Compare expression="generic_icon">
+              <PartImage x="8" y="13" width="22" height="22" tintColor="#FFE9C1">
+                <Image resource="data_generic" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <PartText x="32" y="3" width="73" height="42">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+              <Font family="SYNC_TO_DEVICE" size="19" weight="BOLD" color="#FFF4D9">
+                <Template>%s<Parameter expression="[COMPLICATION.TEXT]" />
+                </Template>
+              </Font>
+            </Text>
+          </PartText>
+        </Group>
+        <Group name="data_upper_right AOD" x="0" y="0" width="112" height="48" alpha="0">
+          <Variant mode="AMBIENT" target="alpha" value="255" />
+          <PartDraw x="0" y="0" width="112" height="48">
+            <RoundRectangle x="1" y="1" width="110" height="46" cornerRadiusX="23.0" cornerRadiusY="23.0">
+              <Fill color="#000000" />
+              </RoundRectangle>
+          <RoundRectangle x="1" y="1" width="110" height="46" cornerRadiusX="23.0" cornerRadiusY="23.0">
+              <Stroke color="#705D3A" thickness="1.2" />
+            </RoundRectangle>
+          </PartDraw>
+          <Condition>
+            <Expressions>
+              <Expression name="ambient_icon">[COMPLICATION.MONOCHROMATIC_IMAGE_AMBIENT] != null</Expression>
+              <Expression name="regular_icon">[COMPLICATION.MONOCHROMATIC_IMAGE_AMBIENT] == null &amp;&amp; [COMPLICATION.MONOCHROMATIC_IMAGE] != null</Expression>
+              <Expression name="generic_icon">[COMPLICATION.MONOCHROMATIC_IMAGE_AMBIENT] == null &amp;&amp; [COMPLICATION.MONOCHROMATIC_IMAGE] == null</Expression>
+            </Expressions>
+            <Compare expression="ambient_icon">
+              <PartImage x="8" y="13" width="22" height="22" tintColor="#D19A54">
+                <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE_AMBIENT]" />
+              </PartImage>
+            </Compare>
+            <Compare expression="regular_icon">
+              <PartImage x="8" y="13" width="22" height="22" tintColor="#D19A54">
+                <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+              </PartImage>
+            </Compare>
+            <Compare expression="generic_icon">
+              <PartImage x="8" y="13" width="22" height="22" tintColor="#D19A54">
+                <Image resource="data_generic" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <PartText x="32" y="3" width="73" height="42">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+              <Font family="SYNC_TO_DEVICE" size="19" weight="BOLD" color="#D19A54">
+                <Template>%s<Parameter expression="[COMPLICATION.TEXT]" />
+                </Template>
+              </Font>
+            </Text>
+          </PartText>
+        </Group>
+      </Complication>
+      <Complication type="RANGED_VALUE">
+        <Group name="data_upper_right active" x="0" y="0" width="112" height="48" alpha="255">
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <PartDraw x="0" y="0" width="112" height="48">
+            <RoundRectangle x="1" y="1" width="110" height="46" cornerRadiusX="23.0" cornerRadiusY="23.0">
+              <Fill color="#E9111215" />
+              </RoundRectangle>
+          <RoundRectangle x="1" y="1" width="110" height="46" cornerRadiusX="23.0" cornerRadiusY="23.0">
+              <Stroke color="#82725A" thickness="1.2" />
+            </RoundRectangle>
+          </PartDraw>
+          <Condition>
+            <Expressions>
+              <Expression name="regular_icon">[COMPLICATION.MONOCHROMATIC_IMAGE] != null</Expression>
+              <Expression name="generic_icon">[COMPLICATION.MONOCHROMATIC_IMAGE] == null</Expression>
+            </Expressions>
+            <Compare expression="regular_icon">
+              <PartImage x="8" y="13" width="22" height="22" tintColor="#FFE9C1">
+                <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+              </PartImage>
+            </Compare>
+            <Compare expression="generic_icon">
+              <PartImage x="8" y="13" width="22" height="22" tintColor="#FFE9C1">
+                <Image resource="data_generic" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <PartText x="32" y="3" width="73" height="42">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+              <Font family="SYNC_TO_DEVICE" size="19" weight="BOLD" color="#FFF4D9">
+                <Template>%s<Parameter expression="[COMPLICATION.TEXT] != null &amp;&amp; [COMPLICATION.TEXT] != &quot;&quot; ? [COMPLICATION.TEXT] : numberFormat(&quot;0.#&quot;, [COMPLICATION.RANGED_VALUE_VALUE])" />
+                </Template>
+              </Font>
+            </Text>
+          </PartText>
+        </Group>
+        <Group name="data_upper_right AOD" x="0" y="0" width="112" height="48" alpha="0">
+          <Variant mode="AMBIENT" target="alpha" value="255" />
+          <PartDraw x="0" y="0" width="112" height="48">
+            <RoundRectangle x="1" y="1" width="110" height="46" cornerRadiusX="23.0" cornerRadiusY="23.0">
+              <Fill color="#000000" />
+              </RoundRectangle>
+          <RoundRectangle x="1" y="1" width="110" height="46" cornerRadiusX="23.0" cornerRadiusY="23.0">
+              <Stroke color="#705D3A" thickness="1.2" />
+            </RoundRectangle>
+          </PartDraw>
+          <Condition>
+            <Expressions>
+              <Expression name="ambient_icon">[COMPLICATION.MONOCHROMATIC_IMAGE_AMBIENT] != null</Expression>
+              <Expression name="regular_icon">[COMPLICATION.MONOCHROMATIC_IMAGE_AMBIENT] == null &amp;&amp; [COMPLICATION.MONOCHROMATIC_IMAGE] != null</Expression>
+              <Expression name="generic_icon">[COMPLICATION.MONOCHROMATIC_IMAGE_AMBIENT] == null &amp;&amp; [COMPLICATION.MONOCHROMATIC_IMAGE] == null</Expression>
+            </Expressions>
+            <Compare expression="ambient_icon">
+              <PartImage x="8" y="13" width="22" height="22" tintColor="#D19A54">
+                <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE_AMBIENT]" />
+              </PartImage>
+            </Compare>
+            <Compare expression="regular_icon">
+              <PartImage x="8" y="13" width="22" height="22" tintColor="#D19A54">
+                <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+              </PartImage>
+            </Compare>
+            <Compare expression="generic_icon">
+              <PartImage x="8" y="13" width="22" height="22" tintColor="#D19A54">
+                <Image resource="data_generic" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <PartText x="32" y="3" width="73" height="42">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+              <Font family="SYNC_TO_DEVICE" size="19" weight="BOLD" color="#D19A54">
+                <Template>%s<Parameter expression="[COMPLICATION.TEXT] != null &amp;&amp; [COMPLICATION.TEXT] != &quot;&quot; ? [COMPLICATION.TEXT] : numberFormat(&quot;0.#&quot;, [COMPLICATION.RANGED_VALUE_VALUE])" />
+                </Template>
+              </Font>
+            </Text>
+          </PartText>
+        </Group>
+      </Complication>
+      <Complication type="GOAL_PROGRESS">
+        <Group name="data_upper_right active" x="0" y="0" width="112" height="48" alpha="255">
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <PartDraw x="0" y="0" width="112" height="48">
+            <RoundRectangle x="1" y="1" width="110" height="46" cornerRadiusX="23.0" cornerRadiusY="23.0">
+              <Fill color="#E9111215" />
+              </RoundRectangle>
+          <RoundRectangle x="1" y="1" width="110" height="46" cornerRadiusX="23.0" cornerRadiusY="23.0">
+              <Stroke color="#82725A" thickness="1.2" />
+            </RoundRectangle>
+          </PartDraw>
+          <Condition>
+            <Expressions>
+              <Expression name="regular_icon">[COMPLICATION.MONOCHROMATIC_IMAGE] != null</Expression>
+              <Expression name="generic_icon">[COMPLICATION.MONOCHROMATIC_IMAGE] == null</Expression>
+            </Expressions>
+            <Compare expression="regular_icon">
+              <PartImage x="8" y="13" width="22" height="22" tintColor="#FFE9C1">
+                <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+              </PartImage>
+            </Compare>
+            <Compare expression="generic_icon">
+              <PartImage x="8" y="13" width="22" height="22" tintColor="#FFE9C1">
+                <Image resource="data_generic" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <PartText x="32" y="3" width="73" height="42">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+              <Font family="SYNC_TO_DEVICE" size="19" weight="BOLD" color="#FFF4D9">
+                <Template>%s<Parameter expression="[COMPLICATION.TEXT] != null &amp;&amp; [COMPLICATION.TEXT] != &quot;&quot; ? [COMPLICATION.TEXT] : numberFormat(&quot;0.#&quot;, [COMPLICATION.GOAL_PROGRESS_VALUE])" />
+                </Template>
+              </Font>
+            </Text>
+          </PartText>
+        </Group>
+        <Group name="data_upper_right AOD" x="0" y="0" width="112" height="48" alpha="0">
+          <Variant mode="AMBIENT" target="alpha" value="255" />
+          <PartDraw x="0" y="0" width="112" height="48">
+            <RoundRectangle x="1" y="1" width="110" height="46" cornerRadiusX="23.0" cornerRadiusY="23.0">
+              <Fill color="#000000" />
+              </RoundRectangle>
+          <RoundRectangle x="1" y="1" width="110" height="46" cornerRadiusX="23.0" cornerRadiusY="23.0">
+              <Stroke color="#705D3A" thickness="1.2" />
+            </RoundRectangle>
+          </PartDraw>
+          <Condition>
+            <Expressions>
+              <Expression name="ambient_icon">[COMPLICATION.MONOCHROMATIC_IMAGE_AMBIENT] != null</Expression>
+              <Expression name="regular_icon">[COMPLICATION.MONOCHROMATIC_IMAGE_AMBIENT] == null &amp;&amp; [COMPLICATION.MONOCHROMATIC_IMAGE] != null</Expression>
+              <Expression name="generic_icon">[COMPLICATION.MONOCHROMATIC_IMAGE_AMBIENT] == null &amp;&amp; [COMPLICATION.MONOCHROMATIC_IMAGE] == null</Expression>
+            </Expressions>
+            <Compare expression="ambient_icon">
+              <PartImage x="8" y="13" width="22" height="22" tintColor="#D19A54">
+                <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE_AMBIENT]" />
+              </PartImage>
+            </Compare>
+            <Compare expression="regular_icon">
+              <PartImage x="8" y="13" width="22" height="22" tintColor="#D19A54">
+                <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+              </PartImage>
+            </Compare>
+            <Compare expression="generic_icon">
+              <PartImage x="8" y="13" width="22" height="22" tintColor="#D19A54">
+                <Image resource="data_generic" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <PartText x="32" y="3" width="73" height="42">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+              <Font family="SYNC_TO_DEVICE" size="19" weight="BOLD" color="#D19A54">
+                <Template>%s<Parameter expression="[COMPLICATION.TEXT] != null &amp;&amp; [COMPLICATION.TEXT] != &quot;&quot; ? [COMPLICATION.TEXT] : numberFormat(&quot;0.#&quot;, [COMPLICATION.GOAL_PROGRESS_VALUE])" />
+                </Template>
+              </Font>
+            </Text>
+          </PartText>
+        </Group>
+      </Complication>
+      <Complication type="MONOCHROMATIC_IMAGE">
+        <Group name="data_upper_right active" x="0" y="0" width="112" height="48" alpha="255">
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <PartDraw x="0" y="0" width="112" height="48">
+            <RoundRectangle x="1" y="1" width="110" height="46" cornerRadiusX="23.0" cornerRadiusY="23.0">
+              <Fill color="#E9111215" />
+              </RoundRectangle>
+          <RoundRectangle x="1" y="1" width="110" height="46" cornerRadiusX="23.0" cornerRadiusY="23.0">
+              <Stroke color="#82725A" thickness="1.2" />
+            </RoundRectangle>
+          </PartDraw>
+          <Condition>
+            <Expressions>
+              <Expression name="regular_icon">[COMPLICATION.MONOCHROMATIC_IMAGE] != null</Expression>
+              <Expression name="generic_icon">[COMPLICATION.MONOCHROMATIC_IMAGE] == null</Expression>
+            </Expressions>
+            <Compare expression="regular_icon">
+              <PartImage x="41" y="9" width="30" height="30" tintColor="#FFE9C1">
+                <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+              </PartImage>
+            </Compare>
+            <Compare expression="generic_icon">
+              <PartImage x="41" y="9" width="30" height="30" tintColor="#FFE9C1">
+                <Image resource="data_generic" />
+              </PartImage>
+            </Compare>
+          </Condition>
+        </Group>
+        <Group name="data_upper_right AOD" x="0" y="0" width="112" height="48" alpha="0">
+          <Variant mode="AMBIENT" target="alpha" value="255" />
+          <PartDraw x="0" y="0" width="112" height="48">
+            <RoundRectangle x="1" y="1" width="110" height="46" cornerRadiusX="23.0" cornerRadiusY="23.0">
+              <Fill color="#000000" />
+              </RoundRectangle>
+          <RoundRectangle x="1" y="1" width="110" height="46" cornerRadiusX="23.0" cornerRadiusY="23.0">
+              <Stroke color="#705D3A" thickness="1.2" />
+            </RoundRectangle>
+          </PartDraw>
+          <Condition>
+            <Expressions>
+              <Expression name="ambient_icon">[COMPLICATION.MONOCHROMATIC_IMAGE_AMBIENT] != null</Expression>
+              <Expression name="regular_icon">[COMPLICATION.MONOCHROMATIC_IMAGE_AMBIENT] == null &amp;&amp; [COMPLICATION.MONOCHROMATIC_IMAGE] != null</Expression>
+              <Expression name="generic_icon">[COMPLICATION.MONOCHROMATIC_IMAGE_AMBIENT] == null &amp;&amp; [COMPLICATION.MONOCHROMATIC_IMAGE] == null</Expression>
+            </Expressions>
+            <Compare expression="ambient_icon">
+              <PartImage x="41" y="9" width="30" height="30" tintColor="#D19A54">
+                <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE_AMBIENT]" />
+              </PartImage>
+            </Compare>
+            <Compare expression="regular_icon">
+              <PartImage x="41" y="9" width="30" height="30" tintColor="#D19A54">
+                <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+              </PartImage>
+            </Compare>
+            <Compare expression="generic_icon">
+              <PartImage x="41" y="9" width="30" height="30" tintColor="#D19A54">
+                <Image resource="data_generic" />
+              </PartImage>
+            </Compare>
+          </Condition>
+        </Group>
+      </Complication>
+    </ComplicationSlot>
+    <ComplicationSlot x="100" y="318" width="112" height="48" slotId="102" name="data_lower_left" displayName="data_lower_left" isCustomizable="TRUE" supportedTypes="SHORT_TEXT RANGED_VALUE MONOCHROMATIC_IMAGE GOAL_PROGRESS EMPTY">
+      <BoundingRoundBox x="0" y="0" width="112" height="48" cornerRadius="24.0" />
+      <DefaultProviderPolicy defaultSystemProvider="EMPTY" defaultSystemProviderType="EMPTY" />
+      <Complication type="EMPTY" />
+      <Complication type="SHORT_TEXT">
+        <Group name="data_lower_left active" x="0" y="0" width="112" height="48" alpha="255">
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <PartDraw x="0" y="0" width="112" height="48">
+            <RoundRectangle x="1" y="1" width="110" height="46" cornerRadiusX="23.0" cornerRadiusY="23.0">
+              <Fill color="#E9111215" />
+              </RoundRectangle>
+          <RoundRectangle x="1" y="1" width="110" height="46" cornerRadiusX="23.0" cornerRadiusY="23.0">
+              <Stroke color="#82725A" thickness="1.2" />
+            </RoundRectangle>
+          </PartDraw>
+          <Condition>
+            <Expressions>
+              <Expression name="regular_icon">[COMPLICATION.MONOCHROMATIC_IMAGE] != null</Expression>
+              <Expression name="generic_icon">[COMPLICATION.MONOCHROMATIC_IMAGE] == null</Expression>
+            </Expressions>
+            <Compare expression="regular_icon">
+              <PartImage x="8" y="13" width="22" height="22" tintColor="#FFE9C1">
+                <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+              </PartImage>
+            </Compare>
+            <Compare expression="generic_icon">
+              <PartImage x="8" y="13" width="22" height="22" tintColor="#FFE9C1">
+                <Image resource="data_generic" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <PartText x="32" y="3" width="73" height="42">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+              <Font family="SYNC_TO_DEVICE" size="19" weight="BOLD" color="#FFF4D9">
+                <Template>%s<Parameter expression="[COMPLICATION.TEXT]" />
+                </Template>
+              </Font>
+            </Text>
+          </PartText>
+        </Group>
+        <Group name="data_lower_left AOD" x="0" y="0" width="112" height="48" alpha="0">
+          <Variant mode="AMBIENT" target="alpha" value="255" />
+          <PartDraw x="0" y="0" width="112" height="48">
+            <RoundRectangle x="1" y="1" width="110" height="46" cornerRadiusX="23.0" cornerRadiusY="23.0">
+              <Fill color="#000000" />
+              </RoundRectangle>
+          <RoundRectangle x="1" y="1" width="110" height="46" cornerRadiusX="23.0" cornerRadiusY="23.0">
+              <Stroke color="#705D3A" thickness="1.2" />
+            </RoundRectangle>
+          </PartDraw>
+          <Condition>
+            <Expressions>
+              <Expression name="ambient_icon">[COMPLICATION.MONOCHROMATIC_IMAGE_AMBIENT] != null</Expression>
+              <Expression name="regular_icon">[COMPLICATION.MONOCHROMATIC_IMAGE_AMBIENT] == null &amp;&amp; [COMPLICATION.MONOCHROMATIC_IMAGE] != null</Expression>
+              <Expression name="generic_icon">[COMPLICATION.MONOCHROMATIC_IMAGE_AMBIENT] == null &amp;&amp; [COMPLICATION.MONOCHROMATIC_IMAGE] == null</Expression>
+            </Expressions>
+            <Compare expression="ambient_icon">
+              <PartImage x="8" y="13" width="22" height="22" tintColor="#D19A54">
+                <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE_AMBIENT]" />
+              </PartImage>
+            </Compare>
+            <Compare expression="regular_icon">
+              <PartImage x="8" y="13" width="22" height="22" tintColor="#D19A54">
+                <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+              </PartImage>
+            </Compare>
+            <Compare expression="generic_icon">
+              <PartImage x="8" y="13" width="22" height="22" tintColor="#D19A54">
+                <Image resource="data_generic" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <PartText x="32" y="3" width="73" height="42">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+              <Font family="SYNC_TO_DEVICE" size="19" weight="BOLD" color="#D19A54">
+                <Template>%s<Parameter expression="[COMPLICATION.TEXT]" />
+                </Template>
+              </Font>
+            </Text>
+          </PartText>
+        </Group>
+      </Complication>
+      <Complication type="RANGED_VALUE">
+        <Group name="data_lower_left active" x="0" y="0" width="112" height="48" alpha="255">
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <PartDraw x="0" y="0" width="112" height="48">
+            <RoundRectangle x="1" y="1" width="110" height="46" cornerRadiusX="23.0" cornerRadiusY="23.0">
+              <Fill color="#E9111215" />
+              </RoundRectangle>
+          <RoundRectangle x="1" y="1" width="110" height="46" cornerRadiusX="23.0" cornerRadiusY="23.0">
+              <Stroke color="#82725A" thickness="1.2" />
+            </RoundRectangle>
+          </PartDraw>
+          <Condition>
+            <Expressions>
+              <Expression name="regular_icon">[COMPLICATION.MONOCHROMATIC_IMAGE] != null</Expression>
+              <Expression name="generic_icon">[COMPLICATION.MONOCHROMATIC_IMAGE] == null</Expression>
+            </Expressions>
+            <Compare expression="regular_icon">
+              <PartImage x="8" y="13" width="22" height="22" tintColor="#FFE9C1">
+                <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+              </PartImage>
+            </Compare>
+            <Compare expression="generic_icon">
+              <PartImage x="8" y="13" width="22" height="22" tintColor="#FFE9C1">
+                <Image resource="data_generic" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <PartText x="32" y="3" width="73" height="42">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+              <Font family="SYNC_TO_DEVICE" size="19" weight="BOLD" color="#FFF4D9">
+                <Template>%s<Parameter expression="[COMPLICATION.TEXT] != null &amp;&amp; [COMPLICATION.TEXT] != &quot;&quot; ? [COMPLICATION.TEXT] : numberFormat(&quot;0.#&quot;, [COMPLICATION.RANGED_VALUE_VALUE])" />
+                </Template>
+              </Font>
+            </Text>
+          </PartText>
+        </Group>
+        <Group name="data_lower_left AOD" x="0" y="0" width="112" height="48" alpha="0">
+          <Variant mode="AMBIENT" target="alpha" value="255" />
+          <PartDraw x="0" y="0" width="112" height="48">
+            <RoundRectangle x="1" y="1" width="110" height="46" cornerRadiusX="23.0" cornerRadiusY="23.0">
+              <Fill color="#000000" />
+              </RoundRectangle>
+          <RoundRectangle x="1" y="1" width="110" height="46" cornerRadiusX="23.0" cornerRadiusY="23.0">
+              <Stroke color="#705D3A" thickness="1.2" />
+            </RoundRectangle>
+          </PartDraw>
+          <Condition>
+            <Expressions>
+              <Expression name="ambient_icon">[COMPLICATION.MONOCHROMATIC_IMAGE_AMBIENT] != null</Expression>
+              <Expression name="regular_icon">[COMPLICATION.MONOCHROMATIC_IMAGE_AMBIENT] == null &amp;&amp; [COMPLICATION.MONOCHROMATIC_IMAGE] != null</Expression>
+              <Expression name="generic_icon">[COMPLICATION.MONOCHROMATIC_IMAGE_AMBIENT] == null &amp;&amp; [COMPLICATION.MONOCHROMATIC_IMAGE] == null</Expression>
+            </Expressions>
+            <Compare expression="ambient_icon">
+              <PartImage x="8" y="13" width="22" height="22" tintColor="#D19A54">
+                <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE_AMBIENT]" />
+              </PartImage>
+            </Compare>
+            <Compare expression="regular_icon">
+              <PartImage x="8" y="13" width="22" height="22" tintColor="#D19A54">
+                <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+              </PartImage>
+            </Compare>
+            <Compare expression="generic_icon">
+              <PartImage x="8" y="13" width="22" height="22" tintColor="#D19A54">
+                <Image resource="data_generic" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <PartText x="32" y="3" width="73" height="42">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+              <Font family="SYNC_TO_DEVICE" size="19" weight="BOLD" color="#D19A54">
+                <Template>%s<Parameter expression="[COMPLICATION.TEXT] != null &amp;&amp; [COMPLICATION.TEXT] != &quot;&quot; ? [COMPLICATION.TEXT] : numberFormat(&quot;0.#&quot;, [COMPLICATION.RANGED_VALUE_VALUE])" />
+                </Template>
+              </Font>
+            </Text>
+          </PartText>
+        </Group>
+      </Complication>
+      <Complication type="GOAL_PROGRESS">
+        <Group name="data_lower_left active" x="0" y="0" width="112" height="48" alpha="255">
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <PartDraw x="0" y="0" width="112" height="48">
+            <RoundRectangle x="1" y="1" width="110" height="46" cornerRadiusX="23.0" cornerRadiusY="23.0">
+              <Fill color="#E9111215" />
+              </RoundRectangle>
+          <RoundRectangle x="1" y="1" width="110" height="46" cornerRadiusX="23.0" cornerRadiusY="23.0">
+              <Stroke color="#82725A" thickness="1.2" />
+            </RoundRectangle>
+          </PartDraw>
+          <Condition>
+            <Expressions>
+              <Expression name="regular_icon">[COMPLICATION.MONOCHROMATIC_IMAGE] != null</Expression>
+              <Expression name="generic_icon">[COMPLICATION.MONOCHROMATIC_IMAGE] == null</Expression>
+            </Expressions>
+            <Compare expression="regular_icon">
+              <PartImage x="8" y="13" width="22" height="22" tintColor="#FFE9C1">
+                <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+              </PartImage>
+            </Compare>
+            <Compare expression="generic_icon">
+              <PartImage x="8" y="13" width="22" height="22" tintColor="#FFE9C1">
+                <Image resource="data_generic" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <PartText x="32" y="3" width="73" height="42">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+              <Font family="SYNC_TO_DEVICE" size="19" weight="BOLD" color="#FFF4D9">
+                <Template>%s<Parameter expression="[COMPLICATION.TEXT] != null &amp;&amp; [COMPLICATION.TEXT] != &quot;&quot; ? [COMPLICATION.TEXT] : numberFormat(&quot;0.#&quot;, [COMPLICATION.GOAL_PROGRESS_VALUE])" />
+                </Template>
+              </Font>
+            </Text>
+          </PartText>
+        </Group>
+        <Group name="data_lower_left AOD" x="0" y="0" width="112" height="48" alpha="0">
+          <Variant mode="AMBIENT" target="alpha" value="255" />
+          <PartDraw x="0" y="0" width="112" height="48">
+            <RoundRectangle x="1" y="1" width="110" height="46" cornerRadiusX="23.0" cornerRadiusY="23.0">
+              <Fill color="#000000" />
+              </RoundRectangle>
+          <RoundRectangle x="1" y="1" width="110" height="46" cornerRadiusX="23.0" cornerRadiusY="23.0">
+              <Stroke color="#705D3A" thickness="1.2" />
+            </RoundRectangle>
+          </PartDraw>
+          <Condition>
+            <Expressions>
+              <Expression name="ambient_icon">[COMPLICATION.MONOCHROMATIC_IMAGE_AMBIENT] != null</Expression>
+              <Expression name="regular_icon">[COMPLICATION.MONOCHROMATIC_IMAGE_AMBIENT] == null &amp;&amp; [COMPLICATION.MONOCHROMATIC_IMAGE] != null</Expression>
+              <Expression name="generic_icon">[COMPLICATION.MONOCHROMATIC_IMAGE_AMBIENT] == null &amp;&amp; [COMPLICATION.MONOCHROMATIC_IMAGE] == null</Expression>
+            </Expressions>
+            <Compare expression="ambient_icon">
+              <PartImage x="8" y="13" width="22" height="22" tintColor="#D19A54">
+                <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE_AMBIENT]" />
+              </PartImage>
+            </Compare>
+            <Compare expression="regular_icon">
+              <PartImage x="8" y="13" width="22" height="22" tintColor="#D19A54">
+                <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+              </PartImage>
+            </Compare>
+            <Compare expression="generic_icon">
+              <PartImage x="8" y="13" width="22" height="22" tintColor="#D19A54">
+                <Image resource="data_generic" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <PartText x="32" y="3" width="73" height="42">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+              <Font family="SYNC_TO_DEVICE" size="19" weight="BOLD" color="#D19A54">
+                <Template>%s<Parameter expression="[COMPLICATION.TEXT] != null &amp;&amp; [COMPLICATION.TEXT] != &quot;&quot; ? [COMPLICATION.TEXT] : numberFormat(&quot;0.#&quot;, [COMPLICATION.GOAL_PROGRESS_VALUE])" />
+                </Template>
+              </Font>
+            </Text>
+          </PartText>
+        </Group>
+      </Complication>
+      <Complication type="MONOCHROMATIC_IMAGE">
+        <Group name="data_lower_left active" x="0" y="0" width="112" height="48" alpha="255">
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <PartDraw x="0" y="0" width="112" height="48">
+            <RoundRectangle x="1" y="1" width="110" height="46" cornerRadiusX="23.0" cornerRadiusY="23.0">
+              <Fill color="#E9111215" />
+              </RoundRectangle>
+          <RoundRectangle x="1" y="1" width="110" height="46" cornerRadiusX="23.0" cornerRadiusY="23.0">
+              <Stroke color="#82725A" thickness="1.2" />
+            </RoundRectangle>
+          </PartDraw>
+          <Condition>
+            <Expressions>
+              <Expression name="regular_icon">[COMPLICATION.MONOCHROMATIC_IMAGE] != null</Expression>
+              <Expression name="generic_icon">[COMPLICATION.MONOCHROMATIC_IMAGE] == null</Expression>
+            </Expressions>
+            <Compare expression="regular_icon">
+              <PartImage x="41" y="9" width="30" height="30" tintColor="#FFE9C1">
+                <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+              </PartImage>
+            </Compare>
+            <Compare expression="generic_icon">
+              <PartImage x="41" y="9" width="30" height="30" tintColor="#FFE9C1">
+                <Image resource="data_generic" />
+              </PartImage>
+            </Compare>
+          </Condition>
+        </Group>
+        <Group name="data_lower_left AOD" x="0" y="0" width="112" height="48" alpha="0">
+          <Variant mode="AMBIENT" target="alpha" value="255" />
+          <PartDraw x="0" y="0" width="112" height="48">
+            <RoundRectangle x="1" y="1" width="110" height="46" cornerRadiusX="23.0" cornerRadiusY="23.0">
+              <Fill color="#000000" />
+              </RoundRectangle>
+          <RoundRectangle x="1" y="1" width="110" height="46" cornerRadiusX="23.0" cornerRadiusY="23.0">
+              <Stroke color="#705D3A" thickness="1.2" />
+            </RoundRectangle>
+          </PartDraw>
+          <Condition>
+            <Expressions>
+              <Expression name="ambient_icon">[COMPLICATION.MONOCHROMATIC_IMAGE_AMBIENT] != null</Expression>
+              <Expression name="regular_icon">[COMPLICATION.MONOCHROMATIC_IMAGE_AMBIENT] == null &amp;&amp; [COMPLICATION.MONOCHROMATIC_IMAGE] != null</Expression>
+              <Expression name="generic_icon">[COMPLICATION.MONOCHROMATIC_IMAGE_AMBIENT] == null &amp;&amp; [COMPLICATION.MONOCHROMATIC_IMAGE] == null</Expression>
+            </Expressions>
+            <Compare expression="ambient_icon">
+              <PartImage x="41" y="9" width="30" height="30" tintColor="#D19A54">
+                <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE_AMBIENT]" />
+              </PartImage>
+            </Compare>
+            <Compare expression="regular_icon">
+              <PartImage x="41" y="9" width="30" height="30" tintColor="#D19A54">
+                <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+              </PartImage>
+            </Compare>
+            <Compare expression="generic_icon">
+              <PartImage x="41" y="9" width="30" height="30" tintColor="#D19A54">
+                <Image resource="data_generic" />
+              </PartImage>
+            </Compare>
+          </Condition>
+        </Group>
+      </Complication>
+    </ComplicationSlot>
+    <Group name="Oil foreground" x="0" y="0" width="480" height="480" alpha="255">
+      <Variant mode="AMBIENT" target="alpha" value="0" duration="0.4" interpolation="EASE_IN_OUT" />
+      <Group name="Hour" x="0" y="0" width="480" height="480" alpha="255">
+        <Transform target="angle" value="[HOUR_0_11] * 30 + [MINUTE] * 0.5">
+          <Animation duration="0.5" interpolation="EASE_IN_OUT" fps="15" angleDirection="CLOCKWISE" />
+        </Transform>
+        <PartImage x="0" y="0" width="480" height="480">
+          <Image resource="hour" />
+        </PartImage>
+      </Group>
+      <Group name="Minute" x="0" y="0" width="480" height="480" alpha="255">
+        <Transform target="angle" value="[MINUTE] * 6">
+          <Animation duration="0.5" interpolation="EASE_IN_OUT" fps="15" angleDirection="CLOCKWISE" />
+        </Transform>
+        <PartImage x="0" y="0" width="480" height="480">
+          <Image resource="minute" />
+        </PartImage>
+      </Group>
+      <Group name="Merged ferrofluid pool" x="0" y="0" width="480" height="480" alpha="255">
+        <Transform target="angle" value="[HOUR_0_11] * 30 + [MINUTE] * 0.5">
+          <Animation duration="0.5" interpolation="EASE_IN_OUT" fps="15" angleDirection="CLOCKWISE" />
+        </Transform>
+        <Condition>
+          <Expressions>
+            <Expression name="p0">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 0</Expression>
+            <Expression name="p1">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 1</Expression>
+            <Expression name="p2">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 2</Expression>
+            <Expression name="p3">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 3</Expression>
+            <Expression name="p4">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 4</Expression>
+            <Expression name="p5">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 5</Expression>
+            <Expression name="p6">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 6</Expression>
+            <Expression name="p7">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 7</Expression>
+            <Expression name="p8">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 8</Expression>
+            <Expression name="p9">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 9</Expression>
+            <Expression name="p10">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 10</Expression>
+            <Expression name="p11">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 11</Expression>
+            <Expression name="p12">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 12</Expression>
+            <Expression name="p13">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 13</Expression>
+            <Expression name="p14">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 14</Expression>
+            <Expression name="p15">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 15</Expression>
+            <Expression name="p16">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 16</Expression>
+            <Expression name="p17">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 17</Expression>
+            <Expression name="p18">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 18</Expression>
+            <Expression name="p19">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 19</Expression>
+            <Expression name="p20">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 20</Expression>
+            <Expression name="p21">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 21</Expression>
+            <Expression name="p22">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 22</Expression>
+            <Expression name="p23">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 23</Expression>
+            <Expression name="p24">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 24</Expression>
+            <Expression name="p25">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 25</Expression>
+            <Expression name="p26">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 26</Expression>
+            <Expression name="p27">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 27</Expression>
+            <Expression name="p28">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 28</Expression>
+            <Expression name="p29">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 29</Expression>
+            <Expression name="p30">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 30</Expression>
+            <Expression name="p31">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 31</Expression>
+            <Expression name="p32">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 32</Expression>
+            <Expression name="p33">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 33</Expression>
+            <Expression name="p34">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 34</Expression>
+            <Expression name="p35">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 35</Expression>
+            <Expression name="p36">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 36</Expression>
+            <Expression name="p37">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 37</Expression>
+            <Expression name="p38">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 38</Expression>
+            <Expression name="p39">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 39</Expression>
+            <Expression name="p40">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 40</Expression>
+            <Expression name="p41">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 41</Expression>
+            <Expression name="p42">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 42</Expression>
+            <Expression name="p43">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 43</Expression>
+            <Expression name="p44">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 44</Expression>
+            <Expression name="p45">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 45</Expression>
+            <Expression name="p46">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 46</Expression>
+            <Expression name="p47">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 47</Expression>
+            <Expression name="p48">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 48</Expression>
+            <Expression name="p49">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 49</Expression>
+            <Expression name="p50">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 50</Expression>
+            <Expression name="p51">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 51</Expression>
+            <Expression name="p52">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 52</Expression>
+            <Expression name="p53">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 53</Expression>
+            <Expression name="p54">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 54</Expression>
+            <Expression name="p55">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 55</Expression>
+            <Expression name="p56">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 56</Expression>
+            <Expression name="p57">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 57</Expression>
+            <Expression name="p58">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 58</Expression>
+            <Expression name="p59">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 59</Expression>
+            <Expression name="p60">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 60</Expression>
+            <Expression name="p61">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 61</Expression>
+            <Expression name="p62">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 62</Expression>
+            <Expression name="p63">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 63</Expression>
+            <Expression name="p64">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 64</Expression>
+            <Expression name="p65">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 65</Expression>
+            <Expression name="p66">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 66</Expression>
+            <Expression name="p67">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 67</Expression>
+            <Expression name="p68">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 68</Expression>
+            <Expression name="p69">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 69</Expression>
+            <Expression name="p70">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 70</Expression>
+            <Expression name="p71">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 71</Expression>
+          </Expressions>
+          <Compare expression="p0">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_0" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p1">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_1" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p2">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_2" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p3">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_3" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p4">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_4" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p5">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_5" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p6">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_6" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p7">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_7" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p8">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_8" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p9">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_9" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p10">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_10" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p11">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_11" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p12">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_12" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p13">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_13" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p14">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_14" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p15">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_15" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p16">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_16" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p17">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_17" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p18">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_18" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p19">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_19" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p20">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_20" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p21">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_21" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p22">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_22" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p23">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_23" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p24">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_24" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p25">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_25" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p26">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_26" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p27">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_27" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p28">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_28" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p29">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_29" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p30">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_30" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p31">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_31" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p32">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_32" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p33">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_33" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p34">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_34" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p35">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_35" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p36">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_36" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p37">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_37" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p38">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_38" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p39">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_39" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p40">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_40" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p41">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_41" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p42">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_42" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p43">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_43" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p44">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_44" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p45">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_45" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p46">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_46" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p47">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_47" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p48">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_48" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p49">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_49" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p50">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_50" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p51">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_51" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p52">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_52" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p53">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_53" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p54">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_54" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p55">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_55" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p56">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_56" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p57">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_57" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p58">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_58" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p59">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_59" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p60">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_60" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p61">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_61" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p62">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_62" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p63">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_63" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p64">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_64" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p65">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_65" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p66">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_66" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p67">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_67" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p68">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_68" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p69">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_69" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p70">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_70" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p71">
+            <PartImage x="164" y="164" width="152" height="152">
+              <Image resource="pool_71" />
+            </PartImage>
+          </Compare>
+        </Condition>
+      </Group>
+      <Group name="Seconds accumulation" x="0" y="0" width="480" height="480" alpha="255">
+        <Transform target="alpha" value="[CONFIGURATION.seconds_trail] == &quot;full&quot; ? 255 : 0" />
+        <PartImage x="251" y="11" width="24" height="24">
+          <Image resource="bead" />
+          <Transform target="x" value="240 + (0.10452846) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (-0.99452190) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 1 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="273" y="15" width="24" height="24">
+          <Image resource="bead" />
+          <Transform target="x" value="240 + (0.20791169) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (-0.97814760) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 2 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="295" y="21" width="24" height="24">
+          <Image resource="bead" />
+          <Transform target="x" value="240 + (0.30901699) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (-0.95105652) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 3 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="317" y="29" width="24" height="24">
+          <Image resource="bead" />
+          <Transform target="x" value="240 + (0.40673664) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (-0.91354546) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 4 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="334" y="36" width="30" height="30">
+          <Image resource="bead_large" />
+          <Transform target="x" value="240 + (0.50000000) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 15.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (-0.86602540) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 15.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 5 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="356" y="52" width="24" height="24">
+          <Image resource="bead" />
+          <Transform target="x" value="240 + (0.58778525) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (-0.80901699) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 6 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="374" y="66" width="24" height="24">
+          <Image resource="bead" />
+          <Transform target="x" value="240 + (0.66913061) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (-0.74314483) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 7 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="390" y="82" width="24" height="24">
+          <Image resource="bead" />
+          <Transform target="x" value="240 + (0.74314483) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (-0.66913061) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 8 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="404" y="100" width="24" height="24">
+          <Image resource="bead" />
+          <Transform target="x" value="240 + (0.80901699) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (-0.58778525) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 9 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="414" y="116" width="30" height="30">
+          <Image resource="bead_large" />
+          <Transform target="x" value="240 + (0.86602540) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 15.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (-0.50000000) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 15.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 10 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="427" y="139" width="24" height="24">
+          <Image resource="bead" />
+          <Transform target="x" value="240 + (0.91354546) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (-0.40673664) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 11 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="435" y="161" width="24" height="24">
+          <Image resource="bead" />
+          <Transform target="x" value="240 + (0.95105652) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (-0.30901699) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 12 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="441" y="183" width="24" height="24">
+          <Image resource="bead" />
+          <Transform target="x" value="240 + (0.97814760) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (-0.20791169) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 13 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="445" y="205" width="24" height="24">
+          <Image resource="bead" />
+          <Transform target="x" value="240 + (0.99452190) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (-0.10452846) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 14 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="443" y="225" width="30" height="30">
+          <Image resource="bead_large" />
+          <Transform target="x" value="240 + (1.00000000) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 15.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (-0.00000000) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 15.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 15 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="445" y="251" width="24" height="24">
+          <Image resource="bead" />
+          <Transform target="x" value="240 + (0.99452190) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (0.10452846) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 16 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="441" y="273" width="24" height="24">
+          <Image resource="bead" />
+          <Transform target="x" value="240 + (0.97814760) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (0.20791169) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 17 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="435" y="295" width="24" height="24">
+          <Image resource="bead" />
+          <Transform target="x" value="240 + (0.95105652) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (0.30901699) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 18 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="427" y="317" width="24" height="24">
+          <Image resource="bead" />
+          <Transform target="x" value="240 + (0.91354546) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (0.40673664) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 19 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="414" y="334" width="30" height="30">
+          <Image resource="bead_large" />
+          <Transform target="x" value="240 + (0.86602540) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 15.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (0.50000000) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 15.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 20 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="404" y="356" width="24" height="24">
+          <Image resource="bead" />
+          <Transform target="x" value="240 + (0.80901699) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (0.58778525) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 21 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="390" y="374" width="24" height="24">
+          <Image resource="bead" />
+          <Transform target="x" value="240 + (0.74314483) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (0.66913061) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 22 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="374" y="390" width="24" height="24">
+          <Image resource="bead" />
+          <Transform target="x" value="240 + (0.66913061) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (0.74314483) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 23 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="356" y="404" width="24" height="24">
+          <Image resource="bead" />
+          <Transform target="x" value="240 + (0.58778525) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (0.80901699) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 24 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="334" y="414" width="30" height="30">
+          <Image resource="bead_large" />
+          <Transform target="x" value="240 + (0.50000000) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 15.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (0.86602540) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 15.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 25 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="317" y="427" width="24" height="24">
+          <Image resource="bead" />
+          <Transform target="x" value="240 + (0.40673664) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (0.91354546) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 26 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="295" y="435" width="24" height="24">
+          <Image resource="bead" />
+          <Transform target="x" value="240 + (0.30901699) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (0.95105652) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 27 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="273" y="441" width="24" height="24">
+          <Image resource="bead" />
+          <Transform target="x" value="240 + (0.20791169) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (0.97814760) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 28 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="251" y="445" width="24" height="24">
+          <Image resource="bead" />
+          <Transform target="x" value="240 + (0.10452846) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (0.99452190) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 29 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="225" y="443" width="30" height="30">
+          <Image resource="bead_large" />
+          <Transform target="x" value="240 + (0.00000000) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 15.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (1.00000000) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 15.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 30 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="205" y="445" width="24" height="24">
+          <Image resource="bead" />
+          <Transform target="x" value="240 + (-0.10452846) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (0.99452190) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 31 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="183" y="441" width="24" height="24">
+          <Image resource="bead" />
+          <Transform target="x" value="240 + (-0.20791169) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (0.97814760) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 32 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="161" y="435" width="24" height="24">
+          <Image resource="bead" />
+          <Transform target="x" value="240 + (-0.30901699) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (0.95105652) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 33 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="139" y="427" width="24" height="24">
+          <Image resource="bead" />
+          <Transform target="x" value="240 + (-0.40673664) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (0.91354546) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 34 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="116" y="414" width="30" height="30">
+          <Image resource="bead_large" />
+          <Transform target="x" value="240 + (-0.50000000) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 15.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (0.86602540) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 15.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 35 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="100" y="404" width="24" height="24">
+          <Image resource="bead" />
+          <Transform target="x" value="240 + (-0.58778525) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (0.80901699) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 36 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="82" y="390" width="24" height="24">
+          <Image resource="bead" />
+          <Transform target="x" value="240 + (-0.66913061) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (0.74314483) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 37 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="66" y="374" width="24" height="24">
+          <Image resource="bead" />
+          <Transform target="x" value="240 + (-0.74314483) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (0.66913061) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 38 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="52" y="356" width="24" height="24">
+          <Image resource="bead" />
+          <Transform target="x" value="240 + (-0.80901699) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (0.58778525) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 39 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="36" y="334" width="30" height="30">
+          <Image resource="bead_large" />
+          <Transform target="x" value="240 + (-0.86602540) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 15.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (0.50000000) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 15.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 40 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="29" y="317" width="24" height="24">
+          <Image resource="bead" />
+          <Transform target="x" value="240 + (-0.91354546) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (0.40673664) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 41 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="21" y="295" width="24" height="24">
+          <Image resource="bead" />
+          <Transform target="x" value="240 + (-0.95105652) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (0.30901699) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 42 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="15" y="273" width="24" height="24">
+          <Image resource="bead" />
+          <Transform target="x" value="240 + (-0.97814760) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (0.20791169) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 43 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="11" y="251" width="24" height="24">
+          <Image resource="bead" />
+          <Transform target="x" value="240 + (-0.99452190) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (0.10452846) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 44 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="7" y="225" width="30" height="30">
+          <Image resource="bead_large" />
+          <Transform target="x" value="240 + (-1.00000000) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 15.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (0.00000000) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 15.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 45 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="11" y="205" width="24" height="24">
+          <Image resource="bead" />
+          <Transform target="x" value="240 + (-0.99452190) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (-0.10452846) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 46 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="15" y="183" width="24" height="24">
+          <Image resource="bead" />
+          <Transform target="x" value="240 + (-0.97814760) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (-0.20791169) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 47 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="21" y="161" width="24" height="24">
+          <Image resource="bead" />
+          <Transform target="x" value="240 + (-0.95105652) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (-0.30901699) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 48 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="29" y="139" width="24" height="24">
+          <Image resource="bead" />
+          <Transform target="x" value="240 + (-0.91354546) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (-0.40673664) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 49 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="36" y="116" width="30" height="30">
+          <Image resource="bead_large" />
+          <Transform target="x" value="240 + (-0.86602540) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 15.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (-0.50000000) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 15.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 50 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="52" y="100" width="24" height="24">
+          <Image resource="bead" />
+          <Transform target="x" value="240 + (-0.80901699) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (-0.58778525) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 51 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="66" y="82" width="24" height="24">
+          <Image resource="bead" />
+          <Transform target="x" value="240 + (-0.74314483) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (-0.66913061) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 52 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="82" y="66" width="24" height="24">
+          <Image resource="bead" />
+          <Transform target="x" value="240 + (-0.66913061) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (-0.74314483) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 53 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="100" y="52" width="24" height="24">
+          <Image resource="bead" />
+          <Transform target="x" value="240 + (-0.58778525) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (-0.80901699) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 54 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="116" y="36" width="30" height="30">
+          <Image resource="bead_large" />
+          <Transform target="x" value="240 + (-0.50000000) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 15.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (-0.86602540) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 15.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 55 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="139" y="29" width="24" height="24">
+          <Image resource="bead" />
+          <Transform target="x" value="240 + (-0.40673664) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (-0.91354546) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 56 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="161" y="21" width="24" height="24">
+          <Image resource="bead" />
+          <Transform target="x" value="240 + (-0.30901699) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (-0.95105652) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 57 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="183" y="15" width="24" height="24">
+          <Image resource="bead" />
+          <Transform target="x" value="240 + (-0.20791169) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (-0.97814760) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 58 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="205" y="11" width="24" height="24">
+          <Image resource="bead" />
+          <Transform target="x" value="240 + (-0.10452846) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (-0.99452190) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 12.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 59 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+        <PartImage x="225" y="7" width="30" height="30">
+          <Image resource="bead_large" />
+          <Transform target="x" value="240 + (-0.00000000) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 15.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="y" value="240 + (-1.00000000) * ([SECOND] == 0 &amp;&amp; [CONFIGURATION.rollover] == &quot;flow&quot; ? 23 : 218) - 15.0">
+            <Animation duration="0.58" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+          <Transform target="alpha" value="[SECOND] &gt;= 60 ? 255 : 0">
+            <Animation duration="0.68" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+      </Group>
+      <Group name="Leading second" x="0" y="0" width="480" height="480" alpha="255">
+        <Transform target="alpha" value="[CONFIGURATION.seconds_trail] == &quot;none&quot; ? 0 : 255" />
+        <Transform target="angle" value="[SECOND] * 6">
+          <Animation duration="0.72" interpolation="EASE_IN_OUT" fps="15" angleDirection="CLOCKWISE" />
+        </Transform>
+        <PartImage x="219" y="1" width="42" height="42">
+          <Image resource="bead_head" />
+          <Transform target="alpha" value="[SECOND] == 0 ? 0 : 255">
+            <Animation duration="0.32" interpolation="EASE_IN_OUT" fps="15" />
+          </Transform>
+        </PartImage>
+      </Group>
+    </Group>
+    <Group name="Ambient hands" x="0" y="0" width="480" height="480" alpha="0">
+      <Variant mode="AMBIENT" target="alpha" value="255" duration="0.4" interpolation="EASE_IN_OUT" />
+      <Group name="Ambient hand ink" x="0" y="0" width="480" height="480" alpha="255">
+        <Transform target="alpha" value="[CONFIGURATION.ambient_ink] == &quot;muted&quot; ? 142 : 255" />
+        <Group name="Hour" x="0" y="0" width="480" height="480" alpha="255">
+          <Transform target="angle" value="[HOUR_0_11] * 30 + [MINUTE] * 0.5" />
+          <PartImage x="0" y="0" width="480" height="480">
+            <Image resource="ambient_hour" />
+          </PartImage>
+        </Group>
+        <Group name="Minute" x="0" y="0" width="480" height="480" alpha="255">
+          <Transform target="angle" value="[MINUTE] * 6" />
+          <PartImage x="0" y="0" width="480" height="480">
+            <Image resource="ambient_minute" />
+          </PartImage>
+        </Group>
+        <Group name="Merged ferrofluid pool" x="0" y="0" width="480" height="480" alpha="255">
+          <Transform target="angle" value="[HOUR_0_11] * 30 + [MINUTE] * 0.5" />
+          <Condition>
+            <Expressions>
+              <Expression name="p0">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 0</Expression>
+              <Expression name="p1">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 1</Expression>
+              <Expression name="p2">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 2</Expression>
+              <Expression name="p3">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 3</Expression>
+              <Expression name="p4">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 4</Expression>
+              <Expression name="p5">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 5</Expression>
+              <Expression name="p6">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 6</Expression>
+              <Expression name="p7">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 7</Expression>
+              <Expression name="p8">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 8</Expression>
+              <Expression name="p9">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 9</Expression>
+              <Expression name="p10">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 10</Expression>
+              <Expression name="p11">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 11</Expression>
+              <Expression name="p12">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 12</Expression>
+              <Expression name="p13">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 13</Expression>
+              <Expression name="p14">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 14</Expression>
+              <Expression name="p15">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 15</Expression>
+              <Expression name="p16">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 16</Expression>
+              <Expression name="p17">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 17</Expression>
+              <Expression name="p18">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 18</Expression>
+              <Expression name="p19">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 19</Expression>
+              <Expression name="p20">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 20</Expression>
+              <Expression name="p21">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 21</Expression>
+              <Expression name="p22">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 22</Expression>
+              <Expression name="p23">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 23</Expression>
+              <Expression name="p24">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 24</Expression>
+              <Expression name="p25">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 25</Expression>
+              <Expression name="p26">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 26</Expression>
+              <Expression name="p27">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 27</Expression>
+              <Expression name="p28">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 28</Expression>
+              <Expression name="p29">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 29</Expression>
+              <Expression name="p30">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 30</Expression>
+              <Expression name="p31">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 31</Expression>
+              <Expression name="p32">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 32</Expression>
+              <Expression name="p33">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 33</Expression>
+              <Expression name="p34">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 34</Expression>
+              <Expression name="p35">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 35</Expression>
+              <Expression name="p36">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 36</Expression>
+              <Expression name="p37">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 37</Expression>
+              <Expression name="p38">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 38</Expression>
+              <Expression name="p39">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 39</Expression>
+              <Expression name="p40">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 40</Expression>
+              <Expression name="p41">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 41</Expression>
+              <Expression name="p42">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 42</Expression>
+              <Expression name="p43">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 43</Expression>
+              <Expression name="p44">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 44</Expression>
+              <Expression name="p45">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 45</Expression>
+              <Expression name="p46">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 46</Expression>
+              <Expression name="p47">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 47</Expression>
+              <Expression name="p48">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 48</Expression>
+              <Expression name="p49">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 49</Expression>
+              <Expression name="p50">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 50</Expression>
+              <Expression name="p51">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 51</Expression>
+              <Expression name="p52">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 52</Expression>
+              <Expression name="p53">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 53</Expression>
+              <Expression name="p54">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 54</Expression>
+              <Expression name="p55">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 55</Expression>
+              <Expression name="p56">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 56</Expression>
+              <Expression name="p57">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 57</Expression>
+              <Expression name="p58">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 58</Expression>
+              <Expression name="p59">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 59</Expression>
+              <Expression name="p60">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 60</Expression>
+              <Expression name="p61">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 61</Expression>
+              <Expression name="p62">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 62</Expression>
+              <Expression name="p63">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 63</Expression>
+              <Expression name="p64">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 64</Expression>
+              <Expression name="p65">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 65</Expression>
+              <Expression name="p66">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 66</Expression>
+              <Expression name="p67">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 67</Expression>
+              <Expression name="p68">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 68</Expression>
+              <Expression name="p69">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 69</Expression>
+              <Expression name="p70">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 70</Expression>
+              <Expression name="p71">(floor(((([MINUTE] * 6 - ([HOUR_0_11] * 30 + [MINUTE] * 0.5) + 360) % 360) + 2.5) / 5) % 72) == 71</Expression>
+            </Expressions>
+            <Compare expression="p0">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_0" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p1">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_1" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p2">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_2" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p3">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_3" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p4">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_4" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p5">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_5" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p6">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_6" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p7">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_7" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p8">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_8" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p9">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_9" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p10">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_10" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p11">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_11" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p12">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_12" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p13">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_13" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p14">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_14" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p15">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_15" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p16">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_16" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p17">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_17" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p18">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_18" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p19">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_19" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p20">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_20" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p21">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_21" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p22">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_22" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p23">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_23" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p24">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_24" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p25">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_25" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p26">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_26" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p27">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_27" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p28">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_28" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p29">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_29" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p30">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_30" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p31">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_31" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p32">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_32" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p33">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_33" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p34">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_34" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p35">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_35" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p36">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_36" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p37">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_37" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p38">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_38" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p39">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_39" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p40">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_40" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p41">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_41" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p42">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_42" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p43">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_43" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p44">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_44" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p45">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_45" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p46">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_46" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p47">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_47" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p48">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_48" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p49">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_49" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p50">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_50" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p51">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_51" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p52">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_52" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p53">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_53" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p54">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_54" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p55">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_55" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p56">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_56" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p57">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_57" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p58">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_58" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p59">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_59" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p60">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_60" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p61">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_61" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p62">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_62" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p63">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_63" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p64">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_64" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p65">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_65" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p66">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_66" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p67">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_67" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p68">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_68" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p69">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_69" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p70">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_70" />
+              </PartImage>
+            </Compare>
+            <Compare expression="p71">
+              <PartImage x="164" y="164" width="152" height="152">
+                <Image resource="ambient_pool_71" />
+              </PartImage>
+            </Compare>
+          </Condition>
+        </Group>
+      </Group>
+    </Group>
+  </Scene>
+</WatchFace>

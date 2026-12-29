@@ -1,0 +1,83 @@
+{
+  "settings": [
+    {
+      "id": "palette",
+      "options": [
+        [
+          "citrus",
+          "Citrus / rose",
+          -48
+        ],
+        [
+          "ocean",
+          "Ocean / gold",
+          116
+        ]
+      ],
+      "mode": "branch",
+      "filter_art": false,
+      "custom_mode": true
+    }
+  ],
+  "roles": [
+    "#D6FF36",
+    "#64ADFF",
+    "#F8FBFF",
+    "#293320",
+    "#1E2B3C"
+  ],
+  "independent": false,
+  "role_labels": [
+    "Today progress",
+    "Goal pace",
+    "Clock",
+    "Progress track",
+    "Pace track"
+  ],
+  "native_presets": [
+    [
+      "ember",
+      "Ember / sky",
+      [
+        "#FFB344",
+        "#7DCBFF",
+        "#FFF6DD",
+        "#3D2B1A",
+        "#233C50"
+      ]
+    ],
+    [
+      "marine",
+      "Marine / lilac",
+      [
+        "#71E9D8",
+        "#D5A6FF",
+        "#F0FDFF",
+        "#173D3D",
+        "#35274D"
+      ]
+    ],
+    [
+      "rose",
+      "Rose / citrus",
+      [
+        "#FF8CA5",
+        "#C7F85C",
+        "#FFF4F8",
+        "#41272D",
+        "#363E20"
+      ]
+    ],
+    [
+      "frost",
+      "Frost / amber",
+      [
+        "#B7E8FF",
+        "#FFD27B",
+        "#EFFAFF",
+        "#234051",
+        "#463920"
+      ]
+    ]
+  ]
+}

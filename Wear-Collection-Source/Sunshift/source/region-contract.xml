@@ -1,0 +1,155 @@
+<?xml version='1.0' encoding='utf-8'?>
+<WffContract version="1">
+  <Scenario id="solar-0-ACTIVE" mode="ACTIVE" date="2026-12-29" time="10:10:00" zone="Asia/Almaty">
+    <Set name="CONFIGURATION.solar_location" type="string" value="auto" />
+    <Reference name="solarCity" equals="5" epsilon="0.0001" />
+    <Reference name="solar_day" equals="363" epsilon="0.0001" />
+    <Reference name="solar_minute" equals="610" epsilon="0.0001" />
+    <Reference name="solar_offset" equals="300.0" epsilon="0.0001" />
+    <Reference name="solar_lat" equals="43.24" epsilon="0.0001" />
+    <Reference name="solar_lon" equals="76.89" epsilon="0.0001" />
+    <Reference name="ha" equals="-25.98679186292594" epsilon="0.01" />
+    <Reference name="elev" equals="19.339723407827467" epsilon="0.01" />
+  </Scenario>
+  <Scenario id="solar-0-AMBIENT" mode="AMBIENT" date="2026-12-29" time="10:10:00" zone="Asia/Almaty">
+    <Set name="CONFIGURATION.solar_location" type="string" value="auto" />
+    <Reference name="solarCity" equals="5" epsilon="0.0001" />
+    <Reference name="solar_day" equals="363" epsilon="0.0001" />
+    <Reference name="solar_minute" equals="610" epsilon="0.0001" />
+    <Reference name="solar_offset" equals="300.0" epsilon="0.0001" />
+    <Reference name="solar_lat" equals="43.24" epsilon="0.0001" />
+    <Reference name="solar_lon" equals="76.89" epsilon="0.0001" />
+    <Reference name="ha" equals="-25.98679186292594" epsilon="0.01" />
+    <Reference name="elev" equals="19.339723407827467" epsilon="0.01" />
+  </Scenario>
+  <Scenario id="solar-1-ACTIVE" mode="ACTIVE" date="2026-06-21" time="13:00:00" zone="Europe/London">
+    <Set name="CONFIGURATION.solar_location" type="string" value="auto" />
+    <Reference name="solarCity" equals="1" epsilon="0.0001" />
+    <Reference name="solar_day" equals="172" epsilon="0.0001" />
+    <Reference name="solar_minute" equals="780" epsilon="0.0001" />
+    <Reference name="solar_offset" equals="60.0" epsilon="0.0001" />
+    <Reference name="solar_lat" equals="51.507" epsilon="0.0001" />
+    <Reference name="solar_lon" equals="-0.128" epsilon="0.0001" />
+    <Reference name="ha" equals="-0.46234278264401496" epsilon="0.01" />
+    <Reference name="elev" equals="61.94306618665748" epsilon="0.01" />
+  </Scenario>
+  <Scenario id="solar-1-AMBIENT" mode="AMBIENT" date="2026-06-21" time="13:00:00" zone="Europe/London">
+    <Set name="CONFIGURATION.solar_location" type="string" value="auto" />
+    <Reference name="solarCity" equals="1" epsilon="0.0001" />
+    <Reference name="solar_day" equals="172" epsilon="0.0001" />
+    <Reference name="solar_minute" equals="780" epsilon="0.0001" />
+    <Reference name="solar_offset" equals="60.0" epsilon="0.0001" />
+    <Reference name="solar_lat" equals="51.507" epsilon="0.0001" />
+    <Reference name="solar_lon" equals="-0.128" epsilon="0.0001" />
+    <Reference name="ha" equals="-0.46234278264401496" epsilon="0.01" />
+    <Reference name="elev" equals="61.94306618665748" epsilon="0.01" />
+  </Scenario>
+  <Scenario id="solar-2-ACTIVE" mode="ACTIVE" date="2026-06-21" time="13:00:00" zone="Asia/Kathmandu">
+    <Set name="CONFIGURATION.solar_location" type="string" value="auto" />
+    <Reference name="solarCity" equals="0" epsilon="0.0001" />
+    <Reference name="elev" equals="-90" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="solar-2-AMBIENT" mode="AMBIENT" date="2026-06-21" time="13:00:00" zone="Asia/Kathmandu">
+    <Set name="CONFIGURATION.solar_location" type="string" value="auto" />
+    <Reference name="solarCity" equals="0" epsilon="0.0001" />
+    <Reference name="elev" equals="-90" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="solar-3-ACTIVE" mode="ACTIVE" date="2026-12-29" time="23:59:00" zone="America/New_York">
+    <Set name="CONFIGURATION.solar_location" type="string" value="delhi" />
+    <Reference name="solarCity" equals="7" epsilon="0.0001" />
+    <Reference name="solar_day" equals="364" epsilon="0.0001" />
+    <Reference name="solar_minute" equals="629" epsilon="0.0001" />
+    <Reference name="solar_offset" equals="330.0" epsilon="0.0001" />
+    <Reference name="solar_lat" equals="28.614" epsilon="0.0001" />
+    <Reference name="solar_lon" equals="77.209" epsilon="0.0001" />
+    <Reference name="ha" equals="-28.533630415810705" epsilon="0.01" />
+    <Reference name="elev" equals="31.348139162404042" epsilon="0.01" />
+  </Scenario>
+  <Scenario id="solar-3-AMBIENT" mode="AMBIENT" date="2026-12-29" time="23:59:00" zone="America/New_York">
+    <Set name="CONFIGURATION.solar_location" type="string" value="delhi" />
+    <Reference name="solarCity" equals="7" epsilon="0.0001" />
+    <Reference name="solar_day" equals="364" epsilon="0.0001" />
+    <Reference name="solar_minute" equals="629" epsilon="0.0001" />
+    <Reference name="solar_offset" equals="330.0" epsilon="0.0001" />
+    <Reference name="solar_lat" equals="28.614" epsilon="0.0001" />
+    <Reference name="solar_lon" equals="77.209" epsilon="0.0001" />
+    <Reference name="ha" equals="-28.533630415810705" epsilon="0.01" />
+    <Reference name="elev" equals="31.348139162404042" epsilon="0.01" />
+  </Scenario>
+  <Scenario id="solar-4-ACTIVE" mode="ACTIVE" date="2026-06-21" time="00:01:00" zone="Pacific/Auckland">
+    <Set name="CONFIGURATION.solar_location" type="string" value="sydney" />
+    <Reference name="solarCity" equals="9" epsilon="0.0001" />
+    <Reference name="solar_day" equals="171" epsilon="0.0001" />
+    <Reference name="solar_minute" equals="1321" epsilon="0.0001" />
+    <Reference name="solar_offset" equals="600.0" epsilon="0.0001" />
+    <Reference name="solar_lat" equals="-33.869" epsilon="0.0001" />
+    <Reference name="solar_lon" equals="151.209" epsilon="0.0001" />
+    <Reference name="ha" equals="151.15886697602218" epsilon="0.01" />
+    <Reference name="elev" equals="-62.749589820764356" epsilon="0.01" />
+  </Scenario>
+  <Scenario id="solar-4-AMBIENT" mode="AMBIENT" date="2026-06-21" time="00:01:00" zone="Pacific/Auckland">
+    <Set name="CONFIGURATION.solar_location" type="string" value="sydney" />
+    <Reference name="solarCity" equals="9" epsilon="0.0001" />
+    <Reference name="solar_day" equals="171" epsilon="0.0001" />
+    <Reference name="solar_minute" equals="1321" epsilon="0.0001" />
+    <Reference name="solar_offset" equals="600.0" epsilon="0.0001" />
+    <Reference name="solar_lat" equals="-33.869" epsilon="0.0001" />
+    <Reference name="solar_lon" equals="151.209" epsilon="0.0001" />
+    <Reference name="ha" equals="151.15886697602218" epsilon="0.01" />
+    <Reference name="elev" equals="-62.749589820764356" epsilon="0.01" />
+  </Scenario>
+  <Scenario id="solar-5-ACTIVE" mode="ACTIVE" date="2026-06-21" time="12:00:00" zone="UTC">
+    <Set name="CONFIGURATION.solar_location" type="string" value="reykjavik" />
+    <Reference name="solarCity" equals="12" epsilon="0.0001" />
+    <Reference name="solar_day" equals="172" epsilon="0.0001" />
+    <Reference name="solar_minute" equals="720" epsilon="0.0001" />
+    <Reference name="solar_offset" equals="0.0" epsilon="0.0001" />
+    <Reference name="solar_lat" equals="64.147" epsilon="0.0001" />
+    <Reference name="solar_lon" equals="-21.94" epsilon="0.0001" />
+    <Reference name="ha" equals="-22.272059200055622" epsilon="0.01" />
+    <Reference name="elev" equals="46.747953004641424" epsilon="0.01" />
+  </Scenario>
+  <Scenario id="solar-5-AMBIENT" mode="AMBIENT" date="2026-06-21" time="12:00:00" zone="UTC">
+    <Set name="CONFIGURATION.solar_location" type="string" value="reykjavik" />
+    <Reference name="solarCity" equals="12" epsilon="0.0001" />
+    <Reference name="solar_day" equals="172" epsilon="0.0001" />
+    <Reference name="solar_minute" equals="720" epsilon="0.0001" />
+    <Reference name="solar_offset" equals="0.0" epsilon="0.0001" />
+    <Reference name="solar_lat" equals="64.147" epsilon="0.0001" />
+    <Reference name="solar_lon" equals="-21.94" epsilon="0.0001" />
+    <Reference name="ha" equals="-22.272059200055622" epsilon="0.01" />
+    <Reference name="elev" equals="46.747953004641424" epsilon="0.01" />
+  </Scenario>
+  <Scenario id="solar-6-ACTIVE" mode="ACTIVE" date="2026-12-29" time="10:10:00" zone="UTC">
+    <Set name="CONFIGURATION.solar_location" type="string" value="none" />
+    <Reference name="solarCity" equals="0" epsilon="0.0001" />
+    <Reference name="elev" equals="-90" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="solar-6-AMBIENT" mode="AMBIENT" date="2026-12-29" time="10:10:00" zone="UTC">
+    <Set name="CONFIGURATION.solar_location" type="string" value="none" />
+    <Reference name="solarCity" equals="0" epsilon="0.0001" />
+    <Reference name="elev" equals="-90" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="solar-7-ACTIVE" mode="ACTIVE" date="2026-12-29" time="00:01:00" zone="Asia/Tokyo">
+    <Set name="CONFIGURATION.solar_location" type="string" value="sao_paulo" />
+    <Reference name="solarCity" equals="11" epsilon="0.0001" />
+    <Reference name="solar_day" equals="362" epsilon="0.0001" />
+    <Reference name="solar_minute" equals="721" epsilon="0.0001" />
+    <Reference name="solar_offset" equals="-180.0" epsilon="0.0001" />
+    <Reference name="solar_lat" equals="-23.55" epsilon="0.0001" />
+    <Reference name="solar_lon" equals="-46.633" epsilon="0.0001" />
+    <Reference name="ha" equals="-1.6537061983346746" epsilon="0.01" />
+    <Reference name="elev" equals="88.46194752301919" epsilon="0.01" />
+  </Scenario>
+  <Scenario id="solar-7-AMBIENT" mode="AMBIENT" date="2026-12-29" time="00:01:00" zone="Asia/Tokyo">
+    <Set name="CONFIGURATION.solar_location" type="string" value="sao_paulo" />
+    <Reference name="solarCity" equals="11" epsilon="0.0001" />
+    <Reference name="solar_day" equals="362" epsilon="0.0001" />
+    <Reference name="solar_minute" equals="721" epsilon="0.0001" />
+    <Reference name="solar_offset" equals="-180.0" epsilon="0.0001" />
+    <Reference name="solar_lat" equals="-23.55" epsilon="0.0001" />
+    <Reference name="solar_lon" equals="-46.633" epsilon="0.0001" />
+    <Reference name="ha" equals="-1.6537061983346746" epsilon="0.01" />
+    <Reference name="elev" equals="88.46194752301919" epsilon="0.01" />
+  </Scenario>
+</WffContract>

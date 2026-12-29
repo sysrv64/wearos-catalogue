@@ -1,0 +1,2124 @@
+{
+  "schema_version": 1,
+  "faces": [
+    {
+      "id": "daylight",
+      "name": "Daylight",
+      "slots": [
+        {
+          "slot_id": "0",
+          "label": "Live data source",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "156",
+            "y": "365",
+            "width": "168",
+            "height": "56"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "0",
+            "y": "0",
+            "width": "168",
+            "height": "56"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "sling",
+      "name": "Sling",
+      "slots": [
+        {
+          "slot_id": "0",
+          "label": "Live data source",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "162",
+            "y": "390",
+            "width": "156",
+            "height": "52"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "0",
+            "y": "0",
+            "width": "156",
+            "height": "52"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "folio",
+      "name": "Folio",
+      "slots": [
+        {
+          "slot_id": "0",
+          "label": "Live data source",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "211",
+            "y": "389",
+            "width": "124",
+            "height": "52"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "0",
+            "y": "0",
+            "width": "124",
+            "height": "52"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "orbit",
+      "name": "Orbit",
+      "slots": [
+        {
+          "slot_id": "0",
+          "label": "Live data source",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "162",
+            "y": "390",
+            "width": "156",
+            "height": "52"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "0",
+            "y": "0",
+            "width": "156",
+            "height": "52"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "floret",
+      "name": "Floret",
+      "slots": [
+        {
+          "slot_id": "1",
+          "label": "Center data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "GOAL_PROGRESS",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "164",
+            "y": "204",
+            "width": "152",
+            "height": "72"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "152",
+            "height": "72",
+            "cornerRadius": "36.0"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "pleat",
+      "name": "Pleat",
+      "slots": [
+        {
+          "slot_id": "1",
+          "label": "Upper data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "GOAL_PROGRESS",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "316",
+            "y": "64",
+            "width": "104",
+            "height": "78"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "104",
+            "height": "78",
+            "cornerRadius": "39.0"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "duet",
+      "name": "Duet",
+      "slots": [
+        {
+          "slot_id": "1",
+          "label": "Upper data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "GOAL_PROGRESS",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "280",
+            "y": "70",
+            "width": "132",
+            "height": "78"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "132",
+            "height": "78",
+            "cornerRadius": "39.0"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "2",
+          "label": "Lower data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "GOAL_PROGRESS",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "280",
+            "y": "332",
+            "width": "132",
+            "height": "78"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "132",
+            "height": "78",
+            "cornerRadius": "39.0"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "vernier",
+      "name": "Vernier",
+      "slots": [
+        {
+          "slot_id": "0",
+          "label": "Top data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "GOAL_PROGRESS",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "195",
+            "y": "10",
+            "width": "90",
+            "height": "32"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "0",
+            "y": "0",
+            "width": "90",
+            "height": "32"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "1",
+          "label": "Bottom data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "GOAL_PROGRESS",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "192",
+            "y": "436",
+            "width": "96",
+            "height": "32"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "0",
+            "y": "0",
+            "width": "96",
+            "height": "32"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "peek",
+      "name": "Peek",
+      "slots": [
+        {
+          "slot_id": "0",
+          "label": "Above ears",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "GOAL_PROGRESS",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "184",
+            "y": "28",
+            "width": "112",
+            "height": "44"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "0",
+            "y": "0",
+            "width": "112",
+            "height": "44"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "1",
+          "label": "Between paws",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "GOAL_PROGRESS",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "184",
+            "y": "204",
+            "width": "112",
+            "height": "40"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "0",
+            "y": "0",
+            "width": "112",
+            "height": "40"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "mitosis",
+      "name": "Mitosis",
+      "slots": [
+        {
+          "slot_id": "0",
+          "label": "Upper right",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "GOAL_PROGRESS",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "246",
+            "y": "28",
+            "width": "90",
+            "height": "32"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "0",
+            "y": "0",
+            "width": "90",
+            "height": "32"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "1",
+          "label": "Lower left",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "GOAL_PROGRESS",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "142",
+            "y": "418",
+            "width": "90",
+            "height": "32"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "0",
+            "y": "0",
+            "width": "90",
+            "height": "32"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "downlink",
+      "name": "Downlink",
+      "slots": [
+        {
+          "slot_id": "0",
+          "label": "Terminal metric",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "90",
+            "y": "270",
+            "width": "300",
+            "height": "54"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "0",
+            "y": "0",
+            "width": "300",
+            "height": "54"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "pli",
+      "name": "PLI",
+      "slots": [
+        {
+          "slot_id": "0",
+          "label": "Optional timer or metric",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "160",
+            "y": "300",
+            "width": "160",
+            "height": "28"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "0",
+            "y": "0",
+            "width": "160",
+            "height": "28"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "1",
+          "label": "Date or primary metric",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "135",
+            "y": "96",
+            "width": "210",
+            "height": "56"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "0",
+            "y": "0",
+            "width": "210",
+            "height": "56"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "2",
+          "label": "Phone deadline",
+          "supported_types": [
+            "RANGED_VALUE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "0",
+            "y": "0",
+            "width": "480",
+            "height": "480"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "168",
+            "y": "333",
+            "width": "144",
+            "height": "59"
+          },
+          "default_policy": {
+            "primaryProvider": "studio.sysrv.wearhyst/studio.sysrv.wearhyst.runtime.DeadlineDataSource",
+            "primaryProviderType": "RANGED_VALUE",
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "nodal",
+      "name": "Nodal",
+      "slots": [
+        {
+          "slot_id": "101",
+          "label": "Upper data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "GOAL_PROGRESS",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "180",
+            "y": "54",
+            "width": "120",
+            "height": "48"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "120",
+            "height": "48",
+            "cornerRadius": "24.0"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "102",
+          "label": "Lower data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "GOAL_PROGRESS",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "180",
+            "y": "386",
+            "width": "120",
+            "height": "48"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "120",
+            "height": "48",
+            "cornerRadius": "24.0"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "flux",
+      "name": "Flux",
+      "slots": [
+        {
+          "slot_id": "101",
+          "label": "Upper-right data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "GOAL_PROGRESS",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "268",
+            "y": "114",
+            "width": "112",
+            "height": "48"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "112",
+            "height": "48",
+            "cornerRadius": "24.0"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "102",
+          "label": "Lower-left data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "GOAL_PROGRESS",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "100",
+            "y": "318",
+            "width": "112",
+            "height": "48"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "112",
+            "height": "48",
+            "cornerRadius": "24.0"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "ghost-lap",
+      "name": "Ghost Lap",
+      "slots": [
+        {
+          "slot_id": "1",
+          "label": "Optional data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "177",
+            "y": "392",
+            "width": "126",
+            "height": "33"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "126",
+            "height": "33",
+            "cornerRadius": "16.5"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "sunshift",
+      "name": "Sunshift",
+      "slots": [
+        {
+          "slot_id": "1",
+          "label": "Optional data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "184",
+            "y": "4",
+            "width": "112",
+            "height": "26"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "112",
+            "height": "26",
+            "cornerRadius": "13.0"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "passage",
+      "name": "Passage",
+      "slots": [
+        {
+          "slot_id": "0",
+          "label": "Optional metric",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "182",
+            "y": "426",
+            "width": "116",
+            "height": "28"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "0",
+            "y": "0",
+            "width": "116",
+            "height": "28"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "1",
+          "label": "Top optional metric",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "182",
+            "y": "26",
+            "width": "116",
+            "height": "28"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "0",
+            "y": "0",
+            "width": "116",
+            "height": "28"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "2",
+          "label": "Phone journey progress",
+          "supported_types": [
+            "RANGED_VALUE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "0",
+            "y": "0",
+            "width": "480",
+            "height": "480"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "85",
+            "y": "223",
+            "width": "310",
+            "height": "32"
+          },
+          "default_policy": {
+            "primaryProvider": "studio.sysrv.wearhyst/studio.sysrv.wearhyst.runtime.JourneyDataSource",
+            "primaryProviderType": "RANGED_VALUE",
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "loupe",
+      "name": "Loupe",
+      "slots": [
+        {
+          "slot_id": "1",
+          "label": "Optional provider",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "183",
+            "y": "452",
+            "width": "114",
+            "height": "24"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "114",
+            "height": "24",
+            "cornerRadius": "12"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "shear",
+      "name": "Shear",
+      "slots": [
+        {
+          "slot_id": "1",
+          "label": "Adaptive upper data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "GOAL_PROGRESS",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "96",
+            "y": "54",
+            "width": "288",
+            "height": "62"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "0",
+            "y": "0",
+            "width": "288",
+            "height": "62"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "2",
+          "label": "Adaptive lower data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "GOAL_PROGRESS",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "96",
+            "y": "364",
+            "width": "288",
+            "height": "62"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "0",
+            "y": "0",
+            "width": "288",
+            "height": "62"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "turnpoint",
+      "name": "Turnpoint",
+      "slots": [
+        {
+          "slot_id": "1",
+          "label": "Optional provider",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "197",
+            "y": "353",
+            "width": "86",
+            "height": "25"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "86",
+            "height": "25",
+            "cornerRadius": "12"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "2",
+          "label": "Phone journey progress",
+          "supported_types": [
+            "RANGED_VALUE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "0",
+            "y": "0",
+            "width": "480",
+            "height": "480"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "120",
+            "y": "131",
+            "width": "240",
+            "height": "77"
+          },
+          "default_policy": {
+            "primaryProvider": "studio.sysrv.wearhyst/studio.sysrv.wearhyst.runtime.JourneyDataSource",
+            "primaryProviderType": "RANGED_VALUE",
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "escapement",
+      "name": "Escapement",
+      "slots": [
+        {
+          "slot_id": "1",
+          "label": "Optional reading",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "192",
+            "y": "265",
+            "width": "96",
+            "height": "36"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "96",
+            "height": "36",
+            "cornerRadius": "18"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "perch",
+      "name": "Perch",
+      "slots": [
+        {
+          "slot_id": "1",
+          "label": "Optional reading",
+          "supported_types": [
+            "SHORT_TEXT",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "266",
+            "y": "30",
+            "width": "58",
+            "height": "22"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "58",
+            "height": "22",
+            "cornerRadius": "11"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "carry",
+      "name": "Carry",
+      "slots": [
+        {
+          "slot_id": "1",
+          "label": "Weather / custom data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "354",
+            "y": "196",
+            "width": "86",
+            "height": "88"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "86",
+            "height": "88",
+            "cornerRadius": "15"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "crosslight",
+      "name": "Crosslight",
+      "slots": [
+        {
+          "slot_id": "1",
+          "label": "Optional data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "177",
+            "y": "261",
+            "width": "126",
+            "height": "52"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "126",
+            "height": "52",
+            "cornerRadius": "22"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "2",
+          "label": "Top optional data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "184",
+            "y": "30",
+            "width": "112",
+            "height": "32"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "112",
+            "height": "32",
+            "cornerRadius": "16"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "overtone",
+      "name": "Overtone",
+      "slots": [
+        {
+          "slot_id": "1",
+          "label": "Optional reading",
+          "supported_types": [
+            "SHORT_TEXT",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "138",
+            "y": "28",
+            "width": "82",
+            "height": "26"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "82",
+            "height": "26",
+            "cornerRadius": "13"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "skyfold",
+      "name": "Skyfold",
+      "slots": [
+        {
+          "slot_id": "0",
+          "label": "Optional complication",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "184",
+            "y": "20",
+            "width": "112",
+            "height": "25"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "112",
+            "height": "25",
+            "cornerRadius": "12"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "detent",
+      "name": "Detent",
+      "slots": [
+        {
+          "slot_id": "1",
+          "label": "Optional reading",
+          "supported_types": [
+            "SHORT_TEXT",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "186",
+            "y": "263",
+            "width": "108",
+            "height": "22"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "108",
+            "height": "22",
+            "cornerRadius": "11"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "capstan",
+      "name": "Capstan",
+      "slots": [
+        {
+          "slot_id": "1",
+          "label": "Optional provider (when clear)",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "196",
+            "y": "412",
+            "width": "88",
+            "height": "28"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "88",
+            "height": "28",
+            "cornerRadius": "14"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "raster",
+      "name": "Raster",
+      "slots": [
+        {
+          "slot_id": "1",
+          "label": "Optional reading",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "300",
+            "y": "34",
+            "width": "60",
+            "height": "20"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "60",
+            "height": "20",
+            "cornerRadius": "10"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "2",
+          "label": "Top left optional reading",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "120",
+            "y": "34",
+            "width": "60",
+            "height": "20"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "60",
+            "height": "20",
+            "cornerRadius": "10"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "3",
+          "label": "Bottom left optional reading",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "120",
+            "y": "426",
+            "width": "60",
+            "height": "20"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "60",
+            "height": "20",
+            "cornerRadius": "10"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "4",
+          "label": "Bottom right optional reading",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "300",
+            "y": "426",
+            "width": "60",
+            "height": "20"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "60",
+            "height": "20",
+            "cornerRadius": "10"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "hopper",
+      "name": "Hopper",
+      "slots": [
+        {
+          "slot_id": "1",
+          "label": "Optional provider above the hour",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "89",
+            "y": "171",
+            "width": "64",
+            "height": "20"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "64",
+            "height": "20",
+            "cornerRadius": "10"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "pluck",
+      "name": "Pluck",
+      "slots": [
+        {
+          "slot_id": "1",
+          "label": "Optional provider (when clear)",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "154",
+            "y": "169",
+            "width": "52",
+            "height": "22"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "52",
+            "height": "22",
+            "cornerRadius": "11"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "overlap",
+      "name": "Overlap",
+      "slots": [
+        {
+          "slot_id": "1",
+          "label": "Optional data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "190",
+            "y": "422",
+            "width": "100",
+            "height": "28"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "100",
+            "height": "28",
+            "cornerRadius": "14"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "lustre",
+      "name": "Lustre",
+      "slots": [
+        {
+          "slot_id": "101",
+          "label": "Bottom data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "GOAL_PROGRESS",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "190",
+            "y": "352",
+            "width": "100",
+            "height": "44"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "100",
+            "height": "44",
+            "cornerRadius": "22"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "high-pass",
+      "name": "High Pass",
+      "slots": [
+        {
+          "slot_id": "101",
+          "label": "Optional summit label provider",
+          "supported_types": [
+            "SHORT_TEXT",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "177",
+            "y": "91",
+            "width": "126",
+            "height": "30"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "126",
+            "height": "30",
+            "cornerRadius": "15"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "ink",
+      "name": "Ink",
+      "slots": [
+        {
+          "slot_id": "1",
+          "label": "Optional data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "310",
+            "y": "116",
+            "width": "62",
+            "height": "22"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "62",
+            "height": "22",
+            "cornerRadius": "11"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "2",
+          "label": "Top left optional data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "108",
+            "y": "116",
+            "width": "62",
+            "height": "22"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "62",
+            "height": "22",
+            "cornerRadius": "11"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "3",
+          "label": "Bottom left optional data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "108",
+            "y": "342",
+            "width": "62",
+            "height": "22"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "62",
+            "height": "22",
+            "cornerRadius": "11"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "4",
+          "label": "Bottom right optional data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "310",
+            "y": "342",
+            "width": "62",
+            "height": "22"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "62",
+            "height": "22",
+            "cornerRadius": "11"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "verge",
+      "name": "Verge",
+      "slots": [
+        {
+          "slot_id": "1",
+          "label": "Optional provider (countdown hidden, path clear)",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "204",
+            "y": "380",
+            "width": "72",
+            "height": "28"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "72",
+            "height": "28",
+            "cornerRadius": "14"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "pip",
+      "name": "Pip",
+      "slots": [
+        {
+          "slot_id": "1",
+          "label": "Optional upper data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "210",
+            "y": "110",
+            "width": "60",
+            "height": "22"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "60",
+            "height": "22",
+            "cornerRadius": "11"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "runway",
+      "name": "Runway",
+      "slots": [
+        {
+          "slot_id": "1",
+          "label": "Optional bottom data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "190",
+            "y": "449",
+            "width": "100",
+            "height": "22"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "100",
+            "height": "22",
+            "cornerRadius": "11"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "poise",
+      "name": "Poise",
+      "slots": [
+        {
+          "slot_id": "1",
+          "label": "Top data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "192",
+            "y": "20",
+            "width": "96",
+            "height": "30"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "96",
+            "height": "30",
+            "cornerRadius": "15"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "2",
+          "label": "Bottom data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "192",
+            "y": "430",
+            "width": "96",
+            "height": "30"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "96",
+            "height": "30",
+            "cornerRadius": "15"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "inlay",
+      "name": "Inlay",
+      "slots": [
+        {
+          "slot_id": "1",
+          "label": "Optional top data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "210",
+            "y": "9",
+            "width": "60",
+            "height": "24"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "60",
+            "height": "24",
+            "cornerRadius": "12"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "2",
+          "label": "Optional bottom data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "198",
+            "y": "443",
+            "width": "84",
+            "height": "26"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "84",
+            "height": "26",
+            "cornerRadius": "13"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "3",
+          "label": "Optional left data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "13",
+            "y": "224",
+            "width": "50",
+            "height": "30"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "50",
+            "height": "30",
+            "cornerRadius": "15"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "4",
+          "label": "Optional right data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "417",
+            "y": "224",
+            "width": "50",
+            "height": "30"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "50",
+            "height": "30",
+            "cornerRadius": "15"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "floret-bloom",
+      "name": "Floret Bloom",
+      "slots": [
+        {
+          "slot_id": "1",
+          "label": "Upper-right data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "396",
+            "y": "123",
+            "width": "42",
+            "height": "30"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "42",
+            "height": "30",
+            "cornerRadius": "15"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "2",
+          "label": "Lower-left data",
+          "supported_types": [
+            "SHORT_TEXT",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "42",
+            "y": "327",
+            "width": "42",
+            "height": "30"
+          },
+          "bounds": {
+            "type": "BoundingRoundBox",
+            "x": "0",
+            "y": "0",
+            "width": "42",
+            "height": "30",
+            "cornerRadius": "15"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
+    }
+  ]
+}

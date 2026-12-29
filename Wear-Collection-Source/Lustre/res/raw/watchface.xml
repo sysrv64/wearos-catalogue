@@ -1,0 +1,1302 @@
+<?xml version='1.0' encoding='utf-8'?>
+<WatchFace width="480" height="480">
+  <Metadata key="CLOCK_TYPE" value="ANALOG" />
+  <Metadata key="PREVIEW_TIME" value="10:08:37" />
+  <UserConfigurations>
+    <ListConfiguration id="palette" displayName="palette" defaultValue="bloom">
+      <ListOption id="bloom" displayName="palette_bloom" />
+      <ListOption id="lagoon" displayName="palette_lagoon" />
+      <ListOption id="ember" displayName="palette_ember" />
+      <ListOption id="opal" displayName="palette_extra_palette_opal" />
+      <ListOption id="violet" displayName="palette_extra_palette_violet" />
+    </ListConfiguration>
+    <ListConfiguration id="needle" displayName="needle" defaultValue="on">
+      <ListOption id="on" displayName="needle_on" />
+      <ListOption id="off" displayName="needle_off" />
+    </ListConfiguration>
+  </UserConfigurations>
+  <Scene backgroundColor="#000000">
+    <Group name="activeDial" x="0" y="0" width="480" height="480" alpha="255">
+      <Variant mode="AMBIENT" target="alpha" value="0" />
+      <Condition>
+        <Expressions>
+          <Expression name="p0">[CONFIGURATION.palette] == "bloom"</Expression>
+          <Expression name="p1">[CONFIGURATION.palette] == "lagoon"</Expression>
+          <Expression name="p2">[CONFIGURATION.palette] == "ember"</Expression>
+          <Expression name="p0_x_opal">[CONFIGURATION.palette] == "opal"</Expression>
+          <Expression name="p0_x_violet">[CONFIGURATION.palette] == "violet"</Expression>
+        </Expressions>
+        <Compare expression="p0">
+          <Group name="activePalette0" x="0" y="0" width="480" height="480" alpha="255">
+            <PartImage x="0" y="0" width="480" height="480">
+              <Image resource="active_0" />
+            </PartImage>
+            <Group name="activeFan0_0" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-0+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-0+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-0+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-0+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-0+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-0+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="240" y="0" width="120" height="240">
+                <Image resource="active_0_fan_0" />
+              </PartImage>
+            </Group>
+            <Group name="activeFan0_1" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-1+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-1+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-1+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-1+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-1+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-1+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="241" y="32" width="207" height="208">
+                <Image resource="active_0_fan_1" />
+              </PartImage>
+            </Group>
+            <Group name="activeFan0_2" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-2+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-2+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-2+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-2+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-2+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-2+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="242" y="120" width="238" height="148">
+                <Image resource="active_0_fan_2" />
+              </PartImage>
+            </Group>
+            <Group name="activeFan0_3" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-3+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-3+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-3+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-3+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-3+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-3+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="240" y="240" width="240" height="120">
+                <Image resource="active_0_fan_3" />
+              </PartImage>
+            </Group>
+            <Group name="activeFan0_4" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-4+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-4+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-4+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-4+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-4+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-4+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="240" y="241" width="208" height="207">
+                <Image resource="active_0_fan_4" />
+              </PartImage>
+            </Group>
+            <Group name="activeFan0_5" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-5+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-5+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-5+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-5+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-5+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-5+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="212" y="242" width="148" height="238">
+                <Image resource="active_0_fan_5" />
+              </PartImage>
+            </Group>
+            <Group name="activeFan0_6" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-6+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-6+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-6+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-6+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-6+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-6+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="120" y="240" width="120" height="240">
+                <Image resource="active_0_fan_6" />
+              </PartImage>
+            </Group>
+            <Group name="activeFan0_7" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-7+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-7+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-7+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-7+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-7+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-7+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="32" y="240" width="207" height="208">
+                <Image resource="active_0_fan_7" />
+              </PartImage>
+            </Group>
+            <Group name="activeFan0_8" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-8+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-8+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-8+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-8+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-8+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-8+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="0" y="212" width="238" height="148">
+                <Image resource="active_0_fan_8" />
+              </PartImage>
+            </Group>
+            <Group name="activeFan0_9" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-9+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-9+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-9+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-9+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-9+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-9+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="0" y="120" width="240" height="120">
+                <Image resource="active_0_fan_9" />
+              </PartImage>
+            </Group>
+            <Group name="activeFan0_10" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-10+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-10+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-10+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-10+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-10+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-10+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="32" y="32" width="208" height="207">
+                <Image resource="active_0_fan_10" />
+              </PartImage>
+            </Group>
+            <Group name="activeFan0_11" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-11+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-11+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-11+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-11+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-11+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-11+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="120" y="0" width="148" height="238">
+                <Image resource="active_0_fan_11" />
+              </PartImage>
+            </Group>
+          </Group>
+        </Compare>
+        <Compare expression="p1">
+          <Group name="activePalette1" x="0" y="0" width="480" height="480" alpha="255">
+            <PartImage x="0" y="0" width="480" height="480">
+              <Image resource="active_1" />
+            </PartImage>
+            <Group name="activeFan1_0" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-0+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-0+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-0+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-0+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-0+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-0+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="240" y="0" width="120" height="240">
+                <Image resource="active_1_fan_0" />
+              </PartImage>
+            </Group>
+            <Group name="activeFan1_1" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-1+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-1+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-1+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-1+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-1+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-1+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="241" y="32" width="207" height="208">
+                <Image resource="active_1_fan_1" />
+              </PartImage>
+            </Group>
+            <Group name="activeFan1_2" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-2+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-2+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-2+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-2+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-2+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-2+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="242" y="120" width="238" height="148">
+                <Image resource="active_1_fan_2" />
+              </PartImage>
+            </Group>
+            <Group name="activeFan1_3" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-3+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-3+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-3+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-3+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-3+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-3+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="240" y="240" width="240" height="120">
+                <Image resource="active_1_fan_3" />
+              </PartImage>
+            </Group>
+            <Group name="activeFan1_4" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-4+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-4+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-4+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-4+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-4+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-4+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="240" y="241" width="208" height="207">
+                <Image resource="active_1_fan_4" />
+              </PartImage>
+            </Group>
+            <Group name="activeFan1_5" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-5+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-5+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-5+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-5+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-5+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-5+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="212" y="242" width="148" height="238">
+                <Image resource="active_1_fan_5" />
+              </PartImage>
+            </Group>
+            <Group name="activeFan1_6" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-6+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-6+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-6+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-6+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-6+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-6+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="120" y="240" width="120" height="240">
+                <Image resource="active_1_fan_6" />
+              </PartImage>
+            </Group>
+            <Group name="activeFan1_7" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-7+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-7+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-7+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-7+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-7+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-7+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="32" y="240" width="207" height="208">
+                <Image resource="active_1_fan_7" />
+              </PartImage>
+            </Group>
+            <Group name="activeFan1_8" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-8+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-8+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-8+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-8+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-8+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-8+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="0" y="212" width="238" height="148">
+                <Image resource="active_1_fan_8" />
+              </PartImage>
+            </Group>
+            <Group name="activeFan1_9" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-9+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-9+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-9+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-9+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-9+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-9+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="0" y="120" width="240" height="120">
+                <Image resource="active_1_fan_9" />
+              </PartImage>
+            </Group>
+            <Group name="activeFan1_10" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-10+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-10+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-10+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-10+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-10+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-10+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="32" y="32" width="208" height="207">
+                <Image resource="active_1_fan_10" />
+              </PartImage>
+            </Group>
+            <Group name="activeFan1_11" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-11+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-11+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-11+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-11+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-11+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-11+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="120" y="0" width="148" height="238">
+                <Image resource="active_1_fan_11" />
+              </PartImage>
+            </Group>
+          </Group>
+        </Compare>
+        <Compare expression="p2">
+          <Group name="activePalette2" x="0" y="0" width="480" height="480" alpha="255">
+            <PartImage x="0" y="0" width="480" height="480">
+              <Image resource="active_2" />
+            </PartImage>
+            <Group name="activeFan2_0" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-0+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-0+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-0+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-0+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-0+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-0+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="240" y="0" width="120" height="240">
+                <Image resource="active_2_fan_0" />
+              </PartImage>
+            </Group>
+            <Group name="activeFan2_1" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-1+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-1+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-1+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-1+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-1+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-1+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="241" y="32" width="207" height="208">
+                <Image resource="active_2_fan_1" />
+              </PartImage>
+            </Group>
+            <Group name="activeFan2_2" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-2+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-2+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-2+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-2+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-2+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-2+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="242" y="120" width="238" height="148">
+                <Image resource="active_2_fan_2" />
+              </PartImage>
+            </Group>
+            <Group name="activeFan2_3" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-3+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-3+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-3+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-3+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-3+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-3+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="240" y="240" width="240" height="120">
+                <Image resource="active_2_fan_3" />
+              </PartImage>
+            </Group>
+            <Group name="activeFan2_4" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-4+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-4+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-4+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-4+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-4+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-4+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="240" y="241" width="208" height="207">
+                <Image resource="active_2_fan_4" />
+              </PartImage>
+            </Group>
+            <Group name="activeFan2_5" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-5+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-5+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-5+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-5+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-5+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-5+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="212" y="242" width="148" height="238">
+                <Image resource="active_2_fan_5" />
+              </PartImage>
+            </Group>
+            <Group name="activeFan2_6" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-6+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-6+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-6+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-6+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-6+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-6+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="120" y="240" width="120" height="240">
+                <Image resource="active_2_fan_6" />
+              </PartImage>
+            </Group>
+            <Group name="activeFan2_7" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-7+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-7+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-7+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-7+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-7+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-7+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="32" y="240" width="207" height="208">
+                <Image resource="active_2_fan_7" />
+              </PartImage>
+            </Group>
+            <Group name="activeFan2_8" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-8+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-8+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-8+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-8+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-8+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-8+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="0" y="212" width="238" height="148">
+                <Image resource="active_2_fan_8" />
+              </PartImage>
+            </Group>
+            <Group name="activeFan2_9" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-9+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-9+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-9+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-9+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-9+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-9+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="0" y="120" width="240" height="120">
+                <Image resource="active_2_fan_9" />
+              </PartImage>
+            </Group>
+            <Group name="activeFan2_10" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-10+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-10+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-10+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-10+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-10+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-10+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="32" y="32" width="208" height="207">
+                <Image resource="active_2_fan_10" />
+              </PartImage>
+            </Group>
+            <Group name="activeFan2_11" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-11+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-11+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-11+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-11+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-11+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-11+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="120" y="0" width="148" height="238">
+                <Image resource="active_2_fan_11" />
+              </PartImage>
+            </Group>
+          </Group>
+        </Compare>
+        <Compare expression="p0_x_opal">
+          <Group name="activePalette0_opal" x="0" y="0" width="480" height="480" alpha="255">
+            <PartImage x="0" y="0" width="480" height="480">
+              <Image resource="active_0" />
+              <ImageFilters>
+                <HsbFilter hueRotate="170" saturate="1" brightness="1" />
+              </ImageFilters>
+            </PartImage>
+            <Group name="activeFan0_0_opal" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-0+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-0+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-0+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-0+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-0+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-0+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="240" y="0" width="120" height="240">
+                <Image resource="active_0_fan_0" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="170" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Group>
+            <Group name="activeFan0_1_opal" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-1+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-1+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-1+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-1+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-1+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-1+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="241" y="32" width="207" height="208">
+                <Image resource="active_0_fan_1" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="170" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Group>
+            <Group name="activeFan0_2_opal" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-2+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-2+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-2+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-2+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-2+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-2+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="242" y="120" width="238" height="148">
+                <Image resource="active_0_fan_2" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="170" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Group>
+            <Group name="activeFan0_3_opal" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-3+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-3+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-3+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-3+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-3+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-3+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="240" y="240" width="240" height="120">
+                <Image resource="active_0_fan_3" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="170" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Group>
+            <Group name="activeFan0_4_opal" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-4+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-4+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-4+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-4+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-4+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-4+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="240" y="241" width="208" height="207">
+                <Image resource="active_0_fan_4" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="170" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Group>
+            <Group name="activeFan0_5_opal" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-5+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-5+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-5+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-5+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-5+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-5+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="212" y="242" width="148" height="238">
+                <Image resource="active_0_fan_5" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="170" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Group>
+            <Group name="activeFan0_6_opal" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-6+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-6+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-6+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-6+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-6+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-6+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="120" y="240" width="120" height="240">
+                <Image resource="active_0_fan_6" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="170" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Group>
+            <Group name="activeFan0_7_opal" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-7+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-7+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-7+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-7+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-7+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-7+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="32" y="240" width="207" height="208">
+                <Image resource="active_0_fan_7" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="170" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Group>
+            <Group name="activeFan0_8_opal" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-8+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-8+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-8+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-8+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-8+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-8+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="0" y="212" width="238" height="148">
+                <Image resource="active_0_fan_8" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="170" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Group>
+            <Group name="activeFan0_9_opal" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-9+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-9+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-9+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-9+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-9+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-9+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="0" y="120" width="240" height="120">
+                <Image resource="active_0_fan_9" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="170" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Group>
+            <Group name="activeFan0_10_opal" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-10+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-10+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-10+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-10+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-10+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-10+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="32" y="32" width="208" height="207">
+                <Image resource="active_0_fan_10" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="170" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Group>
+            <Group name="activeFan0_11_opal" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-11+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-11+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-11+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-11+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-11+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-11+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="120" y="0" width="148" height="238">
+                <Image resource="active_0_fan_11" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="170" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Group>
+          </Group>
+        </Compare>
+        <Compare expression="p0_x_violet">
+          <Group name="activePalette0_violet" x="0" y="0" width="480" height="480" alpha="255">
+            <PartImage x="0" y="0" width="480" height="480">
+              <Image resource="active_0" />
+              <ImageFilters>
+                <HsbFilter hueRotate="295" saturate="1" brightness="1" />
+              </ImageFilters>
+            </PartImage>
+            <Group name="activeFan0_0_violet" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-0+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-0+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-0+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-0+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-0+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-0+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="240" y="0" width="120" height="240">
+                <Image resource="active_0_fan_0" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="295" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Group>
+            <Group name="activeFan0_1_violet" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-1+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-1+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-1+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-1+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-1+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-1+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="241" y="32" width="207" height="208">
+                <Image resource="active_0_fan_1" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="295" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Group>
+            <Group name="activeFan0_2_violet" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-2+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-2+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-2+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-2+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-2+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-2+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="242" y="120" width="238" height="148">
+                <Image resource="active_0_fan_2" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="295" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Group>
+            <Group name="activeFan0_3_violet" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-3+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-3+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-3+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-3+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-3+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-3+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="240" y="240" width="240" height="120">
+                <Image resource="active_0_fan_3" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="295" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Group>
+            <Group name="activeFan0_4_violet" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-4+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-4+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-4+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-4+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-4+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-4+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="240" y="241" width="208" height="207">
+                <Image resource="active_0_fan_4" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="295" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Group>
+            <Group name="activeFan0_5_violet" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-5+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-5+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-5+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-5+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-5+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-5+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="212" y="242" width="148" height="238">
+                <Image resource="active_0_fan_5" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="295" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Group>
+            <Group name="activeFan0_6_violet" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-6+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-6+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-6+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-6+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-6+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-6+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="120" y="240" width="120" height="240">
+                <Image resource="active_0_fan_6" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="295" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Group>
+            <Group name="activeFan0_7_violet" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-7+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-7+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-7+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-7+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-7+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-7+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="32" y="240" width="207" height="208">
+                <Image resource="active_0_fan_7" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="295" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Group>
+            <Group name="activeFan0_8_violet" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-8+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-8+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-8+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-8+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-8+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-8+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="0" y="212" width="238" height="148">
+                <Image resource="active_0_fan_8" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="295" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Group>
+            <Group name="activeFan0_9_violet" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-9+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-9+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-9+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-9+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-9+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-9+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="0" y="120" width="240" height="120">
+                <Image resource="active_0_fan_9" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="295" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Group>
+            <Group name="activeFan0_10_violet" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-10+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-10+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-10+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-10+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-10+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-10+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="32" y="32" width="208" height="207">
+                <Image resource="active_0_fan_10" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="295" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Group>
+            <Group name="activeFan0_11_violet" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-11+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-11+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-11+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-11+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-11+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+([SECOND_MILLISECOND])/60)/5)-11+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="120" y="0" width="148" height="238">
+                <Image resource="active_0_fan_11" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="295" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Group>
+          </Group>
+        </Compare>
+      </Condition>
+      <Group name="activeReflection" x="0" y="0" width="480" height="480" alpha="255">
+        <Transform target="angle" value="[SECOND_MILLISECOND]*6" />
+        <PartImage x="0" y="0" width="480" height="480">
+          <Image resource="reflection_shadow" />
+        </PartImage>
+        <PartImage x="0" y="0" width="480" height="480">
+          <Image resource="reflection_glint" />
+        </PartImage>
+      </Group>
+      <Group name="activeHour" x="0" y="0" width="480" height="480" alpha="255">
+        <Transform target="angle" value="[HOUR_0_11]*30+[MINUTE]*.5+([SECOND_MILLISECOND])/120" />
+        <PartImage x="0" y="0" width="480" height="480">
+          <Image resource="active_hour" />
+        </PartImage>
+      </Group>
+      <Group name="activeMinute" x="0" y="0" width="480" height="480" alpha="255">
+        <Transform target="angle" value="[MINUTE]*6+([SECOND_MILLISECOND])/10" />
+        <PartImage x="0" y="0" width="480" height="480">
+          <Image resource="active_minute" />
+        </PartImage>
+      </Group>
+      <Group name="activeSeconds" x="0" y="0" width="480" height="480" alpha="255">
+        <Transform target="alpha" value="[CONFIGURATION.needle] == &quot;on&quot; ? 255 : 0" />
+        <Transform target="angle" value="[SECOND_MILLISECOND]*6" />
+        <Condition>
+          <Expressions>
+            <Expression name="p0">[CONFIGURATION.palette] == "bloom"</Expression>
+            <Expression name="p1">[CONFIGURATION.palette] == "lagoon"</Expression>
+            <Expression name="p2">[CONFIGURATION.palette] == "ember"</Expression>
+            <Expression name="p0_x_opal">[CONFIGURATION.palette] == "opal"</Expression>
+            <Expression name="p0_x_violet">[CONFIGURATION.palette] == "violet"</Expression>
+          </Expressions>
+          <Compare expression="p0">
+            <PartImage x="0" y="0" width="480" height="480">
+              <Image resource="seconds_0" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p1">
+            <PartImage x="0" y="0" width="480" height="480">
+              <Image resource="seconds_1" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p2">
+            <PartImage x="0" y="0" width="480" height="480">
+              <Image resource="seconds_2" />
+            </PartImage>
+          </Compare>
+          <Compare expression="p0_x_opal">
+            <PartImage x="0" y="0" width="480" height="480">
+              <Image resource="seconds_0" />
+              <ImageFilters>
+                <HsbFilter hueRotate="170" saturate="1" brightness="1" />
+              </ImageFilters>
+            </PartImage>
+          </Compare>
+          <Compare expression="p0_x_violet">
+            <PartImage x="0" y="0" width="480" height="480">
+              <Image resource="seconds_0" />
+              <ImageFilters>
+                <HsbFilter hueRotate="295" saturate="1" brightness="1" />
+              </ImageFilters>
+            </PartImage>
+          </Compare>
+        </Condition>
+      </Group>
+      <Condition>
+        <Expressions>
+          <Expression name="p0">[CONFIGURATION.palette] == "bloom"</Expression>
+          <Expression name="p1">[CONFIGURATION.palette] == "lagoon"</Expression>
+          <Expression name="p2">[CONFIGURATION.palette] == "ember"</Expression>
+          <Expression name="p0_x_opal">[CONFIGURATION.palette] == "opal"</Expression>
+          <Expression name="p0_x_violet">[CONFIGURATION.palette] == "violet"</Expression>
+        </Expressions>
+        <Compare expression="p0">
+          <PartImage x="227" y="227" width="26" height="26">
+            <Image resource="active_pin_0" />
+          </PartImage>
+        </Compare>
+        <Compare expression="p1">
+          <PartImage x="227" y="227" width="26" height="26">
+            <Image resource="active_pin_1" />
+          </PartImage>
+        </Compare>
+        <Compare expression="p2">
+          <PartImage x="227" y="227" width="26" height="26">
+            <Image resource="active_pin_2" />
+          </PartImage>
+        </Compare>
+        <Compare expression="p0_x_opal">
+          <PartImage x="227" y="227" width="26" height="26">
+            <Image resource="active_pin_0" />
+            <ImageFilters>
+              <HsbFilter hueRotate="170" saturate="1" brightness="1" />
+            </ImageFilters>
+          </PartImage>
+        </Compare>
+        <Compare expression="p0_x_violet">
+          <PartImage x="227" y="227" width="26" height="26">
+            <Image resource="active_pin_0" />
+            <ImageFilters>
+              <HsbFilter hueRotate="295" saturate="1" brightness="1" />
+            </ImageFilters>
+          </PartImage>
+        </Compare>
+      </Condition>
+    </Group>
+    <Group name="ambientDial" x="0" y="0" width="480" height="480" alpha="0">
+      <Variant mode="AMBIENT" target="alpha" value="255" />
+      <Condition>
+        <Expressions>
+          <Expression name="p0">[CONFIGURATION.palette] == "bloom"</Expression>
+          <Expression name="p1">[CONFIGURATION.palette] == "lagoon"</Expression>
+          <Expression name="p2">[CONFIGURATION.palette] == "ember"</Expression>
+          <Expression name="p0_x_opal">[CONFIGURATION.palette] == "opal"</Expression>
+          <Expression name="p0_x_violet">[CONFIGURATION.palette] == "violet"</Expression>
+        </Expressions>
+        <Compare expression="p0">
+          <Group name="ambientPalette0" x="0" y="0" width="480" height="480" alpha="255">
+            <PartImage x="0" y="0" width="480" height="480">
+              <Image resource="ambient_0" />
+            </PartImage>
+            <Group name="ambientFan0_0" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-0+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-0+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-0+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-0+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-0+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-0+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="240" y="0" width="120" height="240">
+                <Image resource="ambient_0_fan_0" />
+              </PartImage>
+            </Group>
+            <Group name="ambientFan0_1" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-1+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-1+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-1+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-1+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-1+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-1+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="240" y="32" width="208" height="208">
+                <Image resource="ambient_0_fan_1" />
+              </PartImage>
+            </Group>
+            <Group name="ambientFan0_2" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-2+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-2+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-2+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-2+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-2+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-2+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="242" y="120" width="238" height="148">
+                <Image resource="ambient_0_fan_2" />
+              </PartImage>
+            </Group>
+            <Group name="ambientFan0_3" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-3+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-3+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-3+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-3+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-3+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-3+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="240" y="240" width="240" height="120">
+                <Image resource="ambient_0_fan_3" />
+              </PartImage>
+            </Group>
+            <Group name="ambientFan0_4" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-4+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-4+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-4+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-4+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-4+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-4+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="240" y="240" width="208" height="208">
+                <Image resource="ambient_0_fan_4" />
+              </PartImage>
+            </Group>
+            <Group name="ambientFan0_5" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-5+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-5+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-5+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-5+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-5+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-5+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="212" y="242" width="148" height="238">
+                <Image resource="ambient_0_fan_5" />
+              </PartImage>
+            </Group>
+            <Group name="ambientFan0_6" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-6+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-6+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-6+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-6+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-6+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-6+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="120" y="240" width="120" height="240">
+                <Image resource="ambient_0_fan_6" />
+              </PartImage>
+            </Group>
+            <Group name="ambientFan0_7" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-7+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-7+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-7+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-7+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-7+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-7+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="32" y="240" width="208" height="208">
+                <Image resource="ambient_0_fan_7" />
+              </PartImage>
+            </Group>
+            <Group name="ambientFan0_8" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-8+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-8+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-8+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-8+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-8+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-8+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="0" y="212" width="238" height="148">
+                <Image resource="ambient_0_fan_8" />
+              </PartImage>
+            </Group>
+            <Group name="ambientFan0_9" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-9+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-9+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-9+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-9+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-9+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-9+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="0" y="120" width="240" height="120">
+                <Image resource="ambient_0_fan_9" />
+              </PartImage>
+            </Group>
+            <Group name="ambientFan0_10" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-10+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-10+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-10+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-10+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-10+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-10+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="32" y="32" width="208" height="208">
+                <Image resource="ambient_0_fan_10" />
+              </PartImage>
+            </Group>
+            <Group name="ambientFan0_11" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-11+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-11+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-11+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-11+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-11+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-11+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="120" y="0" width="148" height="238">
+                <Image resource="ambient_0_fan_11" />
+              </PartImage>
+            </Group>
+          </Group>
+        </Compare>
+        <Compare expression="p1">
+          <Group name="ambientPalette1" x="0" y="0" width="480" height="480" alpha="255">
+            <PartImage x="0" y="0" width="480" height="480">
+              <Image resource="ambient_1" />
+            </PartImage>
+            <Group name="ambientFan1_0" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-0+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-0+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-0+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-0+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-0+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-0+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="240" y="0" width="120" height="240">
+                <Image resource="ambient_1_fan_0" />
+              </PartImage>
+            </Group>
+            <Group name="ambientFan1_1" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-1+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-1+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-1+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-1+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-1+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-1+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="240" y="32" width="208" height="208">
+                <Image resource="ambient_1_fan_1" />
+              </PartImage>
+            </Group>
+            <Group name="ambientFan1_2" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-2+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-2+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-2+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-2+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-2+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-2+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="242" y="120" width="238" height="148">
+                <Image resource="ambient_1_fan_2" />
+              </PartImage>
+            </Group>
+            <Group name="ambientFan1_3" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-3+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-3+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-3+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-3+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-3+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-3+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="240" y="240" width="240" height="120">
+                <Image resource="ambient_1_fan_3" />
+              </PartImage>
+            </Group>
+            <Group name="ambientFan1_4" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-4+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-4+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-4+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-4+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-4+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-4+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="240" y="240" width="208" height="208">
+                <Image resource="ambient_1_fan_4" />
+              </PartImage>
+            </Group>
+            <Group name="ambientFan1_5" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-5+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-5+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-5+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-5+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-5+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-5+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="212" y="242" width="148" height="238">
+                <Image resource="ambient_1_fan_5" />
+              </PartImage>
+            </Group>
+            <Group name="ambientFan1_6" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-6+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-6+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-6+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-6+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-6+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-6+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="120" y="240" width="120" height="240">
+                <Image resource="ambient_1_fan_6" />
+              </PartImage>
+            </Group>
+            <Group name="ambientFan1_7" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-7+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-7+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-7+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-7+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-7+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-7+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="32" y="240" width="208" height="208">
+                <Image resource="ambient_1_fan_7" />
+              </PartImage>
+            </Group>
+            <Group name="ambientFan1_8" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-8+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-8+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-8+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-8+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-8+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-8+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="0" y="212" width="238" height="148">
+                <Image resource="ambient_1_fan_8" />
+              </PartImage>
+            </Group>
+            <Group name="ambientFan1_9" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-9+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-9+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-9+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-9+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-9+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-9+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="0" y="120" width="240" height="120">
+                <Image resource="ambient_1_fan_9" />
+              </PartImage>
+            </Group>
+            <Group name="ambientFan1_10" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-10+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-10+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-10+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-10+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-10+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-10+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="32" y="32" width="208" height="208">
+                <Image resource="ambient_1_fan_10" />
+              </PartImage>
+            </Group>
+            <Group name="ambientFan1_11" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-11+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-11+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-11+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-11+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-11+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-11+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="120" y="0" width="148" height="238">
+                <Image resource="ambient_1_fan_11" />
+              </PartImage>
+            </Group>
+          </Group>
+        </Compare>
+        <Compare expression="p2">
+          <Group name="ambientPalette2" x="0" y="0" width="480" height="480" alpha="255">
+            <PartImage x="0" y="0" width="480" height="480">
+              <Image resource="ambient_2" />
+            </PartImage>
+            <Group name="ambientFan2_0" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-0+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-0+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-0+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-0+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-0+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-0+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="240" y="0" width="120" height="240">
+                <Image resource="ambient_2_fan_0" />
+              </PartImage>
+            </Group>
+            <Group name="ambientFan2_1" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-1+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-1+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-1+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-1+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-1+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-1+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="240" y="32" width="208" height="208">
+                <Image resource="ambient_2_fan_1" />
+              </PartImage>
+            </Group>
+            <Group name="ambientFan2_2" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-2+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-2+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-2+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-2+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-2+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-2+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="242" y="120" width="238" height="148">
+                <Image resource="ambient_2_fan_2" />
+              </PartImage>
+            </Group>
+            <Group name="ambientFan2_3" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-3+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-3+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-3+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-3+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-3+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-3+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="240" y="240" width="240" height="120">
+                <Image resource="ambient_2_fan_3" />
+              </PartImage>
+            </Group>
+            <Group name="ambientFan2_4" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-4+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-4+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-4+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-4+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-4+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-4+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="240" y="240" width="208" height="208">
+                <Image resource="ambient_2_fan_4" />
+              </PartImage>
+            </Group>
+            <Group name="ambientFan2_5" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-5+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-5+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-5+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-5+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-5+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-5+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="212" y="242" width="148" height="238">
+                <Image resource="ambient_2_fan_5" />
+              </PartImage>
+            </Group>
+            <Group name="ambientFan2_6" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-6+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-6+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-6+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-6+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-6+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-6+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="120" y="240" width="120" height="240">
+                <Image resource="ambient_2_fan_6" />
+              </PartImage>
+            </Group>
+            <Group name="ambientFan2_7" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-7+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-7+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-7+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-7+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-7+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-7+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="32" y="240" width="208" height="208">
+                <Image resource="ambient_2_fan_7" />
+              </PartImage>
+            </Group>
+            <Group name="ambientFan2_8" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-8+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-8+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-8+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-8+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-8+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-8+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="0" y="212" width="238" height="148">
+                <Image resource="ambient_2_fan_8" />
+              </PartImage>
+            </Group>
+            <Group name="ambientFan2_9" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-9+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-9+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-9+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-9+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-9+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-9+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="0" y="120" width="240" height="120">
+                <Image resource="ambient_2_fan_9" />
+              </PartImage>
+            </Group>
+            <Group name="ambientFan2_10" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-10+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-10+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-10+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-10+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-10+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-10+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="32" y="32" width="208" height="208">
+                <Image resource="ambient_2_fan_10" />
+              </PartImage>
+            </Group>
+            <Group name="ambientFan2_11" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-11+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-11+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-11+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-11+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-11+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-11+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="120" y="0" width="148" height="238">
+                <Image resource="ambient_2_fan_11" />
+              </PartImage>
+            </Group>
+          </Group>
+        </Compare>
+        <Compare expression="p0_x_opal">
+          <Group name="ambientPalette0_opal" x="0" y="0" width="480" height="480" alpha="255">
+            <PartImage x="0" y="0" width="480" height="480">
+              <Image resource="ambient_0" />
+              <ImageFilters>
+                <HsbFilter hueRotate="170" saturate="1" brightness="1" />
+              </ImageFilters>
+            </PartImage>
+            <Group name="ambientFan0_0_opal" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-0+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-0+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-0+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-0+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-0+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-0+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="240" y="0" width="120" height="240">
+                <Image resource="ambient_0_fan_0" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="170" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Group>
+            <Group name="ambientFan0_1_opal" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-1+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-1+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-1+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-1+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-1+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-1+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="240" y="32" width="208" height="208">
+                <Image resource="ambient_0_fan_1" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="170" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Group>
+            <Group name="ambientFan0_2_opal" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-2+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-2+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-2+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-2+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-2+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-2+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="242" y="120" width="238" height="148">
+                <Image resource="ambient_0_fan_2" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="170" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Group>
+            <Group name="ambientFan0_3_opal" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-3+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-3+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-3+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-3+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-3+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-3+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="240" y="240" width="240" height="120">
+                <Image resource="ambient_0_fan_3" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="170" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Group>
+            <Group name="ambientFan0_4_opal" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-4+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-4+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-4+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-4+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-4+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-4+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="240" y="240" width="208" height="208">
+                <Image resource="ambient_0_fan_4" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="170" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Group>
+            <Group name="ambientFan0_5_opal" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-5+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-5+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-5+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-5+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-5+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-5+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="212" y="242" width="148" height="238">
+                <Image resource="ambient_0_fan_5" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="170" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Group>
+            <Group name="ambientFan0_6_opal" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-6+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-6+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-6+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-6+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-6+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-6+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="120" y="240" width="120" height="240">
+                <Image resource="ambient_0_fan_6" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="170" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Group>
+            <Group name="ambientFan0_7_opal" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-7+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-7+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-7+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-7+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-7+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-7+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="32" y="240" width="208" height="208">
+                <Image resource="ambient_0_fan_7" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="170" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Group>
+            <Group name="ambientFan0_8_opal" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-8+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-8+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-8+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-8+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-8+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-8+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="0" y="212" width="238" height="148">
+                <Image resource="ambient_0_fan_8" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="170" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Group>
+            <Group name="ambientFan0_9_opal" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-9+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-9+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-9+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-9+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-9+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-9+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="0" y="120" width="240" height="120">
+                <Image resource="ambient_0_fan_9" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="170" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Group>
+            <Group name="ambientFan0_10_opal" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-10+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-10+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-10+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-10+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-10+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-10+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="32" y="32" width="208" height="208">
+                <Image resource="ambient_0_fan_10" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="170" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Group>
+            <Group name="ambientFan0_11_opal" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-11+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-11+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-11+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-11+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-11+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-11+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="120" y="0" width="148" height="238">
+                <Image resource="ambient_0_fan_11" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="170" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Group>
+          </Group>
+        </Compare>
+        <Compare expression="p0_x_violet">
+          <Group name="ambientPalette0_violet" x="0" y="0" width="480" height="480" alpha="255">
+            <PartImage x="0" y="0" width="480" height="480">
+              <Image resource="ambient_0" />
+              <ImageFilters>
+                <HsbFilter hueRotate="295" saturate="1" brightness="1" />
+              </ImageFilters>
+            </PartImage>
+            <Group name="ambientFan0_0_violet" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-0+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-0+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-0+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-0+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-0+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-0+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="240" y="0" width="120" height="240">
+                <Image resource="ambient_0_fan_0" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="295" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Group>
+            <Group name="ambientFan0_1_violet" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-1+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-1+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-1+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-1+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-1+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-1+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="240" y="32" width="208" height="208">
+                <Image resource="ambient_0_fan_1" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="295" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Group>
+            <Group name="ambientFan0_2_violet" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-2+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-2+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-2+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-2+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-2+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-2+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="242" y="120" width="238" height="148">
+                <Image resource="ambient_0_fan_2" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="295" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Group>
+            <Group name="ambientFan0_3_violet" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-3+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-3+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-3+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-3+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-3+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-3+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="240" y="240" width="240" height="120">
+                <Image resource="ambient_0_fan_3" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="295" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Group>
+            <Group name="ambientFan0_4_violet" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-4+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-4+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-4+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-4+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-4+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-4+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="240" y="240" width="208" height="208">
+                <Image resource="ambient_0_fan_4" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="295" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Group>
+            <Group name="ambientFan0_5_violet" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-5+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-5+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-5+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-5+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-5+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-5+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="212" y="242" width="148" height="238">
+                <Image resource="ambient_0_fan_5" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="295" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Group>
+            <Group name="ambientFan0_6_violet" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-6+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-6+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-6+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-6+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-6+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-6+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="120" y="240" width="120" height="240">
+                <Image resource="ambient_0_fan_6" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="295" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Group>
+            <Group name="ambientFan0_7_violet" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-7+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-7+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-7+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-7+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-7+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-7+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="32" y="240" width="208" height="208">
+                <Image resource="ambient_0_fan_7" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="295" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Group>
+            <Group name="ambientFan0_8_violet" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-8+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-8+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-8+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-8+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-8+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-8+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="0" y="212" width="238" height="148">
+                <Image resource="ambient_0_fan_8" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="295" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Group>
+            <Group name="ambientFan0_9_violet" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-9+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-9+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-9+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-9+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-9+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-9+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="0" y="120" width="240" height="120">
+                <Image resource="ambient_0_fan_9" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="295" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Group>
+            <Group name="ambientFan0_10_violet" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-10+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-10+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-10+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-10+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-10+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-10+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="32" y="32" width="208" height="208">
+                <Image resource="ambient_0_fan_10" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="295" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Group>
+            <Group name="ambientFan0_11_violet" x="0" y="0" width="480" height="480" alpha="255">
+              <Transform target="alpha" value="255*(clamp(((((([MINUTE]+(0)/60)/5)-11+18)%12-6)+.09)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-11+18)%12-6)+.09)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-11+18)%12-6)+.09)/.18,0,1)))*(1-(clamp(((((([MINUTE]+(0)/60)/5)-11+18)%12-6)-.91)/.18,0,1)*clamp(((((([MINUTE]+(0)/60)/5)-11+18)%12-6)-.91)/.18,0,1)*(3-2*clamp(((((([MINUTE]+(0)/60)/5)-11+18)%12-6)-.91)/.18,0,1))))" />
+              <PartImage x="120" y="0" width="148" height="238">
+                <Image resource="ambient_0_fan_11" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="295" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Group>
+          </Group>
+        </Compare>
+      </Condition>
+      <Group name="ambientHour" x="0" y="0" width="480" height="480" alpha="255">
+        <Transform target="angle" value="[HOUR_0_11]*30+[MINUTE]*.5+(0)/120" />
+        <PartImage x="0" y="0" width="480" height="480">
+          <Image resource="ambient_hour" />
+        </PartImage>
+      </Group>
+      <Group name="ambientMinute" x="0" y="0" width="480" height="480" alpha="255">
+        <Transform target="angle" value="[MINUTE]*6+(0)/10" />
+        <PartImage x="0" y="0" width="480" height="480">
+          <Image resource="ambient_minute" />
+        </PartImage>
+      </Group>
+      <Condition>
+        <Expressions>
+          <Expression name="p0">[CONFIGURATION.palette] == "bloom"</Expression>
+          <Expression name="p1">[CONFIGURATION.palette] == "lagoon"</Expression>
+          <Expression name="p2">[CONFIGURATION.palette] == "ember"</Expression>
+          <Expression name="p0_x_opal">[CONFIGURATION.palette] == "opal"</Expression>
+          <Expression name="p0_x_violet">[CONFIGURATION.palette] == "violet"</Expression>
+        </Expressions>
+        <Compare expression="p0">
+          <PartImage x="227" y="227" width="26" height="26">
+            <Image resource="ambient_pin_0" />
+          </PartImage>
+        </Compare>
+        <Compare expression="p1">
+          <PartImage x="227" y="227" width="26" height="26">
+            <Image resource="ambient_pin_1" />
+          </PartImage>
+        </Compare>
+        <Compare expression="p2">
+          <PartImage x="227" y="227" width="26" height="26">
+            <Image resource="ambient_pin_2" />
+          </PartImage>
+        </Compare>
+        <Compare expression="p0_x_opal">
+          <PartImage x="227" y="227" width="26" height="26">
+            <Image resource="ambient_pin_0" />
+            <ImageFilters>
+              <HsbFilter hueRotate="170" saturate="1" brightness="1" />
+            </ImageFilters>
+          </PartImage>
+        </Compare>
+        <Compare expression="p0_x_violet">
+          <PartImage x="227" y="227" width="26" height="26">
+            <Image resource="ambient_pin_0" />
+            <ImageFilters>
+              <HsbFilter hueRotate="295" saturate="1" brightness="1" />
+            </ImageFilters>
+          </PartImage>
+        </Compare>
+      </Condition>
+    </Group>
+    <ComplicationSlot x="190" y="352" width="100" height="44" slotId="101" name="data_bottom" displayName="data_bottom" isCustomizable="TRUE" supportedTypes="SHORT_TEXT RANGED_VALUE MONOCHROMATIC_IMAGE GOAL_PROGRESS EMPTY">
+      <BoundingRoundBox x="0" y="0" width="100" height="44" cornerRadius="22" />
+      <DefaultProviderPolicy defaultSystemProvider="EMPTY" defaultSystemProviderType="EMPTY" />
+      <Complication type="EMPTY" />
+      <Complication type="SHORT_TEXT">
+        <Group name="data_SHORT_TEXT_active" x="0" y="0" width="100" height="44" alpha="255">
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <PartDraw x="0" y="0" width="100" height="44">
+            <RoundRectangle x="2" y="2" width="96" height="40" cornerRadiusX="20" cornerRadiusY="20">
+              <Fill color="#CD20152B" />
+            </RoundRectangle>
+            <RoundRectangle x="2" y="2" width="96" height="40" cornerRadiusX="20" cornerRadiusY="20">
+              <Stroke color="#AB94AA" thickness="1" />
+            </RoundRectangle>
+          </PartDraw>
+          <PartText x="5" y="1" width="90" height="42">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+              <Font family="SYNC_TO_DEVICE" size="18" weight="BOLD" color="#FFFFFF">
+                <Template>%s<Parameter expression="[COMPLICATION.TEXT]" />
+                </Template>
+              </Font>
+            </Text>
+          </PartText>
+        </Group>
+        <Group name="data_SHORT_TEXT_ambient" x="0" y="0" width="100" height="44" alpha="0">
+          <Variant mode="AMBIENT" target="alpha" value="255" />
+          <PartDraw x="0" y="0" width="100" height="44">
+            <RoundRectangle x="2" y="2" width="96" height="40" cornerRadiusX="20" cornerRadiusY="20">
+              <Fill color="#000000" />
+            </RoundRectangle>
+            <RoundRectangle x="2" y="2" width="96" height="40" cornerRadiusX="20" cornerRadiusY="20">
+              <Stroke color="#67495E" thickness="1" />
+            </RoundRectangle>
+          </PartDraw>
+          <PartText x="5" y="1" width="90" height="42">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+              <Font family="SYNC_TO_DEVICE" size="18" weight="BOLD" color="#CCCCCC">
+                <Template>%s<Parameter expression="[COMPLICATION.TEXT]" />
+                </Template>
+              </Font>
+            </Text>
+          </PartText>
+        </Group>
+      </Complication>
+      <Complication type="RANGED_VALUE">
+        <Group name="data_RANGED_VALUE_active" x="0" y="0" width="100" height="44" alpha="255">
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <PartDraw x="0" y="0" width="100" height="44">
+            <RoundRectangle x="2" y="2" width="96" height="40" cornerRadiusX="20" cornerRadiusY="20">
+              <Fill color="#CD20152B" />
+            </RoundRectangle>
+            <RoundRectangle x="2" y="2" width="96" height="40" cornerRadiusX="20" cornerRadiusY="20">
+              <Stroke color="#AB94AA" thickness="1" />
+            </RoundRectangle>
+          </PartDraw>
+          <PartText x="5" y="1" width="90" height="42">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+              <Font family="SYNC_TO_DEVICE" size="18" weight="BOLD" color="#FFFFFF">
+                <Template>%s<Parameter expression="[COMPLICATION.TEXT] != null &amp;&amp; [COMPLICATION.TEXT] != &quot;&quot; ? [COMPLICATION.TEXT] : numberFormat(&quot;0.#&quot;, [COMPLICATION.RANGED_VALUE_VALUE])" />
+                </Template>
+              </Font>
+            </Text>
+          </PartText>
+        </Group>
+        <Group name="data_RANGED_VALUE_ambient" x="0" y="0" width="100" height="44" alpha="0">
+          <Variant mode="AMBIENT" target="alpha" value="255" />
+          <PartDraw x="0" y="0" width="100" height="44">
+            <RoundRectangle x="2" y="2" width="96" height="40" cornerRadiusX="20" cornerRadiusY="20">
+              <Fill color="#000000" />
+            </RoundRectangle>
+            <RoundRectangle x="2" y="2" width="96" height="40" cornerRadiusX="20" cornerRadiusY="20">
+              <Stroke color="#67495E" thickness="1" />
+            </RoundRectangle>
+          </PartDraw>
+          <PartText x="5" y="1" width="90" height="42">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+              <Font family="SYNC_TO_DEVICE" size="18" weight="BOLD" color="#CCCCCC">
+                <Template>%s<Parameter expression="[COMPLICATION.TEXT] != null &amp;&amp; [COMPLICATION.TEXT] != &quot;&quot; ? [COMPLICATION.TEXT] : numberFormat(&quot;0.#&quot;, [COMPLICATION.RANGED_VALUE_VALUE])" />
+                </Template>
+              </Font>
+            </Text>
+          </PartText>
+        </Group>
+      </Complication>
+      <Complication type="MONOCHROMATIC_IMAGE">
+        <Group name="data_MONOCHROMATIC_IMAGE_active" x="0" y="0" width="100" height="44" alpha="255">
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <PartDraw x="0" y="0" width="100" height="44">
+            <RoundRectangle x="2" y="2" width="96" height="40" cornerRadiusX="20" cornerRadiusY="20">
+              <Fill color="#CD20152B" />
+            </RoundRectangle>
+            <RoundRectangle x="2" y="2" width="96" height="40" cornerRadiusX="20" cornerRadiusY="20">
+              <Stroke color="#AB94AA" thickness="1" />
+            </RoundRectangle>
+          </PartDraw>
+          <PartImage x="32" y="4" width="36" height="36" tintColor="#FFFFFF">
+            <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+          </PartImage>
+        </Group>
+        <Group name="data_MONOCHROMATIC_IMAGE_ambient" x="0" y="0" width="100" height="44" alpha="0">
+          <Variant mode="AMBIENT" target="alpha" value="255" />
+          <PartDraw x="0" y="0" width="100" height="44">
+            <RoundRectangle x="2" y="2" width="96" height="40" cornerRadiusX="20" cornerRadiusY="20">
+              <Fill color="#000000" />
+            </RoundRectangle>
+            <RoundRectangle x="2" y="2" width="96" height="40" cornerRadiusX="20" cornerRadiusY="20">
+              <Stroke color="#67495E" thickness="1" />
+            </RoundRectangle>
+          </PartDraw>
+          <PartImage x="32" y="4" width="36" height="36" tintColor="#FFFFFF">
+            <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+          </PartImage>
+        </Group>
+      </Complication>
+      <Complication type="GOAL_PROGRESS">
+        <Group name="data_GOAL_PROGRESS_active" x="0" y="0" width="100" height="44" alpha="255">
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <PartDraw x="0" y="0" width="100" height="44">
+            <RoundRectangle x="2" y="2" width="96" height="40" cornerRadiusX="20" cornerRadiusY="20">
+              <Fill color="#CD20152B" />
+            </RoundRectangle>
+            <RoundRectangle x="2" y="2" width="96" height="40" cornerRadiusX="20" cornerRadiusY="20">
+              <Stroke color="#AB94AA" thickness="1" />
+            </RoundRectangle>
+          </PartDraw>
+          <PartText x="5" y="1" width="90" height="42">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+              <Font family="SYNC_TO_DEVICE" size="18" weight="BOLD" color="#FFFFFF">
+                <Template>%s<Parameter expression="[COMPLICATION.TEXT] != null &amp;&amp; [COMPLICATION.TEXT] != &quot;&quot; ? [COMPLICATION.TEXT] : numberFormat(&quot;0.#&quot;, [COMPLICATION.GOAL_PROGRESS_VALUE])" />
+                </Template>
+              </Font>
+            </Text>
+          </PartText>
+        </Group>
+        <Group name="data_GOAL_PROGRESS_ambient" x="0" y="0" width="100" height="44" alpha="0">
+          <Variant mode="AMBIENT" target="alpha" value="255" />
+          <PartDraw x="0" y="0" width="100" height="44">
+            <RoundRectangle x="2" y="2" width="96" height="40" cornerRadiusX="20" cornerRadiusY="20">
+              <Fill color="#000000" />
+            </RoundRectangle>
+            <RoundRectangle x="2" y="2" width="96" height="40" cornerRadiusX="20" cornerRadiusY="20">
+              <Stroke color="#67495E" thickness="1" />
+            </RoundRectangle>
+          </PartDraw>
+          <PartText x="5" y="1" width="90" height="42">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+              <Font family="SYNC_TO_DEVICE" size="18" weight="BOLD" color="#CCCCCC">
+                <Template>%s<Parameter expression="[COMPLICATION.TEXT] != null &amp;&amp; [COMPLICATION.TEXT] != &quot;&quot; ? [COMPLICATION.TEXT] : numberFormat(&quot;0.#&quot;, [COMPLICATION.GOAL_PROGRESS_VALUE])" />
+                </Template>
+              </Font>
+            </Text>
+          </PartText>
+        </Group>
+      </Complication>
+    </ComplicationSlot>
+  </Scene>
+</WatchFace>

@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "id": "hopper",
+  "name": "Hopper",
+  "kind": "watchface",
+  "idea": "The two halves of the time form an hourglass. Each second, one of sixty beads pauses between the digits and falls through. Gravity reverses at every minute.",
+  "description": "A guided throat meters the moving beads. Grey waits, orange marks the transfer and ivory collects elapsed seconds. The date moves to the supply side when gravity changes.",
+  "summary": "A reversible hourglass with live mechanical particle transfer and a moving calendar.",
+  "how_to_read": "Hours on the left, minutes on the right. Sixty beads measure seconds; gravity reverses each minute.",
+  "motion": "The original C++ contact-constrained bead paths, bounded-error native linear interpolation; one-second metering and alternating gravity.",
+  "aod": "One filled dot per completed minute of this hour. A stationary orange ring represents the current minute. Hollow dots represent the remaining minutes after it.",
+  "package_id": "studio.sysrv.quartet.hopper",
+  "original_work_license": "GPL-3.0-or-later",
+  "third_party_licenses": "Original supplied MIT concept retained; Doto cached glyph outlines SIL OFL-1.1. Earlier Capstan and Raster original glyphs reused as credited.",
+  "platform": {
+    "watch_face_format": 4,
+    "min_sdk": 36,
+    "target_sdk": 36,
+    "version_code": 1,
+    "version_name": "1.0.0"
+  },
+  "files": {
+    "source": "source/generate.py",
+    "concept_source": "source/concept/studio.cjs",
+    "watchface": "res/raw/watchface.xml",
+    "readme": "README.md",
+    "manifest": "AndroidManifest.xml",
+    "picker_preview": "res/drawable-nodpi/preview.png",
+    "asset_generator": "generate-assets.py",
+    "generated_asset_manifest": "generated-assets.json",
+    "semantic_contract": "source/verity-contract.xml",
+    "host_proof": "source/host-proof.py"
+  },
+  "editor": {
+    "native_watch_face_editor": true,
+    "settings": [
+      {
+        "id": "palette",
+        "label": "Palette",
+        "type": "ColorConfiguration",
+        "default": "original",
+        "options": [
+          {
+            "id": "original",
+            "label": "Original",
+            "colors": "#F4F4EE #FF4919 #696969 #A94125 #86878A"
+          },
+          {
+            "id": "cyan",
+            "label": "Frost",
+            "colors": "#F0F4FF #48BDDB #6E7483 #32778C #8997A9"
+          },
+          {
+            "id": "lime",
+            "label": "Phosphor",
+            "colors": "#F2F4E8 #C4D75B #6D756B #79893D #90947E"
+          },
+          {
+            "id": "mono",
+            "label": "Mono",
+            "colors": "#F4F4EE #B8B8B5 #696969 #777777 #86878A"
+          },
+          {
+            "id": "orchid",
+            "label": "Orchid",
+            "colors": "#F7EEFB #D7A0FF #77717F #8A599E #9C8FA6"
+          },
+          {
+            "id": "mango",
+            "label": "Mango",
+            "colors": "#FFF4DD #FFBD62 #777063 #A87B36 #9D9281"
+          },
+          {
+            "id": "jade",
+            "label": "Jade",
+            "colors": "#E8F9F1 #56D6B2 #65776F #2B8B72 #849C92"
+          }
+        ]
+      }
+    ],
+    "complication_slots": [
+      {
+        "slot_id": "1",
+        "label": "Optional provider above the hour",
+        "supported_types": [
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "89",
+          "y": "171",
+          "width": "64",
+          "height": "20"
+        },
+        "bounds": {
+          "type": "BoundingRoundBox",
+          "x": "0",
+          "y": "0",
+          "width": "64",
+          "height": "20",
+          "cornerRadius": "10"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      }
+    ]
+  },
+  "author": "kerneldroid (sysrv64)"
+}

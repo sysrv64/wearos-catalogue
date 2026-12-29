@@ -1,0 +1,23 @@
+{
+  "schema_version":1,
+  "id":"overtone",
+  "name":"Overtone",
+  "kind":"concept",
+  "idea":"Let the wave carry the charge. Its bright loop climbs the right side of the dial as the battery fills.",
+  "description":"An original ribbon of light inspired by Xperia Z drifts around a two-line clock inspired by Xperia X. Four custom drawn digits sit above a compact English date.",
+  "how_to_read":"Hours above minutes in 24-hour format. The knot sits low at empty, halfway up at 50 percent and high at full charge. This is a qualitative indicator.",
+  "motion":"The folds oscillate in a 60-second cycle around a charge-dependent anchor. Only the simulated charge changes the anchor height.",
+  "aod":"Three stationary threads, a dimmed clock, the date and the same charge anchor. No glow or animated oscillation.",
+  "files":{
+    "source":"source/Overtone.cjs",
+    "active":"Overtone-Active.png",
+    "aod":"Overtone-AOD.png",
+    "interactive":"Overtone.html",
+    "animation":"Overtone.mp4",
+    "variants":["Overtone-Azure.png","Overtone-Azure-AOD.png","Overtone-Crimson.png","Overtone-Crimson-AOD.png"],
+    "states":["Overtone-Low.png","Overtone-Full.png"],
+    "guide":"README.md"
+  },
+  "demo":{"time":"10:35:00","date":"2026-12-28","palettes":["Violet","Azure","Crimson"],"battery_percent":72,"battery_simulated":true,"fps":30,"duration_seconds":15},
+  "development":{"platform":"Offline browser concept and Node.js renderer","test":"node source/test.cjs","command_from_root":"npm install --prefix source && node source/preview.cjs && node source/Overtone.cjs && node source/Overtone.cjs --video"}
+}

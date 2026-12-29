@@ -1,0 +1,60 @@
+{
+  "settings": [
+    {
+      "id": "palette",
+      "options": [
+        [
+          "jade",
+          "Jade overtone",
+          -117
+        ]
+      ],
+      "mode": "branch",
+      "filter_art": true,
+      "custom_mode": true
+    }
+  ],
+  "roles": [
+    "#F5EAFF",
+    "#12051D"
+  ],
+  "independent": false,
+  "role_labels": [
+    "Signal stroke",
+    "Signal background"
+  ],
+  "native_presets": [
+    [
+      "frost",
+      "Frost",
+      [
+        "#E4F7FF",
+        "#071C29"
+      ]
+    ],
+    [
+      "copper",
+      "Copper",
+      [
+        "#FFDBAE",
+        "#30170C"
+      ]
+    ],
+    [
+      "jade",
+      "Jade",
+      [
+        "#D1F8E4",
+        "#0B271F"
+      ]
+    ],
+    [
+      "rose",
+      "Rose",
+      [
+        "#FFE1EA",
+        "#2C1022"
+      ]
+    ]
+  ]
+}

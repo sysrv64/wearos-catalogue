@@ -1,0 +1,173 @@
+{
+  "schema": 1,
+  "files": [
+    {
+      "path": "res/drawable-nodpi/dial_dark_day.png",
+      "width": 960,
+      "height": 960,
+      "rgba_sha256": "686a0f29d8037a8ff04dfd84a1586ba9882f1accc24ef8c2c099e433fa720268",
+      "original_bytes": 1020630
+    },
+    {
+      "path": "res/drawable-nodpi/dial_dark_night.png",
+      "width": 960,
+      "height": 960,
+      "rgba_sha256": "df72c330f8396fcbb40fa1d1920a31373ff01496ec51c472d7078d778a01afa5",
+      "original_bytes": 990716
+    },
+    {
+      "path": "res/drawable-nodpi/dial_graphite_day.png",
+      "width": 960,
+      "height": 960,
+      "rgba_sha256": "96c5c5febfcdd887001131afc05d834bb3bb8721c64a93e7436c0e4ef0a23b80",
+      "original_bytes": 994373
+    },
+    {
+      "path": "res/drawable-nodpi/dial_graphite_night.png",
+      "width": 960,
+      "height": 960,
+      "rgba_sha256": "16c7f6e202659e313007089b650defb9d764b423b5d45ee254cb173dd6d261ed",
+      "original_bytes": 939752
+    },
+    {
+      "path": "res/drawable-nodpi/dial_light_day.png",
+      "width": 960,
+      "height": 960,
+      "rgba_sha256": "8cc96481882737f61cc25bf2376fa9c6d7eefba2b45f752935906bf9c7b4b009",
+      "original_bytes": 1012546
+    },
+    {
+      "path": "res/drawable-nodpi/dial_light_night.png",
+      "width": 960,
+      "height": 960,
+      "rgba_sha256": "b1c5326514ef2e9d175e0cca10f50cbf01946033bb8ef5091700e17751dee65d",
+      "original_bytes": 992897
+    },
+    {
+      "path": "res/drawable-nodpi/dial_sandstone_day.png",
+      "width": 960,
+      "height": 960,
+      "rgba_sha256": "a30d647a59d75e408efb73cbad9e72de30e96c9998a56362e3b61406a87dfb93",
+      "original_bytes": 1007758
+    },
+    {
+      "path": "res/drawable-nodpi/dial_sandstone_night.png",
+      "width": 960,
+      "height": 960,
+      "rgba_sha256": "dc19f79b053bba81dec9fac4824cfe0f28755365a62e733bd616f3877e780719",
+      "original_bytes": 999201
+    },
+    {
+      "path": "res/drawable-nodpi/hour_ambient.png",
+      "width": 960,
+      "height": 960,
+      "rgba_sha256": "fdbd352e83e5fddd2d4645948df7cb5d5672dfad0f8f6f5e6b812120c9eb14e4",
+      "original_bytes": 7765
+    },
+    {
+      "path": "res/drawable-nodpi/hour_dark.png",
+      "width": 960,
+      "height": 960,
+      "rgba_sha256": "be1d0544e18bdca6bf9632bb407cbd7afe8ae2fc901aecaee0c874dd8fdad5cd",
+      "original_bytes": 124692
+    },
+    {
+      "path": "res/drawable-nodpi/hour_light.png",
+      "width": 960,
+      "height": 960,
+      "rgba_sha256": "8395d6e8a55177de900619dfd6021ecae009b2acd06942344c5ef48f81e8f870",
+      "original_bytes": 48701
+    },
+    {
+      "path": "res/drawable-nodpi/hour_shadow_dark.png",
+      "width": 960,
+      "height": 960,
+      "rgba_sha256": "bf71d3d7e35588dfad823445eda8191800c5568333e4235051b5e73014fbde5c",
+      "original_bytes": 6032
+    },
+    {
+      "path": "res/drawable-nodpi/hour_shadow_light.png",
+      "width": 960,
+      "height": 960,
+      "rgba_sha256": "09e12b6d9e958a91df9910d97edba0fa0a7e7f8410339fa9d8da0bfc8531e696",
+      "original_bytes": 5909
+    },
+    {
+      "path": "res/drawable-nodpi/minute_ambient.png",
+      "width": 960,
+      "height": 960,
+      "rgba_sha256": "54cef5ff4b5e55e005db908d7de3946e00bad5f125db1cbefb6690772c8bd047",
+      "original_bytes": 7202
+    },
+    {
+      "path": "res/drawable-nodpi/minute_dark.png",
+      "width": 960,
+      "height": 960,
+      "rgba_sha256": "8355d57c28df06b08a69dafe41d3e61498b9eb290e47e4bd67074baa695d568f",
+      "original_bytes": 105375
+    },
+    {
+      "path": "res/drawable-nodpi/minute_light.png",
+      "width": 960,
+      "height": 960,
+      "rgba_sha256": "2f630106e38f006058baec89268dc47e65f0e2a5aa105077e2779f46d5f2f31b",
+      "original_bytes": 42026
+    },
+    {
+      "path": "res/drawable-nodpi/minute_shadow_dark.png",
+      "width": 960,
+      "height": 960,
+      "rgba_sha256": "b24a04f76105d3c3655876e74f452ce74e33d5796e060f9329d28ca70078631e",
+      "original_bytes": 6218
+    },
+    {
+      "path": "res/drawable-nodpi/minute_shadow_light.png",
+      "width": 960,
+      "height": 960,
+      "rgba_sha256": "90fe1272ef4655cddc27e9edcd6cde2aee7e10161397b76481b6127db05f29eb",
+      "original_bytes": 6144
+    },
+    {
+      "path": "res/drawable-nodpi/monitoring.png",
+      "width": 96,
+      "height": 96,
+      "rgba_sha256": "f050b3e11fd366e305f2ca122771b43d20638b2dad139b602805f42ae0a19da5",
+      "original_bytes": 986
+    },
+    {
+      "path": "res/drawable-nodpi/preview.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "d6ba2cdc4811dd69bf862b0f2d27df292288463c42c6e26698fc47093c2b8d81",
+      "original_bytes": 219197
+    },
+    {
+      "path": "res/drawable-nodpi/sun_elevation.png",
+      "width": 168,
+      "height": 144,
+      "rgba_sha256": "d784afd0faa47396d20159ef1d9669eb69446b8d760c636121391f4ad86fb881",
+      "original_bytes": 821
+    },
+    {
+      "path": "res/drawable-nodpi/sunset_icon.png",
+      "width": 168,
+      "height": 136,
+      "rgba_sha256": "f590e43650d980244d27773ca3f14d3cff5f3a1089dc17fd71f6da2c2dbf989c",
+      "original_bytes": 749
+    }
+  ],
+  "retained": [
+    {
+      "path": "res/font/q_clock.ttf",
+      "sha256": "4c6685993a9fb5af7e952955ef1765eaec8f3261ec234617d3292c41b9bc27f0",
+      "original_bytes": 59280,
+      "reason": "Licensed original font subset is the irreducible input for exact typography and picker rendering."
+    },
+    {
+      "path": "res/font/q_lower.ttf",
+      "sha256": "2119d2771f01b8b753d2e51b34cd822b05f7f37a115c08a1392fa7945a7f136d",
+      "original_bytes": 58904,
+      "reason": "Licensed original font subset is the irreducible input for exact typography and picker rendering."
+    }
+  ]
+}

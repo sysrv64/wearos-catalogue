@@ -1,0 +1,115 @@
+<?xml version='1.0' encoding='utf-8'?>
+<WffContract version="1">
+  <Scenario id="duet-0-ACTIVE" mode="ACTIVE" date="2026-12-29" time="00:01:00" zone="Asia/Kathmandu">
+    <Set name="CONFIGURATION.peer_zone" type="string" value="london" />
+    <Reference name="duetPeerh" equals="18" epsilon="0.0001" />
+    <Reference name="duetPeerm" equals="16" epsilon="0.0001" />
+    <Visible select="//Group[@name='Region_same_minutes']" count="0" />
+    <Visible select="//Group[@name='Region_split_minutes']" count="1" />
+  </Scenario>
+  <Scenario id="duet-0-AMBIENT" mode="AMBIENT" date="2026-12-29" time="00:01:00" zone="Asia/Kathmandu">
+    <Set name="CONFIGURATION.peer_zone" type="string" value="london" />
+    <Reference name="duetPeerh" equals="18" epsilon="0.0001" />
+    <Reference name="duetPeerm" equals="16" epsilon="0.0001" />
+    <Visible select="//Group[@name='Region_same_minutes']" count="0" />
+    <Visible select="//Group[@name='Region_split_minutes']" count="1" />
+  </Scenario>
+  <Scenario id="duet-1-ACTIVE" mode="ACTIVE" date="2026-06-01" time="12:27:00" zone="Asia/Kolkata">
+    <Set name="CONFIGURATION.peer_zone" type="string" value="tokyo" />
+    <Reference name="duetPeerh" equals="15" epsilon="0.0001" />
+    <Reference name="duetPeerm" equals="57" epsilon="0.0001" />
+    <Visible select="//Group[@name='Region_same_minutes']" count="0" />
+    <Visible select="//Group[@name='Region_split_minutes']" count="1" />
+  </Scenario>
+  <Scenario id="duet-1-AMBIENT" mode="AMBIENT" date="2026-06-01" time="12:27:00" zone="Asia/Kolkata">
+    <Set name="CONFIGURATION.peer_zone" type="string" value="tokyo" />
+    <Reference name="duetPeerh" equals="15" epsilon="0.0001" />
+    <Reference name="duetPeerm" equals="57" epsilon="0.0001" />
+    <Visible select="//Group[@name='Region_same_minutes']" count="0" />
+    <Visible select="//Group[@name='Region_split_minutes']" count="1" />
+  </Scenario>
+  <Scenario id="duet-2-ACTIVE" mode="ACTIVE" date="2026-03-29" time="00:59:00" zone="UTC">
+    <Set name="CONFIGURATION.peer_zone" type="string" value="london" />
+    <Reference name="duetPeerh" equals="0" epsilon="0.0001" />
+    <Reference name="duetPeerm" equals="59" epsilon="0.0001" />
+    <Visible select="//Group[@name='Region_same_minutes']" count="1" />
+    <Visible select="//Group[@name='Region_split_minutes']" count="0" />
+  </Scenario>
+  <Scenario id="duet-2-AMBIENT" mode="AMBIENT" date="2026-03-29" time="00:59:00" zone="UTC">
+    <Set name="CONFIGURATION.peer_zone" type="string" value="london" />
+    <Reference name="duetPeerh" equals="0" epsilon="0.0001" />
+    <Reference name="duetPeerm" equals="59" epsilon="0.0001" />
+    <Visible select="//Group[@name='Region_same_minutes']" count="1" />
+    <Visible select="//Group[@name='Region_split_minutes']" count="0" />
+  </Scenario>
+  <Scenario id="duet-3-ACTIVE" mode="ACTIVE" date="2026-03-29" time="01:01:00" zone="UTC">
+    <Set name="CONFIGURATION.peer_zone" type="string" value="london" />
+    <Reference name="duetPeerh" equals="2" epsilon="0.0001" />
+    <Reference name="duetPeerm" equals="1" epsilon="0.0001" />
+    <Visible select="//Group[@name='Region_same_minutes']" count="1" />
+    <Visible select="//Group[@name='Region_split_minutes']" count="0" />
+  </Scenario>
+  <Scenario id="duet-3-AMBIENT" mode="AMBIENT" date="2026-03-29" time="01:01:00" zone="UTC">
+    <Set name="CONFIGURATION.peer_zone" type="string" value="london" />
+    <Reference name="duetPeerh" equals="2" epsilon="0.0001" />
+    <Reference name="duetPeerm" equals="1" epsilon="0.0001" />
+    <Visible select="//Group[@name='Region_same_minutes']" count="1" />
+    <Visible select="//Group[@name='Region_split_minutes']" count="0" />
+  </Scenario>
+  <Scenario id="duet-4-ACTIVE" mode="ACTIVE" date="2026-12-29" time="00:05:00" zone="Pacific/Auckland">
+    <Set name="CONFIGURATION.peer_zone" type="string" value="new_york" />
+    <Reference name="duetPeerh" equals="6" epsilon="0.0001" />
+    <Reference name="duetPeerm" equals="5" epsilon="0.0001" />
+    <Visible select="//Group[@name='Region_same_minutes']" count="1" />
+    <Visible select="//Group[@name='Region_split_minutes']" count="0" />
+  </Scenario>
+  <Scenario id="duet-4-AMBIENT" mode="AMBIENT" date="2026-12-29" time="00:05:00" zone="Pacific/Auckland">
+    <Set name="CONFIGURATION.peer_zone" type="string" value="new_york" />
+    <Reference name="duetPeerh" equals="6" epsilon="0.0001" />
+    <Reference name="duetPeerm" equals="5" epsilon="0.0001" />
+    <Visible select="//Group[@name='Region_same_minutes']" count="1" />
+    <Visible select="//Group[@name='Region_split_minutes']" count="0" />
+  </Scenario>
+  <Scenario id="duet-5-ACTIVE" mode="ACTIVE" date="2026-12-29" time="10:24:00" zone="Asia/Almaty">
+    <Set name="CONFIGURATION.peer_zone" type="string" value="london" />
+    <Reference name="duetPeerh" equals="5" epsilon="0.0001" />
+    <Reference name="duetPeerm" equals="24" epsilon="0.0001" />
+    <Visible select="//Group[@name='Region_same_minutes']" count="1" />
+    <Visible select="//Group[@name='Region_split_minutes']" count="0" />
+  </Scenario>
+  <Scenario id="duet-5-AMBIENT" mode="AMBIENT" date="2026-12-29" time="10:24:00" zone="Asia/Almaty">
+    <Set name="CONFIGURATION.peer_zone" type="string" value="london" />
+    <Reference name="duetPeerh" equals="5" epsilon="0.0001" />
+    <Reference name="duetPeerm" equals="24" epsilon="0.0001" />
+    <Visible select="//Group[@name='Region_same_minutes']" count="1" />
+    <Visible select="//Group[@name='Region_split_minutes']" count="0" />
+  </Scenario>
+  <Scenario id="duet-6-ACTIVE" mode="ACTIVE" date="2026-12-29" time="23:59:00" zone="America/New_York">
+    <Set name="CONFIGURATION.peer_zone" type="string" value="utc" />
+    <Reference name="duetPeerh" equals="4" epsilon="0.0001" />
+    <Reference name="duetPeerm" equals="59" epsilon="0.0001" />
+    <Visible select="//Group[@name='Region_same_minutes']" count="1" />
+    <Visible select="//Group[@name='Region_split_minutes']" count="0" />
+  </Scenario>
+  <Scenario id="duet-6-AMBIENT" mode="AMBIENT" date="2026-12-29" time="23:59:00" zone="America/New_York">
+    <Set name="CONFIGURATION.peer_zone" type="string" value="utc" />
+    <Reference name="duetPeerh" equals="4" epsilon="0.0001" />
+    <Reference name="duetPeerm" equals="59" epsilon="0.0001" />
+    <Visible select="//Group[@name='Region_same_minutes']" count="1" />
+    <Visible select="//Group[@name='Region_split_minutes']" count="0" />
+  </Scenario>
+  <Scenario id="duet-7-ACTIVE" mode="ACTIVE" date="2026-12-29" time="23:59:00" zone="Asia/Tokyo">
+    <Set name="CONFIGURATION.peer_zone" type="string" value="tokyo" />
+    <Reference name="duetPeerh" equals="23" epsilon="0.0001" />
+    <Reference name="duetPeerm" equals="59" epsilon="0.0001" />
+    <Visible select="//Group[@name='Region_same_minutes']" count="1" />
+    <Visible select="//Group[@name='Region_split_minutes']" count="0" />
+  </Scenario>
+  <Scenario id="duet-7-AMBIENT" mode="AMBIENT" date="2026-12-29" time="23:59:00" zone="Asia/Tokyo">
+    <Set name="CONFIGURATION.peer_zone" type="string" value="tokyo" />
+    <Reference name="duetPeerh" equals="23" epsilon="0.0001" />
+    <Reference name="duetPeerm" equals="59" epsilon="0.0001" />
+    <Visible select="//Group[@name='Region_same_minutes']" count="1" />
+    <Visible select="//Group[@name='Region_split_minutes']" count="0" />
+  </Scenario>
+</WffContract>

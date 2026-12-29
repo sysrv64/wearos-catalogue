@@ -1,0 +1,393 @@
+{
+  "schema_version": 1,
+  "id": "daylight",
+  "name": "Daylight",
+  "kind": "watchface",
+  "idea": "Make sunrise and sunset the endpoints of a clock that stretches with the season.",
+  "description": "A sun crosses a row of bars or dots during daylight. A crescent takes over at night. A selected city supplies the coordinates for local estimates.",
+  "summary": "Follow a moving sun or moon across a dial shaped by the selected city’s estimated sunrise and sunset.",
+  "how_to_read": "Read the large digital time first. The two small times give sunrise and sunset. The chart shows how far the day or night has progressed.",
+  "motion": "The marker advances across the current interval. Polar days and nights use a full-day scale.",
+  "aod": "Only the light-weight time and optional date remain.",
+  "files": {
+    "source": "face.js",
+    "watchface": "res/raw/watchface.xml",
+    "readme": "README.md",
+    "manifest": "AndroidManifest.xml",
+    "picker_preview": "res/drawable-nodpi/preview.png",
+    "asset_generator": "generate-assets.py",
+    "generated_asset_manifest": "generated-assets.json"
+  },
+  "platform": {
+    "format": "WFF 4",
+    "min_sdk": 36,
+    "target_sdk": 36,
+    "distribution": "WFF4 test-signed APK v2; new debug certificate (older original signature not available)",
+    "version_code": 5,
+    "version_name": "1.3.3"
+  },
+  "editor": {
+    "native_watch_face_editor": true,
+    "settings": [
+      {
+        "id": "palette",
+        "label": "Palette",
+        "type": "ColorConfiguration",
+        "default": "c0",
+        "options": [
+          {
+            "id": "c0",
+            "label": "Apricot",
+            "colors": "#FFF2DC #FFAD7B #FFE6A1 #F59A8C #30151B"
+          },
+          {
+            "id": "c1",
+            "label": "Ice",
+            "colors": "#E1F6FF #83C9FF #BCFFED #BAADFF #112432"
+          },
+          {
+            "id": "c2",
+            "label": "Blossom",
+            "colors": "#FFF1FB #FC9FC9 #FFD1DE #CAA7FF #321529"
+          },
+          {
+            "id": "c3",
+            "label": "Meadow",
+            "colors": "#F3FFDD #B0D989 #E6FFA1 #7EDAB3 #162717"
+          },
+          {
+            "id": "c4",
+            "label": "Dusk",
+            "colors": "#F8E9FF #BFA5F2 #FFDBA8 #F6AECD #2B203B"
+          },
+          {
+            "id": "c5",
+            "label": "Firelight",
+            "colors": "#FFF5D9 #F5C465 #FFAA8C #B9D7F1 #392620"
+          },
+          {
+            "id": "c6",
+            "label": "Tide",
+            "colors": "#E7FFF5 #69DDC6 #DBFBC4 #95BDF6 #183235"
+          }
+        ]
+      },
+      {
+        "id": "city",
+        "label": "Solar city",
+        "type": "ListConfiguration",
+        "default": "auto",
+        "options": [
+          {
+            "id": "auto",
+            "label": "Time zone representative"
+          },
+          {
+            "id": "p0",
+            "label": "Almaty"
+          },
+          {
+            "id": "p1",
+            "label": "Astana"
+          },
+          {
+            "id": "p2",
+            "label": "Shymkent"
+          },
+          {
+            "id": "p3",
+            "label": "Aktobe"
+          },
+          {
+            "id": "p4",
+            "label": "Atyrau"
+          },
+          {
+            "id": "p5",
+            "label": "Bishkek"
+          },
+          {
+            "id": "p6",
+            "label": "Tashkent"
+          },
+          {
+            "id": "p7",
+            "label": "Moscow"
+          },
+          {
+            "id": "p8",
+            "label": "Saint Petersburg"
+          },
+          {
+            "id": "p9",
+            "label": "Yekaterinburg"
+          },
+          {
+            "id": "p10",
+            "label": "Novosibirsk"
+          },
+          {
+            "id": "p11",
+            "label": "Berlin"
+          },
+          {
+            "id": "p12",
+            "label": "London"
+          },
+          {
+            "id": "p13",
+            "label": "Paris"
+          },
+          {
+            "id": "p14",
+            "label": "Madrid"
+          },
+          {
+            "id": "p15",
+            "label": "Rome"
+          },
+          {
+            "id": "p16",
+            "label": "Kyiv"
+          },
+          {
+            "id": "p17",
+            "label": "Warsaw"
+          },
+          {
+            "id": "p18",
+            "label": "Helsinki"
+          },
+          {
+            "id": "p19",
+            "label": "Tromso"
+          },
+          {
+            "id": "p20",
+            "label": "Istanbul"
+          },
+          {
+            "id": "p21",
+            "label": "Dubai"
+          },
+          {
+            "id": "p22",
+            "label": "Delhi"
+          },
+          {
+            "id": "p23",
+            "label": "Bangkok"
+          },
+          {
+            "id": "p24",
+            "label": "Singapore"
+          },
+          {
+            "id": "p25",
+            "label": "Beijing"
+          },
+          {
+            "id": "p26",
+            "label": "Shanghai"
+          },
+          {
+            "id": "p27",
+            "label": "Tokyo"
+          },
+          {
+            "id": "p28",
+            "label": "Seoul"
+          },
+          {
+            "id": "p29",
+            "label": "Sydney"
+          },
+          {
+            "id": "p30",
+            "label": "Auckland"
+          },
+          {
+            "id": "p31",
+            "label": "New York"
+          },
+          {
+            "id": "p32",
+            "label": "Chicago"
+          },
+          {
+            "id": "p33",
+            "label": "Denver"
+          },
+          {
+            "id": "p34",
+            "label": "Los Angeles"
+          },
+          {
+            "id": "p35",
+            "label": "San Francisco"
+          },
+          {
+            "id": "p36",
+            "label": "Toronto"
+          },
+          {
+            "id": "p37",
+            "label": "Mexico City"
+          },
+          {
+            "id": "p38",
+            "label": "Sao Paulo"
+          },
+          {
+            "id": "p39",
+            "label": "Cairo"
+          },
+          {
+            "id": "p40",
+            "label": "Cape Town"
+          },
+          {
+            "id": "p41",
+            "label": "Johannesburg"
+          }
+        ]
+      },
+      {
+        "id": "plot",
+        "label": "Sky chart",
+        "type": "ListConfiguration",
+        "default": "bars",
+        "options": [
+          {
+            "id": "bars",
+            "label": "Daylight bars"
+          },
+          {
+            "id": "points",
+            "label": "Dotted horizon"
+          }
+        ]
+      },
+      {
+        "id": "calendar",
+        "label": "Date",
+        "type": "ListConfiguration",
+        "default": "yes",
+        "options": [
+          {
+            "id": "yes",
+            "label": "Show"
+          },
+          {
+            "id": "no",
+            "label": "Hide"
+          }
+        ]
+      },
+      {
+        "id": "data_panel",
+        "label": "Live data panel",
+        "type": "ListConfiguration",
+        "default": "original",
+        "options": [
+          {
+            "id": "original",
+            "label": "Original layout"
+          },
+          {
+            "id": "weather",
+            "label": "Weather temperature"
+          },
+          {
+            "id": "heart",
+            "label": "Heart rate"
+          },
+          {
+            "id": "steps",
+            "label": "Daily steps"
+          },
+          {
+            "id": "battery",
+            "label": "Battery"
+          },
+          {
+            "id": "provider",
+            "label": "Choose a complication"
+          }
+        ]
+      }
+    ],
+    "complication_slots": [
+      {
+        "slot_id": "0",
+        "label": "Live data source",
+        "supported_types": [
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "156",
+          "y": "365",
+          "width": "168",
+          "height": "56"
+        },
+        "bounds": {
+          "type": "BoundingBox",
+          "x": "0",
+          "y": "0",
+          "width": "168",
+          "height": "56"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      }
+    ]
+  },
+  "development": {
+    "edit": "Edit sites in face.js for city coordinates. Change the bars, dotted chart and palette in the same module.",
+    "command_from_root": "npm run generate && npm test",
+    "next_step": "Add a city in your time zone and compare its sunrise estimate with the nearest preset.",
+    "test": "Check a polar night, an unmatched zone and the night before a clock change."
+  },
+  "complications": [
+    {
+      "slot_id": 0,
+      "default": "EMPTY",
+      "native_editor": true,
+      "supported_types": [
+        "SHORT_TEXT",
+        "RANGED_VALUE",
+        "MONOCHROMATIC_IMAGE",
+        "EMPTY"
+      ],
+      "appearance": "Select Choose a complication in Live data panel; then select the source in the native editor. Original layout remains default. Active mode only."
+    }
+  ],
+  "data_panel": {
+    "sources": [
+      "WEATHER.IS_AVAILABLE/IS_ERROR/TEMPERATURE/TEMPERATURE_UNIT",
+      "HEART_RATE",
+      "STEP_COUNT",
+      "BATTERY_PERCENT",
+      "COMPLICATION.*"
+    ],
+    "availability": "Unavailable values use --. Weather unit follows device; stale available forecast flagged !. No invented provider labels or units.",
+    "source_icons": "Material Symbols Outlined, Apache-2.0, Google LLC",
+    "fixture_proofs": "data-*.png are host examples, not device screenshots"
+  },
+  "package_id": "studio.sysrv.quartet.daylight",
+  "revision": "1.3 — native provider slot",
+  "data_sources": {
+    "provider_selection": "Wear OS native editor complication provider selection; availability depends on device and installed providers.",
+    "sample_values": "Software proof fixture only; runtime never fabricates provider readings."
+  },
+  "distribution": "Buildable source tree; APK and authored render proofs are provided separately.",
+  "original_work_license": "GPL-3.0-or-later",
+  "third_party_licenses": "See ../../Licenses/README.md",
+  "author": "kerneldroid (sysrv64)"
+}

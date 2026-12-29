@@ -1,0 +1,166 @@
+{
+  "name": "Overlap",
+  "kind": "watchface",
+  "idea": "Find a moment to call. Blue is the device-local schedule; amber is the selected city.",
+  "description": "A local 24-hour clock over a shared daily timeline. The cursor follows the watch time. The countdown estimates time to the next shared calling window.",
+  "aod": "Thin numerals and schedule curves, stationary bezel, minute updates.",
+  "choices": [
+    "Tokyo",
+    "Dubai",
+    "London"
+  ],
+  "assumptions": "Local and remote 08:00–20:00 wall-clock windows. Offsets are refreshed while running; future daylight-saving transitions cannot be predicted by resource-only WFF. The countdown is an estimate until the offset changes.",
+  "preview_time": "2026-12-29T10:09:16+05:00",
+  "source": "../source/studio.cjs",
+  "player": "Overlap.html",
+  "schema_version": 1,
+  "id": "overlap",
+  "summary": "A tall 24-hour clock and two live city schedules showing their shared calling window.",
+  "how_to_read": "Blue is the device-local zone; amber is the selected city. Mint marks overlapping 08:00–20:00 wall-clock calling hours. The estimate uses current IANA offsets and is not a presence indicator.",
+  "motion": "A moving white seconds cursor and 12-second illuminated trail on the rim; native minute updates on the inner timeline.",
+  "package_id": "studio.sysrv.quartet.overlap",
+  "original_work_license": "GPL-3.0-or-later",
+  "third_party_licenses": "Original MIT source retained; Inter SIL OFL 1.1. See licenses and source/concept/REFERENCES.md.",
+  "platform": {
+    "watch_face_format": 4,
+    "format": "WFF 4",
+    "min_sdk": 36,
+    "target_sdk": 36,
+    "version_code": 1,
+    "version_name": "1.0.0"
+  },
+  "files": {
+    "source": "source/generate.py",
+    "concept_source": "source/concept/studio.cjs",
+    "watchface": "res/raw/watchface.xml",
+    "readme": "README.md",
+    "manifest": "AndroidManifest.xml",
+    "picker_preview": "res/drawable-nodpi/preview.png",
+    "asset_generator": "generate-assets.py",
+    "generated_asset_manifest": "generated-assets.json",
+    "semantic_contract": "source/verity-contract.xml",
+    "host_proof": "source/host-proof.py"
+  },
+  "editor": {
+    "native_watch_face_editor": true,
+    "settings": [
+      {
+        "id": "palette",
+        "label": "Color palette",
+        "type": "ColorConfiguration",
+        "default": "original",
+        "options": [
+          {
+            "id": "original",
+            "label": "Ice and amber",
+            "colors": "#63C8FF #FFB25C #54F6BC #1C90F7 #FF7B22"
+          },
+          {
+            "id": "orchid",
+            "label": "Orchid and lime",
+            "colors": "#CCAAFF #CFD77B #77E7E3 #945ED7 #8CA536"
+          },
+          {
+            "id": "coral",
+            "label": "Coral and sea",
+            "colors": "#FF927D #77D8E2 #D4F59E #E85F4D #339EAD"
+          },
+          {
+            "id": "tropic",
+            "label": "Tropic",
+            "colors": "#64E1D0 #F9CE78 #C1AEFC #2DA99A #C59035"
+          },
+          {
+            "id": "rose",
+            "label": "Rose and iris",
+            "colors": "#FF9EBB #B4ACF6 #95ECCF #D8598C #7860D4"
+          },
+          {
+            "id": "lemon",
+            "label": "Lemon and sky",
+            "colors": "#E7D76B #8FCDF7 #F5AF9A #ADA03A #387EB3"
+          },
+          {
+            "id": "frost",
+            "label": "Cool neon",
+            "colors": "#9CF0EF #92ADFF #F0C2FF #41A9AB #536BDA"
+          }
+        ]
+      },
+      {
+        "id": "city",
+        "label": "Other city",
+        "type": "ListConfiguration",
+        "default": "tokyo",
+        "options": [
+          {
+            "id": "tokyo",
+            "label": "Tokyo"
+          },
+          {
+            "id": "dubai",
+            "label": "Dubai"
+          },
+          {
+            "id": "london",
+            "label": "London"
+          }
+        ]
+      }
+    ],
+    "complication_slots": [
+      {
+        "slot_id": "1",
+        "label": "Optional data",
+        "supported_types": [
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "190",
+          "y": "422",
+          "width": "100",
+          "height": "28"
+        },
+        "bounds": {
+          "type": "BoundingRoundBox",
+          "x": "0",
+          "y": "0",
+          "width": "100",
+          "height": "28",
+          "cornerRadius": "14"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      }
+    ]
+  },
+  "data_sources": {
+    "timezone": "Native IANA zone localization and actual DST offsets; Almaty is the fixed home city; the other city is configurable.",
+    "availability": "Only published fixed example hours 08:00–20:00 local time. No contacts, calendar, weather, network or fake availability.",
+    "limitation": "AOD uses the original subdued palette irrespective of active colors. London window prediction uses the current UK last-Sunday March/October transition rule plus actual IANA offset; unrecognized or post-transition contradictory offsets withhold schedule geometry. Both clocks still display native time."
+  },
+  "original_brief": {
+    "name": "Overlap",
+    "kind": "digital",
+    "idea": "Find a moment to call. The blue arc covers Almaty and the amber arc covers the other city. Mint marks the hours when both people are available.",
+    "description": "A custom tall 24-hour clock sits over a shared daily timeline. The white cursor shows Almaty time. The phone readout counts down to the end of an open window or to the next opening. A moving light reads seconds on the outer scale.",
+    "aod": "Thin numerals and schedule curves, stationary bezel, minute updates.",
+    "choices": [
+      "Tokyo",
+      "Dubai",
+      "London"
+    ],
+    "assumptions": "Example calling hours run from 08:00 inclusive until 20:00 exclusive in each city. The chart represents a schedule and cannot check anyone’s availability.",
+    "preview_time": "2026-12-29T10:09:16+05:00",
+    "source": "../source/studio.cjs",
+    "player": "Overlap.html",
+    "license": "Original design and code under MIT. Inter under SIL OFL 1.1."
+  },
+  "author": "kerneldroid (sysrv64)"
+}

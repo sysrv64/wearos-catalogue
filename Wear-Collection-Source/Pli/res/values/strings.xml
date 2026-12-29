@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="app_name">PLI</string>
+  <string name="extra_timer">Optional timer or metric</string>
+  <string name="setting_paper">Paper tone</string>
+  <string name="paper_ivory">Original ivory</string>
+  <string name="paper_warm">Warm parchment</string>
+  <string name="paper_cool">Cool porcelain</string>
+  <string name="setting_pigment">Crease pigment</string>
+  <string name="pigment_red">Original vermilion</string>
+  <string name="pigment_blue">Cobalt blue</string>
+  <string name="pigment_green">Jade green</string>
+  <string name="setting_timer">Countdown display</string>
+  <string name="timer_full">Rim and count</string>
+  <string name="timer_rim">Rim only</string>
+  <string name="timer_off">Clock only</string>
+  <string name="setting_calendar">Date</string>
+  <string name="calendar_show">Show</string>
+  <string name="calendar_hide">Hide</string>
+  <string name="setting_metric_icon">Metric icon</string>
+  <string name="metric_icon_provider">Provider icon</string>
+  <string name="metric_icon_generic">Generic metric icon</string>
+  <string name="metric_icon_hidden">Hide text-metric icon</string>
+  <string name="primary_metric">Date or primary metric</string>
+  <string name="palette_extra_pigment_violet">Violet ink</string>
+  <string name="palette_extra_pigment_ochre">Ochre ink</string>
+  <string name="palette_extra_paper_rose_paper">Rose paper</string>
+  <string name="palette_extra_paper_mint_paper">Mint paper</string>
+  <string name="live_deadline">Phone deadline</string>
+</resources>

@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "id": "perch",
+  "name": "Perch",
+  "idea": "Give a minute the rhythm of a small bird moving along a branch. Five hops and one flight make a complete cycle.",
+  "description": "A two-tone leaf and a single pale stem share the center of an analog dial. Four Google Sans numerals and eight dots keep the edge quiet. The bird uses a short warm twig when the stem is too steep or too close to the leaf.",
+  "summary": "A tiny bird hops and flies through a minute-long cycle on a leaf-and-stem analog dial.",
+  "how_to_read": "The leaf tip points to hours. The long ivory stem indicates minutes. The six resting places suggest the six ten-second intervals of a minute. Read them from the base towards the tip. The bird is a rhythm cue, not a precise seconds scale.",
+  "motion": "At seconds 10, 20, 30, 40 and 50 the bird hops outwards. At second 00 it flaps back to the first stop. Each new minute picks a clear perch based on both hand angles.",
+  "aod": "The leaf becomes an outline with one vein. The bird and its extra twig vanish. Hands update once per minute.",
+  "kind": "watchface",
+  "package_id": "studio.sysrv.quartet.perch",
+  "files": {
+    "source": "source/generate.py",
+    "watchface": "res/raw/watchface.xml",
+    "manifest": "AndroidManifest.xml",
+    "picker_preview": "res/drawable-nodpi/preview.png",
+    "asset_generator": "generate-assets.py",
+    "generated_asset_manifest": "generated-assets.json",
+    "concept_source": "source/concept/Perch.cjs",
+    "native_qa": "source/verify-native.py",
+    "readme": "README.md"
+  },
+  "platform": {
+    "watch_face_format": 4,
+    "min_sdk": 36,
+    "target_sdk": 36,
+    "version_code": 1,
+    "version_name": "1.0"
+  },
+  "implementation": {
+    "format": "Native WFF4 / API36; actual local clock",
+    "runtime_data": "HOUR_0_11, MINUTE, SECOND_MILLISECOND; no simulated time or sensor readings. Optional compatible provider is default EMPTY.",
+    "typography": "Original Google Sans Regular outlined numerals via 2x verified masks.",
+    "motion": "Exact original 720 minute plan selection grouped into 22 rest poses and 90 boundary transitions; bounded native Compare and arithmetic transforms; no Reference or pre-rendered timeline.",
+    "preview": "Source-equivalent runtime-model fixture at 10:09:42 (not a hardware screenshot).",
+    "runtime_verification": "Official WFF4/5 XML validator, AAPT2 link, debug signature/zipalign, memory evaluator and source-expression host checks; no device test."
+  },
+  "development": {
+    "edit": "Edit source/generate.py or the retained original Perch.cjs model; regenerate WFF XML via generate.py --xml. generate-assets.py installs only exact hashed local assets.",
+    "test": "python source/verify-native.py --assets res/drawable-nodpi --out /path/to/new-proof"
+  },
+  "editor": {
+    "settings": [
+      {
+        "id": "palette",
+        "label": "Palette",
+        "type": "ListConfiguration",
+        "default": "sage",
+        "options": [
+          {
+            "id": "sage",
+            "label": "Sage"
+          },
+          {
+            "id": "mist",
+            "label": "Mist"
+          },
+          {
+            "id": "maple",
+            "label": "Maple"
+          },
+          {
+            "id": "dawn",
+            "label": "Apricot dawn"
+          },
+          {
+            "id": "fern",
+            "label": "Fern & honey"
+          },
+          {
+            "id": "custom_accents",
+            "label": "Custom accents"
+          }
+        ]
+      },
+      {
+        "id": "accent_palette",
+        "label": "Custom accents",
+        "type": "ColorConfiguration",
+        "default": "original",
+        "options": [
+          {
+            "id": "original",
+            "label": "As designed",
+            "colors": "#D87D4B #F4F1DB #FFCE7B #E5B590 #C2DFA1"
+          },
+          {
+            "id": "frost",
+            "label": "Frost",
+            "colors": "#8AAEC2 #E8F7FC #BEDFF4 #BDD0D8 #A8E0DA"
+          },
+          {
+            "id": "cinnamon",
+            "label": "Cinnamon",
+            "colors": "#BA774D #FFF1D9 #FFD395 #D6AA8E #DFBC81"
+          },
+          {
+            "id": "rose",
+            "label": "Rose",
+            "colors": "#C78097 #FCE8ED #FFE3AD #E8BBC7 #D1C1E7"
+          },
+          {
+            "id": "fern",
+            "label": "Fern",
+            "colors": "#869F54 #EFF4D5 #F4D18A #B6B68C #B5DE9D"
+          }
+        ]
+      }
+    ],
+    "complication_slots": [
+      {
+        "slot_id": "1",
+        "label": "Optional reading",
+        "supported_types": [
+          "SHORT_TEXT",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "266",
+          "y": "30",
+          "width": "58",
+          "height": "22"
+        },
+        "bounds": {
+          "type": "BoundingRoundBox",
+          "x": "0",
+          "y": "0",
+          "width": "58",
+          "height": "22",
+          "cornerRadius": "11"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      }
+    ]
+  },
+  "original_work_license": "GPL-3.0-or-later",
+  "third_party_licenses": "See ../../Licenses/README.md; Google Sans Regular outlines SIL-OFL-1.1 restored by catalogue license index.",
+  "palette_upgrade": {
+    "authored_palette_options": 622,
+    "native_role_bindings": 620,
+    "native_control": "accent_palette",
+    "native_roles": [
+      "Bird feathers",
+      "Time",
+      "Beak and glow",
+      "Fine contours",
+      "Leaf accent"
+    ],
+    "custom_mode": true,
+    "artwork_mode": "Authored native HSB/color variants; no added raster copies or inferred RGB editing."
+  },
+  "author": "kerneldroid (sysrv64)"
+}

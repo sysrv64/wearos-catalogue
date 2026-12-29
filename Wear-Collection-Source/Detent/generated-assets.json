@@ -1,0 +1,600 @@
+{
+  "schema": 1,
+  "files": [
+    {
+      "path": "res/drawable-nodpi/aod_0.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "d13cc74902f1b74060d8b43bfeee5d7be924cc548fe3d6105574f829f351f11e",
+      "original_bytes": 17212
+    },
+    {
+      "path": "res/drawable-nodpi/aod_1.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "01c35b2ac41b318bac5487ab761b7c9e467ef4771b9aabe465c9b9468a48e37a",
+      "original_bytes": 17178
+    },
+    {
+      "path": "res/drawable-nodpi/aod_2.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "28c5ea059d770da9008bdcd3337e46f0a3c2b4eba695eb951c5eda5cbbb48ebe",
+      "original_bytes": 17264
+    },
+    {
+      "path": "res/drawable-nodpi/aod_hour_0.png",
+      "width": 38,
+      "height": 157,
+      "rgba_sha256": "a9c7594daeb06fa2d8f59816af2ab6f805f214dd6634754f2e77fd916e9c9ae0",
+      "original_bytes": 1681
+    },
+    {
+      "path": "res/drawable-nodpi/aod_hour_1.png",
+      "width": 38,
+      "height": 157,
+      "rgba_sha256": "7855513a09790b69603f6bf2d5adc6e49392ff2f2b670b06c4aa47bc589b9f32",
+      "original_bytes": 1642
+    },
+    {
+      "path": "res/drawable-nodpi/aod_hour_2.png",
+      "width": 38,
+      "height": 157,
+      "rgba_sha256": "d10a58868f114f28f97c862122f853bc0a5d40190b7d151d9cddcfdfb03e7a64",
+      "original_bytes": 1713
+    },
+    {
+      "path": "res/drawable-nodpi/aod_hub_0.png",
+      "width": 18,
+      "height": 18,
+      "rgba_sha256": "287fbc232dd0a278cafad38004c7fd1d3eee4c614ef3e94db5e6b8ac7ad066f3",
+      "original_bytes": 394
+    },
+    {
+      "path": "res/drawable-nodpi/aod_hub_1.png",
+      "width": 18,
+      "height": 18,
+      "rgba_sha256": "3fb4159f4a5b5e0572250f8701582b403aade9722061fd703143d4e1dae8fc6c",
+      "original_bytes": 376
+    },
+    {
+      "path": "res/drawable-nodpi/aod_hub_2.png",
+      "width": 18,
+      "height": 18,
+      "rgba_sha256": "63ed466cc8d29f00f76aa3e0955f82d1d6c1df1adb23617a63b2d24d483c40b5",
+      "original_bytes": 398
+    },
+    {
+      "path": "res/drawable-nodpi/aod_minute_0.png",
+      "width": 28,
+      "height": 225,
+      "rgba_sha256": "3d24c0da3877d20cbe6a445318523df79764cdff8401a4a639ffb5102649553c",
+      "original_bytes": 1627
+    },
+    {
+      "path": "res/drawable-nodpi/aod_minute_1.png",
+      "width": 28,
+      "height": 225,
+      "rgba_sha256": "b0d2b149c4b2b83ae512c2e894bf38f0244db2304327d49a6bad0721dc09dc1a",
+      "original_bytes": 1512
+    },
+    {
+      "path": "res/drawable-nodpi/aod_minute_2.png",
+      "width": 28,
+      "height": 225,
+      "rgba_sha256": "6b8cc9e5face91f2cc0f1f62e79e88ad76dd6e9db9631a9e10181d920a0685ed",
+      "original_bytes": 1606
+    },
+    {
+      "path": "res/drawable-nodpi/bridge.png",
+      "width": 160,
+      "height": 40,
+      "rgba_sha256": "1a8c8e6643a64413f9be5d2d571185a355cadd68248f0851cd935a3a428eac73",
+      "original_bytes": 6624
+    },
+    {
+      "path": "res/drawable-nodpi/cavity.png",
+      "width": 134,
+      "height": 134,
+      "rgba_sha256": "a9e2bbbe67b3132fb6a2a138e82d5f92e1b07924a3971446bfb30b2fdc2b7266",
+      "original_bytes": 10974
+    },
+    {
+      "path": "res/drawable-nodpi/cog_left.png",
+      "width": 56,
+      "height": 56,
+      "rgba_sha256": "257aa15da95573ba926332a59fd00f9107b6b2067dc30ac09141731a2ca4d7e5",
+      "original_bytes": 3612
+    },
+    {
+      "path": "res/drawable-nodpi/cog_right.png",
+      "width": 62,
+      "height": 62,
+      "rgba_sha256": "59fe9755a3de8fcbd4919aa49188e13bccf54885a15b85b7868b3e30f2f3bc83",
+      "original_bytes": 4134
+    },
+    {
+      "path": "res/drawable-nodpi/editor_palette_atlantic.png",
+      "width": 192,
+      "height": 192,
+      "rgba_sha256": "1f849e19ccd0929f85d03ae26e3f10412ccb106dc1dd2d7fa88166c5a9d65300",
+      "original_bytes": 70681
+    },
+    {
+      "path": "res/drawable-nodpi/editor_palette_carbon.png",
+      "width": 192,
+      "height": 192,
+      "rgba_sha256": "b1b14fa70193167b1502b3847d79b9735ecc35c6c7aaa83b1f7bf463135ef2f0",
+      "original_bytes": 68946
+    },
+    {
+      "path": "res/drawable-nodpi/editor_palette_moss.png",
+      "width": 192,
+      "height": 192,
+      "rgba_sha256": "2b3bfb1063fe82c0766420a19a36afb3e8225553352a69e8ebdf25856ec76208",
+      "original_bytes": 70108
+    },
+    {
+      "path": "res/drawable-nodpi/hour_0.png",
+      "width": 42,
+      "height": 163,
+      "rgba_sha256": "2732e387e8d9a7bb0e1935a2fbd3816604ca2b8a65059daf47e32b403deb56e8",
+      "original_bytes": 3813
+    },
+    {
+      "path": "res/drawable-nodpi/hour_1.png",
+      "width": 42,
+      "height": 163,
+      "rgba_sha256": "ca65d8de83893a6560542d95dd95df2882ee091b71a927abbbffc7747933b4f1",
+      "original_bytes": 3815
+    },
+    {
+      "path": "res/drawable-nodpi/hour_2.png",
+      "width": 42,
+      "height": 163,
+      "rgba_sha256": "847993fdbdb1f139cac98c9eb12e15af7df6b10a0bc217780b65f6735ebf92e9",
+      "original_bytes": 3820
+    },
+    {
+      "path": "res/drawable-nodpi/hub_0.png",
+      "width": 30,
+      "height": 30,
+      "rgba_sha256": "40f21e7694b26cd76333d556d9349ee4c9ed9b392512d1ce6b01953805ec683a",
+      "original_bytes": 1741
+    },
+    {
+      "path": "res/drawable-nodpi/hub_1.png",
+      "width": 30,
+      "height": 30,
+      "rgba_sha256": "0304b004fe40fe5b5b74501f8a56f77150477079c880a81367a992c4e94c9715",
+      "original_bytes": 1767
+    },
+    {
+      "path": "res/drawable-nodpi/hub_2.png",
+      "width": 30,
+      "height": 30,
+      "rgba_sha256": "8248fef73413ae4b315fe3ffdefb4407e177eb871e0d22ce917108e7608167a8",
+      "original_bytes": 1766
+    },
+    {
+      "path": "res/drawable-nodpi/lever_bed.png",
+      "width": 80,
+      "height": 61,
+      "rgba_sha256": "d3af9a66bce38657a82de2f83994016cb1aa7ddab6a92de43fa2d9323ba863ba",
+      "original_bytes": 1774
+    },
+    {
+      "path": "res/drawable-nodpi/lever_pawl.png",
+      "width": 70,
+      "height": 78,
+      "rgba_sha256": "3b2accfa91e5f660644f97002004835002e53bbe2f1caaeea8fbbabf6f9ae852",
+      "original_bytes": 4223
+    },
+    {
+      "path": "res/drawable-nodpi/lever_pin.png",
+      "width": 16,
+      "height": 16,
+      "rgba_sha256": "b07a8e4ec2df43c85af97d108cd9a71d628458b522ccbe34c5363e9630712cff",
+      "original_bytes": 584
+    },
+    {
+      "path": "res/drawable-nodpi/mark_0.png",
+      "width": 30,
+      "height": 33,
+      "rgba_sha256": "2aca89c9dc86370f790a6a683c223df01c4aa5835567dad858877f276a7f8da3",
+      "original_bytes": 498
+    },
+    {
+      "path": "res/drawable-nodpi/mark_1.png",
+      "width": 30,
+      "height": 33,
+      "rgba_sha256": "be075ab3f60961fe0da66525c555b4dbffd28b0cae28468311c729c3ef0b59d9",
+      "original_bytes": 504
+    },
+    {
+      "path": "res/drawable-nodpi/mark_2.png",
+      "width": 30,
+      "height": 33,
+      "rgba_sha256": "05dab68dd6dd1c81eb998bdda251070c83f8e597bd7aae12f563b495ad27dd44",
+      "original_bytes": 526
+    },
+    {
+      "path": "res/drawable-nodpi/minute_0.png",
+      "width": 32,
+      "height": 230,
+      "rgba_sha256": "d059d93083b0a450a2edc5468d88148bfb268945ffd8aae3741c7b2bdb28619a",
+      "original_bytes": 3627
+    },
+    {
+      "path": "res/drawable-nodpi/minute_1.png",
+      "width": 32,
+      "height": 230,
+      "rgba_sha256": "b0f0d6b6654a829fef50dcb0d4b07760868e53539199219d5859fdf66dadfd57",
+      "original_bytes": 3598
+    },
+    {
+      "path": "res/drawable-nodpi/minute_2.png",
+      "width": 32,
+      "height": 230,
+      "rgba_sha256": "1196d718f627e3253ebf76b1d320cd38449d72793b46672c2bd4db74274ab296",
+      "original_bytes": 3632
+    },
+    {
+      "path": "res/drawable-nodpi/plate_0.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "8f71680f223287e127579d1364fd40b9281f91a1eda2b5d82a639dc1cab4cb60",
+      "original_bytes": 243854
+    },
+    {
+      "path": "res/drawable-nodpi/plate_1.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "76eb15ec2e12d10ba0364182bd0feaccee4adfc6474f513937c101376aea427e",
+      "original_bytes": 264057
+    },
+    {
+      "path": "res/drawable-nodpi/plate_2.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "50466e99497505c3138c8b9226a95b8cbfb275380bfba3655d4bf6ff5de71ce5",
+      "original_bytes": 256302
+    },
+    {
+      "path": "res/drawable-nodpi/preview.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "e423b64d05d9f1719a828bc533ea20b8fd725e5d89418484c3867c2e782e18c0",
+      "original_bytes": 328193
+    },
+    {
+      "path": "res/drawable-nodpi/return_0.png",
+      "width": 44,
+      "height": 57,
+      "rgba_sha256": "cb5800440853fd275d2caa7d7ebc32772856612c1446eefe622ef33652412e5f",
+      "original_bytes": 755
+    },
+    {
+      "path": "res/drawable-nodpi/return_1.png",
+      "width": 44,
+      "height": 57,
+      "rgba_sha256": "bbfb7ee6aefb635649209d446f49943958944d591b12775226fcb287c6d420f5",
+      "original_bytes": 705
+    },
+    {
+      "path": "res/drawable-nodpi/return_10.png",
+      "width": 44,
+      "height": 57,
+      "rgba_sha256": "be7f39bd303f772becb2de902073376dc6a3dbe5e7d05c9400167d33d37a5ee4",
+      "original_bytes": 663
+    },
+    {
+      "path": "res/drawable-nodpi/return_11.png",
+      "width": 44,
+      "height": 57,
+      "rgba_sha256": "6fc3149cc5064bb04c8c89d4521cc55e323b767a3469cbc4cc661056f01629d0",
+      "original_bytes": 628
+    },
+    {
+      "path": "res/drawable-nodpi/return_12.png",
+      "width": 44,
+      "height": 57,
+      "rgba_sha256": "ef0036ac7ab985168c6b6ad9756d3a617a19eb4f0c83b30f1eec3d372df142fb",
+      "original_bytes": 546
+    },
+    {
+      "path": "res/drawable-nodpi/return_13.png",
+      "width": 44,
+      "height": 57,
+      "rgba_sha256": "86090bfe17c3fa378fe40c4fe76f4a117f1ed058a4a3674f6be0581a4e352c6c",
+      "original_bytes": 584
+    },
+    {
+      "path": "res/drawable-nodpi/return_14.png",
+      "width": 44,
+      "height": 57,
+      "rgba_sha256": "3e5318e218ef7f430c57ef85a8b9f981491d17496d2c01c97f7e7547f58d4d63",
+      "original_bytes": 610
+    },
+    {
+      "path": "res/drawable-nodpi/return_15.png",
+      "width": 44,
+      "height": 57,
+      "rgba_sha256": "d753ef2e8a9ff66c59bce05be73e9a978f2cbc80d9c39150a34a41b26b2e2baf",
+      "original_bytes": 593
+    },
+    {
+      "path": "res/drawable-nodpi/return_16.png",
+      "width": 44,
+      "height": 57,
+      "rgba_sha256": "670b09660b50483906f4a74309d8415e2ab80348e9edd68f8f37411e89684ab9",
+      "original_bytes": 567
+    },
+    {
+      "path": "res/drawable-nodpi/return_2.png",
+      "width": 44,
+      "height": 57,
+      "rgba_sha256": "b7cba7f9cf448db80422a59efbfeed6d4f8bbb3bf278af6cb518f02d9693ea63",
+      "original_bytes": 725
+    },
+    {
+      "path": "res/drawable-nodpi/return_3.png",
+      "width": 44,
+      "height": 57,
+      "rgba_sha256": "1a4e1ce9b0eb7e2861787a07931f3474531a60656f7f2d0f532243dd5fdc5d7b",
+      "original_bytes": 699
+    },
+    {
+      "path": "res/drawable-nodpi/return_4.png",
+      "width": 44,
+      "height": 57,
+      "rgba_sha256": "f86a6606533fc7ca457ec2a207e5eadd81b0059c36b4645ec054fb51c2dbda81",
+      "original_bytes": 703
+    },
+    {
+      "path": "res/drawable-nodpi/return_5.png",
+      "width": 44,
+      "height": 57,
+      "rgba_sha256": "a24bedcc1f2c0537aa09b7674d2d729706975f24a131b8a128c9c3a62933945e",
+      "original_bytes": 701
+    },
+    {
+      "path": "res/drawable-nodpi/return_6.png",
+      "width": 44,
+      "height": 57,
+      "rgba_sha256": "27ba9d2d189f94528ed84e31a6b46968492bfdfa110163d94b5e4f9fd5051bbe",
+      "original_bytes": 675
+    },
+    {
+      "path": "res/drawable-nodpi/return_7.png",
+      "width": 44,
+      "height": 57,
+      "rgba_sha256": "52ab5be75ecfec0f47fd51d182535e93e7fbccfafa33bf98d6e3dc383d2477ff",
+      "original_bytes": 684
+    },
+    {
+      "path": "res/drawable-nodpi/return_8.png",
+      "width": 44,
+      "height": 57,
+      "rgba_sha256": "36599330e3c3f5af6e4429be5d8837a0fb44e0e287502f428369210d52f22cac",
+      "original_bytes": 678
+    },
+    {
+      "path": "res/drawable-nodpi/return_9.png",
+      "width": 44,
+      "height": 57,
+      "rgba_sha256": "309e5076102c09ebc06ccb6c7ba395aba4dd01662b1d3af39eba56a70d5dac42",
+      "original_bytes": 605
+    },
+    {
+      "path": "res/drawable-nodpi/rim.png",
+      "width": 106,
+      "height": 106,
+      "rgba_sha256": "4ff3254c7af1a274ff1ee4fe1f4d138104a3d09696beee57ce27c36108583e51",
+      "original_bytes": 7052
+    },
+    {
+      "path": "res/drawable-nodpi/ring_chrome.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "aeb06972353e7cafaaa87182dc4e50d63caa2770717af8869ea677d7bb3912ad",
+      "original_bytes": 43502
+    },
+    {
+      "path": "res/drawable-nodpi/ring_teeth.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "625e83692eb37288ed7cf87475f1b9832c0bb2fb8aa7991fd1a0af8e6d25b144",
+      "original_bytes": 47192
+    },
+    {
+      "path": "res/drawable-nodpi/spokes.png",
+      "width": 108,
+      "height": 108,
+      "rgba_sha256": "b4b0665d4702a5247e7cf41490461affbb1059dbf0bd830415064b0689a9b38a",
+      "original_bytes": 2684
+    },
+    {
+      "path": "res/drawable-nodpi/spring_0.png",
+      "width": 74,
+      "height": 74,
+      "rgba_sha256": "d03f214a1b1d039602abf56d2cd57396b86dee7978b450591324385c3254f34c",
+      "original_bytes": 5472
+    },
+    {
+      "path": "res/drawable-nodpi/spring_1.png",
+      "width": 74,
+      "height": 74,
+      "rgba_sha256": "8345338fada1db12552082b9d15d2285b718a63c4395acdd63bcb89a9fed24f4",
+      "original_bytes": 5381
+    },
+    {
+      "path": "res/drawable-nodpi/spring_10.png",
+      "width": 74,
+      "height": 74,
+      "rgba_sha256": "9938b15c4d6559efcbfcdc07a10b061e2af4f0e8356619f966e700e70dc72828",
+      "original_bytes": 5472
+    },
+    {
+      "path": "res/drawable-nodpi/spring_11.png",
+      "width": 74,
+      "height": 74,
+      "rgba_sha256": "b254752a1511b2bb3e177283e84a1c6f58f9f61975dfbcdb1bb3ffc302dc26d1",
+      "original_bytes": 5463
+    },
+    {
+      "path": "res/drawable-nodpi/spring_12.png",
+      "width": 74,
+      "height": 74,
+      "rgba_sha256": "7121f437adfc24b6815d169e765c68394d5237d1eaa5e8a62730d1255ff9a290",
+      "original_bytes": 5524
+    },
+    {
+      "path": "res/drawable-nodpi/spring_13.png",
+      "width": 74,
+      "height": 74,
+      "rgba_sha256": "779472841e56258b419838afe01661fcdd27a2e83d54d24bb5c12b51eb24694a",
+      "original_bytes": 5597
+    },
+    {
+      "path": "res/drawable-nodpi/spring_14.png",
+      "width": 74,
+      "height": 74,
+      "rgba_sha256": "f71d1f70b7c860e94a32968972c05b830fd8765f47fb9b1eb885ffdab0681aa5",
+      "original_bytes": 5498
+    },
+    {
+      "path": "res/drawable-nodpi/spring_15.png",
+      "width": 74,
+      "height": 74,
+      "rgba_sha256": "67b6cecd1911fc511d99adcf0e8133075b8d34c673bb952f38f5ee2bc9aa0f45",
+      "original_bytes": 5504
+    },
+    {
+      "path": "res/drawable-nodpi/spring_16.png",
+      "width": 74,
+      "height": 74,
+      "rgba_sha256": "00dc90cfda6bce598fc6366cd22580a87c96b5e4cc1a743ea780672610a5127a",
+      "original_bytes": 5481
+    },
+    {
+      "path": "res/drawable-nodpi/spring_17.png",
+      "width": 74,
+      "height": 74,
+      "rgba_sha256": "e307e3385e379234f26e4b466fb1c8756531a681ae64cc5d66fb719aef19cc67",
+      "original_bytes": 5434
+    },
+    {
+      "path": "res/drawable-nodpi/spring_18.png",
+      "width": 74,
+      "height": 74,
+      "rgba_sha256": "83775892fa3486af723e4d2fc4305221f81810a7640f23a0e231d9fa63ee83bb",
+      "original_bytes": 5529
+    },
+    {
+      "path": "res/drawable-nodpi/spring_19.png",
+      "width": 74,
+      "height": 74,
+      "rgba_sha256": "ca8a1f1f8d68316ff81e06fdf084b4f06d898155988006defc539e113a2c7603",
+      "original_bytes": 5600
+    },
+    {
+      "path": "res/drawable-nodpi/spring_2.png",
+      "width": 74,
+      "height": 74,
+      "rgba_sha256": "cb2cf85598c6639b68f61bdefa19d585688086bbe22af9243dfb70fa36b721d9",
+      "original_bytes": 5368
+    },
+    {
+      "path": "res/drawable-nodpi/spring_20.png",
+      "width": 74,
+      "height": 74,
+      "rgba_sha256": "482bc05d5b2ad0521bce0e9258059f1227efba1f71670c2a35b78d4c0e37e456",
+      "original_bytes": 5553
+    },
+    {
+      "path": "res/drawable-nodpi/spring_21.png",
+      "width": 74,
+      "height": 74,
+      "rgba_sha256": "26f91486f8e202b16428c6c71ec151bcba2d06749c98d2086c976f4a02dcb31e",
+      "original_bytes": 5603
+    },
+    {
+      "path": "res/drawable-nodpi/spring_22.png",
+      "width": 74,
+      "height": 74,
+      "rgba_sha256": "b8f673f8a3a4b24f7e5b58695d8169f9bccfd779176ec54fb6f220bc12185e9e",
+      "original_bytes": 5755
+    },
+    {
+      "path": "res/drawable-nodpi/spring_23.png",
+      "width": 74,
+      "height": 74,
+      "rgba_sha256": "e294f0e70e26e0facc6a817136850ac0b7b579d2b3aab9d097da4691b098f969",
+      "original_bytes": 5652
+    },
+    {
+      "path": "res/drawable-nodpi/spring_24.png",
+      "width": 74,
+      "height": 74,
+      "rgba_sha256": "259cd5bd964efa390a2cac16704a505bb1bb4d526a82784311d9ddae1a70d551",
+      "original_bytes": 5632
+    },
+    {
+      "path": "res/drawable-nodpi/spring_3.png",
+      "width": 74,
+      "height": 74,
+      "rgba_sha256": "a6cc730facedde03f5591c5edaec32e2b838a9f6d37a4d6978870bb3dd8a194c",
+      "original_bytes": 5421
+    },
+    {
+      "path": "res/drawable-nodpi/spring_4.png",
+      "width": 74,
+      "height": 74,
+      "rgba_sha256": "749eff6004484022870f1b459572c8fdb913a632053d7ffa6d5115dbe47b003e",
+      "original_bytes": 5393
+    },
+    {
+      "path": "res/drawable-nodpi/spring_5.png",
+      "width": 74,
+      "height": 74,
+      "rgba_sha256": "ff623803d5bec3ee4b71b50ca5a1dc75c6fb91d5464f856092a4c1ab90610a27",
+      "original_bytes": 5451
+    },
+    {
+      "path": "res/drawable-nodpi/spring_6.png",
+      "width": 74,
+      "height": 74,
+      "rgba_sha256": "645c69d474bdf9af1843b33694e5dad4f0178e90776ae167db4d81f2fd087681",
+      "original_bytes": 5474
+    },
+    {
+      "path": "res/drawable-nodpi/spring_7.png",
+      "width": 74,
+      "height": 74,
+      "rgba_sha256": "b6023484b7da519180d07cbd85d5b1a3f82fba1959f09e7a98f130587771c386",
+      "original_bytes": 5389
+    },
+    {
+      "path": "res/drawable-nodpi/spring_8.png",
+      "width": 74,
+      "height": 74,
+      "rgba_sha256": "1de2a2f87022b0d8d7b092092e51e80bcbc4d7949bb3fe49ab5ba22d0756f178",
+      "original_bytes": 5426
+    },
+    {
+      "path": "res/drawable-nodpi/spring_9.png",
+      "width": 74,
+      "height": 74,
+      "rgba_sha256": "7e522c75033ba09eb3f1e13720e88d3d89deb21229b6747c6eb46dd847912133",
+      "original_bytes": 5419
+    },
+    {
+      "path": "res/drawable-nodpi/spring_back.png",
+      "width": 84,
+      "height": 84,
+      "rgba_sha256": "2b43e6df0c1810fd6adfc256acb8af7a1cfa1f1e8b394f19db2e500344ef261e",
+      "original_bytes": 1261
+    }
+  ]
+}

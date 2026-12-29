@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="app_name">Duet</string>
+  <string name="spoken_lon">Other city %1$s:%2$s</string>
+  <string name="spoken_ala">Local time %1$s:%2$s</string>
+  <string name="setting_palette">Color palette</string>
+  <string name="palette_original">Ice &amp; sun</string>
+  <string name="palette_p1">Orchid &amp; jade</string>
+  <string name="palette_p2">Graphite &amp; coral</string>
+  <string name="setting_hour_format">Hour format</string>
+  <string name="format_device">Use device setting</string>
+  <string name="format_h24">24-hour</string>
+  <string name="format_h12">12-hour</string>
+  <string name="slot_center">Center data</string>
+  <string name="slot_top">Upper data</string>
+  <string name="slot_bottom">Lower data</string>
+  <string name="palette_extra_palette_sunset">Sunset &amp; ink</string>
+  <string name="palette_extra_palette_forest">Forest &amp; copper</string>
+  <string name="palette_extra_palette_custom_accents">Custom accents</string>
+  <string name="accent_palette_label">Custom accents</string>
+  <string name="accent_palette_original">As designed</string>
+  <string name="accent_palette_amethyst">Amethyst &amp; mint</string>
+  <string name="accent_palette_marine">Marine &amp; saffron</string>
+  <string name="accent_palette_berry">Berry &amp; citron</string>
+  <string name="accent_palette_graphite">Graphite</string>
+  <string name="region_peer_zone">Other clock</string>
+  <string name="region_peer_zone_london">London</string>
+  <string name="region_peer_zone_berlin">Berlin</string>
+  <string name="region_peer_zone_new_york">New York</string>
+  <string name="region_peer_zone_los_angeles">Los Angeles</string>
+  <string name="region_peer_zone_almaty">Almaty</string>
+  <string name="region_peer_zone_dubai">Dubai</string>
+  <string name="region_peer_zone_delhi">Delhi</string>
+  <string name="region_peer_zone_tokyo">Tokyo</string>
+  <string name="region_peer_zone_sydney">Sydney</string>
+  <string name="region_peer_zone_cape_town">Cape Town</string>
+  <string name="region_peer_zone_sao_paulo">São Paulo</string>
+  <string name="region_peer_zone_reykjavik">Reykjavik</string>
+  <string name="region_peer_zone_utc">UTC</string>
+</resources>

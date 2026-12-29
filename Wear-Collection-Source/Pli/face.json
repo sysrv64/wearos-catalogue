@@ -1,0 +1,303 @@
+{
+  "schema_version": 1,
+  "id": "pli",
+  "name": "PLI",
+  "kind": "watchface",
+  "idea": "An origami clock whose paper folds count down to the next real phone deadline.",
+  "description": "Live serif digital time surrounded by the original sculpted paper folds; the rim represents remaining minutes until a real connected phone ETA or next event.",
+  "summary": "Sculpted paper folds frame a serif clock and a real phone countdown.",
+  "how_to_read": "Read the clock normally. When the phone supplies a deadline within the next hour, remaining minutes illuminate the creases and its ETA or event text appears. Without data the clock remains visible.",
+  "motion": "Native minute marker and selected creases follow the actual remaining seconds supplied by the companion.",
+  "aod": "Dark dial, dim digits and sparse crease outlines when a real countdown is available.",
+  "files": {
+    "source": "source/generate_faces.py",
+    "generator": "source/generate_faces.py",
+    "watchface": "res/raw/watchface.xml",
+    "readme": "README.md",
+    "manifest": "AndroidManifest.xml",
+    "picker_preview": "res/drawable-nodpi/preview.png",
+    "asset_generator": "generate-assets.py",
+    "generated_asset_manifest": "generated-assets.json"
+  },
+  "concept_number": 8,
+  "package_id": "studio.wearquartet.pli",
+  "wff_version": 4,
+  "api_min": 36,
+  "concept_reference": {
+    "idea": "Turn the minute track into a paper timer that can be unfolded by touch.",
+    "motion": "The scripted drag extends the highlighted arc. Each fold stands for a minute. The preview schedules no alarm.",
+    "description": "A folded rim surrounds a large serif clock. The demonstration simulates dragging an endpoint to set a 22-minute timer.",
+    "development": {
+      "edit": "Change the gesture timing in pli.js, the typography in compose.js and fold shading in paper.cpp.",
+      "command_from_root": "bash Ideas/08-Pli/source/render.sh --video",
+      "next_step": "Try a timer crossing the top of the dial and define how to cancel the gesture.",
+      "test": "Check the 59-to-00 boundary and compare one remaining minute with zero."
+    },
+    "how_to_read": "Read the digital clock and use the highlighted folds to judge the remaining interval.",
+    "aod": "An outlined timer track and reduced lighting keep the time visible."
+  },
+  "implementation": {
+    "clock": "Live serif digital time surrounded by the original sculpted paper folds; the rim represents remaining minutes until a real connected phone ETA or next event.",
+    "data": "Read the clock normally. When the phone supplies a deadline within the next hour, remaining minutes illuminate the creases and its ETA or event text appears. Without data the clock remains visible.",
+    "aod": "Dark dial, dim digits and sparse crease outlines when a real countdown is available.",
+    "source": "Native WFF scene and deterministic migration of legacy authoring source."
+  },
+  "development": {
+    "edit": "Edit the canonical runtime XML or original art generator and apply tools/migrate-phone-data.py; see README.md.",
+    "command_from_root": "python3 build.py Pli",
+    "next_step": "After changing the source, rebuild Pli with the collection build.py and validate on a watch.",
+    "test": "Check native active/AOD clock and companion slot data present, missing, and fresh/expired states; verify physically."
+  },
+  "original_brief": {
+    "idea": "Turn the minute track into a paper timer that can be unfolded by touch.",
+    "description": "A folded rim surrounds a large serif clock. The demonstration simulates dragging an endpoint to set a 22-minute timer.",
+    "how_to_read": "Read the digital clock and use the highlighted folds to judge the remaining interval.",
+    "motion": "The scripted drag extends the highlighted arc. Each fold stands for a minute. The preview schedules no alarm.",
+    "aod": "An outlined timer track and reduced lighting keep the time visible.",
+    "development": {
+      "edit": "Change the gesture timing in pli.js, the typography in compose.js and fold shading in paper.cpp.",
+      "command_from_root": "bash Ideas/08-Pli/source/render.sh --video",
+      "next_step": "Try a timer crossing the top of the dial and define how to cancel the gesture.",
+      "test": "Check the 59-to-00 boundary and compare one remaining minute with zero."
+    }
+  },
+  "platform": {
+    "format": "WFF 4",
+    "min_sdk": 36,
+    "target_sdk": 36,
+    "distribution": "Test-signed resource-only APK",
+    "version_code": 5,
+    "version_name": "1.3.1"
+  },
+  "preview_note": "Neutral source-art picker without connected-phone data; host WFF layout visually compared, not a physical screenshot.",
+  "revision": "1.3 — native palettes, editor customization and live data slots",
+  "customization": {
+    "settings": [
+      "Paper tone",
+      "Crease pigment",
+      "Countdown display",
+      "Date",
+      "Metric icon"
+    ],
+    "provider": "Native Wear OS complication provider selection. The dedicated phone slot defaults to the Wearhyst companion when available, otherwise EMPTY. Other slots remain optional."
+  },
+  "editor": {
+    "native_watch_face_editor": true,
+    "settings": [
+      {
+        "id": "paper",
+        "label": "Paper tone",
+        "type": "ListConfiguration",
+        "default": "ivory",
+        "options": [
+          {
+            "id": "ivory",
+            "label": "Original ivory"
+          },
+          {
+            "id": "warm",
+            "label": "Warm parchment"
+          },
+          {
+            "id": "cool",
+            "label": "Cool porcelain"
+          },
+          {
+            "id": "rose_paper",
+            "label": "Rose paper"
+          },
+          {
+            "id": "mint_paper",
+            "label": "Mint paper"
+          }
+        ]
+      },
+      {
+        "id": "pigment",
+        "label": "Crease pigment",
+        "type": "ListConfiguration",
+        "default": "red",
+        "options": [
+          {
+            "id": "red",
+            "label": "Original vermilion"
+          },
+          {
+            "id": "blue",
+            "label": "Cobalt blue"
+          },
+          {
+            "id": "green",
+            "label": "Jade green"
+          },
+          {
+            "id": "violet",
+            "label": "Violet ink"
+          },
+          {
+            "id": "ochre",
+            "label": "Ochre ink"
+          }
+        ]
+      },
+      {
+        "id": "timer",
+        "label": "Countdown display",
+        "type": "ListConfiguration",
+        "default": "full",
+        "options": [
+          {
+            "id": "full",
+            "label": "Rim and count"
+          },
+          {
+            "id": "rim",
+            "label": "Rim only"
+          },
+          {
+            "id": "off",
+            "label": "Clock only"
+          }
+        ]
+      },
+      {
+        "id": "calendar",
+        "label": "Date",
+        "type": "ListConfiguration",
+        "default": "show",
+        "options": [
+          {
+            "id": "show",
+            "label": "Show"
+          },
+          {
+            "id": "hide",
+            "label": "Hide"
+          }
+        ]
+      },
+      {
+        "id": "metric_icon",
+        "label": "Metric icon",
+        "type": "ListConfiguration",
+        "default": "provider",
+        "options": [
+          {
+            "id": "provider",
+            "label": "Provider icon"
+          },
+          {
+            "id": "generic",
+            "label": "Generic metric icon"
+          },
+          {
+            "id": "hidden",
+            "label": "Hide text-metric icon"
+          }
+        ]
+      }
+    ],
+    "complication_slots": [
+      {
+        "slot_id": "0",
+        "label": "Optional timer or metric",
+        "supported_types": [
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "160",
+          "y": "300",
+          "width": "160",
+          "height": "28"
+        },
+        "bounds": {
+          "type": "BoundingBox",
+          "x": "0",
+          "y": "0",
+          "width": "160",
+          "height": "28"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      },
+      {
+        "slot_id": "1",
+        "label": "Date or primary metric",
+        "supported_types": [
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "135",
+          "y": "96",
+          "width": "210",
+          "height": "56"
+        },
+        "bounds": {
+          "type": "BoundingBox",
+          "x": "0",
+          "y": "0",
+          "width": "210",
+          "height": "56"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      },
+      {
+        "slot_id": "2",
+        "label": "Phone deadline",
+        "supported_types": [
+          "RANGED_VALUE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "0",
+          "y": "0",
+          "width": "480",
+          "height": "480"
+        },
+        "bounds": {
+          "type": "BoundingBox",
+          "x": "168",
+          "y": "333",
+          "width": "144",
+          "height": "59"
+        },
+        "default_policy": {
+          "primaryProvider": "studio.sysrv.wearhyst/studio.sysrv.wearhyst.runtime.DeadlineDataSource",
+          "primaryProviderType": "RANGED_VALUE",
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      }
+    ]
+  },
+  "data_sources": {
+    "provider_selection": "Native Wear OS complication provider selection. The dedicated phone slot defaults to the Wearhyst companion when available, otherwise EMPTY. Other slots remain optional.",
+    "sample_values": "Original concept proof fixtures are artwork provenance only, never runtime readings."
+  },
+  "distribution": "Buildable source tree; APK and authored render proofs are provided separately.",
+  "original_work_license": "GPL-3.0-or-later",
+  "third_party_licenses": "See ../../Licenses/README.md",
+  "palette_upgrade": {
+    "authored_palette_options": 14,
+    "native_role_bindings": 0,
+    "native_control": null,
+    "native_roles": [],
+    "custom_mode": false,
+    "artwork_mode": "Authored native HSB/color variants; no added raster copies or inferred RGB editing."
+  },
+  "author": "kerneldroid (sysrv64)"
+}

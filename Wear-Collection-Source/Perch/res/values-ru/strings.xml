@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="app_name">Perch</string>
+  <string name="palette">Палитра</string>
+  <string name="sage">Шалфей</string>
+  <string name="mist">Туман</string>
+  <string name="maple">Клён</string>
+  <string name="provider">Дополнительные данные</string>
+  <string name="palette_extra_palette_dawn">Абрикосовый рассвет</string>
+  <string name="palette_extra_palette_fern">Папоротник и мёд</string>
+  <string name="palette_extra_palette_custom_accents">Свои акценты</string>
+  <string name="accent_palette_label">Свои акценты</string>
+  <string name="accent_palette_original">Авторские цвета</string>
+  <string name="accent_palette_frost">Иней</string>
+  <string name="accent_palette_cinnamon">Корица</string>
+  <string name="accent_palette_rose">Роза</string>
+  <string name="accent_palette_fern">Папоротник</string>
+</resources>

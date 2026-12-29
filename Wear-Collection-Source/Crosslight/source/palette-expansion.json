@@ -1,0 +1,71 @@
+{
+  "settings": [
+    {
+      "id": "palette",
+      "options": [
+        [
+          "lagoon",
+          "Lagoon glass",
+          55
+        ],
+        [
+          "amethyst",
+          "Amethyst glass",
+          -45
+        ]
+      ],
+      "mode": "branch",
+      "filter_art": true,
+      "custom_mode": false
+    }
+  ],
+  "roles": [
+    "#FFFFFF",
+    "#D1DEE0",
+    "#9FAFB5"
+  ],
+  "independent": true,
+  "role_labels": [
+    "Active numerals",
+    "Ambient numerals",
+    "Secondary date"
+  ],
+  "native_presets": [
+    [
+      "pale_gold",
+      "Pale gold",
+      [
+        "#FFF0CB",
+        "#D8C5A3",
+        "#968A76"
+      ]
+    ],
+    [
+      "polar",
+      "Polar",
+      [
+        "#DFEEFF",
+        "#B8D8E8",
+        "#88A2B2"
+      ]
+    ],
+    [
+      "rose",
+      "Dusk rose",
+      [
+        "#FCE5EE",
+        "#DFC0CE",
+        "#A692A0"
+      ]
+    ],
+    [
+      "jade",
+      "Jade mist",
+      [
+        "#DDF8E6",
+        "#A8D5C1",
+        "#86A59A"
+      ]
+    ]
+  ]
+}

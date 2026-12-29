@@ -1,0 +1,674 @@
+<WffContract version="1">
+  <Scenario id="active-8-0" mode="ACTIVE" time="10:08:00.000" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame0_0']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="0" />
+  </Scenario>
+  <Scenario id="active-8-0.125" mode="ACTIVE" time="10:08:00.125" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame0_1']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="0" />
+  </Scenario>
+  <Scenario id="active-8-7.5" mode="ACTIVE" time="10:08:07.500" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame0_60']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="0" />
+  </Scenario>
+  <Scenario id="active-8-14.875" mode="ACTIVE" time="10:08:14.875" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame0_119']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="0" />
+  </Scenario>
+  <Scenario id="active-8-15" mode="ACTIVE" time="10:08:15.000" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame1_0']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="1" />
+  </Scenario>
+  <Scenario id="active-8-15.125" mode="ACTIVE" time="10:08:15.125" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame1_1']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="1" />
+  </Scenario>
+  <Scenario id="active-8-22.5" mode="ACTIVE" time="10:08:22.500" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame1_60']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="1" />
+  </Scenario>
+  <Scenario id="active-8-29.875" mode="ACTIVE" time="10:08:29.875" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame1_119']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="1" />
+  </Scenario>
+  <Scenario id="active-8-30" mode="ACTIVE" time="10:08:30.000" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame2_0']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="2" />
+  </Scenario>
+  <Scenario id="active-8-30.125" mode="ACTIVE" time="10:08:30.125" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame2_1']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="2" />
+  </Scenario>
+  <Scenario id="active-8-37" mode="ACTIVE" time="10:08:37.000" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame2_56']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="2" />
+  </Scenario>
+  <Scenario id="active-8-44.875" mode="ACTIVE" time="10:08:44.875" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame2_119']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="2" />
+  </Scenario>
+  <Scenario id="active-8-45" mode="ACTIVE" time="10:08:45.000" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame3_0']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="3" />
+  </Scenario>
+  <Scenario id="active-8-45.125" mode="ACTIVE" time="10:08:45.125" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame3_1']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="3" />
+  </Scenario>
+  <Scenario id="active-8-52.5" mode="ACTIVE" time="10:08:52.500" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame3_60']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="3" />
+  </Scenario>
+  <Scenario id="active-8-59.875" mode="ACTIVE" time="10:08:59.875" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame3_119']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="3" />
+  </Scenario>
+  <Scenario id="active-9-0" mode="ACTIVE" time="10:09:00.000" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame0_0']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="3" />
+  </Scenario>
+  <Scenario id="active-9-0.125" mode="ACTIVE" time="10:09:00.125" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame0_1']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="3" />
+  </Scenario>
+  <Scenario id="active-9-7.5" mode="ACTIVE" time="10:09:07.500" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame0_60']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="3" />
+  </Scenario>
+  <Scenario id="active-9-14.875" mode="ACTIVE" time="10:09:14.875" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame0_119']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="3" />
+  </Scenario>
+  <Scenario id="active-9-15" mode="ACTIVE" time="10:09:15.000" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame1_0']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="2" />
+  </Scenario>
+  <Scenario id="active-9-15.125" mode="ACTIVE" time="10:09:15.125" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame1_1']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="2" />
+  </Scenario>
+  <Scenario id="active-9-22.5" mode="ACTIVE" time="10:09:22.500" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame1_60']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="2" />
+  </Scenario>
+  <Scenario id="active-9-29.875" mode="ACTIVE" time="10:09:29.875" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame1_119']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="2" />
+  </Scenario>
+  <Scenario id="active-9-30" mode="ACTIVE" time="10:09:30.000" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame2_0']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="1" />
+  </Scenario>
+  <Scenario id="active-9-30.125" mode="ACTIVE" time="10:09:30.125" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame2_1']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="1" />
+  </Scenario>
+  <Scenario id="active-9-37" mode="ACTIVE" time="10:09:37.000" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame2_56']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="1" />
+  </Scenario>
+  <Scenario id="active-9-44.875" mode="ACTIVE" time="10:09:44.875" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame2_119']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="1" />
+  </Scenario>
+  <Scenario id="active-9-45" mode="ACTIVE" time="10:09:45.000" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame3_0']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="0" />
+  </Scenario>
+  <Scenario id="active-9-45.125" mode="ACTIVE" time="10:09:45.125" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame3_1']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="0" />
+  </Scenario>
+  <Scenario id="active-9-52.5" mode="ACTIVE" time="10:09:52.500" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame3_60']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="0" />
+  </Scenario>
+  <Scenario id="active-9-59.875" mode="ACTIVE" time="10:09:59.875" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame3_119']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="0" />
+  </Scenario>
+  <Scenario id="active-59-0" mode="ACTIVE" time="10:59:00.000" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame0_0']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="3" />
+  </Scenario>
+  <Scenario id="active-59-0.125" mode="ACTIVE" time="10:59:00.125" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame0_1']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="3" />
+  </Scenario>
+  <Scenario id="active-59-7.5" mode="ACTIVE" time="10:59:07.500" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame0_60']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="3" />
+  </Scenario>
+  <Scenario id="active-59-14.875" mode="ACTIVE" time="10:59:14.875" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame0_119']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="3" />
+  </Scenario>
+  <Scenario id="active-59-15" mode="ACTIVE" time="10:59:15.000" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame1_0']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="2" />
+  </Scenario>
+  <Scenario id="active-59-15.125" mode="ACTIVE" time="10:59:15.125" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame1_1']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="2" />
+  </Scenario>
+  <Scenario id="active-59-22.5" mode="ACTIVE" time="10:59:22.500" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame1_60']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="2" />
+  </Scenario>
+  <Scenario id="active-59-29.875" mode="ACTIVE" time="10:59:29.875" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame1_119']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="2" />
+  </Scenario>
+  <Scenario id="active-59-30" mode="ACTIVE" time="10:59:30.000" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame2_0']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="1" />
+  </Scenario>
+  <Scenario id="active-59-30.125" mode="ACTIVE" time="10:59:30.125" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame2_1']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="1" />
+  </Scenario>
+  <Scenario id="active-59-37" mode="ACTIVE" time="10:59:37.000" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame2_56']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="1" />
+  </Scenario>
+  <Scenario id="active-59-44.875" mode="ACTIVE" time="10:59:44.875" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame2_119']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="1" />
+  </Scenario>
+  <Scenario id="active-59-45" mode="ACTIVE" time="10:59:45.000" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame3_0']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="0" />
+  </Scenario>
+  <Scenario id="active-59-45.125" mode="ACTIVE" time="10:59:45.125" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame3_1']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="0" />
+  </Scenario>
+  <Scenario id="active-59-52.5" mode="ACTIVE" time="10:59:52.500" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame3_60']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="0" />
+  </Scenario>
+  <Scenario id="active-59-59.875" mode="ACTIVE" time="10:59:59.875" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame3_119']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="0" />
+  </Scenario>
+  <Scenario id="active-0-0" mode="ACTIVE" time="10:00:00.000" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame0_0']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="0" />
+  </Scenario>
+  <Scenario id="active-0-0.125" mode="ACTIVE" time="10:00:00.125" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame0_1']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="0" />
+  </Scenario>
+  <Scenario id="active-0-7.5" mode="ACTIVE" time="10:00:07.500" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame0_60']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="0" />
+  </Scenario>
+  <Scenario id="active-0-14.875" mode="ACTIVE" time="10:00:14.875" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame0_119']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="0" />
+  </Scenario>
+  <Scenario id="active-0-15" mode="ACTIVE" time="10:00:15.000" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame1_0']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="1" />
+  </Scenario>
+  <Scenario id="active-0-15.125" mode="ACTIVE" time="10:00:15.125" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame1_1']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="1" />
+  </Scenario>
+  <Scenario id="active-0-22.5" mode="ACTIVE" time="10:00:22.500" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame1_60']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="1" />
+  </Scenario>
+  <Scenario id="active-0-29.875" mode="ACTIVE" time="10:00:29.875" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame1_119']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="1" />
+  </Scenario>
+  <Scenario id="active-0-30" mode="ACTIVE" time="10:00:30.000" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame2_0']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="2" />
+  </Scenario>
+  <Scenario id="active-0-30.125" mode="ACTIVE" time="10:00:30.125" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame2_1']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="2" />
+  </Scenario>
+  <Scenario id="active-0-37" mode="ACTIVE" time="10:00:37.000" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame2_56']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="2" />
+  </Scenario>
+  <Scenario id="active-0-44.875" mode="ACTIVE" time="10:00:44.875" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame2_119']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="2" />
+  </Scenario>
+  <Scenario id="active-0-45" mode="ACTIVE" time="10:00:45.000" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame3_0']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="3" />
+  </Scenario>
+  <Scenario id="active-0-45.125" mode="ACTIVE" time="10:00:45.125" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame3_1']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="3" />
+  </Scenario>
+  <Scenario id="active-0-52.5" mode="ACTIVE" time="10:00:52.500" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame3_60']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="3" />
+  </Scenario>
+  <Scenario id="active-0-59.875" mode="ACTIVE" time="10:00:59.875" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="1" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="0" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="1" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="0" />
+    <Visible id="selected-frame" select="//Group[@name='Frame3_119']" count="1" />
+    <Visible id="one-frame" select="//Group[starts-with(@name,'Frame')]" count="1" />
+    <Visible id="one-nib" select="//PartImage[starts-with(@name,'Nib')]" count="1" />
+    <Visible id="full-glyph-count" select="//PartImage[starts-with(@name,'Full')]" count="3" />
+  </Scenario>
+  <Scenario id="ambient-0" mode="AMBIENT" time="10:00:37" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="0" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="1" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="0" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="1" />
+    <Visible id="no-nib" select="//PartImage[starts-with(@name,'Nib')]" count="0" />
+    <Visible id="ambient-outlines" select="//PartImage[starts-with(@name,'AodOutline')]" count="4" />
+  </Scenario>
+  <Scenario id="ambient-8" mode="AMBIENT" time="10:08:37" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="0" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="1" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="0" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="1" />
+    <Visible id="no-nib" select="//PartImage[starts-with(@name,'Nib')]" count="0" />
+    <Visible id="ambient-outlines" select="//PartImage[starts-with(@name,'AodOutline')]" count="4" />
+  </Scenario>
+  <Scenario id="ambient-9" mode="AMBIENT" time="10:09:37" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="0" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="1" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="0" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="1" />
+    <Visible id="no-nib" select="//PartImage[starts-with(@name,'Nib')]" count="0" />
+    <Visible id="ambient-outlines" select="//PartImage[starts-with(@name,'AodOutline')]" count="4" />
+  </Scenario>
+  <Scenario id="ambient-59" mode="AMBIENT" time="10:59:37" date="2026-12-29" zone="UTC">
+    <Visible id="live" select="//Group[@name='Active']" count="0" />
+    <Visible id="aod" select="//Group[@name='Ambient']" count="1" />
+    <Visible id="livehands" select="//Group[@name='LiveHands']" count="0" />
+    <Visible id="aodhands" select="//Group[@name='AodHands']" count="1" />
+    <Visible id="no-nib" select="//PartImage[starts-with(@name,'Nib')]" count="0" />
+    <Visible id="ambient-outlines" select="//PartImage[starts-with(@name,'AodOutline')]" count="4" />
+  </Scenario>
+</WffContract>

@@ -1,0 +1,447 @@
+<WffContract version="1">
+  <Scenario id="poise-0" mode="ACTIVE" time="00:00:00.000">
+    <Set name="CONFIGURATION.motion" type="string" value="transfer" />
+    <Set name="CONFIGURATION.palette" type="string" value="original" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Divider']" count="1" />
+    <Reference name="phase" equals="1" epsilon="0.0001" />
+    <Reference name="lhh" equals="111" epsilon="0.0001" />
+    <Reference name="lhk" equals="8" epsilon="0.0001" />
+    <Reference name="lhtarget" equals="5154.0621040080005" epsilon="0.001" />
+    <Reference name="lhcorrection" equals="1" epsilon="0.0001" />
+    <Reference name="lhx" equals="105.34" epsilon="0.0001" />
+    <Reference name="lhy" equals="59" epsilon="0.0001" />
+    <Reference name="lhwidth0" equals="92" epsilon="0.0001" />
+    <Reference name="lhwidth1" equals="92" epsilon="0.0001" />
+    <Visible select="//Group[@name='lhDigit0']" count="1" />
+    <Visible select="//Group[@name='lhDigit1']" count="1" />
+    <Reference name="lmh" equals="209" epsilon="0.0001" />
+    <Reference name="lmk" equals="56" epsilon="0.0001" />
+    <Reference name="lmtarget" equals="29407.245882042604" epsilon="0.001" />
+    <Reference name="lmcorrection" equals="1" epsilon="0.0001" />
+    <Reference name="lmx" equals="115.61" epsilon="0.0001" />
+    <Reference name="lmy" equals="212" epsilon="0.0001" />
+    <Reference name="lmwidth0" equals="117" epsilon="0.0001" />
+    <Reference name="lmwidth1" equals="117" epsilon="0.0001" />
+    <Visible select="//Group[@name='lmDigit0']" count="1" />
+    <Visible select="//Group[@name='lmDigit1']" count="1" />
+  </Scenario>
+  <Scenario id="poise-1" mode="ACTIVE" time="00:00:00.050">
+    <Set name="CONFIGURATION.motion" type="string" value="transfer" />
+    <Set name="CONFIGURATION.palette" type="string" value="frost" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Divider']" count="1" />
+    <Reference name="phase" equals="0.9767286501377436" epsilon="0.0001" />
+    <Reference name="lhh" equals="113.28059228650113" epsilon="0.0001" />
+    <Reference name="lhk" equals="10" epsilon="0.0001" />
+    <Reference name="lhtarget" equals="5718.466428980246" epsilon="0.001" />
+    <Reference name="lhcorrection" equals="0.9982354320888851" epsilon="0.0001" />
+    <Reference name="lhx" equals="105.31419684539594" epsilon="0.0001" />
+    <Reference name="lhy" equals="59" epsilon="0.0001" />
+    <Reference name="lhwidth0" equals="92.41841690180345" epsilon="0.0001" />
+    <Reference name="lhwidth1" equals="92.41841690180345" epsilon="0.0001" />
+    <Visible select="//Group[@name='lhDigit0']" count="1" />
+    <Visible select="//Group[@name='lhDigit1']" count="1" />
+    <Reference name="lmh" equals="206.71940771349887" epsilon="0.0001" />
+    <Reference name="lmk" equals="56" epsilon="0.0001" />
+    <Reference name="lmtarget" equals="28842.84155707036" epsilon="0.001" />
+    <Reference name="lmcorrection" equals="0.9965833945273764" epsilon="0.0001" />
+    <Reference name="lmx" equals="118.16492846258804" epsilon="0.0001" />
+    <Reference name="lmy" equals="214.28059228650113" epsilon="0.0001" />
+    <Reference name="lmwidth0" equals="116.020461138679" epsilon="0.0001" />
+    <Reference name="lmwidth1" equals="116.020461138679" epsilon="0.0001" />
+    <Visible select="//Group[@name='lmDigit0']" count="1" />
+    <Visible select="//Group[@name='lmDigit1']" count="1" />
+  </Scenario>
+  <Scenario id="poise-2" mode="ACTIVE" time="00:00:00.350">
+    <Set name="CONFIGURATION.motion" type="string" value="transfer" />
+    <Set name="CONFIGURATION.palette" type="string" value="amber" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Divider']" count="1" />
+    <Reference name="phase" equals="0.3046061858251905" epsilon="0.0001" />
+    <Reference name="lhh" equals="179.14859378913133" epsilon="0.0001" />
+    <Reference name="lhk" equals="49" epsilon="0.0001" />
+    <Reference name="lhtarget" equals="22019.5760772981" epsilon="0.001" />
+    <Reference name="lhcorrection" equals="1.0054013673260431" epsilon="0.0001" />
+    <Reference name="lhx" equals="104.07646699662602" epsilon="0.0001" />
+    <Reference name="lhy" equals="59" epsilon="0.0001" />
+    <Reference name="lhwidth0" equals="109.97567308403161" epsilon="0.0001" />
+    <Reference name="lhwidth1" equals="109.97567308403161" epsilon="0.0001" />
+    <Visible select="//Group[@name='lhDigit0']" count="1" />
+    <Visible select="//Group[@name='lhDigit1']" count="1" />
+    <Reference name="lmh" equals="140.85140621086867" epsilon="0.0001" />
+    <Reference name="lmk" equals="31" epsilon="0.0001" />
+    <Reference name="lmtarget" equals="12541.731908752505" epsilon="0.001" />
+    <Reference name="lmcorrection" equals="0.9965183689436842" epsilon="0.0001" />
+    <Reference name="lmx" equals="164.26396902645004" epsilon="0.0001" />
+    <Reference name="lmy" equals="280.1485937891313" epsilon="0.0001" />
+    <Reference name="lmwidth0" equals="99.26833142953583" epsilon="0.0001" />
+    <Reference name="lmwidth1" equals="99.26833142953583" epsilon="0.0001" />
+    <Visible select="//Group[@name='lmDigit0']" count="1" />
+    <Visible select="//Group[@name='lmDigit1']" count="1" />
+  </Scenario>
+  <Scenario id="poise-3" mode="ACTIVE" time="00:00:00.550">
+    <Set name="CONFIGURATION.motion" type="string" value="transfer" />
+    <Set name="CONFIGURATION.palette" type="string" value="mono" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Divider']" count="1" />
+    <Reference name="phase" equals="0.009166666666666656" epsilon="0.0001" />
+    <Reference name="lhh" equals="208.1016666666667" epsilon="0.0001" />
+    <Reference name="lhk" equals="56" epsilon="0.0001" />
+    <Reference name="lhtarget" equals="29184.925030743954" epsilon="0.001" />
+    <Reference name="lhcorrection" equals="0.9986801988722339" epsilon="0.0001" />
+    <Reference name="lhx" equals="103.4209718566514" epsilon="0.0001" />
+    <Reference name="lhy" equals="59" epsilon="0.0001" />
+    <Reference name="lhwidth0" equals="116.61671905580981" epsilon="0.0001" />
+    <Reference name="lhwidth1" equals="116.61671905580981" epsilon="0.0001" />
+    <Visible select="//Group[@name='lhDigit0']" count="1" />
+    <Visible select="//Group[@name='lhDigit1']" count="1" />
+    <Reference name="lmh" equals="111.89833333333333" epsilon="0.0001" />
+    <Reference name="lmk" equals="9" epsilon="0.0001" />
+    <Reference name="lmtarget" equals="5376.382955306651" epsilon="0.001" />
+    <Reference name="lmcorrection" equals="0.9912577429759958" epsilon="0.0001" />
+    <Reference name="lmx" equals="179.77072969541285" epsilon="0.0001" />
+    <Reference name="lmy" equals="309.1016666666667" epsilon="0.0001" />
+    <Reference name="lmwidth0" equals="91.42287558655696" epsilon="0.0001" />
+    <Reference name="lmwidth1" equals="91.42287558655696" epsilon="0.0001" />
+    <Visible select="//Group[@name='lmDigit0']" count="1" />
+    <Visible select="//Group[@name='lmDigit1']" count="1" />
+  </Scenario>
+  <Scenario id="poise-4" mode="ACTIVE" time="00:00:23.800">
+    <Set name="CONFIGURATION.motion" type="string" value="transfer" />
+    <Set name="CONFIGURATION.palette" type="string" value="original" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Divider']" count="1" />
+    <Reference name="phase" equals="0.3966666666666666" epsilon="0.0001" />
+    <Reference name="lhh" equals="170.12666666666667" epsilon="0.0001" />
+    <Reference name="lhk" equals="46" epsilon="0.0001" />
+    <Reference name="lhtarget" equals="19786.816316755547" epsilon="0.001" />
+    <Reference name="lhcorrection" equals="1.0059101781354765" epsilon="0.0001" />
+    <Reference name="lhx" equals="104.29212710547957" epsilon="0.0001" />
+    <Reference name="lhy" equals="59" epsilon="0.0001" />
+    <Reference name="lhwidth0" equals="107.71621490867393" epsilon="0.0001" />
+    <Reference name="lhwidth1" equals="107.71621490867393" epsilon="0.0001" />
+    <Visible select="//Group[@name='lhDigit0']" count="1" />
+    <Visible select="//Group[@name='lhDigit1']" count="1" />
+    <Reference name="lmh" equals="149.87333333333333" epsilon="0.0001" />
+    <Reference name="lmk" equals="37" epsilon="0.0001" />
+    <Reference name="lmtarget" equals="14774.49166929506" epsilon="0.001" />
+    <Reference name="lmcorrection" equals="0.9943119995556009" epsilon="0.0001" />
+    <Reference name="lmx" equals="160.1615219678658" epsilon="0.0001" />
+    <Reference name="lmy" equals="271.12666666666667" epsilon="0.0001" />
+    <Reference name="lmwidth0" equals="101.336964621375" epsilon="0.0001" />
+    <Reference name="lmwidth1" equals="101.336964621375" epsilon="0.0001" />
+    <Visible select="//Group[@name='lmDigit0']" count="1" />
+    <Visible select="//Group[@name='lmDigit1']" count="1" />
+  </Scenario>
+  <Scenario id="poise-5" mode="ACTIVE" time="09:59:59.990">
+    <Set name="CONFIGURATION.motion" type="string" value="transfer" />
+    <Set name="CONFIGURATION.palette" type="string" value="frost" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Divider']" count="1" />
+    <Reference name="phase" equals="0.9998333333332994" epsilon="0.0001" />
+    <Reference name="lhh" equals="111.01633333333666" epsilon="0.0001" />
+    <Reference name="lhk" equals="8" epsilon="0.0001" />
+    <Reference name="lhtarget" equals="5643.90471635961" epsilon="0.001" />
+    <Reference name="lhcorrection" equals="1.0005434169853822" epsilon="0.0001" />
+    <Reference name="lhx" equals="105.37816957586848" epsilon="0.0001" />
+    <Reference name="lhy" equals="59" epsilon="0.0001" />
+    <Reference name="lhwidth0" equals="92.05416329356012" epsilon="0.0001" />
+    <Reference name="lhwidth1" equals="90.67335084415672" epsilon="0.0001" />
+    <Visible select="//Group[@name='lhDigit0']" count="1" />
+    <Visible select="//Group[@name='lhDigit1']" count="1" />
+    <Reference name="lmh" equals="208.98366666666334" epsilon="0.0001" />
+    <Reference name="lmk" equals="55" epsilon="0.0001" />
+    <Reference name="lmtarget" equals="30729.09913528141" epsilon="0.001" />
+    <Reference name="lmcorrection" equals="0.9969639839842117" epsilon="0.0001" />
+    <Reference name="lmx" equals="124.23176096104201" epsilon="0.0001" />
+    <Reference name="lmy" equals="212.01633333333666" epsilon="0.0001" />
+    <Reference name="lmwidth0" equals="110.22539734352662" epsilon="0.0001" />
+    <Reference name="lmwidth1" equals="114.89102262790871" epsilon="0.0001" />
+    <Visible select="//Group[@name='lmDigit0']" count="1" />
+    <Visible select="//Group[@name='lmDigit1']" count="1" />
+  </Scenario>
+  <Scenario id="poise-6" mode="ACTIVE" time="10:48:05.350">
+    <Set name="CONFIGURATION.motion" type="string" value="transfer" />
+    <Set name="CONFIGURATION.palette" type="string" value="amber" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Divider']" count="1" />
+    <Reference name="phase" equals="0.08916666666664241" epsilon="0.0001" />
+    <Reference name="lhh" equals="200.26166666666904" epsilon="0.0001" />
+    <Reference name="lhk" equals="55" epsilon="0.0001" />
+    <Reference name="lhtarget" equals="22316.460045949483" epsilon="0.001" />
+    <Reference name="lhcorrection" equals="0.9962767963044421" epsilon="0.0001" />
+    <Reference name="lhx" equals="104.964783073716" epsilon="0.0001" />
+    <Reference name="lhy" equals="59" epsilon="0.0001" />
+    <Reference name="lhwidth0" equals="69.74954606694025" epsilon="0.0001" />
+    <Reference name="lhwidth1" equals="114.34351814252501" epsilon="0.0001" />
+    <Visible select="//Group[@name='lhDigit0']" count="1" />
+    <Visible select="//Group[@name='lhDigit1']" count="1" />
+    <Reference name="lmh" equals="119.73833333333096" epsilon="0.0001" />
+    <Reference name="lmk" equals="13" epsilon="0.0001" />
+    <Reference name="lmtarget" equals="7397.689263993949" epsilon="0.001" />
+    <Reference name="lmcorrection" equals="0.9928572630445771" epsilon="0.0001" />
+    <Reference name="lmx" equals="172.28767060395083" epsilon="0.0001" />
+    <Reference name="lmy" equals="301.26166666666904" epsilon="0.0001" />
+    <Reference name="lmwidth0" equals="96.9241325662003" epsilon="0.0001" />
+    <Reference name="lmwidth1" equals="93.55611251563737" epsilon="0.0001" />
+    <Visible select="//Group[@name='lmDigit0']" count="1" />
+    <Visible select="//Group[@name='lmDigit1']" count="1" />
+  </Scenario>
+  <Scenario id="poise-7" mode="ACTIVE" time="10:48:30.000">
+    <Set name="CONFIGURATION.motion" type="string" value="transfer" />
+    <Set name="CONFIGURATION.palette" type="string" value="mono" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Divider']" count="1" />
+    <Reference name="phase" equals="0.5" epsilon="0.0001" />
+    <Reference name="lhh" equals="160" epsilon="0.0001" />
+    <Reference name="lhk" equals="43" epsilon="0.0001" />
+    <Reference name="lhtarget" equals="14256.208706123536" epsilon="0.001" />
+    <Reference name="lhcorrection" equals="0.9950622097510561" epsilon="0.0001" />
+    <Reference name="lhx" equals="105.82257275561301" epsilon="0.0001" />
+    <Reference name="lhy" equals="59" epsilon="0.0001" />
+    <Reference name="lhwidth0" equals="63.43024056058107" epsilon="0.0001" />
+    <Reference name="lhwidth1" equals="103.98400091898536" epsilon="0.0001" />
+    <Visible select="//Group[@name='lhDigit0']" count="1" />
+    <Visible select="//Group[@name='lhDigit1']" count="1" />
+    <Reference name="lmh" equals="160" epsilon="0.0001" />
+    <Reference name="lmk" equals="29" epsilon="0.0001" />
+    <Reference name="lmtarget" equals="15457.940603819894" epsilon="0.001" />
+    <Reference name="lmcorrection" equals="0.9975171568208198" epsilon="0.0001" />
+    <Reference name="lmx" equals="150.78826704007412" epsilon="0.0001" />
+    <Reference name="lmy" equals="261" epsilon="0.0001" />
+    <Reference name="lmwidth0" equals="107.99320243173558" epsilon="0.0001" />
+    <Reference name="lmwidth1" equals="104.24054288777566" epsilon="0.0001" />
+    <Visible select="//Group[@name='lmDigit0']" count="1" />
+    <Visible select="//Group[@name='lmDigit1']" count="1" />
+  </Scenario>
+  <Scenario id="poise-8" mode="ACTIVE" time="10:48:55.000">
+    <Set name="CONFIGURATION.motion" type="string" value="transfer" />
+    <Set name="CONFIGURATION.palette" type="string" value="original" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Divider']" count="1" />
+    <Reference name="phase" equals="0.9166666666666666" epsilon="0.0001" />
+    <Reference name="lhh" equals="119.16666666666667" epsilon="0.0001" />
+    <Reference name="lhk" equals="15" epsilon="0.0001" />
+    <Reference name="lhtarget" equals="6081.511606909064" epsilon="0.001" />
+    <Reference name="lhcorrection" equals="0.995361830569943" epsilon="0.0001" />
+    <Reference name="lhx" equals="106.3343518854783" epsilon="0.0001" />
+    <Reference name="lhy" equals="59" epsilon="0.0001" />
+    <Reference name="lhwidth0" equals="57.124644924601164" epsilon="0.0001" />
+    <Reference name="lhwidth1" equals="93.6469588927888" epsilon="0.0001" />
+    <Visible select="//Group[@name='lhDigit0']" count="1" />
+    <Visible select="//Group[@name='lhDigit1']" count="1" />
+    <Reference name="lmh" equals="200.83333333333331" epsilon="0.0001" />
+    <Reference name="lmk" equals="37" epsilon="0.0001" />
+    <Reference name="lmtarget" equals="23632.637703034365" epsilon="0.001" />
+    <Reference name="lmcorrection" equals="0.9944600834849334" epsilon="0.0001" />
+    <Reference name="lmx" equals="119.24023416359223" epsilon="0.0001" />
+    <Reference name="lmy" equals="220.16666666666669" epsilon="0.0001" />
+    <Reference name="lmwidth0" equals="118.39411929252076" epsilon="0.0001" />
+    <Reference name="lmwidth1" equals="114.2800379271436" epsilon="0.0001" />
+    <Visible select="//Group[@name='lmDigit0']" count="1" />
+    <Visible select="//Group[@name='lmDigit1']" count="1" />
+  </Scenario>
+  <Scenario id="poise-9" mode="ACTIVE" time="17:57:01.000">
+    <Set name="CONFIGURATION.motion" type="string" value="transfer" />
+    <Set name="CONFIGURATION.palette" type="string" value="frost" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Divider']" count="1" />
+    <Reference name="phase" equals="0.016666666666666666" epsilon="0.0001" />
+    <Reference name="lhh" equals="207.36666666666667" epsilon="0.0001" />
+    <Reference name="lhk" equals="56" epsilon="0.0001" />
+    <Reference name="lhtarget" equals="20338.054244672017" epsilon="0.001" />
+    <Reference name="lhcorrection" equals="0.9976046438619541" epsilon="0.0001" />
+    <Reference name="lhx" equals="105.0338061362534" epsilon="0.0001" />
+    <Reference name="lhy" equals="59" epsilon="0.0001" />
+    <Reference name="lhwidth0" equals="70.94548558544608" epsilon="0.0001" />
+    <Reference name="lhwidth1" equals="108.74430987277391" epsilon="0.0001" />
+    <Visible select="//Group[@name='lhDigit0']" count="1" />
+    <Visible select="//Group[@name='lhDigit1']" count="1" />
+    <Reference name="lmh" equals="112.63333333333334" epsilon="0.0001" />
+    <Reference name="lmk" equals="9" epsilon="0.0001" />
+    <Reference name="lmtarget" equals="4829.855029845189" epsilon="0.001" />
+    <Reference name="lmcorrection" equals="0.9998610110693641" epsilon="0.0001" />
+    <Reference name="lmx" equals="188.61622394810195" epsilon="0.0001" />
+    <Reference name="lmy" equals="308.3666666666667" epsilon="0.0001" />
+    <Reference name="lmwidth0" equals="87.32161157547907" epsilon="0.0001" />
+    <Reference name="lmwidth1" equals="86.39757335774915" epsilon="0.0001" />
+    <Visible select="//Group[@name='lmDigit0']" count="1" />
+    <Visible select="//Group[@name='lmDigit1']" count="1" />
+  </Scenario>
+  <Scenario id="poise-10" mode="ACTIVE" time="23:59:59.999">
+    <Set name="CONFIGURATION.motion" type="string" value="transfer" />
+    <Set name="CONFIGURATION.palette" type="string" value="amber" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Divider']" count="1" />
+    <Reference name="phase" equals="0.9999833333332693" epsilon="0.0001" />
+    <Reference name="lhh" equals="111.00163333333961" epsilon="0.0001" />
+    <Reference name="lhk" equals="8" epsilon="0.0001" />
+    <Reference name="lhtarget" equals="5014.907927883146" epsilon="0.001" />
+    <Reference name="lhcorrection" equals="1.0000584158075654" epsilon="0.0001" />
+    <Reference name="lhx" equals="105.51906333562508" epsilon="0.0001" />
+    <Reference name="lhy" equals="59" epsilon="0.0001" />
+    <Reference name="lhwidth0" equals="87.8655303527655" epsilon="0.0001" />
+    <Reference name="lhwidth1" equals="90.16567512639811" epsilon="0.0001" />
+    <Visible select="//Group[@name='lhDigit0']" count="1" />
+    <Visible select="//Group[@name='lhDigit1']" count="1" />
+    <Reference name="lmh" equals="208.9983666666604" epsilon="0.0001" />
+    <Reference name="lmk" equals="49" epsilon="0.0001" />
+    <Reference name="lmtarget" equals="29194.74356919283" epsilon="0.001" />
+    <Reference name="lmcorrection" equals="1.003334214727268" epsilon="0.0001" />
+    <Reference name="lmx" equals="122.82523941909379" epsilon="0.0001" />
+    <Reference name="lmy" equals="212.0016333333396" epsilon="0.0001" />
+    <Reference name="lmwidth0" equals="110.9332523884718" epsilon="0.0001" />
+    <Reference name="lmwidth1" equals="115.62883979115844" epsilon="0.0001" />
+    <Visible select="//Group[@name='lmDigit0']" count="1" />
+    <Visible select="//Group[@name='lmDigit1']" count="1" />
+  </Scenario>
+  <Scenario id="poise-11" mode="AMBIENT" time="00:00:00.000">
+    <Set name="CONFIGURATION.motion" type="string" value="transfer" />
+    <Set name="CONFIGURATION.palette" type="string" value="mono" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[@name='Divider']" count="0" />
+    <Reference name="ahh" equals="160" epsilon="0.0001" />
+    <Reference name="ahk" equals="21" epsilon="0.0001" />
+    <Reference name="ahtarget" equals="17280.653993025302" epsilon="0.001" />
+    <Reference name="ahcorrection" equals="1.0022482684706253" epsilon="0.0001" />
+    <Reference name="ahx" equals="104.5609033566892" epsilon="0.0001" />
+    <Reference name="ahy" equals="59" epsilon="0.0001" />
+    <Reference name="ahwidth0" equals="104.73494405518035" epsilon="0.0001" />
+    <Reference name="ahwidth1" equals="104.73494405518035" epsilon="0.0001" />
+    <Visible select="//Group[@name='ahDigit0']" count="1" />
+    <Visible select="//Group[@name='ahDigit1']" count="1" />
+    <Reference name="amh" equals="160" epsilon="0.0001" />
+    <Reference name="amk" equals="21" epsilon="0.0001" />
+    <Reference name="amtarget" equals="17280.653993025302" epsilon="0.001" />
+    <Reference name="amcorrection" equals="1.0022482684706253" epsilon="0.0001" />
+    <Reference name="amx" equals="153.46920853295012" epsilon="0.0001" />
+    <Reference name="amy" equals="261" epsilon="0.0001" />
+    <Reference name="amwidth0" equals="104.73494405518035" epsilon="0.0001" />
+    <Reference name="amwidth1" equals="104.73494405518035" epsilon="0.0001" />
+    <Visible select="//Group[@name='amDigit0']" count="1" />
+    <Visible select="//Group[@name='amDigit1']" count="1" />
+  </Scenario>
+  <Scenario id="poise-12" mode="AMBIENT" time="10:48:00.000">
+    <Set name="CONFIGURATION.motion" type="string" value="transfer" />
+    <Set name="CONFIGURATION.palette" type="string" value="original" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[@name='Divider']" count="0" />
+    <Reference name="ahh" equals="160" epsilon="0.0001" />
+    <Reference name="ahk" equals="21" epsilon="0.0001" />
+    <Reference name="ahtarget" equals="14256.208706123536" epsilon="0.001" />
+    <Reference name="ahcorrection" equals="1.0055380447274511" epsilon="0.0001" />
+    <Reference name="ahx" equals="105.76969754994491" epsilon="0.0001" />
+    <Reference name="ahy" equals="59" epsilon="0.0001" />
+    <Reference name="ahwidth0" equals="64.09802266115138" epsilon="0.0001" />
+    <Reference name="ahwidth1" equals="105.07872567401864" epsilon="0.0001" />
+    <Visible select="//Group[@name='ahDigit0']" count="1" />
+    <Visible select="//Group[@name='ahDigit1']" count="1" />
+    <Reference name="amh" equals="160" epsilon="0.0001" />
+    <Reference name="amk" equals="14" epsilon="0.0001" />
+    <Reference name="amtarget" equals="15457.940603819894" epsilon="0.001" />
+    <Reference name="amcorrection" equals="1.0122481854484762" epsilon="0.0001" />
+    <Reference name="amx" equals="147.74809002058296" epsilon="0.0001" />
+    <Reference name="amy" equals="261" epsilon="0.0001" />
+    <Reference name="amwidth0" equals="109.58801305302293" epsilon="0.0001" />
+    <Reference name="amwidth1" equals="105.77993537936575" epsilon="0.0001" />
+    <Visible select="//Group[@name='amDigit0']" count="1" />
+    <Visible select="//Group[@name='amDigit1']" count="1" />
+  </Scenario>
+  <Scenario id="poise-13" mode="AMBIENT" time="23:59:00.000">
+    <Set name="CONFIGURATION.motion" type="string" value="transfer" />
+    <Set name="CONFIGURATION.palette" type="string" value="frost" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Visible select="//Group[@name='Divider']" count="0" />
+    <Reference name="ahh" equals="160" epsilon="0.0001" />
+    <Reference name="ahk" equals="21" epsilon="0.0001" />
+    <Reference name="ahtarget" equals="16697.448746969454" epsilon="0.001" />
+    <Reference name="ahcorrection" equals="1.002921069509946" epsilon="0.0001" />
+    <Reference name="ahx" equals="104.76105513511203" epsilon="0.0001" />
+    <Reference name="ahy" equals="59" epsilon="0.0001" />
+    <Reference name="ahwidth0" equals="100.08901543441883" epsilon="0.0001" />
+    <Reference name="ahwidth1" equals="102.70914672851356" epsilon="0.0001" />
+    <Visible select="//Group[@name='ahDigit0']" count="1" />
+    <Visible select="//Group[@name='ahDigit1']" count="1" />
+    <Reference name="amh" equals="160" epsilon="0.0001" />
+    <Reference name="amk" equals="18" epsilon="0.0001" />
+    <Reference name="amtarget" equals="17512.202750106524" epsilon="0.001" />
+    <Reference name="amcorrection" equals="1.0076305090511057" epsilon="0.0001" />
+    <Reference name="amx" equals="159.5277595585669" epsilon="0.0001" />
+    <Reference name="amy" equals="261" epsilon="0.0001" />
+    <Reference name="amwidth0" equals="99.50603184506932" epsilon="0.0001" />
+    <Reference name="amwidth1" equals="103.71792737290295" epsilon="0.0001" />
+    <Visible select="//Group[@name='amDigit0']" count="1" />
+    <Visible select="//Group[@name='amDigit1']" count="1" />
+  </Scenario>
+  <Scenario id="poise-14" mode="ACTIVE" time="06:24:48.000">
+    <Set name="CONFIGURATION.motion" type="string" value="balanced" />
+    <Set name="CONFIGURATION.palette" type="string" value="amber" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Divider']" count="0" />
+    <Reference name="phase" equals="0.5" epsilon="0.0001" />
+    <Reference name="lhh" equals="160" epsilon="0.0001" />
+    <Reference name="lhk" equals="39" epsilon="0.0001" />
+    <Reference name="lhtarget" equals="17634.960787633074" epsilon="0.001" />
+    <Reference name="lhcorrection" equals="1.0026203304579864" epsilon="0.0001" />
+    <Reference name="lhx" equals="104.60571874906822" epsilon="0.0001" />
+    <Reference name="lhy" equals="59" epsilon="0.0001" />
+    <Reference name="lhwidth0" equals="104.77382453285958" epsilon="0.0001" />
+    <Reference name="lhwidth1" equals="103.20221716486668" epsilon="0.0001" />
+    <Visible select="//Group[@name='lhDigit0']" count="1" />
+    <Visible select="//Group[@name='lhDigit1']" count="1" />
+    <Reference name="lmh" equals="160" epsilon="0.0001" />
+    <Reference name="lmk" equals="43" epsilon="0.0001" />
+    <Reference name="lmtarget" equals="16945.471901276942" epsilon="0.001" />
+    <Reference name="lmcorrection" equals="1.001637996791729" epsilon="0.0001" />
+    <Reference name="lmx" equals="154.50670823031595" epsilon="0.0001" />
+    <Reference name="lmy" equals="261" epsilon="0.0001" />
+    <Reference name="lmwidth0" equals="99.96096798482257" epsilon="0.0001" />
+    <Reference name="lmwidth1" equals="108.43933280866617" epsilon="0.0001" />
+    <Visible select="//Group[@name='lmDigit0']" count="1" />
+    <Visible select="//Group[@name='lmDigit1']" count="1" />
+  </Scenario>
+  <Scenario id="poise-15" mode="ACTIVE" time="10:48:05.000">
+    <Set name="CONFIGURATION.motion" type="string" value="balanced" />
+    <Set name="CONFIGURATION.palette" type="string" value="mono" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Divider']" count="0" />
+    <Reference name="phase" equals="0.5" epsilon="0.0001" />
+    <Reference name="lhh" equals="160" epsilon="0.0001" />
+    <Reference name="lhk" equals="43" epsilon="0.0001" />
+    <Reference name="lhtarget" equals="14256.208706123536" epsilon="0.001" />
+    <Reference name="lhcorrection" equals="0.9950622097510561" epsilon="0.0001" />
+    <Reference name="lhx" equals="105.82257275561301" epsilon="0.0001" />
+    <Reference name="lhy" equals="59" epsilon="0.0001" />
+    <Reference name="lhwidth0" equals="63.43024056058107" epsilon="0.0001" />
+    <Reference name="lhwidth1" equals="103.98400091898536" epsilon="0.0001" />
+    <Visible select="//Group[@name='lhDigit0']" count="1" />
+    <Visible select="//Group[@name='lhDigit1']" count="1" />
+    <Reference name="lmh" equals="160" epsilon="0.0001" />
+    <Reference name="lmk" equals="29" epsilon="0.0001" />
+    <Reference name="lmtarget" equals="15457.940603819894" epsilon="0.001" />
+    <Reference name="lmcorrection" equals="0.9975171568208198" epsilon="0.0001" />
+    <Reference name="lmx" equals="150.78826704007412" epsilon="0.0001" />
+    <Reference name="lmy" equals="261" epsilon="0.0001" />
+    <Reference name="lmwidth0" equals="107.99320243173558" epsilon="0.0001" />
+    <Reference name="lmwidth1" equals="104.24054288777566" epsilon="0.0001" />
+    <Visible select="//Group[@name='lmDigit0']" count="1" />
+    <Visible select="//Group[@name='lmDigit1']" count="1" />
+  </Scenario>
+</WffContract>

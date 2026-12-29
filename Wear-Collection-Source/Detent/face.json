@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "id": "detent",
+  "name": "Detent",
+  "kind": "watchface",
+  "summary": "A sixty-tooth seconds ring with an exposed two-hertz balance and precision enamelled hands.",
+  "idea": "A sixty-tooth ring doubles as a seconds hand; an enamelled tooth points inward to the seconds scale. The lever at six releases the ring.",
+  "description": "Native mechanical instrument dial with textured plate, faceted hands, exposed balance, rotating seconds ring and three authored finishes.",
+  "how_to_read": "The short hand reads hours, the long hand minutes, and the enamelled tooth reads seconds on the outer scale.",
+  "motion": "Native rotating ring, pawl, cogs and balance spokes; bounded frame samples for the original anchored spiral and return spring.",
+  "aod": "Four luminous numerals, markers and minute-only hands. The mechanism is entirely hidden.",
+  "files": {
+    "source": "source/generate.py",
+    "watchface": "res/raw/watchface.xml",
+    "manifest": "AndroidManifest.xml",
+    "picker_preview": "res/drawable-nodpi/preview.png",
+    "asset_generator": "generate-assets.py",
+    "generated_asset_manifest": "generated-assets.json",
+    "concept_source": "source/concept/Detent.cjs",
+    "readme": "README.md",
+    "runtime_qa": "source/runtime_test.py"
+  },
+  "development": {
+    "edit": "Edit source/generate.py and source/layers.cjs; original concept remains unchanged. npm ci --prefix source/concept --omit=dev then python3 generate-assets.py.",
+    "test": "python3 source/runtime_test.py; node source/concept/test.cjs"
+  },
+  "platform": {
+    "watch_face_format": 4,
+    "min_sdk": 36,
+    "target_sdk": 36,
+    "version_code": 2,
+    "version_name": "1.0.1"
+  },
+  "package_id": "studio.sysrv.quartet.detent",
+  "original_work_license": "GPL-3.0-or-later",
+  "third_party_licenses": "Barlow Condensed Regular/Bold SIL OFL 1.1; source/concept/OFL.txt and licenses/Barlow-OFL.txt; original credits retained verbatim in source/concept/README.md.",
+  "editor": {
+    "settings": [
+      {
+        "id": "palette",
+        "label": "Finish",
+        "type": "ListConfiguration",
+        "default": "carbon",
+        "options": [
+          {
+            "id": "carbon",
+            "label": "Carbon",
+            "icon": "editor_palette_carbon"
+          },
+          {
+            "id": "atlantic",
+            "label": "Atlantic",
+            "icon": "editor_palette_atlantic"
+          },
+          {
+            "id": "moss",
+            "label": "Moss",
+            "icon": "editor_palette_moss"
+          },
+          {
+            "id": "bronze",
+            "label": "Bronze"
+          },
+          {
+            "id": "petrol",
+            "label": "Petrol blue"
+          },
+          {
+            "id": "custom_accents",
+            "label": "Custom accents"
+          }
+        ]
+      },
+      {
+        "id": "accent_palette",
+        "label": "Custom accents",
+        "type": "ColorConfiguration",
+        "default": "original",
+        "options": [
+          {
+            "id": "original",
+            "label": "As designed",
+            "colors": "#FFEDC9"
+          },
+          {
+            "id": "polar",
+            "label": "Polar",
+            "colors": "#E1F7FF"
+          },
+          {
+            "id": "ruby",
+            "label": "Ruby glow",
+            "colors": "#FFD8DB"
+          },
+          {
+            "id": "ivory",
+            "label": "Ivory",
+            "colors": "#FFF4DE"
+          },
+          {
+            "id": "jade",
+            "label": "Jade",
+            "colors": "#D3FFDF"
+          }
+        ]
+      }
+    ],
+    "complication_slots": [
+      {
+        "slot_id": "1",
+        "label": "Optional reading",
+        "supported_types": [
+          "SHORT_TEXT",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "186",
+          "y": "263",
+          "width": "108",
+          "height": "22"
+        },
+        "bounds": {
+          "type": "BoundingRoundBox",
+          "x": "0",
+          "y": "0",
+          "width": "108",
+          "height": "22",
+          "cornerRadius": "11"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      }
+    ]
+  },
+  "implementation": {
+    "format": "Native WFF4 / API36 source; same XML validated WFF2–5.",
+    "preview": "Original source-derived host layered fixtures; no physical watch claim.",
+    "runtime_data": "Native local hour/minute/seconds/millisecond sources; optional standard complication, empty by default."
+  },
+  "palette_upgrade": {
+    "authored_palette_options": 18,
+    "native_role_bindings": 2,
+    "native_control": "accent_palette",
+    "native_roles": [
+      "Optional provider data"
+    ],
+    "custom_mode": true,
+    "artwork_mode": "Authored native HSB/color variants; no added raster copies or inferred RGB editing."
+  },
+  "author": "kerneldroid (sysrv64)"
+}

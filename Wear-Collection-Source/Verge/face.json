@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "id": "verge",
+  "name": "Verge",
+  "kind": "watchface",
+  "idea": "Two waves meet at the next minute mark. Count the ribs in the closing gap to see how many seconds remain.",
+  "summary": "Two opposite optical waves converge at the next minute mark; the shrinking gap counts remaining seconds.",
+  "description": "Pearl minute and blue hour hands float above sixty optical ribs. Two light fronts meet at the next minute mark, while the seconds countdown and date/time relocate to clear sectors.",
+  "how_to_read": "Blue baton shows hours, pearl baton minutes; the shrinking wave gap and twin spheres indicate seconds remaining.",
+  "motion": "Original optical field sampled into source-generated second phases (quarter-second at rollover). Native WFF rotates them by minutes; crest beads and handoff flash follow continuous WFF geometry. Digital placement follows the original per-minute clearance table.",
+  "aod": "Black background, sixty dim indices and original hollow hands, with minute-only readout. No active lighting, seconds or handoff flare.",
+  "package_id": "studio.sysrv.quartet.verge",
+  "platform": {
+    "watch_face_format": 4,
+    "min_sdk": 36,
+    "target_sdk": 36,
+    "version_code": 1,
+    "version_name": "1.0.0"
+  },
+  "files": {
+    "source": "source/native-assets.cjs",
+    "concept_source": "source/concept/studio.cjs",
+    "watchface": "res/raw/watchface.xml",
+    "readme": "README.md",
+    "manifest": "AndroidManifest.xml",
+    "picker_preview": "res/drawable-nodpi/preview.png",
+    "asset_generator": "generate-assets.py",
+    "generated_asset_manifest": "generated-assets.json",
+    "semantic_contract": "source/verity-contract.xml"
+  },
+  "editor": {
+    "native_watch_face_editor": true,
+    "settings": [
+      {
+        "id": "palette",
+        "label": "Readout palette",
+        "type": "ColorConfiguration",
+        "default": "original",
+        "options": [
+          {
+            "id": "original",
+            "label": "Original",
+            "colors": "#F7FBFF #ACCCFF #D8E9FF #A3B0C9"
+          },
+          {
+            "id": "frost",
+            "label": "Frost",
+            "colors": "#F7FBFF #A4E8EE #D7F5FF #B0CCD2"
+          },
+          {
+            "id": "orchid",
+            "label": "Orchid",
+            "colors": "#F7FBFF #D5BFFA #DCD2FF #BDB3DA"
+          },
+          {
+            "id": "coral",
+            "label": "Coral",
+            "colors": "#FFF4EE #FFC2AE #FFE2D6 #C9A99E"
+          },
+          {
+            "id": "jade",
+            "label": "Jade",
+            "colors": "#E9FFF6 #91E4CA #D8F9E9 #A4C9BB"
+          },
+          {
+            "id": "amber",
+            "label": "Amber",
+            "colors": "#FFF9EC #F6D58A #FFEBC0 #C8BA99"
+          },
+          {
+            "id": "moon",
+            "label": "Moon",
+            "colors": "#F3F7FF #BDC3D9 #E0E4F3 #A9AEC1"
+          }
+        ]
+      },
+      {
+        "id": "date",
+        "label": "Date",
+        "type": "ListConfiguration",
+        "default": "shown",
+        "options": [
+          {
+            "id": "shown",
+            "label": "Shown"
+          },
+          {
+            "id": "hidden",
+            "label": "Hidden"
+          }
+        ]
+      },
+      {
+        "id": "counter",
+        "label": "Countdown and spheres",
+        "type": "ListConfiguration",
+        "default": "shown",
+        "options": [
+          {
+            "id": "shown",
+            "label": "Shown"
+          },
+          {
+            "id": "hidden",
+            "label": "Hidden"
+          }
+        ]
+      }
+    ],
+    "complication_slots": [
+      {
+        "slot_id": "1",
+        "label": "Optional provider (countdown hidden, path clear)",
+        "supported_types": [
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "204",
+          "y": "380",
+          "width": "72",
+          "height": "28"
+        },
+        "bounds": {
+          "type": "BoundingRoundBox",
+          "x": "0",
+          "y": "0",
+          "width": "72",
+          "height": "28",
+          "cornerRadius": "14"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      }
+    ]
+  },
+  "original_work_license": "GPL-3.0-or-later",
+  "third_party_licenses": "Original concept MIT license and credit intact; Inter glyph outlines SIL OFL 1.1. No vendor content.",
+  "author": "kerneldroid (sysrv64)"
+}

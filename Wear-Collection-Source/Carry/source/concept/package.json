@@ -1,0 +1,12 @@
+{
+  "name": "carry-watch-study",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Opposing hour and minute sectors with six ten-second registers",
+  "scripts": {
+    "test": "node test.cjs",
+    "stills": "node Carry.cjs",
+    "movie": "node Carry.cjs --video"
+  },
+  "dependencies": { "sharp": "0.35.6" }
+}

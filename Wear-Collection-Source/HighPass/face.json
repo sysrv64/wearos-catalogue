@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "id": "high-pass",
+  "name": "High Pass",
+  "kind": "watchface",
+  "idea": "A minute is a crossing of a mountain ridge. The red point reaches the summit at 30 seconds and changes direction each minute.",
+  "summary": "A procedural alpine relief scales the seconds as a bidirectional ridge traverse.",
+  "description": "Two metallic hands float above a silver-green alpine relief. Seven beads mark ten-second intervals along the fictional ridge. The register at six displays the current local second and the direction of travel.",
+  "how_to_read": "Read the hour and minute normally. Even minutes run from left to right; odd minutes run from right to left. The colored trail shows the part already covered.",
+  "motion": "Continuous local-time hand angles, a live ridge marker whose interpolated height differs by less than half a logical pixel from the authored skyline, source-derived dyadic trail segments and an 800 ms previous-trail fade at reversal. No simulated GPS, elevation, health, or weather data.",
+  "aod": "Black field, 12 indices, red-and-gray twelve, two outlined minute-updated hands, fixed fine engraved ridge. No seconds, colored trail or animated marker.",
+  "package_id": "studio.sysrv.quartet.highpass",
+  "platform": {
+    "watch_face_format": 4,
+    "min_sdk": 36,
+    "target_sdk": 36,
+    "version_code": 1,
+    "version_name": "1.0.0"
+  },
+  "files": {
+    "source": "source/generate.py",
+    "watchface": "res/raw/watchface.xml",
+    "asset_entrypoint": "generate-assets.py",
+    "asset_generator": "generate-assets.py",
+    "generated_asset_manifest": "generated-assets.json",
+    "asset_manifest": "generated-assets.json",
+    "manifest": "AndroidManifest.xml",
+    "picker_preview": "res/drawable-nodpi/preview.png",
+    "concept_source": "source/concept/studio.cjs",
+    "readme": "README.md",
+    "runtime_qa": "source/runtime_test.py",
+    "semantic_contract": "source/verity-contract.xml"
+  },
+  "development": {
+    "edit": "Edit the original C++17 terrain and native source compiler/generator; preserve original route geometry.",
+    "test": "python3 source/runtime_test.py",
+    "command_from_root": "cd HighPass && python3 generate-assets.py"
+  },
+  "implementation": {
+    "format": "WFF4 resource-only",
+    "runtime": "Live local clock. At most seven dyadic trail intervals visible at once, with half-second frontier hidden beneath the continuously moving marker. Browser-specific hold gesture is not available in resource-only WFF. WFF2/3 require source-bound compatibility analysis and successful lowering; unsupported variants remain unavailable.",
+    "ambient": "Minute-only clock and source-derived thin engraved ridge; no subminute graphics.",
+    "preview": "Host native-layer composite at 10:08:47, not a physical device screenshot."
+  },
+  "editor": {
+    "native_watch_face_editor": true,
+    "settings": [
+      {
+        "id": "route_accent",
+        "label": "Route accent",
+        "type": "ColorConfiguration",
+        "default": "original",
+        "options": [
+          {
+            "id": "original",
+            "label": "Original",
+            "colors": "#FF342E #550A0A #FF5449"
+          },
+          {
+            "id": "amber",
+            "label": "Amber",
+            "colors": "#F9B544 #65420D #FFD479"
+          },
+          {
+            "id": "ice",
+            "label": "Ice",
+            "colors": "#63D7FF #16495B #82DFFF"
+          },
+          {
+            "id": "alpine",
+            "label": "Alpine",
+            "colors": "#A6DB72 #324815 #D4F1A8"
+          },
+          {
+            "id": "orchid",
+            "label": "Orchid",
+            "colors": "#CC9DF7 #40235C #E6C6FF"
+          },
+          {
+            "id": "glacier",
+            "label": "Glacier",
+            "colors": "#F1F5FA #424C56 #FFFFFF"
+          },
+          {
+            "id": "coral",
+            "label": "Coral",
+            "colors": "#FF9179 #5A2523 #FFB8A8"
+          }
+        ]
+      }
+    ],
+    "complication_slots": [
+      {
+        "slot_id": "101",
+        "label": "Optional summit label provider",
+        "supported_types": [
+          "SHORT_TEXT",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "177",
+          "y": "91",
+          "width": "126",
+          "height": "30"
+        },
+        "bounds": {
+          "type": "BoundingRoundBox",
+          "x": "0",
+          "y": "0",
+          "width": "126",
+          "height": "30",
+          "cornerRadius": "15"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      }
+    ]
+  },
+  "data_sources": {
+    "provider_selection": "Optional provider replaces the summit label when selected; actual data availability depends on Wear OS and provider.",
+    "sample_values": "No simulated runtime data."
+  },
+  "original_work_license": "GPL-3.0-or-later",
+  "third_party_licenses": "Historical MIT concept and credits retained. Inter glyph paths SIL OFL-1.1; no font binary bundled in the native face.",
+  "author": "kerneldroid (sysrv64)"
+}

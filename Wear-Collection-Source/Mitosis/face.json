@@ -1,0 +1,357 @@
+{
+  "schema_version": 1,
+  "id": "mitosis",
+  "name": "Mitosis",
+  "kind": "watchface",
+  "idea": "Use cell division to separate hours from minutes when the display goes to sleep.",
+  "description": "A diagonal membrane pinches between two colored lobes, displaying live hours and minutes. The outside shows the native date and heart-rate reading when available.",
+  "summary": "Two colored lobes pinch and separate around a digital clock, with a quieter divided ambient mode.",
+  "how_to_read": "Read hours in the upper-left lobe and minutes in the lower-right one.",
+  "motion": "Sixty second-indexed membrane and tick states animate the two cells. Ambient separates the cells and disables second-driven movement.",
+  "aod": "Original separated cell membrane contours, organic details and original narrow type() glyph geometry.",
+  "files": {
+    "source": "source/generate.py",
+    "watchface": "res/raw/watchface.xml",
+    "readme": "README.md",
+    "manifest": "AndroidManifest.xml",
+    "picker_preview": "res/drawable-nodpi/preview.png",
+    "asset_generator": "generate-assets.py",
+    "generated_assets_manifest": "generated-assets.json",
+    "generated_asset_manifest": "generated-assets.json"
+  },
+  "concept_number": 6,
+  "development": {
+    "edit": "Edit source/generate.py or the declarative WFF XML. Read the project README for dependencies and resource regeneration.",
+    "command_from_root": "cd Mitosis && python3 source/generate.py --face Mitosis --output ../regenerated",
+    "next_step": "After changing the source, rebuild Mitosis with the collection build.py and validate on a watch.",
+    "test": "Check long digit pairs and both sides of the narrowest point in the membrane."
+  },
+  "implementation": {
+    "format": "WFF4",
+    "min_sdk": 36,
+    "motion": "Original contour, gradient and organic texture, exact source type() kerning and format() scaling, date and pulse scales restored, live native heart-rate numeric range 1–300 and missing fallback.",
+    "status": "WFF4 Google schema validation and memory evaluator passed, APK signed and aligned; not installed on physical watch.",
+    "ambient_transition": "Native WFF AMBIENT alpha variants with ease-in-out.",
+    "visual_revision": {
+      "version_code": 3,
+      "version_name": "1.2",
+      "supersample": "3x vector rendering; 2x source density for smaller active assets; larger cycling geometry and ambient time at 1x to keep memory bounded.",
+      "comparison": "Same reference fixture; normalized RGB MAE (0–255 units) old vs revised: 1.387630 → 0.373111",
+      "ambient_mae": "0.667863 → 0.191021"
+    },
+    "native_editor": {
+      "version_code": 6,
+      "version_name": "1.3.2",
+      "settings": [
+        {
+          "id": "membrane",
+          "label": "Membrane motion",
+          "default": "Living membrane",
+          "options": [
+            "Living membrane",
+            "Steady membrane"
+          ]
+        },
+        {
+          "id": "readings",
+          "label": "Readings",
+          "default": "Date and heart rate",
+          "options": [
+            "Date and heart rate",
+            "Date only",
+            "Heart rate only",
+            "No readings"
+          ]
+        },
+        {
+          "id": "ambient",
+          "label": "Always-on display",
+          "default": "AOD: Cell outlines",
+          "options": [
+            "AOD: Cell outlines",
+            "AOD: No cell outlines"
+          ]
+        },
+        {
+          "id": "palette",
+          "label": "Color palette",
+          "default": "Chlorophyll",
+          "options": [
+            "Chlorophyll",
+            "Aurora",
+            "Coral",
+            "Xanthic",
+            "Violet plasma"
+          ]
+        }
+      ],
+      "configuration_combinations": 80,
+      "default_art": "All 15 prior proof images and picker are byte-identical; no default active/AOD geometry changed.",
+      "palette": {
+        "type": "WFF ListConfiguration; existing authored swatches and two new native HsbFilter rotations reuse the same source bitmaps. Original remains unfiltered.",
+        "options": [
+          {
+            "id": "original",
+            "label": "Chlorophyll"
+          },
+          {
+            "id": "aurora",
+            "label": "Aurora"
+          },
+          {
+            "id": "coral",
+            "label": "Coral"
+          },
+          {
+            "id": "xanthic",
+            "label": "Xanthic"
+          },
+          {
+            "id": "plasma",
+            "label": "Violet plasma"
+          }
+        ]
+      },
+      "complications": [
+        {
+          "slotId": 0,
+          "label": "Upper right",
+          "logical_bounds": [
+            246,
+            28,
+            90,
+            32
+          ],
+          "default_provider": "EMPTY",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "GOAL_PROGRESS",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ]
+        },
+        {
+          "slotId": 1,
+          "label": "Lower left",
+          "logical_bounds": [
+            142,
+            418,
+            90,
+            32
+          ],
+          "default_provider": "EMPTY",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "GOAL_PROGRESS",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ]
+        }
+      ],
+      "provider_note": "Actual on-watch providers deliver the icon/text/title/value; available services depend on installed watch apps and permissions. PNG weather and steps are illustrative fixtures, not real readings.",
+      "test": "All previous default and editor proof PNGs and picker byte-identical. Google WFF4, memory, signing and align PASS; no physical watch.",
+      "always_on_editor": "Only changes actual dimmed always-on mode; authentic option thumbnails show the difference when the normal active editor preview remains unchanged."
+    },
+    "generated_assets": {
+      "files": 581,
+      "original_bytes": 7585817,
+      "verification": "Exact dimensions and SHA-256 over row-major RGBA, from original local generator; final WFF preserved."
+    }
+  },
+  "original_brief": {
+    "idea": "Use cell division to separate hours from minutes when the display goes to sleep.",
+    "description": "A single diagonal membrane pinches between two colored lobes. Date and sample pulse sit outside the cell.",
+    "how_to_read": "Read hours in the upper-left lobe and minutes in the lower-right one.",
+    "motion": "Seconds marks follow the membrane. The source renders two states as still images.",
+    "aod": "The membrane separates into two thin cell outlines around the numbers.",
+    "development": {
+      "edit": "Edit the membrane curves and sample data in mitosis.js. The fourth argument switches the ambient state.",
+      "command_from_root": "cd Ideas/06-Mitosis/source && node mitosis.js",
+      "next_step": "Interpolate the neck between the active and separated outlines.",
+      "test": "Check long digit pairs and both sides of the narrowest point in the membrane."
+    }
+  },
+  "package_id": "studio.sysrv.quartet.mitosis",
+  "platform": {
+    "format": "WFF 4",
+    "min_sdk": 36,
+    "target_sdk": 36,
+    "distribution": "Test-signed resource-only APK",
+    "version_code": 6,
+    "version_name": "1.3.2"
+  },
+  "preview_note": "The supplied PNGs are source-derived render proofs with fixture data, not screenshots from a physical watch.",
+  "revision": "1.3 — native palettes, editor customization and live data slots",
+  "editor": {
+    "native_watch_face_editor": true,
+    "settings": [
+      {
+        "id": "membrane",
+        "label": "Membrane motion",
+        "type": "ListConfiguration",
+        "default": "living",
+        "options": [
+          {
+            "id": "living",
+            "label": "Living membrane"
+          },
+          {
+            "id": "steady",
+            "label": "Steady membrane"
+          }
+        ]
+      },
+      {
+        "id": "readings",
+        "label": "Readings",
+        "type": "ListConfiguration",
+        "default": "both",
+        "options": [
+          {
+            "id": "both",
+            "label": "Date and heart rate"
+          },
+          {
+            "id": "date",
+            "label": "Date only"
+          },
+          {
+            "id": "pulse",
+            "label": "Heart rate only"
+          },
+          {
+            "id": "none",
+            "label": "No readings"
+          }
+        ]
+      },
+      {
+        "id": "ambient",
+        "label": "Always-on display",
+        "type": "ListConfiguration",
+        "default": "cells",
+        "options": [
+          {
+            "id": "cells",
+            "label": "AOD: Cell outlines",
+            "icon": "editor_aod_cells"
+          },
+          {
+            "id": "quiet",
+            "label": "AOD: No cell outlines",
+            "icon": "editor_aod_quiet"
+          }
+        ]
+      },
+      {
+        "id": "palette",
+        "label": "Color palette",
+        "type": "ListConfiguration",
+        "default": "original",
+        "options": [
+          {
+            "id": "original",
+            "label": "Chlorophyll",
+            "icon": "palette_original"
+          },
+          {
+            "id": "aurora",
+            "label": "Aurora",
+            "icon": "palette_aurora"
+          },
+          {
+            "id": "coral",
+            "label": "Coral",
+            "icon": "palette_coral"
+          },
+          {
+            "id": "xanthic",
+            "label": "Xanthic"
+          },
+          {
+            "id": "plasma",
+            "label": "Violet plasma"
+          }
+        ]
+      }
+    ],
+    "complication_slots": [
+      {
+        "slot_id": "0",
+        "label": "Upper right",
+        "supported_types": [
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "GOAL_PROGRESS",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "246",
+          "y": "28",
+          "width": "90",
+          "height": "32"
+        },
+        "bounds": {
+          "type": "BoundingBox",
+          "x": "0",
+          "y": "0",
+          "width": "90",
+          "height": "32"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      },
+      {
+        "slot_id": "1",
+        "label": "Lower left",
+        "supported_types": [
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "GOAL_PROGRESS",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "142",
+          "y": "418",
+          "width": "90",
+          "height": "32"
+        },
+        "bounds": {
+          "type": "BoundingBox",
+          "x": "0",
+          "y": "0",
+          "width": "90",
+          "height": "32"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      }
+    ]
+  },
+  "data_sources": {
+    "provider_selection": "Wear OS native editor complication provider selection; availability depends on device and installed providers.",
+    "sample_values": "Software proof fixture only; runtime never fabricates provider readings."
+  },
+  "distribution": "Buildable source tree; APK and authored render proofs are provided separately.",
+  "original_work_license": "GPL-3.0-or-later",
+  "third_party_licenses": "See ../../Licenses/README.md",
+  "palette_upgrade": {
+    "authored_palette_options": 1158,
+    "native_role_bindings": 0,
+    "native_control": null,
+    "native_roles": [],
+    "custom_mode": false,
+    "artwork_mode": "Authored native HSB/color variants; no added raster copies or inferred RGB editing."
+  },
+  "author": "kerneldroid (sysrv64)"
+}

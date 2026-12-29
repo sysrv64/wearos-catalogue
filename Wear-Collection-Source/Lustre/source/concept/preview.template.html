@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>__NAME__ · Watch study</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#101114;color:#fafafa;min-height:100svh;display:grid;place-items:center;font:15px/1.42 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;--tint:#71caff}
+main{width:min(91vw,475px);padding-block:20px}
+header,nav,.bar{display:flex;align-items:center;justify-content:space-between;gap:8px}
+h1{margin:0 auto 0 0;font-size:27px;font-weight:650;letter-spacing:-.9px}
+button{font:600 14px system-ui;cursor:pointer;color:#e7e7ea;background:#28292f;border:none;border-radius:24px;min-height:42px;padding:9px 14px}
+button[aria-pressed=true]{background:var(--tint);color:#07111b}
+#face{width:min(90vw,48svh,455px);display:block;aspect-ratio:1;margin:20px auto;padding:0;background:transparent;border-radius:50%}
+canvas{display:block;width:100%;height:100%}
+button:focus-visible{outline:2px solid white;outline-offset:2px}
+nav{border-radius:25px;background:#202126;gap:3px;padding:3px;margin:10px 0}
+nav button{background:transparent;flex:1;padding:8px 3px;min-height:38px}
+#choose button[aria-pressed=true]{background:#44454b;color:white}
+input{min-width:0;flex:1;accent-color:var(--tint)}
+.bar{margin:12px 2px 14px}
+output{font-variant-numeric:tabular-nums;font-size:15px}
+p,details{font-size:13px;color:#bcbfc7;margin:12px 5px}
+summary{cursor:pointer}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:12px/1.45 monospace}
+</style>
+<main>
+<header><h1>__NAME__</h1><button id="shape" aria-pressed="false">Rect</button><button id="aod" aria-pressed="false">AOD</button></header>
+<button id="face" aria-label="Toggle ambient display"><canvas width="720" height="720"></canvas></button>
+<nav id="choose" aria-label="Variants"></nav>
+<nav id="mode" aria-label="Playback"><button id="demo">Demo</button><button id="live">Live</button><button id="pause">Pause</button></nav>
+<div class="bar"><input type="range" id="scrub" min="0" max="86399" step="1" aria-label="Time"><output></output></div>
+<p>__DESC__</p>
+<details><summary>About this study &amp; licences</summary><p id="about"></p><p>Drag the slider to set a time. Tap the dial for ambient mode. Rect switches the screen shape. Independent design study.</p><pre><!--LICENSES--></pre></details>
+</main>
+<script>
+/*VECTOR*/
+const dial='__NAME__',get=id=>document.getElementById(id),digital=dial==='Overlap'
+const cv=document.querySelector('canvas'),ctx=cv.getContext('2d'),scrub=get('scrub')
+const variants=digital?['Tokyo','Dubai','London']:['Bloom','Lagoon','Ember']
+if(!digital)document.body.style.setProperty('--tint','#f5a6d3')
+get('about').textContent=digital?'The sample schedule is 08:00–20:00 in each city. LEFT is time remaining together. IN is the wait until the next shared window. Live uses Almaty time and the current time difference reported by your browser. Demo uses a winter day.':'The fine folds change at each five-minute boundary. Live follows your local clock. During the accelerated part of Demo the seconds hand fades out.'
+let mode=matchMedia('(prefers-reduced-motion: reduce)').matches?'pause':'demo',origin=performance.now(),state={time:times[dial]},override=null,selected=0,rect=false,previous=''
+function setMode(next){
+ if(next==='demo'){origin=performance.now();override=null;if(digital)selected=0}
+ if(next==='pause'){state={...state,needle:1,panel:1,spark:undefined};override=state.ambient>=.5}
+ mode=next
+ for(const key of ['demo','live','pause'])get(key).setAttribute('aria-pressed',mode===key)
+ previous=''
+}
+const clocks=['Asia/Almaty','Asia/Tokyo','Asia/Dubai','Europe/London'].map(timeZone=>new Intl.DateTimeFormat('en-GB',{timeZone,hourCycle:'h23',year:'numeric',month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit',second:'2-digit'}))
+function wall(d,i){
+ if(!digital)return d
+ const parts=Object.fromEntries(clocks[i].formatToParts(d).map(p=>[p.type,Number(p.value)]))
+ return new Date(Date.UTC(parts.year,parts.month-1,parts.day,parts.hour,parts.minute,parts.second,d.getMilliseconds()))
+}
+function liveState(){
+ const d=new Date(),a=wall(d,0)
+ if(!digital)return {time:d.getHours()*3600+d.getMinutes()*60+d.getSeconds()+d.getMilliseconds()/1000,ambient:0}
+ return {time:mod(a.getTime(),86400000)/1000,offset:(wall(d,selected+1)-a)/60000,ambient:0,
+ weekday:names[(a.getUTCDay()+6)%7],month:months[a.getUTCMonth()],date:a.getUTCDate()}
+}
+for(const [i,label] of variants.entries()){
+ const btn=document.createElement('button');btn.textContent=label
+ btn.onclick=()=>{if(digital&&mode==='demo')setMode('pause');selected=i;state.offset=undefined;previous=''}
+ get('choose').append(btn)
+}
+function toggle(){override=!(state.ambient>=.5);previous=''}
+get('face').onclick=toggle;get('aod').onclick=toggle
+get('shape').onclick=()=>{rect=!rect;get('shape').setAttribute('aria-pressed',rect);previous=''}
+for(const id of ['demo','live','pause'])get(id).onclick=()=>setMode(id)
+scrub.oninput=()=>{setMode('pause');state.time=Number(scrub.value)}
+let last=-1
+function step(now){
+ if(now-last<16){requestAnimationFrame(step);return}
+ last=now
+ if(mode==='demo'){state=story(dial,Math.max(0,now-origin)/1000%15);if(digital)selected=state.route}
+ if(mode==='live')state=liveState()
+ if(override!==null){state.ambient=Number(override);state.panel=1}
+ const k=state.ambient===1?Math.floor(state.time/60)+'a'+state.date+selected:state.time+'-'+state.ambient
+ if(k!==previous){
+ previous=k
+ draw(ctx,cv.width,{...state,face:dial,video:false,rect,palette:digital?0:selected,route:digital?selected:0})
+ const t=Math.floor(state.time)
+ const stamp=two(Math.floor(t/3600)%24)+':'+two(Math.floor(t/60)%60)+(state.ambient>=.5?'':':'+two(t%60))
+ get('aod').setAttribute('aria-pressed',state.ambient>=.5)
+ Array.from(get('choose').children).forEach((b,i)=>b.setAttribute('aria-pressed',selected===i))
+ document.querySelector('output').textContent=stamp
+ cv.setAttribute('aria-label',dial+' '+stamp)
+ if(mode!=='pause')scrub.value=t
+ }
+ requestAnimationFrame(step)
+}
+setMode(mode);scrub.value=state.time;requestAnimationFrame(step)
+</script>
+</html>

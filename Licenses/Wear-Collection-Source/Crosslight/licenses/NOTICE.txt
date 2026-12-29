@@ -1,0 +1,8 @@
+Crosslight is part of the Wearhyst collection. Native implementation and original design are GPL-3.0-or-later.
+
+Original concept credits (retained verbatim):
+
+
+Independent design inspired by the LG G3 era and QuickCircle. All facets, highlights and clock digits were drawn in code. No LG assets are bundled. Basic SVG and export helpers come from the earlier Perch study.
+
+Date lettering uses [Lato Regular](https://www.latofonts.com/), copyright 2010–2014 tyPoland Łukasz Dziedzic. See [SIL OFL 1.1](source/OFL.txt). The included outline cache can be regenerated with FontTools via `python3 source/type.py Lato_400Regular.ttf`. Sharp and FFmpeg are external rendering tools.

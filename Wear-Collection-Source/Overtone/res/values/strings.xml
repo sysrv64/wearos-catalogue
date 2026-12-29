@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="app_name">Overtone</string>
+  <string name="palette">Palette</string>
+  <string name="violet">Violet</string>
+  <string name="azure">Azure</string>
+  <string name="crimson">Crimson</string>
+  <string name="provider">Optional reading</string>
+  <string name="palette_extra_palette_jade">Jade overtone</string>
+  <string name="palette_extra_palette_custom_accents">Custom accents</string>
+  <string name="accent_palette_label">Custom accents</string>
+  <string name="accent_palette_original">As designed</string>
+  <string name="accent_palette_frost">Frost</string>
+  <string name="accent_palette_copper">Copper</string>
+  <string name="accent_palette_jade">Jade</string>
+  <string name="accent_palette_rose">Rose</string>
+</resources>

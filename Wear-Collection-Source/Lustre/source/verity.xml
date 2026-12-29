@@ -1,0 +1,41 @@
+<WffContract version="1">
+  <Scenario id="preview" mode="PREVIEW" time="metadata">
+    <Visible select="//Group[@name='activeDial']" count="1"/>
+    <Visible select="//Group[@name='ambientDial']" count="0"/>
+    <Visible select="//Group[@name='activeFan0_1']" count="1"/>
+    <Visible select="//Group[@name='activeFan0_2']" count="0"/>
+    <Visible select="//Group[@name='activeHour']" count="1"/>
+    <Visible select="//Group[@name='activeMinute']" count="1"/>
+    <Visible select="//Group[@name='activeSeconds']" count="1"/>
+  </Scenario>
+  <Scenario id="fold-boundary" mode="ACTIVE" time="03:05:00">
+    <Visible select="//Group[@name='activeFan0_0']" count="1"/>
+    <Visible select="//Group[@name='activeFan0_1']" count="1"/>
+    <Attribute select="//Group[@name='activeFan0_0']" target="alpha" equals="127.5" epsilon="0.01"/>
+    <Attribute select="//Group[@name='activeFan0_1']" target="alpha" equals="127.5" epsilon="0.01"/>
+    <Attribute select="//Group[@name='activeHour']" target="angle" equals="92.5"/>
+    <Attribute select="//Group[@name='activeMinute']" target="angle" equals="30"/>
+    <Attribute select="//Group[@name='activeSeconds']" target="angle" equals="0"/>
+  </Scenario>
+  <Scenario id="wrap" mode="ACTIVE" time="23:59:59.900">
+    <Visible select="//Group[@name='activeFan0_11']" count="1"/>
+    <Visible select="//Group[@name='activeFan0_0']" count="1"/>
+  </Scenario>
+  <Scenario id="lagoon" mode="ACTIVE" time="06:30:42">
+    <Set name="CONFIGURATION.palette" type="string" value="lagoon"/>
+    <Set name="CONFIGURATION.needle" type="string" value="off"/>
+    <Visible select="//Group[@name='activeFan1_5']" count="0"/>
+    <Visible select="//Group[@name='activeFan1_6']" count="1"/>
+    <Visible select="//Group[@name='activeSeconds']" count="0"/>
+    <Visible select="//Group[@name='activeReflection']" count="1"/>
+  </Scenario>
+  <Scenario id="ambient" mode="AMBIENT" time="10:08:37">
+    <Set name="CONFIGURATION.palette" type="string" value="ember"/>
+    <Visible select="//Group[@name='activeDial']" count="0"/>
+    <Visible select="//Group[@name='ambientDial']" count="1"/>
+    <Visible select="//Group[@name='ambientFan2_1']" count="1"/>
+    <Visible select="//Group[@name='activeSeconds']" count="0"/>
+    <Attribute select="//Group[@name='ambientHour']" target="angle" equals="304"/>
+    <Attribute select="//Group[@name='ambientMinute']" target="angle" equals="48"/>
+  </Scenario>
+</WffContract>

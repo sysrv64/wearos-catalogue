@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "face": "Poise",
+  "entrypoint": "generate-assets.py",
+  "files": [
+    {
+      "path": "res/drawable-nodpi/preview.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "85647319903dd12952b693842395c24922bf8d6e977eea7fd1f3b6f1603c239a"
+    },
+    {
+      "path": "res/font/poise_drawn.ttf",
+      "sha256": "7a84bf2bb5e39a638835d2efa3fdac46a971c7f58666eeb3d26b9409ef6233b9"
+    }
+  ],
+  "source_outputs": [
+    {
+      "path": "res/raw/watchface.xml",
+      "sha256": "b1e55b3803534186f237e86c9be24c69a8ae22384479c7d63c56cd383add5607"
+    },
+    {
+      "path": "source/verity-contract.xml",
+      "sha256": "edf9884210b7a0acde2fbbb7694e8ff3e2ad3bc1445b54c0f87e0a5569cbf01a"
+    }
+  ]
+}

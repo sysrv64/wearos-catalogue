@@ -1,0 +1,83 @@
+{
+  "settings": [
+    {
+      "id": "palette",
+      "options": [
+        [
+          "forest",
+          "Forest route",
+          -105
+        ],
+        [
+          "copper",
+          "Copper route",
+          100
+        ]
+      ],
+      "mode": "branch",
+      "filter_art": false,
+      "custom_mode": true
+    }
+  ],
+  "roles": [
+    "#F0F4FF",
+    "#B6E7FF",
+    "#B6B3FF",
+    "#8394CC",
+    "#333954"
+  ],
+  "independent": false,
+  "role_labels": [
+    "Primary route time",
+    "Current position",
+    "Target position",
+    "Outer scale",
+    "Track"
+  ],
+  "native_presets": [
+    [
+      "mint",
+      "Mint",
+      [
+        "#EEFFF5",
+        "#ADE8D9",
+        "#D3E8A2",
+        "#7FAAA0",
+        "#29473D"
+      ]
+    ],
+    [
+      "copper",
+      "Copper",
+      [
+        "#FFF3E4",
+        "#FFCE9D",
+        "#F3B8CE",
+        "#B18670",
+        "#50372B"
+      ]
+    ],
+    [
+      "rose",
+      "Rose",
+      [
+        "#FFF1F5",
+        "#FFC0DC",
+        "#D4B7F8",
+        "#BF849F",
+        "#543347"
+      ]
+    ],
+    [
+      "steel",
+      "Steel",
+      [
+        "#F6F8FC",
+        "#D3E8FF",
+        "#C8D3ED",
+        "#8D9EB5",
+        "#354355"
+      ]
+    ]
+  ]
+}

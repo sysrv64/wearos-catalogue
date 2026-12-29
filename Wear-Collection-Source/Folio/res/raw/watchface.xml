@@ -1,0 +1,2496 @@
+<WatchFace width="480" height="480">
+  <Metadata key="CLOCK_TYPE" value="DIGITAL" />
+  <Metadata key="PREVIEW_TIME" value="10:09:36" />
+  <UserConfigurations>
+    <ColorConfiguration id="palette" displayName="palette" defaultValue="c0">
+      <ColorOption id="c0" displayName="tone_0" colors="#F3E8FF #D4B9FF #FFB5CE #282130 #281341" />
+      <ColorOption id="c1" displayName="tone_1" colors="#DEF8FA #8EDDDD #FFC795 #182C32 #062D34" />
+      <ColorOption id="c2" displayName="tone_2" colors="#FFF7E1 #F6D883 #FFA991 #332915 #322000" />
+      <ColorOption id="c3" displayName="tone_3" colors="#FFE8EE #FFBAD5 #B4E3F9 #37202C #390E20" />
+      <ColorOption id="c4" displayName="tone_4" colors="#EDF9DB #B8DB92 #F1C98A #202E24 #263E24" />
+      <ColorOption id="c5" displayName="tone_5" colors="#F4E9FF #BCAEF9 #F6B4CE #2D273F #302047" />
+      <ColorOption id="c6" displayName="tone_6" colors="#F3F5F7 #BBC8D1 #A3DDE3 #242A30 #19272C" />
+    </ColorConfiguration>
+    <ListConfiguration id="markers" displayName="markers" defaultValue="bookends">
+      <ListOption id="bookends" displayName="markers_bookends" />
+      <ListOption id="rest" displayName="markers_rest" />
+      <ListOption id="none" displayName="markers_none" />
+    </ListConfiguration>
+    <ListConfiguration id="track" displayName="track" defaultValue="ticks">
+      <ListOption id="ticks" displayName="track_ticks" />
+      <ListOption id="arc" displayName="track_arc" />
+      <ListOption id="off" displayName="track_off" />
+    </ListConfiguration>
+    <ListConfiguration id="window" displayName="window" defaultValue="week">
+      <ListOption id="week" displayName="window_week" />
+      <ListOption id="near" displayName="window_near" />
+    </ListConfiguration>
+    <ListConfiguration id="data_panel" displayName="data_panel" defaultValue="original">
+      <ListOption id="original" displayName="data_panel_original" />
+      <ListOption id="weather" displayName="data_panel_weather" />
+      <ListOption id="heart" displayName="data_panel_heart" />
+      <ListOption id="steps" displayName="data_panel_steps" />
+      <ListOption id="battery" displayName="data_panel_battery" />
+      <ListOption id="provider" displayName="data_panel_provider" />
+    </ListConfiguration>
+  </UserConfigurations>
+  <Scene backgroundColor="#000000">
+    <PartDraw x="0" y="0" width="480" height="480">
+      <Line startX="0" startY="239" endX="240" endY="241">
+        <Stroke color="#000000" thickness="1" cap="ROUND" />
+        <Transform target="startX" value="[MONTH] == 3 ? ((([YEAR] % 4 == 0 &amp;&amp; [YEAR] % 100 != 0) || [YEAR] % 400 == 0) ? 29 : 28) : (([MONTH] == 5 || [MONTH] == 7 || [MONTH] == 10 || [MONTH] == 12) ? 30 : 31)" />
+        <Reference name="priorLength" source="startX" defaultValue="0" />
+      </Line>
+    </PartDraw>
+    <Group name="Active" x="0" y="0" width="480" height="480" alpha="255">
+      <Localization locales="en_US" calendar="GREGORIAN" />
+      <Variant mode="AMBIENT" target="alpha" value="0" duration="0.4" interpolation="EASE_IN_OUT" />
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.window] == "week"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0001" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="176.0422" startY="415.7225" endX="162.7495" endY="410.2978">
+                <Stroke color="[CONFIGURATION.palette.3]" thickness="3" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="162.7495" startY="410.2978" endX="149.9121" endY="403.8693">
+                <Stroke color="[CONFIGURATION.palette.3]" thickness="3" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="149.9121" startY="403.8693" endX="137.6057" endY="396.4749">
+                <Stroke color="[CONFIGURATION.palette.3]" thickness="3" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="137.6057" startY="396.4749" endX="125.9029" endY="388.1582">
+                <Stroke color="[CONFIGURATION.palette.3]" thickness="3" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="125.9029" startY="388.1582" endX="114.8726" endY="378.9681">
+                <Stroke color="[CONFIGURATION.palette.3]" thickness="3" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="114.8726" startY="378.9681" endX="104.1305" endY="368.4854">
+                <Stroke color="[CONFIGURATION.palette.3]" thickness="3" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="104.1305" startY="368.4854" endX="94.2638" endY="357.1749">
+                <Stroke color="[CONFIGURATION.palette.3]" thickness="3" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="94.2638" startY="357.1749" endX="85.3359" endY="345.1096">
+                <Stroke color="[CONFIGURATION.palette.3]" thickness="3" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="85.3359" startY="345.1096" endX="77.4044" endY="332.3671">
+                <Stroke color="[CONFIGURATION.palette.3]" thickness="3" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="77.4044" startY="332.3671" endX="70.5204" endY="319.0296">
+                <Stroke color="[CONFIGURATION.palette.3]" thickness="3" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[DAY] &gt; 0</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0002" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="70.5204" startY="319.0296" endX="64.2775" endY="303.9578">
+                <Stroke color="[CONFIGURATION.palette.3]" thickness="3" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="64.2775" startY="303.9578" endX="59.3719" endY="288.3992">
+                <Stroke color="[CONFIGURATION.palette.3]" thickness="3" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="59.3719" startY="288.3992" endX="55.841" endY="272.4722">
+                <Stroke color="[CONFIGURATION.palette.3]" thickness="3" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="55.841" startY="272.4722" endX="53.7116" endY="256.2981">
+                <Stroke color="[CONFIGURATION.palette.3]" thickness="3" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="53.7116" startY="256.2981" endX="53" endY="240">
+                <Stroke color="[CONFIGURATION.palette.3]" thickness="3" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="53" startY="240" endX="53.7116" endY="223.7019">
+                <Stroke color="[CONFIGURATION.palette.3]" thickness="3" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="53.7116" startY="223.7019" endX="55.841" endY="207.5278">
+                <Stroke color="[CONFIGURATION.palette.3]" thickness="3" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="55.841" startY="207.5278" endX="59.3719" endY="191.6008">
+                <Stroke color="[CONFIGURATION.palette.3]" thickness="3" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="59.3719" startY="191.6008" endX="64.2775" endY="176.0422">
+                <Stroke color="[CONFIGURATION.palette.3]" thickness="3" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="64.2775" startY="176.0422" endX="70.5204" endY="160.9704">
+                <Stroke color="[CONFIGURATION.palette.3]" thickness="3" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.window] == "week"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0003" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="70.5204" startY="160.9704" endX="77.4044" endY="147.6329">
+                <Stroke color="[CONFIGURATION.palette.3]" thickness="3" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="77.4044" startY="147.6329" endX="85.3359" endY="134.8904">
+                <Stroke color="[CONFIGURATION.palette.3]" thickness="3" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="85.3359" startY="134.8904" endX="94.2638" endY="122.8251">
+                <Stroke color="[CONFIGURATION.palette.3]" thickness="3" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="94.2638" startY="122.8251" endX="104.1305" endY="111.5146">
+                <Stroke color="[CONFIGURATION.palette.3]" thickness="3" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="104.1305" startY="111.5146" endX="114.8726" endY="101.0319">
+                <Stroke color="[CONFIGURATION.palette.3]" thickness="3" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="114.8726" startY="101.0319" endX="125.9029" endY="91.8418">
+                <Stroke color="[CONFIGURATION.palette.3]" thickness="3" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="125.9029" startY="91.8418" endX="137.6057" endY="83.5251">
+                <Stroke color="[CONFIGURATION.palette.3]" thickness="3" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="137.6057" startY="83.5251" endX="149.9121" endY="76.1307">
+                <Stroke color="[CONFIGURATION.palette.3]" thickness="3" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="149.9121" startY="76.1307" endX="162.7495" endY="69.7022">
+                <Stroke color="[CONFIGURATION.palette.3]" thickness="3" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Line startX="162.7495" startY="69.7022" endX="176.0422" endY="64.2775">
+                <Stroke color="[CONFIGURATION.palette.3]" thickness="3" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Ellipse x="145.0422" y="384.7225" width="62" height="62">
+                <Fill color="#000000" />
+              </Ellipse>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="129">
+              <Ellipse x="151.0422" y="390.7225" width="50" height="50">
+                <Fill color="[CONFIGURATION.palette.3]" />
+              </Ellipse>
+            </PartDraw>
+            <PartText x="155" y="393" width="42" height="46" alpha="129">
+              <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+                <Font family="q_lower" size="26.54" color="[CONFIGURATION.palette.1]">
+                  <Template>%s<Parameter expression="numberFormat(&quot;0&quot;, (([DAY] + (-3)) &lt; 1 ? ([DAY] + (-3)) + [REFERENCE.priorLength] : (([DAY] + (-3)) &gt; [DAYS_IN_MONTH] ? ([DAY] + (-3)) - [DAYS_IN_MONTH] : ([DAY] + (-3)))))" /></Template>
+                </Font>
+              </Text>
+            </PartText>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.window] == "week") &amp;&amp; (([CONFIGURATION.markers] == "bookends" &amp;&amp; ((([DAY_OF_WEEK] + 3) % 7) == 1 || (([DAY_OF_WEEK] + 3) % 7) == 5)) || ([CONFIGURATION.markers] == "rest" &amp;&amp; ((([DAY_OF_WEEK] + 3) % 7) == 0 || (([DAY_OF_WEEK] + 3) % 7) == 6)))</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0004" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Ellipse x="190.0422" y="389.7225" width="16" height="16">
+                <Fill color="#000000" />
+              </Ellipse>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Ellipse x="193.5422" y="393.2225" width="9" height="9">
+                <Fill color="[CONFIGURATION.palette.2]" />
+              </Ellipse>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.window] == "week"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0005" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Ellipse x="83.8726" y="347.9681" width="62" height="62">
+                <Fill color="#000000" />
+              </Ellipse>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="171">
+              <Ellipse x="89.8726" y="353.9681" width="50" height="50">
+                <Fill color="[CONFIGURATION.palette.3]" />
+              </Ellipse>
+            </PartDraw>
+            <PartText x="94" y="356" width="42" height="46" alpha="171">
+              <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+                <Font family="q_lower" size="26.54" color="[CONFIGURATION.palette.1]">
+                  <Template>%s<Parameter expression="numberFormat(&quot;0&quot;, (([DAY] + (-2)) &lt; 1 ? ([DAY] + (-2)) + [REFERENCE.priorLength] : (([DAY] + (-2)) &gt; [DAYS_IN_MONTH] ? ([DAY] + (-2)) - [DAYS_IN_MONTH] : ([DAY] + (-2)))))" /></Template>
+                </Font>
+              </Text>
+            </PartText>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.window] == "week") &amp;&amp; (([CONFIGURATION.markers] == "bookends" &amp;&amp; ((([DAY_OF_WEEK] + 4) % 7) == 1 || (([DAY_OF_WEEK] + 4) % 7) == 5)) || ([CONFIGURATION.markers] == "rest" &amp;&amp; ((([DAY_OF_WEEK] + 4) % 7) == 0 || (([DAY_OF_WEEK] + 4) % 7) == 6)))</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0006" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Ellipse x="128.8726" y="352.9681" width="16" height="16">
+                <Fill color="#000000" />
+              </Ellipse>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Ellipse x="132.3726" y="356.4681" width="9" height="9">
+                <Fill color="[CONFIGURATION.palette.2]" />
+              </Ellipse>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[DAY] &gt; 0</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0007" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Ellipse x="39.520399999999995" y="288.0296" width="62" height="62">
+                <Fill color="#000000" />
+              </Ellipse>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="213">
+              <Ellipse x="45.520399999999995" y="294.0296" width="50" height="50">
+                <Fill color="[CONFIGURATION.palette.3]" />
+              </Ellipse>
+            </PartDraw>
+            <PartText x="50" y="296" width="42" height="46" alpha="213">
+              <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+                <Font family="q_lower" size="26.54" color="[CONFIGURATION.palette.1]">
+                  <Template>%s<Parameter expression="numberFormat(&quot;0&quot;, (([DAY] + (-1)) &lt; 1 ? ([DAY] + (-1)) + [REFERENCE.priorLength] : (([DAY] + (-1)) &gt; [DAYS_IN_MONTH] ? ([DAY] + (-1)) - [DAYS_IN_MONTH] : ([DAY] + (-1)))))" /></Template>
+                </Font>
+              </Text>
+            </PartText>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([DAY] &gt; 0) &amp;&amp; (([CONFIGURATION.markers] == "bookends" &amp;&amp; ((([DAY_OF_WEEK] + 5) % 7) == 1 || (([DAY_OF_WEEK] + 5) % 7) == 5)) || ([CONFIGURATION.markers] == "rest" &amp;&amp; ((([DAY_OF_WEEK] + 5) % 7) == 0 || (([DAY_OF_WEEK] + 5) % 7) == 6)))</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0008" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Ellipse x="84.5204" y="293.0296" width="16" height="16">
+                <Fill color="#000000" />
+              </Ellipse>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Ellipse x="88.0204" y="296.5296" width="9" height="9">
+                <Fill color="[CONFIGURATION.palette.2]" />
+              </Ellipse>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <RoundRectangle x="23" y="212" width="120" height="56" cornerRadiusX="28" cornerRadiusY="28">
+          <Fill color="[CONFIGURATION.palette.1]" />
+        </RoundRectangle>
+      </PartDraw>
+      <PartText x="32" y="212" width="47" height="56" alpha="255">
+        <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+          <Font family="q_soft" size="33.52" color="[CONFIGURATION.palette.4]">
+            <Template>%s<Parameter expression="[DAY]" /></Template>
+          </Font>
+        </Text>
+      </PartText>
+      <PartText x="78" y="220" width="56" height="40" alpha="255">
+        <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+          <Font family="q_tiny" size="22.35" color="[CONFIGURATION.palette.4]">
+            <Template>%s<Parameter expression="(([DAY_OF_WEEK] - 1) == 0 ? &quot;SUN&quot; : ([DAY_OF_WEEK] - 1) == 1 ? &quot;MON&quot; : ([DAY_OF_WEEK] - 1) == 2 ? &quot;TUE&quot; : ([DAY_OF_WEEK] - 1) == 3 ? &quot;WED&quot; : ([DAY_OF_WEEK] - 1) == 4 ? &quot;THU&quot; : ([DAY_OF_WEEK] - 1) == 5 ? &quot;FRI&quot; : &quot;SAT&quot;)" /></Template>
+          </Font>
+        </Text>
+      </PartText>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[DAY] &gt; 0</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0009" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Ellipse x="39.520399999999995" y="129.9704" width="62" height="62">
+                <Fill color="#000000" />
+              </Ellipse>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="213">
+              <Ellipse x="45.520399999999995" y="135.9704" width="50" height="50">
+                <Fill color="[CONFIGURATION.palette.3]" />
+              </Ellipse>
+            </PartDraw>
+            <PartText x="50" y="138" width="42" height="46" alpha="213">
+              <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+                <Font family="q_lower" size="26.54" color="[CONFIGURATION.palette.1]">
+                  <Template>%s<Parameter expression="numberFormat(&quot;0&quot;, (([DAY] + (1)) &lt; 1 ? ([DAY] + (1)) + [REFERENCE.priorLength] : (([DAY] + (1)) &gt; [DAYS_IN_MONTH] ? ([DAY] + (1)) - [DAYS_IN_MONTH] : ([DAY] + (1)))))" /></Template>
+                </Font>
+              </Text>
+            </PartText>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([DAY] &gt; 0) &amp;&amp; (([CONFIGURATION.markers] == "bookends" &amp;&amp; ((([DAY_OF_WEEK] + 7) % 7) == 1 || (([DAY_OF_WEEK] + 7) % 7) == 5)) || ([CONFIGURATION.markers] == "rest" &amp;&amp; ((([DAY_OF_WEEK] + 7) % 7) == 0 || (([DAY_OF_WEEK] + 7) % 7) == 6)))</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0010" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Ellipse x="84.5204" y="134.9704" width="16" height="16">
+                <Fill color="#000000" />
+              </Ellipse>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Ellipse x="88.0204" y="138.4704" width="9" height="9">
+                <Fill color="[CONFIGURATION.palette.2]" />
+              </Ellipse>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.window] == "week"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0011" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Ellipse x="83.8726" y="70.0319" width="62" height="62">
+                <Fill color="#000000" />
+              </Ellipse>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="171">
+              <Ellipse x="89.8726" y="76.0319" width="50" height="50">
+                <Fill color="[CONFIGURATION.palette.3]" />
+              </Ellipse>
+            </PartDraw>
+            <PartText x="94" y="78" width="42" height="46" alpha="171">
+              <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+                <Font family="q_lower" size="26.54" color="[CONFIGURATION.palette.1]">
+                  <Template>%s<Parameter expression="numberFormat(&quot;0&quot;, (([DAY] + (2)) &lt; 1 ? ([DAY] + (2)) + [REFERENCE.priorLength] : (([DAY] + (2)) &gt; [DAYS_IN_MONTH] ? ([DAY] + (2)) - [DAYS_IN_MONTH] : ([DAY] + (2)))))" /></Template>
+                </Font>
+              </Text>
+            </PartText>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.window] == "week") &amp;&amp; (([CONFIGURATION.markers] == "bookends" &amp;&amp; ((([DAY_OF_WEEK] + 8) % 7) == 1 || (([DAY_OF_WEEK] + 8) % 7) == 5)) || ([CONFIGURATION.markers] == "rest" &amp;&amp; ((([DAY_OF_WEEK] + 8) % 7) == 0 || (([DAY_OF_WEEK] + 8) % 7) == 6)))</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0012" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Ellipse x="128.8726" y="75.0319" width="16" height="16">
+                <Fill color="#000000" />
+              </Ellipse>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Ellipse x="132.3726" y="78.5319" width="9" height="9">
+                <Fill color="[CONFIGURATION.palette.2]" />
+              </Ellipse>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.window] == "week"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0013" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Ellipse x="145.0422" y="33.2775" width="62" height="62">
+                <Fill color="#000000" />
+              </Ellipse>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="129">
+              <Ellipse x="151.0422" y="39.2775" width="50" height="50">
+                <Fill color="[CONFIGURATION.palette.3]" />
+              </Ellipse>
+            </PartDraw>
+            <PartText x="155" y="41" width="42" height="46" alpha="129">
+              <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+                <Font family="q_lower" size="26.54" color="[CONFIGURATION.palette.1]">
+                  <Template>%s<Parameter expression="numberFormat(&quot;0&quot;, (([DAY] + (3)) &lt; 1 ? ([DAY] + (3)) + [REFERENCE.priorLength] : (([DAY] + (3)) &gt; [DAYS_IN_MONTH] ? ([DAY] + (3)) - [DAYS_IN_MONTH] : ([DAY] + (3)))))" /></Template>
+                </Font>
+              </Text>
+            </PartText>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.window] == "week") &amp;&amp; (([CONFIGURATION.markers] == "bookends" &amp;&amp; ((([DAY_OF_WEEK] + 9) % 7) == 1 || (([DAY_OF_WEEK] + 9) % 7) == 5)) || ([CONFIGURATION.markers] == "rest" &amp;&amp; ((([DAY_OF_WEEK] + 9) % 7) == 0 || (([DAY_OF_WEEK] + 9) % 7) == 6)))</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0014" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Ellipse x="190.0422" y="38.2775" width="16" height="16">
+                <Fill color="#000000" />
+              </Ellipse>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Ellipse x="193.5422" y="41.7775" width="9" height="9">
+                <Fill color="[CONFIGURATION.palette.2]" />
+              </Ellipse>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Line startX="349" startY="51.2065" endX="353" endY="44.2783">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 0)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="349" startY="51.2065" endX="353" endY="44.2783">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Ellipse x="356.52200000000005" y="49.2353" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 1)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="356.52200000000005" y="49.2353" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Ellipse x="363.05" y="53.4746" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 2)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="363.05" y="53.4746" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Ellipse x="369.4261" y="57.9392" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 3)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="369.4261" y="57.9392" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Ellipse x="375.64250000000004" y="62.6236" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 4)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="375.64250000000004" y="62.6236" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Line startX="380.1277" startY="73.0023" endX="385.27" endY="66.874">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 5)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="380.1277" startY="73.0023" endX="385.27" endY="66.874">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Ellipse x="387.5661" y="72.6287" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 6)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="387.5661" y="72.6287" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Ellipse x="393.2588" y="77.93719999999999" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 7)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="393.2588" y="77.93719999999999" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Ellipse x="398.7628" y="83.4412" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 8)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="398.7628" y="83.4412" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Ellipse x="404.0713" y="89.1339" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 9)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="404.0713" y="89.1339" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Line startX="406.9977" startY="99.8723" endX="413.126" endY="94.73">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 10)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="406.9977" startY="99.8723" endX="413.126" endY="94.73">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Ellipse x="414.07640000000004" y="101.05749999999999" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 11)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="414.07640000000004" y="101.05749999999999" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Ellipse x="418.7608" y="107.2739" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 12)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="418.7608" y="107.2739" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Ellipse x="423.22540000000004" y="113.64999999999999" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 13)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="423.22540000000004" y="113.64999999999999" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Ellipse x="427.46470000000005" y="120.178" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 14)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="427.46470000000005" y="120.178" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Line startX="428.7935" startY="131" endX="435.7217" endY="127">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 15)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="428.7935" startY="131" endX="435.7217" endY="127">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Ellipse x="435.2473" y="133.65779999999998" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 16)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="435.2473" y="133.65779999999998" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Ellipse x="438.78110000000004" y="140.5932" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 17)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="438.78110000000004" y="140.5932" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Ellipse x="442.0706" y="147.6477" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 18)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="442.0706" y="147.6477" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Ellipse x="445.112" y="154.8127" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 19)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="445.112" y="154.8127" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Line startX="444.853" startY="165.4396" endX="452.3705" endY="162.7034">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 20)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="444.853" startY="165.4396" endX="452.3705" endY="162.7034">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Ellipse x="450.4356" y="169.4392" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 21)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="450.4356" y="169.4392" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Ellipse x="452.7114" y="176.8829" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 22)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="452.7114" y="176.8829" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Ellipse x="454.7259" y="184.4014" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 23)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="454.7259" y="184.4014" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Ellipse x="456.4769" y="191.9857" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 24)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="456.4769" y="191.9857" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Line startX="454.6881" startY="202.1447" endX="462.5666" endY="200.7555">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 25)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="454.6881" startY="202.1447" endX="462.5666" endY="200.7555">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Ellipse x="459.1798" y="207.3144" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 26)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="459.1798" y="207.3144" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Ellipse x="460.1284" y="215.0402" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 27)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="460.1284" y="215.0402" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Ellipse x="460.8068" y="222.7943" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 28)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="460.8068" y="222.7943" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Ellipse x="461.2142" y="230.5674" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 29)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="461.2142" y="230.5674" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Line startX="458" startY="240" endX="466" endY="240">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 30)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="458" startY="240" endX="466" endY="240">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Ellipse x="461.2142" y="246.1326" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 31)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="461.2142" y="246.1326" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Ellipse x="460.8068" y="253.9057" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 32)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="460.8068" y="253.9057" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Ellipse x="460.1284" y="261.6598" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 33)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="460.1284" y="261.6598" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Ellipse x="459.1798" y="269.3856" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 34)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="459.1798" y="269.3856" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Line startX="454.6881" startY="277.8553" endX="462.5666" endY="279.2445">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 35)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="454.6881" startY="277.8553" endX="462.5666" endY="279.2445">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Ellipse x="456.4769" y="284.71430000000004" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 36)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="456.4769" y="284.71430000000004" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Ellipse x="454.7259" y="292.2986" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 37)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="454.7259" y="292.2986" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Ellipse x="452.7114" y="299.81710000000004" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 38)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="452.7114" y="299.81710000000004" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Ellipse x="450.4356" y="307.2608" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 39)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="450.4356" y="307.2608" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Line startX="444.853" startY="314.5604" endX="452.3705" endY="317.2966">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 40)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="444.853" startY="314.5604" endX="452.3705" endY="317.2966">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Ellipse x="445.112" y="321.88730000000004" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 41)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="445.112" y="321.88730000000004" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Ellipse x="442.0706" y="329.0523" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 42)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="442.0706" y="329.0523" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Ellipse x="438.78110000000004" y="336.1068" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 43)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="438.78110000000004" y="336.1068" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Ellipse x="435.2473" y="343.04220000000004" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 44)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="435.2473" y="343.04220000000004" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Line startX="428.7935" startY="349" endX="435.7217" endY="353">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 45)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="428.7935" startY="349" endX="435.7217" endY="353">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Ellipse x="427.46470000000005" y="356.52200000000005" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 46)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="427.46470000000005" y="356.52200000000005" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Ellipse x="423.22540000000004" y="363.05" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 47)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="423.22540000000004" y="363.05" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Ellipse x="418.7608" y="369.4261" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 48)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="418.7608" y="369.4261" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Ellipse x="414.07640000000004" y="375.64250000000004" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 49)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="414.07640000000004" y="375.64250000000004" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Line startX="406.9977" startY="380.1277" endX="413.126" endY="385.27">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 50)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="406.9977" startY="380.1277" endX="413.126" endY="385.27">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Ellipse x="404.0713" y="387.5661" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 51)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="404.0713" y="387.5661" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Ellipse x="398.7628" y="393.2588" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 52)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="398.7628" y="393.2588" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Ellipse x="393.2588" y="398.7628" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 53)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="393.2588" y="398.7628" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Ellipse x="387.5661" y="404.0713" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 54)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="387.5661" y="404.0713" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Line startX="380.1277" startY="406.9977" endX="385.27" endY="413.126">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 55)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="380.1277" startY="406.9977" endX="385.27" endY="413.126">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Ellipse x="375.64250000000004" y="414.07640000000004" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 56)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="375.64250000000004" y="414.07640000000004" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Ellipse x="369.4261" y="418.7608" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 57)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="369.4261" y="418.7608" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Ellipse x="363.05" y="423.22540000000004" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 58)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="363.05" y="423.22540000000004" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Ellipse x="356.52200000000005" y="427.46470000000005" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 59)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Ellipse x="356.52200000000005" y="427.46470000000005" width="3.3" height="3.3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+            </Ellipse>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "ticks"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="123">
+            <Line startX="349" startY="428.7935" endX="353" endY="435.7217">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">([CONFIGURATION.track] == "ticks") &amp;&amp; ([SECOND] &gt; 60)</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+            <Line startX="349" startY="428.7935" endX="353" endY="435.7217">
+              <Stroke color="[CONFIGURATION.palette.1]" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.track] == "arc"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0015" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="150">
+              <Line startX="351.5" startY="46.8763" endX="362.5405" endY="53.6862">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="4" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="150">
+              <Line startX="362.5405" startY="53.6862" endX="373.1664" endY="61.1265">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="4" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="150">
+              <Line startX="373.1664" startY="61.1265" endX="383.3416" endY="69.1721">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="4" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="150">
+              <Line startX="383.3416" startY="69.1721" endX="393.0319" endY="77.7957">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="4" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="150">
+              <Line startX="393.0319" startY="77.7957" endX="402.2043" endY="86.9681">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="4" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="150">
+              <Line startX="402.2043" startY="86.9681" endX="410.8279" endY="96.6584">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="4" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="150">
+              <Line startX="410.8279" startY="96.6584" endX="418.8735" endY="106.8336">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="4" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="150">
+              <Line startX="418.8735" startY="106.8336" endX="426.3138" endY="117.4595">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="4" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="150">
+              <Line startX="426.3138" startY="117.4595" endX="433.1237" endY="128.5">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="4" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="150">
+              <Line startX="433.1237" startY="128.5" endX="439.2801" endY="139.9178">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="4" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="150">
+              <Line startX="439.2801" startY="139.9178" endX="444.7622" endY="151.6742">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="4" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="150">
+              <Line startX="444.7622" startY="151.6742" endX="449.5515" endY="163.7295">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="4" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="150">
+              <Line startX="449.5515" startY="163.7295" endX="453.6317" endY="176.0429">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="4" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="150">
+              <Line startX="453.6317" startY="176.0429" endX="456.989" endY="188.5727">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="4" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="150">
+              <Line startX="456.989" startY="188.5727" endX="459.6121" endY="201.2765">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="4" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="150">
+              <Line startX="459.6121" startY="201.2765" endX="461.4922" endY="214.1113">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="4" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="150">
+              <Line startX="461.4922" startY="214.1113" endX="462.6227" endY="227.0337">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="4" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="150">
+              <Line startX="462.6227" startY="227.0337" endX="463" endY="240">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="4" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="150">
+              <Line startX="463" startY="240" endX="462.6227" endY="252.9663">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="4" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="150">
+              <Line startX="462.6227" startY="252.9663" endX="461.4922" endY="265.8887">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="4" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="150">
+              <Line startX="461.4922" startY="265.8887" endX="459.6121" endY="278.7235">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="4" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="150">
+              <Line startX="459.6121" startY="278.7235" endX="456.989" endY="291.4273">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="4" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="150">
+              <Line startX="456.989" startY="291.4273" endX="453.6317" endY="303.9571">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="4" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="150">
+              <Line startX="453.6317" startY="303.9571" endX="449.5515" endY="316.2705">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="4" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="150">
+              <Line startX="449.5515" startY="316.2705" endX="444.7622" endY="328.3258">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="4" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="150">
+              <Line startX="444.7622" startY="328.3258" endX="439.2801" endY="340.0822">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="4" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="150">
+              <Line startX="439.2801" startY="340.0822" endX="433.1237" endY="351.5">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="4" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="150">
+              <Line startX="433.1237" startY="351.5" endX="426.3138" endY="362.5405">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="4" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="150">
+              <Line startX="426.3138" startY="362.5405" endX="418.8735" endY="373.1664">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="4" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="150">
+              <Line startX="418.8735" startY="373.1664" endX="410.8279" endY="383.3416">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="4" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="150">
+              <Line startX="410.8279" startY="383.3416" endX="402.2043" endY="393.0319">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="4" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="150">
+              <Line startX="402.2043" startY="393.0319" endX="393.0319" endY="402.2043">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="4" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="150">
+              <Line startX="393.0319" startY="402.2043" endX="383.3416" endY="410.8279">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="4" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="150">
+              <Line startX="383.3416" startY="410.8279" endX="373.1664" endY="418.8735">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="4" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="150">
+              <Line startX="373.1664" startY="418.8735" endX="362.5405" endY="426.3138">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="4" cap="ROUND" />
+              </Line>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="150">
+              <Line startX="362.5405" startY="426.3138" endX="351.5" endY="433.1237">
+                <Stroke color="[CONFIGURATION.palette.1]" thickness="4" cap="ROUND" />
+              </Line>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">!([CONFIGURATION.track] == "off")</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0016" x="0" y="0" width="480" height="480">
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Ellipse x="0" y="0" width="20" height="20">
+                <Fill color="#000000" />
+                <Transform target="x" value="(240 + (223) * sin(rad(30 + 2 * [SECOND]))) - 10" />
+                <Transform target="y" value="(240 - (223) * cos(rad(30 + 2 * [SECOND]))) - 10" />
+              </Ellipse>
+            </PartDraw>
+            <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+              <Ellipse x="0" y="0" width="13" height="13">
+                <Fill color="[CONFIGURATION.palette.2]" />
+                <Transform target="x" value="(240 + (223) * sin(rad(30 + 2 * [SECOND]))) - 6.5" />
+                <Transform target="y" value="(240 - (223) * cos(rad(30 + 2 * [SECOND]))) - 6.5" />
+              </Ellipse>
+            </PartDraw>
+          </Group>
+        </Compare>
+      </Condition>
+      <PartText x="170" y="48" width="226" height="248" alpha="255">
+        <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+          <Font family="q_soft" size="163.41" color="[CONFIGURATION.palette.0]">
+            <Template>%s<Parameter expression="numberFormat(&quot;00&quot;, ([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]))" /></Template>
+          </Font>
+        </Text>
+      </PartText>
+      <PartText x="170" y="184" width="226" height="248" alpha="255">
+        <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+          <Font family="q_soft" size="163.41" color="[CONFIGURATION.palette.1]">
+            <Template>%s<Parameter expression="numberFormat(&quot;00&quot;, [MINUTE])" /></Template>
+          </Font>
+        </Text>
+      </PartText>
+    </Group>
+    <Group name="Ambient" x="0" y="0" width="480" height="480" alpha="0">
+      <Localization locales="en_US" calendar="GREGORIAN" />
+      <Variant mode="AMBIENT" target="alpha" value="255" duration="0.4" interpolation="EASE_IN_OUT" />
+      <DigitalClock x="0" y="0" width="480" height="480">
+        <TimeText x="170" y="48" width="226" height="248" alpha="255" format="hh" hourFormat="SYNC_TO_DEVICE" align="CENTER">
+          <Font family="q_night" size="163.41" color="#B8B2BB" />
+        </TimeText>
+      </DigitalClock>
+      <DigitalClock x="0" y="0" width="480" height="480">
+        <TimeText x="170" y="184" width="226" height="248" alpha="255" format="mm" hourFormat="SYNC_TO_DEVICE" align="CENTER">
+          <Font family="q_night" size="163.41" color="#A49BAC" />
+        </TimeText>
+      </DigitalClock>
+      <PartDraw x="0" y="0" width="480" height="480" alpha="255">
+        <Ellipse x="36" y="198" width="84" height="84">
+          <Stroke color="#766C82" thickness="2" cap="ROUND" />
+        </Ellipse>
+      </PartDraw>
+      <PartText x="47" y="205" width="62" height="36" alpha="255">
+        <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+          <Font family="q_tiny" size="19.55" color="#A8A0B2">
+            <Template>%s<Parameter expression="(([DAY_OF_WEEK] - 1) == 0 ? &quot;SUN&quot; : ([DAY_OF_WEEK] - 1) == 1 ? &quot;MON&quot; : ([DAY_OF_WEEK] - 1) == 2 ? &quot;TUE&quot; : ([DAY_OF_WEEK] - 1) == 3 ? &quot;WED&quot; : ([DAY_OF_WEEK] - 1) == 4 ? &quot;THU&quot; : ([DAY_OF_WEEK] - 1) == 5 ? &quot;FRI&quot; : &quot;SAT&quot;)" /></Template>
+          </Font>
+        </Text>
+      </PartText>
+      <PartText x="48" y="223" width="60" height="60" alpha="255">
+        <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+          <Font family="q_night" size="36.31" color="#B6AFC0">
+            <Template>%s<Parameter expression="[DAY]" /></Template>
+          </Font>
+        </Text>
+      </PartText>
+    </Group>
+    <Group x="211" y="389" width="124" height="52" name="LiveData" alpha="255">
+      <Variant mode="AMBIENT" target="alpha" value="0" />
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.data_panel] == "heart"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0017" x="0" y="0" width="124" height="52">
+            <PartDraw x="0" y="0" width="124" height="52">
+              <RoundRectangle x="0" y="0" width="124" height="52" cornerRadiusX="26" cornerRadiusY="26">
+                <Fill color="[CONFIGURATION.palette.4]" />
+              </RoundRectangle>
+            </PartDraw>
+            <PartImage x="11" y="12" width="28" height="28" tintColor="[CONFIGURATION.palette.1]">
+              <Image resource="ms_favorite" />
+            </PartImage>
+            <PartText x="45" y="1" width="73" height="50">
+              <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+                <Font family="SYNC_TO_DEVICE" size="23" weight="BOLD" color="[CONFIGURATION.palette.0]">
+                  <Template>%s<Parameter expression="clamp([HEART_RATE],0,240) &gt; 0 ? numberFormat(&quot;0&quot;, round(clamp([HEART_RATE],0,240))) : &quot;--&quot;" /></Template>
+                </Font>
+              </Text>
+            </PartText>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.data_panel] == "steps"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0018" x="0" y="0" width="124" height="52">
+            <PartDraw x="0" y="0" width="124" height="52">
+              <RoundRectangle x="0" y="0" width="124" height="52" cornerRadiusX="26" cornerRadiusY="26">
+                <Fill color="[CONFIGURATION.palette.4]" />
+              </RoundRectangle>
+            </PartDraw>
+            <PartImage x="11" y="12" width="28" height="28" tintColor="[CONFIGURATION.palette.1]">
+              <Image resource="ms_directions_walk" />
+            </PartImage>
+            <PartText x="45" y="1" width="73" height="50">
+              <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+                <Font family="SYNC_TO_DEVICE" size="23" weight="BOLD" color="[CONFIGURATION.palette.0]">
+                  <Template>%s<Parameter expression="[STEP_COUNT] &gt;= 0 ? numberFormat(&quot;0&quot;, [STEP_COUNT]) : &quot;--&quot;" /></Template>
+                </Font>
+              </Text>
+            </PartText>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.data_panel] == "battery"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0019" x="0" y="0" width="124" height="52">
+            <PartDraw x="0" y="0" width="124" height="52">
+              <RoundRectangle x="0" y="0" width="124" height="52" cornerRadiusX="26" cornerRadiusY="26">
+                <Fill color="[CONFIGURATION.palette.4]" />
+              </RoundRectangle>
+            </PartDraw>
+            <PartImage x="11" y="12" width="28" height="28" tintColor="[CONFIGURATION.palette.1]">
+              <Image resource="ms_battery_full" />
+            </PartImage>
+            <PartText x="45" y="1" width="73" height="50">
+              <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+                <Font family="SYNC_TO_DEVICE" size="23" weight="BOLD" color="[CONFIGURATION.palette.0]">
+                  <Template>%s%s<Parameter expression="[BATTERY_PERCENT] &gt;= 0 &amp;&amp; [BATTERY_PERCENT] &lt;= 100 ? numberFormat(&quot;0&quot;, [BATTERY_PERCENT]) : &quot;--&quot;" /><Parameter expression="[BATTERY_PERCENT] &gt;= 0 &amp;&amp; [BATTERY_PERCENT] &lt;= 100 ? &quot;%&quot; : &quot;&quot;" /></Template>
+                </Font>
+              </Text>
+            </PartText>
+          </Group>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.data_panel] == "weather"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="NormalizedBranch_0020" x="0" y="0" width="124" height="52">
+            <Condition>
+              <Expressions>
+                <Expression name="show">[WEATHER.IS_AVAILABLE]</Expression>
+              </Expressions>
+              <Compare expression="show">
+                <Group name="NormalizedBranch_0021" x="0" y="0" width="124" height="52">
+                  <PartDraw x="0" y="0" width="124" height="52">
+                    <RoundRectangle x="0" y="0" width="124" height="52" cornerRadiusX="26" cornerRadiusY="26">
+                      <Fill color="[CONFIGURATION.palette.4]" />
+                    </RoundRectangle>
+                  </PartDraw>
+                  <PartImage x="11" y="12" width="28" height="28" tintColor="[CONFIGURATION.palette.1]">
+                    <Image resource="ms_thermostat" />
+                  </PartImage>
+                  <PartText x="45" y="1" width="73" height="50">
+                    <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+                      <Font family="SYNC_TO_DEVICE" size="23" weight="BOLD" color="[CONFIGURATION.palette.0]">
+                        <Template>%s%s%s<Parameter expression="numberFormat(&quot;0&quot;, [WEATHER.TEMPERATURE])" /><Parameter expression="[WEATHER.TEMPERATURE_UNIT] == 1 ? &quot;°C&quot; : ([WEATHER.TEMPERATURE_UNIT] == 2 ? &quot;°F&quot; : &quot;°&quot;)" /><Parameter expression="[WEATHER.IS_ERROR] ? &quot;!&quot; : &quot;&quot;" /></Template>
+                      </Font>
+                    </Text>
+                  </PartText>
+                </Group>
+              </Compare>
+            </Condition>
+            <Condition>
+              <Expressions>
+                <Expression name="show">![WEATHER.IS_AVAILABLE]</Expression>
+              </Expressions>
+              <Compare expression="show">
+                <Group name="NormalizedBranch_0022" x="0" y="0" width="124" height="52">
+                  <PartDraw x="0" y="0" width="124" height="52">
+                    <RoundRectangle x="0" y="0" width="124" height="52" cornerRadiusX="26" cornerRadiusY="26">
+                      <Fill color="[CONFIGURATION.palette.4]" />
+                    </RoundRectangle>
+                  </PartDraw>
+                  <PartImage x="11" y="12" width="28" height="28" tintColor="[CONFIGURATION.palette.1]">
+                    <Image resource="ms_thermostat" />
+                  </PartImage>
+                  <PartText x="45" y="1" width="73" height="50">
+                    <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+                      <Font family="SYNC_TO_DEVICE" size="23" weight="BOLD" color="[CONFIGURATION.palette.0]">
+                        <Template>%s<Parameter expression="&quot;--&quot;" /></Template>
+                      </Font>
+                    </Text>
+                  </PartText>
+                </Group>
+              </Compare>
+            </Condition>
+          </Group>
+        </Compare>
+      </Condition>
+    </Group>
+    <ComplicationSlot x="211" y="389" width="124" height="52" slotId="0" displayName="live_data_source" supportedTypes="SHORT_TEXT RANGED_VALUE MONOCHROMATIC_IMAGE EMPTY" isCustomizable="TRUE">
+      <BoundingBox x="0" y="0" width="124" height="52" />
+      <DefaultProviderPolicy defaultSystemProvider="EMPTY" defaultSystemProviderType="EMPTY" />
+      <Variant mode="AMBIENT" target="alpha" value="0" />
+      <Complication type="SHORT_TEXT">
+        <Condition>
+          <Expressions>
+            <Expression name="show">[CONFIGURATION.data_panel] == "provider"</Expression>
+          </Expressions>
+          <Compare expression="show">
+            <Group name="NormalizedBranch_0023" x="0" y="0" width="124" height="52">
+              <PartDraw x="0" y="0" width="124" height="52">
+                <RoundRectangle x="0" y="0" width="124" height="52" cornerRadiusX="26" cornerRadiusY="26">
+                  <Fill color="[CONFIGURATION.palette.4]" />
+                </RoundRectangle>
+              </PartDraw>
+              <PartImage x="11" y="7" width="28" height="28" tintColor="[CONFIGURATION.palette.1]">
+                <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+              </PartImage>
+              <PartText x="45" y="0" width="73" height="30">
+                <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+                  <Font family="SYNC_TO_DEVICE" size="22" weight="BOLD" color="[CONFIGURATION.palette.0]">
+                    <Template>%s<Parameter expression="[COMPLICATION.TEXT]" /></Template>
+                  </Font>
+                </Text>
+              </PartText>
+              <PartText x="45" y="29" width="73" height="16">
+                <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+                  <Font family="SYNC_TO_DEVICE" size="13" weight="BOLD" color="[CONFIGURATION.palette.1]">
+                    <Template>%s<Parameter expression="[COMPLICATION.TITLE]" /></Template>
+                  </Font>
+                </Text>
+              </PartText>
+            </Group>
+          </Compare>
+        </Condition>
+      </Complication>
+      <Complication type="RANGED_VALUE">
+        <Condition>
+          <Expressions>
+            <Expression name="show">[CONFIGURATION.data_panel] == "provider"</Expression>
+          </Expressions>
+          <Compare expression="show">
+            <Group name="NormalizedBranch_0024" x="0" y="0" width="124" height="52">
+              <PartDraw x="0" y="0" width="124" height="52">
+                <RoundRectangle x="0" y="0" width="124" height="52" cornerRadiusX="26" cornerRadiusY="26">
+                  <Fill color="[CONFIGURATION.palette.4]" />
+                </RoundRectangle>
+              </PartDraw>
+              <PartImage x="11" y="7" width="28" height="28" tintColor="[CONFIGURATION.palette.1]">
+                <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+              </PartImage>
+              <PartText x="45" y="0" width="73" height="30">
+                <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+                  <Font family="SYNC_TO_DEVICE" size="22" weight="BOLD" color="[CONFIGURATION.palette.0]">
+                    <Template>%s<Parameter expression="[COMPLICATION.TEXT] != &quot;&quot; ? [COMPLICATION.TEXT] : numberFormat(&quot;0.#&quot;, [COMPLICATION.RANGED_VALUE_VALUE])" /></Template>
+                  </Font>
+                </Text>
+              </PartText>
+              <PartText x="45" y="29" width="73" height="16">
+                <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+                  <Font family="SYNC_TO_DEVICE" size="13" weight="BOLD" color="[CONFIGURATION.palette.1]">
+                    <Template>%s<Parameter expression="[COMPLICATION.TITLE]" /></Template>
+                  </Font>
+                </Text>
+              </PartText>
+              <PartDraw x="0" y="0" width="124" height="52">
+                <Line startX="13" startY="47" endX="111" endY="47">
+                  <Stroke color="#343434" thickness="3" cap="ROUND" />
+                </Line>
+              </PartDraw>
+              <Condition>
+                <Expressions>
+                  <Expression name="show">[COMPLICATION.RANGED_VALUE_MAX] &gt; [COMPLICATION.RANGED_VALUE_MIN]</Expression>
+                </Expressions>
+                <Compare expression="show">
+                  <PartDraw x="0" y="0" width="124" height="52">
+                    <Line startX="13" startY="47" endX="111" endY="47">
+                      <Stroke color="[CONFIGURATION.palette.1]" thickness="3" cap="ROUND" />
+                      <Transform target="endX" value="13 + 98 * ([COMPLICATION.RANGED_VALUE_MAX] &gt; [COMPLICATION.RANGED_VALUE_MIN] ? clamp(([COMPLICATION.RANGED_VALUE_VALUE]-[COMPLICATION.RANGED_VALUE_MIN])/([COMPLICATION.RANGED_VALUE_MAX]-[COMPLICATION.RANGED_VALUE_MIN]),0,1) : 0)" />
+                    </Line>
+                  </PartDraw>
+                </Compare>
+              </Condition>
+            </Group>
+          </Compare>
+        </Condition>
+      </Complication>
+      <Complication type="MONOCHROMATIC_IMAGE">
+        <Condition>
+          <Expressions>
+            <Expression name="show">[CONFIGURATION.data_panel] == "provider"</Expression>
+          </Expressions>
+          <Compare expression="show">
+            <Group name="NormalizedBranch_0025" x="0" y="0" width="124" height="52">
+              <PartDraw x="0" y="0" width="124" height="52">
+                <RoundRectangle x="0" y="0" width="124" height="52" cornerRadiusX="26" cornerRadiusY="26">
+                  <Fill color="[CONFIGURATION.palette.4]" />
+                </RoundRectangle>
+              </PartDraw>
+              <PartImage x="43" y="7" width="38" height="38" tintColor="[CONFIGURATION.palette.1]">
+                <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+              </PartImage>
+            </Group>
+          </Compare>
+        </Condition>
+      </Complication>
+      <Complication type="EMPTY">
+        <Condition>
+          <Expressions>
+            <Expression name="show">[CONFIGURATION.data_panel] == "provider"</Expression>
+          </Expressions>
+          <Compare expression="show">
+            <Group name="NormalizedBranch_0026" x="0" y="0" width="124" height="52">
+              <PartDraw x="0" y="0" width="124" height="52">
+                <RoundRectangle x="0" y="0" width="124" height="52" cornerRadiusX="26" cornerRadiusY="26">
+                  <Fill color="[CONFIGURATION.palette.4]" />
+                </RoundRectangle>
+              </PartDraw>
+              <PartImage x="12" y="13" width="26" height="26" tintColor="[CONFIGURATION.palette.1]">
+                <Image resource="ms_monitoring" />
+              </PartImage>
+              <PartText x="45" y="1" width="73" height="50">
+                <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+                  <Font family="SYNC_TO_DEVICE" size="16" weight="BOLD" color="[CONFIGURATION.palette.0]">
+                    <Template>%s<Parameter expression="&quot;SET DATA&quot;" /></Template>
+                  </Font>
+                </Text>
+              </PartText>
+            </Group>
+          </Compare>
+        </Condition>
+      </Complication>
+    </ComplicationSlot>
+  </Scene>
+</WatchFace>

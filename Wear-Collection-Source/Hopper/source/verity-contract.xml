@@ -1,0 +1,2282 @@
+<WffContract version="1">
+  <Scenario id="active-0" mode="ACTIVE" time="10:00:00.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="-59.428125" epsilon="0.66" />
+    <Reference name="hop_y0" equals="-77.4425" epsilon="0.66" />
+    <Reference name="hop_x9" equals="143.974375" epsilon="0.66" />
+    <Reference name="hop_y9" equals="-139.356875" epsilon="0.66" />
+    <Reference name="hop_x23" equals="150.22125" epsilon="0.66" />
+    <Reference name="hop_y23" equals="-117.85" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-150.1925" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-138.545" epsilon="0.66" />
+    <Reference name="hop_x59" equals="61.49875" epsilon="0.66" />
+    <Reference name="hop_y59" equals="-102.724375" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="59" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="0" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-0" mode="AMBIENT" time="10:00:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="-59.428125" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="-77.4425" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="143.974375" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="-139.356875" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="150.22125" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="-117.85" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-150.1925" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-138.545" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="61.49875" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="-102.724375" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="0" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-1" mode="ACTIVE" time="10:01:01.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="-59.1675" epsilon="0.66" />
+    <Reference name="hop_y0" equals="-77.32625" epsilon="0.66" />
+    <Reference name="hop_x9" equals="142.834375" epsilon="0.66" />
+    <Reference name="hop_y9" equals="-135.8" epsilon="0.66" />
+    <Reference name="hop_x23" equals="140.50625" epsilon="0.66" />
+    <Reference name="hop_y23" equals="-113.51875" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-143.308125" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-136.01375" epsilon="0.66" />
+    <Reference name="hop_x59" equals="61.036875" epsilon="0.66" />
+    <Reference name="hop_y59" equals="-99.378125" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="58" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-1" mode="AMBIENT" time="10:01:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="-59.1675" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="-77.32625" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="142.834375" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="-135.8" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="140.50625" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="-113.51875" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-143.308125" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-136.01375" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="61.036875" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="-99.378125" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="1" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-2" mode="ACTIVE" time="10:02:02.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="-54.773125" epsilon="0.66" />
+    <Reference name="hop_y0" equals="-75.373125" epsilon="0.66" />
+    <Reference name="hop_x9" equals="143.174375" epsilon="0.66" />
+    <Reference name="hop_y9" equals="-135.948125" epsilon="0.66" />
+    <Reference name="hop_x23" equals="140.8325" epsilon="0.66" />
+    <Reference name="hop_y23" equals="-113.666875" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-138.945625" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-134.06125" epsilon="0.66" />
+    <Reference name="hop_x59" equals="61.345" epsilon="0.66" />
+    <Reference name="hop_y59" equals="-99.51375" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="57" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="2" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-2" mode="AMBIENT" time="10:02:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="-54.773125" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="-75.373125" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="143.174375" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="-135.948125" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="140.8325" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="-113.666875" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-138.945625" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-134.06125" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="61.345" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="-99.51375" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="2" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-3" mode="ACTIVE" time="10:03:03.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="-55.315" epsilon="0.66" />
+    <Reference name="hop_y0" equals="-75.610625" epsilon="0.66" />
+    <Reference name="hop_x9" equals="133.328125" epsilon="0.66" />
+    <Reference name="hop_y9" equals="-131.5575" epsilon="0.66" />
+    <Reference name="hop_x23" equals="130.985" epsilon="0.66" />
+    <Reference name="hop_y23" equals="-109.291875" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-139.57625" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-134.354375" epsilon="0.66" />
+    <Reference name="hop_x59" equals="51.500625" epsilon="0.66" />
+    <Reference name="hop_y59" equals="-95.138125" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="56" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="3" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-3" mode="AMBIENT" time="10:03:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="-55.315" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="-75.610625" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="133.328125" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="-131.5575" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="130.985" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="-109.291875" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-139.57625" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-134.354375" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="51.500625" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="-95.138125" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="3" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-4" mode="ACTIVE" time="10:04:04.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="-58.749375" epsilon="0.66" />
+    <Reference name="hop_y0" equals="-77.140625" epsilon="0.66" />
+    <Reference name="hop_x9" equals="122.86" epsilon="0.66" />
+    <Reference name="hop_y9" equals="-126.906875" epsilon="0.66" />
+    <Reference name="hop_x23" equals="120.516875" epsilon="0.66" />
+    <Reference name="hop_y23" equals="-104.625625" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-142.89" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-135.8275" epsilon="0.66" />
+    <Reference name="hop_x59" equals="41.0325" epsilon="0.66" />
+    <Reference name="hop_y59" equals="-90.485" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="55" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="4" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-4" mode="AMBIENT" time="10:04:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="-58.749375" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="-77.140625" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="122.86" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="-126.906875" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="120.516875" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="-104.625625" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-142.89" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-135.8275" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="41.0325" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="-90.485" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="4" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-5" mode="ACTIVE" time="10:05:05.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="-58.935" epsilon="0.66" />
+    <Reference name="hop_y0" equals="-77.22625" epsilon="0.66" />
+    <Reference name="hop_x9" equals="121.200625" epsilon="0.66" />
+    <Reference name="hop_y9" equals="-126.155" epsilon="0.66" />
+    <Reference name="hop_x23" equals="118.83875" epsilon="0.66" />
+    <Reference name="hop_y23" equals="-103.89" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-143.153125" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-135.92875" epsilon="0.66" />
+    <Reference name="hop_x59" equals="39.295" epsilon="0.66" />
+    <Reference name="hop_y59" equals="-89.694375" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="54" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="5" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-5" mode="AMBIENT" time="10:05:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="-58.935" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="-77.22625" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="121.200625" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="-126.155" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="118.83875" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="-103.89" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-143.153125" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-135.92875" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="39.295" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="-89.694375" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="5" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-6" mode="ACTIVE" time="10:06:06.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="-49.52125" epsilon="0.66" />
+    <Reference name="hop_y0" equals="-73.04375" epsilon="0.66" />
+    <Reference name="hop_x9" equals="121.594375" epsilon="0.66" />
+    <Reference name="hop_y9" equals="-126.34375" epsilon="0.66" />
+    <Reference name="hop_x23" equals="119.250625" epsilon="0.66" />
+    <Reference name="hop_y23" equals="-104.063125" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-133.724375" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-131.731875" epsilon="0.66" />
+    <Reference name="hop_x59" equals="38.69875" epsilon="0.66" />
+    <Reference name="hop_y59" equals="-88.2225" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="53" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="6" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-6" mode="AMBIENT" time="10:06:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="-49.52125" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="-73.04375" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="121.594375" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="-126.34375" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="119.250625" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="-104.063125" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-133.724375" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-131.731875" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="38.69875" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="-88.2225" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="6" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-7" mode="ACTIVE" time="10:07:07.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="-38.64375" epsilon="0.66" />
+    <Reference name="hop_y0" equals="-68.204375" epsilon="0.66" />
+    <Reference name="hop_x9" equals="122.52875" epsilon="0.66" />
+    <Reference name="hop_y9" equals="-126.764375" epsilon="0.66" />
+    <Reference name="hop_x23" equals="120.2" epsilon="0.66" />
+    <Reference name="hop_y23" equals="-104.483125" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-122.784375" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-126.87625" epsilon="0.66" />
+    <Reference name="hop_x59" equals="40.73125" epsilon="0.66" />
+    <Reference name="hop_y59" equals="-90.326875" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="52" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="7" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-7" mode="AMBIENT" time="10:07:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="-38.64375" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="-68.204375" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="122.52875" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="-126.764375" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="120.2" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="-104.483125" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-122.784375" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-126.87625" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="40.73125" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="-90.326875" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="7" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-8" mode="ACTIVE" time="10:08:08.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="-35.89625" epsilon="0.66" />
+    <Reference name="hop_y0" equals="-66.96625" epsilon="0.66" />
+    <Reference name="hop_x9" equals="123.171875" epsilon="0.66" />
+    <Reference name="hop_y9" equals="-127.025" epsilon="0.66" />
+    <Reference name="hop_x23" equals="120.798125" epsilon="0.66" />
+    <Reference name="hop_y23" equals="-104.759375" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-120.31625" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-125.763125" epsilon="0.66" />
+    <Reference name="hop_x59" equals="41.240625" epsilon="0.66" />
+    <Reference name="hop_y59" equals="-90.51" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="51" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="8" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-8" mode="AMBIENT" time="10:08:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="-35.89625" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="-66.96625" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="123.171875" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="-127.025" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="120.798125" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="-104.759375" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-120.31625" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-125.763125" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="41.240625" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="-90.51" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="8" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-9" mode="ACTIVE" time="10:09:09.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="-32.953125" epsilon="0.66" />
+    <Reference name="hop_y0" equals="-65.67" epsilon="0.66" />
+    <Reference name="hop_x9" equals="114.498125" epsilon="0.66" />
+    <Reference name="hop_y9" equals="-123.188125" epsilon="0.66" />
+    <Reference name="hop_x23" equals="112.154375" epsilon="0.66" />
+    <Reference name="hop_y23" equals="-100.906875" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-119.596875" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-125.445" epsilon="0.66" />
+    <Reference name="hop_x59" equals="32.7" epsilon="0.66" />
+    <Reference name="hop_y59" equals="-86.735625" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="50" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="9" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-9" mode="AMBIENT" time="10:09:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="-32.953125" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="-65.67" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="114.498125" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="-123.188125" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="112.154375" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="-100.906875" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-119.596875" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-125.445" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="32.7" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="-86.735625" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="9" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-10" mode="ACTIVE" time="10:10:10.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="-37.795" epsilon="0.66" />
+    <Reference name="hop_y0" equals="-67.811875" epsilon="0.66" />
+    <Reference name="hop_x9" equals="103.159375" epsilon="0.66" />
+    <Reference name="hop_y9" equals="-118.141875" epsilon="0.66" />
+    <Reference name="hop_x23" equals="100.830625" epsilon="0.66" />
+    <Reference name="hop_y23" equals="-95.87625" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-121.966875" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-126.514375" epsilon="0.66" />
+    <Reference name="hop_x59" equals="21.34625" epsilon="0.66" />
+    <Reference name="hop_y59" equals="-81.67375" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="49" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="10" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-10" mode="AMBIENT" time="10:10:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="-37.795" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="-67.811875" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="103.159375" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="-118.141875" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="100.830625" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="-95.87625" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-121.966875" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-126.514375" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="21.34625" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="-81.67375" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="10" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-11" mode="ACTIVE" time="10:11:11.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="-36.73625" epsilon="0.66" />
+    <Reference name="hop_y0" equals="-67.353125" epsilon="0.66" />
+    <Reference name="hop_x9" equals="101.875" epsilon="0.66" />
+    <Reference name="hop_y9" equals="-117.52625" epsilon="0.66" />
+    <Reference name="hop_x23" equals="99.456875" epsilon="0.66" />
+    <Reference name="hop_y23" equals="-95.260625" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-121.08375" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-126.1" epsilon="0.66" />
+    <Reference name="hop_x59" equals="18.491875" epsilon="0.66" />
+    <Reference name="hop_y59" equals="-78.530625" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="48" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="11" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-11" mode="AMBIENT" time="10:11:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="-36.73625" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="-67.353125" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="101.875" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="-117.52625" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="99.456875" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="-95.260625" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-121.08375" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-126.1" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="18.491875" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="-78.530625" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="11" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-12" mode="ACTIVE" time="10:12:12.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="-17.28125" epsilon="0.66" />
+    <Reference name="hop_y0" equals="-58.6875" epsilon="0.66" />
+    <Reference name="hop_x9" equals="123.383125" epsilon="0.66" />
+    <Reference name="hop_y9" equals="-127.144375" epsilon="0.66" />
+    <Reference name="hop_x23" equals="121.039375" epsilon="0.66" />
+    <Reference name="hop_y23" equals="-104.863125" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-101.610625" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-117.45375" epsilon="0.66" />
+    <Reference name="hop_x59" equals="39.24125" epsilon="0.66" />
+    <Reference name="hop_y59" equals="-68.45625" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="47" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="12" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-12" mode="AMBIENT" time="10:12:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="-17.28125" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="-58.6875" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="123.383125" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="-127.144375" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="121.039375" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="-104.863125" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-101.610625" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-117.45375" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="39.24125" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="-68.45625" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="12" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-13" mode="ACTIVE" time="10:13:13.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="-13.778125" epsilon="0.66" />
+    <Reference name="hop_y0" equals="-57.1325" epsilon="0.66" />
+    <Reference name="hop_x9" equals="121.11375" epsilon="0.66" />
+    <Reference name="hop_y9" equals="-126.1425" epsilon="0.66" />
+    <Reference name="hop_x23" equals="118.783125" epsilon="0.66" />
+    <Reference name="hop_y23" equals="-103.861875" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-101.8525" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-117.664375" epsilon="0.66" />
+    <Reference name="hop_x59" equals="35.639375" epsilon="0.66" />
+    <Reference name="hop_y59" equals="-66.851875" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="46" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="13" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-13" mode="AMBIENT" time="10:13:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="-13.778125" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="-57.1325" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="121.11375" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="-126.1425" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="118.783125" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="-103.861875" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-101.8525" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-117.664375" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="35.639375" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="-66.851875" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="13" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-14" mode="ACTIVE" time="10:14:14.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="-17.835625" epsilon="0.66" />
+    <Reference name="hop_y0" equals="-58.940625" epsilon="0.66" />
+    <Reference name="hop_x9" equals="102.46125" epsilon="0.66" />
+    <Reference name="hop_y9" equals="-117.84" epsilon="0.66" />
+    <Reference name="hop_x23" equals="100.1175" epsilon="0.66" />
+    <Reference name="hop_y23" equals="-95.55875" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-122.460625" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-126.7375" epsilon="0.66" />
+    <Reference name="hop_x59" equals="18.320625" epsilon="0.66" />
+    <Reference name="hop_y59" equals="-59.1525" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="45" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="14" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-14" mode="AMBIENT" time="10:14:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="-17.835625" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="-58.940625" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="102.46125" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="-117.84" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="100.1175" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="-95.55875" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-122.460625" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-126.7375" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="18.320625" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="-59.1525" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="14" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-15" mode="ACTIVE" time="10:15:15.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="0" epsilon="0.66" />
+    <Reference name="hop_y0" equals="0" epsilon="0.66" />
+    <Reference name="hop_x9" equals="102.865625" epsilon="0.66" />
+    <Reference name="hop_y9" equals="-118.05625" epsilon="0.66" />
+    <Reference name="hop_x23" equals="100.596875" epsilon="0.66" />
+    <Reference name="hop_y23" equals="-95.760625" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-120.165625" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-125.7" epsilon="0.66" />
+    <Reference name="hop_x59" equals="13.376875" epsilon="0.66" />
+    <Reference name="hop_y59" equals="-56.955625" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="44" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="15" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-15" mode="AMBIENT" time="10:15:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="0" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="0" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="102.865625" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="-118.05625" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="100.596875" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="-95.760625" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-120.165625" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-125.7" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="13.376875" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="-56.955625" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="15" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-16" mode="ACTIVE" time="10:16:16.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="17.574375" epsilon="0.66" />
+    <Reference name="hop_y0" equals="178.046875" epsilon="0.66" />
+    <Reference name="hop_x9" equals="109.520625" epsilon="0.66" />
+    <Reference name="hop_y9" equals="-120.97125" epsilon="0.66" />
+    <Reference name="hop_x23" equals="107.1925" epsilon="0.66" />
+    <Reference name="hop_y23" equals="-98.705" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-112.62" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-122.335" epsilon="0.66" />
+    <Reference name="hop_x59" equals="4.465625" epsilon="0.66" />
+    <Reference name="hop_y59" equals="-52.978125" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="43" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="16" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-16" mode="AMBIENT" time="10:16:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="17.574375" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="178.046875" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="109.520625" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="-120.97125" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="107.1925" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="-98.705" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-112.62" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-122.335" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="4.465625" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="-52.978125" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="16" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-17" mode="ACTIVE" time="10:17:17.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="19.03375" epsilon="0.66" />
+    <Reference name="hop_y0" equals="176.96875" epsilon="0.66" />
+    <Reference name="hop_x9" equals="102.369375" epsilon="0.66" />
+    <Reference name="hop_y9" equals="-117.794375" epsilon="0.66" />
+    <Reference name="hop_x23" equals="100.04125" epsilon="0.66" />
+    <Reference name="hop_y23" equals="-95.513125" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-102.145625" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-117.689375" epsilon="0.66" />
+    <Reference name="hop_x59" equals="0" epsilon="0.66" />
+    <Reference name="hop_y59" equals="0" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="42" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="17" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-17" mode="AMBIENT" time="10:17:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="19.03375" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="176.96875" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="102.369375" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="-117.794375" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="100.04125" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="-95.513125" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-102.145625" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-117.689375" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="0" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="0" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="17" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-18" mode="ACTIVE" time="10:18:18.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="30.07625" epsilon="0.66" />
+    <Reference name="hop_y0" equals="196.828125" epsilon="0.66" />
+    <Reference name="hop_x9" equals="100.996875" epsilon="0.66" />
+    <Reference name="hop_y9" equals="-117.19375" epsilon="0.66" />
+    <Reference name="hop_x23" equals="98.683125" epsilon="0.66" />
+    <Reference name="hop_y23" equals="-94.913125" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-100.369375" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-116.911875" epsilon="0.66" />
+    <Reference name="hop_x59" equals="-22.08" epsilon="0.66" />
+    <Reference name="hop_y59" equals="177.53125" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="41" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="18" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-18" mode="AMBIENT" time="10:18:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="30.07625" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="196.828125" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="100.996875" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="-117.19375" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="98.683125" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="-94.913125" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-100.369375" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-116.911875" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="-22.08" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="177.53125" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="18" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-19" mode="ACTIVE" time="10:19:19.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="28.875625" epsilon="0.66" />
+    <Reference name="hop_y0" equals="198.296875" epsilon="0.66" />
+    <Reference name="hop_x9" equals="96.959375" epsilon="0.66" />
+    <Reference name="hop_y9" equals="-115.379375" epsilon="0.66" />
+    <Reference name="hop_x23" equals="94.615625" epsilon="0.66" />
+    <Reference name="hop_y23" equals="-93.09875" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-101.8425" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-117.714375" epsilon="0.66" />
+    <Reference name="hop_x59" equals="-25.635" epsilon="0.66" />
+    <Reference name="hop_y59" equals="174.909375" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="40" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="19" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-19" mode="AMBIENT" time="10:19:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="28.875625" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="198.296875" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="96.959375" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="-115.379375" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="94.615625" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="-93.09875" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-101.8425" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-117.714375" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="-25.635" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="174.909375" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="19" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-20" mode="ACTIVE" time="10:20:20.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="33.30875" epsilon="0.66" />
+    <Reference name="hop_y0" equals="216.250625" epsilon="0.66" />
+    <Reference name="hop_x9" equals="82.0725" epsilon="0.66" />
+    <Reference name="hop_y9" equals="-108.763125" epsilon="0.66" />
+    <Reference name="hop_x23" equals="79.744375" epsilon="0.66" />
+    <Reference name="hop_y23" equals="-86.481875" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-101.9875" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-117.61125" epsilon="0.66" />
+    <Reference name="hop_x59" equals="-31.01875" epsilon="0.66" />
+    <Reference name="hop_y59" equals="176.170625" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="39" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="20" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-20" mode="AMBIENT" time="10:20:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="33.30875" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="216.250625" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="82.0725" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="-108.763125" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="79.744375" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="-86.481875" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-101.9875" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-117.61125" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="-31.01875" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="176.170625" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="20" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-21" mode="ACTIVE" time="10:21:21.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="36.16" epsilon="0.66" />
+    <Reference name="hop_y0" equals="215.79625" epsilon="0.66" />
+    <Reference name="hop_x9" equals="83.645625" epsilon="0.66" />
+    <Reference name="hop_y9" equals="-109.485625" epsilon="0.66" />
+    <Reference name="hop_x23" equals="81.3625" epsilon="0.66" />
+    <Reference name="hop_y23" equals="-87.204375" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-99.594375" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-116.54875" epsilon="0.66" />
+    <Reference name="hop_x59" equals="-32.124375" epsilon="0.66" />
+    <Reference name="hop_y59" equals="175.655" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="38" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="21" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-21" mode="AMBIENT" time="10:21:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="36.16" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="215.79625" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="83.645625" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="-109.485625" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="81.3625" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="-87.204375" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-99.594375" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-116.54875" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="-32.124375" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="175.655" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="21" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-22" mode="ACTIVE" time="10:22:22.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="32.86875" epsilon="0.66" />
+    <Reference name="hop_y0" equals="216.31375" epsilon="0.66" />
+    <Reference name="hop_x9" equals="101.38875" epsilon="0.66" />
+    <Reference name="hop_y9" equals="-117.343125" epsilon="0.66" />
+    <Reference name="hop_x23" equals="99.045" epsilon="0.66" />
+    <Reference name="hop_y23" equals="-95.0775" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-83.34125" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-109.3275" epsilon="0.66" />
+    <Reference name="hop_x59" equals="-35.194375" epsilon="0.66" />
+    <Reference name="hop_y59" equals="173.61875" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="37" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="22" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-22" mode="AMBIENT" time="10:22:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="32.86875" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="216.31375" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="101.38875" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="-117.343125" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="99.045" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="-95.0775" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-83.34125" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-109.3275" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="-35.194375" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="173.61875" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="22" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-23" mode="ACTIVE" time="10:23:23.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="33.048125" epsilon="0.66" />
+    <Reference name="hop_y0" equals="216.28125" epsilon="0.66" />
+    <Reference name="hop_x9" equals="99.559375" epsilon="0.66" />
+    <Reference name="hop_y9" equals="-116.53375" epsilon="0.66" />
+    <Reference name="hop_x23" equals="97.21875" epsilon="0.66" />
+    <Reference name="hop_y23" equals="-94.266875" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-82.7725" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-109.18625" epsilon="0.66" />
+    <Reference name="hop_x59" equals="-36.74875" epsilon="0.66" />
+    <Reference name="hop_y59" equals="174.031875" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="36" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="23" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-23" mode="AMBIENT" time="10:23:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="33.048125" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="216.28125" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="99.559375" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="-116.53375" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="97.21875" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="-94.266875" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-82.7725" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-109.18625" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="-36.74875" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="174.031875" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="23" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-24" mode="ACTIVE" time="10:24:24.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="30.7625" epsilon="0.66" />
+    <Reference name="hop_y0" equals="216.625625" epsilon="0.66" />
+    <Reference name="hop_x9" equals="82.525" epsilon="0.66" />
+    <Reference name="hop_y9" equals="-108.965625" epsilon="0.66" />
+    <Reference name="hop_x23" equals="80.196875" epsilon="0.66" />
+    <Reference name="hop_y23" equals="-86.685" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-101.799375" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-117.5325" epsilon="0.66" />
+    <Reference name="hop_x59" equals="-38.565" epsilon="0.66" />
+    <Reference name="hop_y59" equals="173.60875" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="35" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="24" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-24" mode="AMBIENT" time="10:24:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="30.7625" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="216.625625" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="82.525" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="-108.965625" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="80.196875" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="-86.685" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-101.799375" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-117.5325" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="-38.565" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="173.60875" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="24" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-25" mode="ACTIVE" time="10:25:25.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="37.186875" epsilon="0.66" />
+    <Reference name="hop_y0" equals="215.625" epsilon="0.66" />
+    <Reference name="hop_x9" equals="81.705625" epsilon="0.66" />
+    <Reference name="hop_y9" equals="-108.60375" epsilon="0.66" />
+    <Reference name="hop_x23" equals="79.378125" epsilon="0.66" />
+    <Reference name="hop_y23" equals="-86.3225" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-98.696875" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-116.143125" epsilon="0.66" />
+    <Reference name="hop_x59" equals="-36.855625" epsilon="0.66" />
+    <Reference name="hop_y59" equals="176.21875" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="34" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="25" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-25" mode="AMBIENT" time="10:25:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="37.186875" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="215.625" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="81.705625" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="-108.60375" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="79.378125" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="-86.3225" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-98.696875" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-116.143125" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="-36.855625" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="176.21875" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="25" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-26" mode="ACTIVE" time="10:26:26.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="36.426875" epsilon="0.66" />
+    <Reference name="hop_y0" equals="215.74875" epsilon="0.66" />
+    <Reference name="hop_x9" equals="81.648125" epsilon="0.66" />
+    <Reference name="hop_y9" equals="-108.56625" epsilon="0.66" />
+    <Reference name="hop_x23" equals="79.29" epsilon="0.66" />
+    <Reference name="hop_y23" equals="-86.285" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-81.960625" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-108.7" epsilon="0.66" />
+    <Reference name="hop_x59" equals="-43.214375" epsilon="0.66" />
+    <Reference name="hop_y59" equals="173.5725" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="33" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="26" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-26" mode="AMBIENT" time="10:26:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="36.426875" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="215.74875" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="81.648125" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="-108.56625" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="79.29" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="-86.285" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-81.960625" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-108.7" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="-43.214375" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="173.5725" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="26" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-27" mode="ACTIVE" time="10:27:27.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="44.750625" epsilon="0.66" />
+    <Reference name="hop_y0" equals="214.171875" epsilon="0.66" />
+    <Reference name="hop_x9" equals="81.025625" epsilon="0.66" />
+    <Reference name="hop_y9" equals="-108.3025" epsilon="0.66" />
+    <Reference name="hop_x23" equals="78.711875" epsilon="0.66" />
+    <Reference name="hop_y23" equals="-86.021875" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-79.76875" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-107.78125" epsilon="0.66" />
+    <Reference name="hop_x59" equals="-45.09" epsilon="0.66" />
+    <Reference name="hop_y59" equals="174.31375" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="32" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="27" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-27" mode="AMBIENT" time="10:27:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="44.750625" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="214.171875" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="81.025625" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="-108.3025" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="78.711875" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="-86.021875" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-79.76875" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-107.78125" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="-45.09" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="174.31375" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="27" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-28" mode="ACTIVE" time="10:28:28.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="44.34125" epsilon="0.66" />
+    <Reference name="hop_y0" equals="214.26625" epsilon="0.66" />
+    <Reference name="hop_x9" equals="81.643125" epsilon="0.66" />
+    <Reference name="hop_y9" equals="-108.56375" epsilon="0.66" />
+    <Reference name="hop_x23" equals="79.299375" epsilon="0.66" />
+    <Reference name="hop_y23" equals="-86.2825" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-61.4975" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-99.608125" epsilon="0.66" />
+    <Reference name="hop_x59" equals="-45.3775" epsilon="0.66" />
+    <Reference name="hop_y59" equals="174.234375" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="31" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="28" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-28" mode="AMBIENT" time="10:28:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="44.34125" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="214.26625" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="81.643125" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="-108.56375" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="79.299375" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="-86.2825" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-61.4975" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-99.608125" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="-45.3775" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="174.234375" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="28" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-29" mode="ACTIVE" time="10:29:29.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="42.765625" epsilon="0.66" />
+    <Reference name="hop_y0" equals="214.578125" epsilon="0.66" />
+    <Reference name="hop_x9" equals="80.001875" epsilon="0.66" />
+    <Reference name="hop_y9" equals="-107.84625" epsilon="0.66" />
+    <Reference name="hop_x23" equals="77.67375" epsilon="0.66" />
+    <Reference name="hop_y23" equals="-85.565" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-60.630625" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-99.26" epsilon="0.66" />
+    <Reference name="hop_x59" equals="-46.68625" epsilon="0.66" />
+    <Reference name="hop_y59" equals="173.90625" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="30" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="29" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-29" mode="AMBIENT" time="10:29:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="42.765625" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="214.578125" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="80.001875" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="-107.84625" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="77.67375" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="-85.565" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-60.630625" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-99.26" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="-46.68625" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="173.90625" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="29" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-30" mode="ACTIVE" time="10:30:30.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="37.7475" epsilon="0.66" />
+    <Reference name="hop_y0" equals="215.51625" epsilon="0.66" />
+    <Reference name="hop_x9" equals="80.426875" epsilon="0.66" />
+    <Reference name="hop_y9" equals="-107.993125" epsilon="0.66" />
+    <Reference name="hop_x23" equals="78.0175" epsilon="0.66" />
+    <Reference name="hop_y23" equals="-85.7125" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-53.840625" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-96.180625" epsilon="0.66" />
+    <Reference name="hop_x59" equals="-50.61125" epsilon="0.66" />
+    <Reference name="hop_y59" equals="170.48375" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="29" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="30" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-30" mode="AMBIENT" time="10:30:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="37.7475" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="215.51625" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="80.426875" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="-107.993125" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="78.0175" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="-85.7125" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-53.840625" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-96.180625" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="-50.61125" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="170.48375" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="30" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-31" mode="ACTIVE" time="10:31:31.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="37.97" epsilon="0.66" />
+    <Reference name="hop_y0" equals="215.48375" epsilon="0.66" />
+    <Reference name="hop_x9" equals="80.8725" epsilon="0.66" />
+    <Reference name="hop_y9" equals="-108.218125" epsilon="0.66" />
+    <Reference name="hop_x23" equals="78.52875" epsilon="0.66" />
+    <Reference name="hop_y23" equals="-85.936875" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-42.443125" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-91.1275" epsilon="0.66" />
+    <Reference name="hop_x59" equals="-50.451875" epsilon="0.66" />
+    <Reference name="hop_y59" equals="170.531875" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="28" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="31" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-31" mode="AMBIENT" time="10:31:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="37.97" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="215.48375" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="80.8725" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="-108.218125" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="78.52875" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="-85.936875" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-42.443125" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-91.1275" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="-50.451875" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="170.531875" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="31" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-32" mode="ACTIVE" time="10:32:32.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="38.42" epsilon="0.66" />
+    <Reference name="hop_y0" equals="215.40625" epsilon="0.66" />
+    <Reference name="hop_x9" equals="60.914375" epsilon="0.66" />
+    <Reference name="hop_y9" equals="-99.685" epsilon="0.66" />
+    <Reference name="hop_x23" equals="58.1975" epsilon="0.66" />
+    <Reference name="hop_y23" equals="-76.89375" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-61.774375" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-99.724375" epsilon="0.66" />
+    <Reference name="hop_x59" equals="-50.095" epsilon="0.66" />
+    <Reference name="hop_y59" equals="170.64" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="27" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="32" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-32" mode="AMBIENT" time="10:32:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="38.42" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="215.40625" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="60.914375" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="-99.685" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="58.1975" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="-76.89375" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-61.774375" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-99.724375" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="-50.095" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="170.64" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="32" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-33" mode="ACTIVE" time="10:33:33.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="40.158125" epsilon="0.66" />
+    <Reference name="hop_y0" equals="215.078125" epsilon="0.66" />
+    <Reference name="hop_x9" equals="80.23" epsilon="0.66" />
+    <Reference name="hop_y9" equals="-107.935625" epsilon="0.66" />
+    <Reference name="hop_x23" equals="77.88625" epsilon="0.66" />
+    <Reference name="hop_y23" equals="-85.654375" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-43.193125" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-91.47125" epsilon="0.66" />
+    <Reference name="hop_x59" equals="-48.716875" epsilon="0.66" />
+    <Reference name="hop_y59" equals="171.07875" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="26" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="33" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-33" mode="AMBIENT" time="10:33:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="40.158125" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="215.078125" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="80.23" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="-107.935625" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="77.88625" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="-85.654375" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-43.193125" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-91.47125" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="-48.716875" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="171.07875" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="33" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-34" mode="ACTIVE" time="10:34:34.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="44.575" epsilon="0.66" />
+    <Reference name="hop_y0" equals="214.21625" epsilon="0.66" />
+    <Reference name="hop_x9" equals="79.095" epsilon="0.66" />
+    <Reference name="hop_y9" equals="-107.484375" epsilon="0.66" />
+    <Reference name="hop_x23" equals="76.85625" epsilon="0.66" />
+    <Reference name="hop_y23" equals="-85.203125" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-41.5625" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-90.7775" epsilon="0.66" />
+    <Reference name="hop_x59" equals="-52.058125" epsilon="0.66" />
+    <Reference name="hop_y59" equals="170.30875" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="25" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="34" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-34" mode="AMBIENT" time="10:34:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="44.575" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="214.21625" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="79.095" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="-107.484375" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="76.85625" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="-85.203125" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-41.5625" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-90.7775" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="-52.058125" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="170.30875" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="34" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-35" mode="ACTIVE" time="10:35:35.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="54.7775" epsilon="0.66" />
+    <Reference name="hop_y0" equals="211.829375" epsilon="0.66" />
+    <Reference name="hop_x9" equals="62.046875" epsilon="0.66" />
+    <Reference name="hop_y9" equals="-99.851875" epsilon="0.66" />
+    <Reference name="hop_x23" equals="59.7175" epsilon="0.66" />
+    <Reference name="hop_y23" equals="-77.570625" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-43.603125" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-91.1125" epsilon="0.66" />
+    <Reference name="hop_x59" equals="-57.96625" epsilon="0.66" />
+    <Reference name="hop_y59" equals="169.7775" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="24" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="35" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-35" mode="AMBIENT" time="10:35:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="54.7775" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="211.829375" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="62.046875" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="-99.851875" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="59.7175" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="-77.570625" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-43.603125" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-91.1125" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="-57.96625" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="169.7775" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="35" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-36" mode="ACTIVE" time="10:36:36.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="49.605625" epsilon="0.66" />
+    <Reference name="hop_y0" equals="213.095" epsilon="0.66" />
+    <Reference name="hop_x9" equals="58.69875" epsilon="0.66" />
+    <Reference name="hop_y9" equals="-98.47375" epsilon="0.66" />
+    <Reference name="hop_x23" equals="56.585625" epsilon="0.66" />
+    <Reference name="hop_y23" equals="-76.176875" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-42.1525" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-91.13875" epsilon="0.66" />
+    <Reference name="hop_x59" equals="-58.8475" epsilon="0.66" />
+    <Reference name="hop_y59" equals="170.170625" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="23" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="36" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-36" mode="AMBIENT" time="10:36:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="49.605625" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="213.095" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="58.69875" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="-98.47375" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="56.585625" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="-76.176875" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-42.1525" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-91.13875" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="-58.8475" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="170.170625" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="36" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-37" mode="ACTIVE" time="10:37:37.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="50.29875" epsilon="0.66" />
+    <Reference name="hop_y0" equals="212.9375" epsilon="0.66" />
+    <Reference name="hop_x9" equals="41.990625" epsilon="0.66" />
+    <Reference name="hop_y9" equals="-90.925" epsilon="0.66" />
+    <Reference name="hop_x23" equals="39.6625" epsilon="0.66" />
+    <Reference name="hop_y23" equals="-68.64375" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-60.7" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-99.24875" epsilon="0.66" />
+    <Reference name="hop_x59" equals="-58.295625" epsilon="0.66" />
+    <Reference name="hop_y59" equals="170.375625" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="22" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="37" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-37" mode="AMBIENT" time="10:37:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="50.29875" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="212.9375" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="41.990625" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="-90.925" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="39.6625" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="-68.64375" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-60.7" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-99.24875" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="-58.295625" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="170.375625" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="37" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-38" mode="ACTIVE" time="10:38:38.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="54.10625" epsilon="0.66" />
+    <Reference name="hop_y0" equals="212.000625" epsilon="0.66" />
+    <Reference name="hop_x9" equals="60.063125" epsilon="0.66" />
+    <Reference name="hop_y9" equals="-101.311875" epsilon="0.66" />
+    <Reference name="hop_x23" equals="53.979375" epsilon="0.66" />
+    <Reference name="hop_y23" equals="-75.01375" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-42.47" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-91.134375" epsilon="0.66" />
+    <Reference name="hop_x59" equals="-62.67125" epsilon="0.66" />
+    <Reference name="hop_y59" equals="168.781875" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="21" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="38" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-38" mode="AMBIENT" time="10:38:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="54.10625" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="212.000625" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="60.063125" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="-101.311875" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="53.979375" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="-75.01375" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-42.47" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-91.134375" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="-62.67125" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="168.781875" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="38" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-39" mode="ACTIVE" time="10:39:39.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="53.719375" epsilon="0.66" />
+    <Reference name="hop_y0" equals="212.10875" epsilon="0.66" />
+    <Reference name="hop_x9" equals="61.733125" epsilon="0.66" />
+    <Reference name="hop_y9" equals="-99.718125" epsilon="0.66" />
+    <Reference name="hop_x23" equals="38.936875" epsilon="0.66" />
+    <Reference name="hop_y23" equals="-68.3275" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-40.625" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-90.375625" epsilon="0.66" />
+    <Reference name="hop_x59" equals="-63.07625" epsilon="0.66" />
+    <Reference name="hop_y59" equals="168.64125" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="20" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="39" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-39" mode="AMBIENT" time="10:39:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="53.719375" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="212.10875" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="61.733125" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="-99.718125" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="38.936875" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="-68.3275" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-40.625" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-90.375625" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="-63.07625" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="168.64125" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="39" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-40" mode="ACTIVE" time="10:40:40.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="58.496875" epsilon="0.66" />
+    <Reference name="hop_y0" equals="210.844375" epsilon="0.66" />
+    <Reference name="hop_x9" equals="59.8475" epsilon="0.66" />
+    <Reference name="hop_y9" equals="-98.923125" epsilon="0.66" />
+    <Reference name="hop_x23" equals="36.371875" epsilon="0.66" />
+    <Reference name="hop_y23" equals="-67.179375" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-40.4575" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-90.199375" epsilon="0.66" />
+    <Reference name="hop_x59" equals="-63.531875" epsilon="0.66" />
+    <Reference name="hop_y59" equals="168.686875" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="19" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="40" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-40" mode="AMBIENT" time="10:40:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="58.496875" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="210.844375" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="59.8475" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="-98.923125" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="36.371875" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="-67.179375" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-40.4575" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-90.199375" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="-63.531875" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="168.686875" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="40" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-41" mode="ACTIVE" time="10:41:41.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="66.109375" epsilon="0.66" />
+    <Reference name="hop_y0" equals="208.578125" epsilon="0.66" />
+    <Reference name="hop_x9" equals="43.193125" epsilon="0.66" />
+    <Reference name="hop_y9" equals="-91.455625" epsilon="0.66" />
+    <Reference name="hop_x23" equals="20.396875" epsilon="0.66" />
+    <Reference name="hop_y23" equals="-60.080625" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-38.634375" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-91.40875" epsilon="0.66" />
+    <Reference name="hop_x59" equals="-66.855625" epsilon="0.66" />
+    <Reference name="hop_y59" equals="168.76375" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="18" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="41" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-41" mode="AMBIENT" time="10:41:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="66.109375" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="208.578125" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="43.193125" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="-91.455625" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="20.396875" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="-60.080625" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-38.634375" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-91.40875" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="-66.855625" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="168.76375" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="41" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-42" mode="ACTIVE" time="10:42:42.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="65.03" epsilon="0.66" />
+    <Reference name="hop_y0" equals="208.906875" epsilon="0.66" />
+    <Reference name="hop_x9" equals="41.215" epsilon="0.66" />
+    <Reference name="hop_y9" equals="-90.576875" epsilon="0.66" />
+    <Reference name="hop_x23" equals="18.43375" epsilon="0.66" />
+    <Reference name="hop_y23" equals="-59.20125" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-40.643125" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-90.45375" epsilon="0.66" />
+    <Reference name="hop_x59" equals="-66.93875" epsilon="0.66" />
+    <Reference name="hop_y59" equals="167.17125" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="17" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="42" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-42" mode="AMBIENT" time="10:42:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="65.03" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="208.906875" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="41.215" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="-90.576875" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="18.43375" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="-59.20125" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-40.643125" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-90.45375" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="-66.93875" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="167.17125" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="42" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-43" mode="ACTIVE" time="10:43:43.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="64.343125" epsilon="0.66" />
+    <Reference name="hop_y0" equals="209.125" epsilon="0.66" />
+    <Reference name="hop_x9" equals="41.97125" epsilon="0.66" />
+    <Reference name="hop_y9" equals="-90.73375" epsilon="0.66" />
+    <Reference name="hop_x23" equals="10.93375" epsilon="0.66" />
+    <Reference name="hop_y23" equals="-55.86625" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-39.9175" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-90.018125" epsilon="0.66" />
+    <Reference name="hop_x59" equals="-67.515625" epsilon="0.66" />
+    <Reference name="hop_y59" equals="166.9375" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="16" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="43" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-43" mode="AMBIENT" time="10:43:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="64.343125" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="209.125" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="41.97125" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="-90.73375" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="10.93375" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="-55.86625" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-39.9175" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-90.018125" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="-67.515625" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="166.9375" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="43" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-44" mode="ACTIVE" time="10:44:44.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="60.905625" epsilon="0.66" />
+    <Reference name="hop_y0" equals="210.15625" epsilon="0.66" />
+    <Reference name="hop_x9" equals="55.593125" epsilon="0.66" />
+    <Reference name="hop_y9" equals="-75.735625" epsilon="0.66" />
+    <Reference name="hop_x23" equals="0" epsilon="0.66" />
+    <Reference name="hop_y23" equals="0" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-40.5925" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-92.934375" epsilon="0.66" />
+    <Reference name="hop_x59" equals="-68.204375" epsilon="0.66" />
+    <Reference name="hop_y59" equals="166.67125" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="15" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="44" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-44" mode="AMBIENT" time="10:44:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="60.905625" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="210.15625" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="55.593125" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="-75.735625" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="0" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="0" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-40.5925" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-92.934375" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="-68.204375" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="166.67125" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="44" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-45" mode="ACTIVE" time="10:45:45.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="61.781875" epsilon="0.66" />
+    <Reference name="hop_y0" equals="209.890625" epsilon="0.66" />
+    <Reference name="hop_x9" equals="53.855" epsilon="0.66" />
+    <Reference name="hop_y9" equals="-74.968125" epsilon="0.66" />
+    <Reference name="hop_x23" equals="-13.170625" epsilon="0.66" />
+    <Reference name="hop_y23" equals="117.04625" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-42.543125" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-91.435625" epsilon="0.66" />
+    <Reference name="hop_x59" equals="-69.18625" epsilon="0.66" />
+    <Reference name="hop_y59" equals="165.75125" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="14" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="45" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-45" mode="AMBIENT" time="10:45:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="61.781875" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="209.890625" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="53.855" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="-74.968125" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="-13.170625" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="117.04625" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-42.543125" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-91.435625" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="-69.18625" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="165.75125" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="45" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-46" mode="ACTIVE" time="10:46:46.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="66.046875" epsilon="0.66" />
+    <Reference name="hop_y0" equals="208.59375" epsilon="0.66" />
+    <Reference name="hop_x9" equals="39.088125" epsilon="0.66" />
+    <Reference name="hop_y9" equals="-68.388125" epsilon="0.66" />
+    <Reference name="hop_x23" equals="-10.64625" epsilon="0.66" />
+    <Reference name="hop_y23" equals="137.6775" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-40.42875" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-90.620625" epsilon="0.66" />
+    <Reference name="hop_x59" equals="-78.965625" epsilon="0.66" />
+    <Reference name="hop_y59" equals="160.203125" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="13" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="46" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-46" mode="AMBIENT" time="10:46:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="66.046875" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="208.59375" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="39.088125" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="-68.388125" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="-10.64625" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="137.6775" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-40.42875" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-90.620625" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="-78.965625" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="160.203125" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="46" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-47" mode="ACTIVE" time="10:47:47.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="67.48625" epsilon="0.66" />
+    <Reference name="hop_y0" equals="208.125" epsilon="0.66" />
+    <Reference name="hop_x9" equals="37.90625" epsilon="0.66" />
+    <Reference name="hop_y9" equals="-67.868125" epsilon="0.66" />
+    <Reference name="hop_x23" equals="-14.701875" epsilon="0.66" />
+    <Reference name="hop_y23" equals="142.953125" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-41.25625" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-89.541875" epsilon="0.66" />
+    <Reference name="hop_x59" equals="-84.18625" epsilon="0.66" />
+    <Reference name="hop_y59" equals="154.719375" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="12" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="47" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-47" mode="AMBIENT" time="10:47:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="67.48625" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="208.125" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="37.90625" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="-67.868125" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="-14.701875" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="142.953125" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-41.25625" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-89.541875" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="-84.18625" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="154.719375" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="47" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-48" mode="ACTIVE" time="10:48:48.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="65.419375" epsilon="0.66" />
+    <Reference name="hop_y0" equals="208.7975" epsilon="0.66" />
+    <Reference name="hop_x9" equals="34.348125" epsilon="0.66" />
+    <Reference name="hop_y9" equals="-66.293125" epsilon="0.66" />
+    <Reference name="hop_x23" equals="-16.110625" epsilon="0.66" />
+    <Reference name="hop_y23" equals="142.796875" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-36.24625" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-67.131875" epsilon="0.66" />
+    <Reference name="hop_x59" equals="-85.72" epsilon="0.66" />
+    <Reference name="hop_y59" equals="153.874375" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="11" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="48" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-48" mode="AMBIENT" time="10:48:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="65.419375" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="208.7975" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="34.348125" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="-66.293125" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="-16.110625" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="142.796875" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-36.24625" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-67.131875" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="-85.72" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="153.874375" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="48" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-49" mode="ACTIVE" time="10:49:49.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="66.28375" epsilon="0.66" />
+    <Reference name="hop_y0" equals="208.515" epsilon="0.66" />
+    <Reference name="hop_x9" equals="11.888125" epsilon="0.66" />
+    <Reference name="hop_y9" equals="-56.28375" epsilon="0.66" />
+    <Reference name="hop_x23" equals="-15.498125" epsilon="0.66" />
+    <Reference name="hop_y23" equals="142.875" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-35.1025" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-66.616875" epsilon="0.66" />
+    <Reference name="hop_x59" equals="-85.07625" epsilon="0.66" />
+    <Reference name="hop_y59" equals="154.235" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="10" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="49" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-49" mode="AMBIENT" time="10:49:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="66.28375" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="208.515" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="11.888125" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="-56.28375" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="-15.498125" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="142.875" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-35.1025" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-66.616875" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="-85.07625" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="154.235" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="49" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-50" mode="ACTIVE" time="10:50:50.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="65.498125" epsilon="0.66" />
+    <Reference name="hop_y0" equals="208.76625" epsilon="0.66" />
+    <Reference name="hop_x9" equals="0" epsilon="0.66" />
+    <Reference name="hop_y9" equals="0" epsilon="0.66" />
+    <Reference name="hop_x23" equals="-16.048125" epsilon="0.66" />
+    <Reference name="hop_y23" equals="142.8125" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-31.675625" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-65.09875" epsilon="0.66" />
+    <Reference name="hop_x59" equals="-85.658125" epsilon="0.66" />
+    <Reference name="hop_y59" equals="153.905625" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="9" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="50" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-50" mode="AMBIENT" time="10:50:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="65.498125" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="208.76625" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="0" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="0" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="-16.048125" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="142.8125" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-31.675625" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-65.09875" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="-85.658125" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="153.905625" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="50" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-51" mode="ACTIVE" time="10:51:51.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="67.5975" epsilon="0.66" />
+    <Reference name="hop_y0" equals="208.0925" epsilon="0.66" />
+    <Reference name="hop_x9" equals="-67.0925" epsilon="0.66" />
+    <Reference name="hop_y9" equals="143.470625" epsilon="0.66" />
+    <Reference name="hop_x23" equals="-14.60625" epsilon="0.66" />
+    <Reference name="hop_y23" equals="142.969375" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-18.273125" epsilon="0.66" />
+    <Reference name="hop_y48" equals="-59.121875" epsilon="0.66" />
+    <Reference name="hop_x59" equals="-85.091875" epsilon="0.66" />
+    <Reference name="hop_y59" equals="156.784375" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="8" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="51" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-51" mode="AMBIENT" time="10:51:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="67.5975" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="208.0925" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="-67.0925" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="143.470625" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="-14.60625" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="142.969375" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-18.273125" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="-59.121875" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="-85.091875" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="156.784375" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="51" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-52" mode="ACTIVE" time="10:52:52.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="67.215625" epsilon="0.66" />
+    <Reference name="hop_y0" equals="208.219375" epsilon="0.66" />
+    <Reference name="hop_x9" equals="-67.391875" epsilon="0.66" />
+    <Reference name="hop_y9" equals="143.343125" epsilon="0.66" />
+    <Reference name="hop_x23" equals="-14.876875" epsilon="0.66" />
+    <Reference name="hop_y23" equals="142.968125" epsilon="0.66" />
+    <Reference name="hop_x48" equals="0" epsilon="0.66" />
+    <Reference name="hop_y48" equals="0" epsilon="0.66" />
+    <Reference name="hop_x59" equals="-85.408125" epsilon="0.66" />
+    <Reference name="hop_y59" equals="156.639375" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="7" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="52" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-52" mode="AMBIENT" time="10:52:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="67.215625" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="208.219375" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="-67.391875" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="143.343125" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="-14.876875" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="142.968125" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="0" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="0" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="-85.408125" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="156.639375" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="52" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-53" mode="ACTIVE" time="10:53:53.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="74.55125" epsilon="0.66" />
+    <Reference name="hop_y0" equals="205.701875" epsilon="0.66" />
+    <Reference name="hop_x9" equals="-69.89125" epsilon="0.66" />
+    <Reference name="hop_y9" equals="142.124375" epsilon="0.66" />
+    <Reference name="hop_x23" equals="-14.7775" epsilon="0.66" />
+    <Reference name="hop_y23" equals="148.394375" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-21.65375" epsilon="0.66" />
+    <Reference name="hop_y48" equals="116.91" epsilon="0.66" />
+    <Reference name="hop_x59" equals="-88.1725" epsilon="0.66" />
+    <Reference name="hop_y59" equals="155.061875" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="6" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="53" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-53" mode="AMBIENT" time="10:53:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="74.55125" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="205.701875" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="-69.89125" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="142.124375" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="-14.7775" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="148.394375" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-21.65375" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="116.91" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="-88.1725" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="155.061875" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="53" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-54" mode="ACTIVE" time="10:54:54.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="76.25125" epsilon="0.66" />
+    <Reference name="hop_y0" equals="205.0775" epsilon="0.66" />
+    <Reference name="hop_x9" equals="-71.36" epsilon="0.66" />
+    <Reference name="hop_y9" equals="140.28125" epsilon="0.66" />
+    <Reference name="hop_x23" equals="-15.843125" epsilon="0.66" />
+    <Reference name="hop_y23" equals="161.046875" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-53.140625" epsilon="0.66" />
+    <Reference name="hop_y48" equals="127.265625" epsilon="0.66" />
+    <Reference name="hop_x59" equals="-88.203125" epsilon="0.66" />
+    <Reference name="hop_y59" equals="155.0475" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="5" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="54" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-54" mode="AMBIENT" time="10:54:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="76.25125" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="205.0775" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="-71.36" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="140.28125" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="-15.843125" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="161.046875" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-53.140625" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="127.265625" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="-88.203125" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="155.0475" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="54" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-55" mode="ACTIVE" time="10:55:55.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="78.129375" epsilon="0.66" />
+    <Reference name="hop_y0" equals="204.37375" epsilon="0.66" />
+    <Reference name="hop_x9" equals="-68.69625" epsilon="0.66" />
+    <Reference name="hop_y9" equals="143.87" epsilon="0.66" />
+    <Reference name="hop_x23" equals="-14.356875" epsilon="0.66" />
+    <Reference name="hop_y23" equals="161.203125" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-50.200625" epsilon="0.66" />
+    <Reference name="hop_y48" equals="131.23875" epsilon="0.66" />
+    <Reference name="hop_x59" equals="-86.905" epsilon="0.66" />
+    <Reference name="hop_y59" equals="156.908125" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="4" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="55" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-55" mode="AMBIENT" time="10:55:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="78.129375" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="204.37375" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="-68.69625" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="143.87" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="-14.356875" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="161.203125" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-50.200625" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="131.23875" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="-86.905" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="156.908125" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="55" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-56" mode="ACTIVE" time="10:56:56.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="77.48375" epsilon="0.66" />
+    <Reference name="hop_y0" equals="204.625" epsilon="0.66" />
+    <Reference name="hop_x9" equals="-68.8125" epsilon="0.66" />
+    <Reference name="hop_y9" equals="144.8125" epsilon="0.66" />
+    <Reference name="hop_x23" equals="-14.875625" epsilon="0.66" />
+    <Reference name="hop_y23" equals="161.343125" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-50.296875" epsilon="0.66" />
+    <Reference name="hop_y48" equals="132.20375" epsilon="0.66" />
+    <Reference name="hop_x59" equals="-87.313125" epsilon="0.66" />
+    <Reference name="hop_y59" equals="157.436875" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="3" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="56" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-56" mode="AMBIENT" time="10:56:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="77.48375" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="204.625" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="-68.8125" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="144.8125" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="-14.875625" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="161.343125" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-50.296875" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="132.20375" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="-87.313125" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="157.436875" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="56" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-57" mode="ACTIVE" time="10:57:57.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="77.845625" epsilon="0.66" />
+    <Reference name="hop_y0" equals="204.48375" epsilon="0.66" />
+    <Reference name="hop_x9" equals="-68.60875" epsilon="0.66" />
+    <Reference name="hop_y9" equals="144.921875" epsilon="0.66" />
+    <Reference name="hop_x23" equals="-14.608125" epsilon="0.66" />
+    <Reference name="hop_y23" equals="161.328125" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-50.124375" epsilon="0.66" />
+    <Reference name="hop_y48" equals="132.281875" epsilon="0.66" />
+    <Reference name="hop_x59" equals="-87.093125" epsilon="0.66" />
+    <Reference name="hop_y59" equals="157.563125" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="2" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="57" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-57" mode="AMBIENT" time="10:57:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="77.845625" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="204.48375" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="-68.60875" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="144.921875" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="-14.608125" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="161.328125" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-50.124375" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="132.281875" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="-87.093125" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="157.563125" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="57" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-58" mode="ACTIVE" time="10:58:58.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="77.639375" epsilon="0.66" />
+    <Reference name="hop_y0" equals="204.563125" epsilon="0.66" />
+    <Reference name="hop_x9" equals="-68.765625" epsilon="0.66" />
+    <Reference name="hop_y9" equals="145.093125" epsilon="0.66" />
+    <Reference name="hop_x23" equals="-14.735625" epsilon="0.66" />
+    <Reference name="hop_y23" equals="161.328125" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-50.25" epsilon="0.66" />
+    <Reference name="hop_y48" equals="132.499375" epsilon="0.66" />
+    <Reference name="hop_x59" equals="-87.5" epsilon="0.66" />
+    <Reference name="hop_y59" equals="157.34375" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="1" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="58" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-58" mode="AMBIENT" time="10:58:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="77.639375" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="204.563125" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="-68.765625" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="145.093125" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="-14.735625" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="161.328125" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-50.25" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="132.499375" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="-87.5" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="157.34375" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="58" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="active-59" mode="ACTIVE" time="10:59:59.480" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="1" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="0" />
+    <Reference name="hop_x0" equals="79.270625" epsilon="0.66" />
+    <Reference name="hop_y0" equals="203.935625" epsilon="0.66" />
+    <Reference name="hop_x9" equals="-67.623125" epsilon="0.66" />
+    <Reference name="hop_y9" equals="145.705" epsilon="0.66" />
+    <Reference name="hop_x23" equals="-13.45" epsilon="0.66" />
+    <Reference name="hop_y23" equals="161.436875" epsilon="0.66" />
+    <Reference name="hop_x48" equals="-49.231875" epsilon="0.66" />
+    <Reference name="hop_y48" equals="132.955" epsilon="0.66" />
+    <Reference name="hop_x59" equals="-86.3425" epsilon="0.66" />
+    <Reference name="hop_y59" equals="158.000625" epsilon="0.66" />
+    <Visible id="supply" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='supply']/PartDraw" count="0" />
+    <Visible id="arrived" select="//Group[starts-with(@name,'ActiveBall_')]/Condition/Compare[@expression='arrived']/PartDraw" count="59" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'ActiveBall_')]" count="60" />
+  </Scenario>
+  <Scenario id="ambient-59" mode="AMBIENT" time="10:59:00" date="2026-12-29" zone="Asia/Almaty">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible id="Active" select="//Group[@name='Active']" count="0" />
+    <Visible id="Ambient" select="//Group[@name='Ambient']" count="1" />
+    <Reference name="hopa_x0" equals="79.270625" epsilon="1e-05" />
+    <Reference name="hopa_y0" equals="203.935625" epsilon="1e-05" />
+    <Reference name="hopa_x9" equals="-67.623125" epsilon="1e-05" />
+    <Reference name="hopa_y9" equals="145.705" epsilon="1e-05" />
+    <Reference name="hopa_x23" equals="-13.45" epsilon="1e-05" />
+    <Reference name="hopa_y23" equals="161.436875" epsilon="1e-05" />
+    <Reference name="hopa_x48" equals="-49.231875" epsilon="1e-05" />
+    <Reference name="hopa_y48" equals="132.955" epsilon="1e-05" />
+    <Reference name="hopa_x59" equals="-86.3425" epsilon="1e-05" />
+    <Reference name="hopa_y59" equals="158.000625" epsilon="1e-05" />
+    <Visible id="elapsed" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='elapsed']/PartDraw" count="59" />
+    <Visible id="current" select="//Group[starts-with(@name,'AmbientBall_')]/Condition/Compare[@expression='current']/PartDraw" count="1" />
+    <Visible id="sixty-balls" select="//Group[starts-with(@name,'AmbientBall_')]" count="60" />
+  </Scenario>
+</WffContract>

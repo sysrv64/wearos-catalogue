@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="app_name">Floret</string>
+  <string name="spoken_time">%1$s:%2$s</string>
+  <string name="setting_palette">Цветовая палитра</string>
+  <string name="palette_original">Роза и абрикос</string>
+  <string name="palette_p1">Ледник</string>
+  <string name="palette_p2">Луг</string>
+  <string name="setting_motion">Движение</string>
+  <string name="motion_animated">Анимация</string>
+  <string name="motion_still">Неподвижно</string>
+  <string name="slot_center">Данные в центре</string>
+  <string name="slot_top">Данные сверху</string>
+  <string name="slot_bottom">Данные снизу</string>
+  <string name="palette_extra_palette_orchid">Орхидея и мёд</string>
+  <string name="palette_extra_palette_teal">Бирюза и ирис</string>
+  <string name="palette_extra_palette_custom_accents">Свои акценты</string>
+  <string name="accent_palette_label">Свои акценты</string>
+  <string name="accent_palette_original">Авторские цвета</string>
+  <string name="accent_palette_moonglow">Лунное сияние</string>
+  <string name="accent_palette_ice">Ледяной голубой</string>
+  <string name="accent_palette_iris">Ирис</string>
+  <string name="accent_palette_spring">Весна</string>
+</resources>

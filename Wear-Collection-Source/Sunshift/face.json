@@ -1,0 +1,350 @@
+{
+  "schema_version": 1,
+  "id": "sunshift",
+  "name": "Sunshift",
+  "kind": "watchface",
+  "idea": "Reverse the sundial. The hands tell the time and their shadows reveal the direction of the sun.",
+  "description": "A solar-lit analog face using a labelled selectable reference city. Automatic mode chooses a known representative IANA city, not GPS.",
+  "summary": "Sundial-inspired analog hands and projected shadows track an estimated solar direction for a selected reference city.",
+  "how_to_read": "Read local watch time; solar elevation and sunset are approximate and explicitly refer to the selected city. Choose a city if automatic mode cannot identify one.",
+  "motion": "Sunlight and projected soft shadows use calculated solar azimuth and elevation. Each hand moves independently in device-local time; at night light/shadows are hidden.",
+  "aod": "Original muted outlined batons, sparse dark-blue ticks, solar/sunset pictograms, date and low-ink pin ring. No sunlight, seconds or shadows.",
+  "files": {
+    "source": "source/generate.py",
+    "watchface": "res/raw/watchface.xml",
+    "guide": "README.md",
+    "readme": "README.md",
+    "manifest": "AndroidManifest.xml",
+    "geometry_reference": "source/original-concept.cpp",
+    "materials": "source/materials.py",
+    "picker_preview": "res/drawable-nodpi/preview.png",
+    "asset_generator": "generate-assets.py",
+    "generated_asset_manifest": "generated-assets.json",
+    "region_source": "source/region_upgrade.py",
+    "semantic_contract": "source/region-contract.xml"
+  },
+  "concept_number": 12,
+  "development": {
+    "edit": "Edit source/generate.py or the declarative WFF XML. Read the project README for dependencies and resource regeneration.",
+    "command_from_root": "cd Sunshift && python3 source/generate.py .",
+    "next_step": "After changing the source, rebuild Sunshift with the collection build.py and validate on a watch.",
+    "test": "Compare the two active palettes at 9.65 seconds. Verify that shadows point away from the sun and that the display stays still after 11.5 seconds."
+  },
+  "references": [
+    "https://gml.noaa.gov/grad/solcalc/solareqns.PDF",
+    "https://www.samsung.com/us/watches/galaxy-watch9/"
+  ],
+  "original_concept": "Reverse the sundial. The hands tell the time and their shadows reveal the direction of the sun.",
+  "implementation": {
+    "format": "WFF 4 / API 36",
+    "description": "Source-faithful revision: original procedural C++ material equations reproduced as separated rotating 960px day/night dial textures, warm halo/refraction rays/glass rim, soft independently projected SDF shadows, exact hour (127..193) and minute (28..197) capsule geometry, beveled surfaces, original solar and sunset pictograms, seconds counterweight and hollow AOD capsules. Selectable authored palettes, default north-bottom and optional north-top. This is not compass-driven. Solar altitude, azimuth and estimated sunset use the selected labelled reference city. Auto uses a representative known IANA timezone, not GPS; unknown timezones show no solar estimate. Hands/date stay device-local.",
+    "preview": "Host-rendered proofs compositing the same actual WFF resource layers and geometry at 960px/480px. Comparison includes original concept, prior WFF and current revision; no watch capture.",
+    "runtime_verification": "No physical device or emulator tested.",
+    "locale": "Intentional English/Gregorian dial labels and numeric formatting (en_US), independent of device language; device-local time and date remain live.",
+    "visual_revision": "Source-faithful revision: original procedural C++ material equations reproduced as separated rotating 960px day/night dial textures, warm halo/refraction rays/glass rim, soft independently projected SDF shadows, exact hour (127..193) and minute (28..197) capsule geometry, beveled surfaces, original solar and sunset pictograms, seconds counterweight and hollow AOD capsules. Selectable authored palettes, default north-bottom and optional north-top. This is not compass-driven. Solar altitude, azimuth and estimated sunset use the selected labelled reference city. Auto uses a representative known IANA timezone, not GPS; unknown timezones show no solar estimate. Hands/date stay device-local.",
+    "revision": 4,
+    "customization": [
+      {
+        "id": "palette",
+        "label": "Palette",
+        "default": "dark",
+        "choices": {
+          "dark": "Midnight blue",
+          "light": "Ice",
+          "graphite": "Graphite",
+          "sandstone": "Sandstone"
+        }
+      },
+      {
+        "id": "orientation",
+        "label": "Dial orientation",
+        "default": "south",
+        "choices": {
+          "south": "North at bottom",
+          "north": "North at top"
+        }
+      },
+      {
+        "id": "seconds",
+        "label": "Seconds hand",
+        "default": "seconds_on",
+        "choices": {
+          "seconds_on": "Show seconds",
+          "seconds_off": "Hide seconds"
+        }
+      },
+      {
+        "id": "solar_readouts",
+        "label": "Solar readouts",
+        "default": "readouts_on",
+        "choices": {
+          "readouts_on": "Show altitude and sunset",
+          "readouts_off": "Hide altitude and sunset (date and solar lighting remain)"
+        }
+      }
+    ],
+    "customization_validation": "Native WFF4 ListConfiguration with actual referenced branches and live data; default active/AOD host proof pixel-identical to revision 2. Alternate proofs are host-side, not device captures.",
+    "complications": [
+      {
+        "slot_id": 1,
+        "label": "Optional data",
+        "default": "EMPTY",
+        "supported_types": [
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "bounds": "top edge outside normal hand sweep",
+        "ambient": "hidden, preserving original low-ink AOD",
+        "source": "Selectable installed Wear OS complication providers; actual provider text/icon (generic monitoring fallback when image absent); ranged value displays provider text or numeric value without invented units; system font supports multilingual provider data."
+      }
+    ],
+    "provider_proof_note": "Host-only visual fixture using a sample provider value of 72%; not real sensor or device data."
+  },
+  "concept_reference": {
+    "idea": "Reverse the sundial. The hands tell the time and their shadows reveal the direction of the sun.",
+    "description": "A simulated turn of a level wrist moves the light around a layered dial. The solar calculation uses Almaty on 28 December 2026 and an ideal horizon. An N on the rim marks true north.",
+    "how_to_read": "The short floating baton marks hours, the long baton marks minutes and the orange hand counts seconds. The left value is solar elevation in degrees. The date is on the right and estimated sunset is below.",
+    "motion": "The light and north marker follow the simulated heading. Each hand casts a shadow from its own height. The projection grows longer at lower solar elevations.",
+    "aod": "The face fades to black. Outlined hour and minute hands, hour ticks, date, solar elevation and sunset remain. The compass, moving light and seconds hand disappear."
+  },
+  "original_brief": {
+    "idea": "Reverse the sundial. The hands tell the time and their shadows reveal the direction of the sun.",
+    "description": "A simulated turn of a level wrist moves the light around a layered dial. The solar calculation uses Almaty on 28 December 2026 and an ideal horizon. An N on the rim marks true north.",
+    "how_to_read": "The short floating baton marks hours, the long baton marks minutes and the orange hand counts seconds. The left value is solar elevation in degrees. The date is on the right and estimated sunset is below.",
+    "motion": "The light and north marker follow the simulated heading. Each hand casts a shadow from its own height. The projection grows longer at lower solar elevations.",
+    "aod": "The face fades to black. Outlined hour and minute hands, hour ticks, date, solar elevation and sunset remain. The compass, moving light and seconds hand disappear.",
+    "development": {
+      "edit": "Change the Sun constructor for location and day, heading() for orientation, Labels::build for the readouts and Frame::draw for materials and shadows.",
+      "command_from_root": "bash Ideas/12-Sunshift/source/render.sh --video",
+      "next_step": "Supply date, local offset and heading at runtime. Add a fallback when the sun is below the horizon or a heading is unavailable.",
+      "test": "Compare the two active palettes at 9.65 seconds. Verify that shadows point away from the sun and that the display stays still after 11.5 seconds."
+    },
+    "references": [
+      "https://gml.noaa.gov/grad/solcalc/solareqns.PDF",
+      "https://www.samsung.com/us/watches/galaxy-watch9/"
+    ],
+    "demo": {
+      "from": "10:09:53",
+      "to": "10:10:04",
+      "fps": 60,
+      "duration_seconds": 13,
+      "date": "2026-12-28",
+      "location": "Almaty, Kazakhstan",
+      "palettes": [
+        "Midnight blue",
+        "Ice",
+        "Graphite",
+        "Sandstone"
+      ]
+    }
+  },
+  "package_id": "studio.sysrv.quartet.sunshift",
+  "platform": {
+    "format": "WFF 4",
+    "min_sdk": 36,
+    "target_sdk": 36,
+    "distribution": "Test-signed resource-only APK",
+    "version_code": 5,
+    "version_name": "1.3.1"
+  },
+  "preview_note": "The supplied PNGs are source-derived render proofs with fixture data, not screenshots from a physical watch.",
+  "revision": "1.3 — native palettes, editor customization and live data slots",
+  "editor": {
+    "native_watch_face_editor": true,
+    "settings": [
+      {
+        "id": "palette",
+        "label": "Palette",
+        "type": "ListConfiguration",
+        "default": "dark",
+        "options": [
+          {
+            "id": "dark",
+            "label": "Midnight blue"
+          },
+          {
+            "id": "light",
+            "label": "Ice"
+          },
+          {
+            "id": "graphite",
+            "label": "Graphite"
+          },
+          {
+            "id": "sandstone",
+            "label": "Sandstone"
+          },
+          {
+            "id": "violet",
+            "label": "Violet dusk"
+          },
+          {
+            "id": "forest",
+            "label": "Forest dawn"
+          }
+        ]
+      },
+      {
+        "id": "orientation",
+        "label": "Dial orientation",
+        "type": "ListConfiguration",
+        "default": "south",
+        "options": [
+          {
+            "id": "south",
+            "label": "North at bottom"
+          },
+          {
+            "id": "north",
+            "label": "North at top"
+          }
+        ]
+      },
+      {
+        "id": "seconds",
+        "label": "Seconds hand",
+        "type": "ListConfiguration",
+        "default": "seconds_on",
+        "options": [
+          {
+            "id": "seconds_on",
+            "label": "Show seconds"
+          },
+          {
+            "id": "seconds_off",
+            "label": "Hide seconds"
+          }
+        ]
+      },
+      {
+        "id": "solar_readouts",
+        "label": "Solar readouts",
+        "type": "ListConfiguration",
+        "default": "readouts_on",
+        "options": [
+          {
+            "id": "readouts_on",
+            "label": "Show altitude and sunset"
+          },
+          {
+            "id": "readouts_off",
+            "label": "Hide altitude and sunset"
+          }
+        ]
+      },
+      {
+        "id": "solar_location",
+        "label": "Solar reference city",
+        "type": "ListConfiguration",
+        "default": "auto",
+        "options": [
+          {
+            "id": "auto",
+            "label": "Automatic reference city"
+          },
+          {
+            "id": "none",
+            "label": "No solar location"
+          },
+          {
+            "id": "london",
+            "label": "London"
+          },
+          {
+            "id": "berlin",
+            "label": "Berlin"
+          },
+          {
+            "id": "new_york",
+            "label": "New York"
+          },
+          {
+            "id": "los_angeles",
+            "label": "Los Angeles"
+          },
+          {
+            "id": "almaty",
+            "label": "Almaty"
+          },
+          {
+            "id": "dubai",
+            "label": "Dubai"
+          },
+          {
+            "id": "delhi",
+            "label": "Delhi"
+          },
+          {
+            "id": "tokyo",
+            "label": "Tokyo"
+          },
+          {
+            "id": "sydney",
+            "label": "Sydney"
+          },
+          {
+            "id": "cape_town",
+            "label": "Cape Town"
+          },
+          {
+            "id": "sao_paulo",
+            "label": "São Paulo"
+          },
+          {
+            "id": "reykjavik",
+            "label": "Reykjavik"
+          }
+        ]
+      }
+    ],
+    "complication_slots": [
+      {
+        "slot_id": "1",
+        "label": "Optional data",
+        "supported_types": [
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "184",
+          "y": "4",
+          "width": "112",
+          "height": "26"
+        },
+        "bounds": {
+          "type": "BoundingRoundBox",
+          "x": "0",
+          "y": "0",
+          "width": "112",
+          "height": "26",
+          "cornerRadius": "13.0"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      }
+    ]
+  },
+  "data_sources": {
+    "provider_selection": "Wear OS native editor complication provider selection; availability depends on device and installed providers.",
+    "sample_values": "Software proof fixture only; runtime never fabricates provider readings."
+  },
+  "distribution": "Buildable source tree; APK and authored render proofs are provided separately.",
+  "original_work_license": "GPL-3.0-or-later",
+  "third_party_licenses": "See ../../Licenses/README.md",
+  "palette_upgrade": {
+    "authored_palette_options": 14,
+    "native_role_bindings": 0,
+    "native_control": null,
+    "native_roles": [],
+    "custom_mode": false,
+    "artwork_mode": "Authored native HSB/color variants; no added raster copies or inferred RGB editing."
+  },
+  "author": "kerneldroid (sysrv64)"
+}

@@ -1,0 +1,13 @@
+{
+  "name":"two-dials",
+  "version":"1.0.0",
+  "private":true,
+  "scripts":{
+    "test":"node test.cjs",
+    "stills":"node export.cjs Capstan && node export.cjs Raster",
+    "movies":"node export.cjs Capstan --video && node export.cjs Raster --video",
+    "html":"node preview.cjs",
+    "build":"npm test && npm run stills && npm run html"
+  },
+  "dependencies":{"@napi-rs/canvas":"0.1.100"}
+}

@@ -1,0 +1,99 @@
+Wear Quartet 1.0 — acknowledgements and third-party terms
+
+Daylight, Sling, Folio and Orbit are independent watch faces inspired by the
+Pixel Watch references supplied for this project and Material 3 Expressive.
+The layouts, vector symbols and implementation were created for this project.
+No Pixel Watch APK resources, Google watch-face code, photos or brand logos
+are included. Google, Google Sans, Google Sans Flex, Wear OS and Pixel Watch
+are trademarks of Google LLC. No endorsement or affiliation is implied.
+
+Fonts
+Copyright 2015 The Google Sans Flex Authors (https://github.com/googlefonts/googlesans-flex)
+Google Sans Flex source distribution
+https://github.com/google/fonts/tree/main/ofl/googlesansflex
+The original variable font, renamed static Quartet subsets (Soft, Clock,
+Lower, Tiny and Night) and derived outline data are covered by the SIL
+Open Font License 1.1. Changes include axis selection, subsetting,
+internal family renaming and conversion of glyphs to outline paths.
+The full original license and trademark notice accompany this package.
+
+Solar calculations
+Daylight implements equations published by the NOAA Global Monitoring
+Laboratory, General Solar Position Calculations.
+https://gml.noaa.gov/grad/solcalc/solareqns.PDF
+The implementation uses a local date at noon, rounded city coordinates,
+a 90.833 degree zenith and a constant UTC offset for each calculation.
+No NOAA software, mapping data or web service is included.
+
+Tools used during development, not shipped as executables or dependencies
+in the watch apps
+  Android SDK Build Tools, Android SDK Platform and Wear OS WFF tooling
+  https://developer.android.com/tools and https://github.com/google/watchface
+  The WFF validator and memory evaluator project uses Apache-2.0.
+  Node.js https://nodejs.org (MIT and bundled third-party notices)
+  @resvg/resvg-js 2.6.2 https://github.com/yisibl/resvg-js (MPL-2.0)
+  Python https://www.python.org (PSF License)
+  FontTools https://github.com/fonttools/fonttools (MIT)
+  OpenJDK https://openjdk.org (GPL-2.0 with Classpath Exception)
+  Prettier https://prettier.io (MIT)
+No public license is selected here for the original project code and artwork.
+The third-party licenses apply to their respective materials.
+
+Additional concept assets · 06–08
+
+06 Mitosis uses Google Sans Flex outline subsets under the SIL OFL 1.1
+described above. See licenses/OFL.txt and licenses/TRADEMARKS.md.
+
+07 Downlink includes outline subsets of VT323 and IBM Plex Mono.
+Copyright 2011, The VT323 Project Authors (peter.hull@oikoi.com)
+Copyright © 2017 IBM Corp. with Reserved Font Name "Plex"
+The full SIL OFL 1.1 notices are in Ideas/07-Downlink/source/licenses/.
+https://fonts.google.com/specimen/VT323
+https://fonts.google.com/specimen/IBM+Plex+Mono
+Made with Natural Earth. Public domain 1:110m land polygons.
+https://www.naturalearthdata.com/
+https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_110m_land.geojson
+
+08 PLI includes outline subsets of Bodoni Moda and Inter.
+Copyright 2020 The Bodoni Moda Project Authors
+Copyright 2020 The Inter Project Authors
+The full SIL OFL 1.1 notices are in Ideas/08-Pli/source/licenses/.
+https://github.com/indestructible-type/Bodoni
+https://github.com/rsms/inter
+
+These font paths are subsets converted with FontTools. Each remains under
+its respective SIL Open Font License. The two video workflows use local
+g++, FFmpeg and libx264 installations. Tool binaries are excluded.
+https://gcc.gnu.org/ · https://ffmpeg.org/ · https://www.videolan.org/developers/x264.html
+
+Additional concept assets · 09–10
+
+09 Nodal includes IBM Plex Sans Regular digit outlines.
+Copyright © 2017 IBM Corp. with Reserved Font Name "Plex"
+https://github.com/IBM/plex
+SIL OFL 1.1 text in Ideas/09-Nodal/source/licenses/ibm-plex-sans-OFL.txt
+
+10 Flux includes Inter Bold digit outlines.
+Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)
+SIL OFL 1.1 text in Ideas/10-Flux/source/licenses/inter-OFL.txt
+
+The outline subsets were converted with FontTools. Render scripts use the
+local resvg-js, GNU C++, OpenMP, ImageMagick and FFmpeg installations.
+https://imagemagick.org/
+The guides link the scientific demonstrations that inspired the concepts.
+The animations use original procedural artwork.
+
+Additional concept assets · 11–12
+
+11 Ghost Lap and 12 Sunshift include small subsets of DM Sans Bold
+converted to outline paths. Each source contains the SIL OFL 1.1 text.
+Copyright 2014 The DM Sans Project Authors
+https://github.com/googlefonts/dm-fonts
+Ghost Lap uses sharp 0.35.6 (Apache-2.0) and Node.js. Sunshift uses
+GNU C++ and OpenMP. The render scripts invoke local tools. No dependency
+binaries are included with these concepts.
+https://sharp.pixelplumbing.com/
+
+Galaxy Watch and Samsung are trademarks of Samsung Electronics Co., Ltd.
+These independent designs reference the Galaxy Watch visual style.
+No affiliation or endorsement is implied.

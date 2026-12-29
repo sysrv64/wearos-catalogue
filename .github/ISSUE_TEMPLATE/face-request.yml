@@ -1,0 +1,21 @@
+name: Design or feature suggestion
+description: Suggest a new original watch face or an enhancement to an existing design.
+title: "[Idea]: "
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Idea
+      description: Describe the reading gesture, appearance, motion or practical problem.
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References and attribution
+      description: Link inspiration where relevant. Do not submit copyrighted vendor assets without permission.
+  - type: textarea
+    id: compatibility
+    attributes:
+      label: Compatibility and customization
+      description: Ambient behavior, preferred data sources, palettes and any WFF-version constraints.

@@ -1,0 +1,3187 @@
+<?xml version='1.0' encoding='utf-8'?>
+<WatchFace width="480" height="480">
+  <Metadata key="CLOCK_TYPE" value="ANALOG" />
+  <Metadata key="PREVIEW_TIME" value="10:10:03" />
+  <UserConfigurations>
+    <ListConfiguration id="palette" displayName="palette" defaultValue="dark">
+      <ListOption id="dark" displayName="dark" />
+      <ListOption id="light" displayName="light" />
+      <ListOption id="graphite" displayName="graphite" />
+      <ListOption id="sandstone" displayName="sandstone" />
+      <ListOption id="violet" displayName="palette_extra_palette_violet" />
+      <ListOption id="forest" displayName="palette_extra_palette_forest" />
+    </ListConfiguration>
+    <ListConfiguration id="orientation" displayName="orientation" defaultValue="south">
+      <ListOption id="south" displayName="south" />
+      <ListOption id="north" displayName="north" />
+    </ListConfiguration>
+    <ListConfiguration id="seconds" displayName="seconds" defaultValue="seconds_on">
+      <ListOption id="seconds_on" displayName="seconds_on" />
+      <ListOption id="seconds_off" displayName="seconds_off" />
+    </ListConfiguration>
+    <ListConfiguration id="solar_readouts" displayName="solar_readouts" defaultValue="readouts_on">
+      <ListOption id="readouts_on" displayName="readouts_on" />
+      <ListOption id="readouts_off" displayName="readouts_off" />
+    </ListConfiguration>
+    <ListConfiguration id="solar_location" displayName="region_solar_location" defaultValue="auto">
+      <ListOption id="auto" displayName="region_solar_location_auto" />
+      <ListOption id="none" displayName="region_solar_location_none" />
+      <ListOption id="london" displayName="region_solar_location_london" />
+      <ListOption id="berlin" displayName="region_solar_location_berlin" />
+      <ListOption id="new_york" displayName="region_solar_location_new_york" />
+      <ListOption id="los_angeles" displayName="region_solar_location_los_angeles" />
+      <ListOption id="almaty" displayName="region_solar_location_almaty" />
+      <ListOption id="dubai" displayName="region_solar_location_dubai" />
+      <ListOption id="delhi" displayName="region_solar_location_delhi" />
+      <ListOption id="tokyo" displayName="region_solar_location_tokyo" />
+      <ListOption id="sydney" displayName="region_solar_location_sydney" />
+      <ListOption id="cape_town" displayName="region_solar_location_cape_town" />
+      <ListOption id="sao_paulo" displayName="region_solar_location_sao_paulo" />
+      <ListOption id="reykjavik" displayName="region_solar_location_reykjavik" />
+    </ListConfiguration>
+  </UserConfigurations>
+  <Scene backgroundColor="#000000">
+    <Group name="Region_sun_reykjavik" x="0" y="0" width="480" height="480">
+      <Localization timeZone="Atlantic/Reykjavik" calendar="GREGORIAN" />
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" cap="BUTT" />
+          <Transform target="startX" value="[DAY_OF_YEAR]" />
+          <Reference name="sun_reykjavikday" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" cap="BUTT" />
+          <Transform target="startX" value="[HOUR_0_23]*60+[MINUTE]" />
+          <Reference name="sun_reykjavikminute" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" cap="BUTT" />
+          <Transform target="startX" value="[TIMEZONE_OFFSET_MINUTES_DST]" />
+          <Reference name="sun_reykjavikoffset" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+    </Group>
+    <Group name="Region_sun_sao_paulo" x="0" y="0" width="480" height="480">
+      <Localization timeZone="America/Sao_Paulo" calendar="GREGORIAN" />
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" cap="BUTT" />
+          <Transform target="startX" value="[DAY_OF_YEAR]" />
+          <Reference name="sun_sao_pauloday" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" cap="BUTT" />
+          <Transform target="startX" value="[HOUR_0_23]*60+[MINUTE]" />
+          <Reference name="sun_sao_paulominute" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" cap="BUTT" />
+          <Transform target="startX" value="[TIMEZONE_OFFSET_MINUTES_DST]" />
+          <Reference name="sun_sao_paulooffset" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+    </Group>
+    <Group name="Region_sun_cape_town" x="0" y="0" width="480" height="480">
+      <Localization timeZone="Africa/Johannesburg" calendar="GREGORIAN" />
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" cap="BUTT" />
+          <Transform target="startX" value="[DAY_OF_YEAR]" />
+          <Reference name="sun_cape_townday" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" cap="BUTT" />
+          <Transform target="startX" value="[HOUR_0_23]*60+[MINUTE]" />
+          <Reference name="sun_cape_townminute" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" cap="BUTT" />
+          <Transform target="startX" value="[TIMEZONE_OFFSET_MINUTES_DST]" />
+          <Reference name="sun_cape_townoffset" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+    </Group>
+    <Group name="Region_sun_sydney" x="0" y="0" width="480" height="480">
+      <Localization timeZone="Australia/Sydney" calendar="GREGORIAN" />
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" cap="BUTT" />
+          <Transform target="startX" value="[DAY_OF_YEAR]" />
+          <Reference name="sun_sydneyday" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" cap="BUTT" />
+          <Transform target="startX" value="[HOUR_0_23]*60+[MINUTE]" />
+          <Reference name="sun_sydneyminute" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" cap="BUTT" />
+          <Transform target="startX" value="[TIMEZONE_OFFSET_MINUTES_DST]" />
+          <Reference name="sun_sydneyoffset" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+    </Group>
+    <Group name="Region_sun_tokyo" x="0" y="0" width="480" height="480">
+      <Localization timeZone="Asia/Tokyo" calendar="GREGORIAN" />
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" cap="BUTT" />
+          <Transform target="startX" value="[DAY_OF_YEAR]" />
+          <Reference name="sun_tokyoday" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" cap="BUTT" />
+          <Transform target="startX" value="[HOUR_0_23]*60+[MINUTE]" />
+          <Reference name="sun_tokyominute" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" cap="BUTT" />
+          <Transform target="startX" value="[TIMEZONE_OFFSET_MINUTES_DST]" />
+          <Reference name="sun_tokyooffset" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+    </Group>
+    <Group name="Region_sun_delhi" x="0" y="0" width="480" height="480">
+      <Localization timeZone="Asia/Kolkata" calendar="GREGORIAN" />
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" cap="BUTT" />
+          <Transform target="startX" value="[DAY_OF_YEAR]" />
+          <Reference name="sun_delhiday" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" cap="BUTT" />
+          <Transform target="startX" value="[HOUR_0_23]*60+[MINUTE]" />
+          <Reference name="sun_delhiminute" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" cap="BUTT" />
+          <Transform target="startX" value="[TIMEZONE_OFFSET_MINUTES_DST]" />
+          <Reference name="sun_delhioffset" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+    </Group>
+    <Group name="Region_sun_dubai" x="0" y="0" width="480" height="480">
+      <Localization timeZone="Asia/Dubai" calendar="GREGORIAN" />
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" cap="BUTT" />
+          <Transform target="startX" value="[DAY_OF_YEAR]" />
+          <Reference name="sun_dubaiday" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" cap="BUTT" />
+          <Transform target="startX" value="[HOUR_0_23]*60+[MINUTE]" />
+          <Reference name="sun_dubaiminute" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" cap="BUTT" />
+          <Transform target="startX" value="[TIMEZONE_OFFSET_MINUTES_DST]" />
+          <Reference name="sun_dubaioffset" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+    </Group>
+    <Group name="Region_sun_almaty" x="0" y="0" width="480" height="480">
+      <Localization timeZone="Asia/Almaty" calendar="GREGORIAN" />
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" cap="BUTT" />
+          <Transform target="startX" value="[DAY_OF_YEAR]" />
+          <Reference name="sun_almatyday" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" cap="BUTT" />
+          <Transform target="startX" value="[HOUR_0_23]*60+[MINUTE]" />
+          <Reference name="sun_almatyminute" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" cap="BUTT" />
+          <Transform target="startX" value="[TIMEZONE_OFFSET_MINUTES_DST]" />
+          <Reference name="sun_almatyoffset" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+    </Group>
+    <Group name="Region_sun_los_angeles" x="0" y="0" width="480" height="480">
+      <Localization timeZone="America/Los_Angeles" calendar="GREGORIAN" />
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" cap="BUTT" />
+          <Transform target="startX" value="[DAY_OF_YEAR]" />
+          <Reference name="sun_los_angelesday" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" cap="BUTT" />
+          <Transform target="startX" value="[HOUR_0_23]*60+[MINUTE]" />
+          <Reference name="sun_los_angelesminute" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" cap="BUTT" />
+          <Transform target="startX" value="[TIMEZONE_OFFSET_MINUTES_DST]" />
+          <Reference name="sun_los_angelesoffset" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+    </Group>
+    <Group name="Region_sun_new_york" x="0" y="0" width="480" height="480">
+      <Localization timeZone="America/New_York" calendar="GREGORIAN" />
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" cap="BUTT" />
+          <Transform target="startX" value="[DAY_OF_YEAR]" />
+          <Reference name="sun_new_yorkday" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" cap="BUTT" />
+          <Transform target="startX" value="[HOUR_0_23]*60+[MINUTE]" />
+          <Reference name="sun_new_yorkminute" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" cap="BUTT" />
+          <Transform target="startX" value="[TIMEZONE_OFFSET_MINUTES_DST]" />
+          <Reference name="sun_new_yorkoffset" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+    </Group>
+    <Group name="Region_sun_berlin" x="0" y="0" width="480" height="480">
+      <Localization timeZone="Europe/Berlin" calendar="GREGORIAN" />
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" cap="BUTT" />
+          <Transform target="startX" value="[DAY_OF_YEAR]" />
+          <Reference name="sun_berlinday" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" cap="BUTT" />
+          <Transform target="startX" value="[HOUR_0_23]*60+[MINUTE]" />
+          <Reference name="sun_berlinminute" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" cap="BUTT" />
+          <Transform target="startX" value="[TIMEZONE_OFFSET_MINUTES_DST]" />
+          <Reference name="sun_berlinoffset" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+    </Group>
+    <Group name="Region_sun_london" x="0" y="0" width="480" height="480">
+      <Localization timeZone="Europe/London" calendar="GREGORIAN" />
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" cap="BUTT" />
+          <Transform target="startX" value="[DAY_OF_YEAR]" />
+          <Reference name="sun_londonday" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" cap="BUTT" />
+          <Transform target="startX" value="[HOUR_0_23]*60+[MINUTE]" />
+          <Reference name="sun_londonminute" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" cap="BUTT" />
+          <Transform target="startX" value="[TIMEZONE_OFFSET_MINUTES_DST]" />
+          <Reference name="sun_londonoffset" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+    </Group>
+    <Group name="SolarZoneSelection" x="0" y="0" width="480" height="480">
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" cap="BUTT" />
+          <Transform target="startX" value="[CONFIGURATION.solar_location]==&quot;auto&quot;?([TIMEZONE_ID]==&quot;Europe/London&quot;?1:[TIMEZONE_ID]==&quot;Europe/Berlin&quot;?2:[TIMEZONE_ID]==&quot;America/New_York&quot;?3:[TIMEZONE_ID]==&quot;America/Los_Angeles&quot;?4:[TIMEZONE_ID]==&quot;Asia/Almaty&quot;?5:[TIMEZONE_ID]==&quot;Asia/Dubai&quot;?6:[TIMEZONE_ID]==&quot;Asia/Kolkata&quot;?7:[TIMEZONE_ID]==&quot;Asia/Tokyo&quot;?8:[TIMEZONE_ID]==&quot;Australia/Sydney&quot;?9:[TIMEZONE_ID]==&quot;Africa/Johannesburg&quot;?10:[TIMEZONE_ID]==&quot;America/Sao_Paulo&quot;?11:[TIMEZONE_ID]==&quot;Atlantic/Reykjavik&quot;?12:0):([CONFIGURATION.solar_location]==&quot;london&quot;?1:[CONFIGURATION.solar_location]==&quot;berlin&quot;?2:[CONFIGURATION.solar_location]==&quot;new_york&quot;?3:[CONFIGURATION.solar_location]==&quot;los_angeles&quot;?4:[CONFIGURATION.solar_location]==&quot;almaty&quot;?5:[CONFIGURATION.solar_location]==&quot;dubai&quot;?6:[CONFIGURATION.solar_location]==&quot;delhi&quot;?7:[CONFIGURATION.solar_location]==&quot;tokyo&quot;?8:[CONFIGURATION.solar_location]==&quot;sydney&quot;?9:[CONFIGURATION.solar_location]==&quot;cape_town&quot;?10:[CONFIGURATION.solar_location]==&quot;sao_paulo&quot;?11:[CONFIGURATION.solar_location]==&quot;reykjavik&quot;?12:0)" />
+          <Reference name="solarCity" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" cap="BUTT" />
+          <Transform target="startX" value="[REFERENCE.solarCity]==1?[REFERENCE.sun_londonday]:[REFERENCE.solarCity]==2?[REFERENCE.sun_berlinday]:[REFERENCE.solarCity]==3?[REFERENCE.sun_new_yorkday]:[REFERENCE.solarCity]==4?[REFERENCE.sun_los_angelesday]:[REFERENCE.solarCity]==5?[REFERENCE.sun_almatyday]:[REFERENCE.solarCity]==6?[REFERENCE.sun_dubaiday]:[REFERENCE.solarCity]==7?[REFERENCE.sun_delhiday]:[REFERENCE.solarCity]==8?[REFERENCE.sun_tokyoday]:[REFERENCE.solarCity]==9?[REFERENCE.sun_sydneyday]:[REFERENCE.solarCity]==10?[REFERENCE.sun_cape_townday]:[REFERENCE.solarCity]==11?[REFERENCE.sun_sao_pauloday]:[REFERENCE.solarCity]==12?[REFERENCE.sun_reykjavikday]:[DAY_OF_YEAR]" />
+          <Reference name="solar_day" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" cap="BUTT" />
+          <Transform target="startX" value="[REFERENCE.solarCity]==1?[REFERENCE.sun_londonminute]:[REFERENCE.solarCity]==2?[REFERENCE.sun_berlinminute]:[REFERENCE.solarCity]==3?[REFERENCE.sun_new_yorkminute]:[REFERENCE.solarCity]==4?[REFERENCE.sun_los_angelesminute]:[REFERENCE.solarCity]==5?[REFERENCE.sun_almatyminute]:[REFERENCE.solarCity]==6?[REFERENCE.sun_dubaiminute]:[REFERENCE.solarCity]==7?[REFERENCE.sun_delhiminute]:[REFERENCE.solarCity]==8?[REFERENCE.sun_tokyominute]:[REFERENCE.solarCity]==9?[REFERENCE.sun_sydneyminute]:[REFERENCE.solarCity]==10?[REFERENCE.sun_cape_townminute]:[REFERENCE.solarCity]==11?[REFERENCE.sun_sao_paulominute]:[REFERENCE.solarCity]==12?[REFERENCE.sun_reykjavikminute]:[HOUR_0_23]*60+[MINUTE]" />
+          <Reference name="solar_minute" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" cap="BUTT" />
+          <Transform target="startX" value="[REFERENCE.solarCity]==1?[REFERENCE.sun_londonoffset]:[REFERENCE.solarCity]==2?[REFERENCE.sun_berlinoffset]:[REFERENCE.solarCity]==3?[REFERENCE.sun_new_yorkoffset]:[REFERENCE.solarCity]==4?[REFERENCE.sun_los_angelesoffset]:[REFERENCE.solarCity]==5?[REFERENCE.sun_almatyoffset]:[REFERENCE.solarCity]==6?[REFERENCE.sun_dubaioffset]:[REFERENCE.solarCity]==7?[REFERENCE.sun_delhioffset]:[REFERENCE.solarCity]==8?[REFERENCE.sun_tokyooffset]:[REFERENCE.solarCity]==9?[REFERENCE.sun_sydneyoffset]:[REFERENCE.solarCity]==10?[REFERENCE.sun_cape_townoffset]:[REFERENCE.solarCity]==11?[REFERENCE.sun_sao_paulooffset]:[REFERENCE.solarCity]==12?[REFERENCE.sun_reykjavikoffset]:[TIMEZONE_OFFSET_MINUTES_DST]" />
+          <Reference name="solar_offset" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" cap="BUTT" />
+          <Transform target="startX" value="[REFERENCE.solarCity]==1?51.507:[REFERENCE.solarCity]==2?52.52:[REFERENCE.solarCity]==3?40.713:[REFERENCE.solarCity]==4?34.052:[REFERENCE.solarCity]==5?43.24:[REFERENCE.solarCity]==6?25.205:[REFERENCE.solarCity]==7?28.614:[REFERENCE.solarCity]==8?35.677:[REFERENCE.solarCity]==9?-33.869:[REFERENCE.solarCity]==10?-33.925:[REFERENCE.solarCity]==11?-23.55:[REFERENCE.solarCity]==12?64.147:0" />
+          <Reference name="solar_lat" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" cap="BUTT" />
+          <Transform target="startX" value="[REFERENCE.solarCity]==1?-0.128:[REFERENCE.solarCity]==2?13.405:[REFERENCE.solarCity]==3?-74.006:[REFERENCE.solarCity]==4?-118.244:[REFERENCE.solarCity]==5?76.89:[REFERENCE.solarCity]==6?55.27:[REFERENCE.solarCity]==7?77.209:[REFERENCE.solarCity]==8?139.65:[REFERENCE.solarCity]==9?151.209:[REFERENCE.solarCity]==10?18.424:[REFERENCE.solarCity]==11?-46.633:[REFERENCE.solarCity]==12?-21.94:0" />
+          <Reference name="solar_lon" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" cap="BUTT" />
+          <Transform target="startX" value="4*[REFERENCE.solar_lon]-[REFERENCE.solar_offset]" />
+          <Reference name="solarCorrection" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+    </Group>
+    <Group name="SolarModel" x="0" y="0" width="480" height="480">
+      <Localization calendar="GREGORIAN" />
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="239" endX="240" endY="241">
+          <Stroke color="#000000" thickness="1" cap="ROUND" />
+          <Transform target="startX" value="deg(0.006918-0.399912*cos(rad(360*([REFERENCE.solar_day]-1+([REFERENCE.solar_minute]-720)/1440)/365))+0.070257*sin(rad(360*([REFERENCE.solar_day]-1+([REFERENCE.solar_minute]-720)/1440)/365))-0.006758*cos(2*rad(360*([REFERENCE.solar_day]-1+([REFERENCE.solar_minute]-720)/1440)/365))+0.000907*sin(2*rad(360*([REFERENCE.solar_day]-1+([REFERENCE.solar_minute]-720)/1440)/365))-0.002697*cos(3*rad(360*([REFERENCE.solar_day]-1+([REFERENCE.solar_minute]-720)/1440)/365))+0.00148*sin(3*rad(360*([REFERENCE.solar_day]-1+([REFERENCE.solar_minute]-720)/1440)/365)))" />
+          <Reference name="decl" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="239" endX="240" endY="241">
+          <Stroke color="#000000" thickness="1" cap="ROUND" />
+          <Transform target="startX" value="229.18*(0.000075+0.001868*cos(rad(360*([REFERENCE.solar_day]-1+([REFERENCE.solar_minute]-720)/1440)/365))-0.032077*sin(rad(360*([REFERENCE.solar_day]-1+([REFERENCE.solar_minute]-720)/1440)/365))-0.014615*cos(2*rad(360*([REFERENCE.solar_day]-1+([REFERENCE.solar_minute]-720)/1440)/365))-0.040849*sin(2*rad(360*([REFERENCE.solar_day]-1+([REFERENCE.solar_minute]-720)/1440)/365)))" />
+          <Reference name="eq" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="239" endX="240" endY="241">
+          <Stroke color="#000000" thickness="1" cap="ROUND" />
+          <Transform target="startX" value="(([REFERENCE.solar_minute]+[REFERENCE.eq]+[REFERENCE.solarCorrection]+1440)%1440-720)/4" />
+          <Reference name="ha" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="239" endX="240" endY="241">
+          <Stroke color="#000000" thickness="1" cap="ROUND" />
+          <Transform target="startX" value="[REFERENCE.solarCity]==0?-90:(deg(asin(clamp(sin(rad([REFERENCE.solar_lat]))*sin(rad([REFERENCE.decl]))+cos(rad([REFERENCE.solar_lat]))*cos(rad([REFERENCE.decl]))*cos(rad([REFERENCE.ha])),-1,1))))" />
+          <Reference name="elev" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="239" endX="240" endY="241">
+          <Stroke color="#000000" thickness="1" cap="ROUND" />
+          <Transform target="startX" value="deg(acos(clamp((sin(rad([REFERENCE.decl]))-sin(rad([REFERENCE.elev]))*sin(rad([REFERENCE.solar_lat])))/clamp(cos(rad([REFERENCE.elev]))*cos(rad([REFERENCE.solar_lat])),0.000001,1),-1,1)))" />
+          <Reference name="azbase" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="239" endX="240" endY="241">
+          <Stroke color="#000000" thickness="1" cap="ROUND" />
+          <Transform target="startX" value="[REFERENCE.ha] &lt; 0 ? [REFERENCE.azbase] : 360-[REFERENCE.azbase]" />
+          <Reference name="az" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" cap="BUTT" />
+          <Transform target="startX" value="(sin(rad(-0.833))-sin(rad([REFERENCE.solar_lat]))*sin(rad([REFERENCE.decl])))/(cos(rad([REFERENCE.solar_lat]))*cos(rad([REFERENCE.decl])))" />
+          <Reference name="solarSetCos" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="239" endX="240" endY="241">
+          <Stroke color="#000000" thickness="1" cap="ROUND" />
+          <Transform target="startX" value="((round(720-[REFERENCE.solarCorrection]-[REFERENCE.eq]+4*deg(acos(clamp([REFERENCE.solarSetCos],-1,1))))+1440)%1440)" />
+          <Reference name="set" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="239" endX="240" endY="241">
+          <Stroke color="#000000" thickness="1" cap="ROUND" />
+          <Transform target="startX" value="([REFERENCE.az]+([CONFIGURATION.orientation] == &quot;south&quot; ? 180 : 0))%360" />
+          <Reference name="displayaz" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="0" startY="239" endX="240" endY="241">
+          <Stroke color="#000000" thickness="1" cap="ROUND" />
+          <Transform target="startX" value="clamp(8/(tan(rad(clamp([REFERENCE.elev],3,89)))),3,28)" />
+          <Reference name="shadow" source="startX" defaultValue="0" />
+        </Line>
+      </PartDraw>
+    </Group>
+    <Group name="Ambient" x="0" y="0" width="480" height="480" alpha="0">
+      <Localization locales="en_US" calendar="GREGORIAN" />
+      <Variant mode="AMBIENT" target="alpha" value="255" />
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="240.0" startY="22.0" endX="240.0" endY="12.0">
+          <Stroke color="#485564" thickness="2" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="349.0" startY="51.20646197499235" endX="354.0" endY="42.54620793714798">
+          <Stroke color="#485564" thickness="2" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="428.7935380250076" startY="130.99999999999997" endX="437.453792062852" endY="125.99999999999997">
+          <Stroke color="#485564" thickness="2" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="458.0" startY="240.0" endX="468.0" endY="240.0">
+          <Stroke color="#485564" thickness="2" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="428.79353802500765" startY="348.99999999999994" endX="437.453792062852" endY="353.99999999999994">
+          <Stroke color="#485564" thickness="2" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="349.0" startY="428.79353802500765" endX="354.0" endY="437.453792062852">
+          <Stroke color="#485564" thickness="2" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="240.00000000000003" startY="458.0" endX="240.00000000000003" endY="468.0">
+          <Stroke color="#485564" thickness="2" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="130.99999999999997" startY="428.7935380250076" endX="125.99999999999997" endY="437.453792062852">
+          <Stroke color="#485564" thickness="2" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="51.206461974992436" startY="349.0000000000001" endX="42.54620793714804" endY="354.0000000000001">
+          <Stroke color="#485564" thickness="2" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="22.0" startY="240.00000000000003" endX="12.0" endY="240.00000000000003">
+          <Stroke color="#485564" thickness="2" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="51.20646197499238" startY="130.99999999999997" endX="42.54620793714801" endY="125.99999999999997">
+          <Stroke color="#485564" thickness="2" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Line startX="130.9999999999999" startY="51.206461974992436" endX="125.9999999999999" endY="42.54620793714804">
+          <Stroke color="#485564" thickness="2" cap="ROUND" />
+        </Line>
+      </PartDraw>
+      <Condition>
+        <Expressions>
+          <Expression name="solar_altitude">([CONFIGURATION.solar_readouts] == "readouts_on")&amp;&amp;[REFERENCE.solarCity]&gt;0</Expression>
+        </Expressions>
+        <Compare expression="solar_altitude">
+          <Group name="NormalizedBranch_0001" x="0" y="0" width="480" height="480">
+            <PartImage x="124" y="199" width="42" height="36" tintColor="#B36033">
+              <Image resource="sun_elevation" />
+              <Transform target="y" value="(abs(([HOUR_0_11]*30+[MINUTE]*0.5)-270) &lt; 22 || abs(([MINUTE]*6)-270) &lt; 22) ? 135 : 199" />
+            </PartImage>
+            <PartText x="94" y="229" width="108" height="37">
+              <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+                <Font family="q_lower" size="30" color="#879AAD">
+                  <Template>%s°<Parameter expression="round([REFERENCE.elev])" />
+                  </Template>
+                </Font>
+              </Text>
+              <Transform target="y" value="(abs(([HOUR_0_11]*30+[MINUTE]*0.5)-270) &lt; 22 || abs(([MINUTE]*6)-270) &lt; 22) ? 165 : 229" />
+            </PartText>
+          </Group>
+        </Compare>
+      </Condition>
+      <PartText x="280" y="207" width="108" height="22">
+        <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+          <Font family="q_lower" size="17" color="#B36033">
+            <Template>%s<Parameter expression="([DAY_OF_WEEK] == 1 ? &quot;SUN&quot; : [DAY_OF_WEEK] == 2 ? &quot;MON&quot; : [DAY_OF_WEEK] == 3 ? &quot;TUE&quot; : [DAY_OF_WEEK] == 4 ? &quot;WED&quot; : [DAY_OF_WEEK] == 5 ? &quot;THU&quot; : [DAY_OF_WEEK] == 6 ? &quot;FRI&quot; : &quot;SAT&quot;)" />
+            </Template>
+          </Font>
+        </Text>
+        <Transform target="y" value="(abs(([HOUR_0_11]*30+[MINUTE]*0.5)-90) &lt; 22 || abs(([MINUTE]*6)-90) &lt; 22) ? 143 : 207" />
+      </PartText>
+      <PartText x="280" y="229" width="108" height="37">
+        <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+          <Font family="q_lower" size="30" color="#879AAD">
+            <Template>%s<Parameter expression="[DAY]" />
+            </Template>
+          </Font>
+        </Text>
+        <Transform target="y" value="(abs(([HOUR_0_11]*30+[MINUTE]*0.5)-90) &lt; 22 || abs(([MINUTE]*6)-90) &lt; 22) ? 165 : 229" />
+      </PartText>
+      <Condition>
+        <Expressions>
+          <Expression name="solar_sunset">[CONFIGURATION.solar_readouts] == "readouts_on"</Expression>
+        </Expressions>
+        <Compare expression="solar_sunset">
+          <Group name="NormalizedBranch_0002" x="0" y="0" width="480" height="480">
+            <PartImage x="219" y="304" width="42" height="34" tintColor="#B36033">
+              <Image resource="sunset_icon" />
+            </PartImage>
+            <Condition>
+              <Expressions>
+                <Expression name="solar_event_valid">[REFERENCE.solarCity]&gt;0&amp;&amp;abs([REFERENCE.solarSetCos])&lt;=1</Expression>
+              </Expressions>
+              <Compare expression="solar_event_valid">
+                <PartText x="155" y="331" width="170" height="35">
+                  <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+                    <Font family="q_lower" size="21" color="#879AAD">
+                      <Template>%s %s:%s<Parameter expression="[REFERENCE.solarCity]==1?&quot;LON&quot;:[REFERENCE.solarCity]==2?&quot;BER&quot;:[REFERENCE.solarCity]==3?&quot;NYC&quot;:[REFERENCE.solarCity]==4?&quot;LAX&quot;:[REFERENCE.solarCity]==5?&quot;ALA&quot;:[REFERENCE.solarCity]==6?&quot;DXB&quot;:[REFERENCE.solarCity]==7?&quot;DEL&quot;:[REFERENCE.solarCity]==8?&quot;TYO&quot;:[REFERENCE.solarCity]==9?&quot;SYD&quot;:[REFERENCE.solarCity]==10?&quot;CPT&quot;:[REFERENCE.solarCity]==11?&quot;SAO&quot;:[REFERENCE.solarCity]==12?&quot;REK&quot;:&quot;SET CITY&quot;" />
+                        <Parameter expression="numberFormat(&quot;00&quot;,floor([REFERENCE.set]/60))" />
+                        <Parameter expression="numberFormat(&quot;00&quot;,[REFERENCE.set]%60)" />
+                      </Template>
+                    </Font>
+                  </Text>
+                </PartText>
+              </Compare>
+              <Default>
+                <PartText x="155" y="331" width="170" height="35">
+                  <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+                    <Font family="q_lower" size="21" color="#879AAD">
+                      <Template>%s<Parameter expression="[REFERENCE.solarCity]==0?&quot;SET CITY&quot;:&quot;NO SUNSET&quot;" />
+                      </Template>
+                    </Font>
+                  </Text>
+                </PartText>
+              </Default>
+            </Condition>
+          </Group>
+        </Compare>
+      </Condition>
+      <PartImage x="0" y="0" width="480" height="480">
+        <Image resource="hour_ambient" />
+        <Transform target="angle" value="([HOUR_0_11]*30+[MINUTE]*0.5)" />
+      </PartImage>
+      <PartImage x="0" y="0" width="480" height="480">
+        <Image resource="minute_ambient" />
+        <Transform target="angle" value="([MINUTE]*6)" />
+      </PartImage>
+      <PartDraw x="0" y="0" width="480" height="480">
+        <Ellipse x="232" y="232" width="16" height="16">
+          <Stroke color="#B36033" thickness="2" />
+        </Ellipse>
+      </PartDraw>
+    </Group>
+    <Condition>
+      <Expressions>
+        <Expression name="palette_dark">[CONFIGURATION.palette] == "dark"</Expression>
+        <Expression name="palette_dark_x_violet">[CONFIGURATION.palette] == "violet"</Expression>
+        <Expression name="palette_dark_x_forest">[CONFIGURATION.palette] == "forest"</Expression>
+      </Expressions>
+      <Compare expression="palette_dark">
+        <Group name="Active_dark" x="0" y="0" width="480" height="480" alpha="255">
+          <Localization locales="en_US" calendar="GREGORIAN" />
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <Condition>
+            <Expressions>
+              <Expression name="darkday">([CONFIGURATION.palette] == "dark" || [CONFIGURATION.palette] == "violet" || [CONFIGURATION.palette] == "forest") &amp;&amp; [REFERENCE.elev] &gt; 0</Expression>
+            </Expressions>
+            <Compare expression="darkday">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_dark_day" />
+                <Transform target="angle" value="[REFERENCE.displayaz]" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="darknight">([CONFIGURATION.palette] == "dark" || [CONFIGURATION.palette] == "violet" || [CONFIGURATION.palette] == "forest") &amp;&amp; [REFERENCE.elev] &lt;= 0</Expression>
+            </Expressions>
+            <Compare expression="darknight">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_dark_night" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="lightday">[CONFIGURATION.palette] == "light" &amp;&amp; [REFERENCE.elev] &gt; 0</Expression>
+            </Expressions>
+            <Compare expression="lightday">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_light_day" />
+                <Transform target="angle" value="[REFERENCE.displayaz]" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="lightnight">[CONFIGURATION.palette] == "light" &amp;&amp; [REFERENCE.elev] &lt;= 0</Expression>
+            </Expressions>
+            <Compare expression="lightnight">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_light_night" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="graphiteday">[CONFIGURATION.palette] == "graphite" &amp;&amp; [REFERENCE.elev] &gt; 0</Expression>
+            </Expressions>
+            <Compare expression="graphiteday">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_graphite_day" />
+                <Transform target="angle" value="[REFERENCE.displayaz]" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="graphitenight">[CONFIGURATION.palette] == "graphite" &amp;&amp; [REFERENCE.elev] &lt;= 0</Expression>
+            </Expressions>
+            <Compare expression="graphitenight">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_graphite_night" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="sandstoneday">[CONFIGURATION.palette] == "sandstone" &amp;&amp; [REFERENCE.elev] &gt; 0</Expression>
+            </Expressions>
+            <Compare expression="sandstoneday">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_sandstone_day" />
+                <Transform target="angle" value="[REFERENCE.displayaz]" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="sandstonenight">[CONFIGURATION.palette] == "sandstone" &amp;&amp; [REFERENCE.elev] &lt;= 0</Expression>
+            </Expressions>
+            <Compare expression="sandstonenight">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_sandstone_night" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <PartText x="208" y="30" width="64" height="23">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+              <Font family="q_lower" size="15" color="#BBD7EC">
+                <Template>%s<Parameter expression="&quot;N&quot;" />
+                </Template>
+              </Font>
+            </Text>
+            <Transform target="y" value="[CONFIGURATION.orientation] == &quot;south&quot; ? 434 : 30" />
+          </PartText>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="240.0" startY="22.0" endX="240.0" endY="12.0">
+              <Stroke color="#BBD7EC" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="349.0" startY="51.20646197499235" endX="354.0" endY="42.54620793714798">
+              <Stroke color="#BBD7EC" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="428.7935380250076" startY="130.99999999999997" endX="437.453792062852" endY="125.99999999999997">
+              <Stroke color="#BBD7EC" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="458.0" startY="240.0" endX="468.0" endY="240.0">
+              <Stroke color="#BBD7EC" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="428.79353802500765" startY="348.99999999999994" endX="437.453792062852" endY="353.99999999999994">
+              <Stroke color="#BBD7EC" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="349.0" startY="428.79353802500765" endX="354.0" endY="437.453792062852">
+              <Stroke color="#BBD7EC" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="240.00000000000003" startY="458.0" endX="240.00000000000003" endY="468.0">
+              <Stroke color="#BBD7EC" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="130.99999999999997" startY="428.7935380250076" endX="125.99999999999997" endY="437.453792062852">
+              <Stroke color="#BBD7EC" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="51.206461974992436" startY="349.0000000000001" endX="42.54620793714804" endY="354.0000000000001">
+              <Stroke color="#BBD7EC" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="22.0" startY="240.00000000000003" endX="12.0" endY="240.00000000000003">
+              <Stroke color="#BBD7EC" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="51.20646197499238" startY="130.99999999999997" endX="42.54620793714801" endY="125.99999999999997">
+              <Stroke color="#BBD7EC" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="130.9999999999999" startY="51.206461974992436" endX="125.9999999999999" endY="42.54620793714804">
+              <Stroke color="#BBD7EC" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <Condition>
+            <Expressions>
+              <Expression name="hourshadowdark">[REFERENCE.elev] &gt; 0 &amp;&amp; !([CONFIGURATION.palette] == "light" || [CONFIGURATION.palette] == "sandstone")</Expression>
+            </Expressions>
+            <Compare expression="hourshadowdark">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="hour_shadow_dark" />
+                <Transform target="angle" value="([HOUR_0_11]*30+[MINUTE]*0.5)" />
+                <Transform target="x" value="-clamp(6.3/tan(rad(clamp([REFERENCE.elev],3,89))),0,32)*sin(rad([REFERENCE.displayaz]))" />
+                <Transform target="y" value="clamp(6.3/tan(rad(clamp([REFERENCE.elev],3,89))),0,32)*cos(rad([REFERENCE.displayaz]))" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="hourshadowlight">[REFERENCE.elev] &gt; 0 &amp;&amp; ([CONFIGURATION.palette] == "light" || [CONFIGURATION.palette] == "sandstone")</Expression>
+            </Expressions>
+            <Compare expression="hourshadowlight">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="hour_shadow_light" />
+                <Transform target="angle" value="([HOUR_0_11]*30+[MINUTE]*0.5)" />
+                <Transform target="x" value="-clamp(6.3/tan(rad(clamp([REFERENCE.elev],3,89))),0,32)*sin(rad([REFERENCE.displayaz]))" />
+                <Transform target="y" value="clamp(6.3/tan(rad(clamp([REFERENCE.elev],3,89))),0,32)*cos(rad([REFERENCE.displayaz]))" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="minuteshadowdark">[REFERENCE.elev] &gt; 0 &amp;&amp; !([CONFIGURATION.palette] == "light" || [CONFIGURATION.palette] == "sandstone")</Expression>
+            </Expressions>
+            <Compare expression="minuteshadowdark">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="minute_shadow_dark" />
+                <Transform target="angle" value="([MINUTE]*6+[SECOND]*0.1)" />
+                <Transform target="x" value="-clamp(8.1/tan(rad(clamp([REFERENCE.elev],3,89))),0,32)*sin(rad([REFERENCE.displayaz]))" />
+                <Transform target="y" value="clamp(8.1/tan(rad(clamp([REFERENCE.elev],3,89))),0,32)*cos(rad([REFERENCE.displayaz]))" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="minuteshadowlight">[REFERENCE.elev] &gt; 0 &amp;&amp; ([CONFIGURATION.palette] == "light" || [CONFIGURATION.palette] == "sandstone")</Expression>
+            </Expressions>
+            <Compare expression="minuteshadowlight">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="minute_shadow_light" />
+                <Transform target="angle" value="([MINUTE]*6+[SECOND]*0.1)" />
+                <Transform target="x" value="-clamp(8.1/tan(rad(clamp([REFERENCE.elev],3,89))),0,32)*sin(rad([REFERENCE.displayaz]))" />
+                <Transform target="y" value="clamp(8.1/tan(rad(clamp([REFERENCE.elev],3,89))),0,32)*cos(rad([REFERENCE.displayaz]))" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="solar_altitude">([CONFIGURATION.solar_readouts] == "readouts_on")&amp;&amp;[REFERENCE.solarCity]&gt;0</Expression>
+            </Expressions>
+            <Compare expression="solar_altitude">
+              <Group name="NormalizedBranch_0003" x="0" y="0" width="480" height="480">
+                <PartImage x="124" y="199" width="42" height="36" tintColor="#FFA754">
+                  <Image resource="sun_elevation" />
+                  <Transform target="y" value="(abs(([HOUR_0_11]*30+[MINUTE]*0.5)-270) &lt; 22 || abs(([MINUTE]*6+[SECOND]*0.1)-270) &lt; 22) ? 135 : 199" />
+                </PartImage>
+                <PartText x="94" y="229" width="108" height="37">
+                  <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+                    <Font family="q_lower" size="30" color="#F4FAFF">
+                      <Template>%s°<Parameter expression="round([REFERENCE.elev])" />
+                      </Template>
+                    </Font>
+                  </Text>
+                  <Transform target="y" value="(abs(([HOUR_0_11]*30+[MINUTE]*0.5)-270) &lt; 22 || abs(([MINUTE]*6+[SECOND]*0.1)-270) &lt; 22) ? 165 : 229" />
+                </PartText>
+              </Group>
+            </Compare>
+          </Condition>
+          <PartText x="280" y="207" width="108" height="22">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+              <Font family="q_lower" size="17" color="#FFA754">
+                <Template>%s<Parameter expression="([DAY_OF_WEEK] == 1 ? &quot;SUN&quot; : [DAY_OF_WEEK] == 2 ? &quot;MON&quot; : [DAY_OF_WEEK] == 3 ? &quot;TUE&quot; : [DAY_OF_WEEK] == 4 ? &quot;WED&quot; : [DAY_OF_WEEK] == 5 ? &quot;THU&quot; : [DAY_OF_WEEK] == 6 ? &quot;FRI&quot; : &quot;SAT&quot;)" />
+                </Template>
+              </Font>
+            </Text>
+            <Transform target="y" value="(abs(([HOUR_0_11]*30+[MINUTE]*0.5)-90) &lt; 22 || abs(([MINUTE]*6+[SECOND]*0.1)-90) &lt; 22) ? 143 : 207" />
+          </PartText>
+          <PartText x="280" y="229" width="108" height="37">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+              <Font family="q_lower" size="30" color="#F4FAFF">
+                <Template>%s<Parameter expression="[DAY]" />
+                </Template>
+              </Font>
+            </Text>
+            <Transform target="y" value="(abs(([HOUR_0_11]*30+[MINUTE]*0.5)-90) &lt; 22 || abs(([MINUTE]*6+[SECOND]*0.1)-90) &lt; 22) ? 165 : 229" />
+          </PartText>
+          <Condition>
+            <Expressions>
+              <Expression name="solar_sunset">[CONFIGURATION.solar_readouts] == "readouts_on"</Expression>
+            </Expressions>
+            <Compare expression="solar_sunset">
+              <Group name="NormalizedBranch_0004" x="0" y="0" width="480" height="480">
+                <PartImage x="219" y="304" width="42" height="34" tintColor="#FFA754">
+                  <Image resource="sunset_icon" />
+                </PartImage>
+                <Condition>
+                  <Expressions>
+                    <Expression name="solar_event_valid">[REFERENCE.solarCity]&gt;0&amp;&amp;abs([REFERENCE.solarSetCos])&lt;=1</Expression>
+                  </Expressions>
+                  <Compare expression="solar_event_valid">
+                    <PartText x="155" y="331" width="170" height="35">
+                      <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+                        <Font family="q_lower" size="21" color="#F4FAFF">
+                          <Template>%s %s:%s<Parameter expression="[REFERENCE.solarCity]==1?&quot;LON&quot;:[REFERENCE.solarCity]==2?&quot;BER&quot;:[REFERENCE.solarCity]==3?&quot;NYC&quot;:[REFERENCE.solarCity]==4?&quot;LAX&quot;:[REFERENCE.solarCity]==5?&quot;ALA&quot;:[REFERENCE.solarCity]==6?&quot;DXB&quot;:[REFERENCE.solarCity]==7?&quot;DEL&quot;:[REFERENCE.solarCity]==8?&quot;TYO&quot;:[REFERENCE.solarCity]==9?&quot;SYD&quot;:[REFERENCE.solarCity]==10?&quot;CPT&quot;:[REFERENCE.solarCity]==11?&quot;SAO&quot;:[REFERENCE.solarCity]==12?&quot;REK&quot;:&quot;SET CITY&quot;" />
+                            <Parameter expression="numberFormat(&quot;00&quot;,floor([REFERENCE.set]/60))" />
+                            <Parameter expression="numberFormat(&quot;00&quot;,[REFERENCE.set]%60)" />
+                          </Template>
+                        </Font>
+                      </Text>
+                    </PartText>
+                  </Compare>
+                  <Default>
+                    <PartText x="155" y="331" width="170" height="35">
+                      <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+                        <Font family="q_lower" size="21" color="#F4FAFF">
+                          <Template>%s<Parameter expression="[REFERENCE.solarCity]==0?&quot;SET CITY&quot;:&quot;NO SUNSET&quot;" />
+                          </Template>
+                        </Font>
+                      </Text>
+                    </PartText>
+                  </Default>
+                </Condition>
+              </Group>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="hourdark">!([CONFIGURATION.palette] == "light" || [CONFIGURATION.palette] == "sandstone")</Expression>
+            </Expressions>
+            <Compare expression="hourdark">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="hour_dark" />
+                <Transform target="angle" value="([HOUR_0_11]*30+[MINUTE]*0.5)" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="hourlight">([CONFIGURATION.palette] == "light" || [CONFIGURATION.palette] == "sandstone")</Expression>
+            </Expressions>
+            <Compare expression="hourlight">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="hour_light" />
+                <Transform target="angle" value="([HOUR_0_11]*30+[MINUTE]*0.5)" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="minutedark">!([CONFIGURATION.palette] == "light" || [CONFIGURATION.palette] == "sandstone")</Expression>
+            </Expressions>
+            <Compare expression="minutedark">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="minute_dark" />
+                <Transform target="angle" value="([MINUTE]*6+[SECOND]*0.1)" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="minutelight">([CONFIGURATION.palette] == "light" || [CONFIGURATION.palette] == "sandstone")</Expression>
+            </Expressions>
+            <Compare expression="minutelight">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="minute_light" />
+                <Transform target="angle" value="([MINUTE]*6+[SECOND]*0.1)" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="seconds_visible">[CONFIGURATION.seconds] == "seconds_on"</Expression>
+            </Expressions>
+            <Compare expression="seconds_visible">
+              <Group name="NormalizedBranch_0005" x="0" y="0" width="480" height="480">
+                <PartDraw x="0" y="0" width="480" height="480">
+                  <Line startX="240" startY="240" endX="240" endY="241">
+                    <Stroke color="#FF601D" thickness="3" cap="ROUND" />
+                    <Transform target="startX" value="240-37*sin(rad([SECOND]*6))" />
+                    <Transform target="startY" value="240+37*cos(rad([SECOND]*6))" />
+                    <Transform target="endX" value="240+208*sin(rad([SECOND]*6))" />
+                    <Transform target="endY" value="240-208*cos(rad([SECOND]*6))" />
+                  </Line>
+                </PartDraw>
+                <PartDraw x="0" y="0" width="480" height="480">
+                  <Line startX="240" startY="240" endX="240" endY="241">
+                    <Stroke color="#FF601D" thickness="9.9" cap="ROUND" />
+                    <Transform target="startX" value="240-53*sin(rad([SECOND]*6))" />
+                    <Transform target="startY" value="240+53*cos(rad([SECOND]*6))" />
+                    <Transform target="endX" value="240-20*sin(rad([SECOND]*6))" />
+                    <Transform target="endY" value="240+20*cos(rad([SECOND]*6))" />
+                  </Line>
+                </PartDraw>
+              </Group>
+            </Compare>
+          </Condition>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Ellipse x="227.5" y="227.5" width="25.0" height="25.0">
+              <Fill color="#F4FAFF" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Ellipse x="231.3" y="231.3" width="17.4" height="17.4">
+              <Fill color="#151C26" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Ellipse x="235.4" y="235.4" width="9.2" height="9.2">
+              <Fill color="#FF601D" />
+            </Ellipse>
+          </PartDraw>
+        </Group>
+      </Compare>
+      <Compare expression="palette_dark_x_violet">
+        <Group name="Active_dark_violet" x="0" y="0" width="480" height="480" alpha="255">
+          <Localization locales="en_US" calendar="GREGORIAN" />
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <Condition>
+            <Expressions>
+              <Expression name="darkday">[CONFIGURATION.palette] == "violet" &amp;&amp; [REFERENCE.elev] &gt; 0</Expression>
+            </Expressions>
+            <Compare expression="darkday">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_dark_day" />
+                <Transform target="angle" value="[REFERENCE.displayaz]" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="70" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="darknight">[CONFIGURATION.palette] == "violet" &amp;&amp; [REFERENCE.elev] &lt;= 0</Expression>
+            </Expressions>
+            <Compare expression="darknight">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_dark_night" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="70" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="lightday">[CONFIGURATION.palette] == "light" &amp;&amp; [REFERENCE.elev] &gt; 0</Expression>
+            </Expressions>
+            <Compare expression="lightday">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_light_day" />
+                <Transform target="angle" value="[REFERENCE.displayaz]" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="70" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="lightnight">[CONFIGURATION.palette] == "light" &amp;&amp; [REFERENCE.elev] &lt;= 0</Expression>
+            </Expressions>
+            <Compare expression="lightnight">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_light_night" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="70" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="graphiteday">[CONFIGURATION.palette] == "graphite" &amp;&amp; [REFERENCE.elev] &gt; 0</Expression>
+            </Expressions>
+            <Compare expression="graphiteday">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_graphite_day" />
+                <Transform target="angle" value="[REFERENCE.displayaz]" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="70" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="graphitenight">[CONFIGURATION.palette] == "graphite" &amp;&amp; [REFERENCE.elev] &lt;= 0</Expression>
+            </Expressions>
+            <Compare expression="graphitenight">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_graphite_night" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="70" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="sandstoneday">[CONFIGURATION.palette] == "sandstone" &amp;&amp; [REFERENCE.elev] &gt; 0</Expression>
+            </Expressions>
+            <Compare expression="sandstoneday">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_sandstone_day" />
+                <Transform target="angle" value="[REFERENCE.displayaz]" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="70" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="sandstonenight">[CONFIGURATION.palette] == "sandstone" &amp;&amp; [REFERENCE.elev] &lt;= 0</Expression>
+            </Expressions>
+            <Compare expression="sandstonenight">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_sandstone_night" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="70" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Compare>
+          </Condition>
+          <PartText x="208" y="30" width="64" height="23">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+              <Font family="q_lower" size="15" color="#D8BBEC">
+                <Template>%s<Parameter expression="&quot;N&quot;" />
+                </Template>
+              </Font>
+            </Text>
+            <Transform target="y" value="[CONFIGURATION.orientation] == &quot;south&quot; ? 434 : 30" />
+          </PartText>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="240.0" startY="22.0" endX="240.0" endY="12.0">
+              <Stroke color="#D8BBEC" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="349.0" startY="51.20646197499235" endX="354.0" endY="42.54620793714798">
+              <Stroke color="#D8BBEC" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="428.7935380250076" startY="130.99999999999997" endX="437.453792062852" endY="125.99999999999997">
+              <Stroke color="#D8BBEC" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="458.0" startY="240.0" endX="468.0" endY="240.0">
+              <Stroke color="#D8BBEC" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="428.79353802500765" startY="348.99999999999994" endX="437.453792062852" endY="353.99999999999994">
+              <Stroke color="#D8BBEC" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="349.0" startY="428.79353802500765" endX="354.0" endY="437.453792062852">
+              <Stroke color="#D8BBEC" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="240.00000000000003" startY="458.0" endX="240.00000000000003" endY="468.0">
+              <Stroke color="#D8BBEC" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="130.99999999999997" startY="428.7935380250076" endX="125.99999999999997" endY="437.453792062852">
+              <Stroke color="#D8BBEC" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="51.206461974992436" startY="349.0000000000001" endX="42.54620793714804" endY="354.0000000000001">
+              <Stroke color="#D8BBEC" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="22.0" startY="240.00000000000003" endX="12.0" endY="240.00000000000003">
+              <Stroke color="#D8BBEC" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="51.20646197499238" startY="130.99999999999997" endX="42.54620793714801" endY="125.99999999999997">
+              <Stroke color="#D8BBEC" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="130.9999999999999" startY="51.206461974992436" endX="125.9999999999999" endY="42.54620793714804">
+              <Stroke color="#D8BBEC" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <Condition>
+            <Expressions>
+              <Expression name="hourshadowdark">[REFERENCE.elev] &gt; 0 &amp;&amp; !([CONFIGURATION.palette] == "light" || [CONFIGURATION.palette] == "sandstone")</Expression>
+            </Expressions>
+            <Compare expression="hourshadowdark">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="hour_shadow_dark" />
+                <Transform target="angle" value="([HOUR_0_11]*30+[MINUTE]*0.5)" />
+                <Transform target="x" value="-clamp(6.3/tan(rad(clamp([REFERENCE.elev],3,89))),0,32)*sin(rad([REFERENCE.displayaz]))" />
+                <Transform target="y" value="clamp(6.3/tan(rad(clamp([REFERENCE.elev],3,89))),0,32)*cos(rad([REFERENCE.displayaz]))" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="70" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="hourshadowlight">[REFERENCE.elev] &gt; 0 &amp;&amp; ([CONFIGURATION.palette] == "light" || [CONFIGURATION.palette] == "sandstone")</Expression>
+            </Expressions>
+            <Compare expression="hourshadowlight">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="hour_shadow_light" />
+                <Transform target="angle" value="([HOUR_0_11]*30+[MINUTE]*0.5)" />
+                <Transform target="x" value="-clamp(6.3/tan(rad(clamp([REFERENCE.elev],3,89))),0,32)*sin(rad([REFERENCE.displayaz]))" />
+                <Transform target="y" value="clamp(6.3/tan(rad(clamp([REFERENCE.elev],3,89))),0,32)*cos(rad([REFERENCE.displayaz]))" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="70" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="minuteshadowdark">[REFERENCE.elev] &gt; 0 &amp;&amp; !([CONFIGURATION.palette] == "light" || [CONFIGURATION.palette] == "sandstone")</Expression>
+            </Expressions>
+            <Compare expression="minuteshadowdark">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="minute_shadow_dark" />
+                <Transform target="angle" value="([MINUTE]*6+[SECOND]*0.1)" />
+                <Transform target="x" value="-clamp(8.1/tan(rad(clamp([REFERENCE.elev],3,89))),0,32)*sin(rad([REFERENCE.displayaz]))" />
+                <Transform target="y" value="clamp(8.1/tan(rad(clamp([REFERENCE.elev],3,89))),0,32)*cos(rad([REFERENCE.displayaz]))" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="70" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="minuteshadowlight">[REFERENCE.elev] &gt; 0 &amp;&amp; ([CONFIGURATION.palette] == "light" || [CONFIGURATION.palette] == "sandstone")</Expression>
+            </Expressions>
+            <Compare expression="minuteshadowlight">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="minute_shadow_light" />
+                <Transform target="angle" value="([MINUTE]*6+[SECOND]*0.1)" />
+                <Transform target="x" value="-clamp(8.1/tan(rad(clamp([REFERENCE.elev],3,89))),0,32)*sin(rad([REFERENCE.displayaz]))" />
+                <Transform target="y" value="clamp(8.1/tan(rad(clamp([REFERENCE.elev],3,89))),0,32)*cos(rad([REFERENCE.displayaz]))" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="70" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="solar_altitude">([CONFIGURATION.solar_readouts] == "readouts_on")&amp;&amp;[REFERENCE.solarCity]&gt;0</Expression>
+            </Expressions>
+            <Compare expression="solar_altitude">
+              <Group name="NormalizedBranch_0003_violet" x="0" y="0" width="480" height="480">
+                <PartImage x="124" y="199" width="42" height="36" tintColor="#90FF54">
+                  <Image resource="sun_elevation" />
+                  <Transform target="y" value="(abs(([HOUR_0_11]*30+[MINUTE]*0.5)-270) &lt; 22 || abs(([MINUTE]*6+[SECOND]*0.1)-270) &lt; 22) ? 135 : 199" />
+                </PartImage>
+                <PartText x="94" y="229" width="108" height="37">
+                  <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+                    <Font family="q_lower" size="30" color="#FBF4FF">
+                      <Template>%s°<Parameter expression="round([REFERENCE.elev])" />
+                      </Template>
+                    </Font>
+                  </Text>
+                  <Transform target="y" value="(abs(([HOUR_0_11]*30+[MINUTE]*0.5)-270) &lt; 22 || abs(([MINUTE]*6+[SECOND]*0.1)-270) &lt; 22) ? 165 : 229" />
+                </PartText>
+              </Group>
+            </Compare>
+          </Condition>
+          <PartText x="280" y="207" width="108" height="22">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+              <Font family="q_lower" size="17" color="#90FF54">
+                <Template>%s<Parameter expression="([DAY_OF_WEEK] == 1 ? &quot;SUN&quot; : [DAY_OF_WEEK] == 2 ? &quot;MON&quot; : [DAY_OF_WEEK] == 3 ? &quot;TUE&quot; : [DAY_OF_WEEK] == 4 ? &quot;WED&quot; : [DAY_OF_WEEK] == 5 ? &quot;THU&quot; : [DAY_OF_WEEK] == 6 ? &quot;FRI&quot; : &quot;SAT&quot;)" />
+                </Template>
+              </Font>
+            </Text>
+            <Transform target="y" value="(abs(([HOUR_0_11]*30+[MINUTE]*0.5)-90) &lt; 22 || abs(([MINUTE]*6+[SECOND]*0.1)-90) &lt; 22) ? 143 : 207" />
+          </PartText>
+          <PartText x="280" y="229" width="108" height="37">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+              <Font family="q_lower" size="30" color="#FBF4FF">
+                <Template>%s<Parameter expression="[DAY]" />
+                </Template>
+              </Font>
+            </Text>
+            <Transform target="y" value="(abs(([HOUR_0_11]*30+[MINUTE]*0.5)-90) &lt; 22 || abs(([MINUTE]*6+[SECOND]*0.1)-90) &lt; 22) ? 165 : 229" />
+          </PartText>
+          <Condition>
+            <Expressions>
+              <Expression name="solar_sunset">[CONFIGURATION.solar_readouts] == "readouts_on"</Expression>
+            </Expressions>
+            <Compare expression="solar_sunset">
+              <Group name="NormalizedBranch_0004_violet" x="0" y="0" width="480" height="480">
+                <PartImage x="219" y="304" width="42" height="34" tintColor="#90FF54">
+                  <Image resource="sunset_icon" />
+                </PartImage>
+                <Condition>
+                  <Expressions>
+                    <Expression name="solar_event_valid">[REFERENCE.solarCity]&gt;0&amp;&amp;abs([REFERENCE.solarSetCos])&lt;=1</Expression>
+                  </Expressions>
+                  <Compare expression="solar_event_valid">
+                    <PartText x="155" y="331" width="170" height="35">
+                      <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+                        <Font family="q_lower" size="21" color="#FBF4FF">
+                          <Template>%s %s:%s<Parameter expression="[REFERENCE.solarCity]==1?&quot;LON&quot;:[REFERENCE.solarCity]==2?&quot;BER&quot;:[REFERENCE.solarCity]==3?&quot;NYC&quot;:[REFERENCE.solarCity]==4?&quot;LAX&quot;:[REFERENCE.solarCity]==5?&quot;ALA&quot;:[REFERENCE.solarCity]==6?&quot;DXB&quot;:[REFERENCE.solarCity]==7?&quot;DEL&quot;:[REFERENCE.solarCity]==8?&quot;TYO&quot;:[REFERENCE.solarCity]==9?&quot;SYD&quot;:[REFERENCE.solarCity]==10?&quot;CPT&quot;:[REFERENCE.solarCity]==11?&quot;SAO&quot;:[REFERENCE.solarCity]==12?&quot;REK&quot;:&quot;SET CITY&quot;" />
+                            <Parameter expression="numberFormat(&quot;00&quot;,floor([REFERENCE.set]/60))" />
+                            <Parameter expression="numberFormat(&quot;00&quot;,[REFERENCE.set]%60)" />
+                          </Template>
+                        </Font>
+                      </Text>
+                    </PartText>
+                  </Compare>
+                  <Default>
+                    <PartText x="155" y="331" width="170" height="35">
+                      <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+                        <Font family="q_lower" size="21" color="#FBF4FF">
+                          <Template>%s<Parameter expression="[REFERENCE.solarCity]==0?&quot;SET CITY&quot;:&quot;NO SUNSET&quot;" />
+                          </Template>
+                        </Font>
+                      </Text>
+                    </PartText>
+                  </Default>
+                </Condition>
+              </Group>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="hourdark">!([CONFIGURATION.palette] == "light" || [CONFIGURATION.palette] == "sandstone")</Expression>
+            </Expressions>
+            <Compare expression="hourdark">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="hour_dark" />
+                <Transform target="angle" value="([HOUR_0_11]*30+[MINUTE]*0.5)" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="70" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="hourlight">([CONFIGURATION.palette] == "light" || [CONFIGURATION.palette] == "sandstone")</Expression>
+            </Expressions>
+            <Compare expression="hourlight">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="hour_light" />
+                <Transform target="angle" value="([HOUR_0_11]*30+[MINUTE]*0.5)" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="70" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="minutedark">!([CONFIGURATION.palette] == "light" || [CONFIGURATION.palette] == "sandstone")</Expression>
+            </Expressions>
+            <Compare expression="minutedark">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="minute_dark" />
+                <Transform target="angle" value="([MINUTE]*6+[SECOND]*0.1)" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="70" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="minutelight">([CONFIGURATION.palette] == "light" || [CONFIGURATION.palette] == "sandstone")</Expression>
+            </Expressions>
+            <Compare expression="minutelight">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="minute_light" />
+                <Transform target="angle" value="([MINUTE]*6+[SECOND]*0.1)" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="70" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="seconds_visible">[CONFIGURATION.seconds] == "seconds_on"</Expression>
+            </Expressions>
+            <Compare expression="seconds_visible">
+              <Group name="NormalizedBranch_0005_violet" x="0" y="0" width="480" height="480">
+                <PartDraw x="0" y="0" width="480" height="480">
+                  <Line startX="240" startY="240" endX="240" endY="241">
+                    <Stroke color="#96FF1D" thickness="3" cap="ROUND" />
+                    <Transform target="startX" value="240-37*sin(rad([SECOND]*6))" />
+                    <Transform target="startY" value="240+37*cos(rad([SECOND]*6))" />
+                    <Transform target="endX" value="240+208*sin(rad([SECOND]*6))" />
+                    <Transform target="endY" value="240-208*cos(rad([SECOND]*6))" />
+                  </Line>
+                </PartDraw>
+                <PartDraw x="0" y="0" width="480" height="480">
+                  <Line startX="240" startY="240" endX="240" endY="241">
+                    <Stroke color="#96FF1D" thickness="9.9" cap="ROUND" />
+                    <Transform target="startX" value="240-53*sin(rad([SECOND]*6))" />
+                    <Transform target="startY" value="240+53*cos(rad([SECOND]*6))" />
+                    <Transform target="endX" value="240-20*sin(rad([SECOND]*6))" />
+                    <Transform target="endY" value="240+20*cos(rad([SECOND]*6))" />
+                  </Line>
+                </PartDraw>
+              </Group>
+            </Compare>
+          </Condition>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Ellipse x="227.5" y="227.5" width="25.0" height="25.0">
+              <Fill color="#FBF4FF" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Ellipse x="231.3" y="231.3" width="17.4" height="17.4">
+              <Fill color="#221526" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Ellipse x="235.4" y="235.4" width="9.2" height="9.2">
+              <Fill color="#96FF1D" />
+            </Ellipse>
+          </PartDraw>
+        </Group>
+      </Compare>
+      <Compare expression="palette_dark_x_forest">
+        <Group name="Active_dark_forest" x="0" y="0" width="480" height="480" alpha="255">
+          <Localization locales="en_US" calendar="GREGORIAN" />
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <Condition>
+            <Expressions>
+              <Expression name="darkday">[CONFIGURATION.palette] == "forest" &amp;&amp; [REFERENCE.elev] &gt; 0</Expression>
+            </Expressions>
+            <Compare expression="darkday">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_dark_day" />
+                <Transform target="angle" value="[REFERENCE.displayaz]" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="300" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="darknight">[CONFIGURATION.palette] == "forest" &amp;&amp; [REFERENCE.elev] &lt;= 0</Expression>
+            </Expressions>
+            <Compare expression="darknight">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_dark_night" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="300" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="lightday">[CONFIGURATION.palette] == "light" &amp;&amp; [REFERENCE.elev] &gt; 0</Expression>
+            </Expressions>
+            <Compare expression="lightday">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_light_day" />
+                <Transform target="angle" value="[REFERENCE.displayaz]" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="300" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="lightnight">[CONFIGURATION.palette] == "light" &amp;&amp; [REFERENCE.elev] &lt;= 0</Expression>
+            </Expressions>
+            <Compare expression="lightnight">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_light_night" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="300" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="graphiteday">[CONFIGURATION.palette] == "graphite" &amp;&amp; [REFERENCE.elev] &gt; 0</Expression>
+            </Expressions>
+            <Compare expression="graphiteday">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_graphite_day" />
+                <Transform target="angle" value="[REFERENCE.displayaz]" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="300" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="graphitenight">[CONFIGURATION.palette] == "graphite" &amp;&amp; [REFERENCE.elev] &lt;= 0</Expression>
+            </Expressions>
+            <Compare expression="graphitenight">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_graphite_night" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="300" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="sandstoneday">[CONFIGURATION.palette] == "sandstone" &amp;&amp; [REFERENCE.elev] &gt; 0</Expression>
+            </Expressions>
+            <Compare expression="sandstoneday">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_sandstone_day" />
+                <Transform target="angle" value="[REFERENCE.displayaz]" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="300" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="sandstonenight">[CONFIGURATION.palette] == "sandstone" &amp;&amp; [REFERENCE.elev] &lt;= 0</Expression>
+            </Expressions>
+            <Compare expression="sandstonenight">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_sandstone_night" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="300" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Compare>
+          </Condition>
+          <PartText x="208" y="30" width="64" height="23">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+              <Font family="q_lower" size="15" color="#BBECD0">
+                <Template>%s<Parameter expression="&quot;N&quot;" />
+                </Template>
+              </Font>
+            </Text>
+            <Transform target="y" value="[CONFIGURATION.orientation] == &quot;south&quot; ? 434 : 30" />
+          </PartText>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="240.0" startY="22.0" endX="240.0" endY="12.0">
+              <Stroke color="#BBECD0" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="349.0" startY="51.20646197499235" endX="354.0" endY="42.54620793714798">
+              <Stroke color="#BBECD0" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="428.7935380250076" startY="130.99999999999997" endX="437.453792062852" endY="125.99999999999997">
+              <Stroke color="#BBECD0" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="458.0" startY="240.0" endX="468.0" endY="240.0">
+              <Stroke color="#BBECD0" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="428.79353802500765" startY="348.99999999999994" endX="437.453792062852" endY="353.99999999999994">
+              <Stroke color="#BBECD0" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="349.0" startY="428.79353802500765" endX="354.0" endY="437.453792062852">
+              <Stroke color="#BBECD0" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="240.00000000000003" startY="458.0" endX="240.00000000000003" endY="468.0">
+              <Stroke color="#BBECD0" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="130.99999999999997" startY="428.7935380250076" endX="125.99999999999997" endY="437.453792062852">
+              <Stroke color="#BBECD0" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="51.206461974992436" startY="349.0000000000001" endX="42.54620793714804" endY="354.0000000000001">
+              <Stroke color="#BBECD0" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="22.0" startY="240.00000000000003" endX="12.0" endY="240.00000000000003">
+              <Stroke color="#BBECD0" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="51.20646197499238" startY="130.99999999999997" endX="42.54620793714801" endY="125.99999999999997">
+              <Stroke color="#BBECD0" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="130.9999999999999" startY="51.206461974992436" endX="125.9999999999999" endY="42.54620793714804">
+              <Stroke color="#BBECD0" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <Condition>
+            <Expressions>
+              <Expression name="hourshadowdark">[REFERENCE.elev] &gt; 0 &amp;&amp; !([CONFIGURATION.palette] == "light" || [CONFIGURATION.palette] == "sandstone")</Expression>
+            </Expressions>
+            <Compare expression="hourshadowdark">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="hour_shadow_dark" />
+                <Transform target="angle" value="([HOUR_0_11]*30+[MINUTE]*0.5)" />
+                <Transform target="x" value="-clamp(6.3/tan(rad(clamp([REFERENCE.elev],3,89))),0,32)*sin(rad([REFERENCE.displayaz]))" />
+                <Transform target="y" value="clamp(6.3/tan(rad(clamp([REFERENCE.elev],3,89))),0,32)*cos(rad([REFERENCE.displayaz]))" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="300" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="hourshadowlight">[REFERENCE.elev] &gt; 0 &amp;&amp; ([CONFIGURATION.palette] == "light" || [CONFIGURATION.palette] == "sandstone")</Expression>
+            </Expressions>
+            <Compare expression="hourshadowlight">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="hour_shadow_light" />
+                <Transform target="angle" value="([HOUR_0_11]*30+[MINUTE]*0.5)" />
+                <Transform target="x" value="-clamp(6.3/tan(rad(clamp([REFERENCE.elev],3,89))),0,32)*sin(rad([REFERENCE.displayaz]))" />
+                <Transform target="y" value="clamp(6.3/tan(rad(clamp([REFERENCE.elev],3,89))),0,32)*cos(rad([REFERENCE.displayaz]))" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="300" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="minuteshadowdark">[REFERENCE.elev] &gt; 0 &amp;&amp; !([CONFIGURATION.palette] == "light" || [CONFIGURATION.palette] == "sandstone")</Expression>
+            </Expressions>
+            <Compare expression="minuteshadowdark">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="minute_shadow_dark" />
+                <Transform target="angle" value="([MINUTE]*6+[SECOND]*0.1)" />
+                <Transform target="x" value="-clamp(8.1/tan(rad(clamp([REFERENCE.elev],3,89))),0,32)*sin(rad([REFERENCE.displayaz]))" />
+                <Transform target="y" value="clamp(8.1/tan(rad(clamp([REFERENCE.elev],3,89))),0,32)*cos(rad([REFERENCE.displayaz]))" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="300" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="minuteshadowlight">[REFERENCE.elev] &gt; 0 &amp;&amp; ([CONFIGURATION.palette] == "light" || [CONFIGURATION.palette] == "sandstone")</Expression>
+            </Expressions>
+            <Compare expression="minuteshadowlight">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="minute_shadow_light" />
+                <Transform target="angle" value="([MINUTE]*6+[SECOND]*0.1)" />
+                <Transform target="x" value="-clamp(8.1/tan(rad(clamp([REFERENCE.elev],3,89))),0,32)*sin(rad([REFERENCE.displayaz]))" />
+                <Transform target="y" value="clamp(8.1/tan(rad(clamp([REFERENCE.elev],3,89))),0,32)*cos(rad([REFERENCE.displayaz]))" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="300" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="solar_altitude">([CONFIGURATION.solar_readouts] == "readouts_on")&amp;&amp;[REFERENCE.solarCity]&gt;0</Expression>
+            </Expressions>
+            <Compare expression="solar_altitude">
+              <Group name="NormalizedBranch_0003_forest" x="0" y="0" width="480" height="480">
+                <PartImage x="124" y="199" width="42" height="36" tintColor="#FF54AC">
+                  <Image resource="sun_elevation" />
+                  <Transform target="y" value="(abs(([HOUR_0_11]*30+[MINUTE]*0.5)-270) &lt; 22 || abs(([MINUTE]*6+[SECOND]*0.1)-270) &lt; 22) ? 135 : 199" />
+                </PartImage>
+                <PartText x="94" y="229" width="108" height="37">
+                  <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+                    <Font family="q_lower" size="30" color="#F4FFF9">
+                      <Template>%s°<Parameter expression="round([REFERENCE.elev])" />
+                      </Template>
+                    </Font>
+                  </Text>
+                  <Transform target="y" value="(abs(([HOUR_0_11]*30+[MINUTE]*0.5)-270) &lt; 22 || abs(([MINUTE]*6+[SECOND]*0.1)-270) &lt; 22) ? 165 : 229" />
+                </PartText>
+              </Group>
+            </Compare>
+          </Condition>
+          <PartText x="280" y="207" width="108" height="22">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+              <Font family="q_lower" size="17" color="#FF54AC">
+                <Template>%s<Parameter expression="([DAY_OF_WEEK] == 1 ? &quot;SUN&quot; : [DAY_OF_WEEK] == 2 ? &quot;MON&quot; : [DAY_OF_WEEK] == 3 ? &quot;TUE&quot; : [DAY_OF_WEEK] == 4 ? &quot;WED&quot; : [DAY_OF_WEEK] == 5 ? &quot;THU&quot; : [DAY_OF_WEEK] == 6 ? &quot;FRI&quot; : &quot;SAT&quot;)" />
+                </Template>
+              </Font>
+            </Text>
+            <Transform target="y" value="(abs(([HOUR_0_11]*30+[MINUTE]*0.5)-90) &lt; 22 || abs(([MINUTE]*6+[SECOND]*0.1)-90) &lt; 22) ? 143 : 207" />
+          </PartText>
+          <PartText x="280" y="229" width="108" height="37">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+              <Font family="q_lower" size="30" color="#F4FFF9">
+                <Template>%s<Parameter expression="[DAY]" />
+                </Template>
+              </Font>
+            </Text>
+            <Transform target="y" value="(abs(([HOUR_0_11]*30+[MINUTE]*0.5)-90) &lt; 22 || abs(([MINUTE]*6+[SECOND]*0.1)-90) &lt; 22) ? 165 : 229" />
+          </PartText>
+          <Condition>
+            <Expressions>
+              <Expression name="solar_sunset">[CONFIGURATION.solar_readouts] == "readouts_on"</Expression>
+            </Expressions>
+            <Compare expression="solar_sunset">
+              <Group name="NormalizedBranch_0004_forest" x="0" y="0" width="480" height="480">
+                <PartImage x="219" y="304" width="42" height="34" tintColor="#FF54AC">
+                  <Image resource="sunset_icon" />
+                </PartImage>
+                <Condition>
+                  <Expressions>
+                    <Expression name="solar_event_valid">[REFERENCE.solarCity]&gt;0&amp;&amp;abs([REFERENCE.solarSetCos])&lt;=1</Expression>
+                  </Expressions>
+                  <Compare expression="solar_event_valid">
+                    <PartText x="155" y="331" width="170" height="35">
+                      <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+                        <Font family="q_lower" size="21" color="#F4FFF9">
+                          <Template>%s %s:%s<Parameter expression="[REFERENCE.solarCity]==1?&quot;LON&quot;:[REFERENCE.solarCity]==2?&quot;BER&quot;:[REFERENCE.solarCity]==3?&quot;NYC&quot;:[REFERENCE.solarCity]==4?&quot;LAX&quot;:[REFERENCE.solarCity]==5?&quot;ALA&quot;:[REFERENCE.solarCity]==6?&quot;DXB&quot;:[REFERENCE.solarCity]==7?&quot;DEL&quot;:[REFERENCE.solarCity]==8?&quot;TYO&quot;:[REFERENCE.solarCity]==9?&quot;SYD&quot;:[REFERENCE.solarCity]==10?&quot;CPT&quot;:[REFERENCE.solarCity]==11?&quot;SAO&quot;:[REFERENCE.solarCity]==12?&quot;REK&quot;:&quot;SET CITY&quot;" />
+                            <Parameter expression="numberFormat(&quot;00&quot;,floor([REFERENCE.set]/60))" />
+                            <Parameter expression="numberFormat(&quot;00&quot;,[REFERENCE.set]%60)" />
+                          </Template>
+                        </Font>
+                      </Text>
+                    </PartText>
+                  </Compare>
+                  <Default>
+                    <PartText x="155" y="331" width="170" height="35">
+                      <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+                        <Font family="q_lower" size="21" color="#F4FFF9">
+                          <Template>%s<Parameter expression="[REFERENCE.solarCity]==0?&quot;SET CITY&quot;:&quot;NO SUNSET&quot;" />
+                          </Template>
+                        </Font>
+                      </Text>
+                    </PartText>
+                  </Default>
+                </Condition>
+              </Group>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="hourdark">!([CONFIGURATION.palette] == "light" || [CONFIGURATION.palette] == "sandstone")</Expression>
+            </Expressions>
+            <Compare expression="hourdark">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="hour_dark" />
+                <Transform target="angle" value="([HOUR_0_11]*30+[MINUTE]*0.5)" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="300" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="hourlight">([CONFIGURATION.palette] == "light" || [CONFIGURATION.palette] == "sandstone")</Expression>
+            </Expressions>
+            <Compare expression="hourlight">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="hour_light" />
+                <Transform target="angle" value="([HOUR_0_11]*30+[MINUTE]*0.5)" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="300" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="minutedark">!([CONFIGURATION.palette] == "light" || [CONFIGURATION.palette] == "sandstone")</Expression>
+            </Expressions>
+            <Compare expression="minutedark">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="minute_dark" />
+                <Transform target="angle" value="([MINUTE]*6+[SECOND]*0.1)" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="300" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="minutelight">([CONFIGURATION.palette] == "light" || [CONFIGURATION.palette] == "sandstone")</Expression>
+            </Expressions>
+            <Compare expression="minutelight">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="minute_light" />
+                <Transform target="angle" value="([MINUTE]*6+[SECOND]*0.1)" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="300" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="seconds_visible">[CONFIGURATION.seconds] == "seconds_on"</Expression>
+            </Expressions>
+            <Compare expression="seconds_visible">
+              <Group name="NormalizedBranch_0005_forest" x="0" y="0" width="480" height="480">
+                <PartDraw x="0" y="0" width="480" height="480">
+                  <Line startX="240" startY="240" endX="240" endY="241">
+                    <Stroke color="#FF1DBC" thickness="3" cap="ROUND" />
+                    <Transform target="startX" value="240-37*sin(rad([SECOND]*6))" />
+                    <Transform target="startY" value="240+37*cos(rad([SECOND]*6))" />
+                    <Transform target="endX" value="240+208*sin(rad([SECOND]*6))" />
+                    <Transform target="endY" value="240-208*cos(rad([SECOND]*6))" />
+                  </Line>
+                </PartDraw>
+                <PartDraw x="0" y="0" width="480" height="480">
+                  <Line startX="240" startY="240" endX="240" endY="241">
+                    <Stroke color="#FF1DBC" thickness="9.9" cap="ROUND" />
+                    <Transform target="startX" value="240-53*sin(rad([SECOND]*6))" />
+                    <Transform target="startY" value="240+53*cos(rad([SECOND]*6))" />
+                    <Transform target="endX" value="240-20*sin(rad([SECOND]*6))" />
+                    <Transform target="endY" value="240+20*cos(rad([SECOND]*6))" />
+                  </Line>
+                </PartDraw>
+              </Group>
+            </Compare>
+          </Condition>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Ellipse x="227.5" y="227.5" width="25.0" height="25.0">
+              <Fill color="#F4FFF9" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Ellipse x="231.3" y="231.3" width="17.4" height="17.4">
+              <Fill color="#15261F" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Ellipse x="235.4" y="235.4" width="9.2" height="9.2">
+              <Fill color="#FF1DBC" />
+            </Ellipse>
+          </PartDraw>
+        </Group>
+      </Compare>
+    </Condition>
+    <Condition>
+      <Expressions>
+        <Expression name="palette_light">[CONFIGURATION.palette] == "light"</Expression>
+      </Expressions>
+      <Compare expression="palette_light">
+        <Group name="Active_light" x="0" y="0" width="480" height="480" alpha="255">
+          <Localization locales="en_US" calendar="GREGORIAN" />
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <Condition>
+            <Expressions>
+              <Expression name="darkday">[CONFIGURATION.palette] == "dark" &amp;&amp; [REFERENCE.elev] &gt; 0</Expression>
+              <Expression name="darkday_x_violet">[CONFIGURATION.palette] == "violet" &amp;&amp; [REFERENCE.elev] &gt; 0</Expression>
+              <Expression name="darkday_x_forest">[CONFIGURATION.palette] == "forest" &amp;&amp; [REFERENCE.elev] &gt; 0</Expression>
+            </Expressions>
+            <Compare expression="darkday">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_dark_day" />
+                <Transform target="angle" value="[REFERENCE.displayaz]" />
+              </PartImage>
+            </Compare>
+            <Compare expression="darkday_x_violet">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_dark_day" />
+                <Transform target="angle" value="[REFERENCE.displayaz]" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="70" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Compare>
+            <Compare expression="darkday_x_forest">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_dark_day" />
+                <Transform target="angle" value="[REFERENCE.displayaz]" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="300" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="darknight">[CONFIGURATION.palette] == "dark" &amp;&amp; [REFERENCE.elev] &lt;= 0</Expression>
+              <Expression name="darknight_x_violet">[CONFIGURATION.palette] == "violet" &amp;&amp; [REFERENCE.elev] &lt;= 0</Expression>
+              <Expression name="darknight_x_forest">[CONFIGURATION.palette] == "forest" &amp;&amp; [REFERENCE.elev] &lt;= 0</Expression>
+            </Expressions>
+            <Compare expression="darknight">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_dark_night" />
+              </PartImage>
+            </Compare>
+            <Compare expression="darknight_x_violet">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_dark_night" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="70" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Compare>
+            <Compare expression="darknight_x_forest">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_dark_night" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="300" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="lightday">[CONFIGURATION.palette] == "light" &amp;&amp; [REFERENCE.elev] &gt; 0</Expression>
+            </Expressions>
+            <Compare expression="lightday">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_light_day" />
+                <Transform target="angle" value="[REFERENCE.displayaz]" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="lightnight">[CONFIGURATION.palette] == "light" &amp;&amp; [REFERENCE.elev] &lt;= 0</Expression>
+            </Expressions>
+            <Compare expression="lightnight">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_light_night" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="graphiteday">[CONFIGURATION.palette] == "graphite" &amp;&amp; [REFERENCE.elev] &gt; 0</Expression>
+            </Expressions>
+            <Compare expression="graphiteday">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_graphite_day" />
+                <Transform target="angle" value="[REFERENCE.displayaz]" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="graphitenight">[CONFIGURATION.palette] == "graphite" &amp;&amp; [REFERENCE.elev] &lt;= 0</Expression>
+            </Expressions>
+            <Compare expression="graphitenight">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_graphite_night" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="sandstoneday">[CONFIGURATION.palette] == "sandstone" &amp;&amp; [REFERENCE.elev] &gt; 0</Expression>
+            </Expressions>
+            <Compare expression="sandstoneday">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_sandstone_day" />
+                <Transform target="angle" value="[REFERENCE.displayaz]" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="sandstonenight">[CONFIGURATION.palette] == "sandstone" &amp;&amp; [REFERENCE.elev] &lt;= 0</Expression>
+            </Expressions>
+            <Compare expression="sandstonenight">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_sandstone_night" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <PartText x="208" y="30" width="64" height="23">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+              <Font family="q_lower" size="15" color="#435E71">
+                <Template>%s<Parameter expression="&quot;N&quot;" />
+                </Template>
+              </Font>
+            </Text>
+            <Transform target="y" value="[CONFIGURATION.orientation] == &quot;south&quot; ? 434 : 30" />
+          </PartText>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="240.0" startY="22.0" endX="240.0" endY="12.0">
+              <Stroke color="#435E71" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="349.0" startY="51.20646197499235" endX="354.0" endY="42.54620793714798">
+              <Stroke color="#435E71" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="428.7935380250076" startY="130.99999999999997" endX="437.453792062852" endY="125.99999999999997">
+              <Stroke color="#435E71" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="458.0" startY="240.0" endX="468.0" endY="240.0">
+              <Stroke color="#435E71" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="428.79353802500765" startY="348.99999999999994" endX="437.453792062852" endY="353.99999999999994">
+              <Stroke color="#435E71" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="349.0" startY="428.79353802500765" endX="354.0" endY="437.453792062852">
+              <Stroke color="#435E71" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="240.00000000000003" startY="458.0" endX="240.00000000000003" endY="468.0">
+              <Stroke color="#435E71" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="130.99999999999997" startY="428.7935380250076" endX="125.99999999999997" endY="437.453792062852">
+              <Stroke color="#435E71" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="51.206461974992436" startY="349.0000000000001" endX="42.54620793714804" endY="354.0000000000001">
+              <Stroke color="#435E71" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="22.0" startY="240.00000000000003" endX="12.0" endY="240.00000000000003">
+              <Stroke color="#435E71" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="51.20646197499238" startY="130.99999999999997" endX="42.54620793714801" endY="125.99999999999997">
+              <Stroke color="#435E71" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="130.9999999999999" startY="51.206461974992436" endX="125.9999999999999" endY="42.54620793714804">
+              <Stroke color="#435E71" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <Condition>
+            <Expressions>
+              <Expression name="hourshadowdark">[REFERENCE.elev] &gt; 0 &amp;&amp; !([CONFIGURATION.palette] == "light" || [CONFIGURATION.palette] == "sandstone")</Expression>
+            </Expressions>
+            <Compare expression="hourshadowdark">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="hour_shadow_dark" />
+                <Transform target="angle" value="([HOUR_0_11]*30+[MINUTE]*0.5)" />
+                <Transform target="x" value="-clamp(6.3/tan(rad(clamp([REFERENCE.elev],3,89))),0,32)*sin(rad([REFERENCE.displayaz]))" />
+                <Transform target="y" value="clamp(6.3/tan(rad(clamp([REFERENCE.elev],3,89))),0,32)*cos(rad([REFERENCE.displayaz]))" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="hourshadowlight">[REFERENCE.elev] &gt; 0 &amp;&amp; ([CONFIGURATION.palette] == "light" || [CONFIGURATION.palette] == "sandstone")</Expression>
+            </Expressions>
+            <Compare expression="hourshadowlight">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="hour_shadow_light" />
+                <Transform target="angle" value="([HOUR_0_11]*30+[MINUTE]*0.5)" />
+                <Transform target="x" value="-clamp(6.3/tan(rad(clamp([REFERENCE.elev],3,89))),0,32)*sin(rad([REFERENCE.displayaz]))" />
+                <Transform target="y" value="clamp(6.3/tan(rad(clamp([REFERENCE.elev],3,89))),0,32)*cos(rad([REFERENCE.displayaz]))" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="minuteshadowdark">[REFERENCE.elev] &gt; 0 &amp;&amp; !([CONFIGURATION.palette] == "light" || [CONFIGURATION.palette] == "sandstone")</Expression>
+            </Expressions>
+            <Compare expression="minuteshadowdark">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="minute_shadow_dark" />
+                <Transform target="angle" value="([MINUTE]*6+[SECOND]*0.1)" />
+                <Transform target="x" value="-clamp(8.1/tan(rad(clamp([REFERENCE.elev],3,89))),0,32)*sin(rad([REFERENCE.displayaz]))" />
+                <Transform target="y" value="clamp(8.1/tan(rad(clamp([REFERENCE.elev],3,89))),0,32)*cos(rad([REFERENCE.displayaz]))" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="minuteshadowlight">[REFERENCE.elev] &gt; 0 &amp;&amp; ([CONFIGURATION.palette] == "light" || [CONFIGURATION.palette] == "sandstone")</Expression>
+            </Expressions>
+            <Compare expression="minuteshadowlight">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="minute_shadow_light" />
+                <Transform target="angle" value="([MINUTE]*6+[SECOND]*0.1)" />
+                <Transform target="x" value="-clamp(8.1/tan(rad(clamp([REFERENCE.elev],3,89))),0,32)*sin(rad([REFERENCE.displayaz]))" />
+                <Transform target="y" value="clamp(8.1/tan(rad(clamp([REFERENCE.elev],3,89))),0,32)*cos(rad([REFERENCE.displayaz]))" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="solar_altitude">([CONFIGURATION.solar_readouts] == "readouts_on")&amp;&amp;[REFERENCE.solarCity]&gt;0</Expression>
+            </Expressions>
+            <Compare expression="solar_altitude">
+              <Group name="NormalizedBranch_0006" x="0" y="0" width="480" height="480">
+                <PartImage x="124" y="199" width="42" height="36" tintColor="#A1430E">
+                  <Image resource="sun_elevation" />
+                  <Transform target="y" value="(abs(([HOUR_0_11]*30+[MINUTE]*0.5)-270) &lt; 22 || abs(([MINUTE]*6+[SECOND]*0.1)-270) &lt; 22) ? 135 : 199" />
+                </PartImage>
+                <PartText x="94" y="229" width="108" height="37">
+                  <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+                    <Font family="q_lower" size="30" color="#223444">
+                      <Template>%s°<Parameter expression="round([REFERENCE.elev])" />
+                      </Template>
+                    </Font>
+                  </Text>
+                  <Transform target="y" value="(abs(([HOUR_0_11]*30+[MINUTE]*0.5)-270) &lt; 22 || abs(([MINUTE]*6+[SECOND]*0.1)-270) &lt; 22) ? 165 : 229" />
+                </PartText>
+              </Group>
+            </Compare>
+          </Condition>
+          <PartText x="280" y="207" width="108" height="22">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+              <Font family="q_lower" size="17" color="#A1430E">
+                <Template>%s<Parameter expression="([DAY_OF_WEEK] == 1 ? &quot;SUN&quot; : [DAY_OF_WEEK] == 2 ? &quot;MON&quot; : [DAY_OF_WEEK] == 3 ? &quot;TUE&quot; : [DAY_OF_WEEK] == 4 ? &quot;WED&quot; : [DAY_OF_WEEK] == 5 ? &quot;THU&quot; : [DAY_OF_WEEK] == 6 ? &quot;FRI&quot; : &quot;SAT&quot;)" />
+                </Template>
+              </Font>
+            </Text>
+            <Transform target="y" value="(abs(([HOUR_0_11]*30+[MINUTE]*0.5)-90) &lt; 22 || abs(([MINUTE]*6+[SECOND]*0.1)-90) &lt; 22) ? 143 : 207" />
+          </PartText>
+          <PartText x="280" y="229" width="108" height="37">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+              <Font family="q_lower" size="30" color="#223444">
+                <Template>%s<Parameter expression="[DAY]" />
+                </Template>
+              </Font>
+            </Text>
+            <Transform target="y" value="(abs(([HOUR_0_11]*30+[MINUTE]*0.5)-90) &lt; 22 || abs(([MINUTE]*6+[SECOND]*0.1)-90) &lt; 22) ? 165 : 229" />
+          </PartText>
+          <Condition>
+            <Expressions>
+              <Expression name="solar_sunset">[CONFIGURATION.solar_readouts] == "readouts_on"</Expression>
+            </Expressions>
+            <Compare expression="solar_sunset">
+              <Group name="NormalizedBranch_0007" x="0" y="0" width="480" height="480">
+                <PartImage x="219" y="304" width="42" height="34" tintColor="#A1430E">
+                  <Image resource="sunset_icon" />
+                </PartImage>
+                <Condition>
+                  <Expressions>
+                    <Expression name="solar_event_valid">[REFERENCE.solarCity]&gt;0&amp;&amp;abs([REFERENCE.solarSetCos])&lt;=1</Expression>
+                  </Expressions>
+                  <Compare expression="solar_event_valid">
+                    <PartText x="155" y="331" width="170" height="35">
+                      <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+                        <Font family="q_lower" size="21" color="#223444">
+                          <Template>%s %s:%s<Parameter expression="[REFERENCE.solarCity]==1?&quot;LON&quot;:[REFERENCE.solarCity]==2?&quot;BER&quot;:[REFERENCE.solarCity]==3?&quot;NYC&quot;:[REFERENCE.solarCity]==4?&quot;LAX&quot;:[REFERENCE.solarCity]==5?&quot;ALA&quot;:[REFERENCE.solarCity]==6?&quot;DXB&quot;:[REFERENCE.solarCity]==7?&quot;DEL&quot;:[REFERENCE.solarCity]==8?&quot;TYO&quot;:[REFERENCE.solarCity]==9?&quot;SYD&quot;:[REFERENCE.solarCity]==10?&quot;CPT&quot;:[REFERENCE.solarCity]==11?&quot;SAO&quot;:[REFERENCE.solarCity]==12?&quot;REK&quot;:&quot;SET CITY&quot;" />
+                            <Parameter expression="numberFormat(&quot;00&quot;,floor([REFERENCE.set]/60))" />
+                            <Parameter expression="numberFormat(&quot;00&quot;,[REFERENCE.set]%60)" />
+                          </Template>
+                        </Font>
+                      </Text>
+                    </PartText>
+                  </Compare>
+                  <Default>
+                    <PartText x="155" y="331" width="170" height="35">
+                      <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+                        <Font family="q_lower" size="21" color="#223444">
+                          <Template>%s<Parameter expression="[REFERENCE.solarCity]==0?&quot;SET CITY&quot;:&quot;NO SUNSET&quot;" />
+                          </Template>
+                        </Font>
+                      </Text>
+                    </PartText>
+                  </Default>
+                </Condition>
+              </Group>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="hourdark">!([CONFIGURATION.palette] == "light" || [CONFIGURATION.palette] == "sandstone")</Expression>
+            </Expressions>
+            <Compare expression="hourdark">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="hour_dark" />
+                <Transform target="angle" value="([HOUR_0_11]*30+[MINUTE]*0.5)" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="hourlight">([CONFIGURATION.palette] == "light" || [CONFIGURATION.palette] == "sandstone")</Expression>
+            </Expressions>
+            <Compare expression="hourlight">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="hour_light" />
+                <Transform target="angle" value="([HOUR_0_11]*30+[MINUTE]*0.5)" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="minutedark">!([CONFIGURATION.palette] == "light" || [CONFIGURATION.palette] == "sandstone")</Expression>
+            </Expressions>
+            <Compare expression="minutedark">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="minute_dark" />
+                <Transform target="angle" value="([MINUTE]*6+[SECOND]*0.1)" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="minutelight">([CONFIGURATION.palette] == "light" || [CONFIGURATION.palette] == "sandstone")</Expression>
+            </Expressions>
+            <Compare expression="minutelight">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="minute_light" />
+                <Transform target="angle" value="([MINUTE]*6+[SECOND]*0.1)" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="seconds_visible">[CONFIGURATION.seconds] == "seconds_on"</Expression>
+            </Expressions>
+            <Compare expression="seconds_visible">
+              <Group name="NormalizedBranch_0008" x="0" y="0" width="480" height="480">
+                <PartDraw x="0" y="0" width="480" height="480">
+                  <Line startX="240" startY="240" endX="240" endY="241">
+                    <Stroke color="#FF601D" thickness="3" cap="ROUND" />
+                    <Transform target="startX" value="240-37*sin(rad([SECOND]*6))" />
+                    <Transform target="startY" value="240+37*cos(rad([SECOND]*6))" />
+                    <Transform target="endX" value="240+208*sin(rad([SECOND]*6))" />
+                    <Transform target="endY" value="240-208*cos(rad([SECOND]*6))" />
+                  </Line>
+                </PartDraw>
+                <PartDraw x="0" y="0" width="480" height="480">
+                  <Line startX="240" startY="240" endX="240" endY="241">
+                    <Stroke color="#FF601D" thickness="9.9" cap="ROUND" />
+                    <Transform target="startX" value="240-53*sin(rad([SECOND]*6))" />
+                    <Transform target="startY" value="240+53*cos(rad([SECOND]*6))" />
+                    <Transform target="endX" value="240-20*sin(rad([SECOND]*6))" />
+                    <Transform target="endY" value="240+20*cos(rad([SECOND]*6))" />
+                  </Line>
+                </PartDraw>
+              </Group>
+            </Compare>
+          </Condition>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Ellipse x="227.5" y="227.5" width="25.0" height="25.0">
+              <Fill color="#223444" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Ellipse x="231.3" y="231.3" width="17.4" height="17.4">
+              <Fill color="#151C26" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Ellipse x="235.4" y="235.4" width="9.2" height="9.2">
+              <Fill color="#FF601D" />
+            </Ellipse>
+          </PartDraw>
+        </Group>
+      </Compare>
+    </Condition>
+    <Condition>
+      <Expressions>
+        <Expression name="palette_graphite">[CONFIGURATION.palette] == "graphite"</Expression>
+      </Expressions>
+      <Compare expression="palette_graphite">
+        <Group name="Active_graphite" x="0" y="0" width="480" height="480" alpha="255">
+          <Localization locales="en_US" calendar="GREGORIAN" />
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <Condition>
+            <Expressions>
+              <Expression name="darkday">[CONFIGURATION.palette] == "dark" &amp;&amp; [REFERENCE.elev] &gt; 0</Expression>
+              <Expression name="darkday_x_violet">[CONFIGURATION.palette] == "violet" &amp;&amp; [REFERENCE.elev] &gt; 0</Expression>
+              <Expression name="darkday_x_forest">[CONFIGURATION.palette] == "forest" &amp;&amp; [REFERENCE.elev] &gt; 0</Expression>
+            </Expressions>
+            <Compare expression="darkday">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_dark_day" />
+                <Transform target="angle" value="[REFERENCE.displayaz]" />
+              </PartImage>
+            </Compare>
+            <Compare expression="darkday_x_violet">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_dark_day" />
+                <Transform target="angle" value="[REFERENCE.displayaz]" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="70" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Compare>
+            <Compare expression="darkday_x_forest">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_dark_day" />
+                <Transform target="angle" value="[REFERENCE.displayaz]" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="300" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="darknight">[CONFIGURATION.palette] == "dark" &amp;&amp; [REFERENCE.elev] &lt;= 0</Expression>
+              <Expression name="darknight_x_violet">[CONFIGURATION.palette] == "violet" &amp;&amp; [REFERENCE.elev] &lt;= 0</Expression>
+              <Expression name="darknight_x_forest">[CONFIGURATION.palette] == "forest" &amp;&amp; [REFERENCE.elev] &lt;= 0</Expression>
+            </Expressions>
+            <Compare expression="darknight">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_dark_night" />
+              </PartImage>
+            </Compare>
+            <Compare expression="darknight_x_violet">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_dark_night" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="70" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Compare>
+            <Compare expression="darknight_x_forest">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_dark_night" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="300" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="lightday">[CONFIGURATION.palette] == "light" &amp;&amp; [REFERENCE.elev] &gt; 0</Expression>
+            </Expressions>
+            <Compare expression="lightday">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_light_day" />
+                <Transform target="angle" value="[REFERENCE.displayaz]" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="lightnight">[CONFIGURATION.palette] == "light" &amp;&amp; [REFERENCE.elev] &lt;= 0</Expression>
+            </Expressions>
+            <Compare expression="lightnight">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_light_night" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="graphiteday">[CONFIGURATION.palette] == "graphite" &amp;&amp; [REFERENCE.elev] &gt; 0</Expression>
+            </Expressions>
+            <Compare expression="graphiteday">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_graphite_day" />
+                <Transform target="angle" value="[REFERENCE.displayaz]" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="graphitenight">[CONFIGURATION.palette] == "graphite" &amp;&amp; [REFERENCE.elev] &lt;= 0</Expression>
+            </Expressions>
+            <Compare expression="graphitenight">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_graphite_night" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="sandstoneday">[CONFIGURATION.palette] == "sandstone" &amp;&amp; [REFERENCE.elev] &gt; 0</Expression>
+            </Expressions>
+            <Compare expression="sandstoneday">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_sandstone_day" />
+                <Transform target="angle" value="[REFERENCE.displayaz]" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="sandstonenight">[CONFIGURATION.palette] == "sandstone" &amp;&amp; [REFERENCE.elev] &lt;= 0</Expression>
+            </Expressions>
+            <Compare expression="sandstonenight">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_sandstone_night" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <PartText x="208" y="30" width="64" height="23">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+              <Font family="q_lower" size="15" color="#BDCCD6">
+                <Template>%s<Parameter expression="&quot;N&quot;" />
+                </Template>
+              </Font>
+            </Text>
+            <Transform target="y" value="[CONFIGURATION.orientation] == &quot;south&quot; ? 434 : 30" />
+          </PartText>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="240.0" startY="22.0" endX="240.0" endY="12.0">
+              <Stroke color="#BDCCD6" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="349.0" startY="51.20646197499235" endX="354.0" endY="42.54620793714798">
+              <Stroke color="#BDCCD6" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="428.7935380250076" startY="130.99999999999997" endX="437.453792062852" endY="125.99999999999997">
+              <Stroke color="#BDCCD6" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="458.0" startY="240.0" endX="468.0" endY="240.0">
+              <Stroke color="#BDCCD6" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="428.79353802500765" startY="348.99999999999994" endX="437.453792062852" endY="353.99999999999994">
+              <Stroke color="#BDCCD6" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="349.0" startY="428.79353802500765" endX="354.0" endY="437.453792062852">
+              <Stroke color="#BDCCD6" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="240.00000000000003" startY="458.0" endX="240.00000000000003" endY="468.0">
+              <Stroke color="#BDCCD6" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="130.99999999999997" startY="428.7935380250076" endX="125.99999999999997" endY="437.453792062852">
+              <Stroke color="#BDCCD6" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="51.206461974992436" startY="349.0000000000001" endX="42.54620793714804" endY="354.0000000000001">
+              <Stroke color="#BDCCD6" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="22.0" startY="240.00000000000003" endX="12.0" endY="240.00000000000003">
+              <Stroke color="#BDCCD6" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="51.20646197499238" startY="130.99999999999997" endX="42.54620793714801" endY="125.99999999999997">
+              <Stroke color="#BDCCD6" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="130.9999999999999" startY="51.206461974992436" endX="125.9999999999999" endY="42.54620793714804">
+              <Stroke color="#BDCCD6" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <Condition>
+            <Expressions>
+              <Expression name="hourshadowdark">[REFERENCE.elev] &gt; 0 &amp;&amp; !([CONFIGURATION.palette] == "light" || [CONFIGURATION.palette] == "sandstone")</Expression>
+            </Expressions>
+            <Compare expression="hourshadowdark">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="hour_shadow_dark" />
+                <Transform target="angle" value="([HOUR_0_11]*30+[MINUTE]*0.5)" />
+                <Transform target="x" value="-clamp(6.3/tan(rad(clamp([REFERENCE.elev],3,89))),0,32)*sin(rad([REFERENCE.displayaz]))" />
+                <Transform target="y" value="clamp(6.3/tan(rad(clamp([REFERENCE.elev],3,89))),0,32)*cos(rad([REFERENCE.displayaz]))" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="hourshadowlight">[REFERENCE.elev] &gt; 0 &amp;&amp; ([CONFIGURATION.palette] == "light" || [CONFIGURATION.palette] == "sandstone")</Expression>
+            </Expressions>
+            <Compare expression="hourshadowlight">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="hour_shadow_light" />
+                <Transform target="angle" value="([HOUR_0_11]*30+[MINUTE]*0.5)" />
+                <Transform target="x" value="-clamp(6.3/tan(rad(clamp([REFERENCE.elev],3,89))),0,32)*sin(rad([REFERENCE.displayaz]))" />
+                <Transform target="y" value="clamp(6.3/tan(rad(clamp([REFERENCE.elev],3,89))),0,32)*cos(rad([REFERENCE.displayaz]))" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="minuteshadowdark">[REFERENCE.elev] &gt; 0 &amp;&amp; !([CONFIGURATION.palette] == "light" || [CONFIGURATION.palette] == "sandstone")</Expression>
+            </Expressions>
+            <Compare expression="minuteshadowdark">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="minute_shadow_dark" />
+                <Transform target="angle" value="([MINUTE]*6+[SECOND]*0.1)" />
+                <Transform target="x" value="-clamp(8.1/tan(rad(clamp([REFERENCE.elev],3,89))),0,32)*sin(rad([REFERENCE.displayaz]))" />
+                <Transform target="y" value="clamp(8.1/tan(rad(clamp([REFERENCE.elev],3,89))),0,32)*cos(rad([REFERENCE.displayaz]))" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="minuteshadowlight">[REFERENCE.elev] &gt; 0 &amp;&amp; ([CONFIGURATION.palette] == "light" || [CONFIGURATION.palette] == "sandstone")</Expression>
+            </Expressions>
+            <Compare expression="minuteshadowlight">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="minute_shadow_light" />
+                <Transform target="angle" value="([MINUTE]*6+[SECOND]*0.1)" />
+                <Transform target="x" value="-clamp(8.1/tan(rad(clamp([REFERENCE.elev],3,89))),0,32)*sin(rad([REFERENCE.displayaz]))" />
+                <Transform target="y" value="clamp(8.1/tan(rad(clamp([REFERENCE.elev],3,89))),0,32)*cos(rad([REFERENCE.displayaz]))" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="solar_altitude">([CONFIGURATION.solar_readouts] == "readouts_on")&amp;&amp;[REFERENCE.solarCity]&gt;0</Expression>
+            </Expressions>
+            <Compare expression="solar_altitude">
+              <Group name="NormalizedBranch_0009" x="0" y="0" width="480" height="480">
+                <PartImage x="124" y="199" width="42" height="36" tintColor="#FFA754">
+                  <Image resource="sun_elevation" />
+                  <Transform target="y" value="(abs(([HOUR_0_11]*30+[MINUTE]*0.5)-270) &lt; 22 || abs(([MINUTE]*6+[SECOND]*0.1)-270) &lt; 22) ? 135 : 199" />
+                </PartImage>
+                <PartText x="94" y="229" width="108" height="37">
+                  <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+                    <Font family="q_lower" size="30" color="#EEF7FF">
+                      <Template>%s°<Parameter expression="round([REFERENCE.elev])" />
+                      </Template>
+                    </Font>
+                  </Text>
+                  <Transform target="y" value="(abs(([HOUR_0_11]*30+[MINUTE]*0.5)-270) &lt; 22 || abs(([MINUTE]*6+[SECOND]*0.1)-270) &lt; 22) ? 165 : 229" />
+                </PartText>
+              </Group>
+            </Compare>
+          </Condition>
+          <PartText x="280" y="207" width="108" height="22">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+              <Font family="q_lower" size="17" color="#FFA754">
+                <Template>%s<Parameter expression="([DAY_OF_WEEK] == 1 ? &quot;SUN&quot; : [DAY_OF_WEEK] == 2 ? &quot;MON&quot; : [DAY_OF_WEEK] == 3 ? &quot;TUE&quot; : [DAY_OF_WEEK] == 4 ? &quot;WED&quot; : [DAY_OF_WEEK] == 5 ? &quot;THU&quot; : [DAY_OF_WEEK] == 6 ? &quot;FRI&quot; : &quot;SAT&quot;)" />
+                </Template>
+              </Font>
+            </Text>
+            <Transform target="y" value="(abs(([HOUR_0_11]*30+[MINUTE]*0.5)-90) &lt; 22 || abs(([MINUTE]*6+[SECOND]*0.1)-90) &lt; 22) ? 143 : 207" />
+          </PartText>
+          <PartText x="280" y="229" width="108" height="37">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+              <Font family="q_lower" size="30" color="#EEF7FF">
+                <Template>%s<Parameter expression="[DAY]" />
+                </Template>
+              </Font>
+            </Text>
+            <Transform target="y" value="(abs(([HOUR_0_11]*30+[MINUTE]*0.5)-90) &lt; 22 || abs(([MINUTE]*6+[SECOND]*0.1)-90) &lt; 22) ? 165 : 229" />
+          </PartText>
+          <Condition>
+            <Expressions>
+              <Expression name="solar_sunset">[CONFIGURATION.solar_readouts] == "readouts_on"</Expression>
+            </Expressions>
+            <Compare expression="solar_sunset">
+              <Group name="NormalizedBranch_0010" x="0" y="0" width="480" height="480">
+                <PartImage x="219" y="304" width="42" height="34" tintColor="#FFA754">
+                  <Image resource="sunset_icon" />
+                </PartImage>
+                <Condition>
+                  <Expressions>
+                    <Expression name="solar_event_valid">[REFERENCE.solarCity]&gt;0&amp;&amp;abs([REFERENCE.solarSetCos])&lt;=1</Expression>
+                  </Expressions>
+                  <Compare expression="solar_event_valid">
+                    <PartText x="155" y="331" width="170" height="35">
+                      <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+                        <Font family="q_lower" size="21" color="#EEF7FF">
+                          <Template>%s %s:%s<Parameter expression="[REFERENCE.solarCity]==1?&quot;LON&quot;:[REFERENCE.solarCity]==2?&quot;BER&quot;:[REFERENCE.solarCity]==3?&quot;NYC&quot;:[REFERENCE.solarCity]==4?&quot;LAX&quot;:[REFERENCE.solarCity]==5?&quot;ALA&quot;:[REFERENCE.solarCity]==6?&quot;DXB&quot;:[REFERENCE.solarCity]==7?&quot;DEL&quot;:[REFERENCE.solarCity]==8?&quot;TYO&quot;:[REFERENCE.solarCity]==9?&quot;SYD&quot;:[REFERENCE.solarCity]==10?&quot;CPT&quot;:[REFERENCE.solarCity]==11?&quot;SAO&quot;:[REFERENCE.solarCity]==12?&quot;REK&quot;:&quot;SET CITY&quot;" />
+                            <Parameter expression="numberFormat(&quot;00&quot;,floor([REFERENCE.set]/60))" />
+                            <Parameter expression="numberFormat(&quot;00&quot;,[REFERENCE.set]%60)" />
+                          </Template>
+                        </Font>
+                      </Text>
+                    </PartText>
+                  </Compare>
+                  <Default>
+                    <PartText x="155" y="331" width="170" height="35">
+                      <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+                        <Font family="q_lower" size="21" color="#EEF7FF">
+                          <Template>%s<Parameter expression="[REFERENCE.solarCity]==0?&quot;SET CITY&quot;:&quot;NO SUNSET&quot;" />
+                          </Template>
+                        </Font>
+                      </Text>
+                    </PartText>
+                  </Default>
+                </Condition>
+              </Group>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="hourdark">!([CONFIGURATION.palette] == "light" || [CONFIGURATION.palette] == "sandstone")</Expression>
+            </Expressions>
+            <Compare expression="hourdark">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="hour_dark" />
+                <Transform target="angle" value="([HOUR_0_11]*30+[MINUTE]*0.5)" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="hourlight">([CONFIGURATION.palette] == "light" || [CONFIGURATION.palette] == "sandstone")</Expression>
+            </Expressions>
+            <Compare expression="hourlight">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="hour_light" />
+                <Transform target="angle" value="([HOUR_0_11]*30+[MINUTE]*0.5)" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="minutedark">!([CONFIGURATION.palette] == "light" || [CONFIGURATION.palette] == "sandstone")</Expression>
+            </Expressions>
+            <Compare expression="minutedark">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="minute_dark" />
+                <Transform target="angle" value="([MINUTE]*6+[SECOND]*0.1)" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="minutelight">([CONFIGURATION.palette] == "light" || [CONFIGURATION.palette] == "sandstone")</Expression>
+            </Expressions>
+            <Compare expression="minutelight">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="minute_light" />
+                <Transform target="angle" value="([MINUTE]*6+[SECOND]*0.1)" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="seconds_visible">[CONFIGURATION.seconds] == "seconds_on"</Expression>
+            </Expressions>
+            <Compare expression="seconds_visible">
+              <Group name="NormalizedBranch_0011" x="0" y="0" width="480" height="480">
+                <PartDraw x="0" y="0" width="480" height="480">
+                  <Line startX="240" startY="240" endX="240" endY="241">
+                    <Stroke color="#FF601D" thickness="3" cap="ROUND" />
+                    <Transform target="startX" value="240-37*sin(rad([SECOND]*6))" />
+                    <Transform target="startY" value="240+37*cos(rad([SECOND]*6))" />
+                    <Transform target="endX" value="240+208*sin(rad([SECOND]*6))" />
+                    <Transform target="endY" value="240-208*cos(rad([SECOND]*6))" />
+                  </Line>
+                </PartDraw>
+                <PartDraw x="0" y="0" width="480" height="480">
+                  <Line startX="240" startY="240" endX="240" endY="241">
+                    <Stroke color="#FF601D" thickness="9.9" cap="ROUND" />
+                    <Transform target="startX" value="240-53*sin(rad([SECOND]*6))" />
+                    <Transform target="startY" value="240+53*cos(rad([SECOND]*6))" />
+                    <Transform target="endX" value="240-20*sin(rad([SECOND]*6))" />
+                    <Transform target="endY" value="240+20*cos(rad([SECOND]*6))" />
+                  </Line>
+                </PartDraw>
+              </Group>
+            </Compare>
+          </Condition>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Ellipse x="227.5" y="227.5" width="25.0" height="25.0">
+              <Fill color="#EEF7FF" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Ellipse x="231.3" y="231.3" width="17.4" height="17.4">
+              <Fill color="#151C26" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Ellipse x="235.4" y="235.4" width="9.2" height="9.2">
+              <Fill color="#FF601D" />
+            </Ellipse>
+          </PartDraw>
+        </Group>
+      </Compare>
+    </Condition>
+    <Condition>
+      <Expressions>
+        <Expression name="palette_sandstone">[CONFIGURATION.palette] == "sandstone"</Expression>
+      </Expressions>
+      <Compare expression="palette_sandstone">
+        <Group name="Active_sandstone" x="0" y="0" width="480" height="480" alpha="255">
+          <Localization locales="en_US" calendar="GREGORIAN" />
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <Condition>
+            <Expressions>
+              <Expression name="darkday">[CONFIGURATION.palette] == "dark" &amp;&amp; [REFERENCE.elev] &gt; 0</Expression>
+              <Expression name="darkday_x_violet">[CONFIGURATION.palette] == "violet" &amp;&amp; [REFERENCE.elev] &gt; 0</Expression>
+              <Expression name="darkday_x_forest">[CONFIGURATION.palette] == "forest" &amp;&amp; [REFERENCE.elev] &gt; 0</Expression>
+            </Expressions>
+            <Compare expression="darkday">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_dark_day" />
+                <Transform target="angle" value="[REFERENCE.displayaz]" />
+              </PartImage>
+            </Compare>
+            <Compare expression="darkday_x_violet">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_dark_day" />
+                <Transform target="angle" value="[REFERENCE.displayaz]" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="70" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Compare>
+            <Compare expression="darkday_x_forest">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_dark_day" />
+                <Transform target="angle" value="[REFERENCE.displayaz]" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="300" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="darknight">[CONFIGURATION.palette] == "dark" &amp;&amp; [REFERENCE.elev] &lt;= 0</Expression>
+              <Expression name="darknight_x_violet">[CONFIGURATION.palette] == "violet" &amp;&amp; [REFERENCE.elev] &lt;= 0</Expression>
+              <Expression name="darknight_x_forest">[CONFIGURATION.palette] == "forest" &amp;&amp; [REFERENCE.elev] &lt;= 0</Expression>
+            </Expressions>
+            <Compare expression="darknight">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_dark_night" />
+              </PartImage>
+            </Compare>
+            <Compare expression="darknight_x_violet">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_dark_night" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="70" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Compare>
+            <Compare expression="darknight_x_forest">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_dark_night" />
+                <ImageFilters>
+                  <HsbFilter hueRotate="300" saturate="1" brightness="1" />
+                </ImageFilters>
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="lightday">[CONFIGURATION.palette] == "light" &amp;&amp; [REFERENCE.elev] &gt; 0</Expression>
+            </Expressions>
+            <Compare expression="lightday">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_light_day" />
+                <Transform target="angle" value="[REFERENCE.displayaz]" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="lightnight">[CONFIGURATION.palette] == "light" &amp;&amp; [REFERENCE.elev] &lt;= 0</Expression>
+            </Expressions>
+            <Compare expression="lightnight">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_light_night" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="graphiteday">[CONFIGURATION.palette] == "graphite" &amp;&amp; [REFERENCE.elev] &gt; 0</Expression>
+            </Expressions>
+            <Compare expression="graphiteday">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_graphite_day" />
+                <Transform target="angle" value="[REFERENCE.displayaz]" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="graphitenight">[CONFIGURATION.palette] == "graphite" &amp;&amp; [REFERENCE.elev] &lt;= 0</Expression>
+            </Expressions>
+            <Compare expression="graphitenight">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_graphite_night" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="sandstoneday">[CONFIGURATION.palette] == "sandstone" &amp;&amp; [REFERENCE.elev] &gt; 0</Expression>
+            </Expressions>
+            <Compare expression="sandstoneday">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_sandstone_day" />
+                <Transform target="angle" value="[REFERENCE.displayaz]" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="sandstonenight">[CONFIGURATION.palette] == "sandstone" &amp;&amp; [REFERENCE.elev] &lt;= 0</Expression>
+            </Expressions>
+            <Compare expression="sandstonenight">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="dial_sandstone_night" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <PartText x="208" y="30" width="64" height="23">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+              <Font family="q_lower" size="15" color="#594D3E">
+                <Template>%s<Parameter expression="&quot;N&quot;" />
+                </Template>
+              </Font>
+            </Text>
+            <Transform target="y" value="[CONFIGURATION.orientation] == &quot;south&quot; ? 434 : 30" />
+          </PartText>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="240.0" startY="22.0" endX="240.0" endY="12.0">
+              <Stroke color="#594D3E" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="349.0" startY="51.20646197499235" endX="354.0" endY="42.54620793714798">
+              <Stroke color="#594D3E" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="428.7935380250076" startY="130.99999999999997" endX="437.453792062852" endY="125.99999999999997">
+              <Stroke color="#594D3E" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="458.0" startY="240.0" endX="468.0" endY="240.0">
+              <Stroke color="#594D3E" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="428.79353802500765" startY="348.99999999999994" endX="437.453792062852" endY="353.99999999999994">
+              <Stroke color="#594D3E" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="349.0" startY="428.79353802500765" endX="354.0" endY="437.453792062852">
+              <Stroke color="#594D3E" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="240.00000000000003" startY="458.0" endX="240.00000000000003" endY="468.0">
+              <Stroke color="#594D3E" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="130.99999999999997" startY="428.7935380250076" endX="125.99999999999997" endY="437.453792062852">
+              <Stroke color="#594D3E" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="51.206461974992436" startY="349.0000000000001" endX="42.54620793714804" endY="354.0000000000001">
+              <Stroke color="#594D3E" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="22.0" startY="240.00000000000003" endX="12.0" endY="240.00000000000003">
+              <Stroke color="#594D3E" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="51.20646197499238" startY="130.99999999999997" endX="42.54620793714801" endY="125.99999999999997">
+              <Stroke color="#594D3E" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Line startX="130.9999999999999" startY="51.206461974992436" endX="125.9999999999999" endY="42.54620793714804">
+              <Stroke color="#594D3E" thickness="3" cap="ROUND" />
+            </Line>
+          </PartDraw>
+          <Condition>
+            <Expressions>
+              <Expression name="hourshadowdark">[REFERENCE.elev] &gt; 0 &amp;&amp; !([CONFIGURATION.palette] == "light" || [CONFIGURATION.palette] == "sandstone")</Expression>
+            </Expressions>
+            <Compare expression="hourshadowdark">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="hour_shadow_dark" />
+                <Transform target="angle" value="([HOUR_0_11]*30+[MINUTE]*0.5)" />
+                <Transform target="x" value="-clamp(6.3/tan(rad(clamp([REFERENCE.elev],3,89))),0,32)*sin(rad([REFERENCE.displayaz]))" />
+                <Transform target="y" value="clamp(6.3/tan(rad(clamp([REFERENCE.elev],3,89))),0,32)*cos(rad([REFERENCE.displayaz]))" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="hourshadowlight">[REFERENCE.elev] &gt; 0 &amp;&amp; ([CONFIGURATION.palette] == "light" || [CONFIGURATION.palette] == "sandstone")</Expression>
+            </Expressions>
+            <Compare expression="hourshadowlight">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="hour_shadow_light" />
+                <Transform target="angle" value="([HOUR_0_11]*30+[MINUTE]*0.5)" />
+                <Transform target="x" value="-clamp(6.3/tan(rad(clamp([REFERENCE.elev],3,89))),0,32)*sin(rad([REFERENCE.displayaz]))" />
+                <Transform target="y" value="clamp(6.3/tan(rad(clamp([REFERENCE.elev],3,89))),0,32)*cos(rad([REFERENCE.displayaz]))" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="minuteshadowdark">[REFERENCE.elev] &gt; 0 &amp;&amp; !([CONFIGURATION.palette] == "light" || [CONFIGURATION.palette] == "sandstone")</Expression>
+            </Expressions>
+            <Compare expression="minuteshadowdark">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="minute_shadow_dark" />
+                <Transform target="angle" value="([MINUTE]*6+[SECOND]*0.1)" />
+                <Transform target="x" value="-clamp(8.1/tan(rad(clamp([REFERENCE.elev],3,89))),0,32)*sin(rad([REFERENCE.displayaz]))" />
+                <Transform target="y" value="clamp(8.1/tan(rad(clamp([REFERENCE.elev],3,89))),0,32)*cos(rad([REFERENCE.displayaz]))" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="minuteshadowlight">[REFERENCE.elev] &gt; 0 &amp;&amp; ([CONFIGURATION.palette] == "light" || [CONFIGURATION.palette] == "sandstone")</Expression>
+            </Expressions>
+            <Compare expression="minuteshadowlight">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="minute_shadow_light" />
+                <Transform target="angle" value="([MINUTE]*6+[SECOND]*0.1)" />
+                <Transform target="x" value="-clamp(8.1/tan(rad(clamp([REFERENCE.elev],3,89))),0,32)*sin(rad([REFERENCE.displayaz]))" />
+                <Transform target="y" value="clamp(8.1/tan(rad(clamp([REFERENCE.elev],3,89))),0,32)*cos(rad([REFERENCE.displayaz]))" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="solar_altitude">([CONFIGURATION.solar_readouts] == "readouts_on")&amp;&amp;[REFERENCE.solarCity]&gt;0</Expression>
+            </Expressions>
+            <Compare expression="solar_altitude">
+              <Group name="NormalizedBranch_0012" x="0" y="0" width="480" height="480">
+                <PartImage x="124" y="199" width="42" height="36" tintColor="#A1430E">
+                  <Image resource="sun_elevation" />
+                  <Transform target="y" value="(abs(([HOUR_0_11]*30+[MINUTE]*0.5)-270) &lt; 22 || abs(([MINUTE]*6+[SECOND]*0.1)-270) &lt; 22) ? 135 : 199" />
+                </PartImage>
+                <PartText x="94" y="229" width="108" height="37">
+                  <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+                    <Font family="q_lower" size="30" color="#223444">
+                      <Template>%s°<Parameter expression="round([REFERENCE.elev])" />
+                      </Template>
+                    </Font>
+                  </Text>
+                  <Transform target="y" value="(abs(([HOUR_0_11]*30+[MINUTE]*0.5)-270) &lt; 22 || abs(([MINUTE]*6+[SECOND]*0.1)-270) &lt; 22) ? 165 : 229" />
+                </PartText>
+              </Group>
+            </Compare>
+          </Condition>
+          <PartText x="280" y="207" width="108" height="22">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+              <Font family="q_lower" size="17" color="#A1430E">
+                <Template>%s<Parameter expression="([DAY_OF_WEEK] == 1 ? &quot;SUN&quot; : [DAY_OF_WEEK] == 2 ? &quot;MON&quot; : [DAY_OF_WEEK] == 3 ? &quot;TUE&quot; : [DAY_OF_WEEK] == 4 ? &quot;WED&quot; : [DAY_OF_WEEK] == 5 ? &quot;THU&quot; : [DAY_OF_WEEK] == 6 ? &quot;FRI&quot; : &quot;SAT&quot;)" />
+                </Template>
+              </Font>
+            </Text>
+            <Transform target="y" value="(abs(([HOUR_0_11]*30+[MINUTE]*0.5)-90) &lt; 22 || abs(([MINUTE]*6+[SECOND]*0.1)-90) &lt; 22) ? 143 : 207" />
+          </PartText>
+          <PartText x="280" y="229" width="108" height="37">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+              <Font family="q_lower" size="30" color="#223444">
+                <Template>%s<Parameter expression="[DAY]" />
+                </Template>
+              </Font>
+            </Text>
+            <Transform target="y" value="(abs(([HOUR_0_11]*30+[MINUTE]*0.5)-90) &lt; 22 || abs(([MINUTE]*6+[SECOND]*0.1)-90) &lt; 22) ? 165 : 229" />
+          </PartText>
+          <Condition>
+            <Expressions>
+              <Expression name="solar_sunset">[CONFIGURATION.solar_readouts] == "readouts_on"</Expression>
+            </Expressions>
+            <Compare expression="solar_sunset">
+              <Group name="NormalizedBranch_0013" x="0" y="0" width="480" height="480">
+                <PartImage x="219" y="304" width="42" height="34" tintColor="#A1430E">
+                  <Image resource="sunset_icon" />
+                </PartImage>
+                <Condition>
+                  <Expressions>
+                    <Expression name="solar_event_valid">[REFERENCE.solarCity]&gt;0&amp;&amp;abs([REFERENCE.solarSetCos])&lt;=1</Expression>
+                  </Expressions>
+                  <Compare expression="solar_event_valid">
+                    <PartText x="155" y="331" width="170" height="35">
+                      <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+                        <Font family="q_lower" size="21" color="#223444">
+                          <Template>%s %s:%s<Parameter expression="[REFERENCE.solarCity]==1?&quot;LON&quot;:[REFERENCE.solarCity]==2?&quot;BER&quot;:[REFERENCE.solarCity]==3?&quot;NYC&quot;:[REFERENCE.solarCity]==4?&quot;LAX&quot;:[REFERENCE.solarCity]==5?&quot;ALA&quot;:[REFERENCE.solarCity]==6?&quot;DXB&quot;:[REFERENCE.solarCity]==7?&quot;DEL&quot;:[REFERENCE.solarCity]==8?&quot;TYO&quot;:[REFERENCE.solarCity]==9?&quot;SYD&quot;:[REFERENCE.solarCity]==10?&quot;CPT&quot;:[REFERENCE.solarCity]==11?&quot;SAO&quot;:[REFERENCE.solarCity]==12?&quot;REK&quot;:&quot;SET CITY&quot;" />
+                            <Parameter expression="numberFormat(&quot;00&quot;,floor([REFERENCE.set]/60))" />
+                            <Parameter expression="numberFormat(&quot;00&quot;,[REFERENCE.set]%60)" />
+                          </Template>
+                        </Font>
+                      </Text>
+                    </PartText>
+                  </Compare>
+                  <Default>
+                    <PartText x="155" y="331" width="170" height="35">
+                      <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+                        <Font family="q_lower" size="21" color="#223444">
+                          <Template>%s<Parameter expression="[REFERENCE.solarCity]==0?&quot;SET CITY&quot;:&quot;NO SUNSET&quot;" />
+                          </Template>
+                        </Font>
+                      </Text>
+                    </PartText>
+                  </Default>
+                </Condition>
+              </Group>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="hourdark">!([CONFIGURATION.palette] == "light" || [CONFIGURATION.palette] == "sandstone")</Expression>
+            </Expressions>
+            <Compare expression="hourdark">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="hour_dark" />
+                <Transform target="angle" value="([HOUR_0_11]*30+[MINUTE]*0.5)" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="hourlight">([CONFIGURATION.palette] == "light" || [CONFIGURATION.palette] == "sandstone")</Expression>
+            </Expressions>
+            <Compare expression="hourlight">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="hour_light" />
+                <Transform target="angle" value="([HOUR_0_11]*30+[MINUTE]*0.5)" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="minutedark">!([CONFIGURATION.palette] == "light" || [CONFIGURATION.palette] == "sandstone")</Expression>
+            </Expressions>
+            <Compare expression="minutedark">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="minute_dark" />
+                <Transform target="angle" value="([MINUTE]*6+[SECOND]*0.1)" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="minutelight">([CONFIGURATION.palette] == "light" || [CONFIGURATION.palette] == "sandstone")</Expression>
+            </Expressions>
+            <Compare expression="minutelight">
+              <PartImage x="0" y="0" width="480" height="480">
+                <Image resource="minute_light" />
+                <Transform target="angle" value="([MINUTE]*6+[SECOND]*0.1)" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="seconds_visible">[CONFIGURATION.seconds] == "seconds_on"</Expression>
+            </Expressions>
+            <Compare expression="seconds_visible">
+              <Group name="NormalizedBranch_0014" x="0" y="0" width="480" height="480">
+                <PartDraw x="0" y="0" width="480" height="480">
+                  <Line startX="240" startY="240" endX="240" endY="241">
+                    <Stroke color="#FF601D" thickness="3" cap="ROUND" />
+                    <Transform target="startX" value="240-37*sin(rad([SECOND]*6))" />
+                    <Transform target="startY" value="240+37*cos(rad([SECOND]*6))" />
+                    <Transform target="endX" value="240+208*sin(rad([SECOND]*6))" />
+                    <Transform target="endY" value="240-208*cos(rad([SECOND]*6))" />
+                  </Line>
+                </PartDraw>
+                <PartDraw x="0" y="0" width="480" height="480">
+                  <Line startX="240" startY="240" endX="240" endY="241">
+                    <Stroke color="#FF601D" thickness="9.9" cap="ROUND" />
+                    <Transform target="startX" value="240-53*sin(rad([SECOND]*6))" />
+                    <Transform target="startY" value="240+53*cos(rad([SECOND]*6))" />
+                    <Transform target="endX" value="240-20*sin(rad([SECOND]*6))" />
+                    <Transform target="endY" value="240+20*cos(rad([SECOND]*6))" />
+                  </Line>
+                </PartDraw>
+              </Group>
+            </Compare>
+          </Condition>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Ellipse x="227.5" y="227.5" width="25.0" height="25.0">
+              <Fill color="#223444" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Ellipse x="231.3" y="231.3" width="17.4" height="17.4">
+              <Fill color="#151C26" />
+            </Ellipse>
+          </PartDraw>
+          <PartDraw x="0" y="0" width="480" height="480">
+            <Ellipse x="235.4" y="235.4" width="9.2" height="9.2">
+              <Fill color="#FF601D" />
+            </Ellipse>
+          </PartDraw>
+        </Group>
+      </Compare>
+    </Condition>
+    <ComplicationSlot slotId="1" displayName="optional_data" x="184" y="4" width="112" height="26" supportedTypes="SHORT_TEXT RANGED_VALUE MONOCHROMATIC_IMAGE EMPTY" isCustomizable="TRUE">
+      <DefaultProviderPolicy defaultSystemProvider="EMPTY" defaultSystemProviderType="EMPTY" />
+      <BoundingRoundBox x="0" y="0" width="112" height="26" cornerRadius="13.0" />
+      <Variant mode="AMBIENT" target="alpha" value="0" />
+      <Complication type="SHORT_TEXT">
+        <PartDraw x="0" y="0" width="112" height="26">
+          <RoundRectangle x="2" y="0" width="108" height="26" cornerRadiusX="13.0" cornerRadiusY="13.0">
+            <Fill color="#D91C2630" />
+          </RoundRectangle>
+        </PartDraw>
+        <Condition>
+          <Expressions>
+            <Expression name="has_provider_icon">textLength([COMPLICATION.MONOCHROMATIC_IMAGE]) &gt; 0</Expression>
+          </Expressions>
+          <Compare expression="has_provider_icon">
+            <PartImage x="8" y="3" width="20" height="20" tintColor="#F1F6FC">
+              <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+            </PartImage>
+          </Compare>
+        </Condition>
+        <Condition>
+          <Expressions>
+            <Expression name="no_provider_icon">textLength([COMPLICATION.MONOCHROMATIC_IMAGE]) == 0</Expression>
+          </Expressions>
+          <Compare expression="no_provider_icon">
+            <PartImage x="8" y="3" width="20" height="20" tintColor="#F1F6FC">
+              <Image resource="monitoring" />
+            </PartImage>
+          </Compare>
+        </Condition>
+        <PartText x="30" y="0" width="76" height="26">
+          <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+            <Font family="SYNC_TO_DEVICE" size="18" color="#F1F6FC">
+              <Template>%s<Parameter expression="[COMPLICATION.TEXT]" />
+              </Template>
+            </Font>
+          </Text>
+        </PartText>
+      </Complication>
+      <Complication type="RANGED_VALUE">
+        <PartDraw x="0" y="0" width="112" height="26">
+          <RoundRectangle x="2" y="0" width="108" height="26" cornerRadiusX="13.0" cornerRadiusY="13.0">
+            <Fill color="#D91C2630" />
+          </RoundRectangle>
+        </PartDraw>
+        <Condition>
+          <Expressions>
+            <Expression name="has_provider_icon">textLength([COMPLICATION.MONOCHROMATIC_IMAGE]) &gt; 0</Expression>
+          </Expressions>
+          <Compare expression="has_provider_icon">
+            <PartImage x="8" y="3" width="20" height="20" tintColor="#F1F6FC">
+              <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+            </PartImage>
+          </Compare>
+        </Condition>
+        <Condition>
+          <Expressions>
+            <Expression name="no_provider_icon">textLength([COMPLICATION.MONOCHROMATIC_IMAGE]) == 0</Expression>
+          </Expressions>
+          <Compare expression="no_provider_icon">
+            <PartImage x="8" y="3" width="20" height="20" tintColor="#F1F6FC">
+              <Image resource="monitoring" />
+            </PartImage>
+          </Compare>
+        </Condition>
+        <PartText x="30" y="0" width="76" height="26">
+          <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+            <Font family="SYNC_TO_DEVICE" size="18" color="#F1F6FC">
+              <Template>%s<Parameter expression="(textLength([COMPLICATION.TEXT]) &gt; 0 ? [COMPLICATION.TEXT] : numberFormat(&quot;0.##&quot;,[COMPLICATION.RANGED_VALUE_VALUE]))" />
+              </Template>
+            </Font>
+          </Text>
+        </PartText>
+      </Complication>
+      <Complication type="MONOCHROMATIC_IMAGE">
+        <PartDraw x="0" y="0" width="112" height="26">
+          <RoundRectangle x="2" y="0" width="108" height="26" cornerRadiusX="13.0" cornerRadiusY="13.0">
+            <Fill color="#D91C2630" />
+          </RoundRectangle>
+        </PartDraw>
+        <PartImage x="43" y="3" width="20" height="20" tintColor="#F1F6FC">
+          <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+        </PartImage>
+      </Complication>
+      <Complication type="EMPTY" />
+    </ComplicationSlot>
+  </Scene>
+</WatchFace>

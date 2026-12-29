@@ -1,0 +1,13 @@
+{
+  "name":"overlap-and-lustre",
+  "version":"1.0.0",
+  "private":true,
+  "scripts":{
+    "test":"node test.cjs",
+    "stills":"node export.cjs Overlap && node export.cjs Lustre",
+    "movies":"node export.cjs Overlap --video && node export.cjs Lustre --video",
+    "html":"node preview.cjs",
+    "build":"npm test && npm run stills && npm run html"
+  },
+  "dependencies":{"@napi-rs/canvas":"0.1.100"}
+}

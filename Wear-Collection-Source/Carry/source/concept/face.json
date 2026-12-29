@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "id": "carry",
+  "name": "Carry",
+  "kind": "concept",
+  "idea": "Make the carry from seconds to minutes visible. Ten individual marks fuse into one arc. Six arcs release the minute mechanism.",
+  "description": "An upper fan reads hours and a lower fan reads minutes. Each has a separate off-center pivot. The horizontal gap carries a large digital time between the calendar and weather.",
+  "how_to_read": "Use the central 12-hour readout or follow the two pointers from left to right. Count completed ten-second arcs clockwise from the top and add the bright teeth in the current group. The left dot column runs from Monday to Sunday. The right dot shows the temperature within the daily range.",
+  "motion": "The minute pointer returns from the 60 stop to 00 every hour. The hour pointer advances at the same time. When 12:59 becomes 01:00 both pointers return together.",
+  "aod": "Six fixed registration marks replace the seconds rim. The current hour uses an outline and the central digits remain filled. The ambient dial updates once per minute.",
+  "files": {
+    "source": "source/Carry.cjs",
+    "active": "Carry-Active.png",
+    "aod": "Carry-AOD.png",
+    "interactive": "Carry.html",
+    "animation": "Carry.mp4",
+    "variants": ["Carry-Mono.png","Carry-Mono-AOD.png","Carry-Ivory.png","Carry-Ivory-AOD.png"],
+    "states": ["Carry-Before.png","Carry-After.png"],
+    "vectors": ["Carry-Active.svg","Carry-AOD.svg"],
+    "guide": "README.md"
+  },
+  "demo": {
+    "time": "10:09:34",
+    "clock": "12h",
+    "day": "MON 28",
+    "palettes": ["Glacier","Ivory","Mono"],
+    "temperature_c": 4,
+    "daily_range_c": [-2,8],
+    "fps": 60,
+    "duration_seconds": 15,
+    "weather_simulated": true
+  },
+  "development": {
+    "edit": "Edit register() for the seconds, drive() for the flyback and frame() for dial geometry and data. The HTML preview embeds this renderer.",
+    "test": "node source/test.cjs",
+    "command_from_root": "npm install --prefix source && node source/Carry.cjs --video && node source/preview.cjs",
+    "next_step": "Check the pivot geometry with the target platform's available transforms. Bind real weather and date data, handle missing values, test ambient power and display clearances on hardware."
+  }
+}

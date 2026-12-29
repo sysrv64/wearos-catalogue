@@ -1,0 +1,23 @@
+{
+  "schema_version":1,
+  "id":"detent",
+  "name":"Detent",
+  "kind":"concept",
+  "idea":"A sixty-tooth ring doubles as a seconds hand. One tooth carries a bright enamel mark. The lever at six releases the ring once a second.",
+  "description":"A modern instrument watch with applied hour markers, faceted hands, a textured dial and an exposed balance under a steel bridge. The CAL 60 inscription refers to the tooth count.",
+  "how_to_read":"Read the short hand for hours and the long hand for minutes. The coloured tooth points inward to the seconds scale. Twelve is zero, three is fifteen and six is thirty.",
+  "motion":"The balance oscillates twice a second. The lever lifts, the ring steps six degrees and the lever returns. This is a visual interpretation of a mechanical watch.",
+  "aod":"The open balance gives way to a luminous 6. The face keeps the four numerals, markers and two hands. The time advances once a minute.",
+  "files":{
+    "source":"source/Detent.cjs",
+    "active":"Detent-Active.png",
+    "aod":"Detent-AOD.png",
+    "interactive":"Detent.html",
+    "animation":"Detent.mp4",
+    "variants":["Detent-Atlantic.png","Detent-Atlantic-AOD.png","Detent-Moss.png","Detent-Moss-AOD.png"],
+    "states":["Detent-Detail.png","Detent-Release.png"],
+    "guide":"README.md"
+  },
+  "demo":{"time":"10:08:38.293","clock":"12h","finishes":["Carbon","Atlantic","Moss"],"fps":60,"duration_seconds":15,"detail_playback_rate":0.2},
+  "development":{"platform":"Offline browser study and Node.js renderer","test":"node source/test.cjs","command_from_root":"npm install --prefix source && node source/preview.cjs && node source/Detent.cjs && node source/Detent.cjs --video"}
+}

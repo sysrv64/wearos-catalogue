@@ -1,0 +1,13 @@
+{
+  "name":"pluck-dial",
+  "version":"1.0.0",
+  "private":true,
+  "scripts":{
+    "test":"node test.cjs",
+    "stills":"node export.cjs Pluck",
+    "movies":"node export.cjs Pluck --video && node export.cjs Pluck --detail",
+    "html":"node preview.cjs",
+    "build":"npm test && npm run stills && npm run html"
+  },
+  "dependencies":{"@napi-rs/canvas":"0.1.100"}
+}

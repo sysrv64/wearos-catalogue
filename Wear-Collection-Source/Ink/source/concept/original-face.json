@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "ink",
+  "name": "Ink",
+  "kind": "Analog watch face concept",
+  "idea": "The seconds hand writes the dial. Every 15 seconds it fills one numeral. The next minute it traces the same strokes to erase them.",
+  "description": "Four large outlined numerals, a short red hour hand, a long white minute hand and a small red nib on a black field. The numerals are original Bézier centre lines.",
+  "reading": "The nib moves through 12, 3, 6 and 9 in that order. On even minutes each numeral gains a white fill. On odd minutes it returns to an outline. Hold for exact minute ticks.",
+  "aod": "The outlines stay dim and stationary. Both hands advance once per minute. No nib or ink motion.",
+  "preview_time": "10:08:36.95",
+  "demonstration": "120 seconds compressed to 15 seconds, 1080 square, 60 fps.",
+  "source": "../source/studio.cjs",
+  "files": ["Ink-Active.png", "Ink-AOD.png", "Ink.mp4", "Ink.html"],
+  "license": "MIT",
+  "credits": "Ink contributors. Shared player and export scaffolding from High Pass, Overlap and Lustre. Independent study inspired by the original OnePlus Watch. No fonts, brand assets or third-party artwork embedded."
+}

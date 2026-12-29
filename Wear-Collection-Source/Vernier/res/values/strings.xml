@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="app_name">Vernier</string>
+  <string name="cfg_scale">Minute scale</string>
+  <string name="cfg_scale_full">Numbered</string>
+  <string name="cfg_scale_ticks">Ticks only</string>
+  <string name="cfg_calendar">Calendar</string>
+  <string name="cfg_calendar_show">Show weekday and date</string>
+  <string name="cfg_calendar_hide">Hide calendar</string>
+  <string name="cfg_ambient">Always-on display</string>
+  <string name="cfg_ambient_full">AOD: Full scale</string>
+  <string name="cfg_ambient_quiet">AOD: Minimal scale</string>
+  <string name="cfg_palette">Color palette</string>
+  <string name="cfg_palette_original">Mint instrument</string>
+  <string name="cfg_palette_cobalt">Glacier</string>
+  <string name="cfg_palette_amber">Amber</string>
+  <string name="slot_0">Top data</string>
+  <string name="slot_1">Bottom data</string>
+  <string name="palette_extra_palette_teal">Teal instrument</string>
+  <string name="palette_extra_palette_rose">Rose instrument</string>
+</resources>

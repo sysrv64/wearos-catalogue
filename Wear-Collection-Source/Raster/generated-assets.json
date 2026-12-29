@@ -1,0 +1,831 @@
+{
+  "schema": 1,
+  "files": [
+    {
+      "path": "res/drawable-nodpi/preview.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "e1d93a691a472cd1ab4e59f0a32fe601499a5cb6caddcdd22bb93acf4112a714",
+      "original_bytes": 47785
+    },
+    {
+      "path": "res/drawable-nodpi/ras_date_ones_0.png",
+      "width": 220,
+      "height": 52,
+      "rgba_sha256": "c113ef8438f7d21c0ea87404886cabfe6f0a4f9d9b15e03d9bf10977d05d1262",
+      "original_bytes": 1519
+    },
+    {
+      "path": "res/drawable-nodpi/ras_date_ones_1.png",
+      "width": 220,
+      "height": 52,
+      "rgba_sha256": "aea7e0cddbf9e763869b64d07a8e5f785b10eaa08504105612249e906b60a732",
+      "original_bytes": 1438
+    },
+    {
+      "path": "res/drawable-nodpi/ras_date_ones_2.png",
+      "width": 220,
+      "height": 52,
+      "rgba_sha256": "9519e770d45a6003002406ea568dd6125b2cb9aa9d273ad34b541a1b32da5fc4",
+      "original_bytes": 1672
+    },
+    {
+      "path": "res/drawable-nodpi/ras_date_ones_3.png",
+      "width": 220,
+      "height": 52,
+      "rgba_sha256": "d4a074b3d2e0ff887710d65ecb0b29575cd5b7626cb99a0f02dbf52fefa18a61",
+      "original_bytes": 1590
+    },
+    {
+      "path": "res/drawable-nodpi/ras_date_ones_4.png",
+      "width": 220,
+      "height": 52,
+      "rgba_sha256": "0a0dc1aaff8ef4a4bdd1c652570c6d1c5a6c7b9e0ccd57d141a1fab7343a27bf",
+      "original_bytes": 1490
+    },
+    {
+      "path": "res/drawable-nodpi/ras_date_ones_5.png",
+      "width": 220,
+      "height": 52,
+      "rgba_sha256": "515f68b933d56e43714f4579b1b36c67a556d1c111a07af5f3a7c7e48b89eb8c",
+      "original_bytes": 1778
+    },
+    {
+      "path": "res/drawable-nodpi/ras_date_ones_6.png",
+      "width": 220,
+      "height": 52,
+      "rgba_sha256": "86f130b61e4dd159f1e70b9033cac58de4e22496774e872bd597dc095da901cd",
+      "original_bytes": 1663
+    },
+    {
+      "path": "res/drawable-nodpi/ras_date_ones_7.png",
+      "width": 220,
+      "height": 52,
+      "rgba_sha256": "ad980afd570f06ae37fe1cac9e353118ac4b0435815a3f0871d1b08a47589456",
+      "original_bytes": 1305
+    },
+    {
+      "path": "res/drawable-nodpi/ras_date_ones_8.png",
+      "width": 220,
+      "height": 52,
+      "rgba_sha256": "ee6067ff1fb2bf058982b8e7ab9e81f3f0c92a07a8ff6d798a98baaa5e6ae8bc",
+      "original_bytes": 1783
+    },
+    {
+      "path": "res/drawable-nodpi/ras_date_ones_9.png",
+      "width": 220,
+      "height": 52,
+      "rgba_sha256": "772950fd119f7365e12a26f840926254863f3e5090f51ec663f92aff7f591d3d",
+      "original_bytes": 1617
+    },
+    {
+      "path": "res/drawable-nodpi/ras_date_tens_0.png",
+      "width": 220,
+      "height": 52,
+      "rgba_sha256": "be928c16282afbb4b2aafb3a7b4046d4c3f5b5e6bd6f72bb0e98bf510e6b7ab5",
+      "original_bytes": 1497
+    },
+    {
+      "path": "res/drawable-nodpi/ras_date_tens_1.png",
+      "width": 220,
+      "height": 52,
+      "rgba_sha256": "38e5cd048d0a71d9c0ae999554f1d802ac4c6b2bf0834f1fe0402a0d7e1cd985",
+      "original_bytes": 1462
+    },
+    {
+      "path": "res/drawable-nodpi/ras_date_tens_2.png",
+      "width": 220,
+      "height": 52,
+      "rgba_sha256": "fa259b6cadf8e106fc839e624539f34b71a723b1e25749bfec9fc2dc461397f3",
+      "original_bytes": 1640
+    },
+    {
+      "path": "res/drawable-nodpi/ras_date_tens_3.png",
+      "width": 220,
+      "height": 52,
+      "rgba_sha256": "f63f7d66d0648f7b2c3439f510dde407efae424debd0f6acab296fd4787e0c39",
+      "original_bytes": 1558
+    },
+    {
+      "path": "res/drawable-nodpi/ras_date_tens_4.png",
+      "width": 220,
+      "height": 52,
+      "rgba_sha256": "1fd225921bb834be4dedf5235b445f4575d8234629808aac83b6bb70e43e360f",
+      "original_bytes": 1490
+    },
+    {
+      "path": "res/drawable-nodpi/ras_date_tens_5.png",
+      "width": 220,
+      "height": 52,
+      "rgba_sha256": "308b76c822a09138a2fcc7f85f77fa5c54c43b08a308946de37b192813c0206f",
+      "original_bytes": 1797
+    },
+    {
+      "path": "res/drawable-nodpi/ras_date_tens_6.png",
+      "width": 220,
+      "height": 52,
+      "rgba_sha256": "d188dbd47caccf77c70e54aff3093081e350d70f58ff4f576786736f26fed083",
+      "original_bytes": 1658
+    },
+    {
+      "path": "res/drawable-nodpi/ras_date_tens_7.png",
+      "width": 220,
+      "height": 52,
+      "rgba_sha256": "8e99f93c7b520ee36c7b2ed480fea84f6eb3892afbd556efcfc0841514fe50b4",
+      "original_bytes": 1316
+    },
+    {
+      "path": "res/drawable-nodpi/ras_date_tens_8.png",
+      "width": 220,
+      "height": 52,
+      "rgba_sha256": "829218f299fb111ede01566776d9ae9272a7b77fdbd33e888447bc58f0a650bc",
+      "original_bytes": 1764
+    },
+    {
+      "path": "res/drawable-nodpi/ras_date_tens_9.png",
+      "width": 220,
+      "height": 52,
+      "rgba_sha256": "5a2d6ca6155cade7b8525f2ca573fc98f2c8c7778675e3ee19b3d3f9d453d975",
+      "original_bytes": 1655
+    },
+    {
+      "path": "res/drawable-nodpi/ras_dot_0.png",
+      "width": 268,
+      "height": 336,
+      "rgba_sha256": "25f3ebab2db3d8c1197e1735bd3e1ce925fc359b1381a3903d170ccef85a78e1",
+      "original_bytes": 12712
+    },
+    {
+      "path": "res/drawable-nodpi/ras_dot_1.png",
+      "width": 268,
+      "height": 336,
+      "rgba_sha256": "dc955d4c0b33f1b9bb2533547c3614fba744c96ae8c5d8a51ae6e7d9099de282",
+      "original_bytes": 12757
+    },
+    {
+      "path": "res/drawable-nodpi/ras_dot_2.png",
+      "width": 268,
+      "height": 336,
+      "rgba_sha256": "32d601643e5f0b40be77d325b43801af869e97b3b25e4d3def0b84c8cb041cc9",
+      "original_bytes": 13635
+    },
+    {
+      "path": "res/drawable-nodpi/ras_dot_3.png",
+      "width": 268,
+      "height": 336,
+      "rgba_sha256": "ac5a105e93904dbdf96abd983e1b91940727e938ac19dd9f3401f8bba75ab4ff",
+      "original_bytes": 14101
+    },
+    {
+      "path": "res/drawable-nodpi/ras_dot_4.png",
+      "width": 268,
+      "height": 336,
+      "rgba_sha256": "4304a751d7dfc8df0c572ad485b35a08119f25b9d65b4c3ebf60e623da29529c",
+      "original_bytes": 13923
+    },
+    {
+      "path": "res/drawable-nodpi/ras_dot_5.png",
+      "width": 268,
+      "height": 336,
+      "rgba_sha256": "d94ded8d39a9ee6926342d47c0fad5dba20f08db77fdb480a05e781cefc3edee",
+      "original_bytes": 13427
+    },
+    {
+      "path": "res/drawable-nodpi/ras_dot_6.png",
+      "width": 268,
+      "height": 336,
+      "rgba_sha256": "9678b51042c7e08b3d67ae1773960315f4db35833dfb670858408d5973383cf9",
+      "original_bytes": 13915
+    },
+    {
+      "path": "res/drawable-nodpi/ras_dot_7.png",
+      "width": 268,
+      "height": 336,
+      "rgba_sha256": "428dc7b524dec0dba0a920a97644509b4ae619866c32d693a20fdb21d5e1c97e",
+      "original_bytes": 12782
+    },
+    {
+      "path": "res/drawable-nodpi/ras_dot_8.png",
+      "width": 268,
+      "height": 336,
+      "rgba_sha256": "640ddf56096060d399bb576ea121e9fa2dc862f6b37fa77f416fa230a3e04f08",
+      "original_bytes": 13469
+    },
+    {
+      "path": "res/drawable-nodpi/ras_dot_9.png",
+      "width": 268,
+      "height": 336,
+      "rgba_sha256": "d588f3720b07937f4aceab6dda98595a6f21ec50836534ee199513a4b1acf860",
+      "original_bytes": 13834
+    },
+    {
+      "path": "res/drawable-nodpi/ras_outline_0.png",
+      "width": 268,
+      "height": 336,
+      "rgba_sha256": "a896f776d6d8c2fecc74790d29713dc6912e9705b4e3a9bc2a64461d0edbd0c4",
+      "original_bytes": 12763
+    },
+    {
+      "path": "res/drawable-nodpi/ras_outline_1.png",
+      "width": 268,
+      "height": 336,
+      "rgba_sha256": "56c7ba3b76ed1076ffef7101edded438ad6aa212d2491d2f0bc1f2ad83349bf6",
+      "original_bytes": 2976
+    },
+    {
+      "path": "res/drawable-nodpi/ras_outline_2.png",
+      "width": 268,
+      "height": 336,
+      "rgba_sha256": "f74d64547fd289ac3d4fc68d210c0c07764a5570e2965bb195604f44923481ea",
+      "original_bytes": 12442
+    },
+    {
+      "path": "res/drawable-nodpi/ras_outline_3.png",
+      "width": 268,
+      "height": 336,
+      "rgba_sha256": "3b05f799c9d9994151f7efe15ac0112c3e217c12fdc8405d80e8f38bc275b560",
+      "original_bytes": 15925
+    },
+    {
+      "path": "res/drawable-nodpi/ras_outline_4.png",
+      "width": 268,
+      "height": 336,
+      "rgba_sha256": "341eb57fdfeac10364105c543744a0c0e2f155d5d8d6406dd0bfa96bf65d2a5c",
+      "original_bytes": 4223
+    },
+    {
+      "path": "res/drawable-nodpi/ras_outline_5.png",
+      "width": 268,
+      "height": 336,
+      "rgba_sha256": "9f94fac6e5e6813c913cc6d53807af2c635c633b5ac3a26a06c8874abbf9f0e4",
+      "original_bytes": 13110
+    },
+    {
+      "path": "res/drawable-nodpi/ras_outline_6.png",
+      "width": 268,
+      "height": 336,
+      "rgba_sha256": "959555ea0ffb04d37a0f70d80e0c3e2ce5edaf56194004c7ce5f38378837cdaa",
+      "original_bytes": 17756
+    },
+    {
+      "path": "res/drawable-nodpi/ras_outline_7.png",
+      "width": 268,
+      "height": 336,
+      "rgba_sha256": "c1054baf3edd1028d82a9398520b22de1abc6e588f931e133a2acecc8ec132b4",
+      "original_bytes": 8373
+    },
+    {
+      "path": "res/drawable-nodpi/ras_outline_8.png",
+      "width": 268,
+      "height": 336,
+      "rgba_sha256": "39bf0487c792a2fc3d9d4192942f856a9787f9c749a0e4f93712d4dffedc94a0",
+      "original_bytes": 18402
+    },
+    {
+      "path": "res/drawable-nodpi/ras_outline_9.png",
+      "width": 268,
+      "height": 336,
+      "rgba_sha256": "2689f481206fbaa1e4c74d8dfe981ba897e8724bf861cdc6a458415f6cd475bc",
+      "original_bytes": 17752
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_0.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "5e9f9e9dbd8c16e250b13743db56cee00ce05adf43b3bd5816b0e6d93d7e5647",
+      "original_bytes": 2561
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_1.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "92bbd81786f1bccd3296d4da8343f1056f1f7179de402161a7d370f6e6954db3",
+      "original_bytes": 2153
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_10.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "9152a1dbccbc06f3237ae9310e0066ee0850197f019b5f03fb698a05cbadce2c",
+      "original_bytes": 2136
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_11.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "cdc32dab05366624efdc074aaebe81cdd05f8de6e89c1572432292357740953a",
+      "original_bytes": 1061
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_12.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "42a07abdc27bc21dab10bd648dca3d2dc674cdf5e8e7f21506959e38d9cfdf91",
+      "original_bytes": 1954
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_13.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "ad0f8d89d25b70af60a3fe07447efe7f9b21497cad52f515649ac5b96d401d88",
+      "original_bytes": 1941
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_14.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "0b6e5b9cacc72a026fc6ea72badc537a1b3b55cc8b0f4d5b0642e8a50f44dd46",
+      "original_bytes": 1437
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_15.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "98f4d33e8c2fa4b9bac568692baf7ff4bf327f0087fd2dd5bc536c8208954897",
+      "original_bytes": 1956
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_16.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "be13660111679b435c11a4f18b9847a48cd074f46b4338df623e8d93d6263103",
+      "original_bytes": 2347
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_17.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "1ebf166a65eb285c2a95efbafa5cdb3a8cb525c02b9bd40b24286243dfaff264",
+      "original_bytes": 1261
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_18.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "31ab402183ad37672f1dd4ffa49acd02fd457a47ec50cdc4582c46e0601d5905",
+      "original_bytes": 2381
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_19.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "a17abcc01bdd550eeeac909b5f516f0bb129026608bdb56fccaeec4a8bed6037",
+      "original_bytes": 2334
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_2.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "b694b1bef169dd50649f39357b28b21b1b403b506f189906a449879b8ecc9fee",
+      "original_bytes": 2643
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_20.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "1234afc6a707695d5af97fcdce8c2b39c5f6dbf8a9bdf5e81413379b6496cc0b",
+      "original_bytes": 2671
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_21.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "4b36c9d9384814680214d06fe1032de8b073d46e913160605567106b603d498f",
+      "original_bytes": 1984
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_22.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "729335688378015fe4881c4abb51212e2975e5fc1dfb4e1eb661a6de9f8f0579",
+      "original_bytes": 2365
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_23.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "aa7bea9d3038241acc508d5e7df9a737300c98b0b5333fa9ef1e14aec466d60b",
+      "original_bytes": 2575
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_24.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "dd24d66c6861fff0f6a5771fbd727179981dc4c943c09df20d36e9a65090e695",
+      "original_bytes": 2162
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_25.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "8cd3da3a95d55c9e4b3d4d847cb46e970e75ad265126687f031661843c8860cf",
+      "original_bytes": 2584
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_26.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "2ab4eaf5d8a2f7879708725e593893db23442a678fef0671599e74bfdcfdb115",
+      "original_bytes": 2761
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_27.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "0ef5005856d7f4c8149cfe6e23708f0541c5daa14198c9b0c6f7775cbf1cf8fa",
+      "original_bytes": 1980
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_28.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "9ab64db6b2ef5b3d2720e0a8cb8be453dc506300889e48dea9b4fc6b34485ef5",
+      "original_bytes": 2785
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_29.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "bbea954644e268c6bb8847b2d338f363ffca2beee9b95517c32904db4721460b",
+      "original_bytes": 2818
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_3.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "63f5982d1b96514cbcd6010f36a357556e7e21a9d0190f0fe2f415cf49d359b5",
+      "original_bytes": 2635
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_30.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "4e94dc3b6d7867dce53c7a66846f58d6712444a704873dd7669a5020a1c6a26e",
+      "original_bytes": 2617
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_31.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "580f9767b1af28f5b1ec2c02d1bba2250529c44d215f9fad5da514fdf938586d",
+      "original_bytes": 1948
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_32.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "85d070e30f980ebd3a30614e8014a3120af9e8971d9481236f37563cb202a701",
+      "original_bytes": 2571
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_33.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "8e251aea6652ea3b9dedc809cf1b9301712f041087e88c886b2c084b715915c2",
+      "original_bytes": 2320
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_34.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "1852272812ef640981b27b9856fabd9b585125c6011bfe90cfc33d05bcacec01",
+      "original_bytes": 2151
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_35.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "049893e26d18bef2ceb2fedb5b4e69f1b544c9888a1f4d8373c4a06c80ef768c",
+      "original_bytes": 2420
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_36.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "90bce74984703a6aa6f3b5364f7ad4094ea345ff75565ef2c0cfbb6d6abf97e2",
+      "original_bytes": 2713
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_37.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "70b56c0cdd1ed5cc2e4d6e415f61221b3c239c21a04f747da0559b022b2d0f5c",
+      "original_bytes": 1946
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_38.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "de8fb3d58795c083bc35021913339a5a43afe8e35f6b854af16e4e0d22e81a75",
+      "original_bytes": 2757
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_39.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "d433b2773ffff3bcb63bcc2d3bfd4fef7fc00aa7a76d4c4d44c9eac0c0a1074c",
+      "original_bytes": 2749
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_4.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "355eef29eea30dc401441373dac96bde317d41a68030e99ffeb8e038c17294b6",
+      "original_bytes": 2363
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_40.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "a42171a010c3f602c497ec79e0322160ee45f7e0126194853f1a50a74bea50a9",
+      "original_bytes": 2324
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_41.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "7afadf392c41ae03a6614d94659ed9f8a2c05fb8301d9f9dec7f79c8d719364c",
+      "original_bytes": 1456
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_42.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "2af9b440592f89ad4daca851ee7faea2947c01748758a3b233ba98580df20274",
+      "original_bytes": 2190
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_43.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "6c597738eb5c83aed4cc9b329ccd5a6dfcbfd842bcc9e6c5dd1dd7b49fda52ff",
+      "original_bytes": 2192
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_44.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "215388043240ab281767cd030454d32406eb82383a8227b322876bc95730038e",
+      "original_bytes": 1318
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_45.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "c906dff0e0a0ab1ab81f0ca641253db251a155c72b75560921484295b81f8bc0",
+      "original_bytes": 2161
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_46.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "88d483b3519b16a563c85ab451690171256f972638e915a4f2f4b74fb73ab706",
+      "original_bytes": 2520
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_47.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "6fcb488df5093b183cb102bc386765e986b88c604c16e1febb613dc846651f45",
+      "original_bytes": 1444
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_48.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "4e5f8c3a2fed63940e1fe3442cc69aea99cc6819dd631ae4ee339b973d9a1aa4",
+      "original_bytes": 2533
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_49.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "3cefcd2bf939876499271da53ca16dc1d195c7058c9fa3a763dc87a1b84b3242",
+      "original_bytes": 2523
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_5.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "573b1777bd2281657a243b8946de211f3a31117723803c5198b15f8244c2d1d7",
+      "original_bytes": 2643
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_50.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "5e554d73d15c483a75979245121079ef1e5bb3adba13a8971030f0466b9efc44",
+      "original_bytes": 2707
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_51.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "288fde6555db3a5e53b910b979d25e2877364cd666630056bf1d23f5f187cc71",
+      "original_bytes": 1948
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_52.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "022ddf44323b77d38b12904641259ad42b721a54e3454a85e4a1f23addb57985",
+      "original_bytes": 2564
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_53.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "cf8fca6990b00069c43bb6362437d1da22bde05f037b4449224242f69ab00621",
+      "original_bytes": 2361
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_54.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "7bf56b5a431d69038ff02440511ac45ba6a7af95dffdf3529ef6e7a2b711f5e0",
+      "original_bytes": 2123
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_55.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "0d2b441c5eb7c431fdbaf988d971f1c4d21fe566f267c48ba9fe1a042b5ebc2a",
+      "original_bytes": 2284
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_56.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "c0909325b9a0b1e9574aef84b0996f7d279757dee5431cc438e9a8e2475e5f10",
+      "original_bytes": 2689
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_57.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "f9c1a3123cd0ba3e6ae40680db9c40cab6e52a25fe065ce7e2527f5c99a539fc",
+      "original_bytes": 2072
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_58.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "6faf6d30dde5df817c99fec70f338f0a78a9407e3208dcfedaab2a305d874825",
+      "original_bytes": 2746
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_59.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "f7ab234b2f8fb9597aa9b9818d72dd24818df0e18f975ca46e802738bcbc0d2e",
+      "original_bytes": 2753
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_6.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "7e17ec064caf502ab53f21a3955e4dd618b291ac56260ad28503548a9918e304",
+      "original_bytes": 2778
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_7.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "e86f2ca3d3ee88940cdb93a7bafef9f09ce3c2b6ea19d3e2de83987f750593e7",
+      "original_bytes": 2109
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_8.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "def53e17ceef78e4baf63081836021dd28149753a7f8f301aa97793310058a6c",
+      "original_bytes": 2814
+    },
+    {
+      "path": "res/drawable-nodpi/ras_seconds_9.png",
+      "width": 92,
+      "height": 60,
+      "rgba_sha256": "9968a7aebc985ecc99732a32f21e0a084d73a36532ca88bdd888f2935f712802",
+      "original_bytes": 2702
+    },
+    {
+      "path": "res/drawable-nodpi/ras_solid_0.png",
+      "width": 268,
+      "height": 336,
+      "rgba_sha256": "b0b0df430890b1f999e2a4bca2c03f1030b60f8f98d70d0aee9d7ce448b9abb4",
+      "original_bytes": 7371
+    },
+    {
+      "path": "res/drawable-nodpi/ras_solid_1.png",
+      "width": 268,
+      "height": 336,
+      "rgba_sha256": "b24d15cffdf176e341cddeb337067a59e216a36095734e630505653afc42f5e1",
+      "original_bytes": 2060
+    },
+    {
+      "path": "res/drawable-nodpi/ras_solid_2.png",
+      "width": 268,
+      "height": 336,
+      "rgba_sha256": "3e9c9e8da78fac4d24345ef87c4d93d6efaa0372a65892108b2832f27d86f357",
+      "original_bytes": 7487
+    },
+    {
+      "path": "res/drawable-nodpi/ras_solid_3.png",
+      "width": 268,
+      "height": 336,
+      "rgba_sha256": "66551d5d1c78c3feb181deb304840955b24b7fe74e3b2ed85b6bd40f484787dc",
+      "original_bytes": 9398
+    },
+    {
+      "path": "res/drawable-nodpi/ras_solid_4.png",
+      "width": 268,
+      "height": 336,
+      "rgba_sha256": "621c9ad6e6aacc7fb42f81c7cdeffb7a9bfc9825f38662d36fc69c362b11449e",
+      "original_bytes": 3235
+    },
+    {
+      "path": "res/drawable-nodpi/ras_solid_5.png",
+      "width": 268,
+      "height": 336,
+      "rgba_sha256": "367cccaf3b6cfd7145136991f5e437f81e73fc2aafa16918321cf6274f9c012b",
+      "original_bytes": 7947
+    },
+    {
+      "path": "res/drawable-nodpi/ras_solid_6.png",
+      "width": 268,
+      "height": 336,
+      "rgba_sha256": "8bba657de1ce5ed510cd1d22823f3f4cb5bdbb5a17421b86029c63e5098b2bbd",
+      "original_bytes": 10363
+    },
+    {
+      "path": "res/drawable-nodpi/ras_solid_7.png",
+      "width": 268,
+      "height": 336,
+      "rgba_sha256": "3f25f4acac21c82ef11e1c940cf522aa0ec4bb6b9615f9818b2b010c39f6e6c6",
+      "original_bytes": 5109
+    },
+    {
+      "path": "res/drawable-nodpi/ras_solid_8.png",
+      "width": 268,
+      "height": 336,
+      "rgba_sha256": "70be371925257866aff9ae87c83555a4fe85fd06195780f2a4322481cc41f794",
+      "original_bytes": 10757
+    },
+    {
+      "path": "res/drawable-nodpi/ras_solid_9.png",
+      "width": 268,
+      "height": 336,
+      "rgba_sha256": "b4f673bd494405f8320e0f8511e0cb97697e42d700f06815a0d596ed68f2d6e8",
+      "original_bytes": 10336
+    },
+    {
+      "path": "res/drawable-nodpi/ras_weekday_1.png",
+      "width": 220,
+      "height": 52,
+      "rgba_sha256": "618cce2b1b6270848defe21069a428827cfa97246ad8aa908aee46ca62a95d22",
+      "original_bytes": 3441
+    },
+    {
+      "path": "res/drawable-nodpi/ras_weekday_2.png",
+      "width": 220,
+      "height": 52,
+      "rgba_sha256": "49ad84bcd72215ffba6818b3544ce7118276a0433a98a1cc27507a3362b9aaf2",
+      "original_bytes": 3548
+    },
+    {
+      "path": "res/drawable-nodpi/ras_weekday_3.png",
+      "width": 220,
+      "height": 52,
+      "rgba_sha256": "74ea4f4dcca3be6589e52eb1b22340cce101b9fdbf0060db185df8139b4e1738",
+      "original_bytes": 3278
+    },
+    {
+      "path": "res/drawable-nodpi/ras_weekday_4.png",
+      "width": 220,
+      "height": 52,
+      "rgba_sha256": "4c42f15eac901383253d5da99b55cb058db97d0eca0ebf785e8efe2c84589a7b",
+      "original_bytes": 3926
+    },
+    {
+      "path": "res/drawable-nodpi/ras_weekday_5.png",
+      "width": 220,
+      "height": 52,
+      "rgba_sha256": "ac752adc165f9306725d7ed502b643c91f06b0fca5c6f32f333105fb9572f2a5",
+      "original_bytes": 3126
+    },
+    {
+      "path": "res/drawable-nodpi/ras_weekday_6.png",
+      "width": 220,
+      "height": 52,
+      "rgba_sha256": "1051fc330fb4ffec41c2668a670de107b942073be6b802b46f02de4e5270b99a",
+      "original_bytes": 3312
+    },
+    {
+      "path": "res/drawable-nodpi/ras_weekday_7.png",
+      "width": 220,
+      "height": 52,
+      "rgba_sha256": "8cafe0621fd178fcfacaa48ef58a04d080b1e98ce073d7293f8fd2210f003225",
+      "original_bytes": 3433
+    }
+  ]
+}

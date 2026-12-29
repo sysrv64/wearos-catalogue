@@ -1,0 +1,600 @@
+<?xml version='1.0' encoding='utf-8'?>
+<WffContract version="1">
+  <Scenario id="case-0-live" mode="ACTIVE" time="18:29:54.000">
+    <Visible select="//*[@name='Active']" count="1" />
+    <Visible select="//*[@name='Ambient']" count="0" />
+    <Visible select="//*[@name='Pearl']" count="1" />
+    <Visible select="//*[@name='SleepingOtter']" count="0" />
+    <Visible select="//*[@name='SleepingPearl']" count="0" />
+    <Resources select="//Group[@name='ActiveClock']//Image" equals="pip_digit_0_1 pip_digit_0_8 pip_digit_0_2 pip_digit_0_9" />
+    <Attribute select="//*[@name='Pearl']" target="x" equals="153.99999999996876" epsilon="0.0001" />
+    <Attribute select="//*[@name='Pearl']" target="y" equals="287.0000000000375" epsilon="0.0001" />
+    <Attribute select="//*[@name='Pearl']" target="scaleX" equals="1.0" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="x" equals="90.99999999996876" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="y" equals="138.0000000000375" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="angle" equals="-8.196928505863776" epsilon="0.0001" />
+    <Visible select="//*[@name='LeftClosed']" count="0" />
+    <Visible select="//*[@name='RightClosed']" count="0" />
+    <Visible select="//*[@name='LeftOpen']" count="1" />
+    <Visible select="//*[@name='RightOpen']" count="1" />
+    <Attribute select="//*[@name='ActiveDigit0']" target="angle" equals="-34.52930152355906" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="case-0-ambient" mode="AMBIENT" time="18:29:54.000">
+    <Visible select="//*[@name='Active']" count="0" />
+    <Visible select="//*[@name='Ambient']" count="1" />
+    <Visible select="//*[@name='Pearl']" count="0" />
+    <Visible select="//*[@name='SleepingOtter']" count="1" />
+    <Visible select="//*[@name='SleepingPearl']" count="1" />
+    <Resources select="//Group[@name='AmbientClock']//Image" equals="pip_digit_1_1 pip_digit_1_8 pip_digit_1_2 pip_digit_1_9" />
+  </Scenario>
+  <Scenario id="case-1-live" mode="ACTIVE" time="18:29:57.299">
+    <Visible select="//*[@name='Active']" count="1" />
+    <Visible select="//*[@name='Ambient']" count="0" />
+    <Visible select="//*[@name='Pearl']" count="1" />
+    <Visible select="//*[@name='SleepingOtter']" count="0" />
+    <Visible select="//*[@name='SleepingPearl']" count="0" />
+    <Resources select="//Group[@name='ActiveClock']//Image" equals="pip_digit_0_1 pip_digit_0_8 pip_digit_0_2 pip_digit_0_9" />
+    <Attribute select="//*[@name='Pearl']" target="x" equals="152.4598955946952" epsilon="0.0001" />
+    <Attribute select="//*[@name='Pearl']" target="y" equals="290.5668742050882" epsilon="0.0001" />
+    <Attribute select="//*[@name='Pearl']" target="scaleX" equals="1.0" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="x" equals="89.45989559469521" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="y" equals="141.5668742050882" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="angle" equals="-4.068320578474537" epsilon="0.0001" />
+    <Visible select="//*[@name='LeftClosed']" count="0" />
+    <Visible select="//*[@name='RightClosed']" count="0" />
+    <Visible select="//*[@name='LeftOpen']" count="1" />
+    <Visible select="//*[@name='RightOpen']" count="1" />
+    <Attribute select="//*[@name='ActiveDigit0']" target="angle" equals="-34.52930152355906" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="case-1-ambient" mode="AMBIENT" time="18:29:57.299">
+    <Visible select="//*[@name='Active']" count="0" />
+    <Visible select="//*[@name='Ambient']" count="1" />
+    <Visible select="//*[@name='Pearl']" count="0" />
+    <Visible select="//*[@name='SleepingOtter']" count="1" />
+    <Visible select="//*[@name='SleepingPearl']" count="1" />
+    <Resources select="//Group[@name='AmbientClock']//Image" equals="pip_digit_1_1 pip_digit_1_8 pip_digit_1_2 pip_digit_1_9" />
+  </Scenario>
+  <Scenario id="case-2-live" mode="ACTIVE" time="18:29:57.300">
+    <Visible select="//*[@name='Active']" count="1" />
+    <Visible select="//*[@name='Ambient']" count="0" />
+    <Visible select="//*[@name='Pearl']" count="1" />
+    <Visible select="//*[@name='SleepingOtter']" count="0" />
+    <Visible select="//*[@name='SleepingPearl']" count="0" />
+    <Resources select="//Group[@name='ActiveClock']//Image" equals="pip_digit_0_1 pip_digit_0_8 pip_digit_0_2 pip_digit_0_9" />
+    <Attribute select="//*[@name='Pearl']" target="x" equals="152.45491502812644" epsilon="0.0001" />
+    <Attribute select="//*[@name='Pearl']" target="y" equals="290.56402609675416" epsilon="0.0001" />
+    <Attribute select="//*[@name='Pearl']" target="scaleX" equals="1.0" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="x" equals="89.45491502812644" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="y" equals="141.56402609675413" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="angle" equals="-4.072504181586548" epsilon="0.0001" />
+    <Visible select="//*[@name='LeftClosed']" count="0" />
+    <Visible select="//*[@name='RightClosed']" count="0" />
+    <Visible select="//*[@name='LeftOpen']" count="1" />
+    <Visible select="//*[@name='RightOpen']" count="1" />
+    <Attribute select="//*[@name='ActiveDigit0']" target="angle" equals="-34.52930152355906" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="case-2-ambient" mode="AMBIENT" time="18:29:57.300">
+    <Visible select="//*[@name='Active']" count="0" />
+    <Visible select="//*[@name='Ambient']" count="1" />
+    <Visible select="//*[@name='Pearl']" count="0" />
+    <Visible select="//*[@name='SleepingOtter']" count="1" />
+    <Visible select="//*[@name='SleepingPearl']" count="1" />
+    <Resources select="//Group[@name='AmbientClock']//Image" equals="pip_digit_1_1 pip_digit_1_8 pip_digit_1_2 pip_digit_1_9" />
+  </Scenario>
+  <Scenario id="case-3-live" mode="ACTIVE" time="18:29:58.800">
+    <Visible select="//*[@name='Active']" count="1" />
+    <Visible select="//*[@name='Ambient']" count="0" />
+    <Visible select="//*[@name='Pearl']" count="1" />
+    <Visible select="//*[@name='SleepingOtter']" count="0" />
+    <Visible select="//*[@name='SleepingPearl']" count="0" />
+    <Resources select="//Group[@name='ActiveClock']//Image" equals="pip_digit_0_1 pip_digit_0_8 pip_digit_0_2 pip_digit_0_9" />
+    <Attribute select="//*[@name='Pearl']" target="x" equals="295.0677469452835" epsilon="0.0001" />
+    <Attribute select="//*[@name='Pearl']" target="y" equals="102.1865084481615" epsilon="0.0001" />
+    <Attribute select="//*[@name='Pearl']" target="scaleX" equals="0.4150437385072123" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="x" equals="92.04194206595628" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="y" equals="145.85558189096082" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="angle" equals="-1.7152700971919708" epsilon="0.0001" />
+    <Visible select="//*[@name='LeftClosed']" count="0" />
+    <Visible select="//*[@name='RightClosed']" count="0" />
+    <Visible select="//*[@name='LeftOpen']" count="1" />
+    <Visible select="//*[@name='RightOpen']" count="1" />
+    <Attribute select="//*[@name='ActiveDigit0']" target="angle" equals="-34.52930152355906" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="case-3-ambient" mode="AMBIENT" time="18:29:58.800">
+    <Visible select="//*[@name='Active']" count="0" />
+    <Visible select="//*[@name='Ambient']" count="1" />
+    <Visible select="//*[@name='Pearl']" count="0" />
+    <Visible select="//*[@name='SleepingOtter']" count="1" />
+    <Visible select="//*[@name='SleepingPearl']" count="1" />
+    <Resources select="//Group[@name='AmbientClock']//Image" equals="pip_digit_1_1 pip_digit_1_8 pip_digit_1_2 pip_digit_1_9" />
+  </Scenario>
+  <Scenario id="case-4-live" mode="ACTIVE" time="18:29:59.990">
+    <Visible select="//*[@name='Active']" count="1" />
+    <Visible select="//*[@name='Ambient']" count="0" />
+    <Visible select="//*[@name='Pearl']" count="1" />
+    <Visible select="//*[@name='SleepingOtter']" count="0" />
+    <Visible select="//*[@name='SleepingPearl']" count="0" />
+    <Resources select="//Group[@name='ActiveClock']//Image" equals="pip_digit_0_1 pip_digit_0_8 pip_digit_0_2 pip_digit_0_9" />
+    <Attribute select="//*[@name='Pearl']" target="x" equals="153.0149987750867" epsilon="0.0001" />
+    <Attribute select="//*[@name='Pearl']" target="y" equals="-4.991341207034182" epsilon="0.0001" />
+    <Attribute select="//*[@name='Pearl']" target="scaleX" equals="0.26666666666666666" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="x" equals="90.94841486602434" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="y" equals="157.93634971773508" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="angle" equals="-4.969749207021066" epsilon="0.0001" />
+    <Visible select="//*[@name='LeftClosed']" count="1" />
+    <Visible select="//*[@name='RightClosed']" count="1" />
+    <Visible select="//*[@name='LeftOpen']" count="0" />
+    <Visible select="//*[@name='RightOpen']" count="0" />
+    <Attribute select="//*[@name='MinuteFlash']" target="alpha" equals="254.36329621201858" epsilon="0.0001" />
+    <Attribute select="//*[@name='ActiveDigit0']" target="angle" equals="-34.52930152355906" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="case-4-ambient" mode="AMBIENT" time="18:29:59.990">
+    <Visible select="//*[@name='Active']" count="0" />
+    <Visible select="//*[@name='Ambient']" count="1" />
+    <Visible select="//*[@name='Pearl']" count="0" />
+    <Visible select="//*[@name='SleepingOtter']" count="1" />
+    <Visible select="//*[@name='SleepingPearl']" count="1" />
+    <Resources select="//Group[@name='AmbientClock']//Image" equals="pip_digit_1_1 pip_digit_1_8 pip_digit_1_2 pip_digit_1_9" />
+  </Scenario>
+  <Scenario id="case-5-live" mode="ACTIVE" time="18:30:00.000">
+    <Visible select="//*[@name='Active']" count="1" />
+    <Visible select="//*[@name='Ambient']" count="0" />
+    <Visible select="//*[@name='Pearl']" count="1" />
+    <Visible select="//*[@name='SleepingOtter']" count="0" />
+    <Visible select="//*[@name='SleepingPearl']" count="0" />
+    <Resources select="//Group[@name='ActiveClock']//Image" equals="pip_digit_0_1 pip_digit_0_8 pip_digit_0_3 pip_digit_0_0" />
+    <Attribute select="//*[@name='Pearl']" target="x" equals="153.0" epsilon="0.0001" />
+    <Attribute select="//*[@name='Pearl']" target="y" equals="-5.0" epsilon="0.0001" />
+    <Attribute select="//*[@name='Pearl']" target="scaleX" equals="0.26666666666666666" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="x" equals="90.99999999999025" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="y" equals="157.9999999999592" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="angle" equals="-4.927437038143135" epsilon="0.0001" />
+    <Visible select="//*[@name='LeftClosed']" count="1" />
+    <Visible select="//*[@name='RightClosed']" count="1" />
+    <Visible select="//*[@name='LeftOpen']" count="0" />
+    <Visible select="//*[@name='RightOpen']" count="0" />
+    <Attribute select="//*[@name='MinuteFlash']" target="alpha" equals="255.0" epsilon="0.0001" />
+    <Attribute select="//*[@name='ActiveDigit0']" target="angle" equals="-34.52930152355906" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="case-5-ambient" mode="AMBIENT" time="18:30:00.000">
+    <Visible select="//*[@name='Active']" count="0" />
+    <Visible select="//*[@name='Ambient']" count="1" />
+    <Visible select="//*[@name='Pearl']" count="0" />
+    <Visible select="//*[@name='SleepingOtter']" count="1" />
+    <Visible select="//*[@name='SleepingPearl']" count="1" />
+    <Resources select="//Group[@name='AmbientClock']//Image" equals="pip_digit_1_1 pip_digit_1_8 pip_digit_1_3 pip_digit_1_0" />
+  </Scenario>
+  <Scenario id="case-6-live" mode="ACTIVE" time="18:30:00.240">
+    <Visible select="//*[@name='Active']" count="1" />
+    <Visible select="//*[@name='Ambient']" count="0" />
+    <Visible select="//*[@name='Pearl']" count="1" />
+    <Visible select="//*[@name='SleepingOtter']" count="0" />
+    <Visible select="//*[@name='SleepingPearl']" count="0" />
+    <Resources select="//Group[@name='ActiveClock']//Image" equals="pip_digit_0_1 pip_digit_0_8 pip_digit_0_3 pip_digit_0_0" />
+    <Attribute select="//*[@name='Pearl']" target="x" equals="144.9227956591131" epsilon="0.0001" />
+    <Attribute select="//*[@name='Pearl']" target="y" equals="1.1828899769050594" epsilon="0.0001" />
+    <Attribute select="//*[@name='Pearl']" target="scaleX" equals="0.26666666666666666" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="x" equals="91.82346615588708" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="y" equals="159.0265174151428" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="angle" equals="-4.387548688381755" epsilon="0.0001" />
+    <Visible select="//*[@name='LeftClosed']" count="1" />
+    <Visible select="//*[@name='RightClosed']" count="1" />
+    <Visible select="//*[@name='LeftOpen']" count="0" />
+    <Visible select="//*[@name='RightOpen']" count="0" />
+    <Attribute select="//*[@name='MinuteFlash']" target="alpha" equals="60.416578460143" epsilon="0.0001" />
+    <Attribute select="//*[@name='ActiveDigit0']" target="angle" equals="-34.52930152355906" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="case-6-ambient" mode="AMBIENT" time="18:30:00.240">
+    <Visible select="//*[@name='Active']" count="0" />
+    <Visible select="//*[@name='Ambient']" count="1" />
+    <Visible select="//*[@name='Pearl']" count="0" />
+    <Visible select="//*[@name='SleepingOtter']" count="1" />
+    <Visible select="//*[@name='SleepingPearl']" count="1" />
+    <Resources select="//Group[@name='AmbientClock']//Image" equals="pip_digit_1_1 pip_digit_1_8 pip_digit_1_3 pip_digit_1_0" />
+  </Scenario>
+  <Scenario id="case-7-live" mode="ACTIVE" time="18:30:00.520">
+    <Visible select="//*[@name='Active']" count="1" />
+    <Visible select="//*[@name='Ambient']" count="0" />
+    <Visible select="//*[@name='Pearl']" count="1" />
+    <Visible select="//*[@name='SleepingOtter']" count="0" />
+    <Visible select="//*[@name='SleepingPearl']" count="0" />
+    <Resources select="//Group[@name='ActiveClock']//Image" equals="pip_digit_0_1 pip_digit_0_8 pip_digit_0_3 pip_digit_0_0" />
+    <Attribute select="//*[@name='Pearl']" target="x" equals="117.93954623419393" epsilon="0.0001" />
+    <Attribute select="//*[@name='Pearl']" target="y" equals="33.36923993393576" epsilon="0.0001" />
+    <Attribute select="//*[@name='Pearl']" target="scaleX" equals="0.26666666666666666" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="x" equals="91.7901029828381" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="y" equals="158.97610516557285" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="angle" equals="-4.900211425502951" epsilon="0.0001" />
+    <Visible select="//*[@name='LeftClosed']" count="0" />
+    <Visible select="//*[@name='RightClosed']" count="0" />
+    <Visible select="//*[@name='LeftOpen']" count="1" />
+    <Visible select="//*[@name='RightOpen']" count="1" />
+    <Attribute select="//*[@name='MinuteFlash']" target="alpha" equals="0.29560343931435507" epsilon="0.0001" />
+    <Attribute select="//*[@name='ActiveDigit0']" target="angle" equals="-34.52930152355906" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="case-7-ambient" mode="AMBIENT" time="18:30:00.520">
+    <Visible select="//*[@name='Active']" count="0" />
+    <Visible select="//*[@name='Ambient']" count="1" />
+    <Visible select="//*[@name='Pearl']" count="0" />
+    <Visible select="//*[@name='SleepingOtter']" count="1" />
+    <Visible select="//*[@name='SleepingPearl']" count="1" />
+    <Resources select="//Group[@name='AmbientClock']//Image" equals="pip_digit_1_1 pip_digit_1_8 pip_digit_1_3 pip_digit_1_0" />
+  </Scenario>
+  <Scenario id="case-8-live" mode="ACTIVE" time="18:30:01.200">
+    <Visible select="//*[@name='Active']" count="1" />
+    <Visible select="//*[@name='Ambient']" count="0" />
+    <Visible select="//*[@name='Pearl']" count="1" />
+    <Visible select="//*[@name='SleepingOtter']" count="0" />
+    <Visible select="//*[@name='SleepingPearl']" count="0" />
+    <Resources select="//Group[@name='ActiveClock']//Image" equals="pip_digit_0_1 pip_digit_0_8 pip_digit_0_3 pip_digit_0_0" />
+    <Attribute select="//*[@name='Pearl']" target="x" equals="11.766272259100134" epsilon="0.0001" />
+    <Attribute select="//*[@name='Pearl']" target="y" equals="105.3593060443483" epsilon="0.0001" />
+    <Attribute select="//*[@name='Pearl']" target="scaleX" equals="0.41504373850721304" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="x" equals="89.9580579340377" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="y" equals="153.4640340213188" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="angle" equals="-8.139603979060459" epsilon="0.0001" />
+    <Visible select="//*[@name='LeftClosed']" count="0" />
+    <Visible select="//*[@name='RightClosed']" count="0" />
+    <Visible select="//*[@name='LeftOpen']" count="1" />
+    <Visible select="//*[@name='RightOpen']" count="1" />
+    <Attribute select="//*[@name='ActiveDigit0']" target="angle" equals="-34.52930152355906" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="case-8-ambient" mode="AMBIENT" time="18:30:01.200">
+    <Visible select="//*[@name='Active']" count="0" />
+    <Visible select="//*[@name='Ambient']" count="1" />
+    <Visible select="//*[@name='Pearl']" count="0" />
+    <Visible select="//*[@name='SleepingOtter']" count="1" />
+    <Visible select="//*[@name='SleepingPearl']" count="1" />
+    <Resources select="//Group[@name='AmbientClock']//Image" equals="pip_digit_1_1 pip_digit_1_8 pip_digit_1_3 pip_digit_1_0" />
+  </Scenario>
+  <Scenario id="case-9-live" mode="ACTIVE" time="18:30:02.700">
+    <Visible select="//*[@name='Active']" count="1" />
+    <Visible select="//*[@name='Ambient']" count="0" />
+    <Visible select="//*[@name='Pearl']" count="1" />
+    <Visible select="//*[@name='SleepingOtter']" count="0" />
+    <Visible select="//*[@name='SleepingPearl']" count="0" />
+    <Resources select="//Group[@name='ActiveClock']//Image" equals="pip_digit_0_1 pip_digit_0_8 pip_digit_0_3 pip_digit_0_0" />
+    <Attribute select="//*[@name='Pearl']" target="x" equals="155.54508497189212" epsilon="0.0001" />
+    <Attribute select="//*[@name='Pearl']" target="y" equals="283.43597390325647" epsilon="0.0001" />
+    <Attribute select="//*[@name='Pearl']" target="scaleX" equals="1.0" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="x" equals="92.54508497189212" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="y" equals="134.4359739032565" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="angle" equals="-5.782369894628634" epsilon="0.0001" />
+    <Visible select="//*[@name='LeftClosed']" count="0" />
+    <Visible select="//*[@name='RightClosed']" count="0" />
+    <Visible select="//*[@name='LeftOpen']" count="1" />
+    <Visible select="//*[@name='RightOpen']" count="1" />
+    <Attribute select="//*[@name='ActiveDigit0']" target="angle" equals="-34.52930152355906" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="case-9-ambient" mode="AMBIENT" time="18:30:02.700">
+    <Visible select="//*[@name='Active']" count="0" />
+    <Visible select="//*[@name='Ambient']" count="1" />
+    <Visible select="//*[@name='Pearl']" count="0" />
+    <Visible select="//*[@name='SleepingOtter']" count="1" />
+    <Visible select="//*[@name='SleepingPearl']" count="1" />
+    <Resources select="//Group[@name='AmbientClock']//Image" equals="pip_digit_1_1 pip_digit_1_8 pip_digit_1_3 pip_digit_1_0" />
+  </Scenario>
+  <Scenario id="case-10-live" mode="ACTIVE" time="18:30:03.000">
+    <Visible select="//*[@name='Active']" count="1" />
+    <Visible select="//*[@name='Ambient']" count="0" />
+    <Visible select="//*[@name='Pearl']" count="1" />
+    <Visible select="//*[@name='SleepingOtter']" count="0" />
+    <Visible select="//*[@name='SleepingPearl']" count="0" />
+    <Resources select="//Group[@name='ActiveClock']//Image" equals="pip_digit_0_1 pip_digit_0_8 pip_digit_0_3 pip_digit_0_0" />
+    <Attribute select="//*[@name='Pearl']" target="x" equals="154.00000000003539" epsilon="0.0001" />
+    <Attribute select="//*[@name='Pearl']" target="y" equals="283.0" epsilon="0.0001" />
+    <Attribute select="//*[@name='Pearl']" target="scaleX" equals="1.0" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="x" equals="91.00000000003539" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="y" equals="134.0" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="angle" equals="-6.948093891101106" epsilon="0.0001" />
+    <Visible select="//*[@name='LeftClosed']" count="1" />
+    <Visible select="//*[@name='RightClosed']" count="1" />
+    <Visible select="//*[@name='LeftOpen']" count="0" />
+    <Visible select="//*[@name='RightOpen']" count="0" />
+    <Attribute select="//*[@name='ActiveDigit0']" target="angle" equals="-34.52930152355906" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="case-10-ambient" mode="AMBIENT" time="18:30:03.000">
+    <Visible select="//*[@name='Active']" count="0" />
+    <Visible select="//*[@name='Ambient']" count="1" />
+    <Visible select="//*[@name='Pearl']" count="0" />
+    <Visible select="//*[@name='SleepingOtter']" count="1" />
+    <Visible select="//*[@name='SleepingPearl']" count="1" />
+    <Resources select="//Group[@name='AmbientClock']//Image" equals="pip_digit_1_1 pip_digit_1_8 pip_digit_1_3 pip_digit_1_0" />
+  </Scenario>
+  <Scenario id="case-11-live" mode="ACTIVE" time="18:30:03.160">
+    <Visible select="//*[@name='Active']" count="1" />
+    <Visible select="//*[@name='Ambient']" count="0" />
+    <Visible select="//*[@name='Pearl']" count="1" />
+    <Visible select="//*[@name='SleepingOtter']" count="0" />
+    <Visible select="//*[@name='SleepingPearl']" count="0" />
+    <Resources select="//Group[@name='ActiveClock']//Image" equals="pip_digit_0_1 pip_digit_0_8 pip_digit_0_3 pip_digit_0_0" />
+    <Attribute select="//*[@name='Pearl']" target="x" equals="153.16615626639643" epsilon="0.0001" />
+    <Attribute select="//*[@name='Pearl']" target="y" equals="283.12566735548523" epsilon="0.0001" />
+    <Attribute select="//*[@name='Pearl']" target="scaleX" equals="1.0" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="x" equals="90.16615626639643" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="y" equals="134.1256673554852" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="angle" equals="-7.462820375747708" epsilon="0.0001" />
+    <Visible select="//*[@name='LeftClosed']" count="0" />
+    <Visible select="//*[@name='RightClosed']" count="0" />
+    <Visible select="//*[@name='LeftOpen']" count="1" />
+    <Visible select="//*[@name='RightOpen']" count="1" />
+    <Attribute select="//*[@name='ActiveDigit0']" target="angle" equals="-34.52930152355906" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="case-11-ambient" mode="AMBIENT" time="18:30:03.160">
+    <Visible select="//*[@name='Active']" count="0" />
+    <Visible select="//*[@name='Ambient']" count="1" />
+    <Visible select="//*[@name='Pearl']" count="0" />
+    <Visible select="//*[@name='SleepingOtter']" count="1" />
+    <Visible select="//*[@name='SleepingPearl']" count="1" />
+    <Resources select="//Group[@name='AmbientClock']//Image" equals="pip_digit_1_1 pip_digit_1_8 pip_digit_1_3 pip_digit_1_0" />
+  </Scenario>
+  <Scenario id="case-12-live" mode="ACTIVE" time="18:30:07.500">
+    <Visible select="//*[@name='Active']" count="1" />
+    <Visible select="//*[@name='Ambient']" count="0" />
+    <Visible select="//*[@name='Pearl']" count="1" />
+    <Visible select="//*[@name='SleepingOtter']" count="0" />
+    <Visible select="//*[@name='SleepingPearl']" count="0" />
+    <Resources select="//Group[@name='ActiveClock']//Image" equals="pip_digit_0_1 pip_digit_0_8 pip_digit_0_3 pip_digit_0_0" />
+    <Attribute select="//*[@name='Pearl']" target="x" equals="159.0" epsilon="0.0001" />
+    <Attribute select="//*[@name='Pearl']" target="y" equals="284.1715728752529" epsilon="0.0001" />
+    <Attribute select="//*[@name='Pearl']" target="scaleX" equals="1.0" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="x" equals="96.0" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="y" equals="135.1715728752529" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="angle" equals="-4.927437038104178" epsilon="0.0001" />
+    <Visible select="//*[@name='LeftClosed']" count="0" />
+    <Visible select="//*[@name='RightClosed']" count="0" />
+    <Visible select="//*[@name='LeftOpen']" count="1" />
+    <Visible select="//*[@name='RightOpen']" count="1" />
+    <Attribute select="//*[@name='ActiveDigit0']" target="angle" equals="-34.52930152355906" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="case-12-ambient" mode="AMBIENT" time="18:30:07.500">
+    <Visible select="//*[@name='Active']" count="0" />
+    <Visible select="//*[@name='Ambient']" count="1" />
+    <Visible select="//*[@name='Pearl']" count="0" />
+    <Visible select="//*[@name='SleepingOtter']" count="1" />
+    <Visible select="//*[@name='SleepingPearl']" count="1" />
+    <Resources select="//Group[@name='AmbientClock']//Image" equals="pip_digit_1_1 pip_digit_1_8 pip_digit_1_3 pip_digit_1_0" />
+  </Scenario>
+  <Scenario id="case-13-live" mode="ACTIVE" time="00:00:00.000">
+    <Visible select="//*[@name='Active']" count="1" />
+    <Visible select="//*[@name='Ambient']" count="0" />
+    <Visible select="//*[@name='Pearl']" count="1" />
+    <Visible select="//*[@name='SleepingOtter']" count="0" />
+    <Visible select="//*[@name='SleepingPearl']" count="0" />
+    <Resources select="//Group[@name='ActiveClock']//Image" equals="pip_digit_0_0 pip_digit_0_0 pip_digit_0_0 pip_digit_0_0" />
+    <Attribute select="//*[@name='Pearl']" target="x" equals="153.0" epsilon="0.0001" />
+    <Attribute select="//*[@name='Pearl']" target="y" equals="-5.0" epsilon="0.0001" />
+    <Attribute select="//*[@name='Pearl']" target="scaleX" equals="0.26666666666666666" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="x" equals="91.0" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="y" equals="158.0" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="angle" equals="-4.92743703812508" epsilon="0.0001" />
+    <Visible select="//*[@name='LeftClosed']" count="1" />
+    <Visible select="//*[@name='RightClosed']" count="1" />
+    <Visible select="//*[@name='LeftOpen']" count="0" />
+    <Visible select="//*[@name='RightOpen']" count="0" />
+    <Attribute select="//*[@name='MinuteFlash']" target="alpha" equals="255.0" epsilon="0.0001" />
+    <Attribute select="//*[@name='ActiveDigit0']" target="angle" equals="-37.7922961668291" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="case-13-ambient" mode="AMBIENT" time="00:00:00.000">
+    <Visible select="//*[@name='Active']" count="0" />
+    <Visible select="//*[@name='Ambient']" count="1" />
+    <Visible select="//*[@name='Pearl']" count="0" />
+    <Visible select="//*[@name='SleepingOtter']" count="1" />
+    <Visible select="//*[@name='SleepingPearl']" count="1" />
+    <Resources select="//Group[@name='AmbientClock']//Image" equals="pip_digit_1_0 pip_digit_1_0 pip_digit_1_0 pip_digit_1_0" />
+  </Scenario>
+  <Scenario id="case-14-live" mode="ACTIVE" time="23:59:59.999">
+    <Visible select="//*[@name='Active']" count="1" />
+    <Visible select="//*[@name='Ambient']" count="0" />
+    <Visible select="//*[@name='Pearl']" count="1" />
+    <Visible select="//*[@name='SleepingOtter']" count="0" />
+    <Visible select="//*[@name='SleepingPearl']" count="0" />
+    <Resources select="//Group[@name='ActiveClock']//Image" equals="pip_digit_0_2 pip_digit_0_3 pip_digit_0_5 pip_digit_0_9" />
+    <Attribute select="//*[@name='Pearl']" target="x" equals="153.00015034127063" epsilon="0.0001" />
+    <Attribute select="//*[@name='Pearl']" target="y" equals="-4.999913249766706" epsilon="0.0001" />
+    <Attribute select="//*[@name='Pearl']" target="scaleX" equals="0.26666666666666666" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="x" equals="90.99477176833528" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="y" equals="157.99370858886385" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="angle" equals="-4.931748150308658" epsilon="0.0001" />
+    <Visible select="//*[@name='LeftClosed']" count="1" />
+    <Visible select="//*[@name='RightClosed']" count="1" />
+    <Visible select="//*[@name='LeftOpen']" count="0" />
+    <Visible select="//*[@name='RightOpen']" count="0" />
+    <Attribute select="//*[@name='MinuteFlash']" target="alpha" equals="254.99362507963787" epsilon="0.0001" />
+    <Attribute select="//*[@name='ActiveDigit0']" target="angle" equals="-37.7922961668291" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="case-14-ambient" mode="AMBIENT" time="23:59:59.999">
+    <Visible select="//*[@name='Active']" count="0" />
+    <Visible select="//*[@name='Ambient']" count="1" />
+    <Visible select="//*[@name='Pearl']" count="0" />
+    <Visible select="//*[@name='SleepingOtter']" count="1" />
+    <Visible select="//*[@name='SleepingPearl']" count="1" />
+    <Resources select="//Group[@name='AmbientClock']//Image" equals="pip_digit_1_2 pip_digit_1_3 pip_digit_1_5 pip_digit_1_9" />
+  </Scenario>
+  <Scenario id="case-15-live" mode="ACTIVE" time="12:00:00.000">
+    <Visible select="//*[@name='Active']" count="1" />
+    <Visible select="//*[@name='Ambient']" count="0" />
+    <Visible select="//*[@name='Pearl']" count="1" />
+    <Visible select="//*[@name='SleepingOtter']" count="0" />
+    <Visible select="//*[@name='SleepingPearl']" count="0" />
+    <Resources select="//Group[@name='ActiveClock']//Image" equals="pip_digit_0_1 pip_digit_0_2 pip_digit_0_0 pip_digit_0_0" />
+    <Attribute select="//*[@name='Pearl']" target="x" equals="153.0" epsilon="0.0001" />
+    <Attribute select="//*[@name='Pearl']" target="y" equals="-5.0" epsilon="0.0001" />
+    <Attribute select="//*[@name='Pearl']" target="scaleX" equals="0.26666666666666666" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="x" equals="91.00000000002416" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="y" equals="158.00000000001444" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="angle" equals="-4.927437038115158" epsilon="0.0001" />
+    <Visible select="//*[@name='LeftClosed']" count="1" />
+    <Visible select="//*[@name='RightClosed']" count="1" />
+    <Visible select="//*[@name='LeftOpen']" count="0" />
+    <Visible select="//*[@name='RightOpen']" count="0" />
+    <Attribute select="//*[@name='MinuteFlash']" target="alpha" equals="255.0" epsilon="0.0001" />
+    <Attribute select="//*[@name='ActiveDigit0']" target="angle" equals="-34.52930152355906" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="case-15-ambient" mode="AMBIENT" time="12:00:00.000">
+    <Visible select="//*[@name='Active']" count="0" />
+    <Visible select="//*[@name='Ambient']" count="1" />
+    <Visible select="//*[@name='Pearl']" count="0" />
+    <Visible select="//*[@name='SleepingOtter']" count="1" />
+    <Visible select="//*[@name='SleepingPearl']" count="1" />
+    <Resources select="//Group[@name='AmbientClock']//Image" equals="pip_digit_1_1 pip_digit_1_2 pip_digit_1_0 pip_digit_1_0" />
+  </Scenario>
+  <Scenario id="case-16-live" mode="ACTIVE" time="09:59:59.000">
+    <Visible select="//*[@name='Active']" count="1" />
+    <Visible select="//*[@name='Ambient']" count="0" />
+    <Visible select="//*[@name='Pearl']" count="1" />
+    <Visible select="//*[@name='SleepingOtter']" count="0" />
+    <Visible select="//*[@name='SleepingPearl']" count="0" />
+    <Resources select="//Group[@name='ActiveClock']//Image" equals="pip_digit_0_0 pip_digit_0_9 pip_digit_0_5 pip_digit_0_9" />
+    <Attribute select="//*[@name='Pearl']" target="x" equals="263.8164552862771" epsilon="0.0001" />
+    <Attribute select="//*[@name='Pearl']" target="y" equals="71.90559651931969" epsilon="0.0001" />
+    <Attribute select="//*[@name='Pearl']" target="scaleX" equals="0.3160541051846893" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="x" equals="91.63142500815431" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="y" equals="147.80175786211453" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="angle" equals="-2.511408686127073" epsilon="0.0001" />
+    <Visible select="//*[@name='LeftClosed']" count="0" />
+    <Visible select="//*[@name='RightClosed']" count="0" />
+    <Visible select="//*[@name='LeftOpen']" count="1" />
+    <Visible select="//*[@name='RightOpen']" count="1" />
+    <Attribute select="//*[@name='ActiveDigit0']" target="angle" equals="-37.7922961668291" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="case-16-ambient" mode="AMBIENT" time="09:59:59.000">
+    <Visible select="//*[@name='Active']" count="0" />
+    <Visible select="//*[@name='Ambient']" count="1" />
+    <Visible select="//*[@name='Pearl']" count="0" />
+    <Visible select="//*[@name='SleepingOtter']" count="1" />
+    <Visible select="//*[@name='SleepingPearl']" count="1" />
+    <Resources select="//Group[@name='AmbientClock']//Image" equals="pip_digit_1_0 pip_digit_1_9 pip_digit_1_5 pip_digit_1_9" />
+  </Scenario>
+  <Scenario id="case-17-live" mode="ACTIVE" time="01:01:01.000">
+    <Visible select="//*[@name='Active']" count="1" />
+    <Visible select="//*[@name='Ambient']" count="0" />
+    <Visible select="//*[@name='Pearl']" count="1" />
+    <Visible select="//*[@name='SleepingOtter']" count="0" />
+    <Visible select="//*[@name='SleepingPearl']" count="0" />
+    <Resources select="//Group[@name='ActiveClock']//Image" equals="pip_digit_0_0 pip_digit_0_1 pip_digit_0_0 pip_digit_0_1" />
+    <Attribute select="//*[@name='Pearl']" target="x" equals="42.8033689275089" epsilon="0.0001" />
+    <Attribute select="//*[@name='Pearl']" target="y" equals="74.38489337447399" epsilon="0.0001" />
+    <Attribute select="//*[@name='Pearl']" target="scaleX" equals="0.3160541051846896" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="x" equals="90.36857499183836" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="y" equals="155.80175786211453" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="angle" equals="-7.343465390127001" epsilon="0.0001" />
+    <Visible select="//*[@name='LeftClosed']" count="0" />
+    <Visible select="//*[@name='RightClosed']" count="0" />
+    <Visible select="//*[@name='LeftOpen']" count="1" />
+    <Visible select="//*[@name='RightOpen']" count="1" />
+    <Attribute select="//*[@name='ActiveDigit0']" target="angle" equals="-37.7922961668291" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="case-17-ambient" mode="AMBIENT" time="01:01:01.000">
+    <Visible select="//*[@name='Active']" count="0" />
+    <Visible select="//*[@name='Ambient']" count="1" />
+    <Visible select="//*[@name='Pearl']" count="0" />
+    <Visible select="//*[@name='SleepingOtter']" count="1" />
+    <Visible select="//*[@name='SleepingPearl']" count="1" />
+    <Resources select="//Group[@name='AmbientClock']//Image" equals="pip_digit_1_0 pip_digit_1_1 pip_digit_1_0 pip_digit_1_1" />
+  </Scenario>
+  <Scenario id="case-18-live" mode="ACTIVE" time="10:00:00.000">
+    <Visible select="//*[@name='Active']" count="1" />
+    <Visible select="//*[@name='Ambient']" count="0" />
+    <Visible select="//*[@name='Pearl']" count="1" />
+    <Visible select="//*[@name='SleepingOtter']" count="0" />
+    <Visible select="//*[@name='SleepingPearl']" count="0" />
+    <Resources select="//Group[@name='ActiveClock']//Image" equals="pip_digit_0_1 pip_digit_0_0 pip_digit_0_0 pip_digit_0_0" />
+    <Attribute select="//*[@name='Pearl']" target="x" equals="153.0" epsilon="0.0001" />
+    <Attribute select="//*[@name='Pearl']" target="y" equals="-5.0" epsilon="0.0001" />
+    <Attribute select="//*[@name='Pearl']" target="scaleX" equals="0.26666666666666666" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="x" equals="90.9999999999898" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="y" equals="158.00000000000233" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="angle" equals="-4.927437038133487" epsilon="0.0001" />
+    <Visible select="//*[@name='LeftClosed']" count="1" />
+    <Visible select="//*[@name='RightClosed']" count="1" />
+    <Visible select="//*[@name='LeftOpen']" count="0" />
+    <Visible select="//*[@name='RightOpen']" count="0" />
+    <Attribute select="//*[@name='MinuteFlash']" target="alpha" equals="255.0" epsilon="0.0001" />
+    <Attribute select="//*[@name='ActiveDigit0']" target="angle" equals="-34.52930152355906" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="case-18-ambient" mode="AMBIENT" time="10:00:00.000">
+    <Visible select="//*[@name='Active']" count="0" />
+    <Visible select="//*[@name='Ambient']" count="1" />
+    <Visible select="//*[@name='Pearl']" count="0" />
+    <Visible select="//*[@name='SleepingOtter']" count="1" />
+    <Visible select="//*[@name='SleepingPearl']" count="1" />
+    <Resources select="//Group[@name='AmbientClock']//Image" equals="pip_digit_1_1 pip_digit_1_0 pip_digit_1_0 pip_digit_1_0" />
+  </Scenario>
+  <Scenario id="case-19-live" mode="ACTIVE" time="22:22:22.000">
+    <Visible select="//*[@name='Active']" count="1" />
+    <Visible select="//*[@name='Ambient']" count="0" />
+    <Visible select="//*[@name='Pearl']" count="1" />
+    <Visible select="//*[@name='SleepingOtter']" count="0" />
+    <Visible select="//*[@name='SleepingPearl']" count="0" />
+    <Resources select="//Group[@name='ActiveClock']//Image" equals="pip_digit_0_2 pip_digit_0_2 pip_digit_0_2 pip_digit_0_2" />
+    <Attribute select="//*[@name='Pearl']" target="x" equals="149.66987298110467" epsilon="0.0001" />
+    <Attribute select="//*[@name='Pearl']" target="y" equals="287.00000000003536" epsilon="0.0001" />
+    <Attribute select="//*[@name='Pearl']" target="scaleX" equals="1.0" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="x" equals="86.66987298110467" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="y" equals="138.00000000003539" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="angle" equals="-2.9067801851138486" epsilon="0.0001" />
+    <Visible select="//*[@name='LeftClosed']" count="0" />
+    <Visible select="//*[@name='RightClosed']" count="0" />
+    <Visible select="//*[@name='LeftOpen']" count="1" />
+    <Visible select="//*[@name='RightOpen']" count="1" />
+    <Attribute select="//*[@name='ActiveDigit0']" target="angle" equals="-37.7922961668291" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="case-19-ambient" mode="AMBIENT" time="22:22:22.000">
+    <Visible select="//*[@name='Active']" count="0" />
+    <Visible select="//*[@name='Ambient']" count="1" />
+    <Visible select="//*[@name='Pearl']" count="0" />
+    <Visible select="//*[@name='SleepingOtter']" count="1" />
+    <Visible select="//*[@name='SleepingPearl']" count="1" />
+    <Resources select="//Group[@name='AmbientClock']//Image" equals="pip_digit_1_2 pip_digit_1_2 pip_digit_1_2 pip_digit_1_2" />
+  </Scenario>
+  <Scenario id="case-20-live" mode="ACTIVE" time="06:18:24.000">
+    <Visible select="//*[@name='Active']" count="1" />
+    <Visible select="//*[@name='Ambient']" count="0" />
+    <Visible select="//*[@name='Pearl']" count="1" />
+    <Visible select="//*[@name='SleepingOtter']" count="0" />
+    <Visible select="//*[@name='SleepingPearl']" count="0" />
+    <Resources select="//Group[@name='ActiveClock']//Image" equals="pip_digit_0_0 pip_digit_0_6 pip_digit_0_1 pip_digit_0_8" />
+    <Attribute select="//*[@name='Pearl']" target="x" equals="154.00000000000134" epsilon="0.0001" />
+    <Attribute select="//*[@name='Pearl']" target="y" equals="287.00000000000887" epsilon="0.0001" />
+    <Attribute select="//*[@name='Pearl']" target="scaleX" equals="1.0" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="x" equals="91.00000000000134" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="y" equals="138.00000000000887" epsilon="0.0001" />
+    <Attribute select="//*[@name='Head']" target="angle" equals="-8.196928505851604" epsilon="0.0001" />
+    <Visible select="//*[@name='LeftClosed']" count="0" />
+    <Visible select="//*[@name='RightClosed']" count="0" />
+    <Visible select="//*[@name='LeftOpen']" count="1" />
+    <Visible select="//*[@name='RightOpen']" count="1" />
+    <Attribute select="//*[@name='ActiveDigit0']" target="angle" equals="-37.7922961668291" epsilon="0.0001" />
+  </Scenario>
+  <Scenario id="case-20-ambient" mode="AMBIENT" time="06:18:24.000">
+    <Visible select="//*[@name='Active']" count="0" />
+    <Visible select="//*[@name='Ambient']" count="1" />
+    <Visible select="//*[@name='Pearl']" count="0" />
+    <Visible select="//*[@name='SleepingOtter']" count="1" />
+    <Visible select="//*[@name='SleepingPearl']" count="1" />
+    <Resources select="//Group[@name='AmbientClock']//Image" equals="pip_digit_1_0 pip_digit_1_6 pip_digit_1_1 pip_digit_1_8" />
+  </Scenario>
+  <Scenario id="moonlight" mode="ACTIVE" time="18:30:00">
+    <Set name="CONFIGURATION.palette" type="string" value="moonlight" />
+    <Attribute select="//Group[@name='ActiveDigit0']//PartImage" target="tintColor" equals="#EAF8FF" />
+    <Visible select="//*[@name='Pearl']" count="1" />
+  </Scenario>
+  <Scenario id="mint" mode="ACTIVE" time="18:30:00">
+    <Set name="CONFIGURATION.palette" type="string" value="mint" />
+    <Attribute select="//Group[@name='ActiveDigit0']//PartImage" target="tintColor" equals="#E7FFE9" />
+    <Visible select="//*[@name='Pearl']" count="1" />
+  </Scenario>
+  <Scenario id="still-mode" mode="ACTIVE" time="18:30:00">
+    <Set name="CONFIGURATION.motion" type="string" value="still" />
+    <Attribute select="//*[@name='Pearl']" target="x" equals="153.99999999999997" epsilon="0.0001" />
+    <Attribute select="//*[@name='Pearl']" target="y" equals="287.0" epsilon="0.0001" />
+    <Attribute select="//*[@name='Pearl']" target="scaleX" equals="1" epsilon="0.0001" />
+    <Resources select="//Group[@name='ActiveClock']//Image" equals="pip_digit_0_1 pip_digit_0_8 pip_digit_0_3 pip_digit_0_0" />
+  </Scenario>
+  <Scenario id="preview" mode="PREVIEW" time="metadata">
+    <Resources select="//Group[@name='ActiveClock']//Image" equals="pip_digit_0_1 pip_digit_0_8 pip_digit_0_2 pip_digit_0_9" />
+    <Visible select="//*[@name='Ambient']" count="0" />
+    <Visible select="//*[@name='Pearl']" count="1" />
+  </Scenario>
+</WffContract>

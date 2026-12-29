@@ -1,0 +1,1 @@
+The local generator writes original concept reference PNGs here; use Verity to independently render actual WFF resources at the controlled matching time. Do not commit generated images to the source-only repository.

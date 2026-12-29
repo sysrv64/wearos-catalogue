@@ -1,0 +1,1 @@
+GPL-3.0-or-later. The old exact WFF2/3 profile is retired: it bound a different XML and expanded the complex graph to many megabytes. The updated face uses native WFF4 batched alpha and color transforms. WFF2/3 are explicitly unavailable for this revision; no silent loss of geometry, palette or animation. WFF4/5 are the supported targets.

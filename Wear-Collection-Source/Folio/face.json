@@ -1,0 +1,237 @@
+{
+  "schema_version": 1,
+  "id": "folio",
+  "name": "Folio",
+  "kind": "watchface",
+  "idea": "Give the date its own moving calendar margin beside the time.",
+  "description": "A vertical strip holds today in a capsule. Weekday dots show a repeating pattern across neighboring dates.",
+  "summary": "A compact digital clock with a moving calendar margin that highlights today and nearby dates.",
+  "how_to_read": "Read the hour above the minute. Future dates appear above today and earlier dates below.",
+  "motion": "The calendar changes at midnight. A bead advances in one-second steps along the right arc.",
+  "aod": "The stacked time and an outlined weekday and date remain.",
+  "files": {
+    "source": "face.js",
+    "watchface": "res/raw/watchface.xml",
+    "readme": "README.md",
+    "manifest": "AndroidManifest.xml",
+    "picker_preview": "res/drawable-nodpi/preview.png",
+    "asset_generator": "generate-assets.py",
+    "generated_asset_manifest": "generated-assets.json"
+  },
+  "platform": {
+    "format": "WFF 4",
+    "min_sdk": 36,
+    "target_sdk": 36,
+    "distribution": "WFF4 test-signed APK v2; new debug certificate (older original signature not available)",
+    "version_code": 5,
+    "version_name": "1.3.3"
+  },
+  "editor": {
+    "native_watch_face_editor": true,
+    "settings": [
+      {
+        "id": "palette",
+        "label": "Palette",
+        "type": "ColorConfiguration",
+        "default": "c0",
+        "options": [
+          {
+            "id": "c0",
+            "label": "Lilac",
+            "colors": "#F3E8FF #D4B9FF #FFB5CE #282130 #281341"
+          },
+          {
+            "id": "c1",
+            "label": "Lagoon",
+            "colors": "#DEF8FA #8EDDDD #FFC795 #182C32 #062D34"
+          },
+          {
+            "id": "c2",
+            "label": "Honey",
+            "colors": "#FFF7E1 #F6D883 #FFA991 #332915 #322000"
+          },
+          {
+            "id": "c3",
+            "label": "Rose",
+            "colors": "#FFE8EE #FFBAD5 #B4E3F9 #37202C #390E20"
+          },
+          {
+            "id": "c4",
+            "label": "Forest",
+            "colors": "#EDF9DB #B8DB92 #F1C98A #202E24 #263E24"
+          },
+          {
+            "id": "c5",
+            "label": "Dusk",
+            "colors": "#F4E9FF #BCAEF9 #F6B4CE #2D273F #302047"
+          },
+          {
+            "id": "c6",
+            "label": "Graphite",
+            "colors": "#F3F5F7 #BBC8D1 #A3DDE3 #242A30 #19272C"
+          }
+        ]
+      },
+      {
+        "id": "markers",
+        "label": "Week markers",
+        "type": "ListConfiguration",
+        "default": "bookends",
+        "options": [
+          {
+            "id": "bookends",
+            "label": "Monday and Friday"
+          },
+          {
+            "id": "rest",
+            "label": "Saturday and Sunday"
+          },
+          {
+            "id": "none",
+            "label": "None"
+          }
+        ]
+      },
+      {
+        "id": "track",
+        "label": "Seconds",
+        "type": "ListConfiguration",
+        "default": "ticks",
+        "options": [
+          {
+            "id": "ticks",
+            "label": "Ticks"
+          },
+          {
+            "id": "arc",
+            "label": "Continuous"
+          },
+          {
+            "id": "off",
+            "label": "Off"
+          }
+        ]
+      },
+      {
+        "id": "window",
+        "label": "Day strip",
+        "type": "ListConfiguration",
+        "default": "week",
+        "options": [
+          {
+            "id": "week",
+            "label": "Seven days"
+          },
+          {
+            "id": "near",
+            "label": "Three days"
+          }
+        ]
+      },
+      {
+        "id": "data_panel",
+        "label": "Live data panel",
+        "type": "ListConfiguration",
+        "default": "original",
+        "options": [
+          {
+            "id": "original",
+            "label": "Original layout"
+          },
+          {
+            "id": "weather",
+            "label": "Weather temperature"
+          },
+          {
+            "id": "heart",
+            "label": "Heart rate"
+          },
+          {
+            "id": "steps",
+            "label": "Daily steps"
+          },
+          {
+            "id": "battery",
+            "label": "Battery"
+          },
+          {
+            "id": "provider",
+            "label": "Choose a complication"
+          }
+        ]
+      }
+    ],
+    "complication_slots": [
+      {
+        "slot_id": "0",
+        "label": "Live data source",
+        "supported_types": [
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "211",
+          "y": "389",
+          "width": "124",
+          "height": "52"
+        },
+        "bounds": {
+          "type": "BoundingBox",
+          "x": "0",
+          "y": "0",
+          "width": "124",
+          "height": "52"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      }
+    ]
+  },
+  "development": {
+    "edit": "Edit the date strip, weekday markers and right-hand track in face.js.",
+    "command_from_root": "npm run generate && npm test",
+    "next_step": "Add a workweek preset while keeping the current date visually dominant.",
+    "test": "Check February 29, March 1 and December 31 in both strip lengths."
+  },
+  "complications": [
+    {
+      "slot_id": 0,
+      "default": "EMPTY",
+      "native_editor": true,
+      "supported_types": [
+        "SHORT_TEXT",
+        "RANGED_VALUE",
+        "MONOCHROMATIC_IMAGE",
+        "EMPTY"
+      ],
+      "appearance": "Select Choose a complication in Live data panel; then select the source in the native editor. Original layout remains default. Active mode only."
+    }
+  ],
+  "data_panel": {
+    "sources": [
+      "WEATHER.IS_AVAILABLE/IS_ERROR/TEMPERATURE/TEMPERATURE_UNIT",
+      "HEART_RATE",
+      "STEP_COUNT",
+      "BATTERY_PERCENT",
+      "COMPLICATION.*"
+    ],
+    "availability": "Unavailable values use --. Weather unit follows device; stale available forecast flagged !. No invented provider labels or units.",
+    "source_icons": "Material Symbols Outlined, Apache-2.0, Google LLC",
+    "fixture_proofs": "data-*.png are host examples, not device screenshots"
+  },
+  "package_id": "studio.sysrv.quartet.folio",
+  "revision": "1.3 — native provider slot",
+  "data_sources": {
+    "provider_selection": "Wear OS native editor complication provider selection; availability depends on device and installed providers.",
+    "sample_values": "Software proof fixture only; runtime never fabricates provider readings."
+  },
+  "distribution": "Buildable source tree; APK and authored render proofs are provided separately.",
+  "original_work_license": "GPL-3.0-or-later",
+  "third_party_licenses": "See ../../Licenses/README.md",
+  "author": "kerneldroid (sysrv64)"
+}

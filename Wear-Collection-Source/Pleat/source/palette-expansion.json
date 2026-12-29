@@ -1,0 +1,83 @@
+{
+  "settings": [
+    {
+      "id": "palette",
+      "options": [
+        [
+          "amethyst",
+          "Amethyst",
+          -45
+        ],
+        [
+          "moss",
+          "Moss",
+          115
+        ]
+      ],
+      "mode": "pleat_native_relief",
+      "filter_art": false,
+      "custom_mode": true
+    }
+  ],
+  "roles": [
+    "#DFCCFF",
+    "#7980FF",
+    "#D4F87B",
+    "#5E5275",
+    "#3E4980"
+  ],
+  "independent": false,
+  "role_labels": [
+    "Hours",
+    "Minutes",
+    "Star",
+    "Ambient hours",
+    "Ambient minutes"
+  ],
+  "native_presets": [
+    [
+      "sandstone",
+      "Sandstone",
+      [
+        "#F6D9B4",
+        "#D38B72",
+        "#C7DF9D",
+        "#756246",
+        "#733D35"
+      ]
+    ],
+    [
+      "ice",
+      "Frost",
+      [
+        "#D5ECFC",
+        "#72C4D8",
+        "#E9F5BC",
+        "#4F6375",
+        "#36616B"
+      ]
+    ],
+    [
+      "orchid",
+      "Orchid",
+      [
+        "#F4C6E7",
+        "#BB9CFF",
+        "#EED687",
+        "#75566B",
+        "#57467C"
+      ]
+    ],
+    [
+      "jade",
+      "Jade",
+      [
+        "#DCE7BC",
+        "#69C8A5",
+        "#E6C790",
+        "#646B43",
+        "#30664F"
+      ]
+    ]
+  ]
+}

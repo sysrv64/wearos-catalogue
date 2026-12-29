@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "id": "crosslight",
+  "name": "Crosslight",
+  "idea": "Use the intersection of two translucent folds as a silent seconds pendulum.",
+  "how_to_read": "The time is shown in 24-hour format. On even minutes the light moves right. On odd minutes it moves left. It reaches the centre at 30 seconds.",
+  "motion": "Each sweep takes 60 seconds. Two changing slopes carry the intersection while keeping the digits clear.",
+  "aod": "Black field, slimmer time strokes, date and fixed crossing with colour fading towards the edges. The dial updates once a minute.",
+  "kind": "watchface",
+  "package_id": "studio.sysrv.quartet.crosslight",
+  "description": "Native resource-only WFF of the approved Crosslight concept, with a smooth real-time prismatic pendulum, live 24-hour digital clock and local date.",
+  "summary": "A prismatic digital watch with an alternating seconds sweep and a quiet crossing of light in ambient mode.",
+  "platform": {
+    "watch_face_format": 4,
+    "min_sdk": 36,
+    "target_sdk": 36,
+    "version_code": 2,
+    "version_name": "1.0.1"
+  },
+  "files": {
+    "source": "source/gen.py",
+    "watchface": "res/raw/watchface.xml",
+    "asset_generator": "generate-assets.py",
+    "generated_asset_manifest": "generated-assets.json",
+    "layout_qa": "source/layout_test.py",
+    "concept_source": "source/concept/Crosslight.cjs",
+    "outline_data": "source/concept/letters.json",
+    "manifest": "AndroidManifest.xml",
+    "picker_preview": "res/drawable-nodpi/preview.png",
+    "readme": "README.md"
+  },
+  "development": {
+    "edit": "Edit source/gen.py for native WFF, source/concept preserves approved original. npm ci --prefix source/concept and python3 generate-assets.py regenerate verified assets.",
+    "test": "python3 source/layout_test.py"
+  },
+  "concept_reference": {
+    "schema_version": 1,
+    "id": "crosslight",
+    "name": "Crosslight",
+    "kind": "concept",
+    "idea": "Use the intersection of two translucent folds as a silent seconds pendulum.",
+    "description": "A digital watch with custom narrow numerals, a small English date and a changing field of refracted colour. Inspired by the angular wallpapers and circular cover windows of the LG G3 era.",
+    "how_to_read": "The time is shown in 24-hour format. On even minutes the light moves right. On odd minutes it moves left. It reaches the centre at 30 seconds.",
+    "motion": "Each sweep takes 60 seconds. Two changing slopes carry the intersection while keeping the digits clear.",
+    "aod": "Black field, slimmer time strokes, date and fixed crossing with colour fading towards the edges. The dial updates once a minute.",
+    "files": {
+      "source": "source/Crosslight.cjs",
+      "active": "Crosslight-Active.png",
+      "aod": "Crosslight-AOD.png",
+      "interactive": "Crosslight.html",
+      "animation": "Crosslight.mp4",
+      "variants": [
+        "Crosslight-Ember.png",
+        "Crosslight-Ember-AOD.png",
+        "Crosslight-Glacier.png",
+        "Crosslight-Glacier-AOD.png"
+      ],
+      "vectors": [
+        "Crosslight-Active.svg",
+        "Crosslight-AOD.svg"
+      ],
+      "guide": "README.md"
+    },
+    "demo": {
+      "time": "10:08:30",
+      "date": "2026-12-28",
+      "clock": "24h",
+      "palettes": [
+        "Prism",
+        "Ember",
+        "Glacier"
+      ],
+      "fps": 30,
+      "duration_seconds": 15,
+      "sweep_speed": 10
+    },
+    "development": {
+      "test": "node source/test.cjs",
+      "command_from_root": "npm install --prefix source && node source/Crosslight.cjs --video && node source/preview.cjs",
+      "platform": "Offline HTML and Node.js SVG renderer. No watch build or device measurements."
+    }
+  },
+  "implementation": {
+    "format": "WFF4 / API36 source; native XML validated for WFF2 through WFF5.",
+    "runtime_data": "Native local HOUR_0_23, MINUTE, SECOND_MILLISECOND, DAY_OF_WEEK, MONTH and DAY. Optional native complication provider defaults EMPTY.",
+    "motion": "Native current seconds and minute parity select adjacent source-sampled lower facet strips every two seconds, then blend fractionally. The precise crossing lines, radial highlight and moving upper fold gradient are native vector transforms; fixed sparse ambient art.",
+    "typography": "Ten original monoline numeral paths and Lato outline glyph cache, live exact measured placement.",
+    "preview": "Actual WFF XML host reconstruction against 17 approved-source SVG states: max mean RGB delta 0.6821/255.",
+    "runtime_verification": "Official WFF2–5 validator and resource-only unsigned AAPT2 link; WFF4 official maxActiveBytes 52547196, maxAmbientBytes 810000. 4126 native scenes / 138 evaluated expressions; 120001 analytic sweep samples. No physical device test."
+  },
+  "original_work_license": "GPL-3.0-or-later",
+  "third_party_licenses": "See ../../Licenses/README.md",
+  "data_sources": {
+    "time": "Native local 24-hour clock and real seconds",
+    "date": "Native calendar",
+    "optional_provider": "Native editor, defaults EMPTY; real short text, range, icon",
+    "sample_values": "Picker and host tests only"
+  },
+  "editor": {
+    "native_watch_face_editor": true,
+    "settings": [
+      {
+        "id": "palette",
+        "label": "Color palette",
+        "type": "ListConfiguration",
+        "default": "prism",
+        "options": [
+          {
+            "id": "prism",
+            "label": "Prism",
+            "authored_colors": "#09314C #FFD49A #EB4F78 #54D7C4 #3F123B"
+          },
+          {
+            "id": "ember",
+            "label": "Ember",
+            "authored_colors": "#151439 #FFB55B #F8515A #B6608F #3A2257"
+          },
+          {
+            "id": "glacier",
+            "label": "Glacier",
+            "authored_colors": "#0B1422 #C5FDE9 #358AA0 #336470 #0D233C"
+          },
+          {
+            "id": "lagoon",
+            "label": "Lagoon glass"
+          },
+          {
+            "id": "amethyst",
+            "label": "Amethyst glass"
+          }
+        ]
+      },
+      {
+        "id": "accent_palette",
+        "label": "Custom accents",
+        "type": "ColorConfiguration",
+        "default": "original",
+        "options": [
+          {
+            "id": "original",
+            "label": "As designed",
+            "colors": "#FFFFFF #D1DEE0 #9FAFB5"
+          },
+          {
+            "id": "pale_gold",
+            "label": "Pale gold",
+            "colors": "#FFF0CB #D8C5A3 #968A76"
+          },
+          {
+            "id": "polar",
+            "label": "Polar",
+            "colors": "#DFEEFF #B8D8E8 #88A2B2"
+          },
+          {
+            "id": "rose",
+            "label": "Dusk rose",
+            "colors": "#FCE5EE #DFC0CE #A692A0"
+          },
+          {
+            "id": "jade",
+            "label": "Jade mist",
+            "colors": "#DDF8E6 #A8D5C1 #86A59A"
+          }
+        ]
+      }
+    ],
+    "complication_slots": [
+      {
+        "slot_id": "1",
+        "label": "Optional data",
+        "supported_types": [
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "177",
+          "y": "261",
+          "width": "126",
+          "height": "52"
+        },
+        "bounds": {
+          "type": "BoundingRoundBox",
+          "x": "0",
+          "y": "0",
+          "width": "126",
+          "height": "52",
+          "cornerRadius": "22"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      },
+      {
+        "slot_id": "2",
+        "label": "Top optional data",
+        "supported_types": [
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "184",
+          "y": "30",
+          "width": "112",
+          "height": "32"
+        },
+        "bounds": {
+          "type": "BoundingRoundBox",
+          "x": "0",
+          "y": "0",
+          "width": "112",
+          "height": "32",
+          "cornerRadius": "16"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      }
+    ]
+  },
+  "palette_upgrade": {
+    "authored_palette_options": 4,
+    "native_role_bindings": 201,
+    "native_control": "accent_palette",
+    "native_roles": [
+      "Active numerals",
+      "Ambient numerals",
+      "Secondary date"
+    ],
+    "custom_mode": false,
+    "artwork_mode": "Authored native HSB/color variants; no added raster copies or inferred RGB editing."
+  },
+  "author": "kerneldroid (sysrv64)"
+}

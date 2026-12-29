@@ -1,0 +1,72 @@
+{
+  "settings": [
+    {
+      "id": "palette",
+      "options": [],
+      "mode": "inline_native",
+      "filter_art": false,
+      "custom_mode": true
+    }
+  ],
+  "roles": [
+    "#EFF1E8",
+    "#9BA9AF",
+    "#66747A",
+    "#B4CEAD",
+    "#39454A"
+  ],
+  "independent": false,
+  "role_labels": [
+    "Primary markings",
+    "Secondary markings",
+    "Tick marks",
+    "Mechanical accent",
+    "Arc track"
+  ],
+  "native_presets": [
+    [
+      "copper",
+      "Copper",
+      [
+        "#FFF0D6",
+        "#CAB4A0",
+        "#8D7564",
+        "#E8AE7B",
+        "#4C3529"
+      ]
+    ],
+    [
+      "glacier",
+      "Glacier",
+      [
+        "#EAF7FF",
+        "#A1BECF",
+        "#5B8097",
+        "#9BCBDF",
+        "#2A4354"
+      ]
+    ],
+    [
+      "orchid",
+      "Orchid",
+      [
+        "#FDF0FF",
+        "#BEB0CC",
+        "#817195",
+        "#D9A7EA",
+        "#4C3757"
+      ]
+    ],
+    [
+      "silver",
+      "Silver",
+      [
+        "#F6F6F6",
+        "#B9BCC0",
+        "#767A80",
+        "#D0D3D8",
+        "#42464B"
+      ]
+    ]
+  ]
+}

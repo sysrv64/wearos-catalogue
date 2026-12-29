@@ -1,0 +1,1697 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Capstan/licenses/CONCEPT-MIT.txt",
+      "archive": "Wear-Collection-Source/Capstan/licenses/CONCEPT-MIT.txt",
+      "sha256": "ac7cd391b232ab83aedec7f0c5f6d945d5459d14c4015c7d47e632f2a80cc32e"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Capstan/licenses/GPL-3.0.txt",
+      "archive": "Wear-Collection-Source/Capstan/licenses/GPL-3.0.txt",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Capstan/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "archive": "Wear-Collection-Source/Capstan/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "sha256": "95f055882f571fd29e6c6a4c73424cd7b0d0fcd89ccdc0a694f297ba08aafd81"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Capstan/licenses/doto-OFL.txt",
+      "archive": "Wear-Collection-Source/Capstan/licenses/doto-OFL.txt",
+      "sha256": "26a7b58bdba6cda8a78ca6e8b3791d8013b8abc6d5e6519f84193893aee02020"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Capstan/licenses/spacemono-OFL.txt",
+      "archive": "Wear-Collection-Source/Capstan/licenses/spacemono-OFL.txt",
+      "sha256": "8e4ee42b2553e1e01504e61cb0d46d148cd8c9e5eacaa3622a7df2d4f2955b9f"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Capstan/source/CREDITS-ORIGINAL.md",
+      "archive": "Wear-Collection-Source/Capstan/source/CREDITS-ORIGINAL.md",
+      "sha256": "edf913a9d7b70045ce1c1f4d6c79d0d0a66b68b496524eea4c1a0484e431a86b"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Capstan/source/concept/REFERENCES.md",
+      "archive": "Wear-Collection-Source/Capstan/source/concept/REFERENCES.md",
+      "sha256": "1d9f2f019fb87e64f4126615f3d65dcd8302268f922cd69a44d78205008199f3"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Carry/licenses/GPL-3.0.txt",
+      "archive": "Wear-Collection-Source/Carry/licenses/GPL-3.0.txt",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Carry/licenses/NOTICE.txt",
+      "archive": "Wear-Collection-Source/Carry/licenses/NOTICE.txt",
+      "sha256": "9599cb061e7de9fe1a1ff92880ecd7f3efad200e7250cf0eda15b48373e5be0f"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Carry/licenses/OFL-GoogleSansCode.txt",
+      "archive": "Wear-Collection-Source/Carry/licenses/OFL-GoogleSansCode.txt",
+      "sha256": "ff8f4fbc4f1a71c7d4c6481c48dc2b21c43f8dc15872536667fee45c15d20928"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Carry/licenses/OFL.txt",
+      "archive": "Wear-Collection-Source/Carry/licenses/OFL.txt",
+      "sha256": "fc13d69f63e36d284b6e383d4d1463d8ad404f0aa065e57cf961252d51063137"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Carry/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "archive": "Wear-Collection-Source/Carry/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "sha256": "95f055882f571fd29e6c6a4c73424cd7b0d0fcd89ccdc0a694f297ba08aafd81"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Carry/source/CREDITS-ORIGINAL.md",
+      "archive": "Wear-Collection-Source/Carry/source/CREDITS-ORIGINAL.md",
+      "sha256": "4f3ed5c8324cb3da885de2b9e2d44778089c5b8b4c030b08e96dfc507a8cd618"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Carry/source/concept/OFL-GoogleSansCode.txt",
+      "archive": "Wear-Collection-Source/Carry/source/concept/OFL-GoogleSansCode.txt",
+      "sha256": "ff8f4fbc4f1a71c7d4c6481c48dc2b21c43f8dc15872536667fee45c15d20928"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Carry/source/concept/OFL.txt",
+      "archive": "Wear-Collection-Source/Carry/source/concept/OFL.txt",
+      "sha256": "fc13d69f63e36d284b6e383d4d1463d8ad404f0aa065e57cf961252d51063137"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Crosslight/licenses/GPL-3.0.txt",
+      "archive": "Wear-Collection-Source/Crosslight/licenses/GPL-3.0.txt",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Crosslight/licenses/NOTICE.txt",
+      "archive": "Wear-Collection-Source/Crosslight/licenses/NOTICE.txt",
+      "sha256": "55d2179ccb4c71cb24cdecbd1a4102ee07139ab86932272abc10c829990b34aa"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Crosslight/licenses/OFL.txt",
+      "archive": "Wear-Collection-Source/Crosslight/licenses/OFL.txt",
+      "sha256": "74ba064d03f1f1c4a952da936c3eb71866c34404916734de3cae73b34357e59e"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Crosslight/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "archive": "Wear-Collection-Source/Crosslight/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "sha256": "95f055882f571fd29e6c6a4c73424cd7b0d0fcd89ccdc0a694f297ba08aafd81"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Crosslight/source/CREDITS-ORIGINAL.md",
+      "archive": "Wear-Collection-Source/Crosslight/source/CREDITS-ORIGINAL.md",
+      "sha256": "6d63684464b635c4b34f9bad28ea829301687584dc0bca8858b4104fb173ee4b"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Crosslight/source/concept/OFL.txt",
+      "archive": "Wear-Collection-Source/Crosslight/source/concept/OFL.txt",
+      "sha256": "74ba064d03f1f1c4a952da936c3eb71866c34404916734de3cae73b34357e59e"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Daylight/assets/NOTICE.txt",
+      "archive": "Wear-Collection-Source/Daylight/assets/NOTICE.txt",
+      "sha256": "1b04902578bde43fb4569bf96c7e8487556ff8e635aa83664c96c01b2022b5b1"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Daylight/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "archive": "Wear-Collection-Source/Daylight/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "sha256": "95f055882f571fd29e6c6a4c73424cd7b0d0fcd89ccdc0a694f297ba08aafd81"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Daylight/res/raw/material_symbols_notice.txt",
+      "archive": "Wear-Collection-Source/Daylight/res/raw/material_symbols_notice.txt",
+      "sha256": "432fc6b0e5ad6d97f26f2d44e3539cb190af7fe2c1ebbbcc806a8cffa7875c04"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Daylight/source/CREDITS-ORIGINAL.md",
+      "archive": "Wear-Collection-Source/Daylight/source/CREDITS-ORIGINAL.md",
+      "sha256": "5c1770d3a6ea3352ff6ea3a8cae7f38407971fe0117f9d2dae624ab93610484c"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Detent/licenses/Barlow-OFL.txt",
+      "archive": "Wear-Collection-Source/Detent/licenses/Barlow-OFL.txt",
+      "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Detent/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "archive": "Wear-Collection-Source/Detent/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "sha256": "95f055882f571fd29e6c6a4c73424cd7b0d0fcd89ccdc0a694f297ba08aafd81"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Detent/source/CREDITS-ORIGINAL.md",
+      "archive": "Wear-Collection-Source/Detent/source/CREDITS-ORIGINAL.md",
+      "sha256": "a68d74cc6e2922de13ad2d219106744bb8c99acfad18c9d86c323e160bd9af49"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Detent/source/concept/OFL.txt",
+      "archive": "Wear-Collection-Source/Detent/source/concept/OFL.txt",
+      "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Downlink/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "archive": "Wear-Collection-Source/Downlink/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "sha256": "95f055882f571fd29e6c6a4c73424cd7b0d0fcd89ccdc0a694f297ba08aafd81"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Downlink/res/raw/notice.txt",
+      "archive": "Wear-Collection-Source/Downlink/res/raw/notice.txt",
+      "sha256": "d2565f8c3453c1eda821833f1e36e663faf0b8cc2085b9e37ee1077439767d21"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Downlink/source/CREDITS-ORIGINAL.md",
+      "archive": "Wear-Collection-Source/Downlink/source/CREDITS-ORIGINAL.md",
+      "sha256": "e58301d8434f4953c65d910ca3d72d07962f28e3ac9ed55a42399b2894bf996c"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Downlink/source/licenses/IBM-Plex-Mono-OFL.txt",
+      "archive": "Wear-Collection-Source/Downlink/source/licenses/IBM-Plex-Mono-OFL.txt",
+      "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Downlink/source/licenses/VT323-OFL.txt",
+      "archive": "Wear-Collection-Source/Downlink/source/licenses/VT323-OFL.txt",
+      "sha256": "27d9af34210253e7ca1251fbace86c6f65b40031d6ce1a75493a1b2093631298"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Downlink/source/material-symbols/LICENSE.txt",
+      "archive": "Wear-Collection-Source/Downlink/source/material-symbols/LICENSE.txt",
+      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Downlink/source/material-symbols/NOTICE.txt",
+      "archive": "Wear-Collection-Source/Downlink/source/material-symbols/NOTICE.txt",
+      "sha256": "7a31a39c7c54843ffa5b01db8b457f5d2ceaa9a1b29d8f4d63a3669006d7452e"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Duet/NOTICE.txt",
+      "archive": "Wear-Collection-Source/Duet/NOTICE.txt",
+      "sha256": "7674535f4ec71afd9a25d0aeaba8236cfdd098bda5d9ef9d45b64ca25ad2b93a"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Duet/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "archive": "Wear-Collection-Source/Duet/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "sha256": "95f055882f571fd29e6c6a4c73424cd7b0d0fcd89ccdc0a694f297ba08aafd81"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Duet/res/raw/notice.txt",
+      "archive": "Wear-Collection-Source/Duet/res/raw/notice.txt",
+      "sha256": "9c75a4a2f66e397a987b29e6d6dd97e8c809c42bb2add96053534baccd041391"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Duet/source/CREDITS-ORIGINAL.md",
+      "archive": "Wear-Collection-Source/Duet/source/CREDITS-ORIGINAL.md",
+      "sha256": "fab6c036bf1d7d1fed542d2df05b8397a9b10ad265611d2eab14ed531f2992bb"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Duet/source/licenses/OFL.txt",
+      "archive": "Wear-Collection-Source/Duet/source/licenses/OFL.txt",
+      "sha256": "fc13d69f63e36d284b6e383d4d1463d8ad404f0aa065e57cf961252d51063137"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Duet/source/licenses/TRADEMARKS.md",
+      "archive": "Wear-Collection-Source/Duet/source/licenses/TRADEMARKS.md",
+      "sha256": "5cad381c0828db656f32a787a1eff76db3303c74ec4f94668ae9fc2873ffe42f"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Duet/source/symbols/LICENSE.txt",
+      "archive": "Wear-Collection-Source/Duet/source/symbols/LICENSE.txt",
+      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Duet/source/symbols/NOTICE.txt",
+      "archive": "Wear-Collection-Source/Duet/source/symbols/NOTICE.txt",
+      "sha256": "7a31a39c7c54843ffa5b01db8b457f5d2ceaa9a1b29d8f4d63a3669006d7452e"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Escapement/licenses/Google-Sans-Flex-OFL.txt",
+      "archive": "Wear-Collection-Source/Escapement/licenses/Google-Sans-Flex-OFL.txt",
+      "sha256": "fc13d69f63e36d284b6e383d4d1463d8ad404f0aa065e57cf961252d51063137"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Escapement/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "archive": "Wear-Collection-Source/Escapement/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "sha256": "95f055882f571fd29e6c6a4c73424cd7b0d0fcd89ccdc0a694f297ba08aafd81"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Escapement/res/raw/notice.txt",
+      "archive": "Wear-Collection-Source/Escapement/res/raw/notice.txt",
+      "sha256": "b908802302c1f8cf706a695132b6b3ecb88dfede428fa51aae458e1544239ef8"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Escapement/source/CREDITS-ORIGINAL.md",
+      "archive": "Wear-Collection-Source/Escapement/source/CREDITS-ORIGINAL.md",
+      "sha256": "f738c88fc6cb977816fc86de9027f8e63c6e5386b27907d57e7e851e16fabd02"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Escapement/source/concept/NOTICE.txt",
+      "archive": "Wear-Collection-Source/Escapement/source/concept/NOTICE.txt",
+      "sha256": "39fdf68542a552f1e17d508db9837c9f12db13355e1109f19ad5e66f80fc9655"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Floret-Bloom/licenses/ORIGINAL-MIT.txt",
+      "archive": "Wear-Collection-Source/Floret-Bloom/licenses/ORIGINAL-MIT.txt",
+      "sha256": "5f6fb68824f67edaeab347d1dd7d75ca7a1ce59d6901a7d0ef2ee85d640fe8d7"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Floret-Bloom/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "archive": "Wear-Collection-Source/Floret-Bloom/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "sha256": "95f055882f571fd29e6c6a4c73424cd7b0d0fcd89ccdc0a694f297ba08aafd81"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Floret-Bloom/source/CREDITS-ORIGINAL.md",
+      "archive": "Wear-Collection-Source/Floret-Bloom/source/CREDITS-ORIGINAL.md",
+      "sha256": "62856f0f6c02e5fe0e460aef42192c53dbbe254001407e068dc96ee8e35a4b81"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Floret-Bloom/source/concept/ORIGINAL-README.md",
+      "archive": "Wear-Collection-Source/Floret-Bloom/source/concept/ORIGINAL-README.md",
+      "sha256": "03249c8468c7950cbb605c4422039904dec15aefe72c9756f25248593d123515"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Floret-Bloom/source/concept/fonts/OFL.txt",
+      "archive": "Wear-Collection-Source/Floret-Bloom/source/concept/fonts/OFL.txt",
+      "sha256": "fc13d69f63e36d284b6e383d4d1463d8ad404f0aa065e57cf961252d51063137"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Floret-Bloom/source/concept/fonts/TRADEMARKS.md",
+      "archive": "Wear-Collection-Source/Floret-Bloom/source/concept/fonts/TRADEMARKS.md",
+      "sha256": "5cad381c0828db656f32a787a1eff76db3303c74ec4f94668ae9fc2873ffe42f"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Floret/NOTICE.txt",
+      "archive": "Wear-Collection-Source/Floret/NOTICE.txt",
+      "sha256": "7674535f4ec71afd9a25d0aeaba8236cfdd098bda5d9ef9d45b64ca25ad2b93a"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Floret/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "archive": "Wear-Collection-Source/Floret/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "sha256": "95f055882f571fd29e6c6a4c73424cd7b0d0fcd89ccdc0a694f297ba08aafd81"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Floret/res/raw/notice.txt",
+      "archive": "Wear-Collection-Source/Floret/res/raw/notice.txt",
+      "sha256": "9c75a4a2f66e397a987b29e6d6dd97e8c809c42bb2add96053534baccd041391"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Floret/source/CREDITS-ORIGINAL.md",
+      "archive": "Wear-Collection-Source/Floret/source/CREDITS-ORIGINAL.md",
+      "sha256": "721e2a32ebfe5c118f35497796ab4233ede3e500489dbf4b80ef4eeb9e6dc63b"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Floret/source/licenses/OFL.txt",
+      "archive": "Wear-Collection-Source/Floret/source/licenses/OFL.txt",
+      "sha256": "fc13d69f63e36d284b6e383d4d1463d8ad404f0aa065e57cf961252d51063137"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Floret/source/licenses/TRADEMARKS.md",
+      "archive": "Wear-Collection-Source/Floret/source/licenses/TRADEMARKS.md",
+      "sha256": "5cad381c0828db656f32a787a1eff76db3303c74ec4f94668ae9fc2873ffe42f"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Floret/source/symbols/LICENSE.txt",
+      "archive": "Wear-Collection-Source/Floret/source/symbols/LICENSE.txt",
+      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Floret/source/symbols/NOTICE.txt",
+      "archive": "Wear-Collection-Source/Floret/source/symbols/NOTICE.txt",
+      "sha256": "7a31a39c7c54843ffa5b01db8b457f5d2ceaa9a1b29d8f4d63a3669006d7452e"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Flux/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "archive": "Wear-Collection-Source/Flux/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "sha256": "95f055882f571fd29e6c6a4c73424cd7b0d0fcd89ccdc0a694f297ba08aafd81"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Flux/res/raw/material_symbols_license.txt",
+      "archive": "Wear-Collection-Source/Flux/res/raw/material_symbols_license.txt",
+      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Flux/res/raw/material_symbols_notice.txt",
+      "archive": "Wear-Collection-Source/Flux/res/raw/material_symbols_notice.txt",
+      "sha256": "7a31a39c7c54843ffa5b01db8b457f5d2ceaa9a1b29d8f4d63a3669006d7452e"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Flux/res/raw/notice.txt",
+      "archive": "Wear-Collection-Source/Flux/res/raw/notice.txt",
+      "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Flux/source/CREDITS-ORIGINAL.md",
+      "archive": "Wear-Collection-Source/Flux/source/CREDITS-ORIGINAL.md",
+      "sha256": "5f1c1ab8190e3e61d88652938d72967055e3bf701e9713f2e3568046de4b7c44"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Flux/source/licenses/Material-Symbols-LICENSE.txt",
+      "archive": "Wear-Collection-Source/Flux/source/licenses/Material-Symbols-LICENSE.txt",
+      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Flux/source/licenses/Material-Symbols-NOTICE.txt",
+      "archive": "Wear-Collection-Source/Flux/source/licenses/Material-Symbols-NOTICE.txt",
+      "sha256": "7a31a39c7c54843ffa5b01db8b457f5d2ceaa9a1b29d8f4d63a3669006d7452e"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Flux/source/licenses/inter-OFL.txt",
+      "archive": "Wear-Collection-Source/Flux/source/licenses/inter-OFL.txt",
+      "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Folio/assets/NOTICE.txt",
+      "archive": "Wear-Collection-Source/Folio/assets/NOTICE.txt",
+      "sha256": "1b04902578bde43fb4569bf96c7e8487556ff8e635aa83664c96c01b2022b5b1"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Folio/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "archive": "Wear-Collection-Source/Folio/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "sha256": "95f055882f571fd29e6c6a4c73424cd7b0d0fcd89ccdc0a694f297ba08aafd81"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Folio/res/raw/material_symbols_notice.txt",
+      "archive": "Wear-Collection-Source/Folio/res/raw/material_symbols_notice.txt",
+      "sha256": "432fc6b0e5ad6d97f26f2d44e3539cb190af7fe2c1ebbbcc806a8cffa7875c04"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Folio/source/CREDITS-ORIGINAL.md",
+      "archive": "Wear-Collection-Source/Folio/source/CREDITS-ORIGINAL.md",
+      "sha256": "ceb814454e913aee58c8d33333e40bd7e19fde716618e1cdcf4e4707827db6e5"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Ghost-Lap/licenses/DM-Sans-OFL.txt",
+      "archive": "Wear-Collection-Source/Ghost-Lap/licenses/DM-Sans-OFL.txt",
+      "sha256": "c6da9ab29436871bd4347b70607cf2fb2ab82a926a4afe84da0e7a02de4a189e"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Ghost-Lap/licenses/Material-Symbols-NOTICE.txt",
+      "archive": "Wear-Collection-Source/Ghost-Lap/licenses/Material-Symbols-NOTICE.txt",
+      "sha256": "7a31a39c7c54843ffa5b01db8b457f5d2ceaa9a1b29d8f4d63a3669006d7452e"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Ghost-Lap/licenses/OFL.txt",
+      "archive": "Wear-Collection-Source/Ghost-Lap/licenses/OFL.txt",
+      "sha256": "fc13d69f63e36d284b6e383d4d1463d8ad404f0aa065e57cf961252d51063137"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Ghost-Lap/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "archive": "Wear-Collection-Source/Ghost-Lap/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "sha256": "95f055882f571fd29e6c6a4c73424cd7b0d0fcd89ccdc0a694f297ba08aafd81"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Ghost-Lap/res/raw/notice.txt",
+      "archive": "Wear-Collection-Source/Ghost-Lap/res/raw/notice.txt",
+      "sha256": "8f093c7bffbf2b3f2afa89ae7ae25a42da6bd3b6a319000e55939adf0ddf4fb3"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Ghost-Lap/source/CREDITS-ORIGINAL.md",
+      "archive": "Wear-Collection-Source/Ghost-Lap/source/CREDITS-ORIGINAL.md",
+      "sha256": "0465a8aa3e40338cca7289eb6a282bb2ec062dd101303ab0dcbf135ca327b01a"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "HighPass/licenses/CONCEPT-MIT.txt",
+      "archive": "Wear-Collection-Source/HighPass/licenses/CONCEPT-MIT.txt",
+      "sha256": "780eefc9679613486c29df9929a46e221c1f5c543d54e2deed29a59f6a75ded5"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "HighPass/licenses/GPL-3.0.txt",
+      "archive": "Wear-Collection-Source/HighPass/licenses/GPL-3.0.txt",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "HighPass/licenses/Inter-OFL.txt",
+      "archive": "Wear-Collection-Source/HighPass/licenses/Inter-OFL.txt",
+      "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "HighPass/licenses/ORIGINAL-README.md",
+      "archive": "Wear-Collection-Source/HighPass/licenses/ORIGINAL-README.md",
+      "sha256": "9f82d6087f265141a30fb16b1a3b788f25439c7da7534c2eccb30bf4c396be36"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "HighPass/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "archive": "Wear-Collection-Source/HighPass/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "sha256": "95f055882f571fd29e6c6a4c73424cd7b0d0fcd89ccdc0a694f297ba08aafd81"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "HighPass/source/CREDITS-ORIGINAL.md",
+      "archive": "Wear-Collection-Source/HighPass/source/CREDITS-ORIGINAL.md",
+      "sha256": "a471b4fdc2f455d310b55247f206edcd9daa2d6773071d75052fbaea6d992b57"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Hopper/licenses/GPL-3.0.txt",
+      "archive": "Wear-Collection-Source/Hopper/licenses/GPL-3.0.txt",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Hopper/licenses/ORIGINAL-README.md",
+      "archive": "Wear-Collection-Source/Hopper/licenses/ORIGINAL-README.md",
+      "sha256": "84a0ffbfded0f5c3d87fa63ead1bc8a009826c4e7902718f67a6500746064951"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Hopper/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "archive": "Wear-Collection-Source/Hopper/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "sha256": "95f055882f571fd29e6c6a4c73424cd7b0d0fcd89ccdc0a694f297ba08aafd81"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Hopper/source/CREDITS-ORIGINAL.md",
+      "archive": "Wear-Collection-Source/Hopper/source/CREDITS-ORIGINAL.md",
+      "sha256": "85ded1588ab648225e6f47a380e2b0b53237ac43b2a44f26cfb9123734cb2800"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Hopper/source/concept/LICENSE-MIT.txt",
+      "archive": "Wear-Collection-Source/Hopper/source/concept/LICENSE-MIT",
+      "sha256": "ca1d16f3a9651dd6d1692ad6b80609799cbed47bc2c0c69a61987708b26361ec"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Hopper/source/concept/fonts/doto-OFL.txt",
+      "archive": "Wear-Collection-Source/Hopper/source/concept/fonts/doto-OFL.txt",
+      "sha256": "26a7b58bdba6cda8a78ca6e8b3791d8013b8abc6d5e6519f84193893aee02020"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Ink/licenses/CONCEPT-MIT.txt",
+      "archive": "Wear-Collection-Source/Ink/licenses/CONCEPT-MIT.txt",
+      "sha256": "c2f18c3da5d2160f53824a35a540f6b26c84458844d5033b60a4e5996812efe4"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Ink/licenses/GPL-3.0.txt",
+      "archive": "Wear-Collection-Source/Ink/licenses/GPL-3.0.txt",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Ink/licenses/ORIGINAL-README.md",
+      "archive": "Wear-Collection-Source/Ink/licenses/ORIGINAL-README.md",
+      "sha256": "8120717952ff843a30ffb8935f98a840975627f5934b440e956ec0c4389bbb0a"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Ink/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "archive": "Wear-Collection-Source/Ink/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "sha256": "95f055882f571fd29e6c6a4c73424cd7b0d0fcd89ccdc0a694f297ba08aafd81"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Ink/source/CREDITS-ORIGINAL.md",
+      "archive": "Wear-Collection-Source/Ink/source/CREDITS-ORIGINAL.md",
+      "sha256": "2ee5b468e39a2f96e51cf60ecfa9dd962ca2905577e328cc3c2d5c582c595e24"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Inlay/licenses/CONCEPT-MIT.txt",
+      "archive": "Wear-Collection-Source/Inlay/licenses/CONCEPT-MIT.txt",
+      "sha256": "8019fce7eec169451cc753246e3799b3111036e705ff0a055cd47240507e015e"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Inlay/licenses/GPL-3.0.txt",
+      "archive": "Wear-Collection-Source/Inlay/licenses/GPL-3.0.txt",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Inlay/licenses/ORIGINAL-README.md",
+      "archive": "Wear-Collection-Source/Inlay/licenses/ORIGINAL-README.md",
+      "sha256": "39cef7c0c782d4e2e4481e905fc4afef21c66f3d7a304d4b6f0c959fa47b9ce7"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Inlay/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "archive": "Wear-Collection-Source/Inlay/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "sha256": "95f055882f571fd29e6c6a4c73424cd7b0d0fcd89ccdc0a694f297ba08aafd81"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Inlay/source/CREDITS-ORIGINAL.md",
+      "archive": "Wear-Collection-Source/Inlay/source/CREDITS-ORIGINAL.md",
+      "sha256": "06225127c8d47383507a5825580b6cd2db3ee02f11779b8f8ee1514a3848439c"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Inlay/source/concept/fonts/OFL.txt",
+      "archive": "Wear-Collection-Source/Inlay/source/concept/fonts/OFL.txt",
+      "sha256": "fc13d69f63e36d284b6e383d4d1463d8ad404f0aa065e57cf961252d51063137"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Inlay/source/concept/fonts/TRADEMARKS.md",
+      "archive": "Wear-Collection-Source/Inlay/source/concept/fonts/TRADEMARKS.md",
+      "sha256": "5cad381c0828db656f32a787a1eff76db3303c74ec4f94668ae9fc2873ffe42f"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Loupe/licenses/LICENSE.txt",
+      "archive": "Wear-Collection-Source/Loupe/licenses/LICENSE.txt",
+      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Loupe/licenses/NOTICE.txt",
+      "archive": "Wear-Collection-Source/Loupe/licenses/NOTICE.txt",
+      "sha256": "7a31a39c7c54843ffa5b01db8b457f5d2ceaa9a1b29d8f4d63a3669006d7452e"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Loupe/licenses/OFL-GoogleSansCode.txt",
+      "archive": "Wear-Collection-Source/Loupe/licenses/OFL-GoogleSansCode.txt",
+      "sha256": "ff8f4fbc4f1a71c7d4c6481c48dc2b21c43f8dc15872536667fee45c15d20928"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Loupe/licenses/OFL.txt",
+      "archive": "Wear-Collection-Source/Loupe/licenses/OFL.txt",
+      "sha256": "fc13d69f63e36d284b6e383d4d1463d8ad404f0aa065e57cf961252d51063137"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Loupe/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "archive": "Wear-Collection-Source/Loupe/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "sha256": "95f055882f571fd29e6c6a4c73424cd7b0d0fcd89ccdc0a694f297ba08aafd81"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Loupe/res/raw/notice.txt",
+      "archive": "Wear-Collection-Source/Loupe/res/raw/notice.txt",
+      "sha256": "0030e8701f0eeffcc83aaf2499c828c4e50b1d4311a248b1fe46fd64de7e2a4a"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Loupe/source/CREDITS-ORIGINAL.md",
+      "archive": "Wear-Collection-Source/Loupe/source/CREDITS-ORIGINAL.md",
+      "sha256": "8e27b0103b463b572335a902c2f6ec2dcb3306efa89e317776c676c7844aaf4a"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Loupe/source/concept/OFL-GoogleSansCode.txt",
+      "archive": "Wear-Collection-Source/Loupe/source/concept/OFL-GoogleSansCode.txt",
+      "sha256": "ff8f4fbc4f1a71c7d4c6481c48dc2b21c43f8dc15872536667fee45c15d20928"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Loupe/source/concept/OFL.txt",
+      "archive": "Wear-Collection-Source/Loupe/source/concept/OFL.txt",
+      "sha256": "fc13d69f63e36d284b6e383d4d1463d8ad404f0aa065e57cf961252d51063137"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Lustre/licenses/GPL-3.0.txt",
+      "archive": "Wear-Collection-Source/Lustre/licenses/GPL-3.0.txt",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Lustre/licenses/Inter-OFL.txt",
+      "archive": "Wear-Collection-Source/Lustre/licenses/Inter-OFL.txt",
+      "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Lustre/licenses/ORIGINAL-README.md",
+      "archive": "Wear-Collection-Source/Lustre/licenses/ORIGINAL-README.md",
+      "sha256": "3474ccb8c7ede43fa4e44a3c92df1470fe2f852f82e5427aaa3fa300fbd9a9f6"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Lustre/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "archive": "Wear-Collection-Source/Lustre/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "sha256": "95f055882f571fd29e6c6a4c73424cd7b0d0fcd89ccdc0a694f297ba08aafd81"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Lustre/source/CREDITS-ORIGINAL.md",
+      "archive": "Wear-Collection-Source/Lustre/source/CREDITS-ORIGINAL.md",
+      "sha256": "f547e2dbafa39cf58f114be4496befd91682b2454d803d7aa3093d1ab8b29e0a"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Lustre/source/concept/LICENSE.txt",
+      "archive": "Wear-Collection-Source/Lustre/source/concept/LICENSE",
+      "sha256": "3faffd5ec6976ef0457a4927efa2f31fefa1d7c14f07a2a9c2f61cd91d8d9d2c"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Lustre/source/concept/REFERENCES.md",
+      "archive": "Wear-Collection-Source/Lustre/source/concept/REFERENCES.md",
+      "sha256": "816466ce878b03b68e042efe04f5af410e110599249de703c5252c9552ec74df"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Lustre/source/concept/fonts/Inter-OFL.txt",
+      "archive": "Wear-Collection-Source/Lustre/source/concept/fonts/Inter-OFL.txt",
+      "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Mitosis/licenses/OFL.txt",
+      "archive": "Wear-Collection-Source/Mitosis/licenses/OFL.txt",
+      "sha256": "fc13d69f63e36d284b6e383d4d1463d8ad404f0aa065e57cf961252d51063137"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Mitosis/licenses/TRADEMARKS.md",
+      "archive": "Wear-Collection-Source/Mitosis/licenses/TRADEMARKS.md",
+      "sha256": "5cad381c0828db656f32a787a1eff76db3303c74ec4f94668ae9fc2873ffe42f"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Mitosis/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "archive": "Wear-Collection-Source/Mitosis/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "sha256": "95f055882f571fd29e6c6a4c73424cd7b0d0fcd89ccdc0a694f297ba08aafd81"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Mitosis/res/raw/notice.txt",
+      "archive": "Wear-Collection-Source/Mitosis/res/raw/notice.txt",
+      "sha256": "8964154a6d7c90825ce0a47f77f393c3aa50c9ab7f024192056a7af9bbc53c30"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Mitosis/source/CREDITS-ORIGINAL.md",
+      "archive": "Wear-Collection-Source/Mitosis/source/CREDITS-ORIGINAL.md",
+      "sha256": "ef109e62590bba3c65d352171abb214c57756e4b4216c8113ffaff1526c37570"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Mitosis/source/reference/NOTICE.txt",
+      "archive": "Wear-Collection-Source/Mitosis/source/reference/NOTICE.txt",
+      "sha256": "a15f734e0cd618c69e4c59c3ddc01f33b0c000b8025fe5931f70ea16baaa5b6a"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Mitosis/source/reference/licenses/OFL.txt",
+      "archive": "Wear-Collection-Source/Mitosis/source/reference/licenses/OFL.txt",
+      "sha256": "fc13d69f63e36d284b6e383d4d1463d8ad404f0aa065e57cf961252d51063137"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Mitosis/source/reference/licenses/TRADEMARKS.md",
+      "archive": "Wear-Collection-Source/Mitosis/source/reference/licenses/TRADEMARKS.md",
+      "sha256": "5cad381c0828db656f32a787a1eff76db3303c74ec4f94668ae9fc2873ffe42f"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Mitosis/source/reference/symbols/LICENSE.txt",
+      "archive": "Wear-Collection-Source/Mitosis/source/reference/symbols/LICENSE.txt",
+      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Mitosis/source/reference/symbols/NOTICE.txt",
+      "archive": "Wear-Collection-Source/Mitosis/source/reference/symbols/NOTICE.txt",
+      "sha256": "7a31a39c7c54843ffa5b01db8b457f5d2ceaa9a1b29d8f4d63a3669006d7452e"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "NOTICE.txt",
+      "archive": "Wear-Collection-Source/NOTICE.txt",
+      "sha256": "c4c97de61ce0605dba9e25edbb744d0d4c509d67a66601c321141719674f93d9"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Nodal/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "archive": "Wear-Collection-Source/Nodal/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "sha256": "95f055882f571fd29e6c6a4c73424cd7b0d0fcd89ccdc0a694f297ba08aafd81"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Nodal/res/raw/material_symbols_license.txt",
+      "archive": "Wear-Collection-Source/Nodal/res/raw/material_symbols_license.txt",
+      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Nodal/res/raw/material_symbols_notice.txt",
+      "archive": "Wear-Collection-Source/Nodal/res/raw/material_symbols_notice.txt",
+      "sha256": "7a31a39c7c54843ffa5b01db8b457f5d2ceaa9a1b29d8f4d63a3669006d7452e"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Nodal/res/raw/notice.txt",
+      "archive": "Wear-Collection-Source/Nodal/res/raw/notice.txt",
+      "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Nodal/source/CREDITS-ORIGINAL.md",
+      "archive": "Wear-Collection-Source/Nodal/source/CREDITS-ORIGINAL.md",
+      "sha256": "1a928a50fec77cf81f685455e2d5cec42a44c8724f664e4e1008dff471fcdb02"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Nodal/source/licenses/Material-Symbols-LICENSE.txt",
+      "archive": "Wear-Collection-Source/Nodal/source/licenses/Material-Symbols-LICENSE.txt",
+      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Nodal/source/licenses/Material-Symbols-NOTICE.txt",
+      "archive": "Wear-Collection-Source/Nodal/source/licenses/Material-Symbols-NOTICE.txt",
+      "sha256": "7a31a39c7c54843ffa5b01db8b457f5d2ceaa9a1b29d8f4d63a3669006d7452e"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Nodal/source/licenses/ibm-plex-sans-OFL.txt",
+      "archive": "Wear-Collection-Source/Nodal/source/licenses/ibm-plex-sans-OFL.txt",
+      "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Orbit/assets/NOTICE.txt",
+      "archive": "Wear-Collection-Source/Orbit/assets/NOTICE.txt",
+      "sha256": "1b04902578bde43fb4569bf96c7e8487556ff8e635aa83664c96c01b2022b5b1"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Orbit/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "archive": "Wear-Collection-Source/Orbit/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "sha256": "95f055882f571fd29e6c6a4c73424cd7b0d0fcd89ccdc0a694f297ba08aafd81"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Orbit/res/raw/material_symbols_notice.txt",
+      "archive": "Wear-Collection-Source/Orbit/res/raw/material_symbols_notice.txt",
+      "sha256": "432fc6b0e5ad6d97f26f2d44e3539cb190af7fe2c1ebbbcc806a8cffa7875c04"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Orbit/source/CREDITS-ORIGINAL.md",
+      "archive": "Wear-Collection-Source/Orbit/source/CREDITS-ORIGINAL.md",
+      "sha256": "f1c8b72eec83e99a37eef8e0423701082c921c84887293830416736f6ae2bedb"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Overlap/licenses/GPL-3.0.txt",
+      "archive": "Wear-Collection-Source/Overlap/licenses/GPL-3.0.txt",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Overlap/licenses/Inter-OFL.txt",
+      "archive": "Wear-Collection-Source/Overlap/licenses/Inter-OFL.txt",
+      "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Overlap/licenses/ORIGINAL-README.md",
+      "archive": "Wear-Collection-Source/Overlap/licenses/ORIGINAL-README.md",
+      "sha256": "3474ccb8c7ede43fa4e44a3c92df1470fe2f852f82e5427aaa3fa300fbd9a9f6"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Overlap/licenses/README.md",
+      "archive": "Wear-Collection-Source/Overlap/licenses/README.md",
+      "sha256": "7833106b6763370432b49a78cbdba3b02c1d6bd1398ed4de3a4c4a2d59794dfe"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Overlap/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "archive": "Wear-Collection-Source/Overlap/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "sha256": "95f055882f571fd29e6c6a4c73424cd7b0d0fcd89ccdc0a694f297ba08aafd81"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Overlap/licenses/original-concept-MIT.txt",
+      "archive": "Wear-Collection-Source/Overlap/licenses/original-concept-MIT.txt",
+      "sha256": "3faffd5ec6976ef0457a4927efa2f31fefa1d7c14f07a2a9c2f61cd91d8d9d2c"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Overlap/source/CREDITS-ORIGINAL.md",
+      "archive": "Wear-Collection-Source/Overlap/source/CREDITS-ORIGINAL.md",
+      "sha256": "dbb2b00c741d80cd19b71de25b3b064f221f3785f8b16086f4ad10983fe04c82"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Overlap/source/concept/LICENSE.txt",
+      "archive": "Wear-Collection-Source/Overlap/source/concept/LICENSE",
+      "sha256": "3faffd5ec6976ef0457a4927efa2f31fefa1d7c14f07a2a9c2f61cd91d8d9d2c"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Overlap/source/concept/REFERENCES.md",
+      "archive": "Wear-Collection-Source/Overlap/source/concept/REFERENCES.md",
+      "sha256": "816466ce878b03b68e042efe04f5af410e110599249de703c5252c9552ec74df"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Overlap/source/concept/fonts/Inter-OFL.txt",
+      "archive": "Wear-Collection-Source/Overlap/source/concept/fonts/Inter-OFL.txt",
+      "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Overtone/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "archive": "Wear-Collection-Source/Overtone/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "sha256": "95f055882f571fd29e6c6a4c73424cd7b0d0fcd89ccdc0a694f297ba08aafd81"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Overtone/res/raw/notice.txt",
+      "archive": "Wear-Collection-Source/Overtone/res/raw/notice.txt",
+      "sha256": "b0f3b2dec22a95f5bdb39935b499ad8b8ac492d8ded7ab6c143bf0e1fc0566b4"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Overtone/source/CREDITS-ORIGINAL.md",
+      "archive": "Wear-Collection-Source/Overtone/source/CREDITS-ORIGINAL.md",
+      "sha256": "d1cec6b6d3346bf580ff4a3a88081faadeb862fdbfa7927f5e53e9a686d8d969"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Overtone/source/concept/NAPI-CANVAS-LICENSE.txt",
+      "archive": "Wear-Collection-Source/Overtone/source/concept/NAPI-CANVAS-LICENSE.txt",
+      "sha256": "8802fecf9da4367bc23bcf20b21cc143785fc6c92b152f3fa7fbe6ce08d344d6"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Overtone/source/concept/NOTICE.txt",
+      "archive": "Wear-Collection-Source/Overtone/source/concept/NOTICE.txt",
+      "sha256": "0d00f62e95932ddbb0dfd6382695446770c6becfd5941833fc367a59ff61c95c"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Overtone/source/concept/OFL.txt",
+      "archive": "Wear-Collection-Source/Overtone/source/concept/OFL.txt",
+      "sha256": "74ba064d03f1f1c4a952da936c3eb71866c34404916734de3cae73b34357e59e"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Passage/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "archive": "Wear-Collection-Source/Passage/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "sha256": "95f055882f571fd29e6c6a4c73424cd7b0d0fcd89ccdc0a694f297ba08aafd81"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Passage/res/raw/notice.txt",
+      "archive": "Wear-Collection-Source/Passage/res/raw/notice.txt",
+      "sha256": "810cf541fe3ae4772f44ac6b78c0fc4fb16ccf36343b0191175789c139d4c12c"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Passage/source/CREDITS-ORIGINAL.md",
+      "archive": "Wear-Collection-Source/Passage/source/CREDITS-ORIGINAL.md",
+      "sha256": "ceaeb742d758c890b3b384330427a63b5cbf0042f4b303509b32700025839461"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Passage/source/OFL.txt",
+      "archive": "Wear-Collection-Source/Passage/source/OFL.txt",
+      "sha256": "2b75ef20f13d83a7514aee452c4782c20cdc9ff2dee17600f44d37a06d4fb958"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Passage/source/material-symbols/LICENSE.txt",
+      "archive": "Wear-Collection-Source/Passage/source/material-symbols/LICENSE.txt",
+      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Passage/source/material-symbols/NOTICE.txt",
+      "archive": "Wear-Collection-Source/Passage/source/material-symbols/NOTICE.txt",
+      "sha256": "7a31a39c7c54843ffa5b01db8b457f5d2ceaa9a1b29d8f4d63a3669006d7452e"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Peek/licenses/OFL.txt",
+      "archive": "Wear-Collection-Source/Peek/licenses/OFL.txt",
+      "sha256": "fc13d69f63e36d284b6e383d4d1463d8ad404f0aa065e57cf961252d51063137"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Peek/licenses/TRADEMARKS.md",
+      "archive": "Wear-Collection-Source/Peek/licenses/TRADEMARKS.md",
+      "sha256": "5cad381c0828db656f32a787a1eff76db3303c74ec4f94668ae9fc2873ffe42f"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Peek/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "archive": "Wear-Collection-Source/Peek/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "sha256": "95f055882f571fd29e6c6a4c73424cd7b0d0fcd89ccdc0a694f297ba08aafd81"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Peek/res/raw/notice.txt",
+      "archive": "Wear-Collection-Source/Peek/res/raw/notice.txt",
+      "sha256": "8964154a6d7c90825ce0a47f77f393c3aa50c9ab7f024192056a7af9bbc53c30"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Peek/source/CREDITS-ORIGINAL.md",
+      "archive": "Wear-Collection-Source/Peek/source/CREDITS-ORIGINAL.md",
+      "sha256": "ff20ac7b62b78beee2a6b82a3016bd1daafabaa253c00b017d68a8a9eb610d66"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Peek/source/reference/NOTICE.txt",
+      "archive": "Wear-Collection-Source/Peek/source/reference/NOTICE.txt",
+      "sha256": "a15f734e0cd618c69e4c59c3ddc01f33b0c000b8025fe5931f70ea16baaa5b6a"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Peek/source/reference/licenses/OFL.txt",
+      "archive": "Wear-Collection-Source/Peek/source/reference/licenses/OFL.txt",
+      "sha256": "fc13d69f63e36d284b6e383d4d1463d8ad404f0aa065e57cf961252d51063137"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Peek/source/reference/licenses/TRADEMARKS.md",
+      "archive": "Wear-Collection-Source/Peek/source/reference/licenses/TRADEMARKS.md",
+      "sha256": "5cad381c0828db656f32a787a1eff76db3303c74ec4f94668ae9fc2873ffe42f"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Peek/source/reference/symbols/LICENSE.txt",
+      "archive": "Wear-Collection-Source/Peek/source/reference/symbols/LICENSE.txt",
+      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Peek/source/reference/symbols/NOTICE.txt",
+      "archive": "Wear-Collection-Source/Peek/source/reference/symbols/NOTICE.txt",
+      "sha256": "7a31a39c7c54843ffa5b01db8b457f5d2ceaa9a1b29d8f4d63a3669006d7452e"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Perch/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "archive": "Wear-Collection-Source/Perch/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "sha256": "95f055882f571fd29e6c6a4c73424cd7b0d0fcd89ccdc0a694f297ba08aafd81"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Perch/res/raw/notice.txt",
+      "archive": "Wear-Collection-Source/Perch/res/raw/notice.txt",
+      "sha256": "b7adcfab1027a76ff35b77992b46dbf735bbcec03e403ed7358ff56bc8ba0e8b"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Perch/source/CREDITS-ORIGINAL.md",
+      "archive": "Wear-Collection-Source/Perch/source/CREDITS-ORIGINAL.md",
+      "sha256": "47b9a2da7236f3ad95d7574ede2a394f1f6f8b7806f7ccd78ec73d5d0177175a"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Perch/source/concept/NOTICE.txt",
+      "archive": "Wear-Collection-Source/Perch/source/concept/NOTICE.txt",
+      "sha256": "ca68a386348656399a82dec76dd71e73acd894946e01056ec95a7b6001d45a53"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Perch/source/concept/OFL.txt",
+      "archive": "Wear-Collection-Source/Perch/source/concept/OFL.txt",
+      "sha256": "2b75ef20f13d83a7514aee452c4782c20cdc9ff2dee17600f44d37a06d4fb958"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Pip/licenses/CONCEPT-MIT.txt",
+      "archive": "Wear-Collection-Source/Pip/licenses/CONCEPT-MIT.txt",
+      "sha256": "5869118370f910b7aef7dc3b6c5f889eac6f5c884cdf12be5905cc7e913af495"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Pip/licenses/GPL-3.0.txt",
+      "archive": "Wear-Collection-Source/Pip/licenses/GPL-3.0.txt",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Pip/licenses/Inter-OFL.txt",
+      "archive": "Wear-Collection-Source/Pip/licenses/Inter-OFL.txt",
+      "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Pip/licenses/ORIGINAL-README.md",
+      "archive": "Wear-Collection-Source/Pip/licenses/ORIGINAL-README.md",
+      "sha256": "4e7c115f0b5f508a5eb749adcd58ecf67c136cd6b58b6a02ddba7cc1562d87ae"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Pip/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "archive": "Wear-Collection-Source/Pip/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "sha256": "95f055882f571fd29e6c6a4c73424cd7b0d0fcd89ccdc0a694f297ba08aafd81"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Pip/source/CREDITS-ORIGINAL.md",
+      "archive": "Wear-Collection-Source/Pip/source/CREDITS-ORIGINAL.md",
+      "sha256": "dcef683e0c99f3faa2af3c3dbbdac07576828437a1f0142a5a3a12da845f6984"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Pleat/NOTICE.txt",
+      "archive": "Wear-Collection-Source/Pleat/NOTICE.txt",
+      "sha256": "7674535f4ec71afd9a25d0aeaba8236cfdd098bda5d9ef9d45b64ca25ad2b93a"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Pleat/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "archive": "Wear-Collection-Source/Pleat/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "sha256": "95f055882f571fd29e6c6a4c73424cd7b0d0fcd89ccdc0a694f297ba08aafd81"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Pleat/res/raw/notice.txt",
+      "archive": "Wear-Collection-Source/Pleat/res/raw/notice.txt",
+      "sha256": "9c75a4a2f66e397a987b29e6d6dd97e8c809c42bb2add96053534baccd041391"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Pleat/source/CREDITS-ORIGINAL.md",
+      "archive": "Wear-Collection-Source/Pleat/source/CREDITS-ORIGINAL.md",
+      "sha256": "bb2e0e2b6b595e7b81e6571694a38b4bdff4cc8da45c9e081150dbee1b58577b"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Pleat/source/licenses/OFL.txt",
+      "archive": "Wear-Collection-Source/Pleat/source/licenses/OFL.txt",
+      "sha256": "fc13d69f63e36d284b6e383d4d1463d8ad404f0aa065e57cf961252d51063137"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Pleat/source/licenses/TRADEMARKS.md",
+      "archive": "Wear-Collection-Source/Pleat/source/licenses/TRADEMARKS.md",
+      "sha256": "5cad381c0828db656f32a787a1eff76db3303c74ec4f94668ae9fc2873ffe42f"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Pleat/source/symbols/LICENSE.txt",
+      "archive": "Wear-Collection-Source/Pleat/source/symbols/LICENSE.txt",
+      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Pleat/source/symbols/NOTICE.txt",
+      "archive": "Wear-Collection-Source/Pleat/source/symbols/NOTICE.txt",
+      "sha256": "7a31a39c7c54843ffa5b01db8b457f5d2ceaa9a1b29d8f4d63a3669006d7452e"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Pli/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "archive": "Wear-Collection-Source/Pli/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "sha256": "95f055882f571fd29e6c6a4c73424cd7b0d0fcd89ccdc0a694f297ba08aafd81"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Pli/res/raw/notice.txt",
+      "archive": "Wear-Collection-Source/Pli/res/raw/notice.txt",
+      "sha256": "5004c0131563819be9e44857cfc58c5bfac1d466f5c0aa4a055dd9b4c53dd781"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Pli/source/CREDITS-ORIGINAL.md",
+      "archive": "Wear-Collection-Source/Pli/source/CREDITS-ORIGINAL.md",
+      "sha256": "94ce3f782813a3ba64614c55c7c8c7f03585d8757cbfac5914bfb25886914c62"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Pli/source/licenses/bodoni-moda-OFL.txt",
+      "archive": "Wear-Collection-Source/Pli/source/licenses/bodoni-moda-OFL.txt",
+      "sha256": "931dfe2e0cd3c9443295f5c1d754b8a8403bf060df50c1d5900267ade83d0046"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Pli/source/licenses/inter-OFL.txt",
+      "archive": "Wear-Collection-Source/Pli/source/licenses/inter-OFL.txt",
+      "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Pli/source/material-symbols/LICENSE.txt",
+      "archive": "Wear-Collection-Source/Pli/source/material-symbols/LICENSE.txt",
+      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Pli/source/material-symbols/NOTICE.txt",
+      "archive": "Wear-Collection-Source/Pli/source/material-symbols/NOTICE.txt",
+      "sha256": "7a31a39c7c54843ffa5b01db8b457f5d2ceaa9a1b29d8f4d63a3669006d7452e"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Pluck/licenses/GPL-3.0.txt",
+      "archive": "Wear-Collection-Source/Pluck/licenses/GPL-3.0.txt",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Pluck/licenses/ORIGINAL-README.md",
+      "archive": "Wear-Collection-Source/Pluck/licenses/ORIGINAL-README.md",
+      "sha256": "2922726e29abb4d9f6908a01cd45ca8e578f9f0e5da1634cdbe1331521f6981b"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Pluck/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "archive": "Wear-Collection-Source/Pluck/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "sha256": "95f055882f571fd29e6c6a4c73424cd7b0d0fcd89ccdc0a694f297ba08aafd81"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Pluck/source/CREDITS-ORIGINAL.md",
+      "archive": "Wear-Collection-Source/Pluck/source/CREDITS-ORIGINAL.md",
+      "sha256": "e3f6b9ffb2ec6421cf8c8837ff2d6965c923343303a0fa4b9c678b619cb14abc"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Pluck/source/concept/LICENSE.txt",
+      "archive": "Wear-Collection-Source/Pluck/source/concept/LICENSE",
+      "sha256": "8253cdc6adb11191f43c03d0ec594482ac2ff3fbe87a6b4035f031726b688392"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Pluck/source/concept/fonts/doto-OFL.txt",
+      "archive": "Wear-Collection-Source/Pluck/source/concept/fonts/doto-OFL.txt",
+      "sha256": "26a7b58bdba6cda8a78ca6e8b3791d8013b8abc6d5e6519f84193893aee02020"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Poise/licenses/CONCEPT-MIT.txt",
+      "archive": "Wear-Collection-Source/Poise/licenses/CONCEPT-MIT.txt",
+      "sha256": "089667cfc528bcb9c70723cc927329c88f2db29f3b9e92795ab81db06ba2cf1d"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Poise/licenses/GPL-3.0.txt",
+      "archive": "Wear-Collection-Source/Poise/licenses/GPL-3.0.txt",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Poise/licenses/Inter-OFL.txt",
+      "archive": "Wear-Collection-Source/Poise/licenses/Inter-OFL.txt",
+      "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Poise/licenses/ORIGINAL-README.md",
+      "archive": "Wear-Collection-Source/Poise/licenses/ORIGINAL-README.md",
+      "sha256": "275c5b8447dfbe00533a286a4dbf5fcfb6c3919b2f9fb4949ae1d5c76e736122"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Poise/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "archive": "Wear-Collection-Source/Poise/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "sha256": "95f055882f571fd29e6c6a4c73424cd7b0d0fcd89ccdc0a694f297ba08aafd81"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Poise/source/CREDITS-ORIGINAL.md",
+      "archive": "Wear-Collection-Source/Poise/source/CREDITS-ORIGINAL.md",
+      "sha256": "b1f2baf3121437720eb46e44179713c982484919f7a6ef1a7d9260fd7ba629fb"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Poise/source/concept/fonts/Inter-OFL.txt",
+      "archive": "Wear-Collection-Source/Poise/source/concept/fonts/Inter-OFL.txt",
+      "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Raster/licenses/Doto-OFL.txt",
+      "archive": "Wear-Collection-Source/Raster/licenses/Doto-OFL.txt",
+      "sha256": "26a7b58bdba6cda8a78ca6e8b3791d8013b8abc6d5e6519f84193893aee02020"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Raster/licenses/GPL-3.0-or-later.txt",
+      "archive": "Wear-Collection-Source/Raster/licenses/GPL-3.0-or-later.txt",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Raster/licenses/NOTICE.txt",
+      "archive": "Wear-Collection-Source/Raster/licenses/NOTICE.txt",
+      "sha256": "cee63027f3be7fa824a564098b78971774b1080bcab3f71b7838694308065aac"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Raster/licenses/ORIGINAL-MIT.txt",
+      "archive": "Wear-Collection-Source/Raster/licenses/ORIGINAL-MIT.txt",
+      "sha256": "ac7cd391b232ab83aedec7f0c5f6d945d5459d14c4015c7d47e632f2a80cc32e"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Raster/licenses/ORIGINAL-README.md",
+      "archive": "Wear-Collection-Source/Raster/licenses/ORIGINAL-README.md",
+      "sha256": "4122863241893b21013c5fc92e1e09434404fd1cb7fc76ff6b82362b86cced64"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Raster/licenses/REFERENCES.md",
+      "archive": "Wear-Collection-Source/Raster/licenses/REFERENCES.md",
+      "sha256": "1d9f2f019fb87e64f4126615f3d65dcd8302268f922cd69a44d78205008199f3"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Raster/licenses/SpaceMono-OFL.txt",
+      "archive": "Wear-Collection-Source/Raster/licenses/SpaceMono-OFL.txt",
+      "sha256": "8e4ee42b2553e1e01504e61cb0d46d148cd8c9e5eacaa3622a7df2d4f2955b9f"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Raster/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "archive": "Wear-Collection-Source/Raster/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "sha256": "95f055882f571fd29e6c6a4c73424cd7b0d0fcd89ccdc0a694f297ba08aafd81"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Raster/source/CREDITS-ORIGINAL.md",
+      "archive": "Wear-Collection-Source/Raster/source/CREDITS-ORIGINAL.md",
+      "sha256": "293ab53b522d9f025729e1db8b515221c9ca05fc53ea28f36ef14416df9e6682"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Runway/licenses/CONCEPT-MIT.txt",
+      "archive": "Wear-Collection-Source/Runway/licenses/CONCEPT-MIT.txt",
+      "sha256": "5869118370f910b7aef7dc3b6c5f889eac6f5c884cdf12be5905cc7e913af495"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Runway/licenses/GPL-3.0.txt",
+      "archive": "Wear-Collection-Source/Runway/licenses/GPL-3.0.txt",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Runway/licenses/Inter-OFL.txt",
+      "archive": "Wear-Collection-Source/Runway/licenses/Inter-OFL.txt",
+      "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Runway/licenses/ORIGINAL-README.md",
+      "archive": "Wear-Collection-Source/Runway/licenses/ORIGINAL-README.md",
+      "sha256": "4e7c115f0b5f508a5eb749adcd58ecf67c136cd6b58b6a02ddba7cc1562d87ae"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Runway/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "archive": "Wear-Collection-Source/Runway/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "sha256": "95f055882f571fd29e6c6a4c73424cd7b0d0fcd89ccdc0a694f297ba08aafd81"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Runway/source/CREDITS-ORIGINAL.md",
+      "archive": "Wear-Collection-Source/Runway/source/CREDITS-ORIGINAL.md",
+      "sha256": "6ce9ab3321a65904493a8654cf1afb0c3a1537712d8e920e92f8b5ef24ab916e"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Shear/NOTICE.txt",
+      "archive": "Wear-Collection-Source/Shear/NOTICE.txt",
+      "sha256": "ad5ab61c45da425ca10fbaca49cb5287c85fa7188bdf551da6573f14d92a4938"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Shear/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "archive": "Wear-Collection-Source/Shear/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "sha256": "95f055882f571fd29e6c6a4c73424cd7b0d0fcd89ccdc0a694f297ba08aafd81"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Shear/res/raw/notice.txt",
+      "archive": "Wear-Collection-Source/Shear/res/raw/notice.txt",
+      "sha256": "3391ea6ac5f199984dd9bb50d87830bcf8533a42f9b4d3f78d2313f434be6feb"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Shear/source/CREDITS-ORIGINAL.md",
+      "archive": "Wear-Collection-Source/Shear/source/CREDITS-ORIGINAL.md",
+      "sha256": "c0bd4f7da1eb087605ec6cf23029f3007a73efe10446fabaf1ca9cf82757e507"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Shear/source/OFL.txt",
+      "archive": "Wear-Collection-Source/Shear/source/OFL.txt",
+      "sha256": "fc13d69f63e36d284b6e383d4d1463d8ad404f0aa065e57cf961252d51063137"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Shear/source/symbols/LICENSE.txt",
+      "archive": "Wear-Collection-Source/Shear/source/symbols/LICENSE.txt",
+      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Shear/source/symbols/NOTICE.txt",
+      "archive": "Wear-Collection-Source/Shear/source/symbols/NOTICE.txt",
+      "sha256": "7a31a39c7c54843ffa5b01db8b457f5d2ceaa9a1b29d8f4d63a3669006d7452e"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Skyfold/licenses/Roboto-OFL.txt",
+      "archive": "Wear-Collection-Source/Skyfold/licenses/Roboto-OFL.txt",
+      "sha256": "061402327a96aadb0bfb694a960ed289ecd38d383e396243831ab81feb109c41"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Skyfold/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "archive": "Wear-Collection-Source/Skyfold/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "sha256": "95f055882f571fd29e6c6a4c73424cd7b0d0fcd89ccdc0a694f297ba08aafd81"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Skyfold/source/CREDITS-ORIGINAL.md",
+      "archive": "Wear-Collection-Source/Skyfold/source/CREDITS-ORIGINAL.md",
+      "sha256": "f61be54d99e904ece906a467f682929fb2f439ce1f5a650e0eedfcf7d1ec247a"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Skyfold/source/concept/OFL.txt",
+      "archive": "Wear-Collection-Source/Skyfold/source/concept/OFL.txt",
+      "sha256": "061402327a96aadb0bfb694a960ed289ecd38d383e396243831ab81feb109c41"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Sling/assets/NOTICE.txt",
+      "archive": "Wear-Collection-Source/Sling/assets/NOTICE.txt",
+      "sha256": "1b04902578bde43fb4569bf96c7e8487556ff8e635aa83664c96c01b2022b5b1"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Sling/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "archive": "Wear-Collection-Source/Sling/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "sha256": "95f055882f571fd29e6c6a4c73424cd7b0d0fcd89ccdc0a694f297ba08aafd81"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Sling/res/raw/material_symbols_notice.txt",
+      "archive": "Wear-Collection-Source/Sling/res/raw/material_symbols_notice.txt",
+      "sha256": "432fc6b0e5ad6d97f26f2d44e3539cb190af7fe2c1ebbbcc806a8cffa7875c04"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Sling/source/CREDITS-ORIGINAL.md",
+      "archive": "Wear-Collection-Source/Sling/source/CREDITS-ORIGINAL.md",
+      "sha256": "b3eac1e0f1a03bb8c567ed69f264320ea92a6736e5378a044bafc38c4ddb26ed"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Sunshift/licenses/DM-Sans-OFL.txt",
+      "archive": "Wear-Collection-Source/Sunshift/licenses/DM-Sans-OFL.txt",
+      "sha256": "c6da9ab29436871bd4347b70607cf2fb2ab82a926a4afe84da0e7a02de4a189e"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Sunshift/licenses/Material-Symbols-NOTICE.txt",
+      "archive": "Wear-Collection-Source/Sunshift/licenses/Material-Symbols-NOTICE.txt",
+      "sha256": "7a31a39c7c54843ffa5b01db8b457f5d2ceaa9a1b29d8f4d63a3669006d7452e"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Sunshift/licenses/OFL.txt",
+      "archive": "Wear-Collection-Source/Sunshift/licenses/OFL.txt",
+      "sha256": "fc13d69f63e36d284b6e383d4d1463d8ad404f0aa065e57cf961252d51063137"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Sunshift/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "archive": "Wear-Collection-Source/Sunshift/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "sha256": "95f055882f571fd29e6c6a4c73424cd7b0d0fcd89ccdc0a694f297ba08aafd81"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Sunshift/res/raw/notice.txt",
+      "archive": "Wear-Collection-Source/Sunshift/res/raw/notice.txt",
+      "sha256": "8f093c7bffbf2b3f2afa89ae7ae25a42da6bd3b6a319000e55939adf0ddf4fb3"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Sunshift/source/CREDITS-ORIGINAL.md",
+      "archive": "Wear-Collection-Source/Sunshift/source/CREDITS-ORIGINAL.md",
+      "sha256": "d9855abec31c5ea8bad5321c4e53765418c9d4c42c6e4e03825184cc1c2c4729"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Turnpoint/licenses/OFL-GoogleSansCode.txt",
+      "archive": "Wear-Collection-Source/Turnpoint/licenses/OFL-GoogleSansCode.txt",
+      "sha256": "ff8f4fbc4f1a71c7d4c6481c48dc2b21c43f8dc15872536667fee45c15d20928"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Turnpoint/licenses/OFL.txt",
+      "archive": "Wear-Collection-Source/Turnpoint/licenses/OFL.txt",
+      "sha256": "fc13d69f63e36d284b6e383d4d1463d8ad404f0aa065e57cf961252d51063137"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Turnpoint/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "archive": "Wear-Collection-Source/Turnpoint/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "sha256": "95f055882f571fd29e6c6a4c73424cd7b0d0fcd89ccdc0a694f297ba08aafd81"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Turnpoint/res/raw/notice.txt",
+      "archive": "Wear-Collection-Source/Turnpoint/res/raw/notice.txt",
+      "sha256": "37ce313066716b5a27253bb76c07939c845751cb0d787a96a8ae7467b9e0a03e"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Turnpoint/source/CREDITS-ORIGINAL.md",
+      "archive": "Wear-Collection-Source/Turnpoint/source/CREDITS-ORIGINAL.md",
+      "sha256": "fee10884766413ccb3c02c7a2e8b84d9914bdab2a969ae67d4477541cce4eb2d"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Turnpoint/source/concept/OFL-GoogleSansCode.txt",
+      "archive": "Wear-Collection-Source/Turnpoint/source/concept/OFL-GoogleSansCode.txt",
+      "sha256": "ff8f4fbc4f1a71c7d4c6481c48dc2b21c43f8dc15872536667fee45c15d20928"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Turnpoint/source/concept/OFL.txt",
+      "archive": "Wear-Collection-Source/Turnpoint/source/concept/OFL.txt",
+      "sha256": "fc13d69f63e36d284b6e383d4d1463d8ad404f0aa065e57cf961252d51063137"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Verge/licenses/CONCEPT-MIT.txt",
+      "archive": "Wear-Collection-Source/Verge/licenses/CONCEPT-MIT.txt",
+      "sha256": "cd1f5ac935df77104bb66fd3571868b07fd44cbdef6ad4f5729bc91c65098445"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Verge/licenses/GPL-3.0.txt",
+      "archive": "Wear-Collection-Source/Verge/licenses/GPL-3.0.txt",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Verge/licenses/Inter-OFL.txt",
+      "archive": "Wear-Collection-Source/Verge/licenses/Inter-OFL.txt",
+      "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Verge/licenses/ORIGINAL-README.md",
+      "archive": "Wear-Collection-Source/Verge/licenses/ORIGINAL-README.md",
+      "sha256": "542c99b1516160c535070611c66b288d6a615167956e2fca8033abc9403168d6"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Verge/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "archive": "Wear-Collection-Source/Verge/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "sha256": "95f055882f571fd29e6c6a4c73424cd7b0d0fcd89ccdc0a694f297ba08aafd81"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Verge/source/CREDITS-ORIGINAL.md",
+      "archive": "Wear-Collection-Source/Verge/source/CREDITS-ORIGINAL.md",
+      "sha256": "7bdfc38efc243c46f77fd25645cdcc2af2fee278e1a30ec8d17cb40f0e51bfab"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Verge/source/concept/fonts/Inter-OFL.txt",
+      "archive": "Wear-Collection-Source/Verge/source/concept/fonts/Inter-OFL.txt",
+      "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Vernier/licenses/OFL.txt",
+      "archive": "Wear-Collection-Source/Vernier/licenses/OFL.txt",
+      "sha256": "fc13d69f63e36d284b6e383d4d1463d8ad404f0aa065e57cf961252d51063137"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Vernier/licenses/TRADEMARKS.md",
+      "archive": "Wear-Collection-Source/Vernier/licenses/TRADEMARKS.md",
+      "sha256": "5cad381c0828db656f32a787a1eff76db3303c74ec4f94668ae9fc2873ffe42f"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Vernier/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "archive": "Wear-Collection-Source/Vernier/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "sha256": "95f055882f571fd29e6c6a4c73424cd7b0d0fcd89ccdc0a694f297ba08aafd81"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Vernier/res/raw/notice.txt",
+      "archive": "Wear-Collection-Source/Vernier/res/raw/notice.txt",
+      "sha256": "8964154a6d7c90825ce0a47f77f393c3aa50c9ab7f024192056a7af9bbc53c30"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Vernier/source/CREDITS-ORIGINAL.md",
+      "archive": "Wear-Collection-Source/Vernier/source/CREDITS-ORIGINAL.md",
+      "sha256": "b9ed11fb1f1469f747472e5eb7d86e7577a1fc2353df77c213fe1725a645ce5f"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Vernier/source/reference/NOTICE.txt",
+      "archive": "Wear-Collection-Source/Vernier/source/reference/NOTICE.txt",
+      "sha256": "a15f734e0cd618c69e4c59c3ddc01f33b0c000b8025fe5931f70ea16baaa5b6a"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Vernier/source/reference/licenses/OFL.txt",
+      "archive": "Wear-Collection-Source/Vernier/source/reference/licenses/OFL.txt",
+      "sha256": "fc13d69f63e36d284b6e383d4d1463d8ad404f0aa065e57cf961252d51063137"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Vernier/source/reference/licenses/TRADEMARKS.md",
+      "archive": "Wear-Collection-Source/Vernier/source/reference/licenses/TRADEMARKS.md",
+      "sha256": "5cad381c0828db656f32a787a1eff76db3303c74ec4f94668ae9fc2873ffe42f"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Vernier/source/reference/symbols/LICENSE.txt",
+      "archive": "Wear-Collection-Source/Vernier/source/reference/symbols/LICENSE.txt",
+      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Vernier/source/reference/symbols/NOTICE.txt",
+      "archive": "Wear-Collection-Source/Vernier/source/reference/symbols/NOTICE.txt",
+      "sha256": "7a31a39c7c54843ffa5b01db8b457f5d2ceaa9a1b29d8f4d63a3669006d7452e"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "licenses/OFL.txt",
+      "archive": "Wear-Collection-Source/licenses/OFL.txt",
+      "sha256": "fc13d69f63e36d284b6e383d4d1463d8ad404f0aa065e57cf961252d51063137"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "licenses/TRADEMARKS.md",
+      "archive": "Wear-Collection-Source/licenses/TRADEMARKS.md",
+      "sha256": "5cad381c0828db656f32a787a1eff76db3303c74ec4f94668ae9fc2873ffe42f"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "shared/material-symbols/LICENSE.txt",
+      "archive": "Wear-Collection-Source/shared/material-symbols/LICENSE.txt",
+      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "shared/material-symbols/NOTICE.txt",
+      "archive": "Wear-Collection-Source/shared/material-symbols/NOTICE.txt",
+      "sha256": "7a31a39c7c54843ffa5b01db8b457f5d2ceaa9a1b29d8f4d63a3669006d7452e"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "tools/material-symbols/LICENSE.txt",
+      "archive": "Wear-Collection-Source/tools/material-symbols/LICENSE.txt",
+      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "tools/material-symbols/NOTICE.txt",
+      "archive": "Wear-Collection-Source/tools/material-symbols/NOTICE.txt",
+      "sha256": "7a31a39c7c54843ffa5b01db8b457f5d2ceaa9a1b29d8f4d63a3669006d7452e"
+    }
+  ]
+}

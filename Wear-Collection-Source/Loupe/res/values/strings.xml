@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="app_name">Loupe</string>
+  <string name="palette">Palette</string>
+  <string name="glacier">Glacier</string>
+  <string name="ivory">Ivory</string>
+  <string name="mono">Mono</string>
+  <string name="seconds">Seconds drum</string>
+  <string name="sec_on">Show seconds</string>
+  <string name="sec_off">Hide seconds</string>
+  <string name="weather">Weather</string>
+  <string name="battery">Battery</string>
+  <string name="date">Date</string>
+  <string name="pulse">Heart rate</string>
+  <string name="steps">Steps</string>
+  <string name="none">None</string>
+  <string name="provider">Optional provider</string>
+  <string name="instrument1">Instrument 1</string>
+  <string name="instrument2">Instrument 2</string>
+  <string name="instrument3">Instrument 3</string>
+  <string name="instrument4">Instrument 4</string>
+  <string name="palette_extra_palette_petrol">Petrol</string>
+  <string name="palette_extra_palette_rose">Rose quartz</string>
+  <string name="palette_extra_palette_custom_accents">Custom accents</string>
+  <string name="accent_palette_label">Custom accents</string>
+  <string name="accent_palette_original">As designed</string>
+  <string name="accent_palette_mint">Mint</string>
+  <string name="accent_palette_gold">Gold</string>
+  <string name="accent_palette_rose">Rose</string>
+  <string name="accent_palette_steel">Steel</string>
+</resources>

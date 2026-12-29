@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="app_name">Passage</string>
+  <string name="palette">Palette</string>
+  <string name="palette_lemongrass">Lemongrass</string>
+  <string name="palette_iris">Iris</string>
+  <string name="setting_route">Journey display</string>
+  <string name="route_on">Show live journey</string>
+  <string name="route_off">Clock only</string>
+  <string name="setting_metric_icon">Metric icon</string>
+  <string name="metric_icon_provider">Provider icon</string>
+  <string name="metric_icon_generic">Generic metric icon</string>
+  <string name="metric_icon_hidden">Hide text-metric icon</string>
+  <string name="metric_name">Optional metric</string>
+  <string name="palette_coral">Coral</string>
+  <string name="palette_sage">Sage</string>
+  <string name="palette_violet">Violet</string>
+  <string name="palette_glacier">Glacier</string>
+  <string name="palette_sunset">Sunset</string>
+  <string name="metric_top">Top optional metric</string>
+  <string name="live_journey">Phone journey progress</string>
+</resources>

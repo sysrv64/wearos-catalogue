@@ -1,0 +1,438 @@
+<?xml version='1.0' encoding='utf-8'?>
+<WffContract version="1">
+  <Scenario id="case0_active" mode="ACTIVE" time="00:00:00.000" date="2026-12-29">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Run']" count="1" />
+    <Visible select="//Group[@name='Walk']" count="0" />
+    <Resources select="//Group[@name='Road']//Image" equals="runway_road_0" />
+    <Resources select="//Group[@name='HorizonBand']//Image" equals="runway_band_0" />
+    <Resources select="//Group[@name='Horizon']//Image" equals="runway_horizon_0" />
+    <Attribute select="//Group[@name='Horizon']" target="x" equals="-48.19968154283619" epsilon=".0001" />
+    <Resources select="//Group[@name='Run']//Group[@name='Countdown']//Image" equals="runway_count_60" />
+    <Resources select="//Group[@name='Active']//Group[@name='HourTens']//Image" equals="runway_num_0_0_0" />
+    <Resources select="//Group[@name='Active']//Group[@name='HourOnes']//Image" equals="runway_num_0_1_0" />
+    <Resources select="//Group[@name='Active']//Group[@name='MinuteTens']//Image" equals="runway_num_0_1_0" />
+    <Resources select="//Group[@name='Active']//Group[@name='MinuteOnes']//Image" equals="runway_num_0_0_0" />
+  </Scenario>
+  <Scenario id="case0_ambient" mode="AMBIENT" time="00:00:00.000" date="2026-12-29">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Resources select="//Group[@name='Date']//Image" equals="runway_date_3_29" />
+    <Visible select="//PartImage[@name='RoadOutline']" count="1" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='HourTens']//Image" equals="runway_num_1_0_0" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='HourOnes']//Image" equals="runway_num_1_1_0" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='MinuteTens']//Image" equals="runway_num_1_1_0" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='MinuteOnes']//Image" equals="runway_num_1_0_0" />
+  </Scenario>
+  <Scenario id="case1_active" mode="ACTIVE" time="00:00:01.001" date="2026-01-31">
+    <Set name="DAY_OF_WEEK" type="number" value="7" />
+    <Set name="DAY" type="number" value="31" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Run']" count="1" />
+    <Visible select="//Group[@name='Walk']" count="0" />
+    <Resources select="//Group[@name='Road']//Image" equals="runway_road_3" />
+    <Resources select="//Group[@name='HorizonBand']//Image" equals="runway_band_0" />
+    <Resources select="//Group[@name='Horizon']//Image" equals="runway_horizon_0" />
+    <Attribute select="//Group[@name='Horizon']" target="x" equals="-43.892447741802336" epsilon=".0001" />
+    <Resources select="//Group[@name='Run']//Group[@name='Countdown']//Image" equals="runway_count_59" />
+    <Resources select="//Group[@name='Active']//Group[@name='HourTens']//Image" equals="runway_num_0_0_0" />
+    <Resources select="//Group[@name='Active']//Group[@name='HourOnes']//Image" equals="runway_num_0_1_0" />
+    <Resources select="//Group[@name='Active']//Group[@name='MinuteTens']//Image" equals="runway_num_0_1_0" />
+    <Resources select="//Group[@name='Active']//Group[@name='MinuteOnes']//Image" equals="runway_num_0_0_0" />
+  </Scenario>
+  <Scenario id="case1_ambient" mode="AMBIENT" time="00:00:01.001" date="2026-01-31">
+    <Set name="DAY_OF_WEEK" type="number" value="7" />
+    <Set name="DAY" type="number" value="31" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Resources select="//Group[@name='Date']//Image" equals="runway_date_7_31" />
+    <Visible select="//PartImage[@name='RoadOutline']" count="1" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='HourTens']//Image" equals="runway_num_1_0_0" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='HourOnes']//Image" equals="runway_num_1_1_0" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='MinuteTens']//Image" equals="runway_num_1_1_0" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='MinuteOnes']//Image" equals="runway_num_1_0_0" />
+  </Scenario>
+  <Scenario id="case2_active" mode="ACTIVE" time="00:00:29.099" date="2026-12-29">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Run']" count="1" />
+    <Visible select="//Group[@name='Walk']" count="0" />
+    <Resources select="//Group[@name='Road']//Image" equals="runway_road_87" />
+    <Resources select="//Group[@name='HorizonBand']//Image" equals="runway_band_0" />
+    <Resources select="//Group[@name='Horizon']//Image" equals="runway_horizon_0" />
+    <Attribute select="//Group[@name='Horizon']" target="x" equals="-52.85060434561889" epsilon=".0001" />
+    <Resources select="//Group[@name='Run']//Group[@name='Countdown']//Image" equals="runway_count_31" />
+    <Resources select="//Group[@name='Active']//Group[@name='HourTens']//Image" equals="runway_num_0_0_0" />
+    <Resources select="//Group[@name='Active']//Group[@name='HourOnes']//Image" equals="runway_num_0_1_0" />
+    <Resources select="//Group[@name='Active']//Group[@name='MinuteTens']//Image" equals="runway_num_0_1_0" />
+    <Resources select="//Group[@name='Active']//Group[@name='MinuteOnes']//Image" equals="runway_num_0_0_0" />
+  </Scenario>
+  <Scenario id="case2_ambient" mode="AMBIENT" time="00:00:29.099" date="2026-12-29">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Resources select="//Group[@name='Date']//Image" equals="runway_date_3_29" />
+    <Visible select="//PartImage[@name='RoadOutline']" count="1" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='HourTens']//Image" equals="runway_num_1_0_0" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='HourOnes']//Image" equals="runway_num_1_1_0" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='MinuteTens']//Image" equals="runway_num_1_1_0" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='MinuteOnes']//Image" equals="runway_num_1_0_0" />
+  </Scenario>
+  <Scenario id="case3_active" mode="ACTIVE" time="00:00:30.000" date="2026-01-31">
+    <Set name="DAY_OF_WEEK" type="number" value="7" />
+    <Set name="DAY" type="number" value="31" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Run']" count="1" />
+    <Visible select="//Group[@name='Walk']" count="0" />
+    <Resources select="//Group[@name='Road']//Image" equals="runway_road_90" />
+    <Resources select="//Group[@name='HorizonBand']//Image" equals="runway_band_0" />
+    <Resources select="//Group[@name='Horizon']//Image" equals="runway_horizon_0" />
+    <Attribute select="//Group[@name='Horizon']" target="x" equals="-48.199681542836224" epsilon=".0001" />
+    <Resources select="//Group[@name='Run']//Group[@name='Countdown']//Image" equals="runway_count_30" />
+    <Resources select="//Group[@name='Active']//Group[@name='HourTens']//Image" equals="runway_num_0_0_0" />
+    <Resources select="//Group[@name='Active']//Group[@name='HourOnes']//Image" equals="runway_num_0_1_0" />
+    <Resources select="//Group[@name='Active']//Group[@name='MinuteTens']//Image" equals="runway_num_0_1_0" />
+    <Resources select="//Group[@name='Active']//Group[@name='MinuteOnes']//Image" equals="runway_num_0_0_0" />
+  </Scenario>
+  <Scenario id="case3_ambient" mode="AMBIENT" time="00:00:30.000" date="2026-01-31">
+    <Set name="DAY_OF_WEEK" type="number" value="7" />
+    <Set name="DAY" type="number" value="31" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Resources select="//Group[@name='Date']//Image" equals="runway_date_7_31" />
+    <Visible select="//PartImage[@name='RoadOutline']" count="1" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='HourTens']//Image" equals="runway_num_1_0_0" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='HourOnes']//Image" equals="runway_num_1_1_0" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='MinuteTens']//Image" equals="runway_num_1_1_0" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='MinuteOnes']//Image" equals="runway_num_1_0_0" />
+  </Scenario>
+  <Scenario id="case4_active" mode="ACTIVE" time="00:00:39.067" date="2026-12-29">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Run']" count="1" />
+    <Visible select="//Group[@name='Walk']" count="0" />
+    <Resources select="//Group[@name='Road']//Image" equals="runway_road_27" />
+    <Resources select="//Group[@name='HorizonBand']//Image" equals="runway_band_0" />
+    <Resources select="//Group[@name='Horizon']//Image" equals="runway_horizon_0" />
+    <Attribute select="//Group[@name='Horizon']" target="x" equals="-38.00484681693214" epsilon=".0001" />
+    <Resources select="//Group[@name='Run']//Group[@name='Countdown']//Image" equals="runway_count_21" />
+    <Resources select="//Group[@name='Active']//Group[@name='HourTens']//Image" equals="runway_num_0_0_0" />
+    <Resources select="//Group[@name='Active']//Group[@name='HourOnes']//Image" equals="runway_num_0_1_0" />
+    <Resources select="//Group[@name='Active']//Group[@name='MinuteTens']//Image" equals="runway_num_0_1_0" />
+    <Resources select="//Group[@name='Active']//Group[@name='MinuteOnes']//Image" equals="runway_num_0_0_0" />
+  </Scenario>
+  <Scenario id="case4_ambient" mode="AMBIENT" time="00:00:39.067" date="2026-12-29">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Resources select="//Group[@name='Date']//Image" equals="runway_date_3_29" />
+    <Visible select="//PartImage[@name='RoadOutline']" count="1" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='HourTens']//Image" equals="runway_num_1_0_0" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='HourOnes']//Image" equals="runway_num_1_1_0" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='MinuteTens']//Image" equals="runway_num_1_1_0" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='MinuteOnes']//Image" equals="runway_num_1_0_0" />
+  </Scenario>
+  <Scenario id="case5_active" mode="ACTIVE" time="00:00:53.000" date="2026-01-31">
+    <Set name="DAY_OF_WEEK" type="number" value="7" />
+    <Set name="DAY" type="number" value="31" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Run']" count="1" />
+    <Visible select="//Group[@name='Walk']" count="0" />
+    <Resources select="//Group[@name='Road']//Image" equals="runway_road_159" />
+    <Resources select="//Group[@name='HorizonBand']//Image" equals="runway_band_8" />
+    <Resources select="//Group[@name='Horizon']//Image" equals="runway_horizon_8" />
+    <Attribute select="//Group[@name='Horizon']" target="x" equals="-76.66671728812062" epsilon=".0001" />
+    <Resources select="//Group[@name='Run']//Group[@name='Countdown']//Image" equals="runway_count_7" />
+    <Resources select="//Group[@name='Active']//Group[@name='HourTens']//Image" equals="runway_num_0_0_0" />
+    <Resources select="//Group[@name='Active']//Group[@name='HourOnes']//Image" equals="runway_num_0_1_0" />
+    <Resources select="//Group[@name='Active']//Group[@name='MinuteTens']//Image" equals="runway_num_0_1_0" />
+    <Resources select="//Group[@name='Active']//Group[@name='MinuteOnes']//Image" equals="runway_num_0_0_0" />
+  </Scenario>
+  <Scenario id="case5_ambient" mode="AMBIENT" time="00:00:53.000" date="2026-01-31">
+    <Set name="DAY_OF_WEEK" type="number" value="7" />
+    <Set name="DAY" type="number" value="31" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Resources select="//Group[@name='Date']//Image" equals="runway_date_7_31" />
+    <Visible select="//PartImage[@name='RoadOutline']" count="1" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='HourTens']//Image" equals="runway_num_1_0_0" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='HourOnes']//Image" equals="runway_num_1_1_0" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='MinuteTens']//Image" equals="runway_num_1_1_0" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='MinuteOnes']//Image" equals="runway_num_1_0_0" />
+  </Scenario>
+  <Scenario id="case6_active" mode="ACTIVE" time="00:00:59.999" date="2026-12-29">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Run']" count="1" />
+    <Visible select="//Group[@name='Walk']" count="0" />
+    <Resources select="//Group[@name='Road']//Image" equals="runway_road_179" />
+    <Resources select="//Group[@name='HorizonBand']//Image" equals="runway_band_8" />
+    <Resources select="//Group[@name='Horizon']//Image" equals="runway_horizon_8" />
+    <Attribute select="//Group[@name='Horizon']" target="x" equals="-49.72161358588511" epsilon=".0001" />
+    <Resources select="//Group[@name='Run']//Group[@name='Countdown']//Image" equals="runway_count_1" />
+    <Resources select="//Group[@name='Active']//Group[@name='HourTens']//Image" equals="runway_num_0_0_0" />
+    <Resources select="//Group[@name='Active']//Group[@name='HourOnes']//Image" equals="runway_num_0_1_0" />
+    <Resources select="//Group[@name='Active']//Group[@name='MinuteTens']//Image" equals="runway_num_0_1_0" />
+    <Resources select="//Group[@name='Active']//Group[@name='MinuteOnes']//Image" equals="runway_num_0_0_0" />
+  </Scenario>
+  <Scenario id="case6_ambient" mode="AMBIENT" time="00:00:59.999" date="2026-12-29">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Resources select="//Group[@name='Date']//Image" equals="runway_date_3_29" />
+    <Visible select="//PartImage[@name='RoadOutline']" count="1" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='HourTens']//Image" equals="runway_num_1_0_0" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='HourOnes']//Image" equals="runway_num_1_1_0" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='MinuteTens']//Image" equals="runway_num_1_1_0" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='MinuteOnes']//Image" equals="runway_num_1_0_0" />
+  </Scenario>
+  <Scenario id="case7_active" mode="ACTIVE" time="00:01:00.000" date="2026-01-31">
+    <Set name="DAY_OF_WEEK" type="number" value="7" />
+    <Set name="DAY" type="number" value="31" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Run']" count="0" />
+    <Visible select="//Group[@name='Walk']" count="1" />
+    <Resources select="//Group[@name='Road']//Image" equals="runway_road_180" />
+    <Resources select="//Group[@name='HorizonBand']//Image" equals="runway_band_8" />
+    <Resources select="//Group[@name='Horizon']//Image" equals="runway_horizon_8" />
+    <Attribute select="//Group[@name='Horizon']" target="x" equals="-48.199681542836245" epsilon=".0001" />
+    <Resources select="//Group[@name='Walk']//Group[@name='Countdown']//Image" equals="runway_count_30" />
+    <Resources select="//Group[@name='Active']//Group[@name='HourTens']//Image" equals="runway_num_0_0_0" />
+    <Resources select="//Group[@name='Active']//Group[@name='HourOnes']//Image" equals="runway_num_0_1_0" />
+    <Resources select="//Group[@name='Active']//Group[@name='MinuteTens']//Image" equals="runway_num_0_1_0" />
+    <Resources select="//Group[@name='Active']//Group[@name='MinuteOnes']//Image" equals="runway_num_0_0_1" />
+  </Scenario>
+  <Scenario id="case7_ambient" mode="AMBIENT" time="00:01:00.000" date="2026-01-31">
+    <Set name="DAY_OF_WEEK" type="number" value="7" />
+    <Set name="DAY" type="number" value="31" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Resources select="//Group[@name='Date']//Image" equals="runway_date_7_31" />
+    <Visible select="//PartImage[@name='RoadOutline']" count="1" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='HourTens']//Image" equals="runway_num_1_0_0" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='HourOnes']//Image" equals="runway_num_1_1_0" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='MinuteTens']//Image" equals="runway_num_1_1_0" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='MinuteOnes']//Image" equals="runway_num_1_0_1" />
+  </Scenario>
+  <Scenario id="case8_active" mode="ACTIVE" time="00:01:00.510" date="2026-12-29">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Run']" count="0" />
+    <Visible select="//Group[@name='Walk']" count="1" />
+    <Resources select="//Group[@name='Road']//Image" equals="runway_road_181" />
+    <Resources select="//Group[@name='HorizonBand']//Image" equals="runway_band_8" />
+    <Resources select="//Group[@name='Horizon']//Image" equals="runway_horizon_8" />
+    <Attribute select="//Group[@name='Horizon']" target="x" equals="-46.71606150041996" epsilon=".0001" />
+    <Resources select="//Group[@name='Walk']//Group[@name='Countdown']//Image" equals="runway_count_30" />
+    <Resources select="//Group[@name='Active']//Group[@name='HourTens']//Image" equals="runway_num_0_0_0" />
+    <Resources select="//Group[@name='Active']//Group[@name='HourOnes']//Image" equals="runway_num_0_1_0" />
+    <Resources select="//Group[@name='Active']//Group[@name='MinuteTens']//Image" equals="runway_num_0_1_0" />
+    <Resources select="//Group[@name='Active']//Group[@name='MinuteOnes']//Image" equals="runway_num_0_0_1" />
+  </Scenario>
+  <Scenario id="case8_ambient" mode="AMBIENT" time="00:01:00.510" date="2026-12-29">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Resources select="//Group[@name='Date']//Image" equals="runway_date_3_29" />
+    <Visible select="//PartImage[@name='RoadOutline']" count="1" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='HourTens']//Image" equals="runway_num_1_0_0" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='HourOnes']//Image" equals="runway_num_1_1_0" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='MinuteTens']//Image" equals="runway_num_1_1_0" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='MinuteOnes']//Image" equals="runway_num_1_0_1" />
+  </Scenario>
+  <Scenario id="case9_active" mode="ACTIVE" time="00:01:29.999" date="2026-01-31">
+    <Set name="DAY_OF_WEEK" type="number" value="7" />
+    <Set name="DAY" type="number" value="31" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Run']" count="0" />
+    <Visible select="//Group[@name='Walk']" count="1" />
+    <Resources select="//Group[@name='Road']//Image" equals="runway_road_269" />
+    <Resources select="//Group[@name='HorizonBand']//Image" equals="runway_band_0" />
+    <Resources select="//Group[@name='Horizon']//Image" equals="runway_horizon_0" />
+    <Attribute select="//Group[@name='Horizon']" target="x" equals="-49.72161358588504" epsilon=".0001" />
+    <Resources select="//Group[@name='Walk']//Group[@name='Countdown']//Image" equals="runway_count_1" />
+    <Resources select="//Group[@name='Active']//Group[@name='HourTens']//Image" equals="runway_num_0_0_0" />
+    <Resources select="//Group[@name='Active']//Group[@name='HourOnes']//Image" equals="runway_num_0_1_0" />
+    <Resources select="//Group[@name='Active']//Group[@name='MinuteTens']//Image" equals="runway_num_0_1_0" />
+    <Resources select="//Group[@name='Active']//Group[@name='MinuteOnes']//Image" equals="runway_num_0_0_1" />
+  </Scenario>
+  <Scenario id="case9_ambient" mode="AMBIENT" time="00:01:29.999" date="2026-01-31">
+    <Set name="DAY_OF_WEEK" type="number" value="7" />
+    <Set name="DAY" type="number" value="31" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Resources select="//Group[@name='Date']//Image" equals="runway_date_7_31" />
+    <Visible select="//PartImage[@name='RoadOutline']" count="1" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='HourTens']//Image" equals="runway_num_1_0_0" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='HourOnes']//Image" equals="runway_num_1_1_0" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='MinuteTens']//Image" equals="runway_num_1_1_0" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='MinuteOnes']//Image" equals="runway_num_1_0_1" />
+  </Scenario>
+  <Scenario id="case10_active" mode="ACTIVE" time="00:01:30.000" date="2026-12-29">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Run']" count="1" />
+    <Visible select="//Group[@name='Walk']" count="0" />
+    <Resources select="//Group[@name='Road']//Image" equals="runway_road_0" />
+    <Resources select="//Group[@name='HorizonBand']//Image" equals="runway_band_0" />
+    <Resources select="//Group[@name='Horizon']//Image" equals="runway_horizon_0" />
+    <Attribute select="//Group[@name='Horizon']" target="x" equals="-48.19968154283619" epsilon=".0001" />
+    <Resources select="//Group[@name='Run']//Group[@name='Countdown']//Image" equals="runway_count_60" />
+    <Resources select="//Group[@name='Active']//Group[@name='HourTens']//Image" equals="runway_num_0_0_0" />
+    <Resources select="//Group[@name='Active']//Group[@name='HourOnes']//Image" equals="runway_num_0_1_0" />
+    <Resources select="//Group[@name='Active']//Group[@name='MinuteTens']//Image" equals="runway_num_0_1_0" />
+    <Resources select="//Group[@name='Active']//Group[@name='MinuteOnes']//Image" equals="runway_num_0_0_1" />
+  </Scenario>
+  <Scenario id="case10_ambient" mode="AMBIENT" time="00:01:30.000" date="2026-12-29">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Resources select="//Group[@name='Date']//Image" equals="runway_date_3_29" />
+    <Visible select="//PartImage[@name='RoadOutline']" count="1" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='HourTens']//Image" equals="runway_num_1_0_0" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='HourOnes']//Image" equals="runway_num_1_1_0" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='MinuteTens']//Image" equals="runway_num_1_1_0" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='MinuteOnes']//Image" equals="runway_num_1_0_1" />
+  </Scenario>
+  <Scenario id="case11_active" mode="ACTIVE" time="23:59:59.999" date="2026-01-31">
+    <Set name="DAY_OF_WEEK" type="number" value="7" />
+    <Set name="DAY" type="number" value="31" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Run']" count="0" />
+    <Visible select="//Group[@name='Walk']" count="1" />
+    <Resources select="//Group[@name='Road']//Image" equals="runway_road_269" />
+    <Resources select="//Group[@name='HorizonBand']//Image" equals="runway_band_0" />
+    <Resources select="//Group[@name='Horizon']//Image" equals="runway_horizon_0" />
+    <Attribute select="//Group[@name='Horizon']" target="x" equals="-49.72161358588504" epsilon=".0001" />
+    <Resources select="//Group[@name='Walk']//Group[@name='Countdown']//Image" equals="runway_count_1" />
+    <Resources select="//Group[@name='Active']//Group[@name='HourTens']//Image" equals="runway_num_0_0_2" />
+    <Resources select="//Group[@name='Active']//Group[@name='HourOnes']//Image" equals="runway_num_0_1_3" />
+    <Resources select="//Group[@name='Active']//Group[@name='MinuteTens']//Image" equals="runway_num_0_1_5" />
+    <Resources select="//Group[@name='Active']//Group[@name='MinuteOnes']//Image" equals="runway_num_0_0_9" />
+  </Scenario>
+  <Scenario id="case11_ambient" mode="AMBIENT" time="23:59:59.999" date="2026-01-31">
+    <Set name="DAY_OF_WEEK" type="number" value="7" />
+    <Set name="DAY" type="number" value="31" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Resources select="//Group[@name='Date']//Image" equals="runway_date_7_31" />
+    <Visible select="//PartImage[@name='RoadOutline']" count="1" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='HourTens']//Image" equals="runway_num_1_0_2" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='HourOnes']//Image" equals="runway_num_1_1_3" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='MinuteTens']//Image" equals="runway_num_1_1_5" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='MinuteOnes']//Image" equals="runway_num_1_0_9" />
+  </Scenario>
+  <Scenario id="case12_active" mode="ACTIVE" time="09:27:53.000" date="2026-12-29">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Run']" count="1" />
+    <Visible select="//Group[@name='Walk']" count="0" />
+    <Resources select="//Group[@name='Road']//Image" equals="runway_road_159" />
+    <Resources select="//Group[@name='HorizonBand']//Image" equals="runway_band_8" />
+    <Resources select="//Group[@name='Horizon']//Image" equals="runway_horizon_8" />
+    <Attribute select="//Group[@name='Horizon']" target="x" equals="-76.66671728812062" epsilon=".0001" />
+    <Resources select="//Group[@name='Run']//Group[@name='Countdown']//Image" equals="runway_count_7" />
+    <Resources select="//Group[@name='Active']//Group[@name='HourTens']//Image" equals="runway_num_0_0_0" />
+    <Resources select="//Group[@name='Active']//Group[@name='HourOnes']//Image" equals="runway_num_0_1_9" />
+    <Resources select="//Group[@name='Active']//Group[@name='MinuteTens']//Image" equals="runway_num_0_1_2" />
+    <Resources select="//Group[@name='Active']//Group[@name='MinuteOnes']//Image" equals="runway_num_0_0_7" />
+  </Scenario>
+  <Scenario id="case12_ambient" mode="AMBIENT" time="09:27:53.000" date="2026-12-29">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Resources select="//Group[@name='Date']//Image" equals="runway_date_3_29" />
+    <Visible select="//PartImage[@name='RoadOutline']" count="1" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='HourTens']//Image" equals="runway_num_1_0_0" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='HourOnes']//Image" equals="runway_num_1_1_9" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='MinuteTens']//Image" equals="runway_num_1_1_2" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='MinuteOnes']//Image" equals="runway_num_1_0_7" />
+  </Scenario>
+  <Scenario id="case13_active" mode="ACTIVE" time="09:28:00.000" date="2026-01-31">
+    <Set name="DAY_OF_WEEK" type="number" value="7" />
+    <Set name="DAY" type="number" value="31" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Run']" count="0" />
+    <Visible select="//Group[@name='Walk']" count="1" />
+    <Resources select="//Group[@name='Road']//Image" equals="runway_road_180" />
+    <Resources select="//Group[@name='HorizonBand']//Image" equals="runway_band_8" />
+    <Resources select="//Group[@name='Horizon']//Image" equals="runway_horizon_8" />
+    <Attribute select="//Group[@name='Horizon']" target="x" equals="-48.199681542836245" epsilon=".0001" />
+    <Resources select="//Group[@name='Walk']//Group[@name='Countdown']//Image" equals="runway_count_30" />
+    <Resources select="//Group[@name='Active']//Group[@name='HourTens']//Image" equals="runway_num_0_0_0" />
+    <Resources select="//Group[@name='Active']//Group[@name='HourOnes']//Image" equals="runway_num_0_1_9" />
+    <Resources select="//Group[@name='Active']//Group[@name='MinuteTens']//Image" equals="runway_num_0_1_2" />
+    <Resources select="//Group[@name='Active']//Group[@name='MinuteOnes']//Image" equals="runway_num_0_0_8" />
+  </Scenario>
+  <Scenario id="case13_ambient" mode="AMBIENT" time="09:28:00.000" date="2026-01-31">
+    <Set name="DAY_OF_WEEK" type="number" value="7" />
+    <Set name="DAY" type="number" value="31" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Resources select="//Group[@name='Date']//Image" equals="runway_date_7_31" />
+    <Visible select="//PartImage[@name='RoadOutline']" count="1" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='HourTens']//Image" equals="runway_num_1_0_0" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='HourOnes']//Image" equals="runway_num_1_1_9" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='MinuteTens']//Image" equals="runway_num_1_1_2" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='MinuteOnes']//Image" equals="runway_num_1_0_8" />
+  </Scenario>
+  <Scenario id="case14_active" mode="ACTIVE" time="09:28:01.333" date="2026-12-29">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible select="//Group[@name='Active']" count="1" />
+    <Visible select="//Group[@name='Ambient']" count="0" />
+    <Visible select="//Group[@name='Run']" count="0" />
+    <Visible select="//Group[@name='Walk']" count="1" />
+    <Resources select="//Group[@name='Road']//Image" equals="runway_road_183" />
+    <Resources select="//Group[@name='HorizonBand']//Image" equals="runway_band_8" />
+    <Resources select="//Group[@name='Horizon']//Image" equals="runway_horizon_8" />
+    <Attribute select="//Group[@name='Horizon']" target="x" equals="-43.892447741802364" epsilon=".0001" />
+    <Resources select="//Group[@name='Walk']//Group[@name='Countdown']//Image" equals="runway_count_29" />
+    <Resources select="//Group[@name='Active']//Group[@name='HourTens']//Image" equals="runway_num_0_0_0" />
+    <Resources select="//Group[@name='Active']//Group[@name='HourOnes']//Image" equals="runway_num_0_1_9" />
+    <Resources select="//Group[@name='Active']//Group[@name='MinuteTens']//Image" equals="runway_num_0_1_2" />
+    <Resources select="//Group[@name='Active']//Group[@name='MinuteOnes']//Image" equals="runway_num_0_0_8" />
+  </Scenario>
+  <Scenario id="case14_ambient" mode="AMBIENT" time="09:28:01.333" date="2026-12-29">
+    <Set name="DAY_OF_WEEK" type="number" value="3" />
+    <Set name="DAY" type="number" value="29" />
+    <Visible select="//Group[@name='Active']" count="0" />
+    <Visible select="//Group[@name='Ambient']" count="1" />
+    <Resources select="//Group[@name='Date']//Image" equals="runway_date_3_29" />
+    <Visible select="//PartImage[@name='RoadOutline']" count="1" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='HourTens']//Image" equals="runway_num_1_0_0" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='HourOnes']//Image" equals="runway_num_1_1_9" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='MinuteTens']//Image" equals="runway_num_1_1_2" />
+    <Resources select="//Group[@name='Ambient']//Group[@name='MinuteOnes']//Image" equals="runway_num_1_0_8" />
+  </Scenario>
+</WffContract>

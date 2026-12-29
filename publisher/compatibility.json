@@ -1,0 +1,2855 @@
+{
+  "schema": 1,
+  "faces": [
+    {
+      "id": "capstan",
+      "source_sha256": "09b0d0a1d9031d7e16f1765973ce371eca4f5b2bf58bca3f039ec55d2ba14206",
+      "versions": [
+        {
+          "wff_version": 2,
+          "api_level": 34,
+          "status": "unsupported",
+          "reason": "Inlining 'ls0nextp' would exceed 262144 characters in one expression; a bounded compatibility profile is required.",
+          "diagnostics": [
+            {
+              "severity": "ERROR",
+              "code": "REFERENCE_EXPANSION_LIMIT",
+              "message": "Inlining 'ls0nextp' would exceed 262144 characters in one expression; a bounded compatibility profile is required.",
+              "count": 1,
+              "location": "WatchFace/Scene/Group[LiveMath]/PartDraw/Line"
+            }
+          ]
+        },
+        {
+          "wff_version": 3,
+          "api_level": 35,
+          "status": "unsupported",
+          "reason": "Inlining 'ls0nextp' would exceed 262144 characters in one expression; a bounded compatibility profile is required.",
+          "diagnostics": [
+            {
+              "severity": "ERROR",
+              "code": "REFERENCE_EXPANSION_LIMIT",
+              "message": "Inlining 'ls0nextp' would exceed 262144 characters in one expression; a bounded compatibility profile is required.",
+              "count": 1,
+              "location": "WatchFace/Scene/Group[LiveMath]/PartDraw/Line"
+            }
+          ]
+        },
+        {
+          "wff_version": 4,
+          "api_level": 36,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "09b0d0a1d9031d7e16f1765973ce371eca4f5b2bf58bca3f039ec55d2ba14206"
+        },
+        {
+          "wff_version": 5,
+          "api_level": 37,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "09b0d0a1d9031d7e16f1765973ce371eca4f5b2bf58bca3f039ec55d2ba14206"
+        }
+      ]
+    },
+    {
+      "id": "carry",
+      "source_sha256": "02d4a94bfadfb7da32eac5ff13684e49de03c888dbcc14ff9a42a9b26a442155",
+      "versions": [
+        {
+          "wff_version": 2,
+          "api_level": 34,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 8,
+              "location": null
+            }
+          ],
+          "output_sha256": "a6c1fdcc64190f63d41c498da47e5f36a78d903c745d102ce139656ab7fc249e"
+        },
+        {
+          "wff_version": 3,
+          "api_level": 35,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 8,
+              "location": null
+            }
+          ],
+          "output_sha256": "a6c1fdcc64190f63d41c498da47e5f36a78d903c745d102ce139656ab7fc249e"
+        },
+        {
+          "wff_version": 4,
+          "api_level": 36,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "02d4a94bfadfb7da32eac5ff13684e49de03c888dbcc14ff9a42a9b26a442155"
+        },
+        {
+          "wff_version": 5,
+          "api_level": 37,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "02d4a94bfadfb7da32eac5ff13684e49de03c888dbcc14ff9a42a9b26a442155"
+        }
+      ]
+    },
+    {
+      "id": "crosslight",
+      "source_sha256": "5e96a2ecdd5c15a5868349a47c53693842c781c0d83c28f44cfeab4f8f8d2423",
+      "versions": [
+        {
+          "wff_version": 2,
+          "api_level": 34,
+          "status": "verified_degraded",
+          "reason": "Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 14,
+              "location": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "AUTOSIZE_FALLBACK",
+              "message": "Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+              "count": 4,
+              "location": null
+            }
+          ],
+          "output_sha256": "602605c1133e696f384f4f545d37dc3a7f137d43167bed9f11851a7d17f41c2f"
+        },
+        {
+          "wff_version": 3,
+          "api_level": 35,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 14,
+              "location": null
+            }
+          ],
+          "output_sha256": "d89777713d28efed542ccdffa4aca8b34a90547362f4e8f2a9b126c4f4e32c99"
+        },
+        {
+          "wff_version": 4,
+          "api_level": 36,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "5e96a2ecdd5c15a5868349a47c53693842c781c0d83c28f44cfeab4f8f8d2423"
+        },
+        {
+          "wff_version": 5,
+          "api_level": 37,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "5e96a2ecdd5c15a5868349a47c53693842c781c0d83c28f44cfeab4f8f8d2423"
+        }
+      ]
+    },
+    {
+      "id": "daylight",
+      "source_sha256": "d5cfd75c01026d2d798876cc1c09213286d66d27d14f443fc6344c9fe4eb7524",
+      "versions": [
+        {
+          "wff_version": 2,
+          "api_level": 34,
+          "status": "unsupported",
+          "reason": "Explicitly authored WFF4 ambient animation timing/interpolation is unavailable in WFF2/3. Active/AOD endpoints are preserved; transition is platform-owned.; Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.; Data source [TIMEZONE_OFFSET_MINUTES_DST] requires WFF3. No exact WFF2 substitute is available.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "EXACT_PROFILE",
+              "message": "Daylight reduced: Applied 3 fingerprinted reference rules and 0 expression rules.",
+              "count": 3,
+              "location": null
+            },
+            {
+              "severity": "INFO",
+              "code": "REFERENCE_INLINED",
+              "message": "Inlined 15 reference definitions into 135 expressions using guarded localization/visibility and expansion limits.",
+              "count": 15,
+              "location": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "AMBIENT_TRANSITION_AUTHORED",
+              "message": "Explicitly authored WFF4 ambient animation timing/interpolation is unavailable in WFF2/3. Active/AOD endpoints are preserved; transition is platform-owned.",
+              "count": 2,
+              "location": null
+            },
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 2,
+              "location": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "AUTOSIZE_FALLBACK",
+              "message": "Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+              "count": 18,
+              "location": null
+            },
+            {
+              "severity": "ERROR",
+              "code": "DATA_SOURCE_V3",
+              "message": "Data source [TIMEZONE_OFFSET_MINUTES_DST] requires WFF3. No exact WFF2 substitute is available.",
+              "count": 1,
+              "location": "WatchFace/Scene/PartDraw/Line/Transform"
+            }
+          ]
+        },
+        {
+          "wff_version": 3,
+          "api_level": 35,
+          "status": "verified_degraded",
+          "reason": "Explicitly authored WFF4 ambient animation timing/interpolation is unavailable in WFF2/3. Active/AOD endpoints are preserved; transition is platform-owned.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "EXACT_PROFILE",
+              "message": "Daylight reduced: Applied 3 fingerprinted reference rules and 0 expression rules.",
+              "count": 3,
+              "location": null
+            },
+            {
+              "severity": "INFO",
+              "code": "REFERENCE_INLINED",
+              "message": "Inlined 15 reference definitions into 135 expressions using guarded localization/visibility and expansion limits.",
+              "count": 15,
+              "location": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "AMBIENT_TRANSITION_AUTHORED",
+              "message": "Explicitly authored WFF4 ambient animation timing/interpolation is unavailable in WFF2/3. Active/AOD endpoints are preserved; transition is platform-owned.",
+              "count": 2,
+              "location": null
+            },
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 2,
+              "location": null
+            }
+          ],
+          "output_sha256": "99ec913dc912431dd39ea80ff467284bc9f2f53e63650b30b75496d6890293f3"
+        },
+        {
+          "wff_version": 4,
+          "api_level": 36,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "d5cfd75c01026d2d798876cc1c09213286d66d27d14f443fc6344c9fe4eb7524"
+        },
+        {
+          "wff_version": 5,
+          "api_level": 37,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "d5cfd75c01026d2d798876cc1c09213286d66d27d14f443fc6344c9fe4eb7524"
+        }
+      ]
+    },
+    {
+      "id": "detent",
+      "source_sha256": "18de2da25550364470eb9601d624ba4477a1a8823f99b5ca8ecb239be503b058",
+      "versions": [
+        {
+          "wff_version": 2,
+          "api_level": 34,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 4,
+              "location": null
+            }
+          ],
+          "output_sha256": "f417e37590443f8513f3a1c566f1ebf3a79339b3873cb59759407db50eb8fe01"
+        },
+        {
+          "wff_version": 3,
+          "api_level": 35,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 4,
+              "location": null
+            }
+          ],
+          "output_sha256": "f417e37590443f8513f3a1c566f1ebf3a79339b3873cb59759407db50eb8fe01"
+        },
+        {
+          "wff_version": 4,
+          "api_level": 36,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "18de2da25550364470eb9601d624ba4477a1a8823f99b5ca8ecb239be503b058"
+        },
+        {
+          "wff_version": 5,
+          "api_level": 37,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "18de2da25550364470eb9601d624ba4477a1a8823f99b5ca8ecb239be503b058"
+        }
+      ]
+    },
+    {
+      "id": "downlink",
+      "source_sha256": "7ae466778567772615fcd2ebaabd977eba547b098aafa39c6db7a3cadeb9f18f",
+      "versions": [
+        {
+          "wff_version": 2,
+          "api_level": 34,
+          "status": "verified_degraded",
+          "reason": "Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 3,
+              "location": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "AUTOSIZE_FALLBACK",
+              "message": "Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+              "count": 5,
+              "location": null
+            }
+          ],
+          "output_sha256": "de4e070eb1b9a4485de9dc8c6facaede409ba08ddd8f1b2ea72cd3406ef66716"
+        },
+        {
+          "wff_version": 3,
+          "api_level": 35,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 3,
+              "location": null
+            }
+          ],
+          "output_sha256": "b3cf8d2d1388c67788736ff784cdfbdd6ea6ee0a6c5ea6696f59b14657b294ad"
+        },
+        {
+          "wff_version": 4,
+          "api_level": 36,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "7ae466778567772615fcd2ebaabd977eba547b098aafa39c6db7a3cadeb9f18f"
+        },
+        {
+          "wff_version": 5,
+          "api_level": 37,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "7ae466778567772615fcd2ebaabd977eba547b098aafa39c6db7a3cadeb9f18f"
+        }
+      ]
+    },
+    {
+      "id": "duet",
+      "source_sha256": "81ac98c238b984edcf2581dd12635380c88a536278b984492d853ce2055312e7",
+      "versions": [
+        {
+          "wff_version": 2,
+          "api_level": 34,
+          "status": "unsupported",
+          "reason": "Reference 'duet_londonh' reads a different timezone (Europe/London vs device).",
+          "diagnostics": [
+            {
+              "severity": "ERROR",
+              "code": "REFERENCE_LOCALIZATION",
+              "message": "Reference 'duet_londonh' reads a different timezone (Europe/London vs device).",
+              "count": 1,
+              "location": "WatchFace/Scene/Group[DuetZoneSelection]/PartDraw/Line"
+            }
+          ]
+        },
+        {
+          "wff_version": 3,
+          "api_level": 35,
+          "status": "unsupported",
+          "reason": "Reference 'duet_londonh' reads a different timezone (Europe/London vs device).",
+          "diagnostics": [
+            {
+              "severity": "ERROR",
+              "code": "REFERENCE_LOCALIZATION",
+              "message": "Reference 'duet_londonh' reads a different timezone (Europe/London vs device).",
+              "count": 1,
+              "location": "WatchFace/Scene/Group[DuetZoneSelection]/PartDraw/Line"
+            }
+          ]
+        },
+        {
+          "wff_version": 4,
+          "api_level": 36,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "81ac98c238b984edcf2581dd12635380c88a536278b984492d853ce2055312e7"
+        },
+        {
+          "wff_version": 5,
+          "api_level": 37,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "81ac98c238b984edcf2581dd12635380c88a536278b984492d853ce2055312e7"
+        }
+      ]
+    },
+    {
+      "id": "escapement",
+      "source_sha256": "87a21cd69cfc25a804c5e47929bf5511c5e42ecbe5f652ac5c221b7568335789",
+      "versions": [
+        {
+          "wff_version": 2,
+          "api_level": 34,
+          "status": "verified_degraded",
+          "reason": "Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "REFERENCE_INLINED",
+              "message": "Inlined 42 reference definitions into 1586 expressions using guarded localization/visibility and expansion limits.",
+              "count": 42,
+              "location": null
+            },
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 7,
+              "location": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "AUTOSIZE_FALLBACK",
+              "message": "Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+              "count": 4,
+              "location": null
+            }
+          ],
+          "output_sha256": "31232808ddebaaed5452a4998d4088ae36c3deecfa3c10ae5f69077fa9b4f102"
+        },
+        {
+          "wff_version": 3,
+          "api_level": 35,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "REFERENCE_INLINED",
+              "message": "Inlined 42 reference definitions into 1586 expressions using guarded localization/visibility and expansion limits.",
+              "count": 42,
+              "location": null
+            },
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 7,
+              "location": null
+            }
+          ],
+          "output_sha256": "e1f2fe6cf2043b67b2440e222731d4efd0f531505b9c3ee13adc0adba85b8d7f"
+        },
+        {
+          "wff_version": 4,
+          "api_level": 36,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "87a21cd69cfc25a804c5e47929bf5511c5e42ecbe5f652ac5c221b7568335789"
+        },
+        {
+          "wff_version": 5,
+          "api_level": 37,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "87a21cd69cfc25a804c5e47929bf5511c5e42ecbe5f652ac5c221b7568335789"
+        }
+      ]
+    },
+    {
+      "id": "floret",
+      "source_sha256": "cd2c7dbd626cb2a36758ce9b9c93317d14f806526d3ca308f1e4de6d5aed0c75",
+      "versions": [
+        {
+          "wff_version": 2,
+          "api_level": 34,
+          "status": "verified_degraded",
+          "reason": "Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "COLOR_BRANCHES",
+              "message": "Lowered 620 animated-capable color attributes to 2445 static native branches without changing geometry or settings.",
+              "count": 620,
+              "location": null
+            },
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 10,
+              "location": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "AUTOSIZE_FALLBACK",
+              "message": "Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+              "count": 63,
+              "location": null
+            }
+          ],
+          "output_sha256": "491568421a9dc4dae78765f08d8e80a9e2dd3e1d020d8d8614a2d4c342e38744"
+        },
+        {
+          "wff_version": 3,
+          "api_level": 35,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "COLOR_BRANCHES",
+              "message": "Lowered 620 animated-capable color attributes to 2445 static native branches without changing geometry or settings.",
+              "count": 620,
+              "location": null
+            },
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 10,
+              "location": null
+            }
+          ],
+          "output_sha256": "55976400a26e535dbba4535065d00dc65f2da3bb36a2aa1a34ddda81fb13f213"
+        },
+        {
+          "wff_version": 4,
+          "api_level": 36,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "cd2c7dbd626cb2a36758ce9b9c93317d14f806526d3ca308f1e4de6d5aed0c75"
+        },
+        {
+          "wff_version": 5,
+          "api_level": 37,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "cd2c7dbd626cb2a36758ce9b9c93317d14f806526d3ca308f1e4de6d5aed0c75"
+        }
+      ]
+    },
+    {
+      "id": "floret-bloom",
+      "source_sha256": "0f315b43f9da4be6939a440abc2fcfda2175058216c3fcb136624a9817ec5215",
+      "versions": [
+        {
+          "wff_version": 2,
+          "api_level": 34,
+          "status": "unsupported",
+          "reason": "Inlining 'oldi' would exceed 262144 characters in one expression; a bounded compatibility profile is required.",
+          "diagnostics": [
+            {
+              "severity": "ERROR",
+              "code": "REFERENCE_EXPANSION_LIMIT",
+              "message": "Inlining 'oldi' would exceed 262144 characters in one expression; a bounded compatibility profile is required.",
+              "count": 1,
+              "location": "WatchFace/Scene/Group[Active]/Group[MotionMath]/PartDraw[Math_oldr0]/Line"
+            }
+          ]
+        },
+        {
+          "wff_version": 3,
+          "api_level": 35,
+          "status": "unsupported",
+          "reason": "Inlining 'oldi' would exceed 262144 characters in one expression; a bounded compatibility profile is required.",
+          "diagnostics": [
+            {
+              "severity": "ERROR",
+              "code": "REFERENCE_EXPANSION_LIMIT",
+              "message": "Inlining 'oldi' would exceed 262144 characters in one expression; a bounded compatibility profile is required.",
+              "count": 1,
+              "location": "WatchFace/Scene/Group[Active]/Group[MotionMath]/PartDraw[Math_oldr0]/Line"
+            }
+          ]
+        },
+        {
+          "wff_version": 4,
+          "api_level": 36,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "0f315b43f9da4be6939a440abc2fcfda2175058216c3fcb136624a9817ec5215"
+        },
+        {
+          "wff_version": 5,
+          "api_level": 37,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "0f315b43f9da4be6939a440abc2fcfda2175058216c3fcb136624a9817ec5215"
+        }
+      ]
+    },
+    {
+      "id": "flux",
+      "source_sha256": "995eaf3e77b2d788771b6d8e7ea585b6889a62f5bee8af206c600c637b62f0c7",
+      "versions": [
+        {
+          "wff_version": 2,
+          "api_level": 34,
+          "status": "verified_degraded",
+          "reason": "Explicitly authored WFF4 ambient animation timing/interpolation is unavailable in WFF2/3. Active/AOD endpoints are preserved; transition is platform-owned.; Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+          "diagnostics": [
+            {
+              "severity": "WARNING",
+              "code": "AMBIENT_TRANSITION_AUTHORED",
+              "message": "Explicitly authored WFF4 ambient animation timing/interpolation is unavailable in WFF2/3. Active/AOD endpoints are preserved; transition is platform-owned.",
+              "count": 4,
+              "location": null
+            },
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 16,
+              "location": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "AUTOSIZE_FALLBACK",
+              "message": "Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+              "count": 12,
+              "location": null
+            }
+          ],
+          "output_sha256": "b816ae46247459f091699d12cd0248ecdecf3e1043cb1f992914bc178ad23cd5"
+        },
+        {
+          "wff_version": 3,
+          "api_level": 35,
+          "status": "verified_degraded",
+          "reason": "Explicitly authored WFF4 ambient animation timing/interpolation is unavailable in WFF2/3. Active/AOD endpoints are preserved; transition is platform-owned.",
+          "diagnostics": [
+            {
+              "severity": "WARNING",
+              "code": "AMBIENT_TRANSITION_AUTHORED",
+              "message": "Explicitly authored WFF4 ambient animation timing/interpolation is unavailable in WFF2/3. Active/AOD endpoints are preserved; transition is platform-owned.",
+              "count": 4,
+              "location": null
+            },
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 16,
+              "location": null
+            }
+          ],
+          "output_sha256": "4fdfb35106aa8cff8ad5c16da88a57e1c9232c18aea05b3e1f256b1f8cb4b88d"
+        },
+        {
+          "wff_version": 4,
+          "api_level": 36,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "995eaf3e77b2d788771b6d8e7ea585b6889a62f5bee8af206c600c637b62f0c7"
+        },
+        {
+          "wff_version": 5,
+          "api_level": 37,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "995eaf3e77b2d788771b6d8e7ea585b6889a62f5bee8af206c600c637b62f0c7"
+        }
+      ]
+    },
+    {
+      "id": "folio",
+      "source_sha256": "d9b40641306357f68f21d90224ab12fee5fc92d069d05441248f43a65ff7a805",
+      "versions": [
+        {
+          "wff_version": 2,
+          "api_level": 34,
+          "status": "verified_degraded",
+          "reason": "Explicitly authored WFF4 ambient animation timing/interpolation is unavailable in WFF2/3. Active/AOD endpoints are preserved; transition is platform-owned.; Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "REFERENCE_INLINED",
+              "message": "Inlined 1 reference definitions into 6 expressions using guarded localization/visibility and expansion limits.",
+              "count": 1,
+              "location": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "AMBIENT_TRANSITION_AUTHORED",
+              "message": "Explicitly authored WFF4 ambient animation timing/interpolation is unavailable in WFF2/3. Active/AOD endpoints are preserved; transition is platform-owned.",
+              "count": 2,
+              "location": null
+            },
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 2,
+              "location": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "AUTOSIZE_FALLBACK",
+              "message": "Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+              "count": 22,
+              "location": null
+            }
+          ],
+          "output_sha256": "42fc111329f7fb6e9594c7b50080da775c1fd8a2aaab04922ddcf3dfd2a2d518"
+        },
+        {
+          "wff_version": 3,
+          "api_level": 35,
+          "status": "verified_degraded",
+          "reason": "Explicitly authored WFF4 ambient animation timing/interpolation is unavailable in WFF2/3. Active/AOD endpoints are preserved; transition is platform-owned.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "REFERENCE_INLINED",
+              "message": "Inlined 1 reference definitions into 6 expressions using guarded localization/visibility and expansion limits.",
+              "count": 1,
+              "location": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "AMBIENT_TRANSITION_AUTHORED",
+              "message": "Explicitly authored WFF4 ambient animation timing/interpolation is unavailable in WFF2/3. Active/AOD endpoints are preserved; transition is platform-owned.",
+              "count": 2,
+              "location": null
+            },
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 2,
+              "location": null
+            }
+          ],
+          "output_sha256": "b1869df1f5c4569e1dd7f515fec5e3da65fbccc1081a9fa77e06acc6feedcf25"
+        },
+        {
+          "wff_version": 4,
+          "api_level": 36,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "d9b40641306357f68f21d90224ab12fee5fc92d069d05441248f43a65ff7a805"
+        },
+        {
+          "wff_version": 5,
+          "api_level": 37,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "d9b40641306357f68f21d90224ab12fee5fc92d069d05441248f43a65ff7a805"
+        }
+      ]
+    },
+    {
+      "id": "ghost-lap",
+      "source_sha256": "7bd84a9261404a16f36068c4a216ce2887ccaf4e3c01e73cd67f9bd632d03a16",
+      "versions": [
+        {
+          "wff_version": 2,
+          "api_level": 34,
+          "status": "verified_degraded",
+          "reason": "Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "COLOR_BRANCHES",
+              "message": "Lowered 720 animated-capable color attributes to 1440 static native branches without changing geometry or settings.",
+              "count": 720,
+              "location": null
+            },
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 13,
+              "location": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "AUTOSIZE_FALLBACK",
+              "message": "Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+              "count": 62,
+              "location": null
+            }
+          ],
+          "output_sha256": "00edd275b225d5b67b2bba4e9d10a589d4ffdac4cfe0a315d5667dd8451afe3e"
+        },
+        {
+          "wff_version": 3,
+          "api_level": 35,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "COLOR_BRANCHES",
+              "message": "Lowered 720 animated-capable color attributes to 1440 static native branches without changing geometry or settings.",
+              "count": 720,
+              "location": null
+            },
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 13,
+              "location": null
+            }
+          ],
+          "output_sha256": "d0072d0e98f0bfda314ae52065dc33a9bdcc36d78b92804ed424db54f78d9763"
+        },
+        {
+          "wff_version": 4,
+          "api_level": 36,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "7bd84a9261404a16f36068c4a216ce2887ccaf4e3c01e73cd67f9bd632d03a16"
+        },
+        {
+          "wff_version": 5,
+          "api_level": 37,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "7bd84a9261404a16f36068c4a216ce2887ccaf4e3c01e73cd67f9bd632d03a16"
+        }
+      ]
+    },
+    {
+      "id": "high-pass",
+      "source_sha256": "46394dc664945d3322652fd72b400cd66d08be613c1ea37d7db5777d9b5a931b",
+      "versions": [
+        {
+          "wff_version": 2,
+          "api_level": 34,
+          "status": "verified_degraded",
+          "reason": "Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "REFERENCE_INLINED",
+              "message": "Inlined 4 reference definitions into 250 expressions using guarded localization/visibility and expansion limits.",
+              "count": 4,
+              "location": null
+            },
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 4,
+              "location": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "AUTOSIZE_FALLBACK",
+              "message": "Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+              "count": 1,
+              "location": null
+            }
+          ],
+          "output_sha256": "28b233db93b76bb806b8bf7dd8dce41843308bb47421afa17161a3a9b28c6b81"
+        },
+        {
+          "wff_version": 3,
+          "api_level": 35,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "REFERENCE_INLINED",
+              "message": "Inlined 4 reference definitions into 250 expressions using guarded localization/visibility and expansion limits.",
+              "count": 4,
+              "location": null
+            },
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 4,
+              "location": null
+            }
+          ],
+          "output_sha256": "b0d72e39d910dc60e7dfb2d6d0e6da8583576526e7702d9ab350064bcdf574f6"
+        },
+        {
+          "wff_version": 4,
+          "api_level": 36,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "46394dc664945d3322652fd72b400cd66d08be613c1ea37d7db5777d9b5a931b"
+        },
+        {
+          "wff_version": 5,
+          "api_level": 37,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "46394dc664945d3322652fd72b400cd66d08be613c1ea37d7db5777d9b5a931b"
+        }
+      ]
+    },
+    {
+      "id": "hopper",
+      "source_sha256": "27c7d2d1c7cce445a4b944cefe7fed906b5feded05a8eb567cb97fd622d79123",
+      "versions": [
+        {
+          "wff_version": 2,
+          "api_level": 34,
+          "status": "unsupported",
+          "reason": "Lowered XML 22776009 bytes exceeds 16 MiB verified-scene bound; exact runtime evidence unavailable.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "REFERENCE_INLINED",
+              "message": "Inlined 241 reference definitions into 1201 expressions using guarded localization/visibility and expansion limits.",
+              "count": 241,
+              "location": null
+            },
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 3,
+              "location": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "AUTOSIZE_FALLBACK",
+              "message": "Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+              "count": 2,
+              "location": null
+            },
+            {
+              "severity": "ERROR",
+              "code": "VERITY_XML_LIMIT",
+              "message": "Lowered XML 22776009 bytes exceeds 16 MiB verified-scene bound; exact runtime evidence unavailable.",
+              "count": 1,
+              "location": null
+            }
+          ]
+        },
+        {
+          "wff_version": 3,
+          "api_level": 35,
+          "status": "unsupported",
+          "reason": "Lowered XML 22776013 bytes exceeds 16 MiB verified-scene bound; exact runtime evidence unavailable.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "REFERENCE_INLINED",
+              "message": "Inlined 241 reference definitions into 1201 expressions using guarded localization/visibility and expansion limits.",
+              "count": 241,
+              "location": null
+            },
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 3,
+              "location": null
+            },
+            {
+              "severity": "ERROR",
+              "code": "VERITY_XML_LIMIT",
+              "message": "Lowered XML 22776013 bytes exceeds 16 MiB verified-scene bound; exact runtime evidence unavailable.",
+              "count": 1,
+              "location": null
+            }
+          ]
+        },
+        {
+          "wff_version": 4,
+          "api_level": 36,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "27c7d2d1c7cce445a4b944cefe7fed906b5feded05a8eb567cb97fd622d79123"
+        },
+        {
+          "wff_version": 5,
+          "api_level": 37,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "27c7d2d1c7cce445a4b944cefe7fed906b5feded05a8eb567cb97fd622d79123"
+        }
+      ]
+    },
+    {
+      "id": "ink",
+      "source_sha256": "5515d97ae43b42cf997976bf31c60cf579962f930e2a6bdeb7960e8aa5a52ff2",
+      "versions": [
+        {
+          "wff_version": 2,
+          "api_level": 34,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 8,
+              "location": null
+            }
+          ],
+          "output_sha256": "d486f69a8c9cad02393c559e2ab31f9008b5c99d1c7ec6f6823f4010dc25dafb"
+        },
+        {
+          "wff_version": 3,
+          "api_level": 35,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 8,
+              "location": null
+            }
+          ],
+          "output_sha256": "d486f69a8c9cad02393c559e2ab31f9008b5c99d1c7ec6f6823f4010dc25dafb"
+        },
+        {
+          "wff_version": 4,
+          "api_level": 36,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "5515d97ae43b42cf997976bf31c60cf579962f930e2a6bdeb7960e8aa5a52ff2"
+        },
+        {
+          "wff_version": 5,
+          "api_level": 37,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "5515d97ae43b42cf997976bf31c60cf579962f930e2a6bdeb7960e8aa5a52ff2"
+        }
+      ]
+    },
+    {
+      "id": "inlay",
+      "source_sha256": "0d7da2802e81249b333b1aaa8bf8d00be9126abb622f48495d4b683cbf3a5e46",
+      "versions": [
+        {
+          "wff_version": 2,
+          "api_level": 34,
+          "status": "unsupported",
+          "reason": "Inlining 'choldera' would exceed 262144 characters in one expression; a bounded compatibility profile is required.",
+          "diagnostics": [
+            {
+              "severity": "ERROR",
+              "code": "REFERENCE_EXPANSION_LIMIT",
+              "message": "Inlining 'choldera' would exceed 262144 characters in one expression; a bounded compatibility profile is required.",
+              "count": 1,
+              "location": "WatchFace/Scene/Group[LayoutMath]/PartDraw[Math_cbx]/Line"
+            }
+          ]
+        },
+        {
+          "wff_version": 3,
+          "api_level": 35,
+          "status": "unsupported",
+          "reason": "Inlining 'choldera' would exceed 262144 characters in one expression; a bounded compatibility profile is required.",
+          "diagnostics": [
+            {
+              "severity": "ERROR",
+              "code": "REFERENCE_EXPANSION_LIMIT",
+              "message": "Inlining 'choldera' would exceed 262144 characters in one expression; a bounded compatibility profile is required.",
+              "count": 1,
+              "location": "WatchFace/Scene/Group[LayoutMath]/PartDraw[Math_cbx]/Line"
+            }
+          ]
+        },
+        {
+          "wff_version": 4,
+          "api_level": 36,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "0d7da2802e81249b333b1aaa8bf8d00be9126abb622f48495d4b683cbf3a5e46"
+        },
+        {
+          "wff_version": 5,
+          "api_level": 37,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "0d7da2802e81249b333b1aaa8bf8d00be9126abb622f48495d4b683cbf3a5e46"
+        }
+      ]
+    },
+    {
+      "id": "loupe",
+      "source_sha256": "6e54f3d3b0c6096b3a05bd9cacd242a6da34b3d9d0bcaff3c0e669c76c4558e9",
+      "versions": [
+        {
+          "wff_version": 2,
+          "api_level": 34,
+          "status": "unsupported",
+          "reason": "Reference 'drum' may use its default outside the owner's visible branch. Lowering cannot preserve that conditional dependency.",
+          "diagnostics": [
+            {
+              "severity": "ERROR",
+              "code": "REFERENCE_VISIBILITY",
+              "message": "Reference 'drum' may use its default outside the owner's visible branch. Lowering cannot preserve that conditional dependency.",
+              "count": 1,
+              "location": "WatchFace/Scene/Group[native_active]/Condition/Compare/Group[NormalizedBranch_0001]/Condition/Compare/PartDraw/Ellipse/Fill/Transform"
+            }
+          ]
+        },
+        {
+          "wff_version": 3,
+          "api_level": 35,
+          "status": "unsupported",
+          "reason": "Reference 'drum' may use its default outside the owner's visible branch. Lowering cannot preserve that conditional dependency.",
+          "diagnostics": [
+            {
+              "severity": "ERROR",
+              "code": "REFERENCE_VISIBILITY",
+              "message": "Reference 'drum' may use its default outside the owner's visible branch. Lowering cannot preserve that conditional dependency.",
+              "count": 1,
+              "location": "WatchFace/Scene/Group[native_active]/Condition/Compare/Group[NormalizedBranch_0001]/Condition/Compare/PartDraw/Ellipse/Fill/Transform"
+            }
+          ]
+        },
+        {
+          "wff_version": 4,
+          "api_level": 36,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "6e54f3d3b0c6096b3a05bd9cacd242a6da34b3d9d0bcaff3c0e669c76c4558e9"
+        },
+        {
+          "wff_version": 5,
+          "api_level": 37,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "6e54f3d3b0c6096b3a05bd9cacd242a6da34b3d9d0bcaff3c0e669c76c4558e9"
+        }
+      ]
+    },
+    {
+      "id": "lustre",
+      "source_sha256": "e7c94b44c00454c587b7ccdbc1ba79dc2583cfa3b07726ac37a024428bcafb3c",
+      "versions": [
+        {
+          "wff_version": 2,
+          "api_level": 34,
+          "status": "verified_degraded",
+          "reason": "Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 10,
+              "location": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "AUTOSIZE_FALLBACK",
+              "message": "Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+              "count": 6,
+              "location": null
+            }
+          ],
+          "output_sha256": "39af4b7f909748fcad3a41c4c8a32c976ef70226585b7343fd981dfda41cb9fb"
+        },
+        {
+          "wff_version": 3,
+          "api_level": 35,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 10,
+              "location": null
+            }
+          ],
+          "output_sha256": "2dfe142a194b56eda966fe5f2d8de38e83778e52723b937f456ff079113c5383"
+        },
+        {
+          "wff_version": 4,
+          "api_level": 36,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "e7c94b44c00454c587b7ccdbc1ba79dc2583cfa3b07726ac37a024428bcafb3c"
+        },
+        {
+          "wff_version": 5,
+          "api_level": 37,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "e7c94b44c00454c587b7ccdbc1ba79dc2583cfa3b07726ac37a024428bcafb3c"
+        }
+      ]
+    },
+    {
+      "id": "mitosis",
+      "source_sha256": "63895e7b4b60efbfbde7565d9fd1470a6c5400ba16a7ec086029269f06884536",
+      "versions": [
+        {
+          "wff_version": 2,
+          "api_level": 34,
+          "status": "verified_degraded",
+          "reason": "Explicitly authored WFF4 ambient animation timing/interpolation is unavailable in WFF2/3. Active/AOD endpoints are preserved; transition is platform-owned.; Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "COLOR_BRANCHES",
+              "message": "Lowered 88 animated-capable color attributes to 440 static native branches without changing geometry or settings.",
+              "count": 88,
+              "location": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "AMBIENT_TRANSITION_AUTHORED",
+              "message": "Explicitly authored WFF4 ambient animation timing/interpolation is unavailable in WFF2/3. Active/AOD endpoints are preserved; transition is platform-owned.",
+              "count": 2,
+              "location": null
+            },
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 16,
+              "location": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "AUTOSIZE_FALLBACK",
+              "message": "Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+              "count": 240,
+              "location": null
+            }
+          ],
+          "output_sha256": "449d4812fa2174c3fecb4dc7351361e8558682c968f381212eaa111862fb8f65"
+        },
+        {
+          "wff_version": 3,
+          "api_level": 35,
+          "status": "verified_degraded",
+          "reason": "Explicitly authored WFF4 ambient animation timing/interpolation is unavailable in WFF2/3. Active/AOD endpoints are preserved; transition is platform-owned.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "COLOR_BRANCHES",
+              "message": "Lowered 88 animated-capable color attributes to 440 static native branches without changing geometry or settings.",
+              "count": 88,
+              "location": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "AMBIENT_TRANSITION_AUTHORED",
+              "message": "Explicitly authored WFF4 ambient animation timing/interpolation is unavailable in WFF2/3. Active/AOD endpoints are preserved; transition is platform-owned.",
+              "count": 2,
+              "location": null
+            },
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 16,
+              "location": null
+            }
+          ],
+          "output_sha256": "62ac94b8a7df428981703df60fbcd68ce2f7fdf72236c7cfbe1b680a1037242e"
+        },
+        {
+          "wff_version": 4,
+          "api_level": 36,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "63895e7b4b60efbfbde7565d9fd1470a6c5400ba16a7ec086029269f06884536"
+        },
+        {
+          "wff_version": 5,
+          "api_level": 37,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "63895e7b4b60efbfbde7565d9fd1470a6c5400ba16a7ec086029269f06884536"
+        }
+      ]
+    },
+    {
+      "id": "nodal",
+      "source_sha256": "0cd1c3334b9c0bd603287c55aa11573f2819ef9fe093ae09af7f9c8a27cf665b",
+      "versions": [
+        {
+          "wff_version": 2,
+          "api_level": 34,
+          "status": "verified_degraded",
+          "reason": "Explicitly authored WFF4 ambient animation timing/interpolation is unavailable in WFF2/3. Active/AOD endpoints are preserved; transition is platform-owned.; Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+          "diagnostics": [
+            {
+              "severity": "WARNING",
+              "code": "AMBIENT_TRANSITION_AUTHORED",
+              "message": "Explicitly authored WFF4 ambient animation timing/interpolation is unavailable in WFF2/3. Active/AOD endpoints are preserved; transition is platform-owned.",
+              "count": 2,
+              "location": null
+            },
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 16,
+              "location": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "AUTOSIZE_FALLBACK",
+              "message": "Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+              "count": 12,
+              "location": null
+            }
+          ],
+          "output_sha256": "4e4446896ba03300d38717b0e92cf869886e63aaa4c1d72ebf08758ed9674a4d"
+        },
+        {
+          "wff_version": 3,
+          "api_level": 35,
+          "status": "verified_degraded",
+          "reason": "Explicitly authored WFF4 ambient animation timing/interpolation is unavailable in WFF2/3. Active/AOD endpoints are preserved; transition is platform-owned.",
+          "diagnostics": [
+            {
+              "severity": "WARNING",
+              "code": "AMBIENT_TRANSITION_AUTHORED",
+              "message": "Explicitly authored WFF4 ambient animation timing/interpolation is unavailable in WFF2/3. Active/AOD endpoints are preserved; transition is platform-owned.",
+              "count": 2,
+              "location": null
+            },
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 16,
+              "location": null
+            }
+          ],
+          "output_sha256": "bb4fa6f8a86c94d53f32c26cd139dcddb70bbad4228adc50b0fc26cf6c95000a"
+        },
+        {
+          "wff_version": 4,
+          "api_level": 36,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "0cd1c3334b9c0bd603287c55aa11573f2819ef9fe093ae09af7f9c8a27cf665b"
+        },
+        {
+          "wff_version": 5,
+          "api_level": 37,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "0cd1c3334b9c0bd603287c55aa11573f2819ef9fe093ae09af7f9c8a27cf665b"
+        }
+      ]
+    },
+    {
+      "id": "orbit",
+      "source_sha256": "8860ff73d4e0dd5bd612e37ef8701bd0cec9e293fbcecb49e19b8934479f555a",
+      "versions": [
+        {
+          "wff_version": 2,
+          "api_level": 34,
+          "status": "verified_degraded",
+          "reason": "Explicitly authored WFF4 ambient animation timing/interpolation is unavailable in WFF2/3. Active/AOD endpoints are preserved; transition is platform-owned.; Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "EXACT_PROFILE",
+              "message": "Orbit finite: Applied 3 fingerprinted reference rules and 0 expression rules.",
+              "count": 3,
+              "location": null
+            },
+            {
+              "severity": "INFO",
+              "code": "REFERENCE_INLINED",
+              "message": "Inlined 10 reference definitions into 120 expressions using guarded localization/visibility and expansion limits.",
+              "count": 10,
+              "location": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "AMBIENT_TRANSITION_AUTHORED",
+              "message": "Explicitly authored WFF4 ambient animation timing/interpolation is unavailable in WFF2/3. Active/AOD endpoints are preserved; transition is platform-owned.",
+              "count": 2,
+              "location": null
+            },
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 2,
+              "location": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "AUTOSIZE_FALLBACK",
+              "message": "Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+              "count": 32,
+              "location": null
+            }
+          ],
+          "output_sha256": "52a87da2934040cc9e01b07a67d3f231834dd3e76eb958f10a19dd28292233da"
+        },
+        {
+          "wff_version": 3,
+          "api_level": 35,
+          "status": "verified_degraded",
+          "reason": "Explicitly authored WFF4 ambient animation timing/interpolation is unavailable in WFF2/3. Active/AOD endpoints are preserved; transition is platform-owned.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "EXACT_PROFILE",
+              "message": "Orbit finite: Applied 3 fingerprinted reference rules and 0 expression rules.",
+              "count": 3,
+              "location": null
+            },
+            {
+              "severity": "INFO",
+              "code": "REFERENCE_INLINED",
+              "message": "Inlined 10 reference definitions into 120 expressions using guarded localization/visibility and expansion limits.",
+              "count": 10,
+              "location": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "AMBIENT_TRANSITION_AUTHORED",
+              "message": "Explicitly authored WFF4 ambient animation timing/interpolation is unavailable in WFF2/3. Active/AOD endpoints are preserved; transition is platform-owned.",
+              "count": 2,
+              "location": null
+            },
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 2,
+              "location": null
+            }
+          ],
+          "output_sha256": "df9eba68d2d28911b3cff5c4e2337f41b5b5495f6a9671a2fd15b02a89b72e34"
+        },
+        {
+          "wff_version": 4,
+          "api_level": 36,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "8860ff73d4e0dd5bd612e37ef8701bd0cec9e293fbcecb49e19b8934479f555a"
+        },
+        {
+          "wff_version": 5,
+          "api_level": 37,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "8860ff73d4e0dd5bd612e37ef8701bd0cec9e293fbcecb49e19b8934479f555a"
+        }
+      ]
+    },
+    {
+      "id": "overlap",
+      "source_sha256": "1f144c5e43b8fb5e7dcf76b4630a0270134841032824e1ecc9edd561303e3dda",
+      "versions": [
+        {
+          "wff_version": 2,
+          "api_level": 34,
+          "status": "unsupported",
+          "reason": "Reference 'tokyoHour' reads a different timezone (Asia/Tokyo vs device).",
+          "diagnostics": [
+            {
+              "severity": "ERROR",
+              "code": "REFERENCE_LOCALIZATION",
+              "message": "Reference 'tokyoHour' reads a different timezone (Asia/Tokyo vs device).",
+              "count": 1,
+              "location": "WatchFace/Scene/Group[ScheduleMath]/PartDraw/Line"
+            }
+          ]
+        },
+        {
+          "wff_version": 3,
+          "api_level": 35,
+          "status": "unsupported",
+          "reason": "Reference 'tokyoHour' reads a different timezone (Asia/Tokyo vs device).",
+          "diagnostics": [
+            {
+              "severity": "ERROR",
+              "code": "REFERENCE_LOCALIZATION",
+              "message": "Reference 'tokyoHour' reads a different timezone (Asia/Tokyo vs device).",
+              "count": 1,
+              "location": "WatchFace/Scene/Group[ScheduleMath]/PartDraw/Line"
+            }
+          ]
+        },
+        {
+          "wff_version": 4,
+          "api_level": 36,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "1f144c5e43b8fb5e7dcf76b4630a0270134841032824e1ecc9edd561303e3dda"
+        },
+        {
+          "wff_version": 5,
+          "api_level": 37,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "1f144c5e43b8fb5e7dcf76b4630a0270134841032824e1ecc9edd561303e3dda"
+        }
+      ]
+    },
+    {
+      "id": "overtone",
+      "source_sha256": "3a48fcee1895de3fa71dbfa3f7be68ebf35831b0892e3bb964062d6c3f6fe362",
+      "versions": [
+        {
+          "wff_version": 2,
+          "api_level": 34,
+          "status": "unsupported",
+          "reason": "Explicitly authored WFF4 ambient animation timing/interpolation is unavailable in WFF2/3. Active/AOD endpoints are preserved; transition is platform-owned.; Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.; PartDraw blend mode SCREEN requires WFF3; native masks are preserved but other blend modes are not silently dropped.",
+          "diagnostics": [
+            {
+              "severity": "WARNING",
+              "code": "AMBIENT_TRANSITION_AUTHORED",
+              "message": "Explicitly authored WFF4 ambient animation timing/interpolation is unavailable in WFF2/3. Active/AOD endpoints are preserved; transition is platform-owned.",
+              "count": 2,
+              "location": null
+            },
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 1,
+              "location": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "AUTOSIZE_FALLBACK",
+              "message": "Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+              "count": 1,
+              "location": null
+            },
+            {
+              "severity": "ERROR",
+              "code": "UNSUPPORTED_BLEND_MODE",
+              "message": "PartDraw blend mode SCREEN requires WFF3; native masks are preserved but other blend modes are not silently dropped.",
+              "count": 1,
+              "location": "WatchFace/Scene/Group[Active]/Condition/Compare/Group[NormalizedBranch_0001]/Condition/Compare/Group[NormalizedBranch_0002]/PartDraw[Live bright knot 0]"
+            }
+          ]
+        },
+        {
+          "wff_version": 3,
+          "api_level": 35,
+          "status": "verified_degraded",
+          "reason": "Explicitly authored WFF4 ambient animation timing/interpolation is unavailable in WFF2/3. Active/AOD endpoints are preserved; transition is platform-owned.",
+          "diagnostics": [
+            {
+              "severity": "WARNING",
+              "code": "AMBIENT_TRANSITION_AUTHORED",
+              "message": "Explicitly authored WFF4 ambient animation timing/interpolation is unavailable in WFF2/3. Active/AOD endpoints are preserved; transition is platform-owned.",
+              "count": 2,
+              "location": null
+            },
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 1,
+              "location": null
+            }
+          ],
+          "output_sha256": "e1b2c95856cc1abb258f80605d519b726ad3b905c8767107c08ec98e039e8d58"
+        },
+        {
+          "wff_version": 4,
+          "api_level": 36,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "3a48fcee1895de3fa71dbfa3f7be68ebf35831b0892e3bb964062d6c3f6fe362"
+        },
+        {
+          "wff_version": 5,
+          "api_level": 37,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "3a48fcee1895de3fa71dbfa3f7be68ebf35831b0892e3bb964062d6c3f6fe362"
+        }
+      ]
+    },
+    {
+      "id": "passage",
+      "source_sha256": "ccee25be9c35d689ca1015f8c007917ead3808206e73c94221a48ac52539d362",
+      "versions": [
+        {
+          "wff_version": 2,
+          "api_level": 34,
+          "status": "verified_degraded",
+          "reason": "Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 16,
+              "location": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "AUTOSIZE_FALLBACK",
+              "message": "Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+              "count": 12,
+              "location": null
+            }
+          ],
+          "output_sha256": "0163b209ae314afca8f255607c74962379bd5514c1cf8c7c52a1a1f3ef198110"
+        },
+        {
+          "wff_version": 3,
+          "api_level": 35,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 16,
+              "location": null
+            }
+          ],
+          "output_sha256": "f6caede774bf8c27a8da9bcdb10d1b6ed319499bd14102db537ef95d1bf1b4b6"
+        },
+        {
+          "wff_version": 4,
+          "api_level": 36,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "ccee25be9c35d689ca1015f8c007917ead3808206e73c94221a48ac52539d362"
+        },
+        {
+          "wff_version": 5,
+          "api_level": 37,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "ccee25be9c35d689ca1015f8c007917ead3808206e73c94221a48ac52539d362"
+        }
+      ]
+    },
+    {
+      "id": "peek",
+      "source_sha256": "5d86c7328076642abb42e51312b16e2540737bfd11de3393b964c1dfbc0c09ce",
+      "versions": [
+        {
+          "wff_version": 2,
+          "api_level": 34,
+          "status": "verified_degraded",
+          "reason": "Explicitly authored WFF4 ambient animation timing/interpolation is unavailable in WFF2/3. Active/AOD endpoints are preserved; transition is platform-owned.; Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+          "diagnostics": [
+            {
+              "severity": "WARNING",
+              "code": "AMBIENT_TRANSITION_AUTHORED",
+              "message": "Explicitly authored WFF4 ambient animation timing/interpolation is unavailable in WFF2/3. Active/AOD endpoints are preserved; transition is platform-owned.",
+              "count": 2,
+              "location": null
+            },
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 80,
+              "location": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "AUTOSIZE_FALLBACK",
+              "message": "Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+              "count": 240,
+              "location": null
+            }
+          ],
+          "output_sha256": "64b15edd86b11223b4fa1fac69f2d77f20f93d1c8e0cbea38574ad18a98daf81"
+        },
+        {
+          "wff_version": 3,
+          "api_level": 35,
+          "status": "verified_degraded",
+          "reason": "Explicitly authored WFF4 ambient animation timing/interpolation is unavailable in WFF2/3. Active/AOD endpoints are preserved; transition is platform-owned.",
+          "diagnostics": [
+            {
+              "severity": "WARNING",
+              "code": "AMBIENT_TRANSITION_AUTHORED",
+              "message": "Explicitly authored WFF4 ambient animation timing/interpolation is unavailable in WFF2/3. Active/AOD endpoints are preserved; transition is platform-owned.",
+              "count": 2,
+              "location": null
+            },
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 80,
+              "location": null
+            }
+          ],
+          "output_sha256": "271fb71770aef13958fe20207d214c6a38e50a665af8233b48818e04b0f4d7a1"
+        },
+        {
+          "wff_version": 4,
+          "api_level": 36,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "5d86c7328076642abb42e51312b16e2540737bfd11de3393b964c1dfbc0c09ce"
+        },
+        {
+          "wff_version": 5,
+          "api_level": 37,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "5d86c7328076642abb42e51312b16e2540737bfd11de3393b964c1dfbc0c09ce"
+        }
+      ]
+    },
+    {
+      "id": "perch",
+      "source_sha256": "57fad1b654a4504e47f14a732cd4fc29400806cc7c518b82a14b72d587465ffe",
+      "versions": [
+        {
+          "wff_version": 2,
+          "api_level": 34,
+          "status": "verified_degraded",
+          "reason": "Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "COLOR_BRANCHES",
+              "message": "Lowered 622 animated-capable color attributes to 3110 static native branches without changing geometry or settings.",
+              "count": 622,
+              "location": null
+            },
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 3,
+              "location": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "AUTOSIZE_FALLBACK",
+              "message": "Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+              "count": 6,
+              "location": null
+            }
+          ],
+          "output_sha256": "64712d8285c30dcb062a318a434b72f643c13668bff8ef12845c3ec1725db999"
+        },
+        {
+          "wff_version": 3,
+          "api_level": 35,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "COLOR_BRANCHES",
+              "message": "Lowered 622 animated-capable color attributes to 3110 static native branches without changing geometry or settings.",
+              "count": 622,
+              "location": null
+            },
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 3,
+              "location": null
+            }
+          ],
+          "output_sha256": "7784fba118baa8f509bf604a780029ecc1781fe375e778f1fd06f55daa497b8d"
+        },
+        {
+          "wff_version": 4,
+          "api_level": 36,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "57fad1b654a4504e47f14a732cd4fc29400806cc7c518b82a14b72d587465ffe"
+        },
+        {
+          "wff_version": 5,
+          "api_level": 37,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "57fad1b654a4504e47f14a732cd4fc29400806cc7c518b82a14b72d587465ffe"
+        }
+      ]
+    },
+    {
+      "id": "pip",
+      "source_sha256": "a8545edb9cc74888160cb29c7d9bdf9897d8b199a0c41044af21cfb59daf85be",
+      "versions": [
+        {
+          "wff_version": 2,
+          "api_level": 34,
+          "status": "verified_degraded",
+          "reason": "Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "REFERENCE_INLINED",
+              "message": "Inlined 24 reference definitions into 272 expressions using guarded localization/visibility and expansion limits.",
+              "count": 24,
+              "location": null
+            },
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 3,
+              "location": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "AUTOSIZE_FALLBACK",
+              "message": "Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+              "count": 1,
+              "location": null
+            }
+          ],
+          "output_sha256": "282a5765252a16cf56334f4c56afb9030ba33b6c04b00fca055f6e4dca77fff8"
+        },
+        {
+          "wff_version": 3,
+          "api_level": 35,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "REFERENCE_INLINED",
+              "message": "Inlined 24 reference definitions into 272 expressions using guarded localization/visibility and expansion limits.",
+              "count": 24,
+              "location": null
+            },
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 3,
+              "location": null
+            }
+          ],
+          "output_sha256": "f5c4e0ae5902035a76544c0adffe5a69a2363e2d4b4b7e08a0870377e8cc3211"
+        },
+        {
+          "wff_version": 4,
+          "api_level": 36,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "a8545edb9cc74888160cb29c7d9bdf9897d8b199a0c41044af21cfb59daf85be"
+        },
+        {
+          "wff_version": 5,
+          "api_level": 37,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "a8545edb9cc74888160cb29c7d9bdf9897d8b199a0c41044af21cfb59daf85be"
+        }
+      ]
+    },
+    {
+      "id": "pleat",
+      "source_sha256": "20f6ec794bee13e5ced4fb42aee6ad43562d8409cf903d8f8e90592120cb8b66",
+      "versions": [
+        {
+          "wff_version": 2,
+          "api_level": 34,
+          "status": "verified_degraded",
+          "reason": "Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "COLOR_BRANCHES",
+              "message": "Lowered 118 animated-capable color attributes to 660 static native branches without changing geometry or settings.",
+              "count": 118,
+              "location": null
+            },
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 10,
+              "location": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "AUTOSIZE_FALLBACK",
+              "message": "Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+              "count": 60,
+              "location": null
+            }
+          ],
+          "output_sha256": "e2fd559891bba70d3165218740155c885c2d719058d6a8320058b4b5fa24eb78"
+        },
+        {
+          "wff_version": 3,
+          "api_level": 35,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "COLOR_BRANCHES",
+              "message": "Lowered 118 animated-capable color attributes to 660 static native branches without changing geometry or settings.",
+              "count": 118,
+              "location": null
+            },
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 10,
+              "location": null
+            }
+          ],
+          "output_sha256": "519359d17330020f540293f78d46f3e520ca5229385430251c817e32282c4b87"
+        },
+        {
+          "wff_version": 4,
+          "api_level": 36,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "20f6ec794bee13e5ced4fb42aee6ad43562d8409cf903d8f8e90592120cb8b66"
+        },
+        {
+          "wff_version": 5,
+          "api_level": 37,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "20f6ec794bee13e5ced4fb42aee6ad43562d8409cf903d8f8e90592120cb8b66"
+        }
+      ]
+    },
+    {
+      "id": "pli",
+      "source_sha256": "53f9151e4eaf4cf15dd7e75ec78aad0f81753c977ef0ad4fbd46a80c44a4499b",
+      "versions": [
+        {
+          "wff_version": 2,
+          "api_level": 34,
+          "status": "verified_degraded",
+          "reason": "Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 18,
+              "location": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "AUTOSIZE_FALLBACK",
+              "message": "Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+              "count": 16,
+              "location": null
+            }
+          ],
+          "output_sha256": "b9ff68158aa3538f6be327aa5d30e8df1adebc75ce5ccec85a55f9a08becb553"
+        },
+        {
+          "wff_version": 3,
+          "api_level": 35,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 18,
+              "location": null
+            }
+          ],
+          "output_sha256": "87fdb5207acec8197bb571313b814f64ae45f3820adb1e4706c0276ac25072f1"
+        },
+        {
+          "wff_version": 4,
+          "api_level": 36,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "53f9151e4eaf4cf15dd7e75ec78aad0f81753c977ef0ad4fbd46a80c44a4499b"
+        },
+        {
+          "wff_version": 5,
+          "api_level": 37,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "53f9151e4eaf4cf15dd7e75ec78aad0f81753c977ef0ad4fbd46a80c44a4499b"
+        }
+      ]
+    },
+    {
+      "id": "pluck",
+      "source_sha256": "cf74eb2b5e5dfdf9526dac0623d57d1abe065313dbcdb4faba267aebd6657155",
+      "versions": [
+        {
+          "wff_version": 2,
+          "api_level": 34,
+          "status": "unsupported",
+          "reason": "Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.; Lowered XML exceeds 33554432 bytes",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "REFERENCE_INLINED",
+              "message": "Inlined 450 reference definitions into 2370 expressions using guarded localization/visibility and expansion limits.",
+              "count": 450,
+              "location": null
+            },
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 3,
+              "location": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "AUTOSIZE_FALLBACK",
+              "message": "Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+              "count": 2,
+              "location": null
+            },
+            {
+              "severity": "ERROR",
+              "code": "OUTPUT_LIMIT",
+              "message": "Lowered XML exceeds 33554432 bytes",
+              "count": 1,
+              "location": null
+            }
+          ]
+        },
+        {
+          "wff_version": 3,
+          "api_level": 35,
+          "status": "unsupported",
+          "reason": "Lowered XML exceeds 33554432 bytes",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "REFERENCE_INLINED",
+              "message": "Inlined 450 reference definitions into 2370 expressions using guarded localization/visibility and expansion limits.",
+              "count": 450,
+              "location": null
+            },
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 3,
+              "location": null
+            },
+            {
+              "severity": "ERROR",
+              "code": "OUTPUT_LIMIT",
+              "message": "Lowered XML exceeds 33554432 bytes",
+              "count": 1,
+              "location": null
+            }
+          ]
+        },
+        {
+          "wff_version": 4,
+          "api_level": 36,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "cf74eb2b5e5dfdf9526dac0623d57d1abe065313dbcdb4faba267aebd6657155"
+        },
+        {
+          "wff_version": 5,
+          "api_level": 37,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "cf74eb2b5e5dfdf9526dac0623d57d1abe065313dbcdb4faba267aebd6657155"
+        }
+      ]
+    },
+    {
+      "id": "poise",
+      "source_sha256": "b1e55b3803534186f237e86c9be24c69a8ae22384479c7d63c56cd383add5607",
+      "versions": [
+        {
+          "wff_version": 2,
+          "api_level": 34,
+          "status": "unsupported",
+          "reason": "Inlining 'lhink38' would exceed 262144 characters in one expression; a bounded compatibility profile is required.",
+          "diagnostics": [
+            {
+              "severity": "ERROR",
+              "code": "REFERENCE_EXPANSION_LIMIT",
+              "message": "Inlining 'lhink38' would exceed 262144 characters in one expression; a bounded compatibility profile is required.",
+              "count": 1,
+              "location": "WatchFace/Scene/Group[LiveMath]/PartDraw[lhk]/Line"
+            }
+          ]
+        },
+        {
+          "wff_version": 3,
+          "api_level": 35,
+          "status": "unsupported",
+          "reason": "Inlining 'lhink38' would exceed 262144 characters in one expression; a bounded compatibility profile is required.",
+          "diagnostics": [
+            {
+              "severity": "ERROR",
+              "code": "REFERENCE_EXPANSION_LIMIT",
+              "message": "Inlining 'lhink38' would exceed 262144 characters in one expression; a bounded compatibility profile is required.",
+              "count": 1,
+              "location": "WatchFace/Scene/Group[LiveMath]/PartDraw[lhk]/Line"
+            }
+          ]
+        },
+        {
+          "wff_version": 4,
+          "api_level": 36,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "b1e55b3803534186f237e86c9be24c69a8ae22384479c7d63c56cd383add5607"
+        },
+        {
+          "wff_version": 5,
+          "api_level": 37,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "b1e55b3803534186f237e86c9be24c69a8ae22384479c7d63c56cd383add5607"
+        }
+      ]
+    },
+    {
+      "id": "raster",
+      "source_sha256": "e4cb3e4794b1719eeb960d1cf4275847e1a7faa32884b9c0f939cd84e49c053d",
+      "versions": [
+        {
+          "wff_version": 2,
+          "api_level": 34,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 8,
+              "location": null
+            }
+          ],
+          "output_sha256": "c153c537f19de75c44a6bcf14e0b693b7f6aee5b9d5ffdc37c7a2c4ce13a1f73"
+        },
+        {
+          "wff_version": 3,
+          "api_level": 35,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 8,
+              "location": null
+            }
+          ],
+          "output_sha256": "c153c537f19de75c44a6bcf14e0b693b7f6aee5b9d5ffdc37c7a2c4ce13a1f73"
+        },
+        {
+          "wff_version": 4,
+          "api_level": 36,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "e4cb3e4794b1719eeb960d1cf4275847e1a7faa32884b9c0f939cd84e49c053d"
+        },
+        {
+          "wff_version": 5,
+          "api_level": 37,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "e4cb3e4794b1719eeb960d1cf4275847e1a7faa32884b9c0f939cd84e49c053d"
+        }
+      ]
+    },
+    {
+      "id": "runway",
+      "source_sha256": "94af0d52566bc763841558a093c339e93926f94d5669eaec9c3a10801b8ee25c",
+      "versions": [
+        {
+          "wff_version": 2,
+          "api_level": 34,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 3,
+              "location": null
+            }
+          ],
+          "output_sha256": "9a5b182ecf3828760e0a2215c2272877ab89836e4762b755f89e2a8fdd3e1126"
+        },
+        {
+          "wff_version": 3,
+          "api_level": 35,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 3,
+              "location": null
+            }
+          ],
+          "output_sha256": "9a5b182ecf3828760e0a2215c2272877ab89836e4762b755f89e2a8fdd3e1126"
+        },
+        {
+          "wff_version": 4,
+          "api_level": 36,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "94af0d52566bc763841558a093c339e93926f94d5669eaec9c3a10801b8ee25c"
+        },
+        {
+          "wff_version": 5,
+          "api_level": 37,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "94af0d52566bc763841558a093c339e93926f94d5669eaec9c3a10801b8ee25c"
+        }
+      ]
+    },
+    {
+      "id": "shear",
+      "source_sha256": "1601a4c3d9e28503b95da789d0838c018aadecc245d61cd0858a1aa9620124ea",
+      "versions": [
+        {
+          "wff_version": 2,
+          "api_level": 34,
+          "status": "verified_degraded",
+          "reason": "Explicitly authored WFF4 ambient animation timing/interpolation is unavailable in WFF2/3. Active/AOD endpoints are preserved; transition is platform-owned.; Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "COLOR_BRANCHES",
+              "message": "Lowered 267 animated-capable color attributes to 1290 static native branches without changing geometry or settings.",
+              "count": 267,
+              "location": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "AMBIENT_TRANSITION_AUTHORED",
+              "message": "Explicitly authored WFF4 ambient animation timing/interpolation is unavailable in WFF2/3. Active/AOD endpoints are preserved; transition is platform-owned.",
+              "count": 18,
+              "location": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "AUTOSIZE_FALLBACK",
+              "message": "Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+              "count": 114,
+              "location": null
+            }
+          ],
+          "output_sha256": "d1bbf090bf7ba386dd07c00bb163fdd4d19bb86fede354ecf6727b43f7d0f509"
+        },
+        {
+          "wff_version": 3,
+          "api_level": 35,
+          "status": "verified_degraded",
+          "reason": "Explicitly authored WFF4 ambient animation timing/interpolation is unavailable in WFF2/3. Active/AOD endpoints are preserved; transition is platform-owned.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "COLOR_BRANCHES",
+              "message": "Lowered 267 animated-capable color attributes to 1290 static native branches without changing geometry or settings.",
+              "count": 267,
+              "location": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "AMBIENT_TRANSITION_AUTHORED",
+              "message": "Explicitly authored WFF4 ambient animation timing/interpolation is unavailable in WFF2/3. Active/AOD endpoints are preserved; transition is platform-owned.",
+              "count": 18,
+              "location": null
+            }
+          ],
+          "output_sha256": "f7dbcee4fd7865baeb415e022b8ac126282a656cfd2b1c5622e255abdfac06db"
+        },
+        {
+          "wff_version": 4,
+          "api_level": 36,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "1601a4c3d9e28503b95da789d0838c018aadecc245d61cd0858a1aa9620124ea"
+        },
+        {
+          "wff_version": 5,
+          "api_level": 37,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "1601a4c3d9e28503b95da789d0838c018aadecc245d61cd0858a1aa9620124ea"
+        }
+      ]
+    },
+    {
+      "id": "skyfold",
+      "source_sha256": "cad57d00fee9f2ac86e96a86d504ea617eaa63b7126bbb19939c76f5a75ea559",
+      "versions": [
+        {
+          "wff_version": 2,
+          "api_level": 34,
+          "status": "verified_degraded",
+          "reason": "Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 3,
+              "location": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "AUTOSIZE_FALLBACK",
+              "message": "Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+              "count": 25,
+              "location": null
+            }
+          ],
+          "output_sha256": "6971c92ee7b0d61be6cf19c91239cb5c1bedc6c963cf7cf690c59ecfc04c6d23"
+        },
+        {
+          "wff_version": 3,
+          "api_level": 35,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 3,
+              "location": null
+            }
+          ],
+          "output_sha256": "171dabb3b21c94062f4dd620ee7009a3d95c419383f64024a0201a0b74e196dc"
+        },
+        {
+          "wff_version": 4,
+          "api_level": 36,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "cad57d00fee9f2ac86e96a86d504ea617eaa63b7126bbb19939c76f5a75ea559"
+        },
+        {
+          "wff_version": 5,
+          "api_level": 37,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "cad57d00fee9f2ac86e96a86d504ea617eaa63b7126bbb19939c76f5a75ea559"
+        }
+      ]
+    },
+    {
+      "id": "sling",
+      "source_sha256": "f4f391cf1534a7d30909142ea36e7a5f2a5d89bcbe8f019eb50a0e3e883eeae2",
+      "versions": [
+        {
+          "wff_version": 2,
+          "api_level": 34,
+          "status": "verified_degraded",
+          "reason": "Explicitly authored WFF4 ambient animation timing/interpolation is unavailable in WFF2/3. Active/AOD endpoints are preserved; transition is platform-owned.; Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "EXACT_PROFILE",
+              "message": "Sling finite: Applied 6 fingerprinted reference rules and 0 expression rules.",
+              "count": 6,
+              "location": null
+            },
+            {
+              "severity": "INFO",
+              "code": "REFERENCE_INLINED",
+              "message": "Inlined 26 reference definitions into 363 expressions using guarded localization/visibility and expansion limits.",
+              "count": 26,
+              "location": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "AMBIENT_TRANSITION_AUTHORED",
+              "message": "Explicitly authored WFF4 ambient animation timing/interpolation is unavailable in WFF2/3. Active/AOD endpoints are preserved; transition is platform-owned.",
+              "count": 2,
+              "location": null
+            },
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 2,
+              "location": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "AUTOSIZE_FALLBACK",
+              "message": "Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+              "count": 19,
+              "location": null
+            }
+          ],
+          "output_sha256": "53aa1f99a5ff93b0ba0c61527cfee690f7e29f5d386e0c3e62fe8c8ce230d58f"
+        },
+        {
+          "wff_version": 3,
+          "api_level": 35,
+          "status": "verified_degraded",
+          "reason": "Explicitly authored WFF4 ambient animation timing/interpolation is unavailable in WFF2/3. Active/AOD endpoints are preserved; transition is platform-owned.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "EXACT_PROFILE",
+              "message": "Sling finite: Applied 6 fingerprinted reference rules and 0 expression rules.",
+              "count": 6,
+              "location": null
+            },
+            {
+              "severity": "INFO",
+              "code": "REFERENCE_INLINED",
+              "message": "Inlined 26 reference definitions into 363 expressions using guarded localization/visibility and expansion limits.",
+              "count": 26,
+              "location": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "AMBIENT_TRANSITION_AUTHORED",
+              "message": "Explicitly authored WFF4 ambient animation timing/interpolation is unavailable in WFF2/3. Active/AOD endpoints are preserved; transition is platform-owned.",
+              "count": 2,
+              "location": null
+            },
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 2,
+              "location": null
+            }
+          ],
+          "output_sha256": "4ae5895779ff16d9c1bbc3f635d39ce2f0f32691eb2ce680dfa5c791ddf309ff"
+        },
+        {
+          "wff_version": 4,
+          "api_level": 36,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "f4f391cf1534a7d30909142ea36e7a5f2a5d89bcbe8f019eb50a0e3e883eeae2"
+        },
+        {
+          "wff_version": 5,
+          "api_level": 37,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "f4f391cf1534a7d30909142ea36e7a5f2a5d89bcbe8f019eb50a0e3e883eeae2"
+        }
+      ]
+    },
+    {
+      "id": "sunshift",
+      "source_sha256": "07542a0e83c9c20fcf4122597dcca8d46f54686979b72a09215a6533eb7a6a46",
+      "versions": [
+        {
+          "wff_version": 2,
+          "api_level": 34,
+          "status": "unsupported",
+          "reason": "Reference 'sun_londonday' reads a different timezone (Europe/London vs device).",
+          "diagnostics": [
+            {
+              "severity": "ERROR",
+              "code": "REFERENCE_LOCALIZATION",
+              "message": "Reference 'sun_londonday' reads a different timezone (Europe/London vs device).",
+              "count": 1,
+              "location": "WatchFace/Scene/Group[SolarZoneSelection]/PartDraw/Line"
+            }
+          ]
+        },
+        {
+          "wff_version": 3,
+          "api_level": 35,
+          "status": "unsupported",
+          "reason": "Reference 'sun_londonday' reads a different timezone (Europe/London vs device).",
+          "diagnostics": [
+            {
+              "severity": "ERROR",
+              "code": "REFERENCE_LOCALIZATION",
+              "message": "Reference 'sun_londonday' reads a different timezone (Europe/London vs device).",
+              "count": 1,
+              "location": "WatchFace/Scene/Group[SolarZoneSelection]/PartDraw/Line"
+            }
+          ]
+        },
+        {
+          "wff_version": 4,
+          "api_level": 36,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "07542a0e83c9c20fcf4122597dcca8d46f54686979b72a09215a6533eb7a6a46"
+        },
+        {
+          "wff_version": 5,
+          "api_level": 37,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "07542a0e83c9c20fcf4122597dcca8d46f54686979b72a09215a6533eb7a6a46"
+        }
+      ]
+    },
+    {
+      "id": "turnpoint",
+      "source_sha256": "245930bdd25951093d3d55bff3d83d29b4847d0197c79f3eacba028ad86eb691",
+      "versions": [
+        {
+          "wff_version": 2,
+          "api_level": 34,
+          "status": "verified_degraded",
+          "reason": "Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "COLOR_BRANCHES",
+              "message": "Lowered 744 animated-capable color attributes to 1488 static native branches without changing geometry or settings.",
+              "count": 744,
+              "location": null
+            },
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 15,
+              "location": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "AUTOSIZE_FALLBACK",
+              "message": "Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+              "count": 122,
+              "location": null
+            }
+          ],
+          "output_sha256": "5266d003a47c7df79c47e92d255368fb56f03b06880759af7428ce508fd12a8b"
+        },
+        {
+          "wff_version": 3,
+          "api_level": 35,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "COLOR_BRANCHES",
+              "message": "Lowered 744 animated-capable color attributes to 1488 static native branches without changing geometry or settings.",
+              "count": 744,
+              "location": null
+            },
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 15,
+              "location": null
+            }
+          ],
+          "output_sha256": "64ce198b2f62691f98cd679e2775ea233283e1333452df4f4e14fd4b0cfcfc51"
+        },
+        {
+          "wff_version": 4,
+          "api_level": 36,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "245930bdd25951093d3d55bff3d83d29b4847d0197c79f3eacba028ad86eb691"
+        },
+        {
+          "wff_version": 5,
+          "api_level": 37,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "245930bdd25951093d3d55bff3d83d29b4847d0197c79f3eacba028ad86eb691"
+        }
+      ]
+    },
+    {
+      "id": "verge",
+      "source_sha256": "babfd7f18821f9fa18057ac105aec387a86ef6bd6c1b01a371319c01df5ec10e",
+      "versions": [
+        {
+          "wff_version": 2,
+          "api_level": 34,
+          "status": "verified_degraded",
+          "reason": "Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "REFERENCE_INLINED",
+              "message": "Inlined 8 reference definitions into 81 expressions using guarded localization/visibility and expansion limits.",
+              "count": 8,
+              "location": null
+            },
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 3,
+              "location": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "AUTOSIZE_FALLBACK",
+              "message": "Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+              "count": 2,
+              "location": null
+            }
+          ],
+          "output_sha256": "cb9f11138587ba6bd193e667ee4fd2722e0dc5293fd2c12d5c61445bd17ee2e0"
+        },
+        {
+          "wff_version": 3,
+          "api_level": 35,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "REFERENCE_INLINED",
+              "message": "Inlined 8 reference definitions into 81 expressions using guarded localization/visibility and expansion limits.",
+              "count": 8,
+              "location": null
+            },
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 3,
+              "location": null
+            }
+          ],
+          "output_sha256": "bc4648dfc2fd5b928e2dca9ad02b618ebba9415597249dee7cb77c9d12c827df"
+        },
+        {
+          "wff_version": 4,
+          "api_level": 36,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "babfd7f18821f9fa18057ac105aec387a86ef6bd6c1b01a371319c01df5ec10e"
+        },
+        {
+          "wff_version": 5,
+          "api_level": 37,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "babfd7f18821f9fa18057ac105aec387a86ef6bd6c1b01a371319c01df5ec10e"
+        }
+      ]
+    },
+    {
+      "id": "vernier",
+      "source_sha256": "db0f54837caceb2a7fd3eb9824b0d67c07fd874406da7e64f3c3365b77fe8cbd",
+      "versions": [
+        {
+          "wff_version": 2,
+          "api_level": 34,
+          "status": "verified_degraded",
+          "reason": "Explicitly authored WFF4 ambient animation timing/interpolation is unavailable in WFF2/3. Active/AOD endpoints are preserved; transition is platform-owned.; Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+          "diagnostics": [
+            {
+              "severity": "WARNING",
+              "code": "AMBIENT_TRANSITION_AUTHORED",
+              "message": "Explicitly authored WFF4 ambient animation timing/interpolation is unavailable in WFF2/3. Active/AOD endpoints are preserved; transition is platform-owned.",
+              "count": 2,
+              "location": null
+            },
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 80,
+              "location": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "AUTOSIZE_FALLBACK",
+              "message": "Target has no native text autosizing. Original font size is preserved, with ellipsis for overlong labels/provider strings; long strings may truncate.",
+              "count": 240,
+              "location": null
+            }
+          ],
+          "output_sha256": "f5c7c300fdcc1bc504bf50ace51c1a64cb7abc271180a401bf75114590a25356"
+        },
+        {
+          "wff_version": 3,
+          "api_level": 35,
+          "status": "verified_degraded",
+          "reason": "Explicitly authored WFF4 ambient animation timing/interpolation is unavailable in WFF2/3. Active/AOD endpoints are preserved; transition is platform-owned.",
+          "diagnostics": [
+            {
+              "severity": "WARNING",
+              "code": "AMBIENT_TRANSITION_AUTHORED",
+              "message": "Explicitly authored WFF4 ambient animation timing/interpolation is unavailable in WFF2/3. Active/AOD endpoints are preserved; transition is platform-owned.",
+              "count": 2,
+              "location": null
+            },
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 80,
+              "location": null
+            }
+          ],
+          "output_sha256": "9c9282ba4c35de4980717442f33a1b39c58d0f4b4d0dd3fc266447f1731f82eb"
+        },
+        {
+          "wff_version": 4,
+          "api_level": 36,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "db0f54837caceb2a7fd3eb9824b0d67c07fd874406da7e64f3c3365b77fe8cbd"
+        },
+        {
+          "wff_version": 5,
+          "api_level": 37,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "db0f54837caceb2a7fd3eb9824b0d67c07fd874406da7e64f3c3365b77fe8cbd"
+        }
+      ]
+    }
+  ]
+}

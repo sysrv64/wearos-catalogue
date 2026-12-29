@@ -1,0 +1,26 @@
+{
+  "settings": [
+    {
+      "id": "palette",
+      "options": [
+        [
+          "violet",
+          "Violet dusk",
+          70
+        ],
+        [
+          "forest",
+          "Forest dawn",
+          -60
+        ]
+      ],
+      "mode": "branch",
+      "filter_art": true,
+      "custom_mode": false
+    }
+  ],
+  "roles": [],
+  "independent": false,
+  "role_labels": [],
+  "native_presets": []
+}

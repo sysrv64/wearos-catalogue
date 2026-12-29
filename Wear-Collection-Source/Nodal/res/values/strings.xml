@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="app_name">Nodal</string>
+  <string name="field_color">Field colour</string>
+  <string name="field_color_original">Original spectrum</string>
+  <string name="field_color_ice">Ice blue</string>
+  <string name="field_color_amber">Amber</string>
+  <string name="density">Particle field</string>
+  <string name="density_full">Full field</string>
+  <string name="density_quiet">Quiet field</string>
+  <string name="density_none">Digits only</string>
+  <string name="tracer">Seconds tracer</string>
+  <string name="tracer_on">On</string>
+  <string name="tracer_off">Off</string>
+  <string name="hour_effect">Hour change</string>
+  <string name="hour_effect_on">Particle rosette</string>
+  <string name="hour_effect_off">Instant change</string>
+  <string name="data_top">Upper data</string>
+  <string name="data_bottom">Lower data</string>
+  <string name="field_motion">Field motion</string>
+  <string name="field_motion_live">Rotating</string>
+  <string name="field_motion_still">Stationary</string>
+  <string name="palette_extra_field_color_orchid">Orchid field</string>
+  <string name="palette_extra_field_color_copper">Copper field</string>
+</resources>

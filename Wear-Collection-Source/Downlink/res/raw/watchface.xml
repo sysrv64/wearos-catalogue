@@ -1,0 +1,3846 @@
+<?xml version='1.0' encoding='utf-8'?>
+<WatchFace width="480" height="480">
+  <Metadata key="CLOCK_TYPE" value="DIGITAL" />
+  <Metadata key="PREVIEW_TIME" value="10:09:05" />
+  <UserConfigurations>
+    <ListConfiguration id="phosphor" displayName="setting_phosphor" defaultValue="original">
+      <ListOption id="original" displayName="phosphor_original" />
+      <ListOption id="amber" displayName="phosphor_amber" />
+      <ListOption id="ice" displayName="phosphor_ice" />
+      <ListOption id="amethyst" displayName="palette_extra_phosphor_amethyst" />
+      <ListOption id="copper" displayName="palette_extra_phosphor_copper" />
+    </ListConfiguration>
+    <ListConfiguration id="orbit" displayName="setting_orbit" defaultValue="live">
+      <ListOption id="live" displayName="orbit_live" />
+      <ListOption id="still" displayName="orbit_still" />
+    </ListConfiguration>
+    <ListConfiguration id="globe" displayName="setting_globe" defaultValue="live">
+      <ListOption id="live" displayName="globe_live" />
+      <ListOption id="still" displayName="globe_still" />
+      <ListOption id="hidden" displayName="globe_hidden" />
+    </ListConfiguration>
+    <ListConfiguration id="status" displayName="setting_status" defaultValue="calendar">
+      <ListOption id="calendar" displayName="status_calendar" />
+      <ListOption id="battery" displayName="status_battery" />
+      <ListOption id="none" displayName="status_none" />
+    </ListConfiguration>
+    <ListConfiguration id="metric_icon" displayName="setting_metric_icon" defaultValue="provider">
+      <ListOption id="provider" displayName="metric_icon_provider" />
+      <ListOption id="generic" displayName="metric_icon_generic" />
+      <ListOption id="hidden" displayName="metric_icon_hidden" />
+    </ListConfiguration>
+  </UserConfigurations>
+  <Scene backgroundColor="#000000">
+    <Group name="Active" x="0" y="0" width="480" height="480" alpha="255">
+      <Variant mode="AMBIENT" target="alpha" value="0" />
+      <PartImage x="0" y="0" width="480" height="480">
+        <Image resource="sky" />
+      </PartImage>
+      <Condition>
+        <Expressions>
+          <Expression name="v0">[CONFIGURATION.globe] == "live"</Expression>
+          <Expression name="v1">[CONFIGURATION.globe] == "still"</Expression>
+        </Expressions>
+        <Compare expression="v0">
+          <Condition>
+            <Expressions>
+              <Expression name="v0">floor([SECOND] * 24 / 60) == 0</Expression>
+              <Expression name="v1">floor([SECOND] * 24 / 60) == 1</Expression>
+              <Expression name="v2">floor([SECOND] * 24 / 60) == 2</Expression>
+              <Expression name="v3">floor([SECOND] * 24 / 60) == 3</Expression>
+              <Expression name="v4">floor([SECOND] * 24 / 60) == 4</Expression>
+              <Expression name="v5">floor([SECOND] * 24 / 60) == 5</Expression>
+              <Expression name="v6">floor([SECOND] * 24 / 60) == 6</Expression>
+              <Expression name="v7">floor([SECOND] * 24 / 60) == 7</Expression>
+              <Expression name="v8">floor([SECOND] * 24 / 60) == 8</Expression>
+              <Expression name="v9">floor([SECOND] * 24 / 60) == 9</Expression>
+              <Expression name="v10">floor([SECOND] * 24 / 60) == 10</Expression>
+              <Expression name="v11">floor([SECOND] * 24 / 60) == 11</Expression>
+              <Expression name="v12">floor([SECOND] * 24 / 60) == 12</Expression>
+              <Expression name="v13">floor([SECOND] * 24 / 60) == 13</Expression>
+              <Expression name="v14">floor([SECOND] * 24 / 60) == 14</Expression>
+              <Expression name="v15">floor([SECOND] * 24 / 60) == 15</Expression>
+              <Expression name="v16">floor([SECOND] * 24 / 60) == 16</Expression>
+              <Expression name="v17">floor([SECOND] * 24 / 60) == 17</Expression>
+              <Expression name="v18">floor([SECOND] * 24 / 60) == 18</Expression>
+              <Expression name="v19">floor([SECOND] * 24 / 60) == 19</Expression>
+              <Expression name="v20">floor([SECOND] * 24 / 60) == 20</Expression>
+              <Expression name="v21">floor([SECOND] * 24 / 60) == 21</Expression>
+              <Expression name="v22">floor([SECOND] * 24 / 60) == 22</Expression>
+              <Expression name="v23">floor([SECOND] * 24 / 60) == 23</Expression>
+            </Expressions>
+            <Compare expression="v0">
+              <PartImage x="0" y="320" width="480" height="160">
+                <Image resource="globe_00" />
+              </PartImage>
+            </Compare>
+            <Compare expression="v1">
+              <PartImage x="0" y="320" width="480" height="160">
+                <Image resource="globe_01" />
+              </PartImage>
+            </Compare>
+            <Compare expression="v2">
+              <PartImage x="0" y="320" width="480" height="160">
+                <Image resource="globe_02" />
+              </PartImage>
+            </Compare>
+            <Compare expression="v3">
+              <PartImage x="0" y="320" width="480" height="160">
+                <Image resource="globe_03" />
+              </PartImage>
+            </Compare>
+            <Compare expression="v4">
+              <PartImage x="0" y="320" width="480" height="160">
+                <Image resource="globe_04" />
+              </PartImage>
+            </Compare>
+            <Compare expression="v5">
+              <PartImage x="0" y="320" width="480" height="160">
+                <Image resource="globe_05" />
+              </PartImage>
+            </Compare>
+            <Compare expression="v6">
+              <PartImage x="0" y="320" width="480" height="160">
+                <Image resource="globe_06" />
+              </PartImage>
+            </Compare>
+            <Compare expression="v7">
+              <PartImage x="0" y="320" width="480" height="160">
+                <Image resource="globe_07" />
+              </PartImage>
+            </Compare>
+            <Compare expression="v8">
+              <PartImage x="0" y="320" width="480" height="160">
+                <Image resource="globe_08" />
+              </PartImage>
+            </Compare>
+            <Compare expression="v9">
+              <PartImage x="0" y="320" width="480" height="160">
+                <Image resource="globe_09" />
+              </PartImage>
+            </Compare>
+            <Compare expression="v10">
+              <PartImage x="0" y="320" width="480" height="160">
+                <Image resource="globe_10" />
+              </PartImage>
+            </Compare>
+            <Compare expression="v11">
+              <PartImage x="0" y="320" width="480" height="160">
+                <Image resource="globe_11" />
+              </PartImage>
+            </Compare>
+            <Compare expression="v12">
+              <PartImage x="0" y="320" width="480" height="160">
+                <Image resource="globe_12" />
+              </PartImage>
+            </Compare>
+            <Compare expression="v13">
+              <PartImage x="0" y="320" width="480" height="160">
+                <Image resource="globe_13" />
+              </PartImage>
+            </Compare>
+            <Compare expression="v14">
+              <PartImage x="0" y="320" width="480" height="160">
+                <Image resource="globe_14" />
+              </PartImage>
+            </Compare>
+            <Compare expression="v15">
+              <PartImage x="0" y="320" width="480" height="160">
+                <Image resource="globe_15" />
+              </PartImage>
+            </Compare>
+            <Compare expression="v16">
+              <PartImage x="0" y="320" width="480" height="160">
+                <Image resource="globe_16" />
+              </PartImage>
+            </Compare>
+            <Compare expression="v17">
+              <PartImage x="0" y="320" width="480" height="160">
+                <Image resource="globe_17" />
+              </PartImage>
+            </Compare>
+            <Compare expression="v18">
+              <PartImage x="0" y="320" width="480" height="160">
+                <Image resource="globe_18" />
+              </PartImage>
+            </Compare>
+            <Compare expression="v19">
+              <PartImage x="0" y="320" width="480" height="160">
+                <Image resource="globe_19" />
+              </PartImage>
+            </Compare>
+            <Compare expression="v20">
+              <PartImage x="0" y="320" width="480" height="160">
+                <Image resource="globe_20" />
+              </PartImage>
+            </Compare>
+            <Compare expression="v21">
+              <PartImage x="0" y="320" width="480" height="160">
+                <Image resource="globe_21" />
+              </PartImage>
+            </Compare>
+            <Compare expression="v22">
+              <PartImage x="0" y="320" width="480" height="160">
+                <Image resource="globe_22" />
+              </PartImage>
+            </Compare>
+            <Compare expression="v23">
+              <PartImage x="0" y="320" width="480" height="160">
+                <Image resource="globe_23" />
+              </PartImage>
+            </Compare>
+          </Condition>
+        </Compare>
+        <Compare expression="v1">
+          <PartImage x="0" y="320" width="480" height="160">
+            <Image resource="globe_02" />
+          </PartImage>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="v0">[CONFIGURATION.orbit] == "live"</Expression>
+          <Expression name="v1">[CONFIGURATION.orbit] == "still"</Expression>
+        </Expressions>
+        <Compare expression="v0">
+          <PartAnimatedImage x="0" y="0" width="480" height="158">
+            <SequenceImages frameRate="4" thumbnail="orbit_009">
+              <Image resource="orbit_000" />
+              <Image resource="orbit_001" />
+              <Image resource="orbit_002" />
+              <Image resource="orbit_003" />
+              <Image resource="orbit_004" />
+              <Image resource="orbit_005" />
+              <Image resource="orbit_006" />
+              <Image resource="orbit_007" />
+              <Image resource="orbit_008" />
+              <Image resource="orbit_009" />
+              <Image resource="orbit_010" />
+              <Image resource="orbit_011" />
+              <Image resource="orbit_012" />
+              <Image resource="orbit_013" />
+              <Image resource="orbit_014" />
+              <Image resource="orbit_015" />
+              <Image resource="orbit_016" />
+              <Image resource="orbit_017" />
+              <Image resource="orbit_018" />
+              <Image resource="orbit_019" />
+              <Image resource="orbit_020" />
+              <Image resource="orbit_021" />
+              <Image resource="orbit_022" />
+              <Image resource="orbit_023" />
+              <Image resource="orbit_024" />
+              <Image resource="orbit_025" />
+              <Image resource="orbit_026" />
+              <Image resource="orbit_027" />
+              <Image resource="orbit_028" />
+              <Image resource="orbit_029" />
+              <Image resource="orbit_030" />
+              <Image resource="orbit_031" />
+              <Image resource="orbit_032" />
+              <Image resource="orbit_033" />
+              <Image resource="orbit_034" />
+              <Image resource="orbit_035" />
+              <Image resource="orbit_036" />
+              <Image resource="orbit_037" />
+              <Image resource="orbit_038" />
+              <Image resource="orbit_039" />
+              <Image resource="orbit_040" />
+              <Image resource="orbit_041" />
+              <Image resource="orbit_042" />
+              <Image resource="orbit_043" />
+              <Image resource="orbit_044" />
+              <Image resource="orbit_045" />
+              <Image resource="orbit_046" />
+              <Image resource="orbit_047" />
+              <Image resource="orbit_048" />
+              <Image resource="orbit_049" />
+              <Image resource="orbit_050" />
+              <Image resource="orbit_051" />
+              <Image resource="orbit_052" />
+              <Image resource="orbit_053" />
+              <Image resource="orbit_054" />
+              <Image resource="orbit_055" />
+              <Image resource="orbit_056" />
+              <Image resource="orbit_057" />
+              <Image resource="orbit_058" />
+              <Image resource="orbit_059" />
+              <Image resource="orbit_060" />
+              <Image resource="orbit_061" />
+              <Image resource="orbit_062" />
+              <Image resource="orbit_063" />
+              <Image resource="orbit_064" />
+              <Image resource="orbit_065" />
+              <Image resource="orbit_066" />
+              <Image resource="orbit_067" />
+              <Image resource="orbit_068" />
+              <Image resource="orbit_069" />
+              <Image resource="orbit_070" />
+              <Image resource="orbit_071" />
+              <Image resource="orbit_072" />
+              <Image resource="orbit_073" />
+              <Image resource="orbit_074" />
+              <Image resource="orbit_075" />
+              <Image resource="orbit_076" />
+              <Image resource="orbit_077" />
+              <Image resource="orbit_078" />
+              <Image resource="orbit_079" />
+              <Image resource="orbit_080" />
+              <Image resource="orbit_081" />
+              <Image resource="orbit_082" />
+              <Image resource="orbit_083" />
+              <Image resource="orbit_084" />
+              <Image resource="orbit_085" />
+              <Image resource="orbit_086" />
+              <Image resource="orbit_087" />
+              <Image resource="orbit_088" />
+              <Image resource="orbit_089" />
+              <Image resource="orbit_090" />
+              <Image resource="orbit_091" />
+              <Image resource="orbit_092" />
+              <Image resource="orbit_093" />
+              <Image resource="orbit_094" />
+              <Image resource="orbit_095" />
+            </SequenceImages>
+            <AnimationController play="ON_VISIBLE" repeat="TRUE" resumePlayBack="TRUE" />
+          </PartAnimatedImage>
+        </Compare>
+        <Compare expression="v1">
+          <PartImage x="0" y="0" width="480" height="158">
+            <Image resource="orbit_009" />
+          </PartImage>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="v0">[CONFIGURATION.phosphor] == "original"</Expression>
+          <Expression name="v1">[CONFIGURATION.phosphor] == "amber"</Expression>
+          <Expression name="v2">[CONFIGURATION.phosphor] == "ice"</Expression>
+          <Expression name="v0_x_amethyst">[CONFIGURATION.phosphor] == "amethyst"</Expression>
+          <Expression name="v0_x_copper">[CONFIGURATION.phosphor] == "copper"</Expression>
+        </Expressions>
+        <Compare expression="v0">
+          <Group name="NormalizedBranch_0001" x="0" y="0" width="480" height="480">
+            <Condition>
+              <Expressions>
+                <Expression name="v0">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 0</Expression>
+                <Expression name="v1">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 1</Expression>
+                <Expression name="v2">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 2</Expression>
+                <Expression name="v3">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 3</Expression>
+                <Expression name="v4">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 4</Expression>
+                <Expression name="v5">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 5</Expression>
+                <Expression name="v6">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 6</Expression>
+                <Expression name="v7">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 7</Expression>
+                <Expression name="v8">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 8</Expression>
+                <Expression name="v9">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 9</Expression>
+              </Expressions>
+              <Compare expression="v0">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="digit_0" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v1">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="digit_1" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v2">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="digit_2" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v3">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="digit_3" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v4">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="digit_4" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v5">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="digit_5" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v6">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="digit_6" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v7">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="digit_7" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v8">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="digit_8" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v9">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="digit_9" />
+                </PartImage>
+              </Compare>
+            </Condition>
+            <Condition>
+              <Expressions>
+                <Expression name="v0">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 0</Expression>
+                <Expression name="v1">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 1</Expression>
+                <Expression name="v2">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 2</Expression>
+                <Expression name="v3">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 3</Expression>
+                <Expression name="v4">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 4</Expression>
+                <Expression name="v5">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 5</Expression>
+                <Expression name="v6">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 6</Expression>
+                <Expression name="v7">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 7</Expression>
+                <Expression name="v8">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 8</Expression>
+                <Expression name="v9">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 9</Expression>
+              </Expressions>
+              <Compare expression="v0">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="digit_0" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v1">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="digit_1" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v2">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="digit_2" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v3">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="digit_3" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v4">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="digit_4" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v5">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="digit_5" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v6">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="digit_6" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v7">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="digit_7" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v8">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="digit_8" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v9">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="digit_9" />
+                </PartImage>
+              </Compare>
+            </Condition>
+            <Condition>
+              <Expressions>
+                <Expression name="v0">(floor([MINUTE] / 10)) == 0</Expression>
+                <Expression name="v1">(floor([MINUTE] / 10)) == 1</Expression>
+                <Expression name="v2">(floor([MINUTE] / 10)) == 2</Expression>
+                <Expression name="v3">(floor([MINUTE] / 10)) == 3</Expression>
+                <Expression name="v4">(floor([MINUTE] / 10)) == 4</Expression>
+                <Expression name="v5">(floor([MINUTE] / 10)) == 5</Expression>
+                <Expression name="v6">(floor([MINUTE] / 10)) == 6</Expression>
+                <Expression name="v7">(floor([MINUTE] / 10)) == 7</Expression>
+                <Expression name="v8">(floor([MINUTE] / 10)) == 8</Expression>
+                <Expression name="v9">(floor([MINUTE] / 10)) == 9</Expression>
+              </Expressions>
+              <Compare expression="v0">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="digit_0" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v1">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="digit_1" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v2">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="digit_2" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v3">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="digit_3" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v4">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="digit_4" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v5">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="digit_5" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v6">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="digit_6" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v7">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="digit_7" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v8">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="digit_8" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v9">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="digit_9" />
+                </PartImage>
+              </Compare>
+            </Condition>
+            <Condition>
+              <Expressions>
+                <Expression name="v0">([MINUTE] % 10) == 0</Expression>
+                <Expression name="v1">([MINUTE] % 10) == 1</Expression>
+                <Expression name="v2">([MINUTE] % 10) == 2</Expression>
+                <Expression name="v3">([MINUTE] % 10) == 3</Expression>
+                <Expression name="v4">([MINUTE] % 10) == 4</Expression>
+                <Expression name="v5">([MINUTE] % 10) == 5</Expression>
+                <Expression name="v6">([MINUTE] % 10) == 6</Expression>
+                <Expression name="v7">([MINUTE] % 10) == 7</Expression>
+                <Expression name="v8">([MINUTE] % 10) == 8</Expression>
+                <Expression name="v9">([MINUTE] % 10) == 9</Expression>
+              </Expressions>
+              <Compare expression="v0">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="digit_0" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v1">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="digit_1" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v2">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="digit_2" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v3">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="digit_3" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v4">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="digit_4" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v5">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="digit_5" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v6">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="digit_6" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v7">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="digit_7" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v8">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="digit_8" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v9">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="digit_9" />
+                </PartImage>
+              </Compare>
+            </Condition>
+            <PartImage x="220" y="170" width="40" height="90">
+              <Image resource="colon_active" />
+            </PartImage>
+          </Group>
+        </Compare>
+        <Compare expression="v1">
+          <Group name="NormalizedBranch_0002" x="0" y="0" width="480" height="480">
+            <Condition>
+              <Expressions>
+                <Expression name="v0">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 0</Expression>
+                <Expression name="v1">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 1</Expression>
+                <Expression name="v2">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 2</Expression>
+                <Expression name="v3">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 3</Expression>
+                <Expression name="v4">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 4</Expression>
+                <Expression name="v5">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 5</Expression>
+                <Expression name="v6">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 6</Expression>
+                <Expression name="v7">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 7</Expression>
+                <Expression name="v8">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 8</Expression>
+                <Expression name="v9">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 9</Expression>
+              </Expressions>
+              <Compare expression="v0">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="digit_0_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v1">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="digit_1_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v2">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="digit_2_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v3">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="digit_3_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v4">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="digit_4_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v5">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="digit_5_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v6">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="digit_6_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v7">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="digit_7_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v8">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="digit_8_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v9">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="digit_9_amber" />
+                </PartImage>
+              </Compare>
+            </Condition>
+            <Condition>
+              <Expressions>
+                <Expression name="v0">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 0</Expression>
+                <Expression name="v1">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 1</Expression>
+                <Expression name="v2">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 2</Expression>
+                <Expression name="v3">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 3</Expression>
+                <Expression name="v4">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 4</Expression>
+                <Expression name="v5">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 5</Expression>
+                <Expression name="v6">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 6</Expression>
+                <Expression name="v7">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 7</Expression>
+                <Expression name="v8">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 8</Expression>
+                <Expression name="v9">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 9</Expression>
+              </Expressions>
+              <Compare expression="v0">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="digit_0_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v1">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="digit_1_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v2">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="digit_2_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v3">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="digit_3_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v4">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="digit_4_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v5">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="digit_5_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v6">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="digit_6_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v7">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="digit_7_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v8">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="digit_8_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v9">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="digit_9_amber" />
+                </PartImage>
+              </Compare>
+            </Condition>
+            <Condition>
+              <Expressions>
+                <Expression name="v0">(floor([MINUTE] / 10)) == 0</Expression>
+                <Expression name="v1">(floor([MINUTE] / 10)) == 1</Expression>
+                <Expression name="v2">(floor([MINUTE] / 10)) == 2</Expression>
+                <Expression name="v3">(floor([MINUTE] / 10)) == 3</Expression>
+                <Expression name="v4">(floor([MINUTE] / 10)) == 4</Expression>
+                <Expression name="v5">(floor([MINUTE] / 10)) == 5</Expression>
+                <Expression name="v6">(floor([MINUTE] / 10)) == 6</Expression>
+                <Expression name="v7">(floor([MINUTE] / 10)) == 7</Expression>
+                <Expression name="v8">(floor([MINUTE] / 10)) == 8</Expression>
+                <Expression name="v9">(floor([MINUTE] / 10)) == 9</Expression>
+              </Expressions>
+              <Compare expression="v0">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="digit_0_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v1">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="digit_1_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v2">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="digit_2_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v3">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="digit_3_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v4">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="digit_4_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v5">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="digit_5_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v6">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="digit_6_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v7">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="digit_7_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v8">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="digit_8_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v9">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="digit_9_amber" />
+                </PartImage>
+              </Compare>
+            </Condition>
+            <Condition>
+              <Expressions>
+                <Expression name="v0">([MINUTE] % 10) == 0</Expression>
+                <Expression name="v1">([MINUTE] % 10) == 1</Expression>
+                <Expression name="v2">([MINUTE] % 10) == 2</Expression>
+                <Expression name="v3">([MINUTE] % 10) == 3</Expression>
+                <Expression name="v4">([MINUTE] % 10) == 4</Expression>
+                <Expression name="v5">([MINUTE] % 10) == 5</Expression>
+                <Expression name="v6">([MINUTE] % 10) == 6</Expression>
+                <Expression name="v7">([MINUTE] % 10) == 7</Expression>
+                <Expression name="v8">([MINUTE] % 10) == 8</Expression>
+                <Expression name="v9">([MINUTE] % 10) == 9</Expression>
+              </Expressions>
+              <Compare expression="v0">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="digit_0_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v1">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="digit_1_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v2">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="digit_2_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v3">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="digit_3_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v4">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="digit_4_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v5">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="digit_5_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v6">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="digit_6_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v7">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="digit_7_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v8">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="digit_8_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v9">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="digit_9_amber" />
+                </PartImage>
+              </Compare>
+            </Condition>
+            <PartImage x="220" y="170" width="40" height="90">
+              <Image resource="colon_active" />
+            </PartImage>
+          </Group>
+        </Compare>
+        <Compare expression="v2">
+          <Group name="NormalizedBranch_0003" x="0" y="0" width="480" height="480">
+            <Condition>
+              <Expressions>
+                <Expression name="v0">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 0</Expression>
+                <Expression name="v1">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 1</Expression>
+                <Expression name="v2">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 2</Expression>
+                <Expression name="v3">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 3</Expression>
+                <Expression name="v4">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 4</Expression>
+                <Expression name="v5">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 5</Expression>
+                <Expression name="v6">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 6</Expression>
+                <Expression name="v7">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 7</Expression>
+                <Expression name="v8">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 8</Expression>
+                <Expression name="v9">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 9</Expression>
+              </Expressions>
+              <Compare expression="v0">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="digit_0_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v1">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="digit_1_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v2">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="digit_2_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v3">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="digit_3_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v4">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="digit_4_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v5">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="digit_5_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v6">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="digit_6_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v7">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="digit_7_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v8">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="digit_8_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v9">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="digit_9_ice" />
+                </PartImage>
+              </Compare>
+            </Condition>
+            <Condition>
+              <Expressions>
+                <Expression name="v0">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 0</Expression>
+                <Expression name="v1">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 1</Expression>
+                <Expression name="v2">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 2</Expression>
+                <Expression name="v3">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 3</Expression>
+                <Expression name="v4">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 4</Expression>
+                <Expression name="v5">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 5</Expression>
+                <Expression name="v6">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 6</Expression>
+                <Expression name="v7">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 7</Expression>
+                <Expression name="v8">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 8</Expression>
+                <Expression name="v9">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 9</Expression>
+              </Expressions>
+              <Compare expression="v0">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="digit_0_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v1">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="digit_1_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v2">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="digit_2_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v3">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="digit_3_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v4">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="digit_4_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v5">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="digit_5_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v6">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="digit_6_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v7">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="digit_7_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v8">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="digit_8_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v9">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="digit_9_ice" />
+                </PartImage>
+              </Compare>
+            </Condition>
+            <Condition>
+              <Expressions>
+                <Expression name="v0">(floor([MINUTE] / 10)) == 0</Expression>
+                <Expression name="v1">(floor([MINUTE] / 10)) == 1</Expression>
+                <Expression name="v2">(floor([MINUTE] / 10)) == 2</Expression>
+                <Expression name="v3">(floor([MINUTE] / 10)) == 3</Expression>
+                <Expression name="v4">(floor([MINUTE] / 10)) == 4</Expression>
+                <Expression name="v5">(floor([MINUTE] / 10)) == 5</Expression>
+                <Expression name="v6">(floor([MINUTE] / 10)) == 6</Expression>
+                <Expression name="v7">(floor([MINUTE] / 10)) == 7</Expression>
+                <Expression name="v8">(floor([MINUTE] / 10)) == 8</Expression>
+                <Expression name="v9">(floor([MINUTE] / 10)) == 9</Expression>
+              </Expressions>
+              <Compare expression="v0">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="digit_0_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v1">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="digit_1_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v2">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="digit_2_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v3">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="digit_3_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v4">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="digit_4_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v5">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="digit_5_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v6">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="digit_6_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v7">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="digit_7_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v8">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="digit_8_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v9">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="digit_9_ice" />
+                </PartImage>
+              </Compare>
+            </Condition>
+            <Condition>
+              <Expressions>
+                <Expression name="v0">([MINUTE] % 10) == 0</Expression>
+                <Expression name="v1">([MINUTE] % 10) == 1</Expression>
+                <Expression name="v2">([MINUTE] % 10) == 2</Expression>
+                <Expression name="v3">([MINUTE] % 10) == 3</Expression>
+                <Expression name="v4">([MINUTE] % 10) == 4</Expression>
+                <Expression name="v5">([MINUTE] % 10) == 5</Expression>
+                <Expression name="v6">([MINUTE] % 10) == 6</Expression>
+                <Expression name="v7">([MINUTE] % 10) == 7</Expression>
+                <Expression name="v8">([MINUTE] % 10) == 8</Expression>
+                <Expression name="v9">([MINUTE] % 10) == 9</Expression>
+              </Expressions>
+              <Compare expression="v0">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="digit_0_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v1">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="digit_1_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v2">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="digit_2_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v3">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="digit_3_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v4">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="digit_4_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v5">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="digit_5_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v6">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="digit_6_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v7">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="digit_7_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v8">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="digit_8_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v9">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="digit_9_ice" />
+                </PartImage>
+              </Compare>
+            </Condition>
+            <PartImage x="220" y="170" width="40" height="90">
+              <Image resource="colon_active" />
+            </PartImage>
+          </Group>
+        </Compare>
+        <Compare expression="v0_x_amethyst">
+          <Group name="NormalizedBranch_0001_amethyst" x="0" y="0" width="480" height="480">
+            <Condition>
+              <Expressions>
+                <Expression name="v0">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 0</Expression>
+                <Expression name="v1">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 1</Expression>
+                <Expression name="v2">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 2</Expression>
+                <Expression name="v3">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 3</Expression>
+                <Expression name="v4">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 4</Expression>
+                <Expression name="v5">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 5</Expression>
+                <Expression name="v6">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 6</Expression>
+                <Expression name="v7">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 7</Expression>
+                <Expression name="v8">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 8</Expression>
+                <Expression name="v9">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 9</Expression>
+              </Expressions>
+              <Compare expression="v0">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="digit_0" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v1">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="digit_1" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v2">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="digit_2" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v3">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="digit_3" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v4">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="digit_4" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v5">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="digit_5" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v6">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="digit_6" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v7">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="digit_7" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v8">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="digit_8" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v9">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="digit_9" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+            </Condition>
+            <Condition>
+              <Expressions>
+                <Expression name="v0">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 0</Expression>
+                <Expression name="v1">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 1</Expression>
+                <Expression name="v2">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 2</Expression>
+                <Expression name="v3">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 3</Expression>
+                <Expression name="v4">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 4</Expression>
+                <Expression name="v5">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 5</Expression>
+                <Expression name="v6">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 6</Expression>
+                <Expression name="v7">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 7</Expression>
+                <Expression name="v8">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 8</Expression>
+                <Expression name="v9">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 9</Expression>
+              </Expressions>
+              <Compare expression="v0">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="digit_0" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v1">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="digit_1" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v2">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="digit_2" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v3">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="digit_3" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v4">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="digit_4" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v5">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="digit_5" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v6">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="digit_6" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v7">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="digit_7" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v8">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="digit_8" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v9">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="digit_9" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+            </Condition>
+            <Condition>
+              <Expressions>
+                <Expression name="v0">(floor([MINUTE] / 10)) == 0</Expression>
+                <Expression name="v1">(floor([MINUTE] / 10)) == 1</Expression>
+                <Expression name="v2">(floor([MINUTE] / 10)) == 2</Expression>
+                <Expression name="v3">(floor([MINUTE] / 10)) == 3</Expression>
+                <Expression name="v4">(floor([MINUTE] / 10)) == 4</Expression>
+                <Expression name="v5">(floor([MINUTE] / 10)) == 5</Expression>
+                <Expression name="v6">(floor([MINUTE] / 10)) == 6</Expression>
+                <Expression name="v7">(floor([MINUTE] / 10)) == 7</Expression>
+                <Expression name="v8">(floor([MINUTE] / 10)) == 8</Expression>
+                <Expression name="v9">(floor([MINUTE] / 10)) == 9</Expression>
+              </Expressions>
+              <Compare expression="v0">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="digit_0" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v1">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="digit_1" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v2">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="digit_2" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v3">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="digit_3" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v4">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="digit_4" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v5">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="digit_5" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v6">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="digit_6" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v7">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="digit_7" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v8">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="digit_8" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v9">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="digit_9" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+            </Condition>
+            <Condition>
+              <Expressions>
+                <Expression name="v0">([MINUTE] % 10) == 0</Expression>
+                <Expression name="v1">([MINUTE] % 10) == 1</Expression>
+                <Expression name="v2">([MINUTE] % 10) == 2</Expression>
+                <Expression name="v3">([MINUTE] % 10) == 3</Expression>
+                <Expression name="v4">([MINUTE] % 10) == 4</Expression>
+                <Expression name="v5">([MINUTE] % 10) == 5</Expression>
+                <Expression name="v6">([MINUTE] % 10) == 6</Expression>
+                <Expression name="v7">([MINUTE] % 10) == 7</Expression>
+                <Expression name="v8">([MINUTE] % 10) == 8</Expression>
+                <Expression name="v9">([MINUTE] % 10) == 9</Expression>
+              </Expressions>
+              <Compare expression="v0">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="digit_0" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v1">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="digit_1" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v2">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="digit_2" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v3">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="digit_3" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v4">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="digit_4" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v5">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="digit_5" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v6">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="digit_6" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v7">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="digit_7" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v8">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="digit_8" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v9">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="digit_9" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+            </Condition>
+            <PartImage x="220" y="170" width="40" height="90">
+              <Image resource="colon_active" />
+              <ImageFilters>
+                <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+              </ImageFilters>
+            </PartImage>
+          </Group>
+        </Compare>
+        <Compare expression="v0_x_copper">
+          <Group name="NormalizedBranch_0001_copper" x="0" y="0" width="480" height="480">
+            <Condition>
+              <Expressions>
+                <Expression name="v0">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 0</Expression>
+                <Expression name="v1">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 1</Expression>
+                <Expression name="v2">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 2</Expression>
+                <Expression name="v3">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 3</Expression>
+                <Expression name="v4">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 4</Expression>
+                <Expression name="v5">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 5</Expression>
+                <Expression name="v6">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 6</Expression>
+                <Expression name="v7">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 7</Expression>
+                <Expression name="v8">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 8</Expression>
+                <Expression name="v9">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 9</Expression>
+              </Expressions>
+              <Compare expression="v0">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="digit_0" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v1">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="digit_1" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v2">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="digit_2" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v3">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="digit_3" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v4">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="digit_4" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v5">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="digit_5" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v6">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="digit_6" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v7">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="digit_7" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v8">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="digit_8" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v9">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="digit_9" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+            </Condition>
+            <Condition>
+              <Expressions>
+                <Expression name="v0">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 0</Expression>
+                <Expression name="v1">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 1</Expression>
+                <Expression name="v2">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 2</Expression>
+                <Expression name="v3">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 3</Expression>
+                <Expression name="v4">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 4</Expression>
+                <Expression name="v5">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 5</Expression>
+                <Expression name="v6">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 6</Expression>
+                <Expression name="v7">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 7</Expression>
+                <Expression name="v8">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 8</Expression>
+                <Expression name="v9">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 9</Expression>
+              </Expressions>
+              <Compare expression="v0">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="digit_0" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v1">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="digit_1" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v2">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="digit_2" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v3">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="digit_3" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v4">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="digit_4" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v5">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="digit_5" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v6">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="digit_6" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v7">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="digit_7" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v8">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="digit_8" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v9">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="digit_9" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+            </Condition>
+            <Condition>
+              <Expressions>
+                <Expression name="v0">(floor([MINUTE] / 10)) == 0</Expression>
+                <Expression name="v1">(floor([MINUTE] / 10)) == 1</Expression>
+                <Expression name="v2">(floor([MINUTE] / 10)) == 2</Expression>
+                <Expression name="v3">(floor([MINUTE] / 10)) == 3</Expression>
+                <Expression name="v4">(floor([MINUTE] / 10)) == 4</Expression>
+                <Expression name="v5">(floor([MINUTE] / 10)) == 5</Expression>
+                <Expression name="v6">(floor([MINUTE] / 10)) == 6</Expression>
+                <Expression name="v7">(floor([MINUTE] / 10)) == 7</Expression>
+                <Expression name="v8">(floor([MINUTE] / 10)) == 8</Expression>
+                <Expression name="v9">(floor([MINUTE] / 10)) == 9</Expression>
+              </Expressions>
+              <Compare expression="v0">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="digit_0" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v1">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="digit_1" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v2">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="digit_2" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v3">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="digit_3" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v4">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="digit_4" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v5">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="digit_5" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v6">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="digit_6" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v7">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="digit_7" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v8">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="digit_8" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v9">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="digit_9" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+            </Condition>
+            <Condition>
+              <Expressions>
+                <Expression name="v0">([MINUTE] % 10) == 0</Expression>
+                <Expression name="v1">([MINUTE] % 10) == 1</Expression>
+                <Expression name="v2">([MINUTE] % 10) == 2</Expression>
+                <Expression name="v3">([MINUTE] % 10) == 3</Expression>
+                <Expression name="v4">([MINUTE] % 10) == 4</Expression>
+                <Expression name="v5">([MINUTE] % 10) == 5</Expression>
+                <Expression name="v6">([MINUTE] % 10) == 6</Expression>
+                <Expression name="v7">([MINUTE] % 10) == 7</Expression>
+                <Expression name="v8">([MINUTE] % 10) == 8</Expression>
+                <Expression name="v9">([MINUTE] % 10) == 9</Expression>
+              </Expressions>
+              <Compare expression="v0">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="digit_0" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v1">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="digit_1" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v2">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="digit_2" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v3">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="digit_3" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v4">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="digit_4" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v5">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="digit_5" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v6">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="digit_6" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v7">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="digit_7" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v8">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="digit_8" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v9">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="digit_9" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+            </Condition>
+            <PartImage x="220" y="170" width="40" height="90">
+              <Image resource="colon_active" />
+              <ImageFilters>
+                <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+              </ImageFilters>
+            </PartImage>
+          </Group>
+        </Compare>
+      </Condition>
+    </Group>
+    <Group name="Ambient" x="0" y="0" width="480" height="480" alpha="0">
+      <Variant mode="AMBIENT" target="alpha" value="255" />
+      <Condition>
+        <Expressions>
+          <Expression name="v0">[CONFIGURATION.globe] != "hidden"</Expression>
+          <Expression name="v1">[CONFIGURATION.globe] == "hidden"</Expression>
+        </Expressions>
+        <Compare expression="v0">
+          <PartImage x="0" y="0" width="480" height="480">
+            <Image resource="aod_art" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v1">
+          <PartImage x="0" y="0" width="480" height="320">
+            <Image resource="aod_art_noglobe" />
+          </PartImage>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="v0">[CONFIGURATION.phosphor] == "original"</Expression>
+          <Expression name="v1">[CONFIGURATION.phosphor] == "amber"</Expression>
+          <Expression name="v2">[CONFIGURATION.phosphor] == "ice"</Expression>
+          <Expression name="v0_x_amethyst">[CONFIGURATION.phosphor] == "amethyst"</Expression>
+          <Expression name="v0_x_copper">[CONFIGURATION.phosphor] == "copper"</Expression>
+        </Expressions>
+        <Compare expression="v0">
+          <Group name="NormalizedBranch_0004" x="0" y="0" width="480" height="480">
+            <Condition>
+              <Expressions>
+                <Expression name="v0">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 0</Expression>
+                <Expression name="v1">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 1</Expression>
+                <Expression name="v2">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 2</Expression>
+                <Expression name="v3">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 3</Expression>
+                <Expression name="v4">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 4</Expression>
+                <Expression name="v5">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 5</Expression>
+                <Expression name="v6">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 6</Expression>
+                <Expression name="v7">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 7</Expression>
+                <Expression name="v8">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 8</Expression>
+                <Expression name="v9">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 9</Expression>
+              </Expressions>
+              <Compare expression="v0">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="night_0" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v1">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="night_1" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v2">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="night_2" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v3">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="night_3" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v4">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="night_4" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v5">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="night_5" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v6">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="night_6" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v7">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="night_7" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v8">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="night_8" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v9">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="night_9" />
+                </PartImage>
+              </Compare>
+            </Condition>
+            <Condition>
+              <Expressions>
+                <Expression name="v0">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 0</Expression>
+                <Expression name="v1">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 1</Expression>
+                <Expression name="v2">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 2</Expression>
+                <Expression name="v3">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 3</Expression>
+                <Expression name="v4">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 4</Expression>
+                <Expression name="v5">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 5</Expression>
+                <Expression name="v6">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 6</Expression>
+                <Expression name="v7">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 7</Expression>
+                <Expression name="v8">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 8</Expression>
+                <Expression name="v9">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 9</Expression>
+              </Expressions>
+              <Compare expression="v0">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="night_0" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v1">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="night_1" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v2">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="night_2" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v3">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="night_3" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v4">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="night_4" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v5">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="night_5" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v6">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="night_6" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v7">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="night_7" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v8">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="night_8" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v9">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="night_9" />
+                </PartImage>
+              </Compare>
+            </Condition>
+            <Condition>
+              <Expressions>
+                <Expression name="v0">(floor([MINUTE] / 10)) == 0</Expression>
+                <Expression name="v1">(floor([MINUTE] / 10)) == 1</Expression>
+                <Expression name="v2">(floor([MINUTE] / 10)) == 2</Expression>
+                <Expression name="v3">(floor([MINUTE] / 10)) == 3</Expression>
+                <Expression name="v4">(floor([MINUTE] / 10)) == 4</Expression>
+                <Expression name="v5">(floor([MINUTE] / 10)) == 5</Expression>
+                <Expression name="v6">(floor([MINUTE] / 10)) == 6</Expression>
+                <Expression name="v7">(floor([MINUTE] / 10)) == 7</Expression>
+                <Expression name="v8">(floor([MINUTE] / 10)) == 8</Expression>
+                <Expression name="v9">(floor([MINUTE] / 10)) == 9</Expression>
+              </Expressions>
+              <Compare expression="v0">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="night_0" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v1">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="night_1" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v2">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="night_2" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v3">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="night_3" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v4">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="night_4" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v5">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="night_5" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v6">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="night_6" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v7">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="night_7" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v8">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="night_8" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v9">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="night_9" />
+                </PartImage>
+              </Compare>
+            </Condition>
+            <Condition>
+              <Expressions>
+                <Expression name="v0">([MINUTE] % 10) == 0</Expression>
+                <Expression name="v1">([MINUTE] % 10) == 1</Expression>
+                <Expression name="v2">([MINUTE] % 10) == 2</Expression>
+                <Expression name="v3">([MINUTE] % 10) == 3</Expression>
+                <Expression name="v4">([MINUTE] % 10) == 4</Expression>
+                <Expression name="v5">([MINUTE] % 10) == 5</Expression>
+                <Expression name="v6">([MINUTE] % 10) == 6</Expression>
+                <Expression name="v7">([MINUTE] % 10) == 7</Expression>
+                <Expression name="v8">([MINUTE] % 10) == 8</Expression>
+                <Expression name="v9">([MINUTE] % 10) == 9</Expression>
+              </Expressions>
+              <Compare expression="v0">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="night_0" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v1">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="night_1" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v2">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="night_2" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v3">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="night_3" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v4">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="night_4" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v5">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="night_5" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v6">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="night_6" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v7">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="night_7" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v8">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="night_8" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v9">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="night_9" />
+                </PartImage>
+              </Compare>
+            </Condition>
+            <PartImage x="220" y="170" width="40" height="90">
+              <Image resource="colon_night" />
+            </PartImage>
+          </Group>
+        </Compare>
+        <Compare expression="v1">
+          <Group name="NormalizedBranch_0005" x="0" y="0" width="480" height="480">
+            <Condition>
+              <Expressions>
+                <Expression name="v0">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 0</Expression>
+                <Expression name="v1">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 1</Expression>
+                <Expression name="v2">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 2</Expression>
+                <Expression name="v3">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 3</Expression>
+                <Expression name="v4">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 4</Expression>
+                <Expression name="v5">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 5</Expression>
+                <Expression name="v6">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 6</Expression>
+                <Expression name="v7">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 7</Expression>
+                <Expression name="v8">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 8</Expression>
+                <Expression name="v9">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 9</Expression>
+              </Expressions>
+              <Compare expression="v0">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="night_0_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v1">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="night_1_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v2">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="night_2_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v3">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="night_3_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v4">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="night_4_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v5">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="night_5_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v6">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="night_6_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v7">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="night_7_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v8">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="night_8_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v9">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="night_9_amber" />
+                </PartImage>
+              </Compare>
+            </Condition>
+            <Condition>
+              <Expressions>
+                <Expression name="v0">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 0</Expression>
+                <Expression name="v1">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 1</Expression>
+                <Expression name="v2">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 2</Expression>
+                <Expression name="v3">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 3</Expression>
+                <Expression name="v4">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 4</Expression>
+                <Expression name="v5">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 5</Expression>
+                <Expression name="v6">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 6</Expression>
+                <Expression name="v7">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 7</Expression>
+                <Expression name="v8">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 8</Expression>
+                <Expression name="v9">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 9</Expression>
+              </Expressions>
+              <Compare expression="v0">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="night_0_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v1">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="night_1_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v2">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="night_2_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v3">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="night_3_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v4">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="night_4_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v5">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="night_5_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v6">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="night_6_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v7">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="night_7_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v8">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="night_8_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v9">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="night_9_amber" />
+                </PartImage>
+              </Compare>
+            </Condition>
+            <Condition>
+              <Expressions>
+                <Expression name="v0">(floor([MINUTE] / 10)) == 0</Expression>
+                <Expression name="v1">(floor([MINUTE] / 10)) == 1</Expression>
+                <Expression name="v2">(floor([MINUTE] / 10)) == 2</Expression>
+                <Expression name="v3">(floor([MINUTE] / 10)) == 3</Expression>
+                <Expression name="v4">(floor([MINUTE] / 10)) == 4</Expression>
+                <Expression name="v5">(floor([MINUTE] / 10)) == 5</Expression>
+                <Expression name="v6">(floor([MINUTE] / 10)) == 6</Expression>
+                <Expression name="v7">(floor([MINUTE] / 10)) == 7</Expression>
+                <Expression name="v8">(floor([MINUTE] / 10)) == 8</Expression>
+                <Expression name="v9">(floor([MINUTE] / 10)) == 9</Expression>
+              </Expressions>
+              <Compare expression="v0">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="night_0_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v1">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="night_1_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v2">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="night_2_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v3">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="night_3_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v4">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="night_4_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v5">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="night_5_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v6">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="night_6_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v7">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="night_7_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v8">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="night_8_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v9">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="night_9_amber" />
+                </PartImage>
+              </Compare>
+            </Condition>
+            <Condition>
+              <Expressions>
+                <Expression name="v0">([MINUTE] % 10) == 0</Expression>
+                <Expression name="v1">([MINUTE] % 10) == 1</Expression>
+                <Expression name="v2">([MINUTE] % 10) == 2</Expression>
+                <Expression name="v3">([MINUTE] % 10) == 3</Expression>
+                <Expression name="v4">([MINUTE] % 10) == 4</Expression>
+                <Expression name="v5">([MINUTE] % 10) == 5</Expression>
+                <Expression name="v6">([MINUTE] % 10) == 6</Expression>
+                <Expression name="v7">([MINUTE] % 10) == 7</Expression>
+                <Expression name="v8">([MINUTE] % 10) == 8</Expression>
+                <Expression name="v9">([MINUTE] % 10) == 9</Expression>
+              </Expressions>
+              <Compare expression="v0">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="night_0_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v1">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="night_1_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v2">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="night_2_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v3">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="night_3_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v4">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="night_4_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v5">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="night_5_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v6">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="night_6_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v7">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="night_7_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v8">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="night_8_amber" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v9">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="night_9_amber" />
+                </PartImage>
+              </Compare>
+            </Condition>
+            <PartImage x="220" y="170" width="40" height="90">
+              <Image resource="colon_night_amber" />
+            </PartImage>
+          </Group>
+        </Compare>
+        <Compare expression="v2">
+          <Group name="NormalizedBranch_0006" x="0" y="0" width="480" height="480">
+            <Condition>
+              <Expressions>
+                <Expression name="v0">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 0</Expression>
+                <Expression name="v1">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 1</Expression>
+                <Expression name="v2">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 2</Expression>
+                <Expression name="v3">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 3</Expression>
+                <Expression name="v4">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 4</Expression>
+                <Expression name="v5">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 5</Expression>
+                <Expression name="v6">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 6</Expression>
+                <Expression name="v7">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 7</Expression>
+                <Expression name="v8">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 8</Expression>
+                <Expression name="v9">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 9</Expression>
+              </Expressions>
+              <Compare expression="v0">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="night_0_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v1">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="night_1_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v2">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="night_2_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v3">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="night_3_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v4">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="night_4_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v5">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="night_5_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v6">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="night_6_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v7">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="night_7_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v8">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="night_8_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v9">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="night_9_ice" />
+                </PartImage>
+              </Compare>
+            </Condition>
+            <Condition>
+              <Expressions>
+                <Expression name="v0">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 0</Expression>
+                <Expression name="v1">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 1</Expression>
+                <Expression name="v2">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 2</Expression>
+                <Expression name="v3">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 3</Expression>
+                <Expression name="v4">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 4</Expression>
+                <Expression name="v5">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 5</Expression>
+                <Expression name="v6">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 6</Expression>
+                <Expression name="v7">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 7</Expression>
+                <Expression name="v8">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 8</Expression>
+                <Expression name="v9">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 9</Expression>
+              </Expressions>
+              <Compare expression="v0">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="night_0_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v1">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="night_1_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v2">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="night_2_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v3">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="night_3_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v4">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="night_4_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v5">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="night_5_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v6">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="night_6_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v7">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="night_7_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v8">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="night_8_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v9">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="night_9_ice" />
+                </PartImage>
+              </Compare>
+            </Condition>
+            <Condition>
+              <Expressions>
+                <Expression name="v0">(floor([MINUTE] / 10)) == 0</Expression>
+                <Expression name="v1">(floor([MINUTE] / 10)) == 1</Expression>
+                <Expression name="v2">(floor([MINUTE] / 10)) == 2</Expression>
+                <Expression name="v3">(floor([MINUTE] / 10)) == 3</Expression>
+                <Expression name="v4">(floor([MINUTE] / 10)) == 4</Expression>
+                <Expression name="v5">(floor([MINUTE] / 10)) == 5</Expression>
+                <Expression name="v6">(floor([MINUTE] / 10)) == 6</Expression>
+                <Expression name="v7">(floor([MINUTE] / 10)) == 7</Expression>
+                <Expression name="v8">(floor([MINUTE] / 10)) == 8</Expression>
+                <Expression name="v9">(floor([MINUTE] / 10)) == 9</Expression>
+              </Expressions>
+              <Compare expression="v0">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="night_0_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v1">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="night_1_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v2">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="night_2_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v3">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="night_3_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v4">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="night_4_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v5">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="night_5_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v6">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="night_6_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v7">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="night_7_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v8">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="night_8_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v9">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="night_9_ice" />
+                </PartImage>
+              </Compare>
+            </Condition>
+            <Condition>
+              <Expressions>
+                <Expression name="v0">([MINUTE] % 10) == 0</Expression>
+                <Expression name="v1">([MINUTE] % 10) == 1</Expression>
+                <Expression name="v2">([MINUTE] % 10) == 2</Expression>
+                <Expression name="v3">([MINUTE] % 10) == 3</Expression>
+                <Expression name="v4">([MINUTE] % 10) == 4</Expression>
+                <Expression name="v5">([MINUTE] % 10) == 5</Expression>
+                <Expression name="v6">([MINUTE] % 10) == 6</Expression>
+                <Expression name="v7">([MINUTE] % 10) == 7</Expression>
+                <Expression name="v8">([MINUTE] % 10) == 8</Expression>
+                <Expression name="v9">([MINUTE] % 10) == 9</Expression>
+              </Expressions>
+              <Compare expression="v0">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="night_0_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v1">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="night_1_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v2">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="night_2_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v3">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="night_3_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v4">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="night_4_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v5">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="night_5_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v6">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="night_6_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v7">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="night_7_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v8">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="night_8_ice" />
+                </PartImage>
+              </Compare>
+              <Compare expression="v9">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="night_9_ice" />
+                </PartImage>
+              </Compare>
+            </Condition>
+            <PartImage x="220" y="170" width="40" height="90">
+              <Image resource="colon_night_ice" />
+            </PartImage>
+          </Group>
+        </Compare>
+        <Compare expression="v0_x_amethyst">
+          <Group name="NormalizedBranch_0004_amethyst" x="0" y="0" width="480" height="480">
+            <Condition>
+              <Expressions>
+                <Expression name="v0">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 0</Expression>
+                <Expression name="v1">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 1</Expression>
+                <Expression name="v2">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 2</Expression>
+                <Expression name="v3">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 3</Expression>
+                <Expression name="v4">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 4</Expression>
+                <Expression name="v5">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 5</Expression>
+                <Expression name="v6">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 6</Expression>
+                <Expression name="v7">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 7</Expression>
+                <Expression name="v8">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 8</Expression>
+                <Expression name="v9">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 9</Expression>
+              </Expressions>
+              <Compare expression="v0">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="night_0" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v1">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="night_1" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v2">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="night_2" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v3">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="night_3" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v4">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="night_4" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v5">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="night_5" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v6">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="night_6" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v7">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="night_7" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v8">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="night_8" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v9">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="night_9" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+            </Condition>
+            <Condition>
+              <Expressions>
+                <Expression name="v0">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 0</Expression>
+                <Expression name="v1">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 1</Expression>
+                <Expression name="v2">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 2</Expression>
+                <Expression name="v3">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 3</Expression>
+                <Expression name="v4">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 4</Expression>
+                <Expression name="v5">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 5</Expression>
+                <Expression name="v6">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 6</Expression>
+                <Expression name="v7">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 7</Expression>
+                <Expression name="v8">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 8</Expression>
+                <Expression name="v9">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 9</Expression>
+              </Expressions>
+              <Compare expression="v0">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="night_0" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v1">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="night_1" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v2">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="night_2" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v3">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="night_3" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v4">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="night_4" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v5">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="night_5" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v6">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="night_6" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v7">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="night_7" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v8">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="night_8" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v9">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="night_9" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+            </Condition>
+            <Condition>
+              <Expressions>
+                <Expression name="v0">(floor([MINUTE] / 10)) == 0</Expression>
+                <Expression name="v1">(floor([MINUTE] / 10)) == 1</Expression>
+                <Expression name="v2">(floor([MINUTE] / 10)) == 2</Expression>
+                <Expression name="v3">(floor([MINUTE] / 10)) == 3</Expression>
+                <Expression name="v4">(floor([MINUTE] / 10)) == 4</Expression>
+                <Expression name="v5">(floor([MINUTE] / 10)) == 5</Expression>
+                <Expression name="v6">(floor([MINUTE] / 10)) == 6</Expression>
+                <Expression name="v7">(floor([MINUTE] / 10)) == 7</Expression>
+                <Expression name="v8">(floor([MINUTE] / 10)) == 8</Expression>
+                <Expression name="v9">(floor([MINUTE] / 10)) == 9</Expression>
+              </Expressions>
+              <Compare expression="v0">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="night_0" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v1">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="night_1" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v2">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="night_2" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v3">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="night_3" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v4">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="night_4" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v5">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="night_5" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v6">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="night_6" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v7">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="night_7" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v8">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="night_8" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v9">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="night_9" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+            </Condition>
+            <Condition>
+              <Expressions>
+                <Expression name="v0">([MINUTE] % 10) == 0</Expression>
+                <Expression name="v1">([MINUTE] % 10) == 1</Expression>
+                <Expression name="v2">([MINUTE] % 10) == 2</Expression>
+                <Expression name="v3">([MINUTE] % 10) == 3</Expression>
+                <Expression name="v4">([MINUTE] % 10) == 4</Expression>
+                <Expression name="v5">([MINUTE] % 10) == 5</Expression>
+                <Expression name="v6">([MINUTE] % 10) == 6</Expression>
+                <Expression name="v7">([MINUTE] % 10) == 7</Expression>
+                <Expression name="v8">([MINUTE] % 10) == 8</Expression>
+                <Expression name="v9">([MINUTE] % 10) == 9</Expression>
+              </Expressions>
+              <Compare expression="v0">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="night_0" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v1">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="night_1" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v2">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="night_2" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v3">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="night_3" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v4">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="night_4" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v5">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="night_5" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v6">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="night_6" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v7">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="night_7" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v8">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="night_8" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v9">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="night_9" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+            </Condition>
+            <PartImage x="220" y="170" width="40" height="90">
+              <Image resource="colon_night" />
+              <ImageFilters>
+                <HsbFilter hueRotate="147" saturate="1" brightness="1" />
+              </ImageFilters>
+            </PartImage>
+          </Group>
+        </Compare>
+        <Compare expression="v0_x_copper">
+          <Group name="NormalizedBranch_0004_copper" x="0" y="0" width="480" height="480">
+            <Condition>
+              <Expressions>
+                <Expression name="v0">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 0</Expression>
+                <Expression name="v1">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 1</Expression>
+                <Expression name="v2">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 2</Expression>
+                <Expression name="v3">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 3</Expression>
+                <Expression name="v4">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 4</Expression>
+                <Expression name="v5">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 5</Expression>
+                <Expression name="v6">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 6</Expression>
+                <Expression name="v7">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 7</Expression>
+                <Expression name="v8">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 8</Expression>
+                <Expression name="v9">(floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)) == 9</Expression>
+              </Expressions>
+              <Compare expression="v0">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="night_0" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v1">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="night_1" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v2">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="night_2" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v3">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="night_3" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v4">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="night_4" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v5">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="night_5" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v6">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="night_6" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v7">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="night_7" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v8">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="night_8" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v9">
+                <PartImage x="32" y="151" width="104" height="128">
+                  <Image resource="night_9" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+            </Condition>
+            <Condition>
+              <Expressions>
+                <Expression name="v0">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 0</Expression>
+                <Expression name="v1">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 1</Expression>
+                <Expression name="v2">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 2</Expression>
+                <Expression name="v3">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 3</Expression>
+                <Expression name="v4">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 4</Expression>
+                <Expression name="v5">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 5</Expression>
+                <Expression name="v6">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 6</Expression>
+                <Expression name="v7">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 7</Expression>
+                <Expression name="v8">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 8</Expression>
+                <Expression name="v9">(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10) == 9</Expression>
+              </Expressions>
+              <Compare expression="v0">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="night_0" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v1">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="night_1" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v2">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="night_2" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v3">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="night_3" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v4">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="night_4" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v5">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="night_5" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v6">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="night_6" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v7">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="night_7" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v8">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="night_8" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v9">
+                <PartImage x="118" y="151" width="104" height="128">
+                  <Image resource="night_9" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+            </Condition>
+            <Condition>
+              <Expressions>
+                <Expression name="v0">(floor([MINUTE] / 10)) == 0</Expression>
+                <Expression name="v1">(floor([MINUTE] / 10)) == 1</Expression>
+                <Expression name="v2">(floor([MINUTE] / 10)) == 2</Expression>
+                <Expression name="v3">(floor([MINUTE] / 10)) == 3</Expression>
+                <Expression name="v4">(floor([MINUTE] / 10)) == 4</Expression>
+                <Expression name="v5">(floor([MINUTE] / 10)) == 5</Expression>
+                <Expression name="v6">(floor([MINUTE] / 10)) == 6</Expression>
+                <Expression name="v7">(floor([MINUTE] / 10)) == 7</Expression>
+                <Expression name="v8">(floor([MINUTE] / 10)) == 8</Expression>
+                <Expression name="v9">(floor([MINUTE] / 10)) == 9</Expression>
+              </Expressions>
+              <Compare expression="v0">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="night_0" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v1">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="night_1" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v2">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="night_2" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v3">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="night_3" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v4">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="night_4" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v5">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="night_5" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v6">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="night_6" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v7">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="night_7" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v8">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="night_8" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v9">
+                <PartImage x="258" y="151" width="104" height="128">
+                  <Image resource="night_9" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+            </Condition>
+            <Condition>
+              <Expressions>
+                <Expression name="v0">([MINUTE] % 10) == 0</Expression>
+                <Expression name="v1">([MINUTE] % 10) == 1</Expression>
+                <Expression name="v2">([MINUTE] % 10) == 2</Expression>
+                <Expression name="v3">([MINUTE] % 10) == 3</Expression>
+                <Expression name="v4">([MINUTE] % 10) == 4</Expression>
+                <Expression name="v5">([MINUTE] % 10) == 5</Expression>
+                <Expression name="v6">([MINUTE] % 10) == 6</Expression>
+                <Expression name="v7">([MINUTE] % 10) == 7</Expression>
+                <Expression name="v8">([MINUTE] % 10) == 8</Expression>
+                <Expression name="v9">([MINUTE] % 10) == 9</Expression>
+              </Expressions>
+              <Compare expression="v0">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="night_0" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v1">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="night_1" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v2">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="night_2" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v3">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="night_3" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v4">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="night_4" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v5">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="night_5" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v6">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="night_6" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v7">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="night_7" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v8">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="night_8" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+              <Compare expression="v9">
+                <PartImage x="344" y="151" width="104" height="128">
+                  <Image resource="night_9" />
+                  <ImageFilters>
+                    <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+                  </ImageFilters>
+                </PartImage>
+              </Compare>
+            </Condition>
+            <PartImage x="220" y="170" width="40" height="90">
+              <Image resource="colon_night" />
+              <ImageFilters>
+                <HsbFilter hueRotate="203" saturate="1" brightness="1" />
+              </ImageFilters>
+            </PartImage>
+          </Group>
+        </Compare>
+      </Condition>
+    </Group>
+    <ComplicationSlot slotId="0" x="90" y="270" width="300" height="54" supportedTypes="SHORT_TEXT RANGED_VALUE MONOCHROMATIC_IMAGE EMPTY" displayName="metric_status" isCustomizable="TRUE">
+      <BoundingBox x="0" y="0" width="300" height="54" />
+      <DefaultProviderPolicy defaultSystemProvider="EMPTY" defaultSystemProviderType="EMPTY" />
+      <Variant mode="AMBIENT" target="alpha" value="0" />
+      <Complication type="SHORT_TEXT">
+        <Condition>
+          <Expressions>
+            <Expression name="c0">[CONFIGURATION.metric_icon] == "provider"</Expression>
+            <Expression name="c1">[CONFIGURATION.metric_icon] == "generic"</Expression>
+          </Expressions>
+          <Compare expression="c0">
+            <PartImage x="5" y="14" width="26" height="26" tintColor="#63FFA7">
+              <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+            </PartImage>
+          </Compare>
+          <Compare expression="c1">
+            <PartImage x="5" y="14" width="26" height="26" tintColor="#63FFA7">
+              <Image resource="metric_monitoring" />
+            </PartImage>
+          </Compare>
+        </Condition>
+        <PartText x="35" y="0" width="261" height="34">
+          <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+            <Font family="SYNC_TO_DEVICE" size="27" color="#63FFA7">
+              <Template>%s<Parameter expression="[COMPLICATION.TEXT]" />
+              </Template>
+            </Font>
+          </Text>
+        </PartText>
+        <PartText x="35" y="31" width="261" height="23">
+          <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+            <Font family="SYNC_TO_DEVICE" size="15" color="#63FFA7">
+              <Template>%s<Parameter expression="[COMPLICATION.TITLE]" />
+              </Template>
+            </Font>
+          </Text>
+        </PartText>
+      </Complication>
+      <Complication type="RANGED_VALUE">
+        <Condition>
+          <Expressions>
+            <Expression name="c0">[CONFIGURATION.metric_icon] == "provider"</Expression>
+            <Expression name="c1">[CONFIGURATION.metric_icon] == "generic"</Expression>
+          </Expressions>
+          <Compare expression="c0">
+            <PartImage x="5" y="14" width="26" height="26" tintColor="#63FFA7">
+              <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+            </PartImage>
+          </Compare>
+          <Compare expression="c1">
+            <PartImage x="5" y="14" width="26" height="26" tintColor="#63FFA7">
+              <Image resource="metric_monitoring" />
+            </PartImage>
+          </Compare>
+        </Condition>
+        <PartText x="35" y="0" width="261" height="25">
+          <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+            <Font family="SYNC_TO_DEVICE" size="24" color="#63FFA7">
+              <Template>%s<Parameter expression="[COMPLICATION.TEXT] != &quot;&quot; ? [COMPLICATION.TEXT] : numberFormat(&quot;0.##&quot;, [COMPLICATION.RANGED_VALUE_VALUE])" />
+              </Template>
+            </Font>
+          </Text>
+        </PartText>
+        <PartText x="35" y="25" width="261" height="18">
+          <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+            <Font family="SYNC_TO_DEVICE" size="14" color="#63FFA7">
+              <Template>%s<Parameter expression="[COMPLICATION.TITLE]" />
+              </Template>
+            </Font>
+          </Text>
+        </PartText>
+        <PartDraw x="0" y="0" width="296" height="52">
+          <Rectangle x="35" y="48" width="261" height="4">
+            <Fill color="#16422C" />
+          </Rectangle>
+          <Rectangle x="35" y="48" width="261" height="4">
+            <Fill color="#63FFA7" />
+            <Transform target="width" value="261 * clamp(([COMPLICATION.RANGED_VALUE_VALUE] - [COMPLICATION.RANGED_VALUE_MIN]) / (([COMPLICATION.RANGED_VALUE_MAX] - [COMPLICATION.RANGED_VALUE_MIN]) &gt; 0.0001 ? ([COMPLICATION.RANGED_VALUE_MAX] - [COMPLICATION.RANGED_VALUE_MIN]) : 0.0001), 0, 1)" />
+          </Rectangle>
+        </PartDraw>
+      </Complication>
+      <Complication type="MONOCHROMATIC_IMAGE">
+        <PartImage x="125" y="2" width="50" height="50" tintColor="#63FFA7">
+          <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+        </PartImage>
+      </Complication>
+      <Complication type="EMPTY">
+        <Condition>
+          <Expressions>
+            <Expression name="v0">[CONFIGURATION.status] == "calendar"</Expression>
+            <Expression name="v1">[CONFIGURATION.status] == "battery"</Expression>
+          </Expressions>
+          <Compare expression="v0">
+            <Group name="NormalizedBranch_0007" x="0" y="0" width="300" height="54">
+              <PartImage x="10" y="4" width="44" height="44">
+                <Image resource="prompt" />
+              </PartImage>
+              <Condition>
+                <Expressions>
+                  <Expression name="v0">[DAY_OF_WEEK] == 1</Expression>
+                  <Expression name="v1">[DAY_OF_WEEK] == 2</Expression>
+                  <Expression name="v2">[DAY_OF_WEEK] == 3</Expression>
+                  <Expression name="v3">[DAY_OF_WEEK] == 4</Expression>
+                  <Expression name="v4">[DAY_OF_WEEK] == 5</Expression>
+                  <Expression name="v5">[DAY_OF_WEEK] == 6</Expression>
+                  <Expression name="v6">[DAY_OF_WEEK] == 7</Expression>
+                </Expressions>
+                <Compare expression="v0">
+                  <PartImage x="45" y="6" width="76" height="40">
+                    <Image resource="weekday_0" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v1">
+                  <PartImage x="45" y="6" width="76" height="40">
+                    <Image resource="weekday_1" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v2">
+                  <PartImage x="45" y="6" width="76" height="40">
+                    <Image resource="weekday_2" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v3">
+                  <PartImage x="45" y="6" width="76" height="40">
+                    <Image resource="weekday_3" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v4">
+                  <PartImage x="45" y="6" width="76" height="40">
+                    <Image resource="weekday_4" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v5">
+                  <PartImage x="45" y="6" width="76" height="40">
+                    <Image resource="weekday_5" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v6">
+                  <PartImage x="45" y="6" width="76" height="40">
+                    <Image resource="weekday_6" />
+                  </PartImage>
+                </Compare>
+              </Condition>
+              <Condition>
+                <Expressions>
+                  <Expression name="v0">floor([DAY] / 10) == 0</Expression>
+                  <Expression name="v1">floor([DAY] / 10) == 1</Expression>
+                  <Expression name="v2">floor([DAY] / 10) == 2</Expression>
+                  <Expression name="v3">floor([DAY] / 10) == 3</Expression>
+                  <Expression name="v4">floor([DAY] / 10) == 4</Expression>
+                  <Expression name="v5">floor([DAY] / 10) == 5</Expression>
+                  <Expression name="v6">floor([DAY] / 10) == 6</Expression>
+                  <Expression name="v7">floor([DAY] / 10) == 7</Expression>
+                  <Expression name="v8">floor([DAY] / 10) == 8</Expression>
+                  <Expression name="v9">floor([DAY] / 10) == 9</Expression>
+                </Expressions>
+                <Compare expression="v0">
+                  <PartImage x="119" y="6" width="40" height="40">
+                    <Image resource="date_0" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v1">
+                  <PartImage x="119" y="6" width="40" height="40">
+                    <Image resource="date_1" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v2">
+                  <PartImage x="119" y="6" width="40" height="40">
+                    <Image resource="date_2" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v3">
+                  <PartImage x="119" y="6" width="40" height="40">
+                    <Image resource="date_3" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v4">
+                  <PartImage x="119" y="6" width="40" height="40">
+                    <Image resource="date_4" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v5">
+                  <PartImage x="119" y="6" width="40" height="40">
+                    <Image resource="date_5" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v6">
+                  <PartImage x="119" y="6" width="40" height="40">
+                    <Image resource="date_6" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v7">
+                  <PartImage x="119" y="6" width="40" height="40">
+                    <Image resource="date_7" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v8">
+                  <PartImage x="119" y="6" width="40" height="40">
+                    <Image resource="date_8" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v9">
+                  <PartImage x="119" y="6" width="40" height="40">
+                    <Image resource="date_9" />
+                  </PartImage>
+                </Compare>
+              </Condition>
+              <Condition>
+                <Expressions>
+                  <Expression name="v0">[DAY] % 10 == 0</Expression>
+                  <Expression name="v1">[DAY] % 10 == 1</Expression>
+                  <Expression name="v2">[DAY] % 10 == 2</Expression>
+                  <Expression name="v3">[DAY] % 10 == 3</Expression>
+                  <Expression name="v4">[DAY] % 10 == 4</Expression>
+                  <Expression name="v5">[DAY] % 10 == 5</Expression>
+                  <Expression name="v6">[DAY] % 10 == 6</Expression>
+                  <Expression name="v7">[DAY] % 10 == 7</Expression>
+                  <Expression name="v8">[DAY] % 10 == 8</Expression>
+                  <Expression name="v9">[DAY] % 10 == 9</Expression>
+                </Expressions>
+                <Compare expression="v0">
+                  <PartImage x="137" y="6" width="40" height="40">
+                    <Image resource="date_0" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v1">
+                  <PartImage x="137" y="6" width="40" height="40">
+                    <Image resource="date_1" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v2">
+                  <PartImage x="137" y="6" width="40" height="40">
+                    <Image resource="date_2" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v3">
+                  <PartImage x="137" y="6" width="40" height="40">
+                    <Image resource="date_3" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v4">
+                  <PartImage x="137" y="6" width="40" height="40">
+                    <Image resource="date_4" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v5">
+                  <PartImage x="137" y="6" width="40" height="40">
+                    <Image resource="date_5" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v6">
+                  <PartImage x="137" y="6" width="40" height="40">
+                    <Image resource="date_6" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v7">
+                  <PartImage x="137" y="6" width="40" height="40">
+                    <Image resource="date_7" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v8">
+                  <PartImage x="137" y="6" width="40" height="40">
+                    <Image resource="date_8" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v9">
+                  <PartImage x="137" y="6" width="40" height="40">
+                    <Image resource="date_9" />
+                  </PartImage>
+                </Compare>
+              </Condition>
+              <Condition>
+                <Expressions>
+                  <Expression name="v0">[MONTH] == 1</Expression>
+                  <Expression name="v1">[MONTH] == 2</Expression>
+                  <Expression name="v2">[MONTH] == 3</Expression>
+                  <Expression name="v3">[MONTH] == 4</Expression>
+                  <Expression name="v4">[MONTH] == 5</Expression>
+                  <Expression name="v5">[MONTH] == 6</Expression>
+                  <Expression name="v6">[MONTH] == 7</Expression>
+                  <Expression name="v7">[MONTH] == 8</Expression>
+                  <Expression name="v8">[MONTH] == 9</Expression>
+                  <Expression name="v9">[MONTH] == 10</Expression>
+                  <Expression name="v10">[MONTH] == 11</Expression>
+                  <Expression name="v11">[MONTH] == 12</Expression>
+                </Expressions>
+                <Compare expression="v0">
+                  <PartImage x="175" y="6" width="76" height="40">
+                    <Image resource="month_0" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v1">
+                  <PartImage x="175" y="6" width="76" height="40">
+                    <Image resource="month_1" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v2">
+                  <PartImage x="175" y="6" width="76" height="40">
+                    <Image resource="month_2" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v3">
+                  <PartImage x="175" y="6" width="76" height="40">
+                    <Image resource="month_3" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v4">
+                  <PartImage x="175" y="6" width="76" height="40">
+                    <Image resource="month_4" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v5">
+                  <PartImage x="175" y="6" width="76" height="40">
+                    <Image resource="month_5" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v6">
+                  <PartImage x="175" y="6" width="76" height="40">
+                    <Image resource="month_6" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v7">
+                  <PartImage x="175" y="6" width="76" height="40">
+                    <Image resource="month_7" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v8">
+                  <PartImage x="175" y="6" width="76" height="40">
+                    <Image resource="month_8" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v9">
+                  <PartImage x="175" y="6" width="76" height="40">
+                    <Image resource="month_9" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v10">
+                  <PartImage x="175" y="6" width="76" height="40">
+                    <Image resource="month_10" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v11">
+                  <PartImage x="175" y="6" width="76" height="40">
+                    <Image resource="month_11" />
+                  </PartImage>
+                </Compare>
+              </Condition>
+              <PartImage x="229" y="4" width="44" height="44">
+                <Image resource="cursor" />
+                <Transform target="alpha" value="[SECOND] % 2 == 0 ? 255 : 0" />
+              </PartImage>
+            </Group>
+          </Compare>
+          <Compare expression="v1">
+            <Group name="NormalizedBranch_0008" x="0" y="0" width="300" height="54">
+              <PartImage x="10" y="4" width="44" height="44">
+                <Image resource="prompt" />
+              </PartImage>
+              <PartText x="52" y="4" width="200" height="44">
+                <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+                  <Font family="terminal" size="29" color="#63FFA7">
+                    <Template>BATTERY %s%%<Parameter expression="[BATTERY_PERCENT]" />
+                    </Template>
+                  </Font>
+                </Text>
+              </PartText>
+            </Group>
+          </Compare>
+        </Condition>
+      </Complication>
+    </ComplicationSlot>
+  </Scene>
+</WatchFace>

@@ -1,0 +1,30 @@
+<resources>
+  <string name="app_name">Folio</string>
+  <string name="palette">Palette</string>
+  <string name="live_data_source">Live data source</string>
+  <string name="tone_0">Lilac</string>
+  <string name="tone_1">Lagoon</string>
+  <string name="tone_2">Honey</string>
+  <string name="tone_3">Rose</string>
+  <string name="markers">Week markers</string>
+  <string name="markers_bookends">Monday and Friday</string>
+  <string name="markers_rest">Saturday and Sunday</string>
+  <string name="markers_none">None</string>
+  <string name="track">Seconds</string>
+  <string name="track_ticks">Ticks</string>
+  <string name="track_arc">Continuous</string>
+  <string name="track_off">Off</string>
+  <string name="window">Day strip</string>
+  <string name="window_week">Seven days</string>
+  <string name="window_near">Three days</string>
+  <string name="data_panel">Live data panel</string>
+  <string name="data_panel_original">Original layout</string>
+  <string name="data_panel_weather">Weather temperature</string>
+  <string name="data_panel_heart">Heart rate</string>
+  <string name="data_panel_steps">Daily steps</string>
+  <string name="data_panel_battery">Battery</string>
+  <string name="data_panel_provider">Choose a complication</string>
+  <string name="tone_4">Forest</string>
+  <string name="tone_5">Dusk</string>
+  <string name="tone_6">Graphite</string>
+</resources>

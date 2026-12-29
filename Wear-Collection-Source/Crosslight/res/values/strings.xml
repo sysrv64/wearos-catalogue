@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="app_name">Crosslight</string>
+  <string name="palette">Color palette</string>
+  <string name="prism">Prism</string>
+  <string name="ember">Ember</string>
+  <string name="glacier">Glacier</string>
+  <string name="provider">Optional data</string>
+  <string name="palette_extra_palette_lagoon">Lagoon glass</string>
+  <string name="palette_extra_palette_amethyst">Amethyst glass</string>
+  <string name="accent_palette_label">Custom accents</string>
+  <string name="accent_palette_original">As designed</string>
+  <string name="accent_palette_pale_gold">Pale gold</string>
+  <string name="accent_palette_polar">Polar</string>
+  <string name="accent_palette_rose">Dusk rose</string>
+  <string name="accent_palette_jade">Jade mist</string>
+  <string name="provider_top">Top optional data</string>
+</resources>

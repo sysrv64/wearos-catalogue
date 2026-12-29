@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "files": [
+    {
+      "path": "res/drawable-nodpi/ms_battery_full.png",
+      "width": 120,
+      "height": 120,
+      "rgba_sha256": "a94dc10365b24d63b46f941457c2a4d9d082c4a750438c45193ce7bd95657ffa",
+      "original_bytes": 914
+    },
+    {
+      "path": "res/drawable-nodpi/ms_directions_walk.png",
+      "width": 120,
+      "height": 120,
+      "rgba_sha256": "49fdefa87dea2ad5b9c32d32fe800218740cddb09a5c595f27d09aa6a69694f7",
+      "original_bytes": 2332
+    },
+    {
+      "path": "res/drawable-nodpi/ms_favorite.png",
+      "width": 120,
+      "height": 120,
+      "rgba_sha256": "2d2ab1fb835e742b7062f400934092e21e37110e4827f639ab6ef363d95a4ce4",
+      "original_bytes": 2546
+    },
+    {
+      "path": "res/drawable-nodpi/ms_monitoring.png",
+      "width": 120,
+      "height": 120,
+      "rgba_sha256": "5b171b0c0586707e80fc4ced9151e2b7ac631d049bfba66150f6877d05426238",
+      "original_bytes": 1935
+    },
+    {
+      "path": "res/drawable-nodpi/ms_thermostat.png",
+      "width": 120,
+      "height": 120,
+      "rgba_sha256": "b5fd1102112ea54e461cdf9ab1ca24af25e371c7e502ae6d80d12aad7eca5ed9",
+      "original_bytes": 1908
+    },
+    {
+      "path": "res/drawable-nodpi/preview.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "5f88e0f7c5c65c6f898c21052d290b453556b264991dd306576e5f79f809adb5",
+      "original_bytes": 26333
+    },
+    {
+      "path": "res/drawable-nodpi/rise.png",
+      "width": 120,
+      "height": 120,
+      "rgba_sha256": "33e109aa2cc83e6677ffb80693e6b2e70922590db449c43fe11e8e1d964d2812",
+      "original_bytes": 2126
+    },
+    {
+      "path": "res/drawable-nodpi/set.png",
+      "width": 120,
+      "height": 120,
+      "rgba_sha256": "33d7cbc58ccb19e3f156e4f879c9a0c9e5485d643774751311801e4f1139be6a",
+      "original_bytes": 2075
+    },
+    {
+      "path": "res/font/q_clock.ttf",
+      "sha256": "a2311844796bbfb02eb07298a9e988b9fe2a0a43a8a354e2e3d2ae3cc9f94d8b",
+      "original_bytes": 13656
+    },
+    {
+      "path": "res/font/q_lower.ttf",
+      "sha256": "0c125712917057765b33e451a3585e4c3847561c4a01731a5605edba6d5184e1",
+      "original_bytes": 13620
+    },
+    {
+      "path": "res/font/q_night.ttf",
+      "sha256": "fa8c525fa398d71cd1c57ae0381053cabb4e32441dded6286dddc0c53676ae89",
+      "original_bytes": 13672
+    },
+    {
+      "path": "res/font/q_soft.ttf",
+      "sha256": "e17f0010bad172c3be888c95d9e8150cbbbfa9acbfed8f3aed2332efec380646",
+      "original_bytes": 13608
+    },
+    {
+      "path": "res/font/q_tiny.ttf",
+      "sha256": "47e5b27bc6bf901ef4c853411354713450e860d1d4347ece08da2de3dfd758de",
+      "original_bytes": 13632
+    }
+  ]
+}

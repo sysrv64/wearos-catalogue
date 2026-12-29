@@ -1,0 +1,6 @@
+/res/drawable-nodpi/*.png
+/build/
+/previews/*.png
+__pycache__/
+node_modules/
+*.apk

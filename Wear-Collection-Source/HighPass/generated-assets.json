@@ -1,0 +1,3922 @@
+{
+  "schema": 1,
+  "files": [
+    {
+      "path": "res/drawable-nodpi/hp_ambient.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "6b3c9dbe8e9b406e631519570cf5fc74c7acebd547a478999a36e5acb676e7ce",
+      "original_bytes": 24614
+    },
+    {
+      "path": "res/drawable-nodpi/hp_arrow.png",
+      "width": 29,
+      "height": 14,
+      "rgba_sha256": "035ab53a4f80ce197c34759cdc349a42e6189f99c379624e4e2a34b0eb3dcf05",
+      "original_bytes": 221
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_0.png",
+      "width": 48,
+      "height": 30,
+      "rgba_sha256": "ba874a09bbb3561f4f150abb25a924fe82e4626f6a7798838f6eeb3cd88c6f2a",
+      "original_bytes": 1233
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_1.png",
+      "width": 38,
+      "height": 30,
+      "rgba_sha256": "955cb309abb7db3d596209d7447f05b01176c39f405d69c79de799c5d4a26b26",
+      "original_bytes": 916
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_10.png",
+      "width": 38,
+      "height": 30,
+      "rgba_sha256": "c60518a906f5e71d93a4d77c0ecc055393f380a7897a658ca6188582ee1aae6c",
+      "original_bytes": 913
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_11.png",
+      "width": 30,
+      "height": 28,
+      "rgba_sha256": "b785bfc24e0436f7d279c0e1d0a655a3e57f2a7cfa171040b42264abffadcce6",
+      "original_bytes": 418
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_12.png",
+      "width": 36,
+      "height": 29,
+      "rgba_sha256": "4459ca8470e3251f2d732cf1442a4f0c3020e3011f734a8c2111605ca1311fab",
+      "original_bytes": 816
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_13.png",
+      "width": 38,
+      "height": 30,
+      "rgba_sha256": "9c1765f545d231a3542a24426e3a8cf2d061ab1c38c2e31e83cee0f5bb3b25da",
+      "original_bytes": 957
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_14.png",
+      "width": 40,
+      "height": 28,
+      "rgba_sha256": "0f9d5955d0cf1b4bcbd217c69f136e867c04f5aa0cbb77fcf66a47eb114008f6",
+      "original_bytes": 600
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_15.png",
+      "width": 37,
+      "height": 29,
+      "rgba_sha256": "be7fcce96411b12b3f0624b976369ee66ca1f0f3736d4b0c02819eb92e54486b",
+      "original_bytes": 891
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_16.png",
+      "width": 38,
+      "height": 30,
+      "rgba_sha256": "c7cb96a6727c704b2883a756063156f552a123b9892a5a58b77e9b80e7b93bcd",
+      "original_bytes": 1037
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_17.png",
+      "width": 36,
+      "height": 28,
+      "rgba_sha256": "ab28f32100eab16063b7713d1d39738d9e885b6e3b81516fd436415b84defde2",
+      "original_bytes": 628
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_18.png",
+      "width": 38,
+      "height": 30,
+      "rgba_sha256": "3956323a91115b2c7377d2bfef842fb5fc85ed930a3eccfb3af1649eb8cfc532",
+      "original_bytes": 1018
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_19.png",
+      "width": 38,
+      "height": 30,
+      "rgba_sha256": "cc4b2349338cf8cc50d087b984e451f14ec7a72e40e53f7f8e3cefac71e3805d",
+      "original_bytes": 1044
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_2.png",
+      "width": 46,
+      "height": 30,
+      "rgba_sha256": "165dd195c07d12a22093534a7a15b6f676153995d907252b1522f36e114613ba",
+      "original_bytes": 1235
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_20.png",
+      "width": 46,
+      "height": 30,
+      "rgba_sha256": "423ee8cfc65971d9285dfb4f1a8c22c5fcaa0c24d579820a7de03cad307acfba",
+      "original_bytes": 1231
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_21.png",
+      "width": 36,
+      "height": 29,
+      "rgba_sha256": "698041dc85d50eb114a82295b15d7befc79ac5dba03a4ccf3896bc58cfe332fc",
+      "original_bytes": 820
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_22.png",
+      "width": 44,
+      "height": 29,
+      "rgba_sha256": "a5f294c1e1e63ea2587d1987c09b75bcb147bf3ac51f644b2f777add8d562eb6",
+      "original_bytes": 754
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_23.png",
+      "width": 44,
+      "height": 30,
+      "rgba_sha256": "7bfbb0355202c7e36dc681f2c9205813d8144644f67da86a5262b4547f7ce7a7",
+      "original_bytes": 1210
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_24.png",
+      "width": 46,
+      "height": 29,
+      "rgba_sha256": "ce2ff6b2a5788f318fad628f3e8247255aca7d7bc95e57aa219967d9bff3f14f",
+      "original_bytes": 936
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_25.png",
+      "width": 44,
+      "height": 30,
+      "rgba_sha256": "557bf05b2fa09ac952641c5c38b70fe2fc5e3d729f78a85596b7e0edd53b1ca3",
+      "original_bytes": 1152
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_26.png",
+      "width": 44,
+      "height": 30,
+      "rgba_sha256": "554999aa8516478809398f10f9a13133f457903e33bea57f11d62733e943eeee",
+      "original_bytes": 1264
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_27.png",
+      "width": 42,
+      "height": 29,
+      "rgba_sha256": "3b3c1c99ed8b37c78720bc9850aad08200496369bbdefde3043ca68c15f5fe44",
+      "original_bytes": 873
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_28.png",
+      "width": 44,
+      "height": 30,
+      "rgba_sha256": "dd67f1d0f8fe40bcced0483c0f4c63852ed64941d410cfabe58652b1178b2a62",
+      "original_bytes": 1252
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_29.png",
+      "width": 44,
+      "height": 30,
+      "rgba_sha256": "481f142d97e4e0113d677736a8426ff251f6f031ef387b02109780c78dfb1142",
+      "original_bytes": 1292
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_3.png",
+      "width": 46,
+      "height": 30,
+      "rgba_sha256": "072ed287e3e6f87a6eb39fe04509bb4b04e4700d2bed6808021b9b107b212f42",
+      "original_bytes": 1334
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_30.png",
+      "width": 46,
+      "height": 30,
+      "rgba_sha256": "695f6fa427e5027bb0297bdb2a85763c1d2ee34e8717ebd0612de498a8d4670b",
+      "original_bytes": 1294
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_31.png",
+      "width": 36,
+      "height": 30,
+      "rgba_sha256": "b7c315e9e6d694476a1b33c58db51ba905a1c9f643694a07c0c708e01acb7ccb",
+      "original_bytes": 963
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_32.png",
+      "width": 44,
+      "height": 30,
+      "rgba_sha256": "a1523585c93daf4b72269d983957d431e45d9146ada6340288bcb2849f1f5e1f",
+      "original_bytes": 1204
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_33.png",
+      "width": 46,
+      "height": 30,
+      "rgba_sha256": "1f286dba3ed05222df39526862cce53d7e722589cf845d2a382a54e9e273cf8c",
+      "original_bytes": 1285
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_34.png",
+      "width": 46,
+      "height": 30,
+      "rgba_sha256": "fead801c07c703c11f1d218aaaa2034a54ffe00de8e76bb9248b8f41b1caef87",
+      "original_bytes": 1095
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_35.png",
+      "width": 44,
+      "height": 30,
+      "rgba_sha256": "b1875db46c8f1d26810aaff5c371fb865c31647acbe66147eba74c93f5afa9da",
+      "original_bytes": 1279
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_36.png",
+      "width": 46,
+      "height": 30,
+      "rgba_sha256": "4153611a3970eccca82dc46dc785a21d451146ccd1d84ba2cd191c175dbd5df4",
+      "original_bytes": 1398
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_37.png",
+      "width": 44,
+      "height": 30,
+      "rgba_sha256": "fd1aafe350dbb14ea3b8fcf1b0781a46b388a819a41efe0caae52a52560deb0d",
+      "original_bytes": 1070
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_38.png",
+      "width": 46,
+      "height": 30,
+      "rgba_sha256": "aee398521615d47395546d10a921104b2b913d37a1d407417393d552d6efcff7",
+      "original_bytes": 1367
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_39.png",
+      "width": 46,
+      "height": 30,
+      "rgba_sha256": "7a52427567bb9bf5643340c24eb8ff523a86bdab132bce2d37be949695ef3864",
+      "original_bytes": 1364
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_4.png",
+      "width": 48,
+      "height": 30,
+      "rgba_sha256": "04e324944eea518d2ef7a90a8f57ba8df49b9adba27640fc1ad2a7e59a69714f",
+      "original_bytes": 1063
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_40.png",
+      "width": 48,
+      "height": 30,
+      "rgba_sha256": "00ea54484aa26f869d1947be4d93e5b245fb655d858daaa0f21d993660537115",
+      "original_bytes": 1066
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_41.png",
+      "width": 38,
+      "height": 28,
+      "rgba_sha256": "a6fe35020fb898148793685a9336f7ac51ca1c1db5c39e445a20b943668f8c5f",
+      "original_bytes": 575
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_42.png",
+      "width": 46,
+      "height": 29,
+      "rgba_sha256": "dc10584d4fa1d8ee378ce7d11517dacf4dc43800c0dab67848f50c5b91fab559",
+      "original_bytes": 935
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_43.png",
+      "width": 46,
+      "height": 30,
+      "rgba_sha256": "d3da1ad730350f320893211a13031196d9cb83f72b1b11f22d088dc79d3b9285",
+      "original_bytes": 1094
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_44.png",
+      "width": 48,
+      "height": 28,
+      "rgba_sha256": "37a937ca1f158303e8353a87d3fb490080fb2276cae507dbdee17baa5519c6d3",
+      "original_bytes": 668
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_45.png",
+      "width": 46,
+      "height": 29,
+      "rgba_sha256": "bde6e8900d618c1f905fa27fecdc4cd978de6254115a4cde4092ebbfcf402b82",
+      "original_bytes": 1034
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_46.png",
+      "width": 46,
+      "height": 30,
+      "rgba_sha256": "6a64d820b73db7c8be4ace00d569106550a0d080ba740188f1b327420ee2ae01",
+      "original_bytes": 1167
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_47.png",
+      "width": 44,
+      "height": 28,
+      "rgba_sha256": "3258257c04017b4c5727c3cc1f398c21acad49dbb018e6883c3fc2a5d41e0170",
+      "original_bytes": 691
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_48.png",
+      "width": 46,
+      "height": 30,
+      "rgba_sha256": "8bf9a1ab8bf0679f3bcd03c9d0ecb4d02971b86867e1f097ffe962e8c4153eed",
+      "original_bytes": 1126
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_49.png",
+      "width": 46,
+      "height": 30,
+      "rgba_sha256": "5acf3c43cc2c52b96268a7fb3e8405d5764658e4355331df8dadaa7c9cd82bf9",
+      "original_bytes": 1134
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_5.png",
+      "width": 46,
+      "height": 30,
+      "rgba_sha256": "7756ed85987dd40cee6770830cd3823651c4a39b9fdaec2e7378d71776e5060b",
+      "original_bytes": 1321
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_50.png",
+      "width": 46,
+      "height": 30,
+      "rgba_sha256": "4546a16246bcf61cd19a2a6c9281a9d367be43813c88a1880cadc22d98191669",
+      "original_bytes": 1297
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_51.png",
+      "width": 36,
+      "height": 29,
+      "rgba_sha256": "f5cd4eb6be5764965a48d84d2f48a603e741f5a62e5942c930e09eef384ec567",
+      "original_bytes": 899
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_52.png",
+      "width": 44,
+      "height": 30,
+      "rgba_sha256": "1b6ddb9e65cfc2d466a1f28156d3902839dcad9625eb1d125f1c711b0c1333f1",
+      "original_bytes": 1164
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_53.png",
+      "width": 44,
+      "height": 30,
+      "rgba_sha256": "17e16f536aa2c4290e2b595226ad3131b04f3293c45df8044518123a8cade52e",
+      "original_bytes": 1279
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_54.png",
+      "width": 46,
+      "height": 29,
+      "rgba_sha256": "6a0473f2bf8ed965a433f4a1d6f2e6b341e1419645eb072c8dc0dbd9a5cce612",
+      "original_bytes": 1020
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_55.png",
+      "width": 44,
+      "height": 29,
+      "rgba_sha256": "2cc44e630fcf8a210955b460db57b4c86f1a7bd513f102479b7af8adddc95615",
+      "original_bytes": 1179
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_56.png",
+      "width": 44,
+      "height": 30,
+      "rgba_sha256": "96d994b5aa6373931f6f4f2c5560e3802598227ea5a9d1b017db1d6396f2cea6",
+      "original_bytes": 1347
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_57.png",
+      "width": 42,
+      "height": 29,
+      "rgba_sha256": "9e949870f98987dc25146984c9f4379dd2c7fdd12eca8d9cf80a1d7aa693c359",
+      "original_bytes": 952
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_58.png",
+      "width": 44,
+      "height": 30,
+      "rgba_sha256": "6bc05548aa303fde81b445c99fa8d94e68b0f574d5f158ea9501d93afcea54f4",
+      "original_bytes": 1329
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_59.png",
+      "width": 44,
+      "height": 30,
+      "rgba_sha256": "f42d1def346f1a84b88d5a9b2b015f485b18649736a3eea3d952a9740444cae5",
+      "original_bytes": 1361
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_6.png",
+      "width": 46,
+      "height": 30,
+      "rgba_sha256": "e345957060122e2173065aa871564dab3ddaea0160f6252de293e5b369cd633a",
+      "original_bytes": 1348
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_7.png",
+      "width": 44,
+      "height": 30,
+      "rgba_sha256": "b31a37498b4bdfde7667d97715e76a95431ac250c844bf83fb1e000c52dc2282",
+      "original_bytes": 1022
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_8.png",
+      "width": 46,
+      "height": 30,
+      "rgba_sha256": "0e5b3751052bb268a1ae3bcf78053492abc779d68d61b84e4de708c8c08205e1",
+      "original_bytes": 1385
+    },
+    {
+      "path": "res/drawable-nodpi/hp_digit_9.png",
+      "width": 46,
+      "height": 30,
+      "rgba_sha256": "a776e028cf088770feb54912995b3f495434c50c4466af0eda19eca7ad046d5c",
+      "original_bytes": 1315
+    },
+    {
+      "path": "res/drawable-nodpi/hp_hour_active.png",
+      "width": 78,
+      "height": 459,
+      "rgba_sha256": "56b227df99ec6e73e07587e7219192b055e0cc8d38509e5ede8c212020fd8d32",
+      "original_bytes": 7776
+    },
+    {
+      "path": "res/drawable-nodpi/hp_hour_ambient.png",
+      "width": 84,
+      "height": 438,
+      "rgba_sha256": "85256e2342302b2db2f8d8891b77354d09988bf4aed562419b09422974e52a54",
+      "original_bytes": 6636
+    },
+    {
+      "path": "res/drawable-nodpi/hp_hour_shadow0.png",
+      "width": 48,
+      "height": 300,
+      "rgba_sha256": "8100a47bde355fbdc871531c5d7882ae3081c0d03adf2c2e5b65d375a2f142ff",
+      "original_bytes": 1718
+    },
+    {
+      "path": "res/drawable-nodpi/hp_hour_shadow1.png",
+      "width": 52,
+      "height": 304,
+      "rgba_sha256": "d6d3c52105f70c7dc0f22e846df541f63d056f958b09b9a10501692ca7500da5",
+      "original_bytes": 1980
+    },
+    {
+      "path": "res/drawable-nodpi/hp_hour_shadow2.png",
+      "width": 56,
+      "height": 310,
+      "rgba_sha256": "76cb5b1db42fe1f7485fe93d29f4d841d10a9cb6f8f0e71cf2f2a2fcd31637ef",
+      "original_bytes": 2086
+    },
+    {
+      "path": "res/drawable-nodpi/hp_hour_shadow3.png",
+      "width": 56,
+      "height": 312,
+      "rgba_sha256": "2f2def91accd8630dd911ffd49629963f9f0a78c01a02f4f5253de82ee4dd920",
+      "original_bytes": 1964
+    },
+    {
+      "path": "res/drawable-nodpi/hp_minute_active.png",
+      "width": 60,
+      "height": 660,
+      "rgba_sha256": "01642cd37608a1dc33e223ca1dade4ab675c373bc0f8f08e44e02d371e03d1d8",
+      "original_bytes": 6809
+    },
+    {
+      "path": "res/drawable-nodpi/hp_minute_ambient.png",
+      "width": 66,
+      "height": 642,
+      "rgba_sha256": "d4108f82ac923cf310b8e1a7332dec7afce9c9499e5c99fabfaf11bd65e52648",
+      "original_bytes": 6102
+    },
+    {
+      "path": "res/drawable-nodpi/hp_minute_shadow0.png",
+      "width": 36,
+      "height": 432,
+      "rgba_sha256": "73f6008e5f2336add736a645611309d41d07dc7d9a891787d5221a3098631738",
+      "original_bytes": 1520
+    },
+    {
+      "path": "res/drawable-nodpi/hp_minute_shadow1.png",
+      "width": 36,
+      "height": 438,
+      "rgba_sha256": "5add82b07bf08bed4095327d0fb149b8149a13dba702b364b9f0a2ff0a9f320c",
+      "original_bytes": 1620
+    },
+    {
+      "path": "res/drawable-nodpi/hp_minute_shadow2.png",
+      "width": 40,
+      "height": 444,
+      "rgba_sha256": "9f7fd881ca4a256aea60a2b1b6f9762d1f66461c60a2f5aeb1c97370bb6a1ac4",
+      "original_bytes": 1660
+    },
+    {
+      "path": "res/drawable-nodpi/hp_minute_shadow3.png",
+      "width": 44,
+      "height": 448,
+      "rgba_sha256": "f81487bdc133a5082049f6922193019f70b12571f28761f726fc435b3694c4ba",
+      "original_bytes": 1698
+    },
+    {
+      "path": "res/drawable-nodpi/hp_pin_active.png",
+      "width": 30,
+      "height": 30,
+      "rgba_sha256": "c01b1e026fe973a3c42554a974889d17eaac216aa3faf35e388e8c0547a3bad5",
+      "original_bytes": 2099
+    },
+    {
+      "path": "res/drawable-nodpi/hp_pin_ambient.png",
+      "width": 22,
+      "height": 22,
+      "rgba_sha256": "2f478f45c2698dafbf2d5ac4fce52ffc5db586cb9acc24feaf2a623aadba2558",
+      "original_bytes": 809
+    },
+    {
+      "path": "res/drawable-nodpi/hp_plate.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "2b1ffb4b557c26e730b079cfc6c87846056548dc4af39d4f4c57075e9fccbcf5",
+      "original_bytes": 317657
+    },
+    {
+      "path": "res/drawable-nodpi/hp_previous.png",
+      "width": 338,
+      "height": 134,
+      "rgba_sha256": "6fcc85bb3798ac8a67d749bf01636e03555b7a8015765f3d21cfd3fb37d425f8",
+      "original_bytes": 3558
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_0_1.png",
+      "width": 9,
+      "height": 9,
+      "rgba_sha256": "f47f69f137bbe94b7b163a37abf22d56bc397705c1b877cd759a988125c6159c",
+      "original_bytes": 189
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_0_120.png",
+      "width": 338,
+      "height": 134,
+      "rgba_sha256": "412307744b952979c73ec4993b85c5d1d6c936a641d8e17ecaf294677719fd4b",
+      "original_bytes": 3616
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_0_15.png",
+      "width": 48,
+      "height": 36,
+      "rgba_sha256": "a659223f59c1b758e26358a86b6ae80b02c7d056dc2d4e0c1b387755a4d6a149",
+      "original_bytes": 546
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_0_3.png",
+      "width": 14,
+      "height": 9,
+      "rgba_sha256": "c415b33fd77067577d9d91ac0823fcc421ecdc6fb98c5a93e0c56dc2e75a1021",
+      "original_bytes": 218
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_0_30.png",
+      "width": 90,
+      "height": 46,
+      "rgba_sha256": "ea3d070364b99bb4d2a673a216426e9c7ff82f3cfdc70eb35c9e5342843509fc",
+      "original_bytes": 933
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_0_60.png",
+      "width": 173,
+      "height": 119,
+      "rgba_sha256": "875d72c8f33969e970cc17f03fe2e0ad805ad2fededf6c2edba3ca345cb01e2b",
+      "original_bytes": 1891
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_0_7.png",
+      "width": 26,
+      "height": 11,
+      "rgba_sha256": "7d0d5169e566485d220512c6a29b764a6388bbd5443bf15fadecb7308b4c539f",
+      "original_bytes": 278
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_100_101.png",
+      "width": 9,
+      "height": 8,
+      "rgba_sha256": "c74bb16be3569f5f6c4b24e171b1e90670d8ee3fe7892ab8d0cdd558237edd7c",
+      "original_bytes": 172
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_101_102.png",
+      "width": 9,
+      "height": 8,
+      "rgba_sha256": "b0d4428bb4ddbacc6c8226352301ac504c075c60961a722839d46bd967feb88d",
+      "original_bytes": 170
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_101_103.png",
+      "width": 11,
+      "height": 9,
+      "rgba_sha256": "387245958f4ccae79747617df5bfeab0870675c2dbd2f499ec712afe38b12a9c",
+      "original_bytes": 194
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_101_105.png",
+      "width": 17,
+      "height": 14,
+      "rgba_sha256": "6a446b2fffb2fbd68c5f2a34c4182acf0b83d4bdda915fec125bd75f62ec7b30",
+      "original_bytes": 239
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_102_103.png",
+      "width": 9,
+      "height": 8,
+      "rgba_sha256": "5e3f85f9062bcbe21db895901653b31bcead840bcd6cbaf398dd0dc6256eac07",
+      "original_bytes": 170
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_103_104.png",
+      "width": 9,
+      "height": 8,
+      "rgba_sha256": "dfcc4ddfdf73da879f82c018a7f14f6bdfbb198bb854b39752404cbd21e8a20e",
+      "original_bytes": 169
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_103_105.png",
+      "width": 12,
+      "height": 11,
+      "rgba_sha256": "3912a8b73cf0beaae2f17cd99bedd5bfc08f4d09357bcf273f73a8256ad32f20",
+      "original_bytes": 200
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_104_105.png",
+      "width": 9,
+      "height": 9,
+      "rgba_sha256": "da2bd84e0f4c4fd286894cf7e687b1629f9b8de62ddddbf9b1118771364b7380",
+      "original_bytes": 175
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_105_106.png",
+      "width": 9,
+      "height": 10,
+      "rgba_sha256": "ca7de2596f062c7b2e1efc9853eef46940f1b6a3ea0a46ea4ce446c8775ba4e7",
+      "original_bytes": 172
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_105_108.png",
+      "width": 14,
+      "height": 15,
+      "rgba_sha256": "7a438ccd1f62be81cd8b8a0336108a6efb1118c2001a4a79879d59d84bbb3fa4",
+      "original_bytes": 226
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_105_112.png",
+      "width": 25,
+      "height": 22,
+      "rgba_sha256": "08cdd856c561823e0620410b036f95f12aca7e27124a9b431b6f8c44cdf8785d",
+      "original_bytes": 321
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_105_120.png",
+      "width": 47,
+      "height": 24,
+      "rgba_sha256": "ff201b53777e62745a4d1396b58dce3d1284dc92ceb24bda88825c6404972003",
+      "original_bytes": 510
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_106_107.png",
+      "width": 9,
+      "height": 10,
+      "rgba_sha256": "95630cd746e1bf7d830c7618aeca10f73846b7c4a0538a27f02808e8bd165071",
+      "original_bytes": 186
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_106_108.png",
+      "width": 12,
+      "height": 12,
+      "rgba_sha256": "020bf4a1f0d07dcaf87a5753411f4fbb32c01ed086449a4c5d8c75e1029e7faf",
+      "original_bytes": 204
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_107_108.png",
+      "width": 9,
+      "height": 8,
+      "rgba_sha256": "17c6d7a5c4f6d27e4c2400251d7fa588934c94339ab9e5bfc9ca874280a6daed",
+      "original_bytes": 163
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_108_109.png",
+      "width": 9,
+      "height": 8,
+      "rgba_sha256": "e4d038ae2ad048e1fe1d49a87f538ff736b26305aeef5aa3cbbfcaf67260b20a",
+      "original_bytes": 169
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_108_110.png",
+      "width": 12,
+      "height": 9,
+      "rgba_sha256": "b6f120af79bff08229507f88ae619c9e11f134a929ba95ed61fcfd862209e0ee",
+      "original_bytes": 192
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_108_112.png",
+      "width": 17,
+      "height": 13,
+      "rgba_sha256": "706cebc06b2f1fb4e806a42534aa826460c4911ef3ffec5e3991477d81b07945",
+      "original_bytes": 244
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_109_110.png",
+      "width": 9,
+      "height": 7,
+      "rgba_sha256": "563b0df9bcf3855836f4a1dfec464fc68ab53e81b7b4f92c278e5f7c44267340",
+      "original_bytes": 163
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_10_11.png",
+      "width": 9,
+      "height": 12,
+      "rgba_sha256": "ecab5bd88efc1a5453f9517d5507323a906e768775427ce5525a6deee5d911f5",
+      "original_bytes": 205
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_110_111.png",
+      "width": 9,
+      "height": 8,
+      "rgba_sha256": "53e30dfc6d920bd951782de205c789e03132e68c7c0530e338e1d8410b2dfbbe",
+      "original_bytes": 169
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_110_112.png",
+      "width": 12,
+      "height": 10,
+      "rgba_sha256": "023e7eac99e4bf6f80cd41bc8fcb2eb5bd712c032ab92bf1aff909d07f7dcc91",
+      "original_bytes": 201
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_111_112.png",
+      "width": 9,
+      "height": 8,
+      "rgba_sha256": "3dfac013f4e8eb2fd13e219d857a3d78e77a8d3cd06d2de840291ae72a8de6c8",
+      "original_bytes": 185
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_112_113.png",
+      "width": 9,
+      "height": 8,
+      "rgba_sha256": "6d4a2c5ec44b5ad9463c0c9ba64b10c80ceedc43084ceddd5c1251750f980017",
+      "original_bytes": 167
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_112_114.png",
+      "width": 12,
+      "height": 9,
+      "rgba_sha256": "8cd560bbf521c5ae1a813720c25aa1e11250ca6b36ed11a98099312537baf80e",
+      "original_bytes": 200
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_112_116.png",
+      "width": 17,
+      "height": 10,
+      "rgba_sha256": "34f0b2bf81fb25b19c503e06dc9e098abf78f9328c56304ef14ddc6fc80899a9",
+      "original_bytes": 239
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_112_120.png",
+      "width": 28,
+      "height": 21,
+      "rgba_sha256": "0c9156a40698ea7a9c9b1b57121b16344f99a42772c6c4142c071da3bc2a3ec8",
+      "original_bytes": 347
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_113_114.png",
+      "width": 9,
+      "height": 7,
+      "rgba_sha256": "301ec88e0f907c86a16618757dbb1b18c11ee7e210e8d1efc50eb123a79ac144",
+      "original_bytes": 171
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_114_115.png",
+      "width": 9,
+      "height": 7,
+      "rgba_sha256": "324c451fc8489581cc70fb9604c01e1642f8c9308e77aca52b8dae7e6a58a4e1",
+      "original_bytes": 166
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_114_116.png",
+      "width": 12,
+      "height": 10,
+      "rgba_sha256": "9380022bcb7850b3090ad735fe433edb7d32908761c8a9da45fe2b31c6dbec2d",
+      "original_bytes": 200
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_115_116.png",
+      "width": 9,
+      "height": 9,
+      "rgba_sha256": "a5b3f97abe83f311bdd7de4ac52f209b298b5adae053551fbd58d92b81773f6b",
+      "original_bytes": 173
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_116_117.png",
+      "width": 9,
+      "height": 11,
+      "rgba_sha256": "cd7965cfc212f0b514134f1a17beffdd0800527c7822f8450a5b67927a93f043",
+      "original_bytes": 186
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_116_118.png",
+      "width": 12,
+      "height": 14,
+      "rgba_sha256": "9bc75106eda36304a8ba5a8c33d3a251eb93794aeab6901e29946942fef6acc9",
+      "original_bytes": 219
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_116_120.png",
+      "width": 17,
+      "height": 18,
+      "rgba_sha256": "6862a01b92f9a7286db4f5191614cc2b61021620d8bbfde417b00e6ec86dfc49",
+      "original_bytes": 266
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_117_118.png",
+      "width": 9,
+      "height": 9,
+      "rgba_sha256": "a38a41017814b85204d89f96351ddf92395524175e6f38c1bc4d085ff407cfad",
+      "original_bytes": 175
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_118_119.png",
+      "width": 9,
+      "height": 9,
+      "rgba_sha256": "dbd2cc9c5f74cd84e149de6e53a97ef9304befd6c586f04816898d7cfb00eff0",
+      "original_bytes": 174
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_118_120.png",
+      "width": 12,
+      "height": 10,
+      "rgba_sha256": "9b82f59e120878f021e259fa4920b46dbe885cf5f19d01341a68bb2c7cf5ad54",
+      "original_bytes": 196
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_119_120.png",
+      "width": 9,
+      "height": 8,
+      "rgba_sha256": "11e8e665c0e0cf3e98ce5ec2725e01fe7cd58f46f81d49b7d537c99416f20708",
+      "original_bytes": 165
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_11_12.png",
+      "width": 8,
+      "height": 12,
+      "rgba_sha256": "55a10128ff6de37fa1630033453fea86861059796abc724f51f1079a869095ea",
+      "original_bytes": 184
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_11_13.png",
+      "width": 11,
+      "height": 16,
+      "rgba_sha256": "ec1d7efbff2d7268ab167b78d6834d613b16dfc450c6610485e83c8b714d33c3",
+      "original_bytes": 215
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_11_15.png",
+      "width": 17,
+      "height": 16,
+      "rgba_sha256": "8dd611d1d36c280b771935cbda2f4d0dd4ad34f3d4a3f28325af2d0dbbe3d31b",
+      "original_bytes": 274
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_12_13.png",
+      "width": 9,
+      "height": 11,
+      "rgba_sha256": "581406b0b10d05fdfa26a276bf6b46b61b24c29d797c6e2a01961c64a11dff42",
+      "original_bytes": 187
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_13_14.png",
+      "width": 9,
+      "height": 7,
+      "rgba_sha256": "c348f4e6ba0003ae8be3bf4ec4b85b2ad558ab3890b705bcae6d2552898825dc",
+      "original_bytes": 172
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_13_15.png",
+      "width": 12,
+      "height": 9,
+      "rgba_sha256": "de7b0ad85d67612b94a4c9274d22112586c2b8ee3db94a2685c1c043a0538559",
+      "original_bytes": 198
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_14_15.png",
+      "width": 9,
+      "height": 9,
+      "rgba_sha256": "138c5bd3f4d0aa4102a06b44820d7afd763275672c9aeada63fdd3e1e3084e8c",
+      "original_bytes": 176
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_15_16.png",
+      "width": 9,
+      "height": 11,
+      "rgba_sha256": "d9b4556be0a21f3eb6e9cb03345ce5d78ed553eb1be59a7631cd023e3f112ad1",
+      "original_bytes": 189
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_15_18.png",
+      "width": 14,
+      "height": 18,
+      "rgba_sha256": "775708509c45271c3ebf7f9afe1cc054907836e2ddc0b856f0523a01bea9d600",
+      "original_bytes": 250
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_15_22.png",
+      "width": 25,
+      "height": 19,
+      "rgba_sha256": "23df0781b20f23e11029048de469dea3126ebd354ed8fd6425c3bf31ef409313",
+      "original_bytes": 358
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_15_30.png",
+      "width": 48,
+      "height": 31,
+      "rgba_sha256": "54101deb3eccb7fc087effae983ec8f594d03ee1051dbc4549db2c8d69cafb49",
+      "original_bytes": 551
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_16_17.png",
+      "width": 9,
+      "height": 10,
+      "rgba_sha256": "cb3bae26f427fe1f116c51fd6887d1c485a7133324f256fb010d767cd6961580",
+      "original_bytes": 183
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_16_18.png",
+      "width": 12,
+      "height": 13,
+      "rgba_sha256": "aabe7a20cdb84f5f49575f30f4548bf01b18f0359bbf64d6e41597c4858a9dbd",
+      "original_bytes": 213
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_17_18.png",
+      "width": 9,
+      "height": 9,
+      "rgba_sha256": "7f728a2ea7a03fdea7db63481724345e72ebb9aa1dd11358f2bdf5f48db52047",
+      "original_bytes": 181
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_18_19.png",
+      "width": 9,
+      "height": 8,
+      "rgba_sha256": "6b638ff605f2a9839fca0fb308db591b1472f9bdd16d42bfc6e526776695201a",
+      "original_bytes": 180
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_18_20.png",
+      "width": 12,
+      "height": 8,
+      "rgba_sha256": "5f80f61c33372c941e846409abe3eb0763fd3882606fe714cbe764ed0ec753a5",
+      "original_bytes": 199
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_18_22.png",
+      "width": 17,
+      "height": 12,
+      "rgba_sha256": "6f0cf056ed227c380dc495e7005c01aa9968a663b4d70fb16a20a7927645cc6f",
+      "original_bytes": 255
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_19_20.png",
+      "width": 9,
+      "height": 6,
+      "rgba_sha256": "272557bbc3238ca1382a63076763b7cea44f864d82a4b90c3c3a879124d783fd",
+      "original_bytes": 172
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_1_2.png",
+      "width": 9,
+      "height": 7,
+      "rgba_sha256": "5f5d183b124d0bdbf264a67bfd2f1f2577ce540bdaa904e74338f3586f7a85d6",
+      "original_bytes": 166
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_1_3.png",
+      "width": 11,
+      "height": 7,
+      "rgba_sha256": "942df64279272a5462393a23f21b8ab93dc9da66dbcc13829faaddadcad86615",
+      "original_bytes": 174
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_20_21.png",
+      "width": 9,
+      "height": 9,
+      "rgba_sha256": "6d28fb168963734848c3803690ee79541d2de686186b90bc99b5af1136f149aa",
+      "original_bytes": 173
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_20_22.png",
+      "width": 11,
+      "height": 12,
+      "rgba_sha256": "03defb10337bb56c7318ec3353012d7ee0e16560a39d0aab189eead5044f4b5c",
+      "original_bytes": 205
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_21_22.png",
+      "width": 9,
+      "height": 10,
+      "rgba_sha256": "9804a61c202a94be7301801fa10515ddc6c1a26b0912f13e2ad8cb949eb6de29",
+      "original_bytes": 182
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_22_23.png",
+      "width": 9,
+      "height": 8,
+      "rgba_sha256": "68843a241dd5a21cf01e0cca5c6292ebd6a0ef2e37091b69d9d5b6a0da2b4cbf",
+      "original_bytes": 176
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_22_24.png",
+      "width": 12,
+      "height": 10,
+      "rgba_sha256": "23691598485a774911a333db1834d0f9f67deaa0a1189afc2e550aa8d4001136",
+      "original_bytes": 195
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_22_26.png",
+      "width": 17,
+      "height": 11,
+      "rgba_sha256": "8d1ebd7032286375d07de794c7e9b4dacaa85a2acc8ae0089a87da7d93930270",
+      "original_bytes": 252
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_22_30.png",
+      "width": 29,
+      "height": 25,
+      "rgba_sha256": "c5aa70bd25a2f77b2f0bde16716f7e299910dfcfd2d43abde9ffda8a9b81b863",
+      "original_bytes": 389
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_23_24.png",
+      "width": 9,
+      "height": 8,
+      "rgba_sha256": "04e309a80d78b66fde81151880ec3f9de16b7b79ce3084730694575edafe7a9d",
+      "original_bytes": 190
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_24_25.png",
+      "width": 9,
+      "height": 7,
+      "rgba_sha256": "16f626eeffb7d1ebfe8c6cc86d10a4fa7f0dfc5ac13628557c28b2954d982a64",
+      "original_bytes": 178
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_24_26.png",
+      "width": 11,
+      "height": 8,
+      "rgba_sha256": "3cf2e4bb033206139f8abaa613770903205ad553d7c8119db93e803263897985",
+      "original_bytes": 199
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_25_26.png",
+      "width": 8,
+      "height": 7,
+      "rgba_sha256": "1d4a866df3f62dc1bca53b9d243ae56096f11644941e4f607d962530726609da",
+      "original_bytes": 173
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_26_27.png",
+      "width": 9,
+      "height": 8,
+      "rgba_sha256": "ba5196cbbdf9b5dbec00c6ccaaa779225c96e4c17f48cb9d440f20f2172bd7c0",
+      "original_bytes": 179
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_26_28.png",
+      "width": 12,
+      "height": 11,
+      "rgba_sha256": "98d3f7f59304ebba77f2b04eb5743db7e88872be0371f37f51017f2476fe1962",
+      "original_bytes": 202
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_26_30.png",
+      "width": 18,
+      "height": 20,
+      "rgba_sha256": "013285d2f73781b7147e153df06aa7abac52e95465957960a0d0704182abe72e",
+      "original_bytes": 275
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_27_28.png",
+      "width": 9,
+      "height": 10,
+      "rgba_sha256": "894a6d4ce302fbe7125cb7eea242cd9a9d4da0ea4e7a2e6c9f2e8b8228775735",
+      "original_bytes": 186
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_28_29.png",
+      "width": 9,
+      "height": 10,
+      "rgba_sha256": "b77fd656734851c62a16ede8a8ab712e54b9c48900f5227ed0046c25eb38fff9",
+      "original_bytes": 198
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_28_30.png",
+      "width": 12,
+      "height": 15,
+      "rgba_sha256": "652a952adb708c8b3c77eddec9b4ed0619cb8eaef0a67aadfbaea155051acd37",
+      "original_bytes": 233
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_29_30.png",
+      "width": 9,
+      "height": 11,
+      "rgba_sha256": "0a938c6f6df790ef48f60a29632756ff5c7009c5081c896cbee4383eed86530e",
+      "original_bytes": 183
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_2_3.png",
+      "width": 9,
+      "height": 6,
+      "rgba_sha256": "22c9f1da3e0b63fa284b4730004f54af020c950d98478b6024d81b9a958b57cf",
+      "original_bytes": 164
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_30_31.png",
+      "width": 9,
+      "height": 9,
+      "rgba_sha256": "5fa6d57c1f6b3955159120013295879e6053b94ec1d102edbafaa05bde2666e2",
+      "original_bytes": 172
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_30_33.png",
+      "width": 15,
+      "height": 15,
+      "rgba_sha256": "6a5ac5da8a7f3b35e1117944afdc512daca674642aa225b1884427c6ca1e4f34",
+      "original_bytes": 231
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_30_37.png",
+      "width": 26,
+      "height": 25,
+      "rgba_sha256": "b73a974c015a15415483212c81043cb6c3dad9afc6a81142b12c52a214289b3f",
+      "original_bytes": 341
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_30_45.png",
+      "width": 48,
+      "height": 32,
+      "rgba_sha256": "9da642da41965b95cd160538be3bf625e4f623c965b335ceee5d5d5ee1121b2c",
+      "original_bytes": 506
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_30_60.png",
+      "width": 90,
+      "height": 80,
+      "rgba_sha256": "2faf11a358940be19a7e0ee374d7d6aa80aec80262637e6b1c1e1445716fee32",
+      "original_bytes": 1024
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_31_32.png",
+      "width": 9,
+      "height": 9,
+      "rgba_sha256": "3f5cab3265a7ae5b869ed1fbb34936576fe242cc024692972b44a4c47a563142",
+      "original_bytes": 177
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_31_33.png",
+      "width": 12,
+      "height": 12,
+      "rgba_sha256": "dccc26d0395802db2319c6a2a7c0bc1d4c57c0474f0ff92e8308a0d28fca6956",
+      "original_bytes": 211
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_32_33.png",
+      "width": 9,
+      "height": 9,
+      "rgba_sha256": "3f11f34feecac0b5391b8e9e42b5f186396f03fc4daeff066a44d1253bd5b93a",
+      "original_bytes": 189
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_33_34.png",
+      "width": 9,
+      "height": 10,
+      "rgba_sha256": "fd9dc04c1070a9d4385213bdcce3d98e4d2873015365a1c3b3b7535e4710a678",
+      "original_bytes": 191
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_33_35.png",
+      "width": 12,
+      "height": 13,
+      "rgba_sha256": "f2efb1df008b740434bfa38a24a116e47253b242afa16494f33c86520dcf1fde",
+      "original_bytes": 218
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_33_37.png",
+      "width": 17,
+      "height": 17,
+      "rgba_sha256": "af308226158af7a5543c008a8b3b48947569a8d2043c4def56f30396797bb020",
+      "original_bytes": 272
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_34_35.png",
+      "width": 10,
+      "height": 9,
+      "rgba_sha256": "0ade152dce4567199164ad6c49ca9db57421d0747c69a63cd22a67be7e33dac5",
+      "original_bytes": 178
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_35_36.png",
+      "width": 9,
+      "height": 9,
+      "rgba_sha256": "80b7fe05dc91a31923b1050e5c5a3cadd2375af99321f02ece98124a59e90a89",
+      "original_bytes": 189
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_35_37.png",
+      "width": 12,
+      "height": 10,
+      "rgba_sha256": "45abd5179fa53ed1aa6e675d84c297d39e9248ae3ca05ababfee22a52f1d48d7",
+      "original_bytes": 205
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_36_37.png",
+      "width": 9,
+      "height": 7,
+      "rgba_sha256": "c067d4589ee0193c9de2cf2cc518de2637d43f5adf442da7e9f7e09e8d262a86",
+      "original_bytes": 175
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_37_38.png",
+      "width": 9,
+      "height": 7,
+      "rgba_sha256": "b2c38252462e3135c7806a1ee4b988db573e025da1e86cee35a306dba2cf2a6b",
+      "original_bytes": 175
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_37_39.png",
+      "width": 12,
+      "height": 8,
+      "rgba_sha256": "d882afbfbfa7f21be5388ee12d3c99d9f35cbfe1b7aa8ee45a5e5f6dd9fe4626",
+      "original_bytes": 187
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_37_41.png",
+      "width": 17,
+      "height": 9,
+      "rgba_sha256": "898d333285c1b5c298198159aa290d60564d3086e7aed8df6e3b9735f01e08b2",
+      "original_bytes": 234
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_37_45.png",
+      "width": 28,
+      "height": 16,
+      "rgba_sha256": "a38ec62a0fc29a55180a38ba9f6a23e73a9548b6fba3fcca278f60c07f4b4b25",
+      "original_bytes": 340
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_38_39.png",
+      "width": 9,
+      "height": 8,
+      "rgba_sha256": "a9ed62e618d9576dedba8f003dad135af8c3688b1366394a897fb533ca9c1a39",
+      "original_bytes": 166
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_39_40.png",
+      "width": 9,
+      "height": 7,
+      "rgba_sha256": "0ebac436181cbb8843d29e927a37d16f9d0aa4bd8fa75c70c39c71575234d1d8",
+      "original_bytes": 176
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_39_41.png",
+      "width": 12,
+      "height": 7,
+      "rgba_sha256": "baa5a026e06de0aba023da067b0d9906340c9a2a236e2753b864126f6671c95c",
+      "original_bytes": 200
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_3_4.png",
+      "width": 9,
+      "height": 6,
+      "rgba_sha256": "d4d4bb2cedeb7b0b15beded5a8f435b2a3cbd3f33a25061569bc8561604c7e87",
+      "original_bytes": 162
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_3_5.png",
+      "width": 12,
+      "height": 7,
+      "rgba_sha256": "fdb306ea394e8e38a4326dfcb013ed05ae5aa16d2fc859a36c0e032b10a18bb4",
+      "original_bytes": 190
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_3_7.png",
+      "width": 18,
+      "height": 8,
+      "rgba_sha256": "73928dbe0e9712de88915ba35674c6910f1b45126d8bb722a251b047014616dd",
+      "original_bytes": 214
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_40_41.png",
+      "width": 9,
+      "height": 6,
+      "rgba_sha256": "d485ba547b2442279f4c388488492df3bda8a88dc2338491b5e8c4e668f07fa3",
+      "original_bytes": 172
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_41_42.png",
+      "width": 9,
+      "height": 8,
+      "rgba_sha256": "c04d9d47fbf8286c1b820bd7dfea3675559c51c535ab13b5e08bba3f9d0bdf1c",
+      "original_bytes": 175
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_41_43.png",
+      "width": 12,
+      "height": 11,
+      "rgba_sha256": "5a8e1beb525c08bb8fc282ff8429311d79e0a7b55de095a886ceee6e8ec1ed43",
+      "original_bytes": 206
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_41_45.png",
+      "width": 17,
+      "height": 16,
+      "rgba_sha256": "f97c90aa1b8984baf1de4f9e8cc04bc968e29758b4b6710543b9086e2e0540ff",
+      "original_bytes": 257
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_42_43.png",
+      "width": 9,
+      "height": 9,
+      "rgba_sha256": "f9faa4109b82dc5d19fc8229f0248a8fb6817ada8646f46787fd0474f63b587a",
+      "original_bytes": 187
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_43_44.png",
+      "width": 9,
+      "height": 9,
+      "rgba_sha256": "51d744972e94b90a822e2d82cca4257cd174c14e7d75c22a03b035c23050eb1e",
+      "original_bytes": 180
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_43_45.png",
+      "width": 11,
+      "height": 12,
+      "rgba_sha256": "9c8faf75a3646a2eaaa8f50cc86a33bb921157fc95043a02a338fcfb27132157",
+      "original_bytes": 204
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_44_45.png",
+      "width": 9,
+      "height": 9,
+      "rgba_sha256": "10b6ed6bcd9df79427ff885507160e0a247020577df95b8cb2f79d408de0f013",
+      "original_bytes": 171
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_45_46.png",
+      "width": 9,
+      "height": 8,
+      "rgba_sha256": "97ed28f512d165207c029a47859676f295ed301dc4f0b409006e37fc70bd9e33",
+      "original_bytes": 180
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_45_48.png",
+      "width": 15,
+      "height": 14,
+      "rgba_sha256": "40fd8da2fd68599c8eebed99e4d19ac761e749e11fdd8e673b9303064fe9606a",
+      "original_bytes": 231
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_45_52.png",
+      "width": 26,
+      "height": 27,
+      "rgba_sha256": "9bb84e40c9ad4539e13bfe198f0b38c7ba8215bc3c41b533807d4d37fda6027c",
+      "original_bytes": 345
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_45_60.png",
+      "width": 48,
+      "height": 54,
+      "rgba_sha256": "4dfd851fe9ca47a990d20f39dbee8300d04e47b7391f7c1bbff09ba6341243d1",
+      "original_bytes": 636
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_46_47.png",
+      "width": 9,
+      "height": 9,
+      "rgba_sha256": "9233a28b89cc68c8479223747c8ff28c5eebec5743578f6f58fe9d6af02bc9fa",
+      "original_bytes": 185
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_46_48.png",
+      "width": 12,
+      "height": 12,
+      "rgba_sha256": "a8416817c3079a0f1e49ec97a002b0145b42aaa04a2ecdecd5884691c2992a30",
+      "original_bytes": 217
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_47_48.png",
+      "width": 9,
+      "height": 10,
+      "rgba_sha256": "f161675baa0d54bfe5e6e141fe564f6ddc8efe1162b4a22656ebdcd6aa4e132f",
+      "original_bytes": 179
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_48_49.png",
+      "width": 10,
+      "height": 9,
+      "rgba_sha256": "a5dd5b7914cd13fa8de4945a7e15e0570ec279f089f36da67a277872b094680d",
+      "original_bytes": 174
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_48_50.png",
+      "width": 12,
+      "height": 13,
+      "rgba_sha256": "72a82a723a366861589ac63f49bfce129021fafcd8b1ffed3c2f4874c14cab2a",
+      "original_bytes": 207
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_48_52.png",
+      "width": 18,
+      "height": 19,
+      "rgba_sha256": "c6f7d5e9b4688df7282bc14039e2fc687ef42cb41e42da71253f198963186937",
+      "original_bytes": 269
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_49_50.png",
+      "width": 9,
+      "height": 10,
+      "rgba_sha256": "5b1464f8dd17b386dbca634a593e7ceaf2410b9478ee48def569fc9ba041e619",
+      "original_bytes": 185
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_4_5.png",
+      "width": 9,
+      "height": 7,
+      "rgba_sha256": "2846c279f3c2a777b00016f8f403dba39e38389111628d17c0337d8a01205fb6",
+      "original_bytes": 178
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_50_51.png",
+      "width": 9,
+      "height": 9,
+      "rgba_sha256": "a9886723c53ee18d787c00bf0d3debca11ea5302967299b79d2ce31cef013717",
+      "original_bytes": 191
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_50_52.png",
+      "width": 12,
+      "height": 12,
+      "rgba_sha256": "f1e63520fcf64b2f3f009962dbf16e19ca32c386358feb1e1788a2e4dc8d0b63",
+      "original_bytes": 217
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_51_52.png",
+      "width": 9,
+      "height": 9,
+      "rgba_sha256": "280933c6aa64250d4f9c25e759ef1601fb02325123f74902624940569b46be21",
+      "original_bytes": 172
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_52_53.png",
+      "width": 9,
+      "height": 8,
+      "rgba_sha256": "4a759ced9b21987f38a648ed6ccc6203efde9f5498bfea9951b1269a49fa99bd",
+      "original_bytes": 173
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_52_54.png",
+      "width": 11,
+      "height": 9,
+      "rgba_sha256": "2fb93013e1178c3c89a771160cc6ab8a996d15a43a0436c94ecdee39a846a496",
+      "original_bytes": 193
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_52_56.png",
+      "width": 17,
+      "height": 15,
+      "rgba_sha256": "7b5b78430c7a37d73afae0057982fd0dda0de43f48f71e977ae414f686d6cb69",
+      "original_bytes": 259
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_52_60.png",
+      "width": 28,
+      "height": 33,
+      "rgba_sha256": "542ec392e45f6ec6fa12dd5b1150e9256984ec6928cf6725f508b8184babaa5c",
+      "original_bytes": 409
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_53_54.png",
+      "width": 9,
+      "height": 7,
+      "rgba_sha256": "7265c3b39dcb0a81019eab152f49257925755ffb4a56ca3f02d9742ab75567ac",
+      "original_bytes": 168
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_54_55.png",
+      "width": 9,
+      "height": 8,
+      "rgba_sha256": "45cb0c8dcf5d7c04949de94a2aa2ea4b88356bea2e054706677a56daf1dc9037",
+      "original_bytes": 167
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_54_56.png",
+      "width": 12,
+      "height": 12,
+      "rgba_sha256": "4e2dd80f05767b826e1753c295277ccb598cbe298a14a581e4ccd6320e15d9a2",
+      "original_bytes": 209
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_55_56.png",
+      "width": 9,
+      "height": 10,
+      "rgba_sha256": "f9e7cefc1c2cdee0ebd4284ed4534fcde651357ab595655f24f18a86ee93852f",
+      "original_bytes": 184
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_56_57.png",
+      "width": 9,
+      "height": 13,
+      "rgba_sha256": "eabb35aabba3f738a7e20e37b2779b7f3c8c9c07a4da4a89cb863794e0b498b5",
+      "original_bytes": 203
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_56_58.png",
+      "width": 12,
+      "height": 19,
+      "rgba_sha256": "aec48c36ef8c52259824b5c8f1f7b893411618eeb187fd080cba17f12b299288",
+      "original_bytes": 257
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_56_60.png",
+      "width": 17,
+      "height": 24,
+      "rgba_sha256": "764e1680fbd594c8063124f4638e2051a2dccb8f6845b84425b780280caa73a0",
+      "original_bytes": 318
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_57_58.png",
+      "width": 9,
+      "height": 12,
+      "rgba_sha256": "43e7092939d8b52a95d12f4581210123f83de3f6dc58c371e1436e1341fe2695",
+      "original_bytes": 196
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_58_59.png",
+      "width": 9,
+      "height": 10,
+      "rgba_sha256": "f339be8f52e145d211f12a3c0b52e1baa87eb7a6d8b3ff0543b86712ddcc7ae3",
+      "original_bytes": 181
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_58_60.png",
+      "width": 12,
+      "height": 12,
+      "rgba_sha256": "0cbb0ced1427936b2f690fb70d8a46349f3c8e503677d593952105aa4e15ab68",
+      "original_bytes": 218
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_59_60.png",
+      "width": 9,
+      "height": 8,
+      "rgba_sha256": "c7dca1af60e23bcb90f7f2a80f97445de87370c4bf272483771d40bb5f0d9ae5",
+      "original_bytes": 180
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_5_6.png",
+      "width": 9,
+      "height": 6,
+      "rgba_sha256": "14585484c7dc48e6a6ff32e4b843b0baab03cc5bf5ab5cd22b1ee4d25f739264",
+      "original_bytes": 173
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_5_7.png",
+      "width": 12,
+      "height": 7,
+      "rgba_sha256": "d2f00c9b203a4d1229533fa2b01a6d749abd7456aa2ae6cb442ecb3b24161884",
+      "original_bytes": 185
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_60_120.png",
+      "width": 171,
+      "height": 134,
+      "rgba_sha256": "03a1a3ae4b4e0f3c84dd824d8da91cfa6ba7e9b2de55ec897567bcf28a5b14f8",
+      "original_bytes": 1868
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_60_61.png",
+      "width": 9,
+      "height": 8,
+      "rgba_sha256": "e5a498ef94fb0b19dc139a8fc33ad844d0050f39f0c1f74c0be96cb49c98b6ea",
+      "original_bytes": 165
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_60_63.png",
+      "width": 14,
+      "height": 15,
+      "rgba_sha256": "43350a7014fc03030016ac71a107ae506a342369e896e78683c22b52f1dd1ead",
+      "original_bytes": 229
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_60_67.png",
+      "width": 25,
+      "height": 28,
+      "rgba_sha256": "d7b76d9ebc754a7d7df44577ab233d62b3a07979835745b13d01739ce49f8932",
+      "original_bytes": 346
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_60_75.png",
+      "width": 47,
+      "height": 57,
+      "rgba_sha256": "7753678c0c95b4c277c2bc41750f2757f99751db218adf7c3def51670c170276",
+      "original_bytes": 640
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_60_90.png",
+      "width": 89,
+      "height": 86,
+      "rgba_sha256": "f7219a4c935bd53d0f0f8e7f65f1356713737541e019063a857eab48bcc1e01b",
+      "original_bytes": 1026
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_61_62.png",
+      "width": 9,
+      "height": 10,
+      "rgba_sha256": "5fae7e77772f00c8d8a62299afc2fef1a953fe560c395a1de4e92742490ed9a9",
+      "original_bytes": 187
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_61_63.png",
+      "width": 11,
+      "height": 13,
+      "rgba_sha256": "0ea5474873662bf735f19bdd6412375172aad42bc462bf583c22eb107e9039ec",
+      "original_bytes": 211
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_62_63.png",
+      "width": 9,
+      "height": 9,
+      "rgba_sha256": "fbf1e457cc3274f54fd3646ffed185f242e8986552cb0340fab1e59a79b1d1b5",
+      "original_bytes": 175
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_63_64.png",
+      "width": 9,
+      "height": 9,
+      "rgba_sha256": "341d2b00775d0507984374083acccd6b9ce513648dd7b5b6b082767ab7e5529d",
+      "original_bytes": 193
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_63_65.png",
+      "width": 12,
+      "height": 11,
+      "rgba_sha256": "733b463f5f370ffa9474e93a42c7519655d55aeef7d7c70c93cc708c22c66aec",
+      "original_bytes": 203
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_63_67.png",
+      "width": 17,
+      "height": 19,
+      "rgba_sha256": "0033b006b95e5be9107956e3130da3dfff42477748ca4aafa761057fa3fac655",
+      "original_bytes": 271
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_64_65.png",
+      "width": 9,
+      "height": 8,
+      "rgba_sha256": "a8008b34acb767d74e44afbef6984687f14079133a62078ddbbd36c7703af940",
+      "original_bytes": 185
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_65_66.png",
+      "width": 9,
+      "height": 9,
+      "rgba_sha256": "57da1cef5666abb10084e46de85bfa17305a7d207379d30aad7cfe6d1637cfe2",
+      "original_bytes": 171
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_65_67.png",
+      "width": 11,
+      "height": 14,
+      "rgba_sha256": "d32b5330d3748fea20bc3d2030ee2ceee7596c93ecfb50da224a009704b773ae",
+      "original_bytes": 215
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_66_67.png",
+      "width": 9,
+      "height": 11,
+      "rgba_sha256": "47f88e44c1d39557ccc600b4049d959dec2f1316459ce99e584ff0ac333ccbd8",
+      "original_bytes": 192
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_67_68.png",
+      "width": 9,
+      "height": 11,
+      "rgba_sha256": "b131caab2876c2514abf973e41056e49dfe169bf2387270a937a62aba6ad160e",
+      "original_bytes": 202
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_67_69.png",
+      "width": 12,
+      "height": 16,
+      "rgba_sha256": "6e9891ff52e68314a8245843f69068ebd890615cfe60c05d000e5e08d21f03ba",
+      "original_bytes": 232
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_67_71.png",
+      "width": 17,
+      "height": 21,
+      "rgba_sha256": "6e4445244cadefb63f6e273874085d5666e9dab370150c268d8f01a93f8a92e2",
+      "original_bytes": 286
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_67_75.png",
+      "width": 28,
+      "height": 36,
+      "rgba_sha256": "59f8a5e56a01a14af77709ded748cf505708c2a2501194ceddc74d56104ad9e3",
+      "original_bytes": 408
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_68_69.png",
+      "width": 9,
+      "height": 11,
+      "rgba_sha256": "5fd6f8b8ae53f62673ea2947b032d8f5dae13e4026fe41a3eeadf984452adeb0",
+      "original_bytes": 190
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_69_70.png",
+      "width": 9,
+      "height": 9,
+      "rgba_sha256": "32fa1a66f4cd50e214f035db6416479eb9b1494356e045755042a132ac4a7169",
+      "original_bytes": 175
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_69_71.png",
+      "width": 11,
+      "height": 11,
+      "rgba_sha256": "32f3616ae7ad15bd9209162c71cef3c5c06fa340e5ace68971c7d0cc1dd1cfae",
+      "original_bytes": 200
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_6_7.png",
+      "width": 9,
+      "height": 7,
+      "rgba_sha256": "40cbc932ab932cef361f5d5c52892a23c7ff36acc622fe89d61899a8ab4d85dd",
+      "original_bytes": 167
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_70_71.png",
+      "width": 9,
+      "height": 8,
+      "rgba_sha256": "85eb4892d15769106a84b2683ac485effba3cf45beb8de123bd4e62c91becc54",
+      "original_bytes": 168
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_71_72.png",
+      "width": 9,
+      "height": 10,
+      "rgba_sha256": "2213a359843ec3f0c57c045bab7dc51a13fcbf3bc3fa6c958029a2beb1341d5b",
+      "original_bytes": 193
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_71_73.png",
+      "width": 12,
+      "height": 14,
+      "rgba_sha256": "4b3d58ab8845019924a6de21efec15e04880245cb27a2062e32da2aeef917cf2",
+      "original_bytes": 220
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_71_75.png",
+      "width": 17,
+      "height": 21,
+      "rgba_sha256": "03b41d2b9dbf58c3b7c52e90caee63e2eae405431315bb1c1dfe9c609462e175",
+      "original_bytes": 278
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_72_73.png",
+      "width": 9,
+      "height": 10,
+      "rgba_sha256": "f126228e575998fc18cb53bf14277c3cab55654c7ca7fad95eeb6dff61c8beee",
+      "original_bytes": 195
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_73_74.png",
+      "width": 9,
+      "height": 10,
+      "rgba_sha256": "aa0d65f572fd46a97e6bc75ca23641b9ddaab5bea696b52f0bff8c6dfc126b89",
+      "original_bytes": 181
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_73_75.png",
+      "width": 11,
+      "height": 13,
+      "rgba_sha256": "04b8d6a83a260414af3aaeddcf78a1cb5406c68676991f2c0239a38133cb1815",
+      "original_bytes": 212
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_74_75.png",
+      "width": 9,
+      "height": 9,
+      "rgba_sha256": "748a1646eeb882d2a4cfee06825034267bb7a639f01e3ff0fb42405da5cb862e",
+      "original_bytes": 177
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_75_76.png",
+      "width": 9,
+      "height": 8,
+      "rgba_sha256": "83f5e82b0b4e2a99ef7ec8ce83893a5d78c8336793e5c0ddf9287154c3bdbabf",
+      "original_bytes": 172
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_75_78.png",
+      "width": 15,
+      "height": 14,
+      "rgba_sha256": "6040d3e7912b29efa9c0832c56a04e3325ebd303e17db6afb18e6c3fe3858db3",
+      "original_bytes": 239
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_75_82.png",
+      "width": 26,
+      "height": 27,
+      "rgba_sha256": "cc91c459c9679c4040a540efa98e5810c81a3ce53cbf09ce307e9865681304ab",
+      "original_bytes": 344
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_75_90.png",
+      "width": 48,
+      "height": 35,
+      "rgba_sha256": "c286caf81ef98988145dd2d6d6a7c050a434ede3bf1cb9104d8ad794b4a0bd12",
+      "original_bytes": 521
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_76_77.png",
+      "width": 9,
+      "height": 9,
+      "rgba_sha256": "021ca8a257719a738a4ea8c74a0275eb57cdb932bf9eacdf1fd296d2e12399d8",
+      "original_bytes": 170
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_76_78.png",
+      "width": 12,
+      "height": 13,
+      "rgba_sha256": "382d84b7de194a42ad1e8586ddc2464ddb063d66446cb573a8d6c9e7277b7bcc",
+      "original_bytes": 214
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_77_78.png",
+      "width": 9,
+      "height": 10,
+      "rgba_sha256": "2e0e73072432c440b05439ad709efb0dd2f7f0ae08b3b058f6ce0ebe47803593",
+      "original_bytes": 188
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_78_79.png",
+      "width": 9,
+      "height": 10,
+      "rgba_sha256": "d1a05a020c580784243652eb0d921715d4915b824f1ad74318df26ff2f967a64",
+      "original_bytes": 193
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_78_80.png",
+      "width": 12,
+      "height": 13,
+      "rgba_sha256": "496cd0bb0aceedde832980f5848dba14acf15079a2305090c1243be01f95750b",
+      "original_bytes": 207
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_78_82.png",
+      "width": 18,
+      "height": 19,
+      "rgba_sha256": "feadc91fd48121da0300ccadb16d4140d75e992ccec3b7972b72d6c9848b0f17",
+      "original_bytes": 266
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_79_80.png",
+      "width": 9,
+      "height": 9,
+      "rgba_sha256": "cecb82142cedd3880213ec2450152d052ca91906b37ba73eb3059f772461d5fc",
+      "original_bytes": 173
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_7_11.png",
+      "width": 18,
+      "height": 21,
+      "rgba_sha256": "1b76ef7749c13bc84bd92a8cbd628fac7e476aad6af31af0c4fa08c39ebd35eb",
+      "original_bytes": 300
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_7_15.png",
+      "width": 29,
+      "height": 31,
+      "rgba_sha256": "c4885b00e8cb614cdeb4f5201457bcd57f67e881780a4c5e9e500b494ec1c62c",
+      "original_bytes": 388
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_7_8.png",
+      "width": 9,
+      "height": 7,
+      "rgba_sha256": "0cae268c5cb788c3567eff8189ecf0edbe5a7f09bb4a8bf422590fa934f4a633",
+      "original_bytes": 174
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_7_9.png",
+      "width": 12,
+      "height": 11,
+      "rgba_sha256": "38179369778f440b79211b6b155df78290925fcacdbbe7480297a58179e76f24",
+      "original_bytes": 202
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_80_81.png",
+      "width": 9,
+      "height": 9,
+      "rgba_sha256": "bc84ae3e6925984424cdcd4d94b29f79fe43f36ccd37faa9038f247b7fe29994",
+      "original_bytes": 170
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_80_82.png",
+      "width": 12,
+      "height": 12,
+      "rgba_sha256": "7778b1122af9655a7c342249af868ee70454bb3e2020a9eeae6cd5ddc729f25e",
+      "original_bytes": 204
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_81_82.png",
+      "width": 9,
+      "height": 9,
+      "rgba_sha256": "c9b96cb4f61daaed7cfe1a90cbc0065a1722a378369e8c4d4c91d7d08805d3a9",
+      "original_bytes": 175
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_82_83.png",
+      "width": 9,
+      "height": 10,
+      "rgba_sha256": "c4875c335b170ba662bec31f77149ce84e21a5c0e4a40bc962e7f4bc338183e9",
+      "original_bytes": 188
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_82_84.png",
+      "width": 12,
+      "height": 14,
+      "rgba_sha256": "dd0ae08b690c55afcfa27c55060c52490bb7440ec489180648519b6ceef1a377",
+      "original_bytes": 214
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_82_86.png",
+      "width": 18,
+      "height": 14,
+      "rgba_sha256": "076229af7313782bde3c61810fa70a47ad9cc67e9514a7fd86fe5022c026cab3",
+      "original_bytes": 246
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_82_90.png",
+      "width": 29,
+      "height": 14,
+      "rgba_sha256": "b6fbe394515e22a2da15ef0794fe820322db0bf363a0edf06816d722bfd5b3ed",
+      "original_bytes": 318
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_83_84.png",
+      "width": 9,
+      "height": 10,
+      "rgba_sha256": "bb555e0f0ba943dfa9d4eec4591ce6b47ccd1398694813a05ddc90817bdc8f9a",
+      "original_bytes": 177
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_84_85.png",
+      "width": 9,
+      "height": 6,
+      "rgba_sha256": "ea3eaf747f3ecd2641802148d1836e877a252e8192e15686da6cfdfc27e67790",
+      "original_bytes": 163
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_84_86.png",
+      "width": 12,
+      "height": 7,
+      "rgba_sha256": "0f8c9a61e1fb5eb6dc87500d8307263f11d105b3698ee0bd23eb97750972ac6e",
+      "original_bytes": 172
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_85_86.png",
+      "width": 9,
+      "height": 7,
+      "rgba_sha256": "fe20c44472b1a48584bc89dd3754b17000613fecfc7f8bbb5a04608c4afd3b93",
+      "original_bytes": 162
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_86_87.png",
+      "width": 9,
+      "height": 8,
+      "rgba_sha256": "0f569aa295219617cb799ff550715105e4dba3fd759186abc98d4b49522413ab",
+      "original_bytes": 170
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_86_88.png",
+      "width": 12,
+      "height": 9,
+      "rgba_sha256": "a0a40627fa465671cf87a3968b67967c9ecb88dd8f119453c61c7ee30ee64b6e",
+      "original_bytes": 191
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_86_90.png",
+      "width": 18,
+      "height": 9,
+      "rgba_sha256": "79de6625b626479b085b43f4c4aa776ea2d83124cdd4fd2824e49294453087ce",
+      "original_bytes": 221
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_87_88.png",
+      "width": 9,
+      "height": 7,
+      "rgba_sha256": "3c5a7b8927671de4361b0e0d250a7f4928a33e5fb36022b1aa9b0e50d4263974",
+      "original_bytes": 168
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_88_89.png",
+      "width": 9,
+      "height": 6,
+      "rgba_sha256": "8089d518daf39bbf2c6068fdc6fc64f8dafc03568d733cb98128e802af52b15f",
+      "original_bytes": 163
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_88_90.png",
+      "width": 12,
+      "height": 7,
+      "rgba_sha256": "eb3f6965cebee28799cf5d12f158cddf963a2c87b0ac1d7c610e3dac57c84641",
+      "original_bytes": 188
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_89_90.png",
+      "width": 9,
+      "height": 7,
+      "rgba_sha256": "21db5da4edd58e5e6f6a26ac23992fd333e5f9b88f30f01bb808b12348a3682e",
+      "original_bytes": 163
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_8_9.png",
+      "width": 9,
+      "height": 10,
+      "rgba_sha256": "8c6d03482f8b19164602c64ea7afd504654284fcd34dd15585848f21c8b2755e",
+      "original_bytes": 183
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_90_105.png",
+      "width": 48,
+      "height": 39,
+      "rgba_sha256": "47f38d9e22e326e8d70258eb689be6081c6dfb2074e6f6a364956838ed3d982e",
+      "original_bytes": 525
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_90_120.png",
+      "width": 89,
+      "height": 57,
+      "rgba_sha256": "9eb6af2382c21c5dc1400693a747b68827431a787a5d82f49440f4cc37de5b0e",
+      "original_bytes": 910
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_90_91.png",
+      "width": 9,
+      "height": 9,
+      "rgba_sha256": "dd75f19f5bb7236e7d61b64e02ecf4ea5ef00641c438bbc54e7fb995786272fb",
+      "original_bytes": 189
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_90_93.png",
+      "width": 15,
+      "height": 16,
+      "rgba_sha256": "e90c3cdac38b7158eeb78ed9875f6cc682fa99f9b77307c38916f9fc61e5fe7e",
+      "original_bytes": 239
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_90_97.png",
+      "width": 26,
+      "height": 23,
+      "rgba_sha256": "bc3d191eb47489d1e630807f759f2ef58634ab4447f6ed0521ed732e43406da7",
+      "original_bytes": 329
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_91_92.png",
+      "width": 9,
+      "height": 9,
+      "rgba_sha256": "b820e38402aede32c661ae316d5d3e72cd457f6c8ad238c715a2678fc5708ac7",
+      "original_bytes": 180
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_91_93.png",
+      "width": 12,
+      "height": 13,
+      "rgba_sha256": "a9aa2b0fd2481b7cb2dfae08ac87658b56c375e75eb69cfdf615a759d625b2fe",
+      "original_bytes": 214
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_92_93.png",
+      "width": 9,
+      "height": 10,
+      "rgba_sha256": "53e493c5002703bc89f7e33ec3b72eacd6e42b9080dbd382351c1ed5ee733f12",
+      "original_bytes": 186
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_93_94.png",
+      "width": 9,
+      "height": 8,
+      "rgba_sha256": "a64ab4c3fe66afb4886a34adf10ef02ff040d1288b33866b48805edd9240c4b7",
+      "original_bytes": 174
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_93_95.png",
+      "width": 11,
+      "height": 10,
+      "rgba_sha256": "cbbd5cb18fa7a6a92361127b3c07bb59e634abf421066a32cb2d05343f752c3f",
+      "original_bytes": 195
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_93_97.png",
+      "width": 17,
+      "height": 13,
+      "rgba_sha256": "a58ae60ad8d18dc1737bf9c564ac7247ee9287dbc17516d678c1dc24b8f11d13",
+      "original_bytes": 238
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_94_95.png",
+      "width": 9,
+      "height": 8,
+      "rgba_sha256": "07803ebfa47df75105bd283622ea4fa9ef8e3a2cb9c22c94d4095e0b9e9b42a8",
+      "original_bytes": 169
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_95_96.png",
+      "width": 9,
+      "height": 7,
+      "rgba_sha256": "7f7e38be265ac6138b1c072d535036c677313e93e3ff6b6045a8e47a71375dbe",
+      "original_bytes": 164
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_95_97.png",
+      "width": 12,
+      "height": 9,
+      "rgba_sha256": "64113263b076c04211d21c754c0db54bdafd97d73ec92b393dc5a56022b72595",
+      "original_bytes": 198
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_96_97.png",
+      "width": 9,
+      "height": 8,
+      "rgba_sha256": "a7194488767d94ee10d7f1e4e8134aa7c68c768ac7a186f85adfe504e9563ca0",
+      "original_bytes": 170
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_97_101.png",
+      "width": 17,
+      "height": 15,
+      "rgba_sha256": "6f279d0ff2de378161fd92d2ef017ab2af4590386558c0e819710aee34a785b0",
+      "original_bytes": 237
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_97_105.png",
+      "width": 28,
+      "height": 23,
+      "rgba_sha256": "84eb7a02a26e970e2bc012458cff3db1b70d270b4a8843ebd5f3adcf43fe0ce3",
+      "original_bytes": 327
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_97_98.png",
+      "width": 9,
+      "height": 8,
+      "rgba_sha256": "0d835ca090ea682fc24ab8e909194c483d2f445f81f4587f50b415dafde8d467",
+      "original_bytes": 168
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_97_99.png",
+      "width": 11,
+      "height": 11,
+      "rgba_sha256": "0eb19a0e6345fb8588d58306b75e51fb4a6d0af8afe0d58d14695c73af56f261",
+      "original_bytes": 199
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_98_99.png",
+      "width": 9,
+      "height": 9,
+      "rgba_sha256": "7a440179b17ac291160dfa176d38c106b4c78874cef3b1189340e76eeddcb380",
+      "original_bytes": 178
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_99_100.png",
+      "width": 9,
+      "height": 8,
+      "rgba_sha256": "48b8fe1e52ada9d51904c97210db97e4bc56e2b212a64bd3b7142506cb5d82b9",
+      "original_bytes": 166
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_99_101.png",
+      "width": 12,
+      "height": 10,
+      "rgba_sha256": "67b07189afff7a10675521704d56a82c8f89f548dccc3a410daa4c68592473da",
+      "original_bytes": 196
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_9_10.png",
+      "width": 9,
+      "height": 11,
+      "rgba_sha256": "67d891895e58c8c1f3ac5ed9a839656f056f858d044619a923d0a84e6d7eaf1a",
+      "original_bytes": 193
+    },
+    {
+      "path": "res/drawable-nodpi/hp_route_9_11.png",
+      "width": 12,
+      "height": 16,
+      "rgba_sha256": "3baabfa21f07b54de1c93f84ff4d14b3c07379d8b0333f155447818e969d091d",
+      "original_bytes": 244
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_0_1.png",
+      "width": 10,
+      "height": 9,
+      "rgba_sha256": "3057ff4a93147d63295667575dd0633a5bbce732b18e9d43221525bef5a1dfbe",
+      "original_bytes": 182
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_0_120.png",
+      "width": 339,
+      "height": 134,
+      "rgba_sha256": "82ea4a2a172f66513006c4fcf5d0d114fdbea7b15804239f5684e5aed7c72f68",
+      "original_bytes": 3745
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_0_15.png",
+      "width": 49,
+      "height": 37,
+      "rgba_sha256": "288d5be0c84eae756cf5a585363c5371ee0f203982c069ec7dd308b32156e95c",
+      "original_bytes": 606
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_0_3.png",
+      "width": 16,
+      "height": 10,
+      "rgba_sha256": "8483c5b3d3746c43299f17492e4685dba259acd930ce9dd371d60aeda2b3a725",
+      "original_bytes": 237
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_0_30.png",
+      "width": 91,
+      "height": 46,
+      "rgba_sha256": "6cc4e6fe32a64d8d0f52b6e68066ce617571cba45983a6b009b806f3c041c4b2",
+      "original_bytes": 995
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_0_60.png",
+      "width": 174,
+      "height": 119,
+      "rgba_sha256": "f369913f8739deefb996ca04f84cb20556e0e8bf9841a0e8f137c18004e94718",
+      "original_bytes": 1975
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_0_7.png",
+      "width": 27,
+      "height": 11,
+      "rgba_sha256": "e3f7aabe34867799a02edc7aae15e480d6da24598ceab9e140eaca8eea67105a",
+      "original_bytes": 302
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_100_101.png",
+      "width": 10,
+      "height": 9,
+      "rgba_sha256": "952944a670bd20a9c44a834fb0b1bbae080ffc96a6ef3d68288f37dad087b37b",
+      "original_bytes": 180
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_101_102.png",
+      "width": 10,
+      "height": 8,
+      "rgba_sha256": "48aec71140cc5a794631ec85360c4c3ea753462da4f86cc7b41832517d245b00",
+      "original_bytes": 185
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_101_103.png",
+      "width": 13,
+      "height": 10,
+      "rgba_sha256": "f9f74c09c440ebd7ead969a81af15f72b6516f76ae249a832b68f3267289a1e7",
+      "original_bytes": 202
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_101_105.png",
+      "width": 18,
+      "height": 15,
+      "rgba_sha256": "95d55ac0cea27d324e8b624200ddb8a5a1d425a4a8b9f9b8253d07a43f96df06",
+      "original_bytes": 263
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_102_103.png",
+      "width": 10,
+      "height": 9,
+      "rgba_sha256": "18f5a7cfd9ecaa6b29e6bbf0933b72966b1ee91fa6bca1bc1e1f30a3a33daa25",
+      "original_bytes": 193
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_103_104.png",
+      "width": 10,
+      "height": 9,
+      "rgba_sha256": "d8f4b4c7c6a31bdeb35c480f1d70d46b26b9047cd38261257262e314d0fa966e",
+      "original_bytes": 195
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_103_105.png",
+      "width": 12,
+      "height": 12,
+      "rgba_sha256": "9c7a3435368d68fee752e9b3dd9963688708a63e8abf8213f4b00378b8cf27e4",
+      "original_bytes": 210
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_104_105.png",
+      "width": 10,
+      "height": 10,
+      "rgba_sha256": "2aa34a1a935d3f203beb6fff7e23bdeaecc9d10f7c529477290c74fef14180ea",
+      "original_bytes": 185
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_105_106.png",
+      "width": 10,
+      "height": 11,
+      "rgba_sha256": "af8056d22fc35ab3177c5911a0af634d8e33b288dcdba152f5df027684b9a205",
+      "original_bytes": 200
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_105_108.png",
+      "width": 16,
+      "height": 17,
+      "rgba_sha256": "0ff1998f461978bb632bebea49a388126e147cd0839246d25c01f308b98538dd",
+      "original_bytes": 275
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_105_112.png",
+      "width": 27,
+      "height": 23,
+      "rgba_sha256": "58e5eaa728cde294d4169684fe4e699f0a96350edb12045618e9baeacd458979",
+      "original_bytes": 349
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_105_120.png",
+      "width": 48,
+      "height": 25,
+      "rgba_sha256": "62af03e03e71c5ffddf89b78efac6ddd5509ada5f045be3c33a4bd1e7c7d2b55",
+      "original_bytes": 557
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_106_107.png",
+      "width": 10,
+      "height": 11,
+      "rgba_sha256": "5f3fb2bab5e6ec7eb0b772ba40391cdea584dd6bcf3e7095cc5e7c3bd7cd9865",
+      "original_bytes": 189
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_106_108.png",
+      "width": 13,
+      "height": 13,
+      "rgba_sha256": "59110093a108766997bbf26dc1516529dcd3f9ea49d30abd724e2a7c0721fe6f",
+      "original_bytes": 217
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_107_108.png",
+      "width": 10,
+      "height": 10,
+      "rgba_sha256": "9c32e3ad5256f864227e7f03fadd61fdc8400ceb2db37eb785138b88bc39a0eb",
+      "original_bytes": 191
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_108_109.png",
+      "width": 10,
+      "height": 8,
+      "rgba_sha256": "89daab28d56939d64a2180466ba33211aec057bae8ca9b47564e979827c0518c",
+      "original_bytes": 192
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_108_110.png",
+      "width": 13,
+      "height": 10,
+      "rgba_sha256": "5987b0eef191e4243440b692d3a4cce006c7641cc9cdca961b01747037aeb432",
+      "original_bytes": 204
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_108_112.png",
+      "width": 19,
+      "height": 13,
+      "rgba_sha256": "803cf5445c4f1de59a94466fd57bd11e49cc62b48a47b9257a45e4dd003bc0f9",
+      "original_bytes": 245
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_109_110.png",
+      "width": 10,
+      "height": 9,
+      "rgba_sha256": "85bdd5a30e9d9cd2985048664724675c6e62fb1474315a3e14ba812a0ab094fa",
+      "original_bytes": 206
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_10_11.png",
+      "width": 10,
+      "height": 13,
+      "rgba_sha256": "a1795b3ef445441429eccf8744bb3d208cfbca418ac0cd175227513fef642440",
+      "original_bytes": 216
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_110_111.png",
+      "width": 10,
+      "height": 9,
+      "rgba_sha256": "eaad06707ae16b51c9a5da2a2b17260e884ec4b4582b4fcfe707901f7e22ace5",
+      "original_bytes": 194
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_110_112.png",
+      "width": 13,
+      "height": 11,
+      "rgba_sha256": "3a0faa96cd69e5573d2f1575cffc57a06b4971136d506b4583cb8bd0f0b9d3b3",
+      "original_bytes": 218
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_111_112.png",
+      "width": 10,
+      "height": 9,
+      "rgba_sha256": "8b3e5d3b063e520a8c2d826a702a9981ee62dca11824071ed09fde3726511ecc",
+      "original_bytes": 188
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_112_113.png",
+      "width": 10,
+      "height": 8,
+      "rgba_sha256": "051e6961b466e21be75e48ecf12ba1eba26c51e92590c674608c2be923343c18",
+      "original_bytes": 169
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_112_114.png",
+      "width": 13,
+      "height": 9,
+      "rgba_sha256": "63bb80a209c8ac2a1c053d8525b3aadd80ede80a2cce62edabfee625ffda304e",
+      "original_bytes": 216
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_112_116.png",
+      "width": 19,
+      "height": 10,
+      "rgba_sha256": "1e3d3920a04cc66d9fae7aab225e54097ffc6a6f2498d3131ebad656de57c59d",
+      "original_bytes": 254
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_112_120.png",
+      "width": 29,
+      "height": 21,
+      "rgba_sha256": "cc0c649683f9512042ae8ad637fc24678a5f590142a1cd869645e73108b738b3",
+      "original_bytes": 387
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_113_114.png",
+      "width": 10,
+      "height": 8,
+      "rgba_sha256": "a0e1e04bb89b79386711d2cddfd4874a8970d733517363604167265949397bf0",
+      "original_bytes": 193
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_114_115.png",
+      "width": 10,
+      "height": 8,
+      "rgba_sha256": "745444480ad89d010f0167474dc56193b28e2574d9bc9ee0e2023ca8dc86efad",
+      "original_bytes": 187
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_114_116.png",
+      "width": 13,
+      "height": 10,
+      "rgba_sha256": "57212a2f52380e1757603c8e525affa77e85fb2c3a36ed2c42136a5b4c0c7eec",
+      "original_bytes": 229
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_115_116.png",
+      "width": 10,
+      "height": 10,
+      "rgba_sha256": "93d0f67267e30881630d07cfccfad36d54c378e030f6cdc3b28060f89cc8a83d",
+      "original_bytes": 198
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_116_117.png",
+      "width": 10,
+      "height": 11,
+      "rgba_sha256": "dd78ff329c2d46d72134a97e076615108641bd860c25df9b223b3a488bee26d6",
+      "original_bytes": 209
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_116_118.png",
+      "width": 13,
+      "height": 15,
+      "rgba_sha256": "e2eed2dbb84d6f6bba049593de4f4b99bdd181b9525e43be34ef8c713adb707c",
+      "original_bytes": 222
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_116_120.png",
+      "width": 18,
+      "height": 18,
+      "rgba_sha256": "367263fc16442c481a4874075f2294fe562d32b1a650b8a34d7bbcdebe168a42",
+      "original_bytes": 274
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_117_118.png",
+      "width": 10,
+      "height": 11,
+      "rgba_sha256": "3a0c60fb20f2b8396315a0b1900a2897fde8297674d8cca8fcaf0fb5595a1ceb",
+      "original_bytes": 197
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_118_119.png",
+      "width": 10,
+      "height": 9,
+      "rgba_sha256": "df43848e346424cd4f43347637d702f28c9cf52ae387bc84b44ec59f51aed6a1",
+      "original_bytes": 185
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_118_120.png",
+      "width": 12,
+      "height": 10,
+      "rgba_sha256": "2f10206f6b6f3751b419d747887b4561c41c08b04a4f1822050cc6dd02ff09d3",
+      "original_bytes": 194
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_119_120.png",
+      "width": 9,
+      "height": 8,
+      "rgba_sha256": "94b9acbeadb82d8367de3f570794f59aed27b469790d9e05e2399e1b5ef8ca8e",
+      "original_bytes": 179
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_11_12.png",
+      "width": 10,
+      "height": 13,
+      "rgba_sha256": "4ee6e4b89fbe13b700cbc01a0400cd38f4672a090135774c36775ac88e439c19",
+      "original_bytes": 223
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_11_13.png",
+      "width": 13,
+      "height": 17,
+      "rgba_sha256": "f6b85599cb6b910b0adc9a117499c53002a1bf29a7c94e8078d7060201af42fe",
+      "original_bytes": 250
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_11_15.png",
+      "width": 18,
+      "height": 18,
+      "rgba_sha256": "d9c6921bc36d0df38b961b31b9b48bab0c8b1129c156d313ceb693e00f8f678b",
+      "original_bytes": 327
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_12_13.png",
+      "width": 10,
+      "height": 11,
+      "rgba_sha256": "c4e912ba8c293f309c5170cf5975424d05c70382ed42afc2fa9390ecba2a1ab1",
+      "original_bytes": 200
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_13_14.png",
+      "width": 9,
+      "height": 8,
+      "rgba_sha256": "fa8d435eb6404b53d3a60fbafb09f868ae98c622a82d2327d2dfbd72c838d60f",
+      "original_bytes": 186
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_13_15.png",
+      "width": 12,
+      "height": 10,
+      "rgba_sha256": "dad9cb5aeab2d30b9f7af6a4838857c0da9ea4777ac5a441d2ffd9b69252dc5c",
+      "original_bytes": 231
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_14_15.png",
+      "width": 10,
+      "height": 10,
+      "rgba_sha256": "3012a3549575c585f2367a110934aeca870e8013776381bbe67cf1a00355bb48",
+      "original_bytes": 200
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_15_16.png",
+      "width": 10,
+      "height": 12,
+      "rgba_sha256": "2aa6323a77817e43d99566958ad77bff62426cee982be7e4ae48d7b04db076d7",
+      "original_bytes": 204
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_15_18.png",
+      "width": 16,
+      "height": 18,
+      "rgba_sha256": "12c3dac605bcf66f3dc0fdd2123f55454ae23df54cb9854593482211ad889f2d",
+      "original_bytes": 264
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_15_22.png",
+      "width": 27,
+      "height": 20,
+      "rgba_sha256": "827c5b297c030056a5a14dc6dbe3cfdeb6ee87f8c99492586cb5294e7453d9c4",
+      "original_bytes": 377
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_15_30.png",
+      "width": 49,
+      "height": 32,
+      "rgba_sha256": "4c7d58b2b365471ccb1968d714edce8a865b42db8dc6792c4db1dfa9db2429ee",
+      "original_bytes": 579
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_16_17.png",
+      "width": 10,
+      "height": 11,
+      "rgba_sha256": "01b030c65470afc4aa0e0867308377e998669ada558385406d1e1b83930e655b",
+      "original_bytes": 191
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_16_18.png",
+      "width": 13,
+      "height": 14,
+      "rgba_sha256": "4d3bef2a29339a79de433563591d7f354dc395ed991688cc7d22f9a121c77d63",
+      "original_bytes": 225
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_17_18.png",
+      "width": 10,
+      "height": 10,
+      "rgba_sha256": "7c01cfc5c0a0224d4aad959bb6ff4590554b30cc7f0b96493fb9db15c090da87",
+      "original_bytes": 200
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_18_19.png",
+      "width": 10,
+      "height": 9,
+      "rgba_sha256": "325aef98879d41ed2a847d8059fadd3b17a4bf9ecfea5ab0ecc3ee053773ae86",
+      "original_bytes": 183
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_18_20.png",
+      "width": 13,
+      "height": 9,
+      "rgba_sha256": "8ae2e163e1357a6903e1533174d45c492670e6abe507549bab27b35c68be7352",
+      "original_bytes": 223
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_18_22.png",
+      "width": 19,
+      "height": 13,
+      "rgba_sha256": "1daa24002c43be9f8b5a22c1a708e49f5bc57e6c0cb9a88b79f91d35a1a09b9f",
+      "original_bytes": 272
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_19_20.png",
+      "width": 10,
+      "height": 8,
+      "rgba_sha256": "a0ab54191055cc8edf0fcce8b46135402bcb812c9913da895ed102d971e0b93f",
+      "original_bytes": 195
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_1_2.png",
+      "width": 10,
+      "height": 8,
+      "rgba_sha256": "3c760c64f53751d2464a7ab3c6ba9afa7cbde72d9ee9ada92206efdae5471869",
+      "original_bytes": 199
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_1_3.png",
+      "width": 13,
+      "height": 8,
+      "rgba_sha256": "8bb18eaa7c56abddcb6bc4eb1bbbc5d82b11b3657a585df15cdbb0fc291b9c61",
+      "original_bytes": 211
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_20_21.png",
+      "width": 10,
+      "height": 9,
+      "rgba_sha256": "35c1d1cf79a176afcaa8abd466707fea4d6280a4d2986737ec8c50dd8a9295db",
+      "original_bytes": 181
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_20_22.png",
+      "width": 13,
+      "height": 12,
+      "rgba_sha256": "bd70531c4c2554c500656b4d707fee5745ff9a4135bae681c64f4cc86577702a",
+      "original_bytes": 212
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_21_22.png",
+      "width": 10,
+      "height": 10,
+      "rgba_sha256": "b17efa58cadf3947d49032b76e2ef2702fc2b9a01aa303e9d1c99b1c04fe5e49",
+      "original_bytes": 192
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_22_23.png",
+      "width": 10,
+      "height": 10,
+      "rgba_sha256": "19181c25d03dc48ad4f34a0d532362c21bec4aa479e58256c435f17319179368",
+      "original_bytes": 200
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_22_24.png",
+      "width": 12,
+      "height": 11,
+      "rgba_sha256": "d3401f0e8a6ed421bcf4039f6115d763aa816ba845ab525ae0296a5e5b752f8c",
+      "original_bytes": 225
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_22_26.png",
+      "width": 18,
+      "height": 12,
+      "rgba_sha256": "2bd9094a912c971e1ba8dd16acf62431a798db0520f504ca8a0cd61ca78a67fb",
+      "original_bytes": 274
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_22_30.png",
+      "width": 29,
+      "height": 26,
+      "rgba_sha256": "258a4a5e4ceb49523e0baa78ea5dfaff0f8646ee66f41c5fcd142f6387edac7f",
+      "original_bytes": 396
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_23_24.png",
+      "width": 10,
+      "height": 8,
+      "rgba_sha256": "43027f2e02ba5cc8f370fa3ee1735ca0f4994e0e9552f79f7521c726c0750227",
+      "original_bytes": 169
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_24_25.png",
+      "width": 10,
+      "height": 8,
+      "rgba_sha256": "32ece291de3861879c1c1891da17e15d46230b5045b38168aba7bf9a57a5956b",
+      "original_bytes": 182
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_24_26.png",
+      "width": 13,
+      "height": 8,
+      "rgba_sha256": "394d514781048ef6c00d59da955b2935c186a0e785d9e7b89a31ab44b3873530",
+      "original_bytes": 213
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_25_26.png",
+      "width": 10,
+      "height": 7,
+      "rgba_sha256": "fc4c14b3e855b43b115b834e2eaad109dc77e60e6c204ce429d3f520c6903f12",
+      "original_bytes": 188
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_26_27.png",
+      "width": 10,
+      "height": 9,
+      "rgba_sha256": "1c4a74ee45bd251de1dd8d9f27d070157ec6de13a06211ee7109f1ea5bff13b4",
+      "original_bytes": 192
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_26_28.png",
+      "width": 13,
+      "height": 12,
+      "rgba_sha256": "57e0e747131b22e7cccdef0d231e6f5e1bed45908846503c48636fb63495262f",
+      "original_bytes": 228
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_26_30.png",
+      "width": 18,
+      "height": 21,
+      "rgba_sha256": "2dde0faa77ffe56b87cdefdaf54769d0aed5f21be7980abfe26caa0ee3f1e451",
+      "original_bytes": 296
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_27_28.png",
+      "width": 11,
+      "height": 10,
+      "rgba_sha256": "a3c1a087c0db3911331e1f7b4a5e4e4b240ef40851bed53c2d68da114f4f0c96",
+      "original_bytes": 195
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_28_29.png",
+      "width": 10,
+      "height": 12,
+      "rgba_sha256": "b7a7a84404fcbfbfdda960ff48f4eb0edf6ca6803ca64091c9d953f576614b31",
+      "original_bytes": 197
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_28_30.png",
+      "width": 13,
+      "height": 16,
+      "rgba_sha256": "3e109534d33af14849e24ae159dd7b9f5c946964f04d777c58c3750b2607e078",
+      "original_bytes": 236
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_29_30.png",
+      "width": 10,
+      "height": 11,
+      "rgba_sha256": "1dd25e622fe2fbf0c81e349ef9fdbed308386ae84ed946c41951d262eb21a6a3",
+      "original_bytes": 199
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_2_3.png",
+      "width": 10,
+      "height": 7,
+      "rgba_sha256": "a4723f16612f9eae6b8eb64be54a65d74c5a0f6a1bc0f87c19130792dec3b908",
+      "original_bytes": 182
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_30_31.png",
+      "width": 10,
+      "height": 10,
+      "rgba_sha256": "789e82cfb186ffa6e6429fbf3b946bec9d4f6142faafccbb7cefd5d4ee9e9c26",
+      "original_bytes": 185
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_30_33.png",
+      "width": 16,
+      "height": 15,
+      "rgba_sha256": "a68a30fedf7b1f606eec21af9fc8a67b19b607c460951b20cba8a8045ebef016",
+      "original_bytes": 236
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_30_37.png",
+      "width": 27,
+      "height": 26,
+      "rgba_sha256": "77633731521ad6b5ea8ed3f8d4dc91ecaaa715470d223ff737954bd8d6750de1",
+      "original_bytes": 356
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_30_45.png",
+      "width": 49,
+      "height": 32,
+      "rgba_sha256": "85762f53477e2924626c4a18ee6bfe6d2b403e1d056ff481fc09aac698e823b8",
+      "original_bytes": 528
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_30_60.png",
+      "width": 90,
+      "height": 80,
+      "rgba_sha256": "669c13ca8da3b83cd6c41368af68406f8eb89772de63fb0bdb98af301ad2c91d",
+      "original_bytes": 1049
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_31_32.png",
+      "width": 10,
+      "height": 9,
+      "rgba_sha256": "57c06339c2722c4729024b0f705e8bedbad995cfee1e43605d460ae47b216445",
+      "original_bytes": 187
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_31_33.png",
+      "width": 13,
+      "height": 12,
+      "rgba_sha256": "eea3acb9e1e3f3fd99e8ce56c150a91735a0633579f89c676e569c28370b71fc",
+      "original_bytes": 212
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_32_33.png",
+      "width": 11,
+      "height": 10,
+      "rgba_sha256": "17db82c3301dfefa1a0966be3c96affd35d4f7702da6ca56ce1ff525b12a7f06",
+      "original_bytes": 189
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_33_34.png",
+      "width": 10,
+      "height": 10,
+      "rgba_sha256": "cd996aece679c9e6ed02c5d333d578b91fa0951b8775df12586ee37dd479fa53",
+      "original_bytes": 187
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_33_35.png",
+      "width": 13,
+      "height": 14,
+      "rgba_sha256": "03de5971a67b459bf93d442cfe4d63427e42ab3e16f97d28dd92fe26bfd74766",
+      "original_bytes": 233
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_33_37.png",
+      "width": 19,
+      "height": 18,
+      "rgba_sha256": "69199cdbc36dcf4c4655774f1d4529b42a9396597060f18e1a35f05bc6532de8",
+      "original_bytes": 280
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_34_35.png",
+      "width": 10,
+      "height": 11,
+      "rgba_sha256": "28da4836d57a6edb92a9a3a01f85c341fed05a2c29d0d8267698e7b73e5d6211",
+      "original_bytes": 217
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_35_36.png",
+      "width": 10,
+      "height": 10,
+      "rgba_sha256": "b4bd5e7075232406047f1ddd743176dbd74ebd3e5651b0159b20aa4c3154c8ac",
+      "original_bytes": 184
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_35_37.png",
+      "width": 13,
+      "height": 11,
+      "rgba_sha256": "bfab7b7502c32c44dbbfbf83581a2e244b370a8b093bf7560d2cff05a5e9db6e",
+      "original_bytes": 220
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_36_37.png",
+      "width": 9,
+      "height": 8,
+      "rgba_sha256": "83e8d6bee7e82539e7a94f5f8c86f503cd341aa8a63f8fefe36026386ac4af5a",
+      "original_bytes": 185
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_37_38.png",
+      "width": 10,
+      "height": 8,
+      "rgba_sha256": "9279f2a2d903fbf482e5c125d7a580c4a6375d9854f54ad0fd9789c9786edc57",
+      "original_bytes": 193
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_37_39.png",
+      "width": 13,
+      "height": 10,
+      "rgba_sha256": "5a3d4f48190a880acf80b1d8c2d36ae6db967e18ee0c32268bd034b2b49daf48",
+      "original_bytes": 213
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_37_41.png",
+      "width": 19,
+      "height": 11,
+      "rgba_sha256": "0346e0abd090218717d0837651f6520c1add5d78932ac12c7f88621813f3acf1",
+      "original_bytes": 257
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_37_45.png",
+      "width": 30,
+      "height": 17,
+      "rgba_sha256": "1d8f6b1846ca5a7c318049ac739cee148388560a4210ed80a99336a95b752035",
+      "original_bytes": 359
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_38_39.png",
+      "width": 10,
+      "height": 9,
+      "rgba_sha256": "d2f68a0d4dbf16d4d27619622f28fbbdb77e4a33e4643da0931ede83ab1c4fe7",
+      "original_bytes": 194
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_39_40.png",
+      "width": 10,
+      "height": 8,
+      "rgba_sha256": "720ea269fb1749a4ad59d1bd6529d0e0b80c1e2f61c40580e0c42d7fa0905531",
+      "original_bytes": 188
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_39_41.png",
+      "width": 13,
+      "height": 8,
+      "rgba_sha256": "35d70533aac7382e1a3ad04aa24d9078ec37d278ae0396d37eb9326548b0165f",
+      "original_bytes": 208
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_3_4.png",
+      "width": 10,
+      "height": 7,
+      "rgba_sha256": "34d14142b9d6104cbff9adf9293ceb569872abf09decd25b90e081bc1646ec8f",
+      "original_bytes": 186
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_3_5.png",
+      "width": 12,
+      "height": 7,
+      "rgba_sha256": "f6fc11bc453347abaffef4f2ecb167a8ba55063e0fd7a92a885be30f185fe0dc",
+      "original_bytes": 186
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_3_7.png",
+      "width": 18,
+      "height": 8,
+      "rgba_sha256": "65c56253e0087cf934b8c37a6d923fb4113b41c19fa0e3c487cdea9f73f2792b",
+      "original_bytes": 231
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_40_41.png",
+      "width": 10,
+      "height": 7,
+      "rgba_sha256": "b9cce969ded85243e790628f35a9c20cc5c9e4a7886eedca6f95658208824d2b",
+      "original_bytes": 180
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_41_42.png",
+      "width": 10,
+      "height": 9,
+      "rgba_sha256": "b4176d3614f7892eb0371354040afa9e9ec9bd4af36fd4067f045a27b59a506c",
+      "original_bytes": 181
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_41_43.png",
+      "width": 12,
+      "height": 12,
+      "rgba_sha256": "5ef7af14635109709fbc47206a67b2663698b5e110f76d3694e757ffce1b4d72",
+      "original_bytes": 214
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_41_45.png",
+      "width": 18,
+      "height": 17,
+      "rgba_sha256": "ed35bc91a2036f9f30225893a3349f65eae7309134a83d856d0be57a9d42b8f6",
+      "original_bytes": 266
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_42_43.png",
+      "width": 10,
+      "height": 10,
+      "rgba_sha256": "4b755db75a2e8e49a3be514824f3136d162b6ca539ee9a13009d0dd430fb9ebf",
+      "original_bytes": 204
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_43_44.png",
+      "width": 10,
+      "height": 10,
+      "rgba_sha256": "b296305b4efa74b29165db79a367100dd0ad6c9631f7c4c48ba6ddbf3b046e37",
+      "original_bytes": 191
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_43_45.png",
+      "width": 13,
+      "height": 12,
+      "rgba_sha256": "0c2200642fe0d969e1e01fdea8bac8cd84de9f074dc4032652286d1cd0c5a300",
+      "original_bytes": 214
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_44_45.png",
+      "width": 10,
+      "height": 9,
+      "rgba_sha256": "bd65a4e45b9d8f4765b6bc65e633ceab16a04ae665e4d6b1503b0cfd0c704d6d",
+      "original_bytes": 187
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_45_46.png",
+      "width": 10,
+      "height": 9,
+      "rgba_sha256": "92a69a50a69fd08a5eea1d19e29c220315c2075aaea265247488fb18484b5813",
+      "original_bytes": 191
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_45_48.png",
+      "width": 15,
+      "height": 15,
+      "rgba_sha256": "769fb0ae158e2aaea011e465c5efdf75f4d9adc72f117960e60536a72e84def5",
+      "original_bytes": 246
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_45_52.png",
+      "width": 26,
+      "height": 29,
+      "rgba_sha256": "451d93b4d4d32a6fb393bc58ef3e6f29a431a3abb12bd22f1435f793ed79eda1",
+      "original_bytes": 385
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_45_60.png",
+      "width": 48,
+      "height": 55,
+      "rgba_sha256": "a1e02bbadda0f90e498b066e0f209ecc7477f6099b6e037cbfb4fc2ebcdb8017",
+      "original_bytes": 649
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_46_47.png",
+      "width": 10,
+      "height": 10,
+      "rgba_sha256": "ec2504361588e1c37e191bcd18f02eefcd238a2f357a97a0404dc7ddcee7245a",
+      "original_bytes": 193
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_46_48.png",
+      "width": 13,
+      "height": 13,
+      "rgba_sha256": "0421671e28a0608a0e714dca622f9ee440ac3df577abacc61c26f90300e66bc2",
+      "original_bytes": 220
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_47_48.png",
+      "width": 10,
+      "height": 10,
+      "rgba_sha256": "3a4b144f02889c49c40004136eb5f317c19f624fdaa3eba31ca387ca8704cfe2",
+      "original_bytes": 192
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_48_49.png",
+      "width": 10,
+      "height": 11,
+      "rgba_sha256": "eb4023d2cc140b37d2a0206f014a8e1e44581ffede9fecfc691e5b3b194f1f33",
+      "original_bytes": 206
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_48_50.png",
+      "width": 13,
+      "height": 14,
+      "rgba_sha256": "cc048fd5df00c1a175bce5d3b8a49fa7f8fb6687199b35ee96de36a670d1b1a9",
+      "original_bytes": 235
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_48_52.png",
+      "width": 18,
+      "height": 21,
+      "rgba_sha256": "b65cb76b0768e8c31d90583c2c1cff76d63e1e68649e72dad62fe90d1559dcb7",
+      "original_bytes": 303
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_49_50.png",
+      "width": 10,
+      "height": 10,
+      "rgba_sha256": "f41d9f32bbfc2e39c55514c1adac7917f8eb257b90b1cac1a90dcb3f35490fe2",
+      "original_bytes": 199
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_4_5.png",
+      "width": 9,
+      "height": 7,
+      "rgba_sha256": "242a06f14708d8000e199fca9a7e41af5d62bf5badcedb97dd689e6af57f7ab7",
+      "original_bytes": 179
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_50_51.png",
+      "width": 11,
+      "height": 11,
+      "rgba_sha256": "8c9774a18d0190e6e08729c4ae3a839ce4d997416544c31c95dbb1eb759a3df5",
+      "original_bytes": 195
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_50_52.png",
+      "width": 13,
+      "height": 14,
+      "rgba_sha256": "f623875fd03ee9750a06f03e1e8778e9e13b7c6c717e6447eb321e393c220d46",
+      "original_bytes": 229
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_51_52.png",
+      "width": 10,
+      "height": 10,
+      "rgba_sha256": "cc20aba94c6decfb200ca426017dbf7d8de9b8e768c4a17fcbaf385cd8b51d1c",
+      "original_bytes": 195
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_52_53.png",
+      "width": 10,
+      "height": 9,
+      "rgba_sha256": "6c52e808e91efae4a8a447fcbf8a043deb894099398ab1307d346593421c3e82",
+      "original_bytes": 191
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_52_54.png",
+      "width": 13,
+      "height": 10,
+      "rgba_sha256": "53475a977a7dedb3cf167cc9cb4a44c7c02b922383931fb7913c42e3fb6ffe62",
+      "original_bytes": 214
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_52_56.png",
+      "width": 18,
+      "height": 17,
+      "rgba_sha256": "24b7b10fc3d7e32faeb4210e49c856fc5c64e0c94ef7fca9327a41c7a2619d1d",
+      "original_bytes": 268
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_52_60.png",
+      "width": 30,
+      "height": 34,
+      "rgba_sha256": "dfc3ec39ac81c8f9c8c838f3e42f1eaa7408bc7af31cd27c6227a6ea02dce340",
+      "original_bytes": 421
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_53_54.png",
+      "width": 10,
+      "height": 8,
+      "rgba_sha256": "42f762228a121ca928a2384dba0d58bf93fa736d363965b15008c0f766848164",
+      "original_bytes": 200
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_54_55.png",
+      "width": 10,
+      "height": 9,
+      "rgba_sha256": "0516f0150e15e7ff9264bb32e532901275ba72a66ac8a1b7bf00ddb59781bac7",
+      "original_bytes": 190
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_54_56.png",
+      "width": 12,
+      "height": 14,
+      "rgba_sha256": "446b6ff16c6610195f1ad314d4e02f0277c0c6381a3cfa7b1a8239f6e1484c9b",
+      "original_bytes": 237
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_55_56.png",
+      "width": 10,
+      "height": 12,
+      "rgba_sha256": "f4764257492d25ffdacdf3ed3c7271ab36522e29b3fd5f990e58d4e40fa095f1",
+      "original_bytes": 210
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_56_57.png",
+      "width": 10,
+      "height": 13,
+      "rgba_sha256": "8ba72466bc0ca9b976f3e95117c8eb6af7a82e288f12495cbaf07aeece5c0d77",
+      "original_bytes": 210
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_56_58.png",
+      "width": 13,
+      "height": 19,
+      "rgba_sha256": "a0d90921e504d4e9fa1f9eb2dac28807120f843800acff88c93fc43433ce338c",
+      "original_bytes": 256
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_56_60.png",
+      "width": 19,
+      "height": 24,
+      "rgba_sha256": "44ffa4ee18d0fb3f002ba75de7bbfb1e14c36308beb420bf111bdcf36d95378f",
+      "original_bytes": 303
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_57_58.png",
+      "width": 10,
+      "height": 13,
+      "rgba_sha256": "069388958ab9f51102b4333e6ad0afd497fbcaad37f8340b6d458a040526415a",
+      "original_bytes": 212
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_58_59.png",
+      "width": 10,
+      "height": 11,
+      "rgba_sha256": "6addcc474fea22f3bf63c0a3b6986f6eea7bf71f09d76f0332d40376382c463d",
+      "original_bytes": 201
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_58_60.png",
+      "width": 13,
+      "height": 12,
+      "rgba_sha256": "9ce4e3bed602040d118b5adbaec8abf45279648bfc39fc7039d27d620f907b8b",
+      "original_bytes": 222
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_59_60.png",
+      "width": 10,
+      "height": 8,
+      "rgba_sha256": "7bce6f19cf91ed87ae27382744792a38d774ea862bd46071fff6405594c51ff8",
+      "original_bytes": 177
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_5_6.png",
+      "width": 10,
+      "height": 8,
+      "rgba_sha256": "da4e4dad459fd9e2b5bc90ec45dfdbfa655d9642a93260a6ddf2741f247d1ca3",
+      "original_bytes": 185
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_5_7.png",
+      "width": 13,
+      "height": 8,
+      "rgba_sha256": "aeb297c9cf0d731f890731b87701100640baa05a348f3f12ea9d308f45767cc2",
+      "original_bytes": 204
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_60_120.png",
+      "width": 171,
+      "height": 134,
+      "rgba_sha256": "e6c63ff2894d6eaf8a7b804d93e634d7b97b80c3bcd8632ddb7efd67620160ef",
+      "original_bytes": 1996
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_60_61.png",
+      "width": 9,
+      "height": 9,
+      "rgba_sha256": "f966de1b323cce973185f5da1c0ad58aeff8617b891f4289ccd495269911fa74",
+      "original_bytes": 184
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_60_63.png",
+      "width": 15,
+      "height": 16,
+      "rgba_sha256": "ec643c47dc999b78d4bfb83f1029a729dc0b9021778b7f5c9065b41414c3b259",
+      "original_bytes": 263
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_60_67.png",
+      "width": 26,
+      "height": 28,
+      "rgba_sha256": "eefb51f5b879dbeb6556aa947d400611d3c535c0fcb1ad29717e59742be7ebd5",
+      "original_bytes": 376
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_60_75.png",
+      "width": 48,
+      "height": 57,
+      "rgba_sha256": "3bef872bd7390ab006e9825955425e95e60f62f77c46c1c415a35eebc1f7db9c",
+      "original_bytes": 650
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_60_90.png",
+      "width": 89,
+      "height": 87,
+      "rgba_sha256": "506f58943062830c72f4b50cc1ea71ad1a0d6025acb1b966aa0c277817d17b8f",
+      "original_bytes": 1125
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_61_62.png",
+      "width": 10,
+      "height": 11,
+      "rgba_sha256": "3aa577e824e07d8a20be1e69fe9b6c33242bfe8135d78fa0d60d941bfebbbeea",
+      "original_bytes": 198
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_61_63.png",
+      "width": 13,
+      "height": 15,
+      "rgba_sha256": "ca95fc29fd739fb8e581aaa035334f390b5443198d7f03d178bb93924b868319",
+      "original_bytes": 245
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_62_63.png",
+      "width": 10,
+      "height": 11,
+      "rgba_sha256": "55ae211d8e1e442d59cebc780084e526e398130d9c8b90d0d1897903dd7fd73d",
+      "original_bytes": 205
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_63_64.png",
+      "width": 10,
+      "height": 10,
+      "rgba_sha256": "92897ada831c345d44a12660b937b91ff6232481d603f3fa1692ec0c470569b5",
+      "original_bytes": 188
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_63_65.png",
+      "width": 12,
+      "height": 12,
+      "rgba_sha256": "e6a008183166a1a1f06df66f3fdf7c46355f3668b9521c0bfa9007086a7f172a",
+      "original_bytes": 218
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_63_67.png",
+      "width": 18,
+      "height": 19,
+      "rgba_sha256": "5c57b3205a9b90e65c9b3e2a538d378586dbf7f8928ac8507790b3e9d9e1c0f2",
+      "original_bytes": 291
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_64_65.png",
+      "width": 10,
+      "height": 10,
+      "rgba_sha256": "51a4aeb234b670bb562130e40b1220fab9e1208d5e2232595d1eb8d0dc9ef1da",
+      "original_bytes": 195
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_65_66.png",
+      "width": 10,
+      "height": 10,
+      "rgba_sha256": "124a9f6c17c401883a1d915cb1be45485c2ca8c5d20a7b8adb68da3ebb415bf4",
+      "original_bytes": 203
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_65_67.png",
+      "width": 13,
+      "height": 14,
+      "rgba_sha256": "7369a1953a1a5316fb9cbfbec4ed801ecdcda7b7ca60d83fece1133f006156c7",
+      "original_bytes": 239
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_66_67.png",
+      "width": 10,
+      "height": 11,
+      "rgba_sha256": "e15d71f0e540b593b446aac3e6871a1fed3a5387ef3c5a7c4d4fcb803ee18cd8",
+      "original_bytes": 208
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_67_68.png",
+      "width": 10,
+      "height": 12,
+      "rgba_sha256": "f65c4878622c71b6f5ae4d6b7aeee1bc28b699cd1be5539b4b77b2e9a5fb7d00",
+      "original_bytes": 217
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_67_69.png",
+      "width": 12,
+      "height": 16,
+      "rgba_sha256": "62695683de31f79fffc8eb9b0215f359d11a9a624fde7b443f8836372aaaa997",
+      "original_bytes": 252
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_67_71.png",
+      "width": 18,
+      "height": 22,
+      "rgba_sha256": "63c470ea6ac5487860c1dabb8ffebedb1f0950031df15c40d6690689cc40b815",
+      "original_bytes": 307
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_67_75.png",
+      "width": 29,
+      "height": 36,
+      "rgba_sha256": "adbe0b212a9f8488d5ce04059f406a97805782f2a0ea280240127c19054017f9",
+      "original_bytes": 399
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_68_69.png",
+      "width": 10,
+      "height": 11,
+      "rgba_sha256": "6170cb411f4353dc032988eee3e5e3e888f7492489dd33c85a9f85a46cec987c",
+      "original_bytes": 203
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_69_70.png",
+      "width": 10,
+      "height": 10,
+      "rgba_sha256": "5e3a483467a4a3b24588ba2cf1ec1c288294dca38f39697b3841351e8dff6c33",
+      "original_bytes": 189
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_69_71.png",
+      "width": 13,
+      "height": 13,
+      "rgba_sha256": "0f7d1538538afc9683608410dfd3d7459ad0153a9ae8351c590905e6127be2e0",
+      "original_bytes": 214
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_6_7.png",
+      "width": 10,
+      "height": 7,
+      "rgba_sha256": "9b63fa04ec558e58297853b59403322af8b4922c534d5c4849cee2d95f6ec1d1",
+      "original_bytes": 185
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_70_71.png",
+      "width": 10,
+      "height": 10,
+      "rgba_sha256": "a811b1f8a20b6a018b05d0126ef030d03a7177751f353458a04fd311b9621738",
+      "original_bytes": 180
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_71_72.png",
+      "width": 10,
+      "height": 11,
+      "rgba_sha256": "24f6c9a8c88b93d23a463598dffad5fec007404688370dd8c2a22230ed7029c8",
+      "original_bytes": 194
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_71_73.png",
+      "width": 12,
+      "height": 15,
+      "rgba_sha256": "960db445e37a4aec44f8faeb6989f502db3656dd5d33b697b3111bf96a078578",
+      "original_bytes": 237
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_71_75.png",
+      "width": 18,
+      "height": 21,
+      "rgba_sha256": "306557ae503dfa973101650b54916fd3e278ef5062dcca72e2d1c0e3650f33d8",
+      "original_bytes": 292
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_72_73.png",
+      "width": 10,
+      "height": 12,
+      "rgba_sha256": "d5b0c117d84407862fb9efe3b1a52130c96cbc597c14c709a3eec482a8a3a03c",
+      "original_bytes": 210
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_73_74.png",
+      "width": 10,
+      "height": 11,
+      "rgba_sha256": "08ca250c4964fcc48d5c12292e3174b4d52be8e50496b4090a60702f1f7d1713",
+      "original_bytes": 203
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_73_75.png",
+      "width": 13,
+      "height": 13,
+      "rgba_sha256": "3a8f8d5f9435de47032a02674a29165b1d3da7902c65679b8bf1c63360bb9cf8",
+      "original_bytes": 219
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_74_75.png",
+      "width": 10,
+      "height": 9,
+      "rgba_sha256": "c6e69a8ae58a94fa82ad8573749362e35beb4d4374b6ad9d2bc2a7e0f01833ab",
+      "original_bytes": 181
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_75_76.png",
+      "width": 10,
+      "height": 9,
+      "rgba_sha256": "573bd021c58beb0f111abc5d4596ff5cf55a8db9dc0f4a84297dd99fc4de259a",
+      "original_bytes": 184
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_75_78.png",
+      "width": 15,
+      "height": 15,
+      "rgba_sha256": "477a44f821be6d1765dcd1c9ddab7d6da80b919b9a5be40e1f8c18453fb7b5cd",
+      "original_bytes": 257
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_75_82.png",
+      "width": 26,
+      "height": 29,
+      "rgba_sha256": "55548a8107875744607f7c455521d4b2d7bdac033b1c045050bb9e5d31f315ba",
+      "original_bytes": 386
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_75_90.png",
+      "width": 48,
+      "height": 37,
+      "rgba_sha256": "c16489014a1716b0990d0adcab496c0baa57772d3dcbab473fee5a3cf2972191",
+      "original_bytes": 621
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_76_77.png",
+      "width": 10,
+      "height": 10,
+      "rgba_sha256": "5958ca5de63f7ca6eda022bc5c9559dd65c4945e334f1924c5eefcd50fd7870a",
+      "original_bytes": 187
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_76_78.png",
+      "width": 13,
+      "height": 13,
+      "rgba_sha256": "652838084c9fffde6b055d26e3ac90e623b0afd6834a1068838a24a319a4103e",
+      "original_bytes": 231
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_77_78.png",
+      "width": 10,
+      "height": 11,
+      "rgba_sha256": "dee1fd1ef6c4e3519beb70292aaf44cf750486a4f06eb08f6a6976a3281c6093",
+      "original_bytes": 207
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_78_79.png",
+      "width": 10,
+      "height": 11,
+      "rgba_sha256": "9bd5e5efaf94a596e35ac5d0058234f1ee4f63b920fb03a295cde8c437f717e9",
+      "original_bytes": 206
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_78_80.png",
+      "width": 13,
+      "height": 15,
+      "rgba_sha256": "5cd0239ab413c5792de69adc07ffeaab420bce419917b17974f4da28698a928e",
+      "original_bytes": 241
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_78_82.png",
+      "width": 18,
+      "height": 21,
+      "rgba_sha256": "98e79e9ae4e59980c802bae81afd3e57de7a637d360080cba2c5613deb307d62",
+      "original_bytes": 312
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_79_80.png",
+      "width": 10,
+      "height": 11,
+      "rgba_sha256": "dcb048b40ec57e24ba8c0f0e92c72bd0b8fe3a517032a14f6b4796e398864472",
+      "original_bytes": 192
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_7_11.png",
+      "width": 18,
+      "height": 23,
+      "rgba_sha256": "9e3c5c7232a66adec7795b1497b526e05e2e167e5076ad7c68131cd3408dbe50",
+      "original_bytes": 320
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_7_15.png",
+      "width": 29,
+      "height": 33,
+      "rgba_sha256": "f6074c7c027821ac73963549e80818dffcaac7d331683d9182e0ecac93fedfbc",
+      "original_bytes": 444
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_7_8.png",
+      "width": 10,
+      "height": 9,
+      "rgba_sha256": "8e40f118272b7e0e1553419f35128941d6e62228f6524b02ef7a8ef4cd393ac3",
+      "original_bytes": 191
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_7_9.png",
+      "width": 13,
+      "height": 12,
+      "rgba_sha256": "e91b2a836475a35a21df5172c0382104212bcd877dd71a85fb1d4c7d12a454d1",
+      "original_bytes": 219
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_80_81.png",
+      "width": 10,
+      "height": 10,
+      "rgba_sha256": "927b4f3ed5a001e8a93d2bcbd412ed764d27dc6cc27946f1a944f9ec974d0796",
+      "original_bytes": 201
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_80_82.png",
+      "width": 13,
+      "height": 13,
+      "rgba_sha256": "2572cd8b05a0168fa43c93eaefb9cf4ef1642a211932331967d9f6fbea9a5144",
+      "original_bytes": 234
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_81_82.png",
+      "width": 10,
+      "height": 11,
+      "rgba_sha256": "dedccfdc509f91411794abb436f70e6ccf68202efd90c9b5264f15cfb1dfdcba",
+      "original_bytes": 204
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_82_83.png",
+      "width": 10,
+      "height": 11,
+      "rgba_sha256": "0cbc5f349962c80393ac739f38a612fc78b4584592f6a0e1e6be518df9e77688",
+      "original_bytes": 202
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_82_84.png",
+      "width": 13,
+      "height": 14,
+      "rgba_sha256": "d046667b11d39a31499c707fcdb4a343338e6b76d918e523989bf4db89bf528e",
+      "original_bytes": 233
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_82_86.png",
+      "width": 18,
+      "height": 15,
+      "rgba_sha256": "14bdd06220f660ea4d5191e5ffca2ae3b9870b1368319ca3b61bda3d29dbbf33",
+      "original_bytes": 282
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_82_90.png",
+      "width": 29,
+      "height": 15,
+      "rgba_sha256": "69b3fa37d570a30dff544621ad4890e472fba159d55ee6a8a66370c719e4aa78",
+      "original_bytes": 396
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_83_84.png",
+      "width": 10,
+      "height": 10,
+      "rgba_sha256": "e598ad16bfafa2f56a1f5598e8b4613291e24badb30b6c87728b02b62ff7a29a",
+      "original_bytes": 203
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_84_85.png",
+      "width": 10,
+      "height": 8,
+      "rgba_sha256": "8f758d03fe039ebcd692139cf1347a80671d92197b49a6a8e3d6d17f667f309f",
+      "original_bytes": 185
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_84_86.png",
+      "width": 13,
+      "height": 9,
+      "rgba_sha256": "2572f8ae5b0361409a7d0cd5db9d3276bd63d1c4ff05573dee6841e21e411ae1",
+      "original_bytes": 212
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_85_86.png",
+      "width": 10,
+      "height": 9,
+      "rgba_sha256": "ee89215b1828649551830d05106330a40d961c6f631374981f2c869b7cb61f4b",
+      "original_bytes": 191
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_86_87.png",
+      "width": 10,
+      "height": 9,
+      "rgba_sha256": "445d045c90632cc3b11dfeddbbb4e40932f12155b8f73901ca54069b86eb6882",
+      "original_bytes": 189
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_86_88.png",
+      "width": 12,
+      "height": 10,
+      "rgba_sha256": "0f7aee3501879af5ff77a9035e6472e88d49b231e735acbff312e9d46eeab9c5",
+      "original_bytes": 204
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_86_90.png",
+      "width": 18,
+      "height": 10,
+      "rgba_sha256": "dfa2e26ff2ae13d265d7d5acacf0cb81ac091d99d0010afaddda986f841cc3c3",
+      "original_bytes": 265
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_87_88.png",
+      "width": 9,
+      "height": 8,
+      "rgba_sha256": "5e557524a052698dbab033e9e0b2be173fe7ddfbcdae3055522a7a24c6154fd0",
+      "original_bytes": 184
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_88_89.png",
+      "width": 10,
+      "height": 7,
+      "rgba_sha256": "1de0bcd14e6ad09e79f0df885f904c3dd136872b475891a3a515b7388334a96e",
+      "original_bytes": 180
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_88_90.png",
+      "width": 13,
+      "height": 9,
+      "rgba_sha256": "a0d6d33210b0ff8b4901c775a1b5aee9e2d7b4937e78f5a9ca75192d4912bdc1",
+      "original_bytes": 221
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_89_90.png",
+      "width": 10,
+      "height": 9,
+      "rgba_sha256": "23c376b14c33530074a5756d0d654e8c46e2c1118e4cc53eff56ed69611f8c30",
+      "original_bytes": 209
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_8_9.png",
+      "width": 10,
+      "height": 10,
+      "rgba_sha256": "c7b2a1efa20f8b0496b12416a28bc6e35f76d01a5790e8e3649e8a22e5c54f02",
+      "original_bytes": 189
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_90_105.png",
+      "width": 48,
+      "height": 41,
+      "rgba_sha256": "1dd30097a59f6e3a5952dbb32e148769a63a510f98779ae06186a42e5dc1f7bd",
+      "original_bytes": 567
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_90_120.png",
+      "width": 89,
+      "height": 58,
+      "rgba_sha256": "22345119cb4e44d792a6fefc86d544164ad9168f4099867016e7a136e6f04495",
+      "original_bytes": 982
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_90_91.png",
+      "width": 10,
+      "height": 10,
+      "rgba_sha256": "11f9010cfaf797ad4a82f0745de287eb59eba2d03eaa9cd4b4d174880849ea99",
+      "original_bytes": 199
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_90_93.png",
+      "width": 15,
+      "height": 17,
+      "rgba_sha256": "196ed6fe6420516862e79082063cd44cd8be6187fd8ab2084be99e065178b700",
+      "original_bytes": 269
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_90_97.png",
+      "width": 26,
+      "height": 24,
+      "rgba_sha256": "130fcaa6d269e19f39c83992a888326b1076e0d929a0802d9cb9dc1610c914e5",
+      "original_bytes": 351
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_91_92.png",
+      "width": 10,
+      "height": 11,
+      "rgba_sha256": "1744b21bf55d0519afa31ce39ea3acdbba820f775bb6ce0d92b1690454b92c4c",
+      "original_bytes": 202
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_91_93.png",
+      "width": 12,
+      "height": 14,
+      "rgba_sha256": "4f9c95817b6b800112a26861e7b8289e91925c8a6c211553b4e8e05cceaf1833",
+      "original_bytes": 234
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_92_93.png",
+      "width": 10,
+      "height": 10,
+      "rgba_sha256": "db4e7354650b65ea00c1b9040de08e110b0b80c526680f7fa46a9058ff914e58",
+      "original_bytes": 192
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_93_94.png",
+      "width": 10,
+      "height": 10,
+      "rgba_sha256": "f9fe150c7ac000d9d1773a84b34fcbdf67006fe077ef4227427ab05004eb70f9",
+      "original_bytes": 186
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_93_95.png",
+      "width": 13,
+      "height": 12,
+      "rgba_sha256": "b82c09fd7623172c7a2d67908bfebcbabb4ac3dacc4ff88a793e4a8cf28854e9",
+      "original_bytes": 206
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_93_97.png",
+      "width": 18,
+      "height": 14,
+      "rgba_sha256": "50b3b840648dbc07556baca6a625c63ce46a12f80dafca6e7e4ba948de85de34",
+      "original_bytes": 239
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_94_95.png",
+      "width": 10,
+      "height": 9,
+      "rgba_sha256": "63db2c3238c9304edad93893a5c128d291f1a2ca2030c69a38e65a6040632fde",
+      "original_bytes": 195
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_95_96.png",
+      "width": 10,
+      "height": 8,
+      "rgba_sha256": "1ac4f7879dbda2fb7ba774577184014097a5c2bba2944ae1550ee839cfa8ca3f",
+      "original_bytes": 185
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_95_97.png",
+      "width": 12,
+      "height": 9,
+      "rgba_sha256": "dca803f553016499f20bd9be90e19c815b638edba9da7a088f192dcd6d4c8661",
+      "original_bytes": 194
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_96_97.png",
+      "width": 10,
+      "height": 8,
+      "rgba_sha256": "64e34375953ded0ec3f91729fc512bfd1944eae887df0eaea31c3826bfb9eaca",
+      "original_bytes": 183
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_97_101.png",
+      "width": 18,
+      "height": 16,
+      "rgba_sha256": "0b2cf322c64c55adf55d3986baa96dad3e4d3d3b2be42ac510c593442f98bf44",
+      "original_bytes": 262
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_97_105.png",
+      "width": 29,
+      "height": 24,
+      "rgba_sha256": "3204bd564a3a521c38337eeb984fbbfc508b7ceaadf046d4e37aebc124881035",
+      "original_bytes": 345
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_97_98.png",
+      "width": 10,
+      "height": 9,
+      "rgba_sha256": "a6bc338ce44020133a070f3cf9fce4bcb124aca7a9c1d80e1aaf2e2753f26b1a",
+      "original_bytes": 193
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_97_99.png",
+      "width": 13,
+      "height": 11,
+      "rgba_sha256": "3b029e3ad9999dcc4a1d78a829d93780568b399e8fbe0f7c8f5f142e943dc589",
+      "original_bytes": 209
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_98_99.png",
+      "width": 10,
+      "height": 9,
+      "rgba_sha256": "a49344614db0810d0c44f6a4e8db56300d1ad6066bbfd0f311e1b55e2771ce6c",
+      "original_bytes": 202
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_99_100.png",
+      "width": 10,
+      "height": 10,
+      "rgba_sha256": "0a29dfe88d7b8d47562f7312ceff4003e34f7836d0c2b1544831ccdef6aed4f2",
+      "original_bytes": 197
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_99_101.png",
+      "width": 12,
+      "height": 12,
+      "rgba_sha256": "243b5af56e420e7237ca2c2bc6291a0fb75c19bc705a23b0484be216fac0d139",
+      "original_bytes": 212
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_9_10.png",
+      "width": 10,
+      "height": 12,
+      "rgba_sha256": "4aa35ff946e604e79992c8d02188ebd023f15e55a560808191b7ddaabed1f815",
+      "original_bytes": 201
+    },
+    {
+      "path": "res/drawable-nodpi/hp_shadow_9_11.png",
+      "width": 13,
+      "height": 18,
+      "rgba_sha256": "7df9451be71111afd35b51b968ad8f0245d8613c6ada64b36f8f99f1504c9188",
+      "original_bytes": 256
+    },
+    {
+      "path": "res/drawable-nodpi/preview.png",
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "9d981f8f0e2ffde2471771476ac8c8bd1ebf45a82b74106110d92c4fa212d6cb",
+      "original_bytes": 321123
+    }
+  ],
+  "source_outputs": [
+    {
+      "path": "res/raw/watchface.xml",
+      "sha256": "46394dc664945d3322652fd72b400cd66d08be613c1ea37d7db5777d9b5a931b"
+    },
+    {
+      "path": "source/bounds.json",
+      "sha256": "42bf688b76933ad4b460bc52d49fd8b839d70e5aa5d7286d948c869999ef99d4"
+    },
+    {
+      "path": "source/samples.json",
+      "sha256": "45fda515c560a43cf01105a77f530995fe2a19b4ec8983c7dee08ec2d5a9cf86"
+    },
+    {
+      "path": "source/verity-contract.xml",
+      "sha256": "ee1381fa71fc345aa6c85a17fcf9feab336b82789e3b60befc70b28fc0ab02f2"
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "id": "lustre",
+  "name": "Lustre",
+  "kind": "watchface",
+  "idea": "Twelve curved light folds define the hours; the minute hand opens its current fold into five precise divisions.",
+  "summary": "Twelve curved light folds fan open into individual minutes, while a moving reflection follows the seconds needle.",
+  "description": "Analog time meets original curved radial light pleats, with five finer folds beneath the current minute hand, a moving seconds reflection, and three authored palettes.",
+  "motion": "A native seconds-driven optical overlay rotates continuously; two adjacent minute fans crossfade around each five-minute boundary. All three hands are native time transforms.",
+  "aod": "Minute-updated hands and the same curved folds; dimmed interior and faint edge highlights for OLED power safety. Seconds needle and its moving reflection are hidden.",
+  "how_to_read": "The broad short blade shows hours, the broad long blade shows minutes, and the narrow yellow or mint needle shows seconds.",
+  "package_id": "studio.sysrv.quartet.lustre",
+  "platform": {
+    "watch_face_format": 4,
+    "min_sdk": 36,
+    "target_sdk": 36,
+    "version_code": 1,
+    "version_name": "1.0.0"
+  },
+  "files": {
+    "source": "source/generate.py",
+    "watchface": "res/raw/watchface.xml",
+    "asset_entrypoint": "generate-assets.py",
+    "asset_generator": "generate-assets.py",
+    "generated_asset_manifest": "generated-assets.json",
+    "asset_manifest": "generated-assets.json",
+    "manifest": "AndroidManifest.xml",
+    "picker_preview": "res/drawable-nodpi/preview.png",
+    "concept_source": "source/concept/studio.cjs",
+    "readme": "README.md",
+    "runtime_qa": "source/runtime_test.py",
+    "verification_contract": "source/verity.xml"
+  },
+  "development": {
+    "edit": "Adjust procedural optical textures in source/generate.py and native WFF geometry in source/compile_wff.py.",
+    "test": "python3 source/runtime_test.py",
+    "command_from_root": "cd Lustre && python3 generate-assets.py"
+  },
+  "implementation": {
+    "format": "WFF4 resource-only",
+    "runtime": "Live local clock source; WFF transforms control continuous active hands and five-minute fan opacity. A rotated shadow/glint texture approximates the original per-pixel specular lighting; no baked time frames.",
+    "ambient": "Original ambient field intensity constrained to lit-area budget; same folded geometry, dark interior, edge highlight and white minute/hour hands.",
+    "preview": "Source-derived host layer composite at 10:08:37.2; not a physical device screenshot."
+  },
+  "editor": {
+    "native_watch_face_editor": true,
+    "settings": [
+      {
+        "id": "palette",
+        "label": "Palette",
+        "type": "ListConfiguration",
+        "default": "bloom",
+        "options": [
+          {
+            "id": "bloom",
+            "label": "Bloom"
+          },
+          {
+            "id": "lagoon",
+            "label": "Lagoon"
+          },
+          {
+            "id": "ember",
+            "label": "Ember"
+          },
+          {
+            "id": "opal",
+            "label": "Opal"
+          },
+          {
+            "id": "violet",
+            "label": "Violet"
+          }
+        ]
+      },
+      {
+        "id": "needle",
+        "label": "Seconds needle",
+        "type": "ListConfiguration",
+        "default": "on",
+        "options": [
+          {
+            "id": "on",
+            "label": "Shown"
+          },
+          {
+            "id": "off",
+            "label": "Hidden"
+          }
+        ]
+      }
+    ],
+    "complication_slots": [
+      {
+        "slot_id": "101",
+        "label": "Bottom data",
+        "supported_types": [
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "MONOCHROMATIC_IMAGE",
+          "GOAL_PROGRESS",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "190",
+          "y": "352",
+          "width": "100",
+          "height": "44"
+        },
+        "bounds": {
+          "type": "BoundingRoundBox",
+          "x": "0",
+          "y": "0",
+          "width": "100",
+          "height": "44",
+          "cornerRadius": "22"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      }
+    ]
+  },
+  "data_sources": {
+    "provider_selection": "Wear OS native complication editor; availability depends on installed providers.",
+    "sample_values": "No simulated runtime data."
+  },
+  "original_work_license": "GPL-3.0-or-later",
+  "third_party_licenses": "Original source license and references preserved in source/concept; Inter OFL notice retained; no Inter font bundled in native face.",
+  "palette_upgrade": {
+    "authored_palette_options": 10,
+    "native_role_bindings": 0,
+    "native_control": null,
+    "native_roles": [],
+    "custom_mode": false,
+    "artwork_mode": "Authored native HSB/color variants; no added raster copies or inferred RGB editing."
+  },
+  "author": "kerneldroid (sysrv64)"
+}

@@ -1,0 +1,13 @@
+{
+  "name":"Overlap",
+  "kind":"digital",
+  "idea":"Find a moment to call. The blue arc covers Almaty and the amber arc covers the other city. Mint marks the hours when both people are available.",
+  "description":"A custom tall 24-hour clock sits over a shared daily timeline. The white cursor shows Almaty time. The phone readout counts down to the end of an open window or to the next opening. A moving light reads seconds on the outer scale.",
+  "aod":"Thin numerals and schedule curves, stationary bezel, minute updates.",
+  "choices":["Tokyo","Dubai","London"],
+  "assumptions":"Example calling hours run from 08:00 inclusive until 20:00 exclusive in each city. The chart represents a schedule and cannot check anyone’s availability.",
+  "preview_time":"2026-12-29T10:09:16+05:00",
+  "source":"../source/studio.cjs",
+  "player":"Overlap.html",
+  "license":"Original design and code under MIT. Inter under SIL OFL 1.1."
+}

@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="app_name">Floret</string>
+  <string name="spoken_time">%1$s:%2$s</string>
+  <string name="setting_palette">Color palette</string>
+  <string name="palette_original">Rose &amp; apricot</string>
+  <string name="palette_p1">Glacier</string>
+  <string name="palette_p2">Meadow</string>
+  <string name="setting_motion">Motion</string>
+  <string name="motion_animated">Animated</string>
+  <string name="motion_still">Still</string>
+  <string name="slot_center">Center data</string>
+  <string name="slot_top">Upper data</string>
+  <string name="slot_bottom">Lower data</string>
+  <string name="palette_extra_palette_orchid">Orchid &amp; honey</string>
+  <string name="palette_extra_palette_teal">Teal &amp; iris</string>
+  <string name="palette_extra_palette_custom_accents">Custom accents</string>
+  <string name="accent_palette_label">Custom accents</string>
+  <string name="accent_palette_original">As designed</string>
+  <string name="accent_palette_moonglow">Moonglow</string>
+  <string name="accent_palette_ice">Ice blue</string>
+  <string name="accent_palette_iris">Iris</string>
+  <string name="accent_palette_spring">Spring</string>
+</resources>

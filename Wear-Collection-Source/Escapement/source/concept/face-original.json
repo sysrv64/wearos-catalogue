@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "escapement",
+  "name": "Escapement",
+  "stage": "C++17 editable design concept; not WFF/APK",
+  "idea": "Circular wandering-hour carriage moving over a calibrated 00–60 minute semicircle, paired with a stable dominant HH:MM reading.",
+  "reading": {
+    "hours": "Upright 24-hour number in the sage circle.",
+    "minutes": "A separate radial pointer identifies the actual minute on the calibrated arc; the central HH:MM readout gives exact time immediately.",
+    "seconds": "Moving round indicator on the centered lower rack, active only.",
+    "date": "Centered day of month."
+  },
+  "motion": "Carrier and pointer angle -90 + 3*(minute + second/60) degrees. At the hour boundary, carrier returns to 00 and hour increments. Typography remains upright. The seconds indicator is positioned by seconds/60.",
+  "ambient": "Pure black, neutral scale, outline-only sage carriage, stable full HH:MM and date. No seconds or second-driven changes.",
+  "fixture": {"time": "10:09:34", "date": 24, "sample": true},
+  "palettes": ["Sage", "Steel", "Grayscale"],
+  "files": {"source": "source/Escapement.cpp", "renderer": "source/render.sh", "active": "Escapement-Active.png", "ambient": "Escapement-AOD.png", "steel": "Escapement-Steel.png", "stress": "previews/stress.png"},
+  "licenses": {"code": "GPL-3.0-or-later", "font_outlines": "SIL-OFL-1.1"}
+}

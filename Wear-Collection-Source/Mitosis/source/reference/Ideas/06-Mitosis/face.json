@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "mitosis",
+  "name": "Mitosis",
+  "kind": "concept",
+  "idea": "Use cell division to separate hours from minutes when the display goes to sleep.",
+  "description": "A single diagonal membrane pinches between two colored lobes. Date and sample pulse sit outside the cell.",
+  "how_to_read": "Read hours in the upper-left lobe and minutes in the lower-right one.",
+  "motion": "Seconds marks follow the membrane. The source renders two states as still images.",
+  "aod": "The membrane separates into two thin cell outlines around the numbers.",
+  "files": {
+    "source": "source/mitosis.js",
+    "active": "Mitosis-Active.png",
+    "aod": "Mitosis-AOD.png",
+    "vector": "Mitosis-Active.svg",
+    "aod_vector": "Mitosis-AOD.svg"
+  },
+  "concept_number": 6,
+  "development": {
+    "edit": "Edit the membrane curves and sample data in mitosis.js. The fourth argument switches the ambient state.",
+    "command_from_root": "cd Ideas/06-Mitosis/source && node mitosis.js",
+    "next_step": "Interpolate the neck between the active and separated outlines.",
+    "test": "Check long digit pairs and both sides of the narrowest point in the membrane."
+  }
+}

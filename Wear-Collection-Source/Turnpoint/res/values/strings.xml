@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="app_name">Turnpoint</string>
+  <string name="palette">Palette</string>
+  <string name="glacier">Glacier</string>
+  <string name="ivory">Ivory</string>
+  <string name="mono">Mono</string>
+  <string name="provider">Optional provider</string>
+  <string name="midpoint">At halfway deadline</string>
+  <string name="instrument_left">Left instrument</string>
+  <string name="pulse">Heart rate</string>
+  <string name="battery">Battery</string>
+  <string name="steps">Steps and goal</string>
+  <string name="weather">Current temperature</string>
+  <string name="none">Off</string>
+  <string name="instrument_right">Right instrument</string>
+  <string name="palette_extra_palette_forest">Forest route</string>
+  <string name="palette_extra_palette_copper">Copper route</string>
+  <string name="palette_extra_palette_custom_accents">Custom accents</string>
+  <string name="accent_palette_label">Custom accents</string>
+  <string name="accent_palette_original">As designed</string>
+  <string name="accent_palette_mint">Mint</string>
+  <string name="accent_palette_copper">Copper</string>
+  <string name="accent_palette_rose">Rose</string>
+  <string name="accent_palette_steel">Steel</string>
+  <string name="live_journey">Phone journey progress</string>
+</resources>

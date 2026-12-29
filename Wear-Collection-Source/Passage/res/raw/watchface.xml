@@ -1,0 +1,1504 @@
+<?xml version='1.0' encoding='utf-8'?>
+<WatchFace width="480" height="480">
+  <Metadata key="CLOCK_TYPE" value="DIGITAL" />
+  <Metadata key="PREVIEW_TIME" value="10:09:00" />
+  <UserConfigurations>
+    <ColorConfiguration id="palette" displayName="palette" defaultValue="lemongrass">
+      <ColorOption id="lemongrass" displayName="palette_lemongrass" colors="#F3F6E9 #D6ED89 #AECAB7 #5C6C4E #526051" />
+      <ColorOption id="iris" displayName="palette_iris" colors="#F2F3FA #B7D8FF #D3BFF5 #516178 #4E5A60" />
+      <ColorOption id="coral" displayName="palette_coral" colors="#FFF0EB #FFB6A3 #B9D9DD #785951 #64594E" />
+      <ColorOption id="sage" displayName="palette_sage" colors="#F4FAE7 #B5DCA0 #A9DBC6 #526C51 #4F634F" />
+      <ColorOption id="violet" displayName="palette_violet" colors="#F6F0FF #D3BCFF #E7B9C9 #665678 #5C5560" />
+      <ColorOption id="glacier" displayName="palette_glacier" colors="#E8F7FE #8FD9ED #B7CDE5 #416678 #475D64" />
+      <ColorOption id="sunset" displayName="palette_sunset" colors="#FFF4D7 #FFCF83 #E7B9A6 #7B613F #685B44" />
+    </ColorConfiguration>
+    <ListConfiguration id="route" displayName="setting_route" defaultValue="on">
+      <ListOption id="on" displayName="route_on" />
+      <ListOption id="off" displayName="route_off" />
+    </ListConfiguration>
+    <ListConfiguration id="metric_icon" displayName="setting_metric_icon" defaultValue="provider">
+      <ListOption id="provider" displayName="metric_icon_provider" />
+      <ListOption id="generic" displayName="metric_icon_generic" />
+      <ListOption id="hidden" displayName="metric_icon_hidden" />
+    </ListConfiguration>
+  </UserConfigurations>
+  <Scene backgroundColor="#000000">
+    <Group name="Active" x="0" y="0" width="480" height="480" alpha="255">
+      <Variant mode="AMBIENT" target="alpha" value="0" />
+      <Condition>
+        <Expressions>
+          <Expression name="v0">([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) == 0</Expression>
+          <Expression name="v1">([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) == 1</Expression>
+          <Expression name="v2">([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) == 2</Expression>
+          <Expression name="v3">([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) == 3</Expression>
+          <Expression name="v4">([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) == 4</Expression>
+          <Expression name="v5">([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) == 5</Expression>
+          <Expression name="v6">([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) == 6</Expression>
+          <Expression name="v7">([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) == 7</Expression>
+          <Expression name="v8">([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) == 8</Expression>
+          <Expression name="v9">([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) == 9</Expression>
+          <Expression name="v10">([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) == 10</Expression>
+          <Expression name="v11">([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) == 11</Expression>
+          <Expression name="v12">([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) == 12</Expression>
+          <Expression name="v13">([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) == 13</Expression>
+          <Expression name="v14">([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) == 14</Expression>
+          <Expression name="v15">([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) == 15</Expression>
+          <Expression name="v16">([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) == 16</Expression>
+          <Expression name="v17">([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) == 17</Expression>
+          <Expression name="v18">([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) == 18</Expression>
+          <Expression name="v19">([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) == 19</Expression>
+          <Expression name="v20">([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) == 20</Expression>
+          <Expression name="v21">([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) == 21</Expression>
+          <Expression name="v22">([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) == 22</Expression>
+          <Expression name="v23">([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) == 23</Expression>
+        </Expressions>
+        <Compare expression="v0">
+          <PartImage x="132" y="84" width="216" height="138" tintColor="[CONFIGURATION.palette.0]">
+            <Image resource="pair_0" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v1">
+          <PartImage x="157" y="83" width="166" height="140" tintColor="[CONFIGURATION.palette.0]">
+            <Image resource="pair_1" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v2">
+          <PartImage x="140" y="83" width="200" height="140" tintColor="[CONFIGURATION.palette.0]">
+            <Image resource="pair_2" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v3">
+          <PartImage x="139" y="83" width="202" height="140" tintColor="[CONFIGURATION.palette.0]">
+            <Image resource="pair_3" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v4">
+          <PartImage x="133" y="83" width="214" height="140" tintColor="[CONFIGURATION.palette.0]">
+            <Image resource="pair_4" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v5">
+          <PartImage x="136" y="83" width="208" height="140" tintColor="[CONFIGURATION.palette.0]">
+            <Image resource="pair_5" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v6">
+          <PartImage x="136" y="83" width="208" height="140" tintColor="[CONFIGURATION.palette.0]">
+            <Image resource="pair_6" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v7">
+          <PartImage x="139" y="83" width="202" height="140" tintColor="[CONFIGURATION.palette.0]">
+            <Image resource="pair_7" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v8">
+          <PartImage x="137" y="83" width="206" height="140" tintColor="[CONFIGURATION.palette.0]">
+            <Image resource="pair_8" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v9">
+          <PartImage x="136" y="83" width="208" height="140" tintColor="[CONFIGURATION.palette.0]">
+            <Image resource="pair_9" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v10">
+          <PartImage x="149" y="83" width="182" height="140" tintColor="[CONFIGURATION.palette.0]">
+            <Image resource="pair_10" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v11">
+          <PartImage x="177" y="86" width="126" height="134" tintColor="[CONFIGURATION.palette.0]">
+            <Image resource="pair_11" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v12">
+          <PartImage x="160" y="83" width="160" height="137" tintColor="[CONFIGURATION.palette.0]">
+            <Image resource="pair_12" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v13">
+          <PartImage x="159" y="83" width="162" height="140" tintColor="[CONFIGURATION.palette.0]">
+            <Image resource="pair_13" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v14">
+          <PartImage x="154" y="86" width="172" height="134" tintColor="[CONFIGURATION.palette.0]">
+            <Image resource="pair_14" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v15">
+          <PartImage x="156" y="86" width="168" height="137" tintColor="[CONFIGURATION.palette.0]">
+            <Image resource="pair_15" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v16">
+          <PartImage x="157" y="83" width="166" height="140" tintColor="[CONFIGURATION.palette.0]">
+            <Image resource="pair_16" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v17">
+          <PartImage x="159" y="86" width="162" height="137" tintColor="[CONFIGURATION.palette.0]">
+            <Image resource="pair_17" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v18">
+          <PartImage x="158" y="83" width="164" height="140" tintColor="[CONFIGURATION.palette.0]">
+            <Image resource="pair_18" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v19">
+          <PartImage x="157" y="83" width="166" height="140" tintColor="[CONFIGURATION.palette.0]">
+            <Image resource="pair_19" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v20">
+          <PartImage x="140" y="83" width="200" height="140" tintColor="[CONFIGURATION.palette.0]">
+            <Image resource="pair_20" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v21">
+          <PartImage x="167" y="83" width="146" height="137" tintColor="[CONFIGURATION.palette.0]">
+            <Image resource="pair_21" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v22">
+          <PartImage x="151" y="83" width="178" height="137" tintColor="[CONFIGURATION.palette.0]">
+            <Image resource="pair_22" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v23">
+          <PartImage x="150" y="83" width="180" height="140" tintColor="[CONFIGURATION.palette.0]">
+            <Image resource="pair_23" />
+          </PartImage>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="v0">[MINUTE] == 0</Expression>
+          <Expression name="v1">[MINUTE] == 1</Expression>
+          <Expression name="v2">[MINUTE] == 2</Expression>
+          <Expression name="v3">[MINUTE] == 3</Expression>
+          <Expression name="v4">[MINUTE] == 4</Expression>
+          <Expression name="v5">[MINUTE] == 5</Expression>
+          <Expression name="v6">[MINUTE] == 6</Expression>
+          <Expression name="v7">[MINUTE] == 7</Expression>
+          <Expression name="v8">[MINUTE] == 8</Expression>
+          <Expression name="v9">[MINUTE] == 9</Expression>
+          <Expression name="v10">[MINUTE] == 10</Expression>
+          <Expression name="v11">[MINUTE] == 11</Expression>
+          <Expression name="v12">[MINUTE] == 12</Expression>
+          <Expression name="v13">[MINUTE] == 13</Expression>
+          <Expression name="v14">[MINUTE] == 14</Expression>
+          <Expression name="v15">[MINUTE] == 15</Expression>
+          <Expression name="v16">[MINUTE] == 16</Expression>
+          <Expression name="v17">[MINUTE] == 17</Expression>
+          <Expression name="v18">[MINUTE] == 18</Expression>
+          <Expression name="v19">[MINUTE] == 19</Expression>
+          <Expression name="v20">[MINUTE] == 20</Expression>
+          <Expression name="v21">[MINUTE] == 21</Expression>
+          <Expression name="v22">[MINUTE] == 22</Expression>
+          <Expression name="v23">[MINUTE] == 23</Expression>
+          <Expression name="v24">[MINUTE] == 24</Expression>
+          <Expression name="v25">[MINUTE] == 25</Expression>
+          <Expression name="v26">[MINUTE] == 26</Expression>
+          <Expression name="v27">[MINUTE] == 27</Expression>
+          <Expression name="v28">[MINUTE] == 28</Expression>
+          <Expression name="v29">[MINUTE] == 29</Expression>
+          <Expression name="v30">[MINUTE] == 30</Expression>
+          <Expression name="v31">[MINUTE] == 31</Expression>
+          <Expression name="v32">[MINUTE] == 32</Expression>
+          <Expression name="v33">[MINUTE] == 33</Expression>
+          <Expression name="v34">[MINUTE] == 34</Expression>
+          <Expression name="v35">[MINUTE] == 35</Expression>
+          <Expression name="v36">[MINUTE] == 36</Expression>
+          <Expression name="v37">[MINUTE] == 37</Expression>
+          <Expression name="v38">[MINUTE] == 38</Expression>
+          <Expression name="v39">[MINUTE] == 39</Expression>
+          <Expression name="v40">[MINUTE] == 40</Expression>
+          <Expression name="v41">[MINUTE] == 41</Expression>
+          <Expression name="v42">[MINUTE] == 42</Expression>
+          <Expression name="v43">[MINUTE] == 43</Expression>
+          <Expression name="v44">[MINUTE] == 44</Expression>
+          <Expression name="v45">[MINUTE] == 45</Expression>
+          <Expression name="v46">[MINUTE] == 46</Expression>
+          <Expression name="v47">[MINUTE] == 47</Expression>
+          <Expression name="v48">[MINUTE] == 48</Expression>
+          <Expression name="v49">[MINUTE] == 49</Expression>
+          <Expression name="v50">[MINUTE] == 50</Expression>
+          <Expression name="v51">[MINUTE] == 51</Expression>
+          <Expression name="v52">[MINUTE] == 52</Expression>
+          <Expression name="v53">[MINUTE] == 53</Expression>
+          <Expression name="v54">[MINUTE] == 54</Expression>
+          <Expression name="v55">[MINUTE] == 55</Expression>
+          <Expression name="v56">[MINUTE] == 56</Expression>
+          <Expression name="v57">[MINUTE] == 57</Expression>
+          <Expression name="v58">[MINUTE] == 58</Expression>
+          <Expression name="v59">[MINUTE] == 59</Expression>
+        </Expressions>
+        <Compare expression="v0">
+          <PartImage x="132" y="258" width="216" height="138" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_0" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v1">
+          <PartImage x="157" y="257" width="166" height="140" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_1" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v2">
+          <PartImage x="140" y="257" width="200" height="140" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_2" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v3">
+          <PartImage x="139" y="257" width="202" height="140" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_3" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v4">
+          <PartImage x="133" y="257" width="214" height="140" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_4" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v5">
+          <PartImage x="136" y="257" width="208" height="140" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_5" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v6">
+          <PartImage x="136" y="257" width="208" height="140" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_6" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v7">
+          <PartImage x="139" y="257" width="202" height="140" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_7" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v8">
+          <PartImage x="137" y="257" width="206" height="140" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_8" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v9">
+          <PartImage x="136" y="257" width="208" height="140" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_9" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v10">
+          <PartImage x="149" y="257" width="182" height="140" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_10" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v11">
+          <PartImage x="177" y="260" width="126" height="134" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_11" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v12">
+          <PartImage x="160" y="257" width="160" height="137" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_12" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v13">
+          <PartImage x="159" y="257" width="162" height="140" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_13" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v14">
+          <PartImage x="154" y="260" width="172" height="134" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_14" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v15">
+          <PartImage x="156" y="260" width="168" height="137" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_15" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v16">
+          <PartImage x="157" y="257" width="166" height="140" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_16" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v17">
+          <PartImage x="159" y="260" width="162" height="137" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_17" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v18">
+          <PartImage x="158" y="257" width="164" height="140" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_18" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v19">
+          <PartImage x="157" y="257" width="166" height="140" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_19" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v20">
+          <PartImage x="140" y="257" width="200" height="140" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_20" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v21">
+          <PartImage x="167" y="257" width="146" height="137" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_21" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v22">
+          <PartImage x="151" y="257" width="178" height="137" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_22" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v23">
+          <PartImage x="150" y="257" width="180" height="140" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_23" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v24">
+          <PartImage x="144" y="257" width="192" height="137" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_24" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v25">
+          <PartImage x="147" y="257" width="186" height="140" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_25" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v26">
+          <PartImage x="147" y="257" width="186" height="140" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_26" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v27">
+          <PartImage x="150" y="257" width="180" height="140" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_27" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v28">
+          <PartImage x="148" y="257" width="184" height="140" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_28" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v29">
+          <PartImage x="147" y="257" width="186" height="140" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_29" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v30">
+          <PartImage x="138" y="257" width="204" height="140" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_30" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v31">
+          <PartImage x="166" y="257" width="148" height="140" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_31" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v32">
+          <PartImage x="150" y="257" width="181" height="140" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_32" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v33">
+          <PartImage x="148" y="257" width="184" height="140" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_33" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v34">
+          <PartImage x="143" y="257" width="194" height="140" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_34" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v35">
+          <PartImage x="145" y="257" width="190" height="140" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_35" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v36">
+          <PartImage x="146" y="257" width="188" height="140" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_36" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v37">
+          <PartImage x="148" y="257" width="184" height="140" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_37" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v38">
+          <PartImage x="147" y="257" width="186" height="140" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_38" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v39">
+          <PartImage x="146" y="257" width="188" height="140" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_39" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v40">
+          <PartImage x="133" y="257" width="214" height="140" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_40" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v41">
+          <PartImage x="161" y="260" width="158" height="134" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_41" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v42">
+          <PartImage x="145" y="257" width="190" height="137" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_42" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v43">
+          <PartImage x="143" y="257" width="194" height="140" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_43" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v44">
+          <PartImage x="138" y="260" width="204" height="134" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_44" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v45">
+          <PartImage x="140" y="260" width="200" height="137" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_45" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v46">
+          <PartImage x="141" y="257" width="198" height="140" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_46" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v47">
+          <PartImage x="143" y="260" width="194" height="137" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_47" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v48">
+          <PartImage x="142" y="257" width="196" height="140" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_48" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v49">
+          <PartImage x="141" y="257" width="198" height="140" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_49" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v50">
+          <PartImage x="137" y="257" width="206" height="140" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_50" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v51">
+          <PartImage x="165" y="260" width="150" height="137" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_51" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v52">
+          <PartImage x="148" y="257" width="184" height="140" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_52" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v53">
+          <PartImage x="147" y="257" width="186" height="140" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_53" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v54">
+          <PartImage x="141" y="260" width="198" height="137" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_54" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v55">
+          <PartImage x="144" y="260" width="192" height="137" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_55" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v56">
+          <PartImage x="144" y="257" width="192" height="140" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_56" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v57">
+          <PartImage x="147" y="260" width="186" height="137" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_57" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v58">
+          <PartImage x="145" y="257" width="190" height="140" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_58" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v59">
+          <PartImage x="144" y="257" width="192" height="140" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="pair_59" />
+          </PartImage>
+        </Compare>
+      </Condition>
+    </Group>
+    <Group name="Ambient" x="0" y="0" width="480" height="480" alpha="0">
+      <Variant mode="AMBIENT" target="alpha" value="255" />
+      <Condition>
+        <Expressions>
+          <Expression name="v0">([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) == 0</Expression>
+          <Expression name="v1">([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) == 1</Expression>
+          <Expression name="v2">([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) == 2</Expression>
+          <Expression name="v3">([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) == 3</Expression>
+          <Expression name="v4">([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) == 4</Expression>
+          <Expression name="v5">([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) == 5</Expression>
+          <Expression name="v6">([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) == 6</Expression>
+          <Expression name="v7">([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) == 7</Expression>
+          <Expression name="v8">([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) == 8</Expression>
+          <Expression name="v9">([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) == 9</Expression>
+          <Expression name="v10">([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) == 10</Expression>
+          <Expression name="v11">([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) == 11</Expression>
+          <Expression name="v12">([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) == 12</Expression>
+          <Expression name="v13">([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) == 13</Expression>
+          <Expression name="v14">([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) == 14</Expression>
+          <Expression name="v15">([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) == 15</Expression>
+          <Expression name="v16">([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) == 16</Expression>
+          <Expression name="v17">([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) == 17</Expression>
+          <Expression name="v18">([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) == 18</Expression>
+          <Expression name="v19">([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) == 19</Expression>
+          <Expression name="v20">([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) == 20</Expression>
+          <Expression name="v21">([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) == 21</Expression>
+          <Expression name="v22">([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) == 22</Expression>
+          <Expression name="v23">([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) == 23</Expression>
+        </Expressions>
+        <Compare expression="v0">
+          <PartImage x="130" y="83" width="220" height="140" tintColor="#B7BDB6">
+            <Image resource="night_0" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v1">
+          <PartImage x="155" y="81" width="170" height="144" tintColor="#B7BDB6">
+            <Image resource="night_1" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v2">
+          <PartImage x="139" y="81" width="202" height="144" tintColor="#B7BDB6">
+            <Image resource="night_2" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v3">
+          <PartImage x="138" y="81" width="204" height="144" tintColor="#B7BDB6">
+            <Image resource="night_3" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v4">
+          <PartImage x="132" y="81" width="216" height="144" tintColor="#B7BDB6">
+            <Image resource="night_4" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v5">
+          <PartImage x="135" y="81" width="210" height="144" tintColor="#B7BDB6">
+            <Image resource="night_5" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v6">
+          <PartImage x="135" y="81" width="210" height="144" tintColor="#B7BDB6">
+            <Image resource="night_6" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v7">
+          <PartImage x="138" y="81" width="204" height="144" tintColor="#B7BDB6">
+            <Image resource="night_7" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v8">
+          <PartImage x="136" y="81" width="208" height="144" tintColor="#B7BDB6">
+            <Image resource="night_8" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v9">
+          <PartImage x="135" y="81" width="210" height="144" tintColor="#B7BDB6">
+            <Image resource="night_9" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v10">
+          <PartImage x="148" y="81" width="184" height="144" tintColor="#B7BDB6">
+            <Image resource="night_10" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v11">
+          <PartImage x="176" y="84" width="128" height="138" tintColor="#B7BDB6">
+            <Image resource="night_11" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v12">
+          <PartImage x="159" y="81" width="162" height="141" tintColor="#B7BDB6">
+            <Image resource="night_12" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v13">
+          <PartImage x="158" y="81" width="164" height="144" tintColor="#B7BDB6">
+            <Image resource="night_13" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v14">
+          <PartImage x="152" y="84" width="176" height="138" tintColor="#B7BDB6">
+            <Image resource="night_14" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v15">
+          <PartImage x="155" y="84" width="170" height="141" tintColor="#B7BDB6">
+            <Image resource="night_15" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v16">
+          <PartImage x="155" y="81" width="170" height="144" tintColor="#B7BDB6">
+            <Image resource="night_16" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v17">
+          <PartImage x="158" y="84" width="164" height="141" tintColor="#B7BDB6">
+            <Image resource="night_17" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v18">
+          <PartImage x="156" y="81" width="168" height="144" tintColor="#B7BDB6">
+            <Image resource="night_18" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v19">
+          <PartImage x="155" y="81" width="170" height="144" tintColor="#B7BDB6">
+            <Image resource="night_19" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v20">
+          <PartImage x="138" y="81" width="204" height="144" tintColor="#B7BDB6">
+            <Image resource="night_20" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v21">
+          <PartImage x="166" y="81" width="148" height="141" tintColor="#B7BDB6">
+            <Image resource="night_21" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v22">
+          <PartImage x="150" y="81" width="180" height="141" tintColor="#B7BDB6">
+            <Image resource="night_22" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v23">
+          <PartImage x="148" y="81" width="184" height="144" tintColor="#B7BDB6">
+            <Image resource="night_23" />
+          </PartImage>
+        </Compare>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="v0">[MINUTE] == 0</Expression>
+          <Expression name="v1">[MINUTE] == 1</Expression>
+          <Expression name="v2">[MINUTE] == 2</Expression>
+          <Expression name="v3">[MINUTE] == 3</Expression>
+          <Expression name="v4">[MINUTE] == 4</Expression>
+          <Expression name="v5">[MINUTE] == 5</Expression>
+          <Expression name="v6">[MINUTE] == 6</Expression>
+          <Expression name="v7">[MINUTE] == 7</Expression>
+          <Expression name="v8">[MINUTE] == 8</Expression>
+          <Expression name="v9">[MINUTE] == 9</Expression>
+          <Expression name="v10">[MINUTE] == 10</Expression>
+          <Expression name="v11">[MINUTE] == 11</Expression>
+          <Expression name="v12">[MINUTE] == 12</Expression>
+          <Expression name="v13">[MINUTE] == 13</Expression>
+          <Expression name="v14">[MINUTE] == 14</Expression>
+          <Expression name="v15">[MINUTE] == 15</Expression>
+          <Expression name="v16">[MINUTE] == 16</Expression>
+          <Expression name="v17">[MINUTE] == 17</Expression>
+          <Expression name="v18">[MINUTE] == 18</Expression>
+          <Expression name="v19">[MINUTE] == 19</Expression>
+          <Expression name="v20">[MINUTE] == 20</Expression>
+          <Expression name="v21">[MINUTE] == 21</Expression>
+          <Expression name="v22">[MINUTE] == 22</Expression>
+          <Expression name="v23">[MINUTE] == 23</Expression>
+          <Expression name="v24">[MINUTE] == 24</Expression>
+          <Expression name="v25">[MINUTE] == 25</Expression>
+          <Expression name="v26">[MINUTE] == 26</Expression>
+          <Expression name="v27">[MINUTE] == 27</Expression>
+          <Expression name="v28">[MINUTE] == 28</Expression>
+          <Expression name="v29">[MINUTE] == 29</Expression>
+          <Expression name="v30">[MINUTE] == 30</Expression>
+          <Expression name="v31">[MINUTE] == 31</Expression>
+          <Expression name="v32">[MINUTE] == 32</Expression>
+          <Expression name="v33">[MINUTE] == 33</Expression>
+          <Expression name="v34">[MINUTE] == 34</Expression>
+          <Expression name="v35">[MINUTE] == 35</Expression>
+          <Expression name="v36">[MINUTE] == 36</Expression>
+          <Expression name="v37">[MINUTE] == 37</Expression>
+          <Expression name="v38">[MINUTE] == 38</Expression>
+          <Expression name="v39">[MINUTE] == 39</Expression>
+          <Expression name="v40">[MINUTE] == 40</Expression>
+          <Expression name="v41">[MINUTE] == 41</Expression>
+          <Expression name="v42">[MINUTE] == 42</Expression>
+          <Expression name="v43">[MINUTE] == 43</Expression>
+          <Expression name="v44">[MINUTE] == 44</Expression>
+          <Expression name="v45">[MINUTE] == 45</Expression>
+          <Expression name="v46">[MINUTE] == 46</Expression>
+          <Expression name="v47">[MINUTE] == 47</Expression>
+          <Expression name="v48">[MINUTE] == 48</Expression>
+          <Expression name="v49">[MINUTE] == 49</Expression>
+          <Expression name="v50">[MINUTE] == 50</Expression>
+          <Expression name="v51">[MINUTE] == 51</Expression>
+          <Expression name="v52">[MINUTE] == 52</Expression>
+          <Expression name="v53">[MINUTE] == 53</Expression>
+          <Expression name="v54">[MINUTE] == 54</Expression>
+          <Expression name="v55">[MINUTE] == 55</Expression>
+          <Expression name="v56">[MINUTE] == 56</Expression>
+          <Expression name="v57">[MINUTE] == 57</Expression>
+          <Expression name="v58">[MINUTE] == 58</Expression>
+          <Expression name="v59">[MINUTE] == 59</Expression>
+        </Expressions>
+        <Compare expression="v0">
+          <PartImage x="130" y="257" width="220" height="140" tintColor="#A9B697">
+            <Image resource="night_0" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v1">
+          <PartImage x="155" y="255" width="170" height="144" tintColor="#A9B697">
+            <Image resource="night_1" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v2">
+          <PartImage x="139" y="255" width="202" height="144" tintColor="#A9B697">
+            <Image resource="night_2" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v3">
+          <PartImage x="138" y="255" width="204" height="144" tintColor="#A9B697">
+            <Image resource="night_3" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v4">
+          <PartImage x="132" y="255" width="216" height="144" tintColor="#A9B697">
+            <Image resource="night_4" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v5">
+          <PartImage x="135" y="255" width="210" height="144" tintColor="#A9B697">
+            <Image resource="night_5" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v6">
+          <PartImage x="135" y="255" width="210" height="144" tintColor="#A9B697">
+            <Image resource="night_6" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v7">
+          <PartImage x="138" y="255" width="204" height="144" tintColor="#A9B697">
+            <Image resource="night_7" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v8">
+          <PartImage x="136" y="255" width="208" height="144" tintColor="#A9B697">
+            <Image resource="night_8" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v9">
+          <PartImage x="135" y="255" width="210" height="144" tintColor="#A9B697">
+            <Image resource="night_9" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v10">
+          <PartImage x="148" y="255" width="184" height="144" tintColor="#A9B697">
+            <Image resource="night_10" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v11">
+          <PartImage x="176" y="258" width="128" height="138" tintColor="#A9B697">
+            <Image resource="night_11" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v12">
+          <PartImage x="159" y="255" width="162" height="141" tintColor="#A9B697">
+            <Image resource="night_12" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v13">
+          <PartImage x="158" y="255" width="164" height="144" tintColor="#A9B697">
+            <Image resource="night_13" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v14">
+          <PartImage x="152" y="258" width="176" height="138" tintColor="#A9B697">
+            <Image resource="night_14" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v15">
+          <PartImage x="155" y="258" width="170" height="141" tintColor="#A9B697">
+            <Image resource="night_15" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v16">
+          <PartImage x="155" y="255" width="170" height="144" tintColor="#A9B697">
+            <Image resource="night_16" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v17">
+          <PartImage x="158" y="258" width="164" height="141" tintColor="#A9B697">
+            <Image resource="night_17" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v18">
+          <PartImage x="156" y="255" width="168" height="144" tintColor="#A9B697">
+            <Image resource="night_18" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v19">
+          <PartImage x="155" y="255" width="170" height="144" tintColor="#A9B697">
+            <Image resource="night_19" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v20">
+          <PartImage x="138" y="255" width="204" height="144" tintColor="#A9B697">
+            <Image resource="night_20" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v21">
+          <PartImage x="166" y="255" width="148" height="141" tintColor="#A9B697">
+            <Image resource="night_21" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v22">
+          <PartImage x="150" y="255" width="180" height="141" tintColor="#A9B697">
+            <Image resource="night_22" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v23">
+          <PartImage x="148" y="255" width="184" height="144" tintColor="#A9B697">
+            <Image resource="night_23" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v24">
+          <PartImage x="143" y="255" width="194" height="141" tintColor="#A9B697">
+            <Image resource="night_24" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v25">
+          <PartImage x="145" y="255" width="190" height="144" tintColor="#A9B697">
+            <Image resource="night_25" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v26">
+          <PartImage x="146" y="255" width="188" height="144" tintColor="#A9B697">
+            <Image resource="night_26" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v27">
+          <PartImage x="148" y="255" width="184" height="144" tintColor="#A9B697">
+            <Image resource="night_27" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v28">
+          <PartImage x="147" y="255" width="186" height="144" tintColor="#A9B697">
+            <Image resource="night_28" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v29">
+          <PartImage x="146" y="255" width="188" height="144" tintColor="#A9B697">
+            <Image resource="night_29" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v30">
+          <PartImage x="137" y="255" width="206" height="144" tintColor="#A9B697">
+            <Image resource="night_30" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v31">
+          <PartImage x="165" y="255" width="150" height="144" tintColor="#A9B697">
+            <Image resource="night_31" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v32">
+          <PartImage x="148" y="255" width="184" height="144" tintColor="#A9B697">
+            <Image resource="night_32" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v33">
+          <PartImage x="147" y="255" width="186" height="144" tintColor="#A9B697">
+            <Image resource="night_33" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v34">
+          <PartImage x="141" y="255" width="198" height="144" tintColor="#A9B697">
+            <Image resource="night_34" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v35">
+          <PartImage x="144" y="255" width="192" height="144" tintColor="#A9B697">
+            <Image resource="night_35" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v36">
+          <PartImage x="144" y="255" width="192" height="144" tintColor="#A9B697">
+            <Image resource="night_36" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v37">
+          <PartImage x="147" y="255" width="186" height="144" tintColor="#A9B697">
+            <Image resource="night_37" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v38">
+          <PartImage x="145" y="255" width="190" height="144" tintColor="#A9B697">
+            <Image resource="night_38" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v39">
+          <PartImage x="144" y="255" width="192" height="144" tintColor="#A9B697">
+            <Image resource="night_39" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v40">
+          <PartImage x="132" y="255" width="216" height="144" tintColor="#A9B697">
+            <Image resource="night_40" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v41">
+          <PartImage x="160" y="258" width="160" height="138" tintColor="#A9B697">
+            <Image resource="night_41" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v42">
+          <PartImage x="143" y="255" width="194" height="141" tintColor="#A9B697">
+            <Image resource="night_42" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v43">
+          <PartImage x="142" y="255" width="196" height="144" tintColor="#A9B697">
+            <Image resource="night_43" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v44">
+          <PartImage x="136" y="258" width="208" height="138" tintColor="#A9B697">
+            <Image resource="night_44" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v45">
+          <PartImage x="139" y="258" width="202" height="141" tintColor="#A9B697">
+            <Image resource="night_45" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v46">
+          <PartImage x="139" y="255" width="202" height="144" tintColor="#A9B697">
+            <Image resource="night_46" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v47">
+          <PartImage x="142" y="258" width="196" height="141" tintColor="#A9B697">
+            <Image resource="night_47" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v48">
+          <PartImage x="141" y="255" width="198" height="144" tintColor="#A9B697">
+            <Image resource="night_48" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v49">
+          <PartImage x="139" y="255" width="202" height="144" tintColor="#A9B697">
+            <Image resource="night_49" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v50">
+          <PartImage x="136" y="255" width="208" height="144" tintColor="#A9B697">
+            <Image resource="night_50" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v51">
+          <PartImage x="163" y="258" width="154" height="141" tintColor="#A9B697">
+            <Image resource="night_51" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v52">
+          <PartImage x="147" y="255" width="186" height="144" tintColor="#A9B697">
+            <Image resource="night_52" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v53">
+          <PartImage x="146" y="255" width="188" height="144" tintColor="#A9B697">
+            <Image resource="night_53" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v54">
+          <PartImage x="140" y="258" width="200" height="141" tintColor="#A9B697">
+            <Image resource="night_54" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v55">
+          <PartImage x="143" y="258" width="194" height="141" tintColor="#A9B697">
+            <Image resource="night_55" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v56">
+          <PartImage x="143" y="255" width="194" height="144" tintColor="#A9B697">
+            <Image resource="night_56" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v57">
+          <PartImage x="146" y="258" width="188" height="141" tintColor="#A9B697">
+            <Image resource="night_57" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v58">
+          <PartImage x="144" y="255" width="192" height="144" tintColor="#A9B697">
+            <Image resource="night_58" />
+          </PartImage>
+        </Compare>
+        <Compare expression="v59">
+          <PartImage x="143" y="255" width="194" height="144" tintColor="#A9B697">
+            <Image resource="night_59" />
+          </PartImage>
+        </Compare>
+      </Condition>
+    </Group>
+    <ComplicationSlot slotId="0" x="182" y="426" width="116" height="28" supportedTypes="SHORT_TEXT RANGED_VALUE MONOCHROMATIC_IMAGE EMPTY" displayName="metric_name" isCustomizable="TRUE">
+      <BoundingBox x="0" y="0" width="116" height="28" />
+      <DefaultProviderPolicy defaultSystemProvider="EMPTY" defaultSystemProviderType="EMPTY" />
+      <Complication type="SHORT_TEXT">
+        <Group name="MetricGroup1" x="0" y="0" width="116" height="28" alpha="255">
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <Condition>
+            <Expressions>
+              <Expression name="c0">[CONFIGURATION.metric_icon] == "provider"</Expression>
+              <Expression name="c1">[CONFIGURATION.metric_icon] == "generic"</Expression>
+            </Expressions>
+            <Compare expression="c0">
+              <PartImage x="5" y="2" width="24" height="24" tintColor="[CONFIGURATION.palette.1]">
+                <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+              </PartImage>
+            </Compare>
+            <Compare expression="c1">
+              <PartImage x="5" y="2" width="24" height="24" tintColor="[CONFIGURATION.palette.1]">
+                <Image resource="metric_monitoring" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <PartText x="27" y="0" width="85" height="28">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+              <Font family="SYNC_TO_DEVICE" size="20" color="[CONFIGURATION.palette.1]">
+                <Template>%s<Parameter expression="[COMPLICATION.TEXT]" />
+                </Template>
+              </Font>
+            </Text>
+          </PartText>
+        </Group>
+        <Group name="MetricGroup2" x="0" y="0" width="116" height="28" alpha="0">
+          <Variant mode="AMBIENT" target="alpha" value="255" />
+          <Condition>
+            <Expressions>
+              <Expression name="c0">[CONFIGURATION.metric_icon] == "provider"</Expression>
+              <Expression name="c1">[CONFIGURATION.metric_icon] == "generic"</Expression>
+            </Expressions>
+            <Compare expression="c0">
+              <PartImage x="5" y="2" width="24" height="24" tintColor="#A9B697">
+                <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+              </PartImage>
+            </Compare>
+            <Compare expression="c1">
+              <PartImage x="5" y="2" width="24" height="24" tintColor="#A9B697">
+                <Image resource="metric_monitoring" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <PartText x="27" y="0" width="85" height="28">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+              <Font family="SYNC_TO_DEVICE" size="20" color="#A9B697">
+                <Template>%s<Parameter expression="[COMPLICATION.TEXT]" />
+                </Template>
+              </Font>
+            </Text>
+          </PartText>
+        </Group>
+      </Complication>
+      <Complication type="RANGED_VALUE">
+        <Group name="MetricGroup3" x="0" y="0" width="116" height="28" alpha="255">
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <Condition>
+            <Expressions>
+              <Expression name="c0">[CONFIGURATION.metric_icon] == "provider"</Expression>
+              <Expression name="c1">[CONFIGURATION.metric_icon] == "generic"</Expression>
+            </Expressions>
+            <Compare expression="c0">
+              <PartImage x="5" y="2" width="24" height="24" tintColor="[CONFIGURATION.palette.1]">
+                <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+              </PartImage>
+            </Compare>
+            <Compare expression="c1">
+              <PartImage x="5" y="2" width="24" height="24" tintColor="[CONFIGURATION.palette.1]">
+                <Image resource="metric_monitoring" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <PartText x="27" y="0" width="85" height="22">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+              <Font family="SYNC_TO_DEVICE" size="19" color="[CONFIGURATION.palette.1]">
+                <Template>%s<Parameter expression="[COMPLICATION.TEXT] != &quot;&quot; ? [COMPLICATION.TEXT] : numberFormat(&quot;0.##&quot;, [COMPLICATION.RANGED_VALUE_VALUE])" />
+                </Template>
+              </Font>
+            </Text>
+          </PartText>
+          <PartDraw x="0" y="0" width="112" height="27">
+            <Rectangle x="27" y="24" width="85" height="3">
+              <Fill color="#314535" />
+            </Rectangle>
+            <Rectangle x="27" y="24" width="85" height="3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+              <Transform target="width" value="85 * clamp(([COMPLICATION.RANGED_VALUE_VALUE] - [COMPLICATION.RANGED_VALUE_MIN]) / (([COMPLICATION.RANGED_VALUE_MAX] - [COMPLICATION.RANGED_VALUE_MIN]) &gt; 0.0001 ? ([COMPLICATION.RANGED_VALUE_MAX] - [COMPLICATION.RANGED_VALUE_MIN]) : 0.0001), 0, 1)" />
+            </Rectangle>
+          </PartDraw>
+        </Group>
+        <Group name="MetricGroup4" x="0" y="0" width="116" height="28" alpha="0">
+          <Variant mode="AMBIENT" target="alpha" value="255" />
+          <Condition>
+            <Expressions>
+              <Expression name="c0">[CONFIGURATION.metric_icon] == "provider"</Expression>
+              <Expression name="c1">[CONFIGURATION.metric_icon] == "generic"</Expression>
+            </Expressions>
+            <Compare expression="c0">
+              <PartImage x="5" y="2" width="24" height="24" tintColor="#A9B697">
+                <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE_AMBIENT]" />
+              </PartImage>
+            </Compare>
+            <Compare expression="c1">
+              <PartImage x="5" y="2" width="24" height="24" tintColor="#A9B697">
+                <Image resource="metric_monitoring" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <PartText x="27" y="0" width="85" height="22">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+              <Font family="SYNC_TO_DEVICE" size="19" color="#A9B697">
+                <Template>%s<Parameter expression="[COMPLICATION.TEXT] != &quot;&quot; ? [COMPLICATION.TEXT] : numberFormat(&quot;0.##&quot;, [COMPLICATION.RANGED_VALUE_VALUE])" />
+                </Template>
+              </Font>
+            </Text>
+          </PartText>
+          <PartDraw x="0" y="0" width="112" height="27">
+            <Rectangle x="27" y="24" width="85" height="3">
+              <Fill color="#253128" />
+            </Rectangle>
+            <Rectangle x="27" y="24" width="85" height="3">
+              <Fill color="#A9B697" />
+              <Transform target="width" value="85 * clamp(([COMPLICATION.RANGED_VALUE_VALUE] - [COMPLICATION.RANGED_VALUE_MIN]) / (([COMPLICATION.RANGED_VALUE_MAX] - [COMPLICATION.RANGED_VALUE_MIN]) &gt; 0.0001 ? ([COMPLICATION.RANGED_VALUE_MAX] - [COMPLICATION.RANGED_VALUE_MIN]) : 0.0001), 0, 1)" />
+            </Rectangle>
+          </PartDraw>
+        </Group>
+      </Complication>
+      <Complication type="MONOCHROMATIC_IMAGE">
+        <Group name="MetricGroup5" x="0" y="0" width="116" height="28" alpha="255">
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <PartImage x="46" y="2" width="24" height="24" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+          </PartImage>
+        </Group>
+        <Group name="MetricGroup6" x="0" y="0" width="116" height="28" alpha="0">
+          <Variant mode="AMBIENT" target="alpha" value="255" />
+          <PartImage x="46" y="2" width="24" height="24" tintColor="#A9B697">
+            <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE_AMBIENT]" />
+          </PartImage>
+        </Group>
+      </Complication>
+      <Complication type="EMPTY" />
+    </ComplicationSlot>
+    <ComplicationSlot slotId="1" x="182" y="26" width="116" height="28" supportedTypes="SHORT_TEXT RANGED_VALUE MONOCHROMATIC_IMAGE EMPTY" displayName="metric_top" isCustomizable="TRUE">
+      <BoundingBox x="0" y="0" width="116" height="28" />
+      <DefaultProviderPolicy defaultSystemProvider="EMPTY" defaultSystemProviderType="EMPTY" />
+      <Complication type="SHORT_TEXT">
+        <Group name="MetricGroup7" x="0" y="0" width="116" height="28" alpha="255">
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <Condition>
+            <Expressions>
+              <Expression name="c0">[CONFIGURATION.metric_icon] == "provider"</Expression>
+              <Expression name="c1">[CONFIGURATION.metric_icon] == "generic"</Expression>
+            </Expressions>
+            <Compare expression="c0">
+              <Condition>
+                <Expressions>
+                  <Expression name="c0">textLength([COMPLICATION.MONOCHROMATIC_IMAGE])&gt;0</Expression>
+                </Expressions>
+                <Compare expression="c0">
+                  <PartImage x="5" y="2" width="24" height="24" tintColor="[CONFIGURATION.palette.1]">
+                    <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+                  </PartImage>
+                </Compare>
+              </Condition>
+            </Compare>
+            <Compare expression="c1">
+              <PartImage x="5" y="2" width="24" height="24" tintColor="[CONFIGURATION.palette.1]">
+                <Image resource="metric_monitoring" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <PartText x="27" y="0" width="85" height="28">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+              <Font family="SYNC_TO_DEVICE" size="20" color="[CONFIGURATION.palette.1]">
+                <Template>%s<Parameter expression="[COMPLICATION.TEXT]" />
+                </Template>
+              </Font>
+            </Text>
+          </PartText>
+        </Group>
+        <Group name="MetricGroup8" x="0" y="0" width="116" height="28" alpha="0">
+          <Variant mode="AMBIENT" target="alpha" value="255" />
+          <Condition>
+            <Expressions>
+              <Expression name="c0">[CONFIGURATION.metric_icon] == "provider"</Expression>
+              <Expression name="c1">[CONFIGURATION.metric_icon] == "generic"</Expression>
+            </Expressions>
+            <Compare expression="c0">
+              <Condition>
+                <Expressions>
+                  <Expression name="c0">textLength([COMPLICATION.MONOCHROMATIC_IMAGE])&gt;0</Expression>
+                </Expressions>
+                <Compare expression="c0">
+                  <PartImage x="5" y="2" width="24" height="24" tintColor="#A9B697">
+                    <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+                  </PartImage>
+                </Compare>
+              </Condition>
+            </Compare>
+            <Compare expression="c1">
+              <PartImage x="5" y="2" width="24" height="24" tintColor="#A9B697">
+                <Image resource="metric_monitoring" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <PartText x="27" y="0" width="85" height="28">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+              <Font family="SYNC_TO_DEVICE" size="20" color="#A9B697">
+                <Template>%s<Parameter expression="[COMPLICATION.TEXT]" />
+                </Template>
+              </Font>
+            </Text>
+          </PartText>
+        </Group>
+      </Complication>
+      <Complication type="RANGED_VALUE">
+        <Group name="MetricGroup9" x="0" y="0" width="116" height="28" alpha="255">
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <Condition>
+            <Expressions>
+              <Expression name="c0">[CONFIGURATION.metric_icon] == "provider"</Expression>
+              <Expression name="c1">[CONFIGURATION.metric_icon] == "generic"</Expression>
+            </Expressions>
+            <Compare expression="c0">
+              <Condition>
+                <Expressions>
+                  <Expression name="c0">textLength([COMPLICATION.MONOCHROMATIC_IMAGE])&gt;0</Expression>
+                </Expressions>
+                <Compare expression="c0">
+                  <PartImage x="5" y="2" width="24" height="24" tintColor="[CONFIGURATION.palette.1]">
+                    <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+                  </PartImage>
+                </Compare>
+              </Condition>
+            </Compare>
+            <Compare expression="c1">
+              <PartImage x="5" y="2" width="24" height="24" tintColor="[CONFIGURATION.palette.1]">
+                <Image resource="metric_monitoring" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <PartText x="27" y="0" width="85" height="22">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+              <Font family="SYNC_TO_DEVICE" size="19" color="[CONFIGURATION.palette.1]">
+                <Template>%s<Parameter expression="[COMPLICATION.TEXT] != &quot;&quot; ? [COMPLICATION.TEXT] : numberFormat(&quot;0.##&quot;, [COMPLICATION.RANGED_VALUE_VALUE])" />
+                </Template>
+              </Font>
+            </Text>
+          </PartText>
+          <PartDraw x="0" y="0" width="112" height="27">
+            <Rectangle x="27" y="24" width="85" height="3">
+              <Fill color="#314535" />
+            </Rectangle>
+            <Rectangle x="27" y="24" width="85" height="3">
+              <Fill color="[CONFIGURATION.palette.1]" />
+              <Transform target="width" value="85 * clamp(([COMPLICATION.RANGED_VALUE_VALUE] - [COMPLICATION.RANGED_VALUE_MIN]) / (([COMPLICATION.RANGED_VALUE_MAX] - [COMPLICATION.RANGED_VALUE_MIN]) &gt; 0.0001 ? ([COMPLICATION.RANGED_VALUE_MAX] - [COMPLICATION.RANGED_VALUE_MIN]) : 0.0001), 0, 1)" />
+            </Rectangle>
+          </PartDraw>
+        </Group>
+        <Group name="MetricGroup10" x="0" y="0" width="116" height="28" alpha="0">
+          <Variant mode="AMBIENT" target="alpha" value="255" />
+          <Condition>
+            <Expressions>
+              <Expression name="c0">[CONFIGURATION.metric_icon] == "provider"</Expression>
+              <Expression name="c1">[CONFIGURATION.metric_icon] == "generic"</Expression>
+            </Expressions>
+            <Compare expression="c0">
+              <Group name="NormalizedBranch_0005" x="0" y="0" width="116" height="28">
+                <Condition>
+                  <Expressions>
+                    <Expression name="c0">textLength([COMPLICATION.MONOCHROMATIC_IMAGE_AMBIENT])&gt;0</Expression>
+                  </Expressions>
+                  <Compare expression="c0">
+                    <PartImage x="5" y="2" width="24" height="24" tintColor="#A9B697">
+                      <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE_AMBIENT]" />
+                    </PartImage>
+                  </Compare>
+                </Condition>
+                <Condition>
+                  <Expressions>
+                    <Expression name="c0">textLength([COMPLICATION.MONOCHROMATIC_IMAGE_AMBIENT])==0 &amp;&amp; textLength([COMPLICATION.MONOCHROMATIC_IMAGE])&gt;0</Expression>
+                  </Expressions>
+                  <Compare expression="c0">
+                    <PartImage x="5" y="2" width="24" height="24" tintColor="#A9B697">
+                      <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+                    </PartImage>
+                  </Compare>
+                </Condition>
+              </Group>
+            </Compare>
+            <Compare expression="c1">
+              <PartImage x="5" y="2" width="24" height="24" tintColor="#A9B697">
+                <Image resource="metric_monitoring" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <PartText x="27" y="0" width="85" height="22">
+            <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+              <Font family="SYNC_TO_DEVICE" size="19" color="#A9B697">
+                <Template>%s<Parameter expression="[COMPLICATION.TEXT] != &quot;&quot; ? [COMPLICATION.TEXT] : numberFormat(&quot;0.##&quot;, [COMPLICATION.RANGED_VALUE_VALUE])" />
+                </Template>
+              </Font>
+            </Text>
+          </PartText>
+          <PartDraw x="0" y="0" width="112" height="27">
+            <Rectangle x="27" y="24" width="85" height="3">
+              <Fill color="#253128" />
+            </Rectangle>
+            <Rectangle x="27" y="24" width="85" height="3">
+              <Fill color="#A9B697" />
+              <Transform target="width" value="85 * clamp(([COMPLICATION.RANGED_VALUE_VALUE] - [COMPLICATION.RANGED_VALUE_MIN]) / (([COMPLICATION.RANGED_VALUE_MAX] - [COMPLICATION.RANGED_VALUE_MIN]) &gt; 0.0001 ? ([COMPLICATION.RANGED_VALUE_MAX] - [COMPLICATION.RANGED_VALUE_MIN]) : 0.0001), 0, 1)" />
+            </Rectangle>
+          </PartDraw>
+        </Group>
+      </Complication>
+      <Complication type="MONOCHROMATIC_IMAGE">
+        <Group name="MetricGroup11" x="0" y="0" width="116" height="28" alpha="255">
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <Condition>
+            <Expressions>
+              <Expression name="c0">textLength([COMPLICATION.MONOCHROMATIC_IMAGE])&gt;0</Expression>
+            </Expressions>
+            <Compare expression="c0">
+              <PartImage x="46" y="2" width="24" height="24" tintColor="[CONFIGURATION.palette.1]">
+                <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+              </PartImage>
+            </Compare>
+          </Condition>
+        </Group>
+        <Group name="MetricGroup12" x="0" y="0" width="116" height="28" alpha="0">
+          <Variant mode="AMBIENT" target="alpha" value="255" />
+          <Condition>
+            <Expressions>
+              <Expression name="c0">textLength([COMPLICATION.MONOCHROMATIC_IMAGE_AMBIENT])&gt;0</Expression>
+            </Expressions>
+            <Compare expression="c0">
+              <PartImage x="46" y="2" width="24" height="24" tintColor="#A9B697">
+                <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE_AMBIENT]" />
+              </PartImage>
+            </Compare>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="c0">textLength([COMPLICATION.MONOCHROMATIC_IMAGE_AMBIENT])==0 &amp;&amp; textLength([COMPLICATION.MONOCHROMATIC_IMAGE])&gt;0</Expression>
+            </Expressions>
+            <Compare expression="c0">
+              <PartImage x="46" y="2" width="24" height="24" tintColor="#A9B697">
+                <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+              </PartImage>
+            </Compare>
+          </Condition>
+        </Group>
+      </Complication>
+      <Complication type="EMPTY" />
+    </ComplicationSlot>
+    <ComplicationSlot x="0" y="0" width="480" height="480" slotId="2" displayName="live_journey" supportedTypes="RANGED_VALUE EMPTY" isCustomizable="TRUE">
+      <BoundingBox x="85" y="223" width="310" height="32" />
+      <DefaultProviderPolicy primaryProvider="studio.sysrv.wearhyst/studio.sysrv.wearhyst.runtime.JourneyDataSource" primaryProviderType="RANGED_VALUE" defaultSystemProvider="EMPTY" defaultSystemProviderType="EMPTY" />
+      <Complication type="RANGED_VALUE">
+        <Group x="0" y="0" width="480" height="480" name="JourneyActive" alpha="255">
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <Condition>
+            <Expressions>
+              <Expression name="live">[CONFIGURATION.route] == "on" &amp;&amp; [COMPLICATION.RANGED_VALUE_MAX] == 100 &amp;&amp; [COMPLICATION.RANGED_VALUE_MIN] == 0</Expression>
+            </Expressions>
+            <Compare expression="live">
+              <Group name="NormalizedBranch_0001" x="0" y="0" width="480" height="480">
+                <PartDraw x="0" y="0" width="480" height="480">
+                  <Line startX="96" startY="247" endX="384" endY="247">
+                    <Stroke color="[CONFIGURATION.palette.1]" thickness="1" cap="ROUND" />
+                  </Line>
+                </PartDraw>
+                <PartDraw x="0" y="0" width="480" height="480">
+                  <Line startX="96" startY="247" endX="96" endY="247">
+                    <Stroke color="[CONFIGURATION.palette.1]" thickness="4" cap="ROUND" />
+                    <Transform target="endX" value="96 + 288 * clamp([COMPLICATION.RANGED_VALUE_VALUE]/100,0,1)" />
+                  </Line>
+                </PartDraw>
+                <PartText x="102" y="222" width="110" height="23">
+                  <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+                    <Font family="SYNC_TO_DEVICE" size="15" weight="MEDIUM" color="[CONFIGURATION.palette.0]">
+                      <Template>%s<Parameter expression="[COMPLICATION.TITLE]" />
+                      </Template>
+                    </Font>
+                  </Text>
+                </PartText>
+                <PartText x="260" y="222" width="118" height="23">
+                  <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+                    <Font family="SYNC_TO_DEVICE" size="15" weight="MEDIUM" color="[CONFIGURATION.palette.0]">
+                      <Template>%s<Parameter expression="[COMPLICATION.TEXT] != &quot;&quot; ? [COMPLICATION.TEXT] : numberFormat(&quot;0&quot;, [COMPLICATION.RANGED_VALUE_VALUE]) + &quot;%&quot;" />
+                      </Template>
+                    </Font>
+                  </Text>
+                </PartText>
+              </Group>
+            </Compare>
+          </Condition>
+        </Group>
+        <Group x="0" y="0" width="480" height="480" name="JourneyAmbient" alpha="0">
+          <Variant mode="AMBIENT" target="alpha" value="255" />
+          <Condition>
+            <Expressions>
+              <Expression name="live">[CONFIGURATION.route] == "on" &amp;&amp; [COMPLICATION.RANGED_VALUE_MAX] == 100 &amp;&amp; [COMPLICATION.RANGED_VALUE_MIN] == 0</Expression>
+            </Expressions>
+            <Compare expression="live">
+              <Group name="NormalizedBranch_0002" x="0" y="0" width="480" height="480">
+                <PartDraw x="0" y="0" width="480" height="480">
+                  <Line startX="96" startY="247" endX="384" endY="247">
+                    <Stroke color="[CONFIGURATION.palette.1]" thickness="1" cap="ROUND" />
+                  </Line>
+                </PartDraw>
+                <PartDraw x="0" y="0" width="480" height="480">
+                  <Line startX="96" startY="247" endX="96" endY="247">
+                    <Stroke color="[CONFIGURATION.palette.1]" thickness="2" cap="ROUND" />
+                    <Transform target="endX" value="96 + 288 * clamp([COMPLICATION.RANGED_VALUE_VALUE]/100,0,1)" />
+                  </Line>
+                </PartDraw>
+                <PartText x="102" y="222" width="110" height="23">
+                  <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+                    <Font family="SYNC_TO_DEVICE" size="15" weight="MEDIUM" color="[CONFIGURATION.palette.0]">
+                      <Template>%s<Parameter expression="[COMPLICATION.TITLE]" />
+                      </Template>
+                    </Font>
+                  </Text>
+                </PartText>
+                <PartText x="260" y="222" width="118" height="23">
+                  <Text align="CENTER" maxLines="1" isAutoSize="TRUE" ellipsis="TRUE">
+                    <Font family="SYNC_TO_DEVICE" size="15" weight="MEDIUM" color="[CONFIGURATION.palette.0]">
+                      <Template>%s<Parameter expression="[COMPLICATION.TEXT] != &quot;&quot; ? [COMPLICATION.TEXT] : numberFormat(&quot;0&quot;, [COMPLICATION.RANGED_VALUE_VALUE]) + &quot;%&quot;" />
+                      </Template>
+                    </Font>
+                  </Text>
+                </PartText>
+              </Group>
+            </Compare>
+          </Condition>
+        </Group>
+      </Complication>
+      <Complication type="EMPTY" />
+    </ComplicationSlot>
+  </Scene>
+</WatchFace>

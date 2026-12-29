@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="app_name">Shear</string>
+  <string name="spoken_time">%1$s:%2$s</string>
+  <string name="setting_palette">Цветовая палитра</string>
+  <string name="palette_signal">Сигнал</string>
+  <string name="palette_paper">Бумага</string>
+  <string name="palette_mono">Моно</string>
+  <string name="slot_data">Данные сверху</string>
+  <string name="palette_extra_palette_electric">Электрик</string>
+  <string name="palette_extra_palette_acid">Кислотный зелёный</string>
+  <string name="palette_extra_palette_custom_accents">Свои акценты</string>
+  <string name="accent_palette_label">Свои акценты</string>
+  <string name="accent_palette_original">Авторские цвета</string>
+  <string name="accent_palette_cyan">Циан</string>
+  <string name="accent_palette_lime">Лайм</string>
+  <string name="accent_palette_violet">Фиолетовый</string>
+  <string name="accent_palette_amber">Янтарь</string>
+  <string name="slot_data_lower">Нижний адаптивный виджет</string>
+</resources>

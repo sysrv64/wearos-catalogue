@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "id": "floret-bloom",
+  "name": "Floret Bloom",
+  "kind": "watchface",
+  "idea": "One petal per hour. The longest holds the hour hand. The light hand marks minutes and a spark follows the flower’s edge once a minute.",
+  "summary": "An expressive analog flower gains one petal per hour, while a small spark traces its live seconds along the contour.",
+  "description": "A dial that grows with the day. Each hour adds a lobe opposite the hour hand. After twelve petals, the flower folds back to a single drop.",
+  "how_to_read": "The dark hour hand sits inside the longest petal; the light hand gives minutes. A four-point spark traces the contour at the true seconds bearing.",
+  "motion": "The original 1.16-second bloom is preserved as a 48-interval cubic contour morph. Native hands and seconds sparkle move continuously. Optional instant shape change reduces transition motion.",
+  "aod": "Hollow flower and hour hand, slim solid minute hand, stationary within the minute. No spark or optional data provider in ambient.",
+  "package_id": "studio.sysrv.quartet.floret_bloom",
+  "original_work_license": "GPL-3.0-or-later",
+  "third_party_licenses": "Original MIT study notice preserved; Google Sans Flex-derived outlines retain SIL OFL 1.1.",
+  "credits": "Independent concept and port by kerneldroid (sysrv64). Google Sans Flex by The Google Sans Flex Authors, SIL OFL 1.1. Original MIT concept notice retained. No affiliation with Google.",
+  "platform": {
+    "watch_face_format": 4,
+    "min_sdk": 36,
+    "target_sdk": 36,
+    "version_code": 1,
+    "version_name": "1.0.0"
+  },
+  "files": {
+    "source": "source/generate.py",
+    "concept_source": "source/concept/original-studio.cjs",
+    "watchface": "res/raw/watchface.xml",
+    "manifest": "AndroidManifest.xml",
+    "picker_preview": "res/drawable-nodpi/preview.png",
+    "asset_generator": "generate-assets.py",
+    "generated_asset_manifest": "generated-assets.json",
+    "readme": "README.md"
+  },
+  "editor": {
+    "native_watch_face_editor": true,
+    "settings": [
+      {
+        "id": "palette",
+        "label": "Palette",
+        "type": "ColorConfiguration",
+        "default": "original",
+        "options": [
+          {
+            "id": "original",
+            "label": "Violet",
+            "colors": "#B19AFB #E6DEFF #FFEA98 #342068"
+          },
+          {
+            "id": "peony",
+            "label": "Peony",
+            "colors": "#FF88B5 #FFD6E8 #E3FB98 #57173A"
+          },
+          {
+            "id": "mint",
+            "label": "Mint",
+            "colors": "#64D9AC #C2FFED #FFF0AD #0E4434"
+          },
+          {
+            "id": "apricot",
+            "label": "Apricot",
+            "colors": "#FFAB78 #FFDCC7 #B5F8F1 #742F23"
+          },
+          {
+            "id": "glacier",
+            "label": "Glacier",
+            "colors": "#85C8F2 #E1F2FF #FFE2AC #194263"
+          },
+          {
+            "id": "matcha",
+            "label": "Matcha",
+            "colors": "#B5D983 #EFF7D3 #FFC7D9 #344616"
+          },
+          {
+            "id": "dusk",
+            "label": "Dusk",
+            "colors": "#BFADC9 #F5E9F8 #FBD7A7 #46334E"
+          },
+          {
+            "id": "ochre",
+            "label": "Ochre",
+            "colors": "#EAC372 #FFF1CE #AEDCFD #5C3B0A"
+          }
+        ]
+      },
+      {
+        "id": "motion",
+        "label": "Hour transition",
+        "type": "ListConfiguration",
+        "default": "animated",
+        "options": [
+          {
+            "id": "animated",
+            "label": "Bloom morph"
+          },
+          {
+            "id": "still",
+            "label": "Instant change"
+          }
+        ]
+      }
+    ],
+    "complication_slots": [
+      {
+        "slot_id": "1",
+        "label": "Upper-right data",
+        "supported_types": [
+          "SHORT_TEXT",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "396",
+          "y": "123",
+          "width": "42",
+          "height": "30"
+        },
+        "bounds": {
+          "type": "BoundingRoundBox",
+          "x": "0",
+          "y": "0",
+          "width": "42",
+          "height": "30",
+          "cornerRadius": "15"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      },
+      {
+        "slot_id": "2",
+        "label": "Lower-left data",
+        "supported_types": [
+          "SHORT_TEXT",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "42",
+          "y": "327",
+          "width": "42",
+          "height": "30"
+        },
+        "bounds": {
+          "type": "BoundingRoundBox",
+          "x": "0",
+          "y": "0",
+          "width": "42",
+          "height": "30",
+          "cornerRadius": "15"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      }
+    ]
+  },
+  "color_role_names": [
+    "Flower contour",
+    "Hour markers",
+    "Minute hand and seconds spark",
+    "Hour hand and pivot"
+  ],
+  "author": "kerneldroid (sysrv64)"
+}

@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "id": "pleat",
+  "name": "Pleat",
+  "kind": "watchface",
+  "idea": "Fold the shapes of the digits themselves into a moving relief.",
+  "description": "Offset copies of each numeric outline recede behind two solid pairs of digits. Opposing folds give the rows different depths.",
+  "summary": "Offset layers of numerical outlines form a folded relief around the time.",
+  "how_to_read": "Read the pale upper pair as hours and the blue lower pair as minutes.",
+  "motion": "The folds expand and contract with the seconds. A small star turns once a minute.",
+  "aod": "Original fold relief remains with dim solid digits and frozen star; no per-second motion.",
+  "files": {
+    "generator": "source/generate.py",
+    "outlines": "source/outlines.json",
+    "concept_source": "source/original-concept.js",
+    "watchface": "res/raw/watchface.xml",
+    "manifest": "AndroidManifest.xml",
+    "build": "build.py",
+    "source": "source/generate.py",
+    "readme": "README.md",
+    "qa_check": "source/check_aod.py",
+    "complication_check": "source/check_complications.py",
+    "picker_preview": "res/drawable-nodpi/preview.png",
+    "asset_generator": "generate-assets.py",
+    "generated_asset_manifest": "generated-assets.json"
+  },
+  "concept_number": 2,
+  "development": {
+    "edit": "Edit source/generate.py or the declarative WFF XML. Read the project README for dependencies and resource regeneration.",
+    "command_from_root": "cd Pleat && python3 source/generate.py",
+    "next_step": "After changing the source, rebuild Pleat with the collection build.py and validate on a watch.",
+    "test": "Compare 11:11 and 20:58 at the widest point of the folds."
+  },
+  "package_id": "studio.sysrv.quartet.pleat",
+  "platform": {
+    "format": "WFF 4",
+    "min_sdk": 36,
+    "target_sdk": 36,
+    "distribution": "Test-signed resource-only APK"
+  },
+  "implementation": "All original 16 layers and shape geometry retained in active and frozen in AOD. Native x and y transforms restore the exact original fractional offsets, not rounded approximations. Original star rotates 6° per second actively and holds still in AOD. Solid, dimmed custom glyphs retain relief identity without hollow-number loss. Native WFF editor customization added with named palettes and motion preference. Native WFF4 complication slots use the selected installed provider; Empty preserves the original artwork exactly. Metric text uses the synchronized device font, provider icon/title with optional generic fallback, and normalized range/goal gauges without invented units.",
+  "version_code": 4,
+  "version_name": "1.3",
+  "original_brief": {
+    "idea": "Fold the shapes of the digits themselves into a moving relief.",
+    "description": "Offset copies of each numeric outline recede behind two solid pairs of digits. Opposing folds give the rows different depths.",
+    "how_to_read": "Read the pale upper pair as hours and the blue lower pair as minutes.",
+    "motion": "The folds expand and contract with the seconds. A small star turns once a minute.",
+    "aod": null,
+    "development": {
+      "edit": "Change the contour count and displacement in Pleat(h, m, s).",
+      "command_from_root": "cd Ideas && node check.js && node render.js",
+      "next_step": "Explore an ambient style that retains just one contour behind each digit.",
+      "test": "Compare 11:11 and 20:58 at the widest point of the folds."
+    }
+  },
+  "revision": "1.3 — native palettes, editor customization and live data slots",
+  "preview_note": "The supplied PNGs are source-derived render proofs with fixture data, not screenshots from a physical watch.",
+  "editor": {
+    "native_watch_face_editor": true,
+    "settings": [
+      {
+        "id": "palette",
+        "label": "Color palette",
+        "type": "ListConfiguration",
+        "default": "original",
+        "options": [
+          {
+            "id": "original",
+            "label": "Lilac & indigo"
+          },
+          {
+            "id": "p1",
+            "label": "Ember"
+          },
+          {
+            "id": "p2",
+            "label": "Tide"
+          },
+          {
+            "id": "amethyst",
+            "label": "Amethyst"
+          },
+          {
+            "id": "moss",
+            "label": "Moss"
+          },
+          {
+            "id": "custom_accents",
+            "label": "Custom accents"
+          }
+        ]
+      },
+      {
+        "id": "motion",
+        "label": "Motion",
+        "type": "ListConfiguration",
+        "default": "animated",
+        "options": [
+          {
+            "id": "animated",
+            "label": "Animated"
+          },
+          {
+            "id": "still",
+            "label": "Still"
+          }
+        ]
+      },
+      {
+        "id": "accent_palette",
+        "label": "Custom accents",
+        "type": "ColorConfiguration",
+        "default": "original",
+        "options": [
+          {
+            "id": "original",
+            "label": "As designed",
+            "colors": "#DFCCFF #7980FF #D4F87B #5E5275 #3E4980"
+          },
+          {
+            "id": "sandstone",
+            "label": "Sandstone",
+            "colors": "#F6D9B4 #D38B72 #C7DF9D #756246 #733D35"
+          },
+          {
+            "id": "ice",
+            "label": "Frost",
+            "colors": "#D5ECFC #72C4D8 #E9F5BC #4F6375 #36616B"
+          },
+          {
+            "id": "orchid",
+            "label": "Orchid",
+            "colors": "#F4C6E7 #BB9CFF #EED687 #75566B #57467C"
+          },
+          {
+            "id": "jade",
+            "label": "Jade",
+            "colors": "#DCE7BC #69C8A5 #E6C790 #646B43 #30664F"
+          }
+        ]
+      }
+    ],
+    "complication_slots": [
+      {
+        "slot_id": "1",
+        "label": "Upper data",
+        "supported_types": [
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "GOAL_PROGRESS",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "316",
+          "y": "64",
+          "width": "104",
+          "height": "78"
+        },
+        "bounds": {
+          "type": "BoundingRoundBox",
+          "x": "0",
+          "y": "0",
+          "width": "104",
+          "height": "78",
+          "cornerRadius": "39.0"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      }
+    ]
+  },
+  "data_sources": {
+    "provider_selection": "Wear OS native editor complication provider selection; availability depends on device and installed providers.",
+    "sample_values": "Software proof fixture only; runtime never fabricates provider readings."
+  },
+  "distribution": "Buildable source tree; APK and authored render proofs are provided separately.",
+  "original_work_license": "GPL-3.0-or-later",
+  "third_party_licenses": "See ../../Licenses/README.md",
+  "palette_upgrade": {
+    "authored_palette_options": 2906,
+    "native_role_bindings": 70,
+    "native_control": "accent_palette",
+    "native_roles": [
+      "Hours",
+      "Minutes",
+      "Star",
+      "Ambient hours",
+      "Ambient minutes"
+    ],
+    "custom_mode": true,
+    "artwork_mode": "Five original saved palette IDs are exact, plus five editable native RGB accents with depth-dependent relief shading."
+  },
+  "author": "kerneldroid (sysrv64)"
+}

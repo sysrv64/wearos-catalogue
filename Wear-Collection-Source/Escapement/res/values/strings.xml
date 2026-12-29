@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="app_name">Escapement</string>
+  <string name="palette">Palette</string>
+  <string name="sage">Sage</string>
+  <string name="steel">Steel</string>
+  <string name="mono">Monochrome</string>
+  <string name="clock_format">Time format</string>
+  <string name="h24">24-hour</string>
+  <string name="device">System</string>
+  <string name="h12">12-hour</string>
+  <string name="provider">Optional reading</string>
+  <string name="palette_extra_palette_custom_accents">Custom accents</string>
+  <string name="accent_palette_label">Custom accents</string>
+  <string name="accent_palette_original">As designed</string>
+  <string name="accent_palette_copper">Copper</string>
+  <string name="accent_palette_glacier">Glacier</string>
+  <string name="accent_palette_orchid">Orchid</string>
+  <string name="accent_palette_silver">Silver</string>
+</resources>

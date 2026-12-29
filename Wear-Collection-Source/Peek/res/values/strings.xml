@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="app_name">Peek</string>
+  <string name="cfg_eyes">Eye movement</string>
+  <string name="cfg_eyes_tracking">Follow tail</string>
+  <string name="cfg_eyes_still">Look ahead</string>
+  <string name="cfg_tail">Tail</string>
+  <string name="cfg_tail_swing">Animated</string>
+  <string name="cfg_tail_still">At rest</string>
+  <string name="cfg_tail_hidden">Hidden</string>
+  <string name="cfg_ambient">Always-on display</string>
+  <string name="cfg_ambient_sleep">AOD: Sleeping cat</string>
+  <string name="cfg_ambient_quiet">AOD: No character</string>
+  <string name="cfg_palette">Color palette</string>
+  <string name="cfg_palette_original">Lilac cat</string>
+  <string name="cfg_palette_marine">Marine cat</string>
+  <string name="cfg_palette_orchid">Orchid cat</string>
+  <string name="slot_0">Above ears</string>
+  <string name="slot_1">Between paws</string>
+  <string name="palette_extra_palette_moss">Moss cat</string>
+  <string name="palette_extra_palette_apricot">Apricot cat</string>
+</resources>

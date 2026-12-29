@@ -1,0 +1,12 @@
+{
+  "name": "perch-watch-study",
+  "private": true,
+  "version": "1.0.0",
+  "description": "A botanical clock with a hopping songbird",
+  "scripts": {
+    "test": "node test.cjs",
+    "stills": "node Perch.cjs",
+    "movie": "node Perch.cjs --video"
+  },
+  "dependencies": { "sharp": "0.35.6" }
+}

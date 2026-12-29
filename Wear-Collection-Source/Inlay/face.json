@@ -1,0 +1,220 @@
+{
+  "schema_version": 1,
+  "id": "inlay",
+  "name": "Inlay",
+  "kind": "watchface",
+  "idea": "The calendar is nested in the counters of the changing clock numerals.",
+  "description": "A Material 3 Expressive-inspired digital dial with live date inside the counter of the rightmost zero, then six or nine, then eight. Open glyphs leave a central calendar.",
+  "summary": "Four expressive digits exchange a scalloped live calendar as the minute changes.",
+  "how_to_read": "Read the top row as hours and the lower row as minutes. The scalloped badge contains the local date and, when space permits, the weekday.",
+  "motion": "Native continuous geometry and badge travel match the original 660 ms transition. Sampled contour morphs use 12 steps. The optional still setting removes motion.",
+  "aod": "Fixed current-minute geometry, thin hollow figures and an outlined calendar. No seconds-driven motion or optional provider.",
+  "package_id": "studio.sysrv.quartet.inlay",
+  "original_work_license": "GPL-3.0-or-later",
+  "third_party_licenses": "Original MIT study attribution preserved; Google Sans Flex-derived glyph outlines and masks retain SIL OFL 1.1 attribution and terms.",
+  "platform": {
+    "watch_face_format": 4,
+    "min_sdk": 36,
+    "target_sdk": 36,
+    "version_code": 1,
+    "version_name": "1.0.0"
+  },
+  "files": {
+    "source": "source/generate.py",
+    "concept_source": "source/concept/original-studio.cjs",
+    "watchface": "res/raw/watchface.xml",
+    "manifest": "AndroidManifest.xml",
+    "picker_preview": "res/drawable-nodpi/preview.png",
+    "asset_generator": "generate-assets.py",
+    "generated_asset_manifest": "generated-assets.json",
+    "semantic_contract": "source/verity-contract.xml",
+    "readme": "README.md"
+  },
+  "editor": {
+    "native_watch_face_editor": true,
+    "settings": [
+      {
+        "id": "palette",
+        "label": "Palette",
+        "type": "ColorConfiguration",
+        "default": "original",
+        "options": [
+          {
+            "id": "original",
+            "label": "Periwinkle",
+            "colors": "#E6EDFF #A0B2FF #FFDE85 #3D2610"
+          },
+          {
+            "id": "mint",
+            "label": "Mint",
+            "colors": "#E3FBC0 #87DFBD #FFB3A2 #44212B"
+          },
+          {
+            "id": "rose",
+            "label": "Rose",
+            "colors": "#FFE1EC #FF90AB #FFF0A1 #402232"
+          },
+          {
+            "id": "violet",
+            "label": "Violet",
+            "colors": "#D6C5FF #A2E2FF #FFCBBE #392433"
+          },
+          {
+            "id": "saffron",
+            "label": "Saffron",
+            "colors": "#FFF3D6 #FFB36A #BDEADF #1C4234"
+          },
+          {
+            "id": "arctic",
+            "label": "Arctic",
+            "colors": "#E4FBFF #76D5E9 #DBD2FA #362B52"
+          },
+          {
+            "id": "stone",
+            "label": "Stone",
+            "colors": "#F4F2EA #B4B2AC #F8D575 #442F10"
+          }
+        ]
+      },
+      {
+        "id": "motion",
+        "label": "Minute motion",
+        "type": "ListConfiguration",
+        "default": "animated",
+        "options": [
+          {
+            "id": "animated",
+            "label": "Morph"
+          },
+          {
+            "id": "still",
+            "label": "Still"
+          }
+        ]
+      }
+    ],
+    "complication_slots": [
+      {
+        "slot_id": "1",
+        "label": "Optional top data",
+        "supported_types": [
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "210",
+          "y": "9",
+          "width": "60",
+          "height": "24"
+        },
+        "bounds": {
+          "type": "BoundingRoundBox",
+          "x": "0",
+          "y": "0",
+          "width": "60",
+          "height": "24",
+          "cornerRadius": "12"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      },
+      {
+        "slot_id": "2",
+        "label": "Optional bottom data",
+        "supported_types": [
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "198",
+          "y": "443",
+          "width": "84",
+          "height": "26"
+        },
+        "bounds": {
+          "type": "BoundingRoundBox",
+          "x": "0",
+          "y": "0",
+          "width": "84",
+          "height": "26",
+          "cornerRadius": "13"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      },
+      {
+        "slot_id": "3",
+        "label": "Optional left data",
+        "supported_types": [
+          "SHORT_TEXT",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "13",
+          "y": "224",
+          "width": "50",
+          "height": "30"
+        },
+        "bounds": {
+          "type": "BoundingRoundBox",
+          "x": "0",
+          "y": "0",
+          "width": "50",
+          "height": "30",
+          "cornerRadius": "15"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      },
+      {
+        "slot_id": "4",
+        "label": "Optional right data",
+        "supported_types": [
+          "SHORT_TEXT",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "417",
+          "y": "224",
+          "width": "50",
+          "height": "30"
+        },
+        "bounds": {
+          "type": "BoundingRoundBox",
+          "x": "0",
+          "y": "0",
+          "width": "50",
+          "height": "30",
+          "cornerRadius": "15"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      }
+    ]
+  },
+  "color_role_names": [
+    "Hours",
+    "Minutes",
+    "Calendar badge",
+    "Calendar text"
+  ],
+  "author": "kerneldroid (sysrv64)"
+}

@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "id": "escapement",
+  "name": "Escapement",
+  "kind": "watchface",
+  "idea": "Circular wandering-hour carriage moving over a calibrated 00–60 minute semicircle, paired with a stable dominant HH:MM reading.",
+  "description": "Native WFF4 port of approved V3: circular wandering-hour carriage, calibrated minute rail, centered full time, real day and seconds marker. Original outlines and exact approved palette/geometry.",
+  "summary": "A wandering hour travels along a precise minute rail beside a stable digital clock.",
+  "how_to_read": "The moving circle reads the hour, its separate radial pointer reads the corresponding minute on the semicircle. The lower centered HH:MM gives exact time. Date and low-emphasis seconds rack use native data.",
+  "motion": "Carrier and pointer angle -90 + 3*(minute + second/60) degrees. At the hour boundary, carrier returns to 00 and hour increments. Typography remains upright. The seconds indicator is positioned by seconds/60.",
+  "aod": "Pure black, neutral scale, outline-only sage carriage, stable full HH:MM and date. No seconds or second-driven changes.",
+  "files": {
+    "source": "source/generate.py",
+    "watchface": "res/raw/watchface.xml",
+    "asset_generator": "generate-assets.py",
+    "generated_asset_manifest": "generated-assets.json",
+    "layout_qa": "source/layout_test.py",
+    "expression_qa": "source/check-expressions.cjs",
+    "concept_source": "source/concept/Escapement.cpp",
+    "outline_data": "source/concept/type.h",
+    "manifest": "AndroidManifest.xml",
+    "picker_preview": "res/drawable-nodpi/preview.png",
+    "readme": "README.md"
+  },
+  "development": {
+    "edit": "Edit source/generate.py for WFF geometry; original approved C++ concept under source/concept. Generate-assets.py regenerates verified local PNG resources.",
+    "test": "python source/layout_test.py"
+  },
+  "concept_reference": {
+    "schema_version": 1,
+    "id": "escapement",
+    "name": "Escapement",
+    "stage": "C++17 editable design concept; not WFF/APK",
+    "idea": "Circular wandering-hour carriage moving over a calibrated 00–60 minute semicircle, paired with a stable dominant HH:MM reading.",
+    "reading": {
+      "hours": "Upright 24-hour number in the sage circle.",
+      "minutes": "A separate radial pointer identifies the actual minute on the calibrated arc; the central HH:MM readout gives exact time immediately.",
+      "seconds": "Moving round indicator on the centered lower rack, active only.",
+      "date": "Centered day of month."
+    },
+    "motion": "Carrier and pointer angle -90 + 3*(minute + second/60) degrees. At the hour boundary, carrier returns to 00 and hour increments. Typography remains upright. The seconds indicator is positioned by seconds/60.",
+    "ambient": "Pure black, neutral scale, outline-only sage carriage, stable full HH:MM and date. No seconds or second-driven changes.",
+    "fixture": {
+      "time": "10:09:34",
+      "date": 24,
+      "sample": true
+    },
+    "palettes": [
+      "Sage",
+      "Steel",
+      "Grayscale"
+    ],
+    "files": {
+      "source": "source/Escapement.cpp",
+      "renderer": "source/render.sh",
+      "active": "Escapement-Active.png",
+      "ambient": "Escapement-AOD.png",
+      "steel": "Escapement-Steel.png",
+      "stress": "previews/stress.png"
+    },
+    "licenses": {
+      "code": "GPL-3.0-or-later",
+      "font_outlines": "SIL-OFL-1.1"
+    }
+  },
+  "original_brief": "Source-faithful native implementation of approved Escapement V3.",
+  "package_id": "studio.sysrv.quartet.escapement",
+  "platform": {
+    "watch_face_format": 4,
+    "min_sdk": 36,
+    "target_sdk": 36,
+    "version_code": 2,
+    "version_name": "1.0.1"
+  },
+  "implementation": {
+    "format": "WFF4 / API36",
+    "runtime_data": "Native HOUR_0_23/HOUR_1_12, IS_24_HOUR_MODE, MINUTE, SECOND, DAY, AMPM_STATE and optional compatible provider. Default 24h and Sage; optional 12h/system mode with AM/PM.",
+    "typography": "Exact original 2x rasterized outline masks; measured per-digit dynamic optical positions and scale via native WFF references.",
+    "preview": "Source-equivalent software fixtures; 14 original comparisons, maximum mean RGB delta 0.178/255, not device screenshots.",
+    "runtime_verification": "Official validator, memory evaluator, debug signature, resource compile and ZIP alignment passed; physical device not tested.",
+    "host_math_qa": "5,760 actual native time-format expression states and 16 evaluated scene fixtures. Provider bounds safe across sweep.",
+    "memory_active_bytes": 7806992,
+    "memory_ambient_bytes": 810000
+  },
+  "original_work_license": "GPL-3.0-or-later",
+  "third_party_licenses": "See ../../Licenses/README.md",
+  "data_sources": {
+    "time": "Wear OS native clock and display format source",
+    "date": "Native day of local month",
+    "optional_provider": "Native editor; actual selected provider text/icon/ranged value; EMPTY by default",
+    "sample_values": "Host fixtures only."
+  },
+  "editor": {
+    "native_watch_face_editor": true,
+    "settings": [
+      {
+        "id": "palette",
+        "label": "Palette",
+        "type": "ListConfiguration",
+        "default": "sage",
+        "options": [
+          {
+            "id": "sage",
+            "label": "Sage"
+          },
+          {
+            "id": "steel",
+            "label": "Steel"
+          },
+          {
+            "id": "mono",
+            "label": "Monochrome"
+          },
+          {
+            "id": "custom_accents",
+            "label": "Custom accents"
+          }
+        ]
+      },
+      {
+        "id": "clock_format",
+        "label": "Time format",
+        "type": "ListConfiguration",
+        "default": "h24",
+        "options": [
+          {
+            "id": "h24",
+            "label": "24-hour"
+          },
+          {
+            "id": "device",
+            "label": "System"
+          },
+          {
+            "id": "h12",
+            "label": "12-hour"
+          }
+        ]
+      },
+      {
+        "id": "accent_palette",
+        "label": "Custom accents",
+        "type": "ColorConfiguration",
+        "default": "original",
+        "options": [
+          {
+            "id": "original",
+            "label": "As designed",
+            "colors": "#EFF1E8 #9BA9AF #66747A #B4CEAD #39454A"
+          },
+          {
+            "id": "copper",
+            "label": "Copper",
+            "colors": "#FFF0D6 #CAB4A0 #8D7564 #E8AE7B #4C3529"
+          },
+          {
+            "id": "glacier",
+            "label": "Glacier",
+            "colors": "#EAF7FF #A1BECF #5B8097 #9BCBDF #2A4354"
+          },
+          {
+            "id": "orchid",
+            "label": "Orchid",
+            "colors": "#FDF0FF #BEB0CC #817195 #D9A7EA #4C3757"
+          },
+          {
+            "id": "silver",
+            "label": "Silver",
+            "colors": "#F6F6F6 #B9BCC0 #767A80 #D0D3D8 #42464B"
+          }
+        ]
+      }
+    ],
+    "complication_slots": [
+      {
+        "slot_id": "1",
+        "label": "Optional reading",
+        "supported_types": [
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "MONOCHROMATIC_IMAGE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "192",
+          "y": "265",
+          "width": "96",
+          "height": "36"
+        },
+        "bounds": {
+          "type": "BoundingRoundBox",
+          "x": "0",
+          "y": "0",
+          "width": "96",
+          "height": "36",
+          "cornerRadius": "18"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      }
+    ]
+  },
+  "palette_upgrade": {
+    "authored_palette_options": 1,
+    "native_role_bindings": 288,
+    "native_control": "accent_palette",
+    "native_roles": [
+      "Primary markings",
+      "Secondary markings",
+      "Tick marks",
+      "Mechanical accent",
+      "Arc track"
+    ],
+    "custom_mode": true,
+    "artwork_mode": "Authored native HSB/color variants; no added raster copies or inferred RGB editing."
+  },
+  "author": "kerneldroid (sysrv64)"
+}
