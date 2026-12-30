@@ -2050,6 +2050,152 @@
           "selectable": true
         }
       ]
+    },
+    {
+      "id": "axial",
+      "name": "Axial",
+      "slots": [
+        {
+          "slot_id": "1",
+          "label": "Top left complication",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "78",
+            "y": "97",
+            "width": "88",
+            "height": "50"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "0",
+            "y": "0",
+            "width": "88",
+            "height": "50"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "2",
+          "label": "Top right complication",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "314",
+            "y": "97",
+            "width": "88",
+            "height": "50"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "0",
+            "y": "0",
+            "width": "88",
+            "height": "50"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "3",
+          "label": "Bottom left complication",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "78",
+            "y": "333",
+            "width": "88",
+            "height": "50"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "0",
+            "y": "0",
+            "width": "88",
+            "height": "50"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "4",
+          "label": "Bottom right complication",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "314",
+            "y": "333",
+            "width": "88",
+            "height": "50"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "0",
+            "y": "0",
+            "width": "88",
+            "height": "50"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "5",
+          "label": "West complication",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "79",
+            "y": "197",
+            "width": "84",
+            "height": "86"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "0",
+            "y": "0",
+            "width": "84",
+            "height": "86"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ]
     }
   ]
 }

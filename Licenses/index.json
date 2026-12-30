@@ -3,6 +3,48 @@
   "entries": [
     {
       "project": "Wear-Collection-Source",
+      "path": "Axial/licenses/CONCEPT-MIT.txt",
+      "archive": "Wear-Collection-Source/Axial/licenses/CONCEPT-MIT.txt",
+      "sha256": "1fd9b8a6b27104fabce6e5b4691df96aca07cbca4976f886ec35611113572366"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Axial/licenses/GPL-3.0.txt",
+      "archive": "Wear-Collection-Source/Axial/licenses/GPL-3.0.txt",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Axial/licenses/OFL.txt",
+      "archive": "Wear-Collection-Source/Axial/licenses/OFL.txt",
+      "sha256": "fc13d69f63e36d284b6e383d4d1463d8ad404f0aa065e57cf961252d51063137"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Axial/licenses/TRADEMARKS.md",
+      "archive": "Wear-Collection-Source/Axial/licenses/TRADEMARKS.md",
+      "sha256": "5cad381c0828db656f32a787a1eff76db3303c74ec4f94668ae9fc2873ffe42f"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Axial/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "archive": "Wear-Collection-Source/Axial/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "sha256": "54c3d20ddb9d6e4c577576fbf291bb62e78323c1fecadcc762d8e44aebda58b4"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Axial/source/CREDITS-ORIGINAL.md",
+      "archive": "Wear-Collection-Source/Axial/source/CREDITS-ORIGINAL.md",
+      "sha256": "bcd4e94cf2936a5d5481575bdc6d305925534b2ff634705f2cce435f85ce5057"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Axial/source/ORIGINAL-README.md",
+      "archive": "Wear-Collection-Source/Axial/source/ORIGINAL-README.md",
+      "sha256": "493ce3dfe9ac573d5b6acb05cf615609105e40f34877e7b833dcce70bab760c6"
+    },
+    {
+      "project": "Wear-Collection-Source",
       "path": "Capstan/licenses/CONCEPT-MIT.txt",
       "archive": "Wear-Collection-Source/Capstan/licenses/CONCEPT-MIT.txt",
       "sha256": "ac7cd391b232ab83aedec7f0c5f6d945d5459d14c4015c7d47e632f2a80cc32e"

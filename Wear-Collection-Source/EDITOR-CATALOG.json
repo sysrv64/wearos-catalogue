@@ -5646,6 +5646,1463 @@
           "selectable": true
         }
       ]
+    },
+    {
+      "id": "axial",
+      "name": "Axial",
+      "settings": [
+        {
+          "id": "minutes_color",
+          "label": "Minutes color",
+          "type": "ColorConfiguration",
+          "default": "flavor0",
+          "options": [
+            {
+              "id": "flavor0",
+              "label": "Iris",
+              "colors": "#B4C5FF"
+            },
+            {
+              "id": "flavor1",
+              "label": "Snow",
+              "colors": "#F4F4F6"
+            },
+            {
+              "id": "flavor2",
+              "label": "Mint",
+              "colors": "#A2F4D6"
+            },
+            {
+              "id": "flavor3",
+              "label": "Solar",
+              "colors": "#FFD293"
+            },
+            {
+              "id": "flavor4",
+              "label": "Lilac",
+              "colors": "#E8BEFF"
+            },
+            {
+              "id": "flavor5",
+              "label": "Rose",
+              "colors": "#FFABC0"
+            },
+            {
+              "id": "c00",
+              "label": "#FFFFFF",
+              "colors": "#FFFFFF"
+            },
+            {
+              "id": "c01",
+              "label": "#B8BDC6",
+              "colors": "#B8BDC6"
+            },
+            {
+              "id": "c02",
+              "label": "#FF6575",
+              "colors": "#FF6575"
+            },
+            {
+              "id": "c03",
+              "label": "#FF775A",
+              "colors": "#FF775A"
+            },
+            {
+              "id": "c04",
+              "label": "#FD9144",
+              "colors": "#FD9144"
+            },
+            {
+              "id": "c05",
+              "label": "#FF987F",
+              "colors": "#FF987F"
+            },
+            {
+              "id": "c06",
+              "label": "#FFBD69",
+              "colors": "#FFBD69"
+            },
+            {
+              "id": "c07",
+              "label": "#FFD760",
+              "colors": "#FFD760"
+            },
+            {
+              "id": "c08",
+              "label": "#FFAC63",
+              "colors": "#FFAC63"
+            },
+            {
+              "id": "c09",
+              "label": "#FFD293",
+              "colors": "#FFD293"
+            },
+            {
+              "id": "c10",
+              "label": "#FFED9D",
+              "colors": "#FFED9D"
+            },
+            {
+              "id": "c11",
+              "label": "#E1FB92",
+              "colors": "#E1FB92"
+            },
+            {
+              "id": "c12",
+              "label": "#FFD878",
+              "colors": "#FFD878"
+            },
+            {
+              "id": "c13",
+              "label": "#A2F4D6",
+              "colors": "#A2F4D6"
+            },
+            {
+              "id": "c14",
+              "label": "#80EFBA",
+              "colors": "#80EFBA"
+            },
+            {
+              "id": "c15",
+              "label": "#A5DE83",
+              "colors": "#A5DE83"
+            },
+            {
+              "id": "c16",
+              "label": "#73C887",
+              "colors": "#73C887"
+            },
+            {
+              "id": "c17",
+              "label": "#51C998",
+              "colors": "#51C998"
+            },
+            {
+              "id": "c18",
+              "label": "#C3FC68",
+              "colors": "#C3FC68"
+            },
+            {
+              "id": "c19",
+              "label": "#8BCCFD",
+              "colors": "#8BCCFD"
+            },
+            {
+              "id": "c20",
+              "label": "#58E1D2",
+              "colors": "#58E1D2"
+            },
+            {
+              "id": "c21",
+              "label": "#65BABD",
+              "colors": "#65BABD"
+            },
+            {
+              "id": "c22",
+              "label": "#73AFFB",
+              "colors": "#73AFFB"
+            },
+            {
+              "id": "c23",
+              "label": "#9BDBEA",
+              "colors": "#9BDBEA"
+            },
+            {
+              "id": "c24",
+              "label": "#6FA0EA",
+              "colors": "#6FA0EA"
+            },
+            {
+              "id": "c25",
+              "label": "#83FBFC",
+              "colors": "#83FBFC"
+            },
+            {
+              "id": "c26",
+              "label": "#B4C5FF",
+              "colors": "#B4C5FF"
+            },
+            {
+              "id": "c27",
+              "label": "#C2F1E5",
+              "colors": "#C2F1E5"
+            },
+            {
+              "id": "c28",
+              "label": "#B5DCFF",
+              "colors": "#B5DCFF"
+            },
+            {
+              "id": "c29",
+              "label": "#A3E5FC",
+              "colors": "#A3E5FC"
+            },
+            {
+              "id": "c30",
+              "label": "#AD99FF",
+              "colors": "#AD99FF"
+            },
+            {
+              "id": "c31",
+              "label": "#BCA4EF",
+              "colors": "#BCA4EF"
+            },
+            {
+              "id": "c32",
+              "label": "#CD93ED",
+              "colors": "#CD93ED"
+            },
+            {
+              "id": "c33",
+              "label": "#C5B0EE",
+              "colors": "#C5B0EE"
+            },
+            {
+              "id": "c34",
+              "label": "#E8BEFF",
+              "colors": "#E8BEFF"
+            },
+            {
+              "id": "c35",
+              "label": "#E0B4FC",
+              "colors": "#E0B4FC"
+            },
+            {
+              "id": "c36",
+              "label": "#FFB3F9",
+              "colors": "#FFB3F9"
+            },
+            {
+              "id": "c37",
+              "label": "#FF79B8",
+              "colors": "#FF79B8"
+            },
+            {
+              "id": "c38",
+              "label": "#FFABC0",
+              "colors": "#FFABC0"
+            },
+            {
+              "id": "c39",
+              "label": "#FF93DB",
+              "colors": "#FF93DB"
+            }
+          ]
+        },
+        {
+          "id": "seconds_color",
+          "label": "Seconds color",
+          "type": "ColorConfiguration",
+          "default": "flavor0",
+          "options": [
+            {
+              "id": "flavor0",
+              "label": "Iris",
+              "colors": "#C0CAFF"
+            },
+            {
+              "id": "flavor1",
+              "label": "Snow",
+              "colors": "#C1C4C9"
+            },
+            {
+              "id": "flavor2",
+              "label": "Mint",
+              "colors": "#B6D5D0"
+            },
+            {
+              "id": "flavor3",
+              "label": "Solar",
+              "colors": "#FFC6A2"
+            },
+            {
+              "id": "flavor4",
+              "label": "Lilac",
+              "colors": "#C5B0EE"
+            },
+            {
+              "id": "flavor5",
+              "label": "Rose",
+              "colors": "#F2B1BD"
+            },
+            {
+              "id": "c00",
+              "label": "#FFFFFF",
+              "colors": "#FFFFFF"
+            },
+            {
+              "id": "c01",
+              "label": "#B8BDC6",
+              "colors": "#B8BDC6"
+            },
+            {
+              "id": "c02",
+              "label": "#FF6575",
+              "colors": "#FF6575"
+            },
+            {
+              "id": "c03",
+              "label": "#FF775A",
+              "colors": "#FF775A"
+            },
+            {
+              "id": "c04",
+              "label": "#FD9144",
+              "colors": "#FD9144"
+            },
+            {
+              "id": "c05",
+              "label": "#FF987F",
+              "colors": "#FF987F"
+            },
+            {
+              "id": "c06",
+              "label": "#FFBD69",
+              "colors": "#FFBD69"
+            },
+            {
+              "id": "c07",
+              "label": "#FFD760",
+              "colors": "#FFD760"
+            },
+            {
+              "id": "c08",
+              "label": "#FFAC63",
+              "colors": "#FFAC63"
+            },
+            {
+              "id": "c09",
+              "label": "#FFD293",
+              "colors": "#FFD293"
+            },
+            {
+              "id": "c10",
+              "label": "#FFED9D",
+              "colors": "#FFED9D"
+            },
+            {
+              "id": "c11",
+              "label": "#E1FB92",
+              "colors": "#E1FB92"
+            },
+            {
+              "id": "c12",
+              "label": "#FFD878",
+              "colors": "#FFD878"
+            },
+            {
+              "id": "c13",
+              "label": "#A2F4D6",
+              "colors": "#A2F4D6"
+            },
+            {
+              "id": "c14",
+              "label": "#80EFBA",
+              "colors": "#80EFBA"
+            },
+            {
+              "id": "c15",
+              "label": "#A5DE83",
+              "colors": "#A5DE83"
+            },
+            {
+              "id": "c16",
+              "label": "#73C887",
+              "colors": "#73C887"
+            },
+            {
+              "id": "c17",
+              "label": "#51C998",
+              "colors": "#51C998"
+            },
+            {
+              "id": "c18",
+              "label": "#C3FC68",
+              "colors": "#C3FC68"
+            },
+            {
+              "id": "c19",
+              "label": "#8BCCFD",
+              "colors": "#8BCCFD"
+            },
+            {
+              "id": "c20",
+              "label": "#58E1D2",
+              "colors": "#58E1D2"
+            },
+            {
+              "id": "c21",
+              "label": "#65BABD",
+              "colors": "#65BABD"
+            },
+            {
+              "id": "c22",
+              "label": "#73AFFB",
+              "colors": "#73AFFB"
+            },
+            {
+              "id": "c23",
+              "label": "#9BDBEA",
+              "colors": "#9BDBEA"
+            },
+            {
+              "id": "c24",
+              "label": "#6FA0EA",
+              "colors": "#6FA0EA"
+            },
+            {
+              "id": "c25",
+              "label": "#83FBFC",
+              "colors": "#83FBFC"
+            },
+            {
+              "id": "c26",
+              "label": "#B4C5FF",
+              "colors": "#B4C5FF"
+            },
+            {
+              "id": "c27",
+              "label": "#C2F1E5",
+              "colors": "#C2F1E5"
+            },
+            {
+              "id": "c28",
+              "label": "#B5DCFF",
+              "colors": "#B5DCFF"
+            },
+            {
+              "id": "c29",
+              "label": "#A3E5FC",
+              "colors": "#A3E5FC"
+            },
+            {
+              "id": "c30",
+              "label": "#AD99FF",
+              "colors": "#AD99FF"
+            },
+            {
+              "id": "c31",
+              "label": "#BCA4EF",
+              "colors": "#BCA4EF"
+            },
+            {
+              "id": "c32",
+              "label": "#CD93ED",
+              "colors": "#CD93ED"
+            },
+            {
+              "id": "c33",
+              "label": "#C5B0EE",
+              "colors": "#C5B0EE"
+            },
+            {
+              "id": "c34",
+              "label": "#E8BEFF",
+              "colors": "#E8BEFF"
+            },
+            {
+              "id": "c35",
+              "label": "#E0B4FC",
+              "colors": "#E0B4FC"
+            },
+            {
+              "id": "c36",
+              "label": "#FFB3F9",
+              "colors": "#FFB3F9"
+            },
+            {
+              "id": "c37",
+              "label": "#FF79B8",
+              "colors": "#FF79B8"
+            },
+            {
+              "id": "c38",
+              "label": "#FFABC0",
+              "colors": "#FFABC0"
+            },
+            {
+              "id": "c39",
+              "label": "#FF93DB",
+              "colors": "#FF93DB"
+            }
+          ]
+        },
+        {
+          "id": "fields_color",
+          "label": "Fields color",
+          "type": "ColorConfiguration",
+          "default": "flavor0",
+          "options": [
+            {
+              "id": "flavor0",
+              "label": "Iris",
+              "colors": "#A3E5FC"
+            },
+            {
+              "id": "flavor1",
+              "label": "Snow",
+              "colors": "#E9E9EF"
+            },
+            {
+              "id": "flavor2",
+              "label": "Mint",
+              "colors": "#FFCB99"
+            },
+            {
+              "id": "flavor3",
+              "label": "Solar",
+              "colors": "#FFF1C6"
+            },
+            {
+              "id": "flavor4",
+              "label": "Lilac",
+              "colors": "#FFB3D2"
+            },
+            {
+              "id": "flavor5",
+              "label": "Rose",
+              "colors": "#FFD1AB"
+            },
+            {
+              "id": "c00",
+              "label": "#FFFFFF",
+              "colors": "#FFFFFF"
+            },
+            {
+              "id": "c01",
+              "label": "#B8BDC6",
+              "colors": "#B8BDC6"
+            },
+            {
+              "id": "c02",
+              "label": "#FF6575",
+              "colors": "#FF6575"
+            },
+            {
+              "id": "c03",
+              "label": "#FF775A",
+              "colors": "#FF775A"
+            },
+            {
+              "id": "c04",
+              "label": "#FD9144",
+              "colors": "#FD9144"
+            },
+            {
+              "id": "c05",
+              "label": "#FF987F",
+              "colors": "#FF987F"
+            },
+            {
+              "id": "c06",
+              "label": "#FFBD69",
+              "colors": "#FFBD69"
+            },
+            {
+              "id": "c07",
+              "label": "#FFD760",
+              "colors": "#FFD760"
+            },
+            {
+              "id": "c08",
+              "label": "#FFAC63",
+              "colors": "#FFAC63"
+            },
+            {
+              "id": "c09",
+              "label": "#FFD293",
+              "colors": "#FFD293"
+            },
+            {
+              "id": "c10",
+              "label": "#FFED9D",
+              "colors": "#FFED9D"
+            },
+            {
+              "id": "c11",
+              "label": "#E1FB92",
+              "colors": "#E1FB92"
+            },
+            {
+              "id": "c12",
+              "label": "#FFD878",
+              "colors": "#FFD878"
+            },
+            {
+              "id": "c13",
+              "label": "#A2F4D6",
+              "colors": "#A2F4D6"
+            },
+            {
+              "id": "c14",
+              "label": "#80EFBA",
+              "colors": "#80EFBA"
+            },
+            {
+              "id": "c15",
+              "label": "#A5DE83",
+              "colors": "#A5DE83"
+            },
+            {
+              "id": "c16",
+              "label": "#73C887",
+              "colors": "#73C887"
+            },
+            {
+              "id": "c17",
+              "label": "#51C998",
+              "colors": "#51C998"
+            },
+            {
+              "id": "c18",
+              "label": "#C3FC68",
+              "colors": "#C3FC68"
+            },
+            {
+              "id": "c19",
+              "label": "#8BCCFD",
+              "colors": "#8BCCFD"
+            },
+            {
+              "id": "c20",
+              "label": "#58E1D2",
+              "colors": "#58E1D2"
+            },
+            {
+              "id": "c21",
+              "label": "#65BABD",
+              "colors": "#65BABD"
+            },
+            {
+              "id": "c22",
+              "label": "#73AFFB",
+              "colors": "#73AFFB"
+            },
+            {
+              "id": "c23",
+              "label": "#9BDBEA",
+              "colors": "#9BDBEA"
+            },
+            {
+              "id": "c24",
+              "label": "#6FA0EA",
+              "colors": "#6FA0EA"
+            },
+            {
+              "id": "c25",
+              "label": "#83FBFC",
+              "colors": "#83FBFC"
+            },
+            {
+              "id": "c26",
+              "label": "#B4C5FF",
+              "colors": "#B4C5FF"
+            },
+            {
+              "id": "c27",
+              "label": "#C2F1E5",
+              "colors": "#C2F1E5"
+            },
+            {
+              "id": "c28",
+              "label": "#B5DCFF",
+              "colors": "#B5DCFF"
+            },
+            {
+              "id": "c29",
+              "label": "#A3E5FC",
+              "colors": "#A3E5FC"
+            },
+            {
+              "id": "c30",
+              "label": "#AD99FF",
+              "colors": "#AD99FF"
+            },
+            {
+              "id": "c31",
+              "label": "#BCA4EF",
+              "colors": "#BCA4EF"
+            },
+            {
+              "id": "c32",
+              "label": "#CD93ED",
+              "colors": "#CD93ED"
+            },
+            {
+              "id": "c33",
+              "label": "#C5B0EE",
+              "colors": "#C5B0EE"
+            },
+            {
+              "id": "c34",
+              "label": "#E8BEFF",
+              "colors": "#E8BEFF"
+            },
+            {
+              "id": "c35",
+              "label": "#E0B4FC",
+              "colors": "#E0B4FC"
+            },
+            {
+              "id": "c36",
+              "label": "#FFB3F9",
+              "colors": "#FFB3F9"
+            },
+            {
+              "id": "c37",
+              "label": "#FF79B8",
+              "colors": "#FF79B8"
+            },
+            {
+              "id": "c38",
+              "label": "#FFABC0",
+              "colors": "#FFABC0"
+            },
+            {
+              "id": "c39",
+              "label": "#FF93DB",
+              "colors": "#FF93DB"
+            }
+          ]
+        },
+        {
+          "id": "window",
+          "label": "Reading window",
+          "type": "ListConfiguration",
+          "default": "split",
+          "options": [
+            {
+              "id": "split",
+              "label": "Split"
+            },
+            {
+              "id": "outline",
+              "label": "Outline"
+            },
+            {
+              "id": "taper",
+              "label": "Taper"
+            }
+          ]
+        },
+        {
+          "id": "seconds_mode",
+          "label": "Seconds style",
+          "type": "ListConfiguration",
+          "default": "standard",
+          "options": [
+            {
+              "id": "standard",
+              "label": "Standard"
+            },
+            {
+              "id": "compact",
+              "label": "Compact"
+            },
+            {
+              "id": "marks",
+              "label": "Marks only"
+            }
+          ]
+        },
+        {
+          "id": "indices",
+          "label": "Indices",
+          "type": "ListConfiguration",
+          "default": "all",
+          "options": [
+            {
+              "id": "all",
+              "label": "All"
+            },
+            {
+              "id": "major",
+              "label": "Major"
+            },
+            {
+              "id": "none",
+              "label": "None"
+            }
+          ]
+        },
+        {
+          "id": "ambient_layout",
+          "label": "Always-on layout",
+          "type": "ListConfiguration",
+          "default": "numbers",
+          "options": [
+            {
+              "id": "numbers",
+              "label": "Numbers"
+            },
+            {
+              "id": "full",
+              "label": "Full dial"
+            },
+            {
+              "id": "indices",
+              "label": "Indices"
+            },
+            {
+              "id": "time",
+              "label": "Time only"
+            }
+          ]
+        },
+        {
+          "id": "time_format",
+          "label": "Time format",
+          "type": "ListConfiguration",
+          "default": "24",
+          "options": [
+            {
+              "id": "24",
+              "label": "24-hour"
+            },
+            {
+              "id": "12",
+              "label": "12-hour"
+            },
+            {
+              "id": "device",
+              "label": "Device setting"
+            }
+          ]
+        },
+        {
+          "id": "leading",
+          "label": "Leading zero",
+          "type": "ListConfiguration",
+          "default": "on",
+          "options": [
+            {
+              "id": "on",
+              "label": "On"
+            },
+            {
+              "id": "off",
+              "label": "Off"
+            }
+          ]
+        },
+        {
+          "id": "smooth",
+          "label": "Smooth movement",
+          "type": "ListConfiguration",
+          "default": "on",
+          "options": [
+            {
+              "id": "on",
+              "label": "On"
+            },
+            {
+              "id": "off",
+              "label": "Off"
+            }
+          ]
+        },
+        {
+          "id": "transfer",
+          "label": "Transfer dot",
+          "type": "ListConfiguration",
+          "default": "on",
+          "options": [
+            {
+              "id": "on",
+              "label": "On"
+            },
+            {
+              "id": "off",
+              "label": "Off"
+            }
+          ]
+        },
+        {
+          "id": "empty_tracks",
+          "label": "Empty tracks",
+          "type": "ListConfiguration",
+          "default": "on",
+          "options": [
+            {
+              "id": "on",
+              "label": "On"
+            },
+            {
+              "id": "off",
+              "label": "Off"
+            }
+          ]
+        },
+        {
+          "id": "short_aod",
+          "label": "Short AOD window",
+          "type": "ListConfiguration",
+          "default": "on",
+          "options": [
+            {
+              "id": "on",
+              "label": "On"
+            },
+            {
+              "id": "off",
+              "label": "Off"
+            }
+          ]
+        },
+        {
+          "id": "ambient_fields",
+          "label": "AOD fields",
+          "type": "ListConfiguration",
+          "default": "on",
+          "options": [
+            {
+              "id": "on",
+              "label": "On"
+            },
+            {
+              "id": "off",
+              "label": "Off"
+            }
+          ]
+        },
+        {
+          "id": "top_left",
+          "label": "Top left",
+          "type": "ListConfiguration",
+          "default": "none",
+          "options": [
+            {
+              "id": "none",
+              "label": "None"
+            },
+            {
+              "id": "steps",
+              "label": "Steps"
+            },
+            {
+              "id": "heart",
+              "label": "Heart rate"
+            },
+            {
+              "id": "battery",
+              "label": "Battery"
+            },
+            {
+              "id": "sky",
+              "label": "Weather"
+            },
+            {
+              "id": "date",
+              "label": "Calendar"
+            },
+            {
+              "id": "zone",
+              "label": "Time zone"
+            },
+            {
+              "id": "alarm",
+              "label": "Alarm provider"
+            },
+            {
+              "id": "goal",
+              "label": "Stand goal provider"
+            },
+            {
+              "id": "provider",
+              "label": "Choose complication"
+            }
+          ]
+        },
+        {
+          "id": "top_right",
+          "label": "Top right",
+          "type": "ListConfiguration",
+          "default": "none",
+          "options": [
+            {
+              "id": "none",
+              "label": "None"
+            },
+            {
+              "id": "steps",
+              "label": "Steps"
+            },
+            {
+              "id": "heart",
+              "label": "Heart rate"
+            },
+            {
+              "id": "battery",
+              "label": "Battery"
+            },
+            {
+              "id": "sky",
+              "label": "Weather"
+            },
+            {
+              "id": "date",
+              "label": "Calendar"
+            },
+            {
+              "id": "zone",
+              "label": "Time zone"
+            },
+            {
+              "id": "alarm",
+              "label": "Alarm provider"
+            },
+            {
+              "id": "goal",
+              "label": "Stand goal provider"
+            },
+            {
+              "id": "provider",
+              "label": "Choose complication"
+            }
+          ]
+        },
+        {
+          "id": "bottom_left",
+          "label": "Bottom left",
+          "type": "ListConfiguration",
+          "default": "none",
+          "options": [
+            {
+              "id": "none",
+              "label": "None"
+            },
+            {
+              "id": "steps",
+              "label": "Steps"
+            },
+            {
+              "id": "heart",
+              "label": "Heart rate"
+            },
+            {
+              "id": "battery",
+              "label": "Battery"
+            },
+            {
+              "id": "sky",
+              "label": "Weather"
+            },
+            {
+              "id": "date",
+              "label": "Calendar"
+            },
+            {
+              "id": "zone",
+              "label": "Time zone"
+            },
+            {
+              "id": "alarm",
+              "label": "Alarm provider"
+            },
+            {
+              "id": "goal",
+              "label": "Stand goal provider"
+            },
+            {
+              "id": "provider",
+              "label": "Choose complication"
+            }
+          ]
+        },
+        {
+          "id": "bottom_right",
+          "label": "Bottom right",
+          "type": "ListConfiguration",
+          "default": "none",
+          "options": [
+            {
+              "id": "none",
+              "label": "None"
+            },
+            {
+              "id": "steps",
+              "label": "Steps"
+            },
+            {
+              "id": "heart",
+              "label": "Heart rate"
+            },
+            {
+              "id": "battery",
+              "label": "Battery"
+            },
+            {
+              "id": "sky",
+              "label": "Weather"
+            },
+            {
+              "id": "date",
+              "label": "Calendar"
+            },
+            {
+              "id": "zone",
+              "label": "Time zone"
+            },
+            {
+              "id": "alarm",
+              "label": "Alarm provider"
+            },
+            {
+              "id": "goal",
+              "label": "Stand goal provider"
+            },
+            {
+              "id": "provider",
+              "label": "Choose complication"
+            }
+          ]
+        },
+        {
+          "id": "west",
+          "label": "West",
+          "type": "ListConfiguration",
+          "default": "none",
+          "options": [
+            {
+              "id": "none",
+              "label": "None"
+            },
+            {
+              "id": "steps",
+              "label": "Steps"
+            },
+            {
+              "id": "heart",
+              "label": "Heart rate"
+            },
+            {
+              "id": "battery",
+              "label": "Battery"
+            },
+            {
+              "id": "sky",
+              "label": "Weather"
+            },
+            {
+              "id": "date",
+              "label": "Calendar"
+            },
+            {
+              "id": "zone",
+              "label": "Time zone"
+            },
+            {
+              "id": "alarm",
+              "label": "Alarm provider"
+            },
+            {
+              "id": "goal",
+              "label": "Stand goal provider"
+            },
+            {
+              "id": "provider",
+              "label": "Choose complication"
+            }
+          ]
+        }
+      ],
+      "complication_slots": [
+        {
+          "slot_id": "1",
+          "label": "Top left complication",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "78",
+            "y": "97",
+            "width": "88",
+            "height": "50"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "0",
+            "y": "0",
+            "width": "88",
+            "height": "50"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "2",
+          "label": "Top right complication",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "314",
+            "y": "97",
+            "width": "88",
+            "height": "50"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "0",
+            "y": "0",
+            "width": "88",
+            "height": "50"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "3",
+          "label": "Bottom left complication",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "78",
+            "y": "333",
+            "width": "88",
+            "height": "50"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "0",
+            "y": "0",
+            "width": "88",
+            "height": "50"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "4",
+          "label": "Bottom right complication",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "314",
+            "y": "333",
+            "width": "88",
+            "height": "50"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "0",
+            "y": "0",
+            "width": "88",
+            "height": "50"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "5",
+          "label": "West complication",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "79",
+            "y": "197",
+            "width": "84",
+            "height": "86"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "0",
+            "y": "0",
+            "width": "84",
+            "height": "86"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        }
+      ],
+      "flavors": {
+        "default": "iris",
+        "options": [
+          {
+            "id": "iris",
+            "label": "Iris",
+            "configurations": {
+              "minutes_color": "flavor0",
+              "seconds_color": "flavor0",
+              "fields_color": "flavor0",
+              "window": "split",
+              "seconds_mode": "standard",
+              "indices": "all",
+              "ambient_layout": "numbers",
+              "time_format": "24",
+              "leading": "on",
+              "smooth": "on",
+              "transfer": "on",
+              "empty_tracks": "on",
+              "short_aod": "on",
+              "ambient_fields": "on",
+              "top_left": "none",
+              "top_right": "none",
+              "bottom_left": "none",
+              "bottom_right": "none",
+              "west": "none"
+            }
+          },
+          {
+            "id": "snow",
+            "label": "Snow",
+            "configurations": {
+              "minutes_color": "flavor1",
+              "seconds_color": "flavor1",
+              "fields_color": "flavor1",
+              "window": "outline",
+              "seconds_mode": "standard",
+              "indices": "all",
+              "ambient_layout": "numbers",
+              "time_format": "12",
+              "leading": "on",
+              "smooth": "on",
+              "transfer": "on",
+              "empty_tracks": "on",
+              "short_aod": "on",
+              "ambient_fields": "on",
+              "top_left": "none",
+              "top_right": "none",
+              "bottom_left": "none",
+              "bottom_right": "none",
+              "west": "none"
+            }
+          },
+          {
+            "id": "mint",
+            "label": "Mint",
+            "configurations": {
+              "minutes_color": "flavor2",
+              "seconds_color": "flavor2",
+              "fields_color": "flavor2",
+              "window": "split",
+              "seconds_mode": "compact",
+              "indices": "all",
+              "ambient_layout": "numbers",
+              "time_format": "24",
+              "leading": "on",
+              "smooth": "on",
+              "transfer": "on",
+              "empty_tracks": "on",
+              "short_aod": "on",
+              "ambient_fields": "on",
+              "top_left": "steps",
+              "top_right": "heart",
+              "bottom_left": "battery",
+              "bottom_right": "sky",
+              "west": "date"
+            }
+          },
+          {
+            "id": "solar",
+            "label": "Solar",
+            "configurations": {
+              "minutes_color": "flavor3",
+              "seconds_color": "flavor3",
+              "fields_color": "flavor3",
+              "window": "taper",
+              "seconds_mode": "marks",
+              "indices": "all",
+              "ambient_layout": "numbers",
+              "time_format": "24",
+              "leading": "on",
+              "smooth": "on",
+              "transfer": "on",
+              "empty_tracks": "on",
+              "short_aod": "on",
+              "ambient_fields": "on",
+              "top_left": "none",
+              "top_right": "none",
+              "bottom_left": "none",
+              "bottom_right": "none",
+              "west": "date"
+            }
+          },
+          {
+            "id": "lilac",
+            "label": "Lilac",
+            "configurations": {
+              "minutes_color": "flavor4",
+              "seconds_color": "flavor4",
+              "fields_color": "flavor4",
+              "window": "taper",
+              "seconds_mode": "compact",
+              "indices": "major",
+              "ambient_layout": "numbers",
+              "time_format": "24",
+              "leading": "on",
+              "smooth": "on",
+              "transfer": "on",
+              "empty_tracks": "on",
+              "short_aod": "on",
+              "ambient_fields": "on",
+              "top_left": "none",
+              "top_right": "none",
+              "bottom_left": "none",
+              "bottom_right": "none",
+              "west": "none"
+            }
+          },
+          {
+            "id": "rose",
+            "label": "Rose",
+            "configurations": {
+              "minutes_color": "flavor5",
+              "seconds_color": "flavor5",
+              "fields_color": "flavor5",
+              "window": "outline",
+              "seconds_mode": "standard",
+              "indices": "all",
+              "ambient_layout": "numbers",
+              "time_format": "24",
+              "leading": "on",
+              "smooth": "on",
+              "transfer": "on",
+              "empty_tracks": "on",
+              "short_aod": "on",
+              "ambient_fields": "on",
+              "top_left": "steps",
+              "top_right": "heart",
+              "bottom_left": "battery",
+              "bottom_right": "sky",
+              "west": "date"
+            }
+          }
+        ]
+      }
     }
   ]
 }

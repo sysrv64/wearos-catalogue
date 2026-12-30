@@ -1,0 +1,265 @@
+{
+  "schema": 1,
+  "files": [
+    {
+      "path": "res/drawable-nodpi/ax_aperture_inner_compact.png",
+      "original_bytes": 3907,
+      "width": 320,
+      "height": 360,
+      "rgba_sha256": "28319635e01e94d4bff40718193da12911a45fc6c6b465fe2c94cf09fec3aa84"
+    },
+    {
+      "path": "res/drawable-nodpi/ax_aperture_inner_plain.png",
+      "original_bytes": 3889,
+      "width": 320,
+      "height": 360,
+      "rgba_sha256": "d89fc09d833237511989329c47b0914b542e876fc46215359da2f8cd905ea898"
+    },
+    {
+      "path": "res/drawable-nodpi/ax_aperture_inner_rich.png",
+      "original_bytes": 3907,
+      "width": 320,
+      "height": 360,
+      "rgba_sha256": "28319635e01e94d4bff40718193da12911a45fc6c6b465fe2c94cf09fec3aa84"
+    },
+    {
+      "path": "res/drawable-nodpi/ax_aperture_outer_compact.png",
+      "original_bytes": 3236,
+      "width": 320,
+      "height": 360,
+      "rgba_sha256": "26fb9ea208b6e08257a2f671c80dfd6d605eed66d6e007fbf1914d2a1a1b6cef"
+    },
+    {
+      "path": "res/drawable-nodpi/ax_aperture_outer_plain.png",
+      "original_bytes": 3253,
+      "width": 320,
+      "height": 360,
+      "rgba_sha256": "127accddf6d5915f126e2bf73b6dfad57d5eb9533a48711b53ce98e62d5b6a42"
+    },
+    {
+      "path": "res/drawable-nodpi/ax_aperture_outer_rich.png",
+      "original_bytes": 3312,
+      "width": 320,
+      "height": 360,
+      "rgba_sha256": "371353594dfc071d55a3675ef95694b0b31ed2b96b8e20c59d2e84dbdc6f91a2"
+    },
+    {
+      "path": "res/drawable-nodpi/ax_battery.png",
+      "original_bytes": 807,
+      "width": 72,
+      "height": 64,
+      "rgba_sha256": "e6b92249f048b2f0b4fc377724e953794cf4cdfad66edb9bf982c276ce909a1c"
+    },
+    {
+      "path": "res/drawable-nodpi/ax_cal.png",
+      "original_bytes": 703,
+      "width": 64,
+      "height": 64,
+      "rgba_sha256": "fa3a840cea530683965c201f54793caaff1cb20d150a881e00d6adc0e8440c8c"
+    },
+    {
+      "path": "res/drawable-nodpi/ax_check.png",
+      "original_bytes": 652,
+      "width": 64,
+      "height": 64,
+      "rgba_sha256": "d44b13d152abf40dd1d37ea290f89fabe8db63a2f55ddc6c6af9786cc144810a"
+    },
+    {
+      "path": "res/drawable-nodpi/ax_compact_major.png",
+      "original_bytes": 1418,
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "98244e40a074b08c197b3b6b117859d6c19519b78fc68afb043972453eace931"
+    },
+    {
+      "path": "res/drawable-nodpi/ax_compact_minor.png",
+      "original_bytes": 4165,
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "6c47234ecb77765319303a6bfa3adffeb5ac0edef1a8a89cbc7de188125ddf3d"
+    },
+    {
+      "path": "res/drawable-nodpi/ax_gate_edge.png",
+      "original_bytes": 3773,
+      "width": 340,
+      "height": 160,
+      "rgba_sha256": "2410cf9f3eeda0cd9d8e0319f641c2d036540b401afb41ea70b15f32f49d8428"
+    },
+    {
+      "path": "res/drawable-nodpi/ax_gate_min.png",
+      "original_bytes": 2334,
+      "width": 192,
+      "height": 160,
+      "rgba_sha256": "832620013c0be977136d39950417a2ffbd0fd53e7d5979328df45051bad21452"
+    },
+    {
+      "path": "res/drawable-nodpi/ax_gate_outline.png",
+      "original_bytes": 2318,
+      "width": 332,
+      "height": 152,
+      "rgba_sha256": "6f067ccc584773614937558e30b2c94d15062d317a08562bce039b06c9b95533"
+    },
+    {
+      "path": "res/drawable-nodpi/ax_gate_sec.png",
+      "original_bytes": 2730,
+      "width": 328,
+      "height": 160,
+      "rgba_sha256": "f88442432f920774841a36f66b5ed0fb7e1e8fcf42a660452dc6c168be7c3645"
+    },
+    {
+      "path": "res/drawable-nodpi/ax_gate_short.png",
+      "original_bytes": 3430,
+      "width": 188,
+      "height": 144,
+      "rgba_sha256": "1b276ed959dd96d6fb112276bf8b1f7373c752f457c3ab8f6881157f2319d2e2"
+    },
+    {
+      "path": "res/drawable-nodpi/ax_heart.png",
+      "original_bytes": 996,
+      "width": 64,
+      "height": 64,
+      "rgba_sha256": "76468819162fca34d53e0c50edfa9b90f1e2ef3e1977d5d056f73ae659445c13"
+    },
+    {
+      "path": "res/drawable-nodpi/ax_marks_inner_compact_major.png",
+      "original_bytes": 2916,
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "8e8491080e703ea6b14d38cf543ff7a84b6c2d5ab3ba703d61e903ae29a0f2fb"
+    },
+    {
+      "path": "res/drawable-nodpi/ax_marks_inner_compact_minor.png",
+      "original_bytes": 6218,
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "ff4939d84791815dabb38ff5ba7b6ae98cf8ecfaf520b0122b2eaecae0e43964"
+    },
+    {
+      "path": "res/drawable-nodpi/ax_marks_inner_plain_major.png",
+      "original_bytes": 2888,
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "e63479d7aea516fa434af0870b9c7e62db750cf10fe3baa4192a18d8024a8be6"
+    },
+    {
+      "path": "res/drawable-nodpi/ax_marks_inner_plain_minor.png",
+      "original_bytes": 6145,
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "af10a3ac59cf0fe4d16a680f8ce09d778a18778ef3021e463e607c863c680e2e"
+    },
+    {
+      "path": "res/drawable-nodpi/ax_marks_inner_rich_major.png",
+      "original_bytes": 2916,
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "8e8491080e703ea6b14d38cf543ff7a84b6c2d5ab3ba703d61e903ae29a0f2fb"
+    },
+    {
+      "path": "res/drawable-nodpi/ax_marks_inner_rich_minor.png",
+      "original_bytes": 6218,
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "ff4939d84791815dabb38ff5ba7b6ae98cf8ecfaf520b0122b2eaecae0e43964"
+    },
+    {
+      "path": "res/drawable-nodpi/ax_marks_outer_compact_major.png",
+      "original_bytes": 3055,
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "caa014a4eaee9d65692de99fccba2be8a8a228cd97e643ce89a05d1775e32dde"
+    },
+    {
+      "path": "res/drawable-nodpi/ax_marks_outer_compact_minor.png",
+      "original_bytes": 6251,
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "041bab47602b0b47124a8b80c31ea9155dd14205c0c1fb72af98720b91cf8d43"
+    },
+    {
+      "path": "res/drawable-nodpi/ax_marks_outer_plain_major.png",
+      "original_bytes": 3055,
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "caa014a4eaee9d65692de99fccba2be8a8a228cd97e643ce89a05d1775e32dde"
+    },
+    {
+      "path": "res/drawable-nodpi/ax_marks_outer_plain_minor.png",
+      "original_bytes": 6251,
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "041bab47602b0b47124a8b80c31ea9155dd14205c0c1fb72af98720b91cf8d43"
+    },
+    {
+      "path": "res/drawable-nodpi/ax_marks_outer_rich_major.png",
+      "original_bytes": 2867,
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "1242c54c18d23daffce70d01c57cd33b607fc18ed347ea3acb76812d961207b5"
+    },
+    {
+      "path": "res/drawable-nodpi/ax_marks_outer_rich_minor.png",
+      "original_bytes": 5773,
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "c90e614d0e218bdfb332a5318b1b6c507458eabd261a859e1fb3fc72b9521ed9"
+    },
+    {
+      "path": "res/drawable-nodpi/ax_sky.png",
+      "original_bytes": 1376,
+      "width": 80,
+      "height": 64,
+      "rgba_sha256": "865d963d2bc81a3d89f3001c0abe0e776acd74445cddb9bc88f735c9d7bb91e3"
+    },
+    {
+      "path": "res/drawable-nodpi/ax_steps.png",
+      "original_bytes": 1165,
+      "width": 64,
+      "height": 64,
+      "rgba_sha256": "76f63eb3c6a4f3a5c1ac48d9472da5e5febc2cdf4100395a6a616240b2259655"
+    },
+    {
+      "path": "res/drawable-nodpi/ax_zero.png",
+      "original_bytes": 641,
+      "width": 48,
+      "height": 48,
+      "rgba_sha256": "6ada6fcab421462d96885cf7bd856e158485b7f99f4ef697ad3d153c7a20d67c"
+    },
+    {
+      "path": "res/drawable-nodpi/preview.png",
+      "original_bytes": 55159,
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "aef7225239507dc9988055b4fdf2d471d66043bdc21f91bb0cade98d7404092d"
+    },
+    {
+      "path": "res/font/ax_main.ttf",
+      "original_bytes": 26948,
+      "sha256": "9daf77c94668e57540b0d2f8dda6fb153b48be79d3065b6e2a3e3d2bf192b82e"
+    },
+    {
+      "path": "res/font/ax_strong.ttf",
+      "original_bytes": 26888,
+      "sha256": "57bddd115c9de00b82ad70563bdb39a9c89550615c48491c62a45a90e88acd37"
+    },
+    {
+      "path": "res/font/ax_text.ttf",
+      "original_bytes": 26932,
+      "sha256": "8225d013b235e46272d36fcfbcbf661024f81b093dd9f274ae10f6f0696ccfb5"
+    }
+  ],
+  "source_outputs": [
+    {
+      "path": "res/raw/watchface.xml",
+      "sha256": "e3f4b28cda6cb339e98882180f94dc9984040a7d2ad28750c09fbc087331b26e"
+    },
+    {
+      "path": "res/values/strings.xml",
+      "sha256": "1613f4121448e38607620b41f1ae4f089ba65752b1458ef8b2f703174c943539"
+    },
+    {
+      "path": "source/editor-metadata.json",
+      "sha256": "6a0b05562ace087bacea75b0b0cdc4239b2c63498fa860615333b0071ff8d921"
+    }
+  ]
+}

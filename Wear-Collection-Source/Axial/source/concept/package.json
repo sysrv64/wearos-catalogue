@@ -1,0 +1,17 @@
+{
+  "name": "axial-watch-study",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "test": "node test.cjs",
+    "stills": "node export.cjs Axial && node board.cjs",
+    "movie": "node export.cjs Axial --video",
+    "html": "node preview.cjs",
+    "font": "python3 type.py && node clean.cjs",
+    "build": "npm test && npm run stills && npm run html"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "0.1.100"
+  }
+}

@@ -1,6 +1,13 @@
 {
   "schema": 1,
   "faces": {
+    "axial": {
+      "hot_expressions": 283,
+      "hot_source_reads": 2909,
+      "worst_expanded_hot_reads": 2909,
+      "scene_nodes": 4440,
+      "max_expression_bytes": 6149
+    },
     "capstan": {
       "hot_expressions": 0,
       "hot_source_reads": 0,

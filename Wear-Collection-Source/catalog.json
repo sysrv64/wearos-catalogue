@@ -377,6 +377,16 @@
         "expressive",
         "nature"
       ]
+    },
+    {
+      "id": "axial",
+      "name": "Axial",
+      "kind": "watchface",
+      "metadata": "Axial/face.json",
+      "styles": [
+        "pixel",
+        "utility"
+      ]
     }
   ],
   "original_work_license": "GPL-3.0-or-later",

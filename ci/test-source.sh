@@ -8,6 +8,7 @@ export PATH="$tools/node-v24.24.0-linux-x64/bin:$PATH"
 export PYTHONDONTWRITEBYTECODE=1
 src="$repo/Wear-Collection-Source"
 python "$src/tools/check-catalog.py"
+python "$src/tools/test_flavor_metadata.py"
 python "$src/tools/test_motion_budget.py"
 python "$src/tools/test_native_motion.py"
 python "$src/tools/motion_budget.py"

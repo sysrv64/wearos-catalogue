@@ -2,6 +2,60 @@
   "schema": 1,
   "faces": [
     {
+      "id": "axial",
+      "source_sha256": "e3f4b28cda6cb339e98882180f94dc9984040a7d2ad28750c09fbc087331b26e",
+      "versions": [
+        {
+          "wff_version": 2,
+          "api_level": 34,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 8,
+              "location": null
+            }
+          ],
+          "output_sha256": "54a680b3665e165ab1959de7d8c9a5426c4fb36963ed10fd71e62015160bbfbb"
+        },
+        {
+          "wff_version": 3,
+          "api_level": 35,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [
+            {
+              "severity": "INFO",
+              "code": "AMBIENT_ENDPOINTS",
+              "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
+              "count": 8,
+              "location": null
+            }
+          ],
+          "output_sha256": "54a680b3665e165ab1959de7d8c9a5426c4fb36963ed10fd71e62015160bbfbb"
+        },
+        {
+          "wff_version": 4,
+          "api_level": 36,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "e3f4b28cda6cb339e98882180f94dc9984040a7d2ad28750c09fbc087331b26e"
+        },
+        {
+          "wff_version": 5,
+          "api_level": 37,
+          "status": "verified_exact",
+          "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
+          "diagnostics": [],
+          "output_sha256": "e3f4b28cda6cb339e98882180f94dc9984040a7d2ad28750c09fbc087331b26e"
+        }
+      ]
+    },
+    {
       "id": "capstan",
       "source_sha256": "e5ffd455b9afcc15ec1a8973b382087c82b8a50aeb074520125ed0f1ba66d4b0",
       "versions": [

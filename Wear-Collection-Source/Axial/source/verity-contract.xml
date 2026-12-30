@@ -1,0 +1,70 @@
+<WffContract version="1">
+  <Scenario id="active-noon" mode="ACTIVE" time="12:45:14">
+    <Visible id="active-mode" select="//Group[@name='Active']" count="1" />
+    <Visible id="ambient-mode" select="//Group[@name='Ambient']" count="0" />
+    <TextValue id="HourReading" select="//PartText[@name='HourReading']//Template" equals="12" />
+    <TextValue id="MinuteReading" select="//PartText[@name='MinuteReading']//Template" equals="45" />
+    <Visible id="sweep-hands" select="//SecondHand" count="2" />
+    <TextValue id="seconds-reading" select="//PartText[@name='SecondReading']//Template" equals="14" />
+    <Visible id="transfer-path" select="//Group[@name='Transfer']" count="0" />
+    <DeviceRender id="native-motion" reason="Native Sweep frame cadence and angle interpolation require the physical renderer" />
+  </Scenario>
+  <Scenario id="zero" mode="ACTIVE" time="12:45:00">
+    <Visible id="active-mode" select="//Group[@name='Active']" count="1" />
+    <Visible id="ambient-mode" select="//Group[@name='Ambient']" count="0" />
+    <TextValue id="HourReading" select="//PartText[@name='HourReading']//Template" equals="12" />
+    <TextValue id="MinuteReading" select="//PartText[@name='MinuteReading']//Template" equals="45" />
+    <Visible id="sweep-hands" select="//SecondHand" count="2" />
+    <TextValue id="seconds-reading" select="//PartText[@name='SecondReading']//Template" equals="00" />
+    <Visible id="transfer-path" select="//Group[@name='Transfer']" count="1" />
+    <DeviceRender id="native-motion" reason="Native Sweep frame cadence and angle interpolation require the physical renderer" />
+  </Scenario>
+  <Scenario id="minute-rollover" mode="ACTIVE" time="12:44:59.800">
+    <Visible id="active-mode" select="//Group[@name='Active']" count="1" />
+    <Visible id="ambient-mode" select="//Group[@name='Ambient']" count="0" />
+    <TextValue id="HourReading" select="//PartText[@name='HourReading']//Template" equals="12" />
+    <TextValue id="MinuteReading" select="//PartText[@name='MinuteReading']//Template" equals="44" />
+    <Visible id="sweep-hands" select="//SecondHand" count="2" />
+    <TextValue id="seconds-reading" select="//PartText[@name='SecondReading']//Template" equals="59" />
+    <Visible id="transfer-path" select="//Group[@name='Transfer']" count="1" />
+    <DeviceRender id="native-motion" reason="Native Sweep frame cadence and angle interpolation require the physical renderer" />
+  </Scenario>
+  <Scenario id="hour-rollover" mode="ACTIVE" time="23:59:59.800">
+    <Visible id="active-mode" select="//Group[@name='Active']" count="1" />
+    <Visible id="ambient-mode" select="//Group[@name='Ambient']" count="0" />
+    <TextValue id="HourReading" select="//PartText[@name='HourReading']//Template" equals="23" />
+    <TextValue id="MinuteReading" select="//PartText[@name='MinuteReading']//Template" equals="59" />
+    <Visible id="sweep-hands" select="//SecondHand" count="2" />
+    <TextValue id="seconds-reading" select="//PartText[@name='SecondReading']//Template" equals="59" />
+    <Visible id="transfer-path" select="//Group[@name='Transfer']" count="1" />
+    <DeviceRender id="native-motion" reason="Native Sweep frame cadence and angle interpolation require the physical renderer" />
+  </Scenario>
+  <Scenario id="midnight" mode="ACTIVE" time="00:00:00">
+    <Visible id="active-mode" select="//Group[@name='Active']" count="1" />
+    <Visible id="ambient-mode" select="//Group[@name='Ambient']" count="0" />
+    <TextValue id="HourReading" select="//PartText[@name='HourReading']//Template" equals="00" />
+    <TextValue id="MinuteReading" select="//PartText[@name='MinuteReading']//Template" equals="00" />
+    <Visible id="sweep-hands" select="//SecondHand" count="2" />
+    <TextValue id="seconds-reading" select="//PartText[@name='SecondReading']//Template" equals="00" />
+    <Visible id="transfer-path" select="//Group[@name='Transfer']" count="1" />
+    <DeviceRender id="native-motion" reason="Native Sweep frame cadence and angle interpolation require the physical renderer" />
+  </Scenario>
+  <Scenario id="ambient-noon" mode="AMBIENT" time="12:45:00">
+    <Visible id="active-mode" select="//Group[@name='Active']" count="0" />
+    <Visible id="ambient-mode" select="//Group[@name='Ambient']" count="1" />
+    <TextValue id="HourReading" select="//PartText[@name='HourReading']//Template" equals="12" />
+    <TextValue id="MinuteReading" select="//PartText[@name='MinuteReading']//Template" equals="45" />
+    <Visible id="sweep-hands" select="//SecondHand" count="0" />
+    <Visible id="no-seconds" select="//PartText[@name='SecondReading']" count="0" />
+    <Visible id="transfer-path" select="//Group[@name='Transfer']" count="0" />
+  </Scenario>
+  <Scenario id="ambient-midnight" mode="AMBIENT" time="00:00:00">
+    <Visible id="active-mode" select="//Group[@name='Active']" count="0" />
+    <Visible id="ambient-mode" select="//Group[@name='Ambient']" count="1" />
+    <TextValue id="HourReading" select="//PartText[@name='HourReading']//Template" equals="00" />
+    <TextValue id="MinuteReading" select="//PartText[@name='MinuteReading']//Template" equals="00" />
+    <Visible id="sweep-hands" select="//SecondHand" count="0" />
+    <Visible id="no-seconds" select="//PartText[@name='SecondReading']" count="0" />
+    <Visible id="transfer-path" select="//Group[@name='Transfer']" count="0" />
+  </Scenario>
+</WffContract>

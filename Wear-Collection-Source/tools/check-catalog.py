@@ -3,6 +3,7 @@ import json, re, argparse
 from pathlib import Path
 from xml.etree import ElementTree as E
 from normalize_wff import safe_parse, verify_tree
+from flavor_metadata import SETTING_TYPES, validate_flavors
 ROOT=Path(__file__).resolve().parents[1]
 def read(p):return json.loads(p.read_text())
 def req(ok,msg):
@@ -37,15 +38,19 @@ for e in faces:
  info=E.parse(d/'res/xml/watch_face_info.xml').getroot()
  req(info.find('Editable').get('value')=='true',f"{p}: not editable")
  w=safe_parse((d/'res/raw/watchface.xml').read_bytes());verify_tree(w);u=w.find('UserConfigurations')
- r=by[m['id']]['settings'];req(len(u)==len(r) and len(r)>0,f"{p}: editor mismatch")
- for x,y in zip(u,r):
+ record=by[m['id']];r=record['settings'];settings=[x for x in u if x.tag in SETTING_TYPES]
+ req(all(x.tag in SETTING_TYPES | {'Flavors'} for x in u),f"{p}: unsupported user configuration type")
+ validate_flavors(w,info,record.get('flavors'))
+ req(m.get('editor',{}).get('flavors')==record.get('flavors'),f"{p}: face/editor flavor metadata mismatch")
+ req(len(settings)==len(r) and len(r)>0,f"{p}: editor mismatch")
+ for x,y in zip(settings,r):
   req(x.get('id')==y['id'] and x.get('defaultValue')==y['default'],f"{p}: editor mismatch")
   req(x.tag==y['type'] and [c.get('id') for c in x]==[o['id'] for o in y['options']],f"{p}: editor configuration type/option mismatch")
   if x.tag=='ColorConfiguration' and len(x[0].get('colors','').split())>1:
    req(f"[CONFIGURATION.{x.get('id')}]" not in (d/'res/raw/watchface.xml').read_text(),f"{p}: multi-role color requires role index")
   req(x.get('defaultValue') in [c.get('id') for c in x],f"{p}: invalid default")
   req(re.search(r'\[CONFIGURATION\.'+re.escape(x.get('id'))+r'(?:\.|\])',(d/'res/raw/watchface.xml').read_text()),f"{p}: unused native control")
- slots=w.findall('.//ComplicationSlot'); req(slots and len(slots)<=8,f"{p}: missing native provider slots")
+ slots=w.findall('./Scene//ComplicationSlot'); req(slots and len(slots)<=8,f"{p}: missing native provider slots")
  req(any('palette' in t['id'].lower() or t['id'] in {'phosphor','field_color','paper','pigment'} or 'palette' in t['label'].lower() or t['type']=='ColorConfiguration' for t in r),f"{p}: no palette")
  sr=by[m['id']]['complication_slots'];req(len(sr)==len(slots),f"{p}: slot metadata mismatch")
  for v in slots:

@@ -2,7 +2,7 @@
 
 Original project and native face author: **kerneldroid (sysrv64)**.
 
-All 39 concepts have an auditable provenance document. The original concept prose and historical source-relative links are retained without inventing attribution. The full license texts and original notices remain in the indexed paths, not replaced by these credits. CI restores and packages these credited sections through the same license channel used by the original notices.
+All 40 concepts have an auditable provenance document. The original concept prose and historical source-relative links are retained without inventing attribution. The full license texts and original notices remain in the indexed paths, not replaced by these credits. CI restores and packages these credited sections through the same license channel used by the original notices.
 
 - [Carry](Wear-Collection-Source/Carry/source/CREDITS-ORIGINAL.md)
 - [Daylight](Wear-Collection-Source/Daylight/source/CREDITS-ORIGINAL.md)
@@ -50,3 +50,5 @@ All 39 concepts have an auditable provenance document. The original concept pros
 - [Inlay](Wear-Collection-Source/Inlay/source/CREDITS-ORIGINAL.md)
 
 - [Floret Bloom](Wear-Collection-Source/Floret-Bloom/source/CREDITS-ORIGINAL.md)
+
+- [Axial](Wear-Collection-Source/Axial/source/CREDITS-ORIGINAL.md)
