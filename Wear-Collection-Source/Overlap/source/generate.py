@@ -2,6 +2,9 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """Declarative native WFF geometry. Source coordinates are the original 480-unit dial."""
 from pathlib import Path
+import sys as _wff_sys
+_wff_sys.path.insert(0,str(Path(__file__).resolve().parents[2]/"tools"))
+from batch_static_draws import batch_static_draws
 from math import sin,cos,pi
 import json,xml.etree.ElementTree as E
 P=Path(__file__).resolve().parents[1]
@@ -199,4 +202,4 @@ for typ,expr in [('SHORT_TEXT','[COMPLICATION.TEXT]'),('RANGED_VALUE','textLengt
 comp=N(slot,'Complication',type='MONOCHROMATIC_IMAGE')
 img=N(comp,'PartImage',x=37,y=1,width=26,height=26,tintColor=col(3));N(img,'Image',resource='[COMPLICATION.MONOCHROMATIC_IMAGE]')
 N(slot,'Complication',type='EMPTY')
-E.indent(root,space='  ');E.ElementTree(root).write(P/'res/raw/watchface.xml',encoding='utf-8',xml_declaration=True)
+batch_static_draws(root);E.indent(root,space='  ');E.ElementTree(root).write(P/'res/raw/watchface.xml',encoding='utf-8',xml_declaration=True)

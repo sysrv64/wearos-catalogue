@@ -58,3 +58,8 @@ Original authored watch face, source generator and artwork: GPL-3.0-or-later. Th
 ## Colorways
 
 The authored WFF palette expansion and genuine editable accent roles are recorded in `source/palette-expansion.json`. The original asset generator still rebuilds the exact source art; see [palette authoring](../tools/PALETTE-EXPANSION.md).
+
+The small decorative sparkle uses native clockwise linear interpolation at
+15 fps between integer-second targets. Time-bearing numerals, contour geometry
+and the ambient scene retain their authored update rules. Device animation
+startup and actual cadence must be tested on Wear OS.

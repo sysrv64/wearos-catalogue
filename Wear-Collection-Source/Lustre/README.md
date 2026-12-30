@@ -30,7 +30,16 @@ Lustre itself uses no downloaded template font or font asset.
 
 Previews are software layer composites; they are not Wear OS or physical GW7
 screenshots. The native renderer and OLED appearance must be verified on a
-real device. For research references, see `source/concept/REFERENCES.md`.
+real device. Active fan opacity now uses 1 Hz declarative target samples
+with native 15 fps linear interpolation. Consecutive targets bracket the
+authored continuous opacity; the host-model interpolation deviation is less
+than 0.065 in the 0–255 alpha range. The directly evaluated initial target can
+lead the decorative fan by one second (at most 7.09 alpha units). Actual
+frame cadence and animation startup are device-dependent. Active fan base
+opacity is zero to prevent inactive fans flashing if a renderer interpolates
+from base values on cold wake; a visible fan might fade in on that wake. Hand bearings,
+palette artwork, and ambient opacity are unchanged. For research references,
+see `source/concept/REFERENCES.md`.
 Original catalogue work: GPL-3.0-or-later. Original concept's permissive MIT
 notice and optional Inter font OFL are preserved.
 

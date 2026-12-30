@@ -1,0 +1,278 @@
+{
+  "schema": 1,
+  "faces": {
+    "capstan": {
+      "hot_expressions": 0,
+      "hot_source_reads": 0,
+      "worst_expanded_hot_reads": 0,
+      "scene_nodes": 2983,
+      "max_expression_bytes": 3913
+    },
+    "carry": {
+      "hot_expressions": 53,
+      "hot_source_reads": 262,
+      "worst_expanded_hot_reads": 262,
+      "scene_nodes": 5011,
+      "max_expression_bytes": 10478
+    },
+    "crosslight": {
+      "hot_expressions": 166,
+      "hot_source_reads": 340,
+      "worst_expanded_hot_reads": 340,
+      "scene_nodes": 2580,
+      "max_expression_bytes": 2321
+    },
+    "daylight": {
+      "hot_expressions": 0,
+      "hot_source_reads": 0,
+      "worst_expanded_hot_reads": 0,
+      "scene_nodes": 1315,
+      "max_expression_bytes": 2954
+    },
+    "detent": {
+      "hot_expressions": 65,
+      "hot_source_reads": 173,
+      "worst_expanded_hot_reads": 173,
+      "scene_nodes": 541,
+      "max_expression_bytes": 414
+    },
+    "downlink": {
+      "hot_expressions": 0,
+      "hot_source_reads": 0,
+      "worst_expanded_hot_reads": 0,
+      "scene_nodes": 2532,
+      "max_expression_bytes": 248
+    },
+    "duet": {
+      "hot_expressions": 0,
+      "hot_source_reads": 0,
+      "worst_expanded_hot_reads": 0,
+      "scene_nodes": 3198,
+      "max_expression_bytes": 837
+    },
+    "escapement": {
+      "hot_expressions": 0,
+      "hot_source_reads": 0,
+      "worst_expanded_hot_reads": 0,
+      "scene_nodes": 5223,
+      "max_expression_bytes": 377
+    },
+    "floret": {
+      "hot_expressions": 0,
+      "hot_source_reads": 0,
+      "worst_expanded_hot_reads": 0,
+      "scene_nodes": 3439,
+      "max_expression_bytes": 259
+    },
+    "floret-bloom": {
+      "hot_expressions": 601,
+      "hot_source_reads": 2,
+      "worst_expanded_hot_reads": 120776,
+      "scene_nodes": 4552,
+      "max_expression_bytes": 15958
+    },
+    "flux": {
+      "hot_expressions": 0,
+      "hot_source_reads": 0,
+      "worst_expanded_hot_reads": 0,
+      "scene_nodes": 1518,
+      "max_expression_bytes": 136
+    },
+    "folio": {
+      "hot_expressions": 0,
+      "hot_source_reads": 0,
+      "worst_expanded_hot_reads": 0,
+      "scene_nodes": 1467,
+      "max_expression_bytes": 258
+    },
+    "ghost-lap": {
+      "hot_expressions": 0,
+      "hot_source_reads": 0,
+      "worst_expanded_hot_reads": 0,
+      "scene_nodes": 6948,
+      "max_expression_bytes": 574
+    },
+    "high-pass": {
+      "hot_expressions": 246,
+      "hot_source_reads": 7,
+      "worst_expanded_hot_reads": 2883,
+      "scene_nodes": 1901,
+      "max_expression_bytes": 11700
+    },
+    "hopper": {
+      "hot_expressions": 302,
+      "hot_source_reads": 1,
+      "worst_expanded_hot_reads": 27306,
+      "scene_nodes": 3617,
+      "max_expression_bytes": 8014
+    },
+    "ink": {
+      "hot_expressions": 7,
+      "hot_source_reads": 7,
+      "worst_expanded_hot_reads": 7,
+      "scene_nodes": 8798,
+      "max_expression_bytes": 112
+    },
+    "inlay": {
+      "hot_expressions": 1585,
+      "hot_source_reads": 1,
+      "worst_expanded_hot_reads": 21991,
+      "scene_nodes": 14238,
+      "max_expression_bytes": 3647
+    },
+    "loupe": {
+      "hot_expressions": 0,
+      "hot_source_reads": 0,
+      "worst_expanded_hot_reads": 0,
+      "scene_nodes": 6057,
+      "max_expression_bytes": 1898
+    },
+    "lustre": {
+      "hot_expressions": 4,
+      "hot_source_reads": 4,
+      "worst_expanded_hot_reads": 4,
+      "scene_nodes": 904,
+      "max_expression_bytes": 425
+    },
+    "mitosis": {
+      "hot_expressions": 0,
+      "hot_source_reads": 0,
+      "worst_expanded_hot_reads": 0,
+      "scene_nodes": 19165,
+      "max_expression_bytes": 201
+    },
+    "nodal": {
+      "hot_expressions": 0,
+      "hot_source_reads": 0,
+      "worst_expanded_hot_reads": 0,
+      "scene_nodes": 1374,
+      "max_expression_bytes": 136
+    },
+    "orbit": {
+      "hot_expressions": 0,
+      "hot_source_reads": 0,
+      "worst_expanded_hot_reads": 0,
+      "scene_nodes": 865,
+      "max_expression_bytes": 1462
+    },
+    "overlap": {
+      "hot_expressions": 99,
+      "hot_source_reads": 3,
+      "worst_expanded_hot_reads": 123,
+      "scene_nodes": 2765,
+      "max_expression_bytes": 262
+    },
+    "overtone": {
+      "hot_expressions": 1150,
+      "hot_source_reads": 2840,
+      "worst_expanded_hot_reads": 2840,
+      "scene_nodes": 17573,
+      "max_expression_bytes": 5119
+    },
+    "passage": {
+      "hot_expressions": 0,
+      "hot_source_reads": 0,
+      "worst_expanded_hot_reads": 0,
+      "scene_nodes": 965,
+      "max_expression_bytes": 247
+    },
+    "peek": {
+      "hot_expressions": 0,
+      "hot_source_reads": 0,
+      "worst_expanded_hot_reads": 0,
+      "scene_nodes": 13111,
+      "max_expression_bytes": 139
+    },
+    "perch": {
+      "hot_expressions": 1353,
+      "hot_source_reads": 5936,
+      "worst_expanded_hot_reads": 5936,
+      "scene_nodes": 9295,
+      "max_expression_bytes": 1393
+    },
+    "pleat": {
+      "hot_expressions": 0,
+      "hot_source_reads": 0,
+      "worst_expanded_hot_reads": 0,
+      "scene_nodes": 23252,
+      "max_expression_bytes": 342
+    },
+    "pli": {
+      "hot_expressions": 0,
+      "hot_source_reads": 0,
+      "worst_expanded_hot_reads": 0,
+      "scene_nodes": 3710,
+      "max_expression_bytes": 248
+    },
+    "pluck": {
+      "hot_expressions": 306,
+      "hot_source_reads": 1,
+      "worst_expanded_hot_reads": 6325,
+      "scene_nodes": 4207,
+      "max_expression_bytes": 584
+    },
+    "poise": {
+      "hot_expressions": 144,
+      "hot_source_reads": 1,
+      "worst_expanded_hot_reads": 115406,
+      "scene_nodes": 1567,
+      "max_expression_bytes": 4430
+    },
+    "raster": {
+      "hot_expressions": 11,
+      "hot_source_reads": 15,
+      "worst_expanded_hot_reads": 15,
+      "scene_nodes": 737,
+      "max_expression_bytes": 155
+    },
+    "shear": {
+      "hot_expressions": 57,
+      "hot_source_reads": 403,
+      "worst_expanded_hot_reads": 403,
+      "scene_nodes": 3846,
+      "max_expression_bytes": 837
+    },
+    "skyfold": {
+      "hot_expressions": 721,
+      "hot_source_reads": 1105,
+      "worst_expanded_hot_reads": 1105,
+      "scene_nodes": 4748,
+      "max_expression_bytes": 755
+    },
+    "sling": {
+      "hot_expressions": 0,
+      "hot_source_reads": 0,
+      "worst_expanded_hot_reads": 0,
+      "scene_nodes": 1255,
+      "max_expression_bytes": 6044
+    },
+    "sunshift": {
+      "hot_expressions": 0,
+      "hot_source_reads": 0,
+      "worst_expanded_hot_reads": 0,
+      "scene_nodes": 1951,
+      "max_expression_bytes": 995
+    },
+    "turnpoint": {
+      "hot_expressions": 0,
+      "hot_source_reads": 0,
+      "worst_expanded_hot_reads": 0,
+      "scene_nodes": 9912,
+      "max_expression_bytes": 139
+    },
+    "verge": {
+      "hot_expressions": 88,
+      "hot_source_reads": 172,
+      "worst_expanded_hot_reads": 178,
+      "scene_nodes": 1505,
+      "max_expression_bytes": 2362
+    },
+    "vernier": {
+      "hot_expressions": 0,
+      "hot_source_reads": 0,
+      "worst_expanded_hot_reads": 0,
+      "scene_nodes": 20080,
+      "max_expression_bytes": 139
+    }
+  }
+}

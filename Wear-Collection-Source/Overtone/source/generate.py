@@ -39,7 +39,10 @@ def active(parent,theme,m):
     for i in range(bins-1):
         battery=compare(cb,'b'+str(i))
         bf=f'clamp(({B}-{n(i*bsize)})/{n(bsize)},0,1)'
-        cp=cond(battery,{f'p{j}':f'{SEC} >= {n(j*pstep)} && {SEC} < {n((j+1)*pstep)}' for j in range(phases)})
+        # For integral phase boundaries, integer seconds select exactly
+        # the same two poses. Only opacity and live geometry need fractional time.
+        phase_clock='[SECOND]' if pstep.is_integer() else SEC
+        cp=cond(battery,{f'p{j}':f'{phase_clock} >= {n(j*pstep)} && {phase_clock} < {n((j+1)*pstep)}' for j in range(phases)})
         for j in range(phases):
             phase=compare(cp,'p'+str(j))
             pf=f'clamp(({SEC}-{n(j*pstep)})/{n(pstep)},0,1)'

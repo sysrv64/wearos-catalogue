@@ -3,6 +3,8 @@ The original CJS with its own simulated preview is kept under source/concept.
 """
 from pathlib import Path
 import math,json,sys,subprocess,copy
+sys.path.insert(0,str(Path(__file__).resolve().parents[2]/"tools"))
+from batch_static_draws import batch_static_draws
 import xml.etree.ElementTree as ET
 P=Path(sys.argv[1]).resolve()
 # Canonical live XML is hand-maintained and contains the native companion scene.
@@ -333,6 +335,7 @@ def normalize_condition_branches(node,w=480,h=480):
   g.extend(children)
  for child in node:normalize_condition_branches(child,w,h)
 normalize_condition_branches(W)
+batch_static_draws(W)
 ET.indent(W);(P/'res/raw/watchface.xml').write_text(ET.tostring(W,encoding='unicode'))
 from xml.sax.saxutils import escape
 (P/'res/values/strings.xml').write_text('<resources><string name="app_name">Turnpoint</string>'+''.join(f'<string name="{k}">{escape(v)}</string>' for k,v in names.items())+'</resources>')

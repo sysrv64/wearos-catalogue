@@ -4,7 +4,7 @@ const {createCanvas,loadImage}=require('@napi-rs/canvas');
 const {draw,metadata,pointAt,geometry,activeGeometry}=require('./assets.cjs');
 const scene=JSON.parse(fs.readFileSync(process.argv[2])),assets=process.argv[3],out=process.argv[4];
 const assert=require('assert/strict');
-const fmt=['violet','azure','crimson'];const model=metadata();const datas=['BATTERY_PERCENT','SECOND_MILLISECOND','HOUR_0_23','MINUTE','DAY_OF_WEEK','DAY','MONTH','CONFIGURATION.palette'];
+const fmt=['violet','azure','crimson'];const model=metadata();const datas=['BATTERY_PERCENT','SECOND','SECOND_MILLISECOND','HOUR_0_23','MINUTE','DAY_OF_WEEK','DAY','MONTH','CONFIGURATION.palette'];
 const evaluators=new Map();
 const clamp=(x,a,b)=>Math.min(b,Math.max(a,x)),rad=x=>x*Math.PI/180;
 function ev(expr,ctx){
@@ -72,7 +72,7 @@ async function render(node,c,ctx,ambient,tint=null,stat=null){
  for(const child of node.children)await render(child,c,ctx,ambient,tint,stat);
 }
 function ctx(theme,battery,time,date){
- return {BATTERY_PERCENT:battery,SECOND_MILLISECOND:time%60,HOUR_0_23:Math.floor(time/3600)%24,MINUTE:Math.floor(time/60)%60,
+ return {BATTERY_PERCENT:battery,SECOND:Math.floor(time%60),SECOND_MILLISECOND:time%60,HOUR_0_23:Math.floor(time/3600)%24,MINUTE:Math.floor(time/60)%60,
  DAY_OF_WEEK:date.getUTCDay()+1,DAY:date.getUTCDate(),MONTH:date.getUTCMonth()+1,'CONFIGURATION.palette':fmt[theme]}
 }
 const dFmt=(date)=>['SUN','MON','TUE','WED','THU','FRI','SAT'][date.getUTCDay()]+' '+date.getUTCDate()+' '+['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'][date.getUTCMonth()];

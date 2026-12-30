@@ -267,7 +267,12 @@ def pleat_xml(sc):
                     image(rowg,f"edge_{n:02d}",x+dx,yy,edge,tx=tx,ty=ty)
                 image(rowg,f"pair_{n:02d}",x,y,fg)
             choose(g,HOUR if idx==0 else MIN,range(24 if idx==0 else 60),row)
-        image(g,"sparkle",344,79,PLEAT_COLORS[ambient][2],angle=0 if ambient else f"{MOTION} * 6")
+        # Decorative sparkle, independent from the time-bearing relief.
+        # The platform interpolates the one-second angular target; no
+        # millisecond expression or extra image sequence is needed.
+        star=image(g,"sparkle",344,79,PLEAT_COLORS[ambient][2],angle=0 if ambient else f"{MOTION} * 6")
+        if not ambient:
+            add(star.find("Transform[@target='angle']"),"Animation",duration="1",fps="15",angleDirection="CLOCKWISE",interpolation="LINEAR")
     spoken=group(sc,"read_time");speak(spoken,"spoken_time",HOUR,"[MINUTE_Z]")
 def pleat_proof(h,m,s,ambient=False,mode24=True,when=None,palette="original",motion="animated",hour_format="device"):
     h=h if mode24 else h%12 or 12

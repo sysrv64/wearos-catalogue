@@ -2,6 +2,7 @@ from pathlib import Path
 import sys as _wff_sys
 _wff_sys.path.insert(0,str(Path(__file__).resolve().parents[2]/"tools"))
 from normalize_wff import normalize_tree
+from batch_static_draws import batch_static_draws
 import math, json, shutil, sys
 import xml.etree.ElementTree as ET
 from PIL import Image, ImageDraw, ImageFont
@@ -168,7 +169,7 @@ def data_slot(scene,x,y,width,height):
   text(c,height+4,0,width-height-10,height,18,'#F1F6FC','%s',[value],family='SYNC_TO_DEVICE')
 
 data_slot(sc,177,392,126,33)
-normalize_tree(w);ET.indent(w);S.write_text(ET.tostring(w,encoding='unicode'))
+normalize_tree(w);batch_static_draws(w);ET.indent(w);S.write_text(ET.tostring(w,encoding='unicode'))
 # Compose the same SVG-derived layers, geometry and live-data inputs at 960px.
 from PIL import ImageColor
 import numpy as np

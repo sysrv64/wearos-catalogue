@@ -67,7 +67,10 @@ def compile():
     scene=el(root,'Scene',backgroundColor='#000000')
     for ambient in (False,True):
         m='ambient' if ambient else 'active';g=mode(scene,ambient)
-        s='0' if ambient else '[SECOND_MILLISECOND]'
+        # Target the next integral second. On consecutive updates, the
+        # native interpolation spans the current and next analytic samples.
+        # The minute fan is decorative; active/ambient hands remain exact.
+        s='0' if ambient else '[SECOND]+1'
         cut=f'([MINUTE]+({s})/60)/5'
         c=condition(g)
         for p in range(3):
@@ -76,8 +79,13 @@ def compile():
             pic(branch,f'{m}_{p}')
             for i in range(12):
                 name=f'{m}_{p}_fan_{i}'
-                fan=group(branch,f'{m}Fan{p}_{i}')
-                tx(fan,'alpha',opening(cut,i));pic(fan,name,B[name])
+                # If a device begins interpolation from the declared
+                # base on first wake, inactive fans must not flash white.
+                fan=group(branch,f'{m}Fan{p}_{i}',0 if not ambient else 255)
+                opacity=tx(fan,'alpha',opening(cut,i))
+                if not ambient:
+                    el(opacity,'Animation',duration=1,fps=15,interpolation='LINEAR')
+                pic(fan,name,B[name])
         if not ambient:
             reflection=group(g,'activeReflection');tx(reflection,'angle','[SECOND_MILLISECOND]*6')
             for n in ('reflection_shadow','reflection_glint'):pic(reflection,n)

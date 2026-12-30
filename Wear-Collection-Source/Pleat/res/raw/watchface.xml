@@ -17256,7 +17256,9 @@
       </Group>
       <PartImage x="344" y="79" width="48" height="48" tintColor="#D4F87B">
         <Transform target="tintColor" value="[CONFIGURATION.palette] == &quot;custom_accents&quot; ? [CONFIGURATION.accent_palette.2] : [CONFIGURATION.palette] == &quot;moss&quot; ? colorRgb(123,222,248) : [CONFIGURATION.palette] == &quot;amethyst&quot; ? colorRgb(248,190,123) : [CONFIGURATION.palette] == &quot;p1&quot; ? colorRgb(169,244,217) : [CONFIGURATION.palette] == &quot;p2&quot; ? colorRgb(247,207,114) : colorRgb(212,248,123)" />
-        <Transform target="angle" value="([CONFIGURATION.motion] == &quot;animated&quot; ? [SECOND] : 0) * 6" />
+        <Transform target="angle" value="([CONFIGURATION.motion] == &quot;animated&quot; ? [SECOND] : 0) * 6">
+          <Animation duration="1" fps="15" angleDirection="CLOCKWISE" interpolation="LINEAR" />
+        </Transform>
         <Image resource="sparkle" />
       </PartImage>
     </Group>

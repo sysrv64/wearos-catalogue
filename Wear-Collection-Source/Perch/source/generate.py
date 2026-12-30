@@ -163,12 +163,20 @@ def pose(k,angle,minute,progress):
  end=(x0,y0,ax,ay,first+run+11)
  return x,y,fmt(theta),fmt(side),end
 
+def phase_group(parent, name, predicate):
+ # Separate the rapidly changing phase from minute-only dispatch. This
+ # keeps all excluded geometry dormant and the inner clock plan independent
+ # of millisecond-source updates. Branch coordinates and draw order stay put.
+ c=N(parent,'Condition');ex=N(c,'Expressions')
+ N(ex,'Expression',name='phase').text=predicate
+ return group(N(c,'Compare',expression='phase'),name+'Phase')
+
 def twig_group(parent,prefix,old):
  # Only true, positive-length twigs are rendered (no round-cap dot).
  grow=f'(1-{ramp(FL_Q,.09,.45)})' if old else f'({SEC}<1.24 ? {ramp(FL_Q,.48,.88)} : 1)'
  timeguard=f'({grow})>0'
- table=[(k,f'({expr}) && {timeguard}') for k,expr in groups_by((lambda cur,old:old) if old else (lambda cur,old:cur),lambda k:GROUPS[k][0]==0)]
- for k,branch in conditions(parent,prefix,table):
+ table=groups_by((lambda cur,old:old) if old else (lambda cur,old:cur),lambda k:GROUPS[k][0]==0)
+ for k,branch in conditions(phase_group(parent,prefix,timeguard),prefix,table):
   g=group(branch,f'{prefix}Plan{k}')
   a=OMA if old else MA;mi=OLDMIN if old else '[MINUTE]'
   pose_end=pose(k,a,mi,'0')[4];sx,sy,ax,ay,length=pose_end
@@ -195,14 +203,14 @@ def bird_parts(p,x,y,angle,face,width,arc,wing,nodphase):
  static_asset(nod,'bird_wing',64,80,tint(4),angle=wing,pvx=.5,pvy=.5)
 
 def birds(parent):
- regular=[(k,f'{expr} && {SEC}>=1.24') for k,expr in groups_by(lambda cur,old:cur)]
- for k,branch in conditions(parent,'Rest',regular):
+ regular=groups_by(lambda cur,old:cur)
+ for k,branch in conditions(phase_group(parent,'Rest',f'{SEC}>=1.24'),'Rest',regular):
   g=group(branch,f'RestPlan{k}')
   x,y,angle,face,_=pose(k,MA,'[MINUTE]',HOP_P)
   wing=f'({HOP_ARC})*(16+12*sin(rad(360*{HOP_Q})))'
   bird_parts(g,x,sub(y,mul('11',HOP_ARC)),angle,face,'1',HOP_ARC,wing,True)
- flight=[(k,f'{expr} && {SEC}<1.24') for k,expr in groups_by(lambda cur,old:(old,cur))]
- for (oldk,newk),branch in conditions(parent,'Flight',flight):
+ flight=groups_by(lambda cur,old:(old,cur))
+ for (oldk,newk),branch in conditions(phase_group(parent,'Flight',f'{SEC}<1.24'),'Flight',flight):
   g=group(branch,f'FlightPlan{oldk}To{newk}')
   ox,oy,oa,of,_=pose(oldk,OMA,OLDMIN,'1')
   nx,ny,na,nf,_=pose(newk,MA,'[MINUTE]','0')

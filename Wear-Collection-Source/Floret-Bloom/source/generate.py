@@ -117,26 +117,31 @@ def smooth(p,name,x,lo,hi):
     return ref(p,name,f'{z}*{z}*(3-2*{z})')
 
 def radius(p,prefix,n,angle):
-    # The original cubic profile is symmetric. One leading half-lobe uses
-    # the long tip; all remaining half-lobes use the regular tip.
-    d=ref(p,prefix+'d',f'180/{n}',15)
+    # One folded half-lobe coordinate serves both profiles. At x=0 the
+    # leading lobe begins; at x=d both shapes meet in the same valley.
+    # Fold, then dispatch by interval BEFORE selecting its static hour
+    # coefficients. This is exactly the old piecewise-linear interpolant
+    # but no longer expands two full hour/interval trees at every lookup.
     a=ref(p,prefix+'a',f'clamp({angle},0,180)')
-    high=ref(p,prefix+'high',f'{a}<={d}?1:0',1)
-    local=ref(p,prefix+'local',f'{high}>0?{a}:abs(({a}+{d})%(2*{d})-{d})')
-    pos=ref(p,prefix+'pos',f'clamp({local}/{d}*{samples},0,{samples})')
-    i=ref(p,prefix+'i',f'clamp(floor({pos}),0,{samples-1})')
-    f=ref(p,prefix+'f',f'{pos}-{i}')
-    def lookup(offset):
-        values=[]
-        for k,rows in profiles.items():
-            variants=[]
-            for vals in rows:
-                variants.append(table(i,list(enumerate(vals[offset:samples+offset]))))
-            values.append((k,f'({high}>0?{variants[0]}:{variants[1]})'))
-        return table(n,values)
-    r0=ref(p,prefix+'r0',lookup(0),123)
-    r1=ref(p,prefix+'r1',lookup(1),123)
-    return ref(p,prefix+'radius',f'{r0}+({r1}-{r0})*{f}',123)
+    norm=ref(p,prefix+'norm',f'{a}*{n}/180')
+    pos=ref(p,prefix+'pos',f'clamp(abs(({norm}+1)%2-1)*{samples},0,{samples})')
+    def half(variant):
+        lines=[]
+        for i in range(samples):
+            ms=[];bs=[]
+            for k,rows in profiles.items():
+                y0,y1=rows[variant][i:i+2]
+                slope=y1-y0
+                ms.append((k,slope));bs.append((k,y0-slope*i))
+            lines.append((i,f'(({table(n,ms)})*{pos}+({table(n,bs)}))'))
+        # Keep the source expressions bounded without sacrificing any sample.
+        # The block limit is a generator detail, not a time quantization.
+        blocks=[]
+        for j in range(0,len(lines),16):
+            block=ref(p,prefix+f'profile{variant}block{j//16}',table(pos,lines[j:j+16]),123)
+            blocks.append((j,block))
+        return table(pos,blocks)
+    return ref(p,prefix+'radius',f'{norm}<=1?{half(0)}:{half(1)}',123)
 
 w=ET.Element('WatchFace',width='480',height='480',clipShape='CIRCLE')
 N(w,'Metadata',key='CLOCK_TYPE',value='ANALOG')
@@ -164,7 +169,7 @@ progress=ref(mathg,'progress','[CONFIGURATION.motion]=="still"?1:clamp(([MINUTE]
 frame=ref(mathg,'frame',f'clamp(floor({progress}*{steps}+.5),0,{steps})',steps)
 t=ref(mathg,'contourPhase',f'{frame}/{steps}.0',1)
 ease=ref(mathg,'contourEase',f'{t}*{t}*(3-2*{t})',1)
-relative=ref(mathg,'sparkBearing',f'abs(({second}-{hour}+900)%360-180)',169.6875)
+relative=ref(mathg,'sparkBearing',f'abs(({elapsed}*(6-1/120.0)-{hour0}+900)%360-180)',169.6875)
 amount=ref(mathg,'lobeAmount',f'{prev}+({n}-{prev})*{ease}',10)
 adjacent=ref(mathg,'adjacent',f'{n}>1?1:0',1)
 old_angle=ref(mathg,'oldAngle',f'{adjacent}>0?clamp({relative}*{amount}/{prev},0,180):{relative}',169.6875)
@@ -172,10 +177,10 @@ new_angle=ref(mathg,'newAngle',f'{adjacent}>0?clamp({relative}*{amount}/{n},0,18
 r_old=radius(mathg,'old',prev,old_angle)
 r_new=radius(mathg,'new',n,new_angle)
 # The original adjacent-lobe overshoot and noon contraction.
-edge=ref(mathg,'edge',f'{r_old}+({r_new}-{r_old})*{ease}+({adjacent}>0?sin({t}*3.14159265359)*sin({t}*8.79645943005)*3*{relative}/180:-sin({ease}*3.14159265359)*9*(1-cos({relative}*{DEG}))/2)',123)
+edge=ref(mathg,'edge',f'{r_old}*(1-{ease})+{r_new}*{ease}+({adjacent}>0?sin({t}*3.14159265359)*sin({t}*8.79645943005)*3*{relative}/180:-sin({ease}*3.14159265359)*9*(1-cos({relative}*{DEG}))/2)',123)
 edge_ramp=smooth(mathg,'edgeInset',edge,123,160)
 spark_r=ref(mathg,'sparkRadius',f'{edge}+9*(1-{edge_ramp})',132)
-separation=ref(mathg,'separation',f'abs(({second}-{minute}+900)%360-180)*{DEG}*{spark_r}',90)
+separation=ref(mathg,'separation',f'abs(({elapsed}*5.9-{minute0}+900)%360-180)*{DEG}*{spark_r}',90)
 spark_size=smooth(mathg,'sparkScale',separation,6,29)
 def ticks(parent,ambient):
     g=G(parent,'HourMarkers',alpha=184 if ambient else 255)

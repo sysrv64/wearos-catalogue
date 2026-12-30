@@ -7,7 +7,7 @@ const clamp = (x, a, b) => Math.min(b, Math.max(a, x));
 const rad = x => x * Math.PI / 180;
 function evaluate(expr, battery, second) {
   if (!programs.has(expr)) {
-    const js = expr.replaceAll('[BATTERY_PERCENT]', 'battery').replaceAll('[SECOND_MILLISECOND]', 'second');
+    const js = expr.replaceAll('[BATTERY_PERCENT]', 'battery').replaceAll('[SECOND_MILLISECOND]', 'second').replaceAll('[SECOND]', 'floor(second)');
     // Only audited offline model grammar; no arbitrary source execution.
     if (/[^a-zA-Z0-9_\.\+\-\*\/\(\)\s<>=&|?:!,]/.test(js) ||
         /[a-zA-Z_]+/g[Symbol.match](js)?.some(x => !['battery','second','floor','clamp','sin','rad'].includes(x)))

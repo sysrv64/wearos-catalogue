@@ -591,8 +591,6 @@
         <Ellipse x="234.5" y="216.5" width="11.0" height="11.0">
           <Fill color="#191815" />
         </Ellipse>
-      </PartDraw>
-      <PartDraw x="0" y="0" width="480" height="480">
         <Ellipse x="234.5" y="252.5" width="11.0" height="11.0">
           <Fill color="#191815" />
         </Ellipse>
@@ -1120,8 +1118,6 @@
         <Ellipse x="235.2" y="217.2" width="9.6" height="9.6">
           <Fill color="#D5D1C2" />
         </Ellipse>
-      </PartDraw>
-      <PartDraw x="0" y="0" width="480" height="480">
         <Ellipse x="235.2" y="253.2" width="9.6" height="9.6">
           <Fill color="#D5D1C2" />
         </Ellipse>

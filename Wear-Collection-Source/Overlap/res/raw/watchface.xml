@@ -598,8 +598,6 @@
           <Line startX="240" startY="9" endX="240" endY="29">
             <Stroke color="#000000" thickness="7" cap="ROUND" />
           </Line>
-        </PartDraw>
-        <PartDraw x="0" y="0" width="480" height="480">
           <Line startX="240" startY="9" endX="240" endY="29">
             <Stroke color="#FBFCFF" thickness="4.4" cap="ROUND" />
           </Line>

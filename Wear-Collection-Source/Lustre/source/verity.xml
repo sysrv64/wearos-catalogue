@@ -11,8 +11,11 @@
   <Scenario id="fold-boundary" mode="ACTIVE" time="03:05:00">
     <Visible select="//Group[@name='activeFan0_0']" count="1"/>
     <Visible select="//Group[@name='activeFan0_1']" count="1"/>
-    <Attribute select="//Group[@name='activeFan0_0']" target="alpha" equals="127.5" epsilon="0.01"/>
-    <Attribute select="//Group[@name='activeFan0_1']" target="alpha" equals="127.5" epsilon="0.01"/>
+    <!-- Host attributes are declarative targets, not device animation samples.
+         At the boundary, the previous target is 127.5 on each fan; native
+         interpolation heads toward the analytic sample one second ahead. -->
+    <Attribute select="//Group[@name='activeFan0_0']" target="alpha" equals="120.4199055" epsilon="0.01"/>
+    <Attribute select="//Group[@name='activeFan0_1']" target="alpha" equals="134.5800945" epsilon="0.01"/>
     <Attribute select="//Group[@name='activeHour']" target="angle" equals="92.5"/>
     <Attribute select="//Group[@name='activeMinute']" target="angle" equals="30"/>
     <Attribute select="//Group[@name='activeSeconds']" target="angle" equals="0"/>

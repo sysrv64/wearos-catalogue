@@ -45,6 +45,7 @@ def build(stage):
     shutil.copytree(ROOT / "source", stage / "source", ignore=shutil.ignore_patterns("__pycache__", "*.pyc"))
     (stage.parent / "tools").mkdir()
     shutil.copy2(ROOT.parent / "tools/normalize_wff.py", stage.parent / "tools/normalize_wff.py")
+    shutil.copy2(ROOT.parent / "tools/batch_static_draws.py", stage.parent / "tools/batch_static_draws.py")
     if ROOT.name == "Loupe":
         env = dict(os.environ, SOURCE_DATE_EPOCH="1798440940")
         execute(sys.executable, stage / "source/fonts.py", stage, env=env)

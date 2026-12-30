@@ -21,7 +21,11 @@ DAYS=[str(i) for i in range(1,32)]
 TRACK=180; CAP=FONT['H'][1][3]; K=16.3/CAP; BASE=85+16.3/2
 FRAMES=31; ART_SIZE=480; SPLIT=208; BOTTOM=480-SPLIT
 SWEPT='(([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))'
-INDEX=f'round(floor(clamp({SWEPT}/2,0,30)))'
+# Glass samples are fully opaque RGB frames every two seconds. On the
+# descending half, choose the lower cell at an exact even-second boundary and
+# blend its upper sample at alpha 255. That is visually identical to choosing
+# the upper cell at alpha 0, but keeps the frame dispatch integer-second-only.
+INDEX='round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))'
 FRACTION=f'clamp(({SWEPT})/2-({INDEX}),0,1)'
 DYN=('[HOUR_0_23]','[MINUTE]')
 def fmt(v):

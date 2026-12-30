@@ -10,6 +10,7 @@ from pathlib import Path
 import sys as _wff_sys
 _wff_sys.path.insert(0,str(Path(__file__).resolve().parents[2]/"tools"))
 from normalize_wff import normalize_tree
+from batch_static_draws import batch_static_draws
 import argparse, hashlib, json, math, os, re, shutil, subprocess, tempfile
 import xml.etree.ElementTree as ET
 from PIL import Image
@@ -239,7 +240,7 @@ def build_xml(path):
    ambient_variant(g,aod);N(g,'Localization',locales='en_US',calendar='GREGORIAN')
    dial(g,cs,aod)
  provider(scene)
- normalize_tree(w);ET.indent(w);path.parent.mkdir(parents=True,exist_ok=True);ET.ElementTree(w).write(path,encoding='utf-8',xml_declaration=False)
+ normalize_tree(w);batch_static_draws(w);ET.indent(w);path.parent.mkdir(parents=True,exist_ok=True);ET.ElementTree(w).write(path,encoding='utf-8',xml_declaration=False)
 def main():
  p=argparse.ArgumentParser();p.add_argument('--assets',type=Path);p.add_argument('--xml',type=Path);a=p.parse_args()
  if a.assets:gen_assets(a.assets)

@@ -5,6 +5,7 @@ from pathlib import Path
 import sys as _wff_sys
 _wff_sys.path.insert(0,str(Path(__file__).resolve().parents[2]/"tools"))
 from normalize_wff import normalize_tree
+from batch_static_draws import batch_static_draws
 import math,json,sys,subprocess,copy
 from collections import defaultdict
 import xml.etree.ElementTree as ET
@@ -375,6 +376,6 @@ for typ in ['SHORT_TEXT','RANGED_VALUE','MONOCHROMATIC_IMAGE','EMPTY']:
  image(c,'[COMPLICATION.MONOCHROMATIC_IMAGE]',9,3,18,18,'#F0F4FF')
  expr='[COMPLICATION.TEXT]' if typ=='SHORT_TEXT' else 'textLength([COMPLICATION.TEXT])>0 ? [COMPLICATION.TEXT] : numberFormat("0.##",[COMPLICATION.RANGED_VALUE_VALUE])'
  text(c,30,0,77,24,12,'#F0F4FF',expr,'system')
-normalize_tree(W);ET.indent(W);(P/'res/raw/watchface.xml').write_text(ET.tostring(W,encoding='unicode'))
+normalize_tree(W);batch_static_draws(W);ET.indent(W);(P/'res/raw/watchface.xml').write_text(ET.tostring(W,encoding='unicode'))
 from xml.sax.saxutils import escape
 (P/'res/values/strings.xml').write_text('<resources><string name="app_name">Loupe</string>'+''.join(f'<string name="{k}">{escape(v)}</string>' for k,v in names.items())+'</resources>')

@@ -46,37 +46,37 @@
             </PartDraw>
             <Condition>
               <Expressions>
-                <Expression name="v0">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 0</Expression>
-                <Expression name="v1">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 1</Expression>
-                <Expression name="v2">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 2</Expression>
-                <Expression name="v3">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 3</Expression>
-                <Expression name="v4">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 4</Expression>
-                <Expression name="v5">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 5</Expression>
-                <Expression name="v6">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 6</Expression>
-                <Expression name="v7">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 7</Expression>
-                <Expression name="v8">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 8</Expression>
-                <Expression name="v9">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 9</Expression>
-                <Expression name="v10">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 10</Expression>
-                <Expression name="v11">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 11</Expression>
-                <Expression name="v12">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 12</Expression>
-                <Expression name="v13">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 13</Expression>
-                <Expression name="v14">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 14</Expression>
-                <Expression name="v15">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 15</Expression>
-                <Expression name="v16">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 16</Expression>
-                <Expression name="v17">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 17</Expression>
-                <Expression name="v18">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 18</Expression>
-                <Expression name="v19">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 19</Expression>
-                <Expression name="v20">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 20</Expression>
-                <Expression name="v21">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 21</Expression>
-                <Expression name="v22">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 22</Expression>
-                <Expression name="v23">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 23</Expression>
-                <Expression name="v24">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 24</Expression>
-                <Expression name="v25">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 25</Expression>
-                <Expression name="v26">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 26</Expression>
-                <Expression name="v27">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 27</Expression>
-                <Expression name="v28">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 28</Expression>
-                <Expression name="v29">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 29</Expression>
-                <Expression name="v30">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 30</Expression>
+                <Expression name="v0">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 0</Expression>
+                <Expression name="v1">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 1</Expression>
+                <Expression name="v2">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 2</Expression>
+                <Expression name="v3">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 3</Expression>
+                <Expression name="v4">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 4</Expression>
+                <Expression name="v5">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 5</Expression>
+                <Expression name="v6">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 6</Expression>
+                <Expression name="v7">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 7</Expression>
+                <Expression name="v8">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 8</Expression>
+                <Expression name="v9">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 9</Expression>
+                <Expression name="v10">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 10</Expression>
+                <Expression name="v11">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 11</Expression>
+                <Expression name="v12">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 12</Expression>
+                <Expression name="v13">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 13</Expression>
+                <Expression name="v14">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 14</Expression>
+                <Expression name="v15">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 15</Expression>
+                <Expression name="v16">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 16</Expression>
+                <Expression name="v17">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 17</Expression>
+                <Expression name="v18">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 18</Expression>
+                <Expression name="v19">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 19</Expression>
+                <Expression name="v20">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 20</Expression>
+                <Expression name="v21">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 21</Expression>
+                <Expression name="v22">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 22</Expression>
+                <Expression name="v23">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 23</Expression>
+                <Expression name="v24">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 24</Expression>
+                <Expression name="v25">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 25</Expression>
+                <Expression name="v26">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 26</Expression>
+                <Expression name="v27">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 27</Expression>
+                <Expression name="v28">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 28</Expression>
+                <Expression name="v29">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 29</Expression>
+                <Expression name="v30">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 30</Expression>
               </Expressions>
               <Compare expression="v0">
                 <Group name="NormalizedBranch_0002" x="0" y="0" width="480" height="480">
@@ -85,7 +85,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_01" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -96,7 +96,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_02" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -107,7 +107,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_03" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -118,7 +118,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_04" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -129,7 +129,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_05" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -140,7 +140,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_06" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -151,7 +151,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_07" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -162,7 +162,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_08" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -173,7 +173,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_09" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -184,7 +184,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_10" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -195,7 +195,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_11" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -206,7 +206,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_12" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -217,7 +217,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_13" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -228,7 +228,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_14" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -239,7 +239,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_15" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -250,7 +250,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_16" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -261,7 +261,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_17" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -272,7 +272,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_18" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -283,7 +283,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_19" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -294,7 +294,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_20" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -305,7 +305,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_21" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -316,7 +316,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_22" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -327,7 +327,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_23" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -338,7 +338,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_24" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -349,7 +349,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_25" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -360,7 +360,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_26" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -371,7 +371,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_27" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -382,7 +382,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_28" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -393,7 +393,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_29" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -404,7 +404,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_30" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -433,37 +433,37 @@
             </PartDraw>
             <Condition>
               <Expressions>
-                <Expression name="v0">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 0</Expression>
-                <Expression name="v1">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 1</Expression>
-                <Expression name="v2">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 2</Expression>
-                <Expression name="v3">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 3</Expression>
-                <Expression name="v4">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 4</Expression>
-                <Expression name="v5">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 5</Expression>
-                <Expression name="v6">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 6</Expression>
-                <Expression name="v7">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 7</Expression>
-                <Expression name="v8">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 8</Expression>
-                <Expression name="v9">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 9</Expression>
-                <Expression name="v10">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 10</Expression>
-                <Expression name="v11">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 11</Expression>
-                <Expression name="v12">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 12</Expression>
-                <Expression name="v13">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 13</Expression>
-                <Expression name="v14">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 14</Expression>
-                <Expression name="v15">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 15</Expression>
-                <Expression name="v16">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 16</Expression>
-                <Expression name="v17">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 17</Expression>
-                <Expression name="v18">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 18</Expression>
-                <Expression name="v19">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 19</Expression>
-                <Expression name="v20">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 20</Expression>
-                <Expression name="v21">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 21</Expression>
-                <Expression name="v22">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 22</Expression>
-                <Expression name="v23">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 23</Expression>
-                <Expression name="v24">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 24</Expression>
-                <Expression name="v25">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 25</Expression>
-                <Expression name="v26">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 26</Expression>
-                <Expression name="v27">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 27</Expression>
-                <Expression name="v28">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 28</Expression>
-                <Expression name="v29">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 29</Expression>
-                <Expression name="v30">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 30</Expression>
+                <Expression name="v0">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 0</Expression>
+                <Expression name="v1">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 1</Expression>
+                <Expression name="v2">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 2</Expression>
+                <Expression name="v3">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 3</Expression>
+                <Expression name="v4">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 4</Expression>
+                <Expression name="v5">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 5</Expression>
+                <Expression name="v6">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 6</Expression>
+                <Expression name="v7">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 7</Expression>
+                <Expression name="v8">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 8</Expression>
+                <Expression name="v9">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 9</Expression>
+                <Expression name="v10">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 10</Expression>
+                <Expression name="v11">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 11</Expression>
+                <Expression name="v12">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 12</Expression>
+                <Expression name="v13">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 13</Expression>
+                <Expression name="v14">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 14</Expression>
+                <Expression name="v15">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 15</Expression>
+                <Expression name="v16">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 16</Expression>
+                <Expression name="v17">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 17</Expression>
+                <Expression name="v18">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 18</Expression>
+                <Expression name="v19">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 19</Expression>
+                <Expression name="v20">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 20</Expression>
+                <Expression name="v21">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 21</Expression>
+                <Expression name="v22">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 22</Expression>
+                <Expression name="v23">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 23</Expression>
+                <Expression name="v24">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 24</Expression>
+                <Expression name="v25">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 25</Expression>
+                <Expression name="v26">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 26</Expression>
+                <Expression name="v27">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 27</Expression>
+                <Expression name="v28">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 28</Expression>
+                <Expression name="v29">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 29</Expression>
+                <Expression name="v30">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 30</Expression>
               </Expressions>
               <Compare expression="v0">
                 <Group name="NormalizedBranch_0033" x="0" y="0" width="480" height="480">
@@ -472,7 +472,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_ember_01" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -483,7 +483,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_ember_02" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -494,7 +494,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_ember_03" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -505,7 +505,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_ember_04" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -516,7 +516,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_ember_05" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -527,7 +527,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_ember_06" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -538,7 +538,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_ember_07" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -549,7 +549,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_ember_08" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -560,7 +560,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_ember_09" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -571,7 +571,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_ember_10" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -582,7 +582,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_ember_11" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -593,7 +593,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_ember_12" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -604,7 +604,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_ember_13" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -615,7 +615,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_ember_14" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -626,7 +626,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_ember_15" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -637,7 +637,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_ember_16" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -648,7 +648,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_ember_17" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -659,7 +659,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_ember_18" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -670,7 +670,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_ember_19" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -681,7 +681,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_ember_20" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -692,7 +692,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_ember_21" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -703,7 +703,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_ember_22" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -714,7 +714,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_ember_23" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -725,7 +725,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_ember_24" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -736,7 +736,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_ember_25" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -747,7 +747,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_ember_26" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -758,7 +758,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_ember_27" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -769,7 +769,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_ember_28" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -780,7 +780,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_ember_29" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -791,7 +791,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_ember_30" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -820,37 +820,37 @@
             </PartDraw>
             <Condition>
               <Expressions>
-                <Expression name="v0">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 0</Expression>
-                <Expression name="v1">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 1</Expression>
-                <Expression name="v2">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 2</Expression>
-                <Expression name="v3">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 3</Expression>
-                <Expression name="v4">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 4</Expression>
-                <Expression name="v5">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 5</Expression>
-                <Expression name="v6">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 6</Expression>
-                <Expression name="v7">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 7</Expression>
-                <Expression name="v8">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 8</Expression>
-                <Expression name="v9">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 9</Expression>
-                <Expression name="v10">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 10</Expression>
-                <Expression name="v11">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 11</Expression>
-                <Expression name="v12">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 12</Expression>
-                <Expression name="v13">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 13</Expression>
-                <Expression name="v14">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 14</Expression>
-                <Expression name="v15">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 15</Expression>
-                <Expression name="v16">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 16</Expression>
-                <Expression name="v17">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 17</Expression>
-                <Expression name="v18">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 18</Expression>
-                <Expression name="v19">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 19</Expression>
-                <Expression name="v20">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 20</Expression>
-                <Expression name="v21">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 21</Expression>
-                <Expression name="v22">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 22</Expression>
-                <Expression name="v23">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 23</Expression>
-                <Expression name="v24">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 24</Expression>
-                <Expression name="v25">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 25</Expression>
-                <Expression name="v26">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 26</Expression>
-                <Expression name="v27">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 27</Expression>
-                <Expression name="v28">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 28</Expression>
-                <Expression name="v29">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 29</Expression>
-                <Expression name="v30">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 30</Expression>
+                <Expression name="v0">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 0</Expression>
+                <Expression name="v1">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 1</Expression>
+                <Expression name="v2">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 2</Expression>
+                <Expression name="v3">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 3</Expression>
+                <Expression name="v4">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 4</Expression>
+                <Expression name="v5">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 5</Expression>
+                <Expression name="v6">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 6</Expression>
+                <Expression name="v7">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 7</Expression>
+                <Expression name="v8">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 8</Expression>
+                <Expression name="v9">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 9</Expression>
+                <Expression name="v10">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 10</Expression>
+                <Expression name="v11">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 11</Expression>
+                <Expression name="v12">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 12</Expression>
+                <Expression name="v13">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 13</Expression>
+                <Expression name="v14">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 14</Expression>
+                <Expression name="v15">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 15</Expression>
+                <Expression name="v16">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 16</Expression>
+                <Expression name="v17">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 17</Expression>
+                <Expression name="v18">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 18</Expression>
+                <Expression name="v19">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 19</Expression>
+                <Expression name="v20">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 20</Expression>
+                <Expression name="v21">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 21</Expression>
+                <Expression name="v22">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 22</Expression>
+                <Expression name="v23">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 23</Expression>
+                <Expression name="v24">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 24</Expression>
+                <Expression name="v25">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 25</Expression>
+                <Expression name="v26">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 26</Expression>
+                <Expression name="v27">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 27</Expression>
+                <Expression name="v28">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 28</Expression>
+                <Expression name="v29">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 29</Expression>
+                <Expression name="v30">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 30</Expression>
               </Expressions>
               <Compare expression="v0">
                 <Group name="NormalizedBranch_0064" x="0" y="0" width="480" height="480">
@@ -859,7 +859,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_glacier_01" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -870,7 +870,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_glacier_02" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -881,7 +881,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_glacier_03" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -892,7 +892,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_glacier_04" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -903,7 +903,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_glacier_05" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -914,7 +914,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_glacier_06" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -925,7 +925,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_glacier_07" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -936,7 +936,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_glacier_08" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -947,7 +947,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_glacier_09" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -958,7 +958,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_glacier_10" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -969,7 +969,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_glacier_11" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -980,7 +980,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_glacier_12" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -991,7 +991,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_glacier_13" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -1002,7 +1002,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_glacier_14" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -1013,7 +1013,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_glacier_15" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -1024,7 +1024,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_glacier_16" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -1035,7 +1035,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_glacier_17" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -1046,7 +1046,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_glacier_18" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -1057,7 +1057,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_glacier_19" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -1068,7 +1068,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_glacier_20" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -1079,7 +1079,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_glacier_21" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -1090,7 +1090,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_glacier_22" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -1101,7 +1101,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_glacier_23" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -1112,7 +1112,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_glacier_24" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -1123,7 +1123,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_glacier_25" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -1134,7 +1134,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_glacier_26" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -1145,7 +1145,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_glacier_27" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -1156,7 +1156,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_glacier_28" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -1167,7 +1167,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_glacier_29" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -1178,7 +1178,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_glacier_30" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                   </PartImage>
                 </Group>
               </Compare>
@@ -1210,37 +1210,37 @@
             </PartDraw>
             <Condition>
               <Expressions>
-                <Expression name="v0">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 0</Expression>
-                <Expression name="v1">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 1</Expression>
-                <Expression name="v2">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 2</Expression>
-                <Expression name="v3">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 3</Expression>
-                <Expression name="v4">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 4</Expression>
-                <Expression name="v5">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 5</Expression>
-                <Expression name="v6">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 6</Expression>
-                <Expression name="v7">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 7</Expression>
-                <Expression name="v8">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 8</Expression>
-                <Expression name="v9">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 9</Expression>
-                <Expression name="v10">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 10</Expression>
-                <Expression name="v11">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 11</Expression>
-                <Expression name="v12">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 12</Expression>
-                <Expression name="v13">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 13</Expression>
-                <Expression name="v14">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 14</Expression>
-                <Expression name="v15">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 15</Expression>
-                <Expression name="v16">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 16</Expression>
-                <Expression name="v17">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 17</Expression>
-                <Expression name="v18">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 18</Expression>
-                <Expression name="v19">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 19</Expression>
-                <Expression name="v20">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 20</Expression>
-                <Expression name="v21">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 21</Expression>
-                <Expression name="v22">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 22</Expression>
-                <Expression name="v23">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 23</Expression>
-                <Expression name="v24">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 24</Expression>
-                <Expression name="v25">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 25</Expression>
-                <Expression name="v26">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 26</Expression>
-                <Expression name="v27">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 27</Expression>
-                <Expression name="v28">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 28</Expression>
-                <Expression name="v29">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 29</Expression>
-                <Expression name="v30">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 30</Expression>
+                <Expression name="v0">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 0</Expression>
+                <Expression name="v1">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 1</Expression>
+                <Expression name="v2">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 2</Expression>
+                <Expression name="v3">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 3</Expression>
+                <Expression name="v4">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 4</Expression>
+                <Expression name="v5">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 5</Expression>
+                <Expression name="v6">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 6</Expression>
+                <Expression name="v7">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 7</Expression>
+                <Expression name="v8">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 8</Expression>
+                <Expression name="v9">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 9</Expression>
+                <Expression name="v10">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 10</Expression>
+                <Expression name="v11">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 11</Expression>
+                <Expression name="v12">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 12</Expression>
+                <Expression name="v13">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 13</Expression>
+                <Expression name="v14">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 14</Expression>
+                <Expression name="v15">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 15</Expression>
+                <Expression name="v16">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 16</Expression>
+                <Expression name="v17">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 17</Expression>
+                <Expression name="v18">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 18</Expression>
+                <Expression name="v19">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 19</Expression>
+                <Expression name="v20">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 20</Expression>
+                <Expression name="v21">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 21</Expression>
+                <Expression name="v22">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 22</Expression>
+                <Expression name="v23">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 23</Expression>
+                <Expression name="v24">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 24</Expression>
+                <Expression name="v25">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 25</Expression>
+                <Expression name="v26">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 26</Expression>
+                <Expression name="v27">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 27</Expression>
+                <Expression name="v28">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 28</Expression>
+                <Expression name="v29">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 29</Expression>
+                <Expression name="v30">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 30</Expression>
               </Expressions>
               <Compare expression="v0">
                 <Group name="NormalizedBranch_0002_lagoon" x="0" y="0" width="480" height="480">
@@ -1252,7 +1252,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_01" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="55" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -1269,7 +1269,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_02" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="55" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -1286,7 +1286,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_03" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="55" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -1303,7 +1303,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_04" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="55" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -1320,7 +1320,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_05" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="55" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -1337,7 +1337,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_06" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="55" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -1354,7 +1354,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_07" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="55" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -1371,7 +1371,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_08" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="55" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -1388,7 +1388,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_09" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="55" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -1405,7 +1405,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_10" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="55" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -1422,7 +1422,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_11" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="55" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -1439,7 +1439,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_12" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="55" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -1456,7 +1456,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_13" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="55" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -1473,7 +1473,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_14" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="55" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -1490,7 +1490,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_15" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="55" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -1507,7 +1507,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_16" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="55" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -1524,7 +1524,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_17" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="55" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -1541,7 +1541,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_18" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="55" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -1558,7 +1558,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_19" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="55" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -1575,7 +1575,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_20" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="55" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -1592,7 +1592,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_21" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="55" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -1609,7 +1609,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_22" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="55" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -1626,7 +1626,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_23" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="55" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -1643,7 +1643,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_24" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="55" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -1660,7 +1660,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_25" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="55" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -1677,7 +1677,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_26" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="55" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -1694,7 +1694,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_27" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="55" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -1711,7 +1711,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_28" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="55" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -1728,7 +1728,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_29" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="55" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -1745,7 +1745,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_30" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="55" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -1783,37 +1783,37 @@
             </PartDraw>
             <Condition>
               <Expressions>
-                <Expression name="v0">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 0</Expression>
-                <Expression name="v1">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 1</Expression>
-                <Expression name="v2">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 2</Expression>
-                <Expression name="v3">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 3</Expression>
-                <Expression name="v4">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 4</Expression>
-                <Expression name="v5">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 5</Expression>
-                <Expression name="v6">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 6</Expression>
-                <Expression name="v7">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 7</Expression>
-                <Expression name="v8">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 8</Expression>
-                <Expression name="v9">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 9</Expression>
-                <Expression name="v10">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 10</Expression>
-                <Expression name="v11">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 11</Expression>
-                <Expression name="v12">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 12</Expression>
-                <Expression name="v13">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 13</Expression>
-                <Expression name="v14">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 14</Expression>
-                <Expression name="v15">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 15</Expression>
-                <Expression name="v16">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 16</Expression>
-                <Expression name="v17">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 17</Expression>
-                <Expression name="v18">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 18</Expression>
-                <Expression name="v19">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 19</Expression>
-                <Expression name="v20">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 20</Expression>
-                <Expression name="v21">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 21</Expression>
-                <Expression name="v22">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 22</Expression>
-                <Expression name="v23">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 23</Expression>
-                <Expression name="v24">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 24</Expression>
-                <Expression name="v25">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 25</Expression>
-                <Expression name="v26">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 26</Expression>
-                <Expression name="v27">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 27</Expression>
-                <Expression name="v28">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 28</Expression>
-                <Expression name="v29">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 29</Expression>
-                <Expression name="v30">(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))) == 30</Expression>
+                <Expression name="v0">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 0</Expression>
+                <Expression name="v1">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 1</Expression>
+                <Expression name="v2">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 2</Expression>
+                <Expression name="v3">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 3</Expression>
+                <Expression name="v4">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 4</Expression>
+                <Expression name="v5">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 5</Expression>
+                <Expression name="v6">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 6</Expression>
+                <Expression name="v7">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 7</Expression>
+                <Expression name="v8">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 8</Expression>
+                <Expression name="v9">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 9</Expression>
+                <Expression name="v10">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 10</Expression>
+                <Expression name="v11">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 11</Expression>
+                <Expression name="v12">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 12</Expression>
+                <Expression name="v13">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 13</Expression>
+                <Expression name="v14">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 14</Expression>
+                <Expression name="v15">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 15</Expression>
+                <Expression name="v16">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 16</Expression>
+                <Expression name="v17">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 17</Expression>
+                <Expression name="v18">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 18</Expression>
+                <Expression name="v19">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 19</Expression>
+                <Expression name="v20">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 20</Expression>
+                <Expression name="v21">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 21</Expression>
+                <Expression name="v22">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 22</Expression>
+                <Expression name="v23">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 23</Expression>
+                <Expression name="v24">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 24</Expression>
+                <Expression name="v25">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 25</Expression>
+                <Expression name="v26">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 26</Expression>
+                <Expression name="v27">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 27</Expression>
+                <Expression name="v28">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 28</Expression>
+                <Expression name="v29">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 29</Expression>
+                <Expression name="v30">(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))) == 30</Expression>
               </Expressions>
               <Compare expression="v0">
                 <Group name="NormalizedBranch_0002_amethyst" x="0" y="0" width="480" height="480">
@@ -1825,7 +1825,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_01" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="315" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -1842,7 +1842,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_02" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="315" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -1859,7 +1859,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_03" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="315" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -1876,7 +1876,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_04" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="315" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -1893,7 +1893,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_05" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="315" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -1910,7 +1910,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_06" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="315" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -1927,7 +1927,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_07" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="315" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -1944,7 +1944,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_08" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="315" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -1961,7 +1961,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_09" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="315" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -1978,7 +1978,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_10" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="315" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -1995,7 +1995,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_11" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="315" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -2012,7 +2012,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_12" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="315" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -2029,7 +2029,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_13" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="315" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -2046,7 +2046,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_14" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="315" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -2063,7 +2063,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_15" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="315" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -2080,7 +2080,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_16" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="315" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -2097,7 +2097,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_17" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="315" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -2114,7 +2114,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_18" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="315" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -2131,7 +2131,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_19" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="315" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -2148,7 +2148,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_20" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="315" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -2165,7 +2165,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_21" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="315" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -2182,7 +2182,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_22" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="315" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -2199,7 +2199,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_23" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="315" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -2216,7 +2216,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_24" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="315" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -2233,7 +2233,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_25" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="315" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -2250,7 +2250,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_26" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="315" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -2267,7 +2267,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_27" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="315" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -2284,7 +2284,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_28" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="315" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -2301,7 +2301,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_29" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="315" saturate="1" brightness="1" />
                     </ImageFilters>
@@ -2318,7 +2318,7 @@
                   </PartImage>
                   <PartImage x="0" y="208" width="480" height="272" alpha="255">
                     <Image resource="glass_prism_30" />
-                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor(clamp((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND]))/2,0,30)))),0,1))" />
+                    <Transform target="alpha" value="round(255*clamp(((([MINUTE]%2 == 0) ? [SECOND_MILLISECOND] : (60-[SECOND_MILLISECOND])))/2-(round(floor((([MINUTE]%2 == 0) ? [SECOND] : (59-[SECOND]))/2))),0,1))" />
                     <ImageFilters>
                       <HsbFilter hueRotate="315" saturate="1" brightness="1" />
                     </ImageFilters>

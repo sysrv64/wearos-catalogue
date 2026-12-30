@@ -20,7 +20,7 @@ function state(f){
  const t=((f.time%86400)+86400)%86400;
  const h=Math.floor(t/3600)%24,m=Math.floor(t/60)%60,sec=t%60;
  const ds=new Date(f.date??'2026-12-28T00:00:00Z');
- const s={HOUR_0_23:h,MINUTE:m,SECOND_MILLISECOND:sec,DAY:ds.getUTCDate(),MONTH:ds.getUTCMonth()+1,
+ const s={HOUR_0_23:h,MINUTE:m,SECOND:Math.floor(sec),SECOND_MILLISECOND:sec,DAY:ds.getUTCDate(),MONTH:ds.getUTCMonth()+1,
  DAY_OF_WEEK:ds.getUTCDay()+1,
  'COMPLICATION.MONOCHROMATIC_IMAGE':'','COMPLICATION.MONOCHROMATIC_IMAGE_AMBIENT':'','COMPLICATION.TITLE':f.providerTitle??'',
  'COMPLICATION.TEXT':f.providerText??'','COMPLICATION.RANGED_VALUE_MAX':100,'COMPLICATION.RANGED_VALUE_MIN':0,'COMPLICATION.RANGED_VALUE_VALUE':84};

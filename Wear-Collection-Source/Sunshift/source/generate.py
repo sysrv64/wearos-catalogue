@@ -2,6 +2,7 @@ from pathlib import Path
 import sys as _wff_sys
 _wff_sys.path.insert(0,str(Path(__file__).resolve().parents[2]/"tools"))
 from normalize_wff import normalize_tree
+from batch_static_draws import batch_static_draws
 import math, json, shutil, sys
 import xml.etree.ElementTree as ET
 from PIL import Image, ImageDraw, ImageFont
@@ -202,9 +203,9 @@ def data_slot(scene,x,y,width,height):
   text(c,height+4,0,width-height-10,height,18,'#F1F6FC','%s',[value],family='SYNC_TO_DEVICE')
 
 data_slot(sc,184,4,112,26)
-normalize_tree(w);ET.indent(w);S.write_text(ET.tostring(w,encoding='unicode'))
+normalize_tree(w);batch_static_draws(w);ET.indent(w);S.write_text(ET.tostring(w,encoding='unicode'))
 if ghost:
- config.clear();w.remove(config);normalize_tree(w);ET.indent(w);S.write_text(ET.tostring(w,encoding='unicode'))
+ config.clear();w.remove(config);normalize_tree(w);batch_static_draws(w);ET.indent(w);S.write_text(ET.tostring(w,encoding='unicode'))
 else:
  (P/'res/values/strings.xml').write_text('<resources><string name="app_name">Sunshift</string><string name="palette">Palette</string><string name="dark">Midnight blue</string><string name="light">Ice</string><string name="graphite">Graphite</string><string name="sandstone">Sandstone</string><string name="orientation">Dial orientation</string><string name="south">North at bottom</string><string name="north">North at top</string><string name="seconds">Seconds hand</string><string name="seconds_on">Show seconds</string><string name="seconds_off">Hide seconds</string><string name="solar_readouts">Solar readouts</string><string name="readouts_on">Show altitude and sunset</string><string name="readouts_off">Hide altitude and sunset</string><string name="optional_data">Optional data</string></resources>')
 # Re-render the exact WFF layers at 960px, and picker proofs at 480px.

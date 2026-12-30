@@ -230,10 +230,12 @@ def minute_tip(g,a,ambient,ink):
     def tip_layer(p,expr,dist,tag,alpha_value=None):
         gg=group(p,tag)
         if alpha_value:transform(gg,"alpha",alpha_value)
+        # Both coordinates only depend on the current motion phase, not the
+        # selected numeral or palette. Translate this common native group once.
+        transform(gg,"x",f"(240.0 + ({dist}) * sin(rad({a})) - {MINUTE_W/2})")
+        transform(gg,"y",f"(240.0 - ({dist}) * cos(rad({a})) - {MINUTE_H/2})")
         def build(q,m):
-            tx=f"(240.0 + ({dist}) * sin(rad({a})) - {MINUTE_W/2})"
-            ty=f"(240.0 - ({dist}) * cos(rad({a})) - {MINUTE_H/2})"
-            image(q,f"minute_{m:02d}",int(240-MINUTE_W/2),int(49-MINUTE_H/2),ink,tx=tx,ty=ty)
+            image(q,f"minute_{m:02d}",0,0,ink)
         choose(gg,expr,range(60),build,name=tag)
     if ambient:tip_layer(g,M,"191.0","minute_live")
     else:

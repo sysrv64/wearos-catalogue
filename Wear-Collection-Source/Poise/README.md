@@ -22,8 +22,11 @@ equations, and uses independent native color roles. There are no frame atlases,
 static clock screenshots or runtime program dependencies on the watch.
 
 The active master axis is sampled at quarter-master intervals and ambient
-at half-master intervals. The closest filled area is selected, then each row
-width receives a small compensation so ideal filled vector area equals the
+at half-master intervals. The closest filled area is selected with a balanced decision tree. Its index
+and actual area are selected directly from the same thresholds, rather than
+expanding the index lookup a second time for every possible area. The width
+compensation cancels its common unit algebraically, preserving the original
+target ink area. Then each row width receives a small compensation so ideal filled vector area equals the
 source's target exactly. At 30 seconds both rows still have equal prescribed
 height. The original vector outlines and front/echo stroke curves are preserved
 in the generated font; minor width differences and antialiasing are expected.
@@ -48,12 +51,16 @@ python3 generate-assets.py
 python3 generate-assets.py --verify-only
 node source/concept/test.cjs
 node source/concept/native-test.cjs
+node source/concept/motion-reference-test.cjs
 ```
 
 The entrypoint regenerates the font, WFF XML, semantic contract and independent
 source-derived native font previews. It verifies exact font/source hashes and
 the picker PNG's RGBA digest. The authored XML and contract remain included;
-the generated TTF and images are CI build outputs.
+the generated TTF and images are CI build outputs. The motion reference test
+evaluates the actual authored XML and compares every minute of a full day,
+including subsecond reset boundaries, steady time, balanced mode, and AOD,
+against the retained source model.
 
 ## Licensing
 

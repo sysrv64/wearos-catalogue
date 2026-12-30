@@ -501,7 +501,7 @@
       <PartDraw x="0" y="0" width="1" height="1" name="lhquant">
         <Line startX="0" startY="0" endX="0" endY="0">
           <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="([REFERENCE.lhk] &lt; 32 ? ([REFERENCE.lhk] &lt; 20 ? ([REFERENCE.lhk] &lt; 14 ? ([REFERENCE.lhk] &lt; 11 ? ([REFERENCE.lhk] &lt; 9 ? [REFERENCE.lhink8] : ([REFERENCE.lhk] &lt; 10 ? [REFERENCE.lhink9] : [REFERENCE.lhink10])) : ([REFERENCE.lhk] &lt; 12 ? [REFERENCE.lhink11] : ([REFERENCE.lhk] &lt; 13 ? [REFERENCE.lhink12] : [REFERENCE.lhink13]))) : ([REFERENCE.lhk] &lt; 17 ? ([REFERENCE.lhk] &lt; 15 ? [REFERENCE.lhink14] : ([REFERENCE.lhk] &lt; 16 ? [REFERENCE.lhink15] : [REFERENCE.lhink16])) : ([REFERENCE.lhk] &lt; 18 ? [REFERENCE.lhink17] : ([REFERENCE.lhk] &lt; 19 ? [REFERENCE.lhink18] : [REFERENCE.lhink19])))) : ([REFERENCE.lhk] &lt; 26 ? ([REFERENCE.lhk] &lt; 23 ? ([REFERENCE.lhk] &lt; 21 ? [REFERENCE.lhink20] : ([REFERENCE.lhk] &lt; 22 ? [REFERENCE.lhink21] : [REFERENCE.lhink22])) : ([REFERENCE.lhk] &lt; 24 ? [REFERENCE.lhink23] : ([REFERENCE.lhk] &lt; 25 ? [REFERENCE.lhink24] : [REFERENCE.lhink25]))) : ([REFERENCE.lhk] &lt; 29 ? ([REFERENCE.lhk] &lt; 27 ? [REFERENCE.lhink26] : ([REFERENCE.lhk] &lt; 28 ? [REFERENCE.lhink27] : [REFERENCE.lhink28])) : ([REFERENCE.lhk] &lt; 30 ? [REFERENCE.lhink29] : ([REFERENCE.lhk] &lt; 31 ? [REFERENCE.lhink30] : [REFERENCE.lhink31]))))) : ([REFERENCE.lhk] &lt; 44 ? ([REFERENCE.lhk] &lt; 38 ? ([REFERENCE.lhk] &lt; 35 ? ([REFERENCE.lhk] &lt; 33 ? [REFERENCE.lhink32] : ([REFERENCE.lhk] &lt; 34 ? [REFERENCE.lhink33] : [REFERENCE.lhink34])) : ([REFERENCE.lhk] &lt; 36 ? [REFERENCE.lhink35] : ([REFERENCE.lhk] &lt; 37 ? [REFERENCE.lhink36] : [REFERENCE.lhink37]))) : ([REFERENCE.lhk] &lt; 41 ? ([REFERENCE.lhk] &lt; 39 ? [REFERENCE.lhink38] : ([REFERENCE.lhk] &lt; 40 ? [REFERENCE.lhink39] : [REFERENCE.lhink40])) : ([REFERENCE.lhk] &lt; 42 ? [REFERENCE.lhink41] : ([REFERENCE.lhk] &lt; 43 ? [REFERENCE.lhink42] : [REFERENCE.lhink43])))) : ([REFERENCE.lhk] &lt; 50 ? ([REFERENCE.lhk] &lt; 47 ? ([REFERENCE.lhk] &lt; 45 ? [REFERENCE.lhink44] : ([REFERENCE.lhk] &lt; 46 ? [REFERENCE.lhink45] : [REFERENCE.lhink46])) : ([REFERENCE.lhk] &lt; 48 ? [REFERENCE.lhink47] : ([REFERENCE.lhk] &lt; 49 ? [REFERENCE.lhink48] : [REFERENCE.lhink49]))) : ([REFERENCE.lhk] &lt; 53 ? ([REFERENCE.lhk] &lt; 51 ? [REFERENCE.lhink50] : ([REFERENCE.lhk] &lt; 52 ? [REFERENCE.lhink51] : [REFERENCE.lhink52])) : ([REFERENCE.lhk] &lt; 55 ? ([REFERENCE.lhk] &lt; 54 ? [REFERENCE.lhink53] : [REFERENCE.lhink54]) : ([REFERENCE.lhk] &lt; 56 ? [REFERENCE.lhink55] : [REFERENCE.lhink56]))))))" />
+          <Transform target="startX" value="([REFERENCE.lhnorm] &lt;= ([REFERENCE.lhink31]+[REFERENCE.lhink32])/2 ? ([REFERENCE.lhnorm] &lt;= ([REFERENCE.lhink19]+[REFERENCE.lhink20])/2 ? ([REFERENCE.lhnorm] &lt;= ([REFERENCE.lhink13]+[REFERENCE.lhink14])/2 ? ([REFERENCE.lhnorm] &lt;= ([REFERENCE.lhink10]+[REFERENCE.lhink11])/2 ? ([REFERENCE.lhnorm] &lt;= ([REFERENCE.lhink8]+[REFERENCE.lhink9])/2 ? [REFERENCE.lhink8] : ([REFERENCE.lhnorm] &lt;= ([REFERENCE.lhink9]+[REFERENCE.lhink10])/2 ? [REFERENCE.lhink9] : [REFERENCE.lhink10])) : ([REFERENCE.lhnorm] &lt;= ([REFERENCE.lhink11]+[REFERENCE.lhink12])/2 ? [REFERENCE.lhink11] : ([REFERENCE.lhnorm] &lt;= ([REFERENCE.lhink12]+[REFERENCE.lhink13])/2 ? [REFERENCE.lhink12] : [REFERENCE.lhink13]))) : ([REFERENCE.lhnorm] &lt;= ([REFERENCE.lhink16]+[REFERENCE.lhink17])/2 ? ([REFERENCE.lhnorm] &lt;= ([REFERENCE.lhink14]+[REFERENCE.lhink15])/2 ? [REFERENCE.lhink14] : ([REFERENCE.lhnorm] &lt;= ([REFERENCE.lhink15]+[REFERENCE.lhink16])/2 ? [REFERENCE.lhink15] : [REFERENCE.lhink16])) : ([REFERENCE.lhnorm] &lt;= ([REFERENCE.lhink17]+[REFERENCE.lhink18])/2 ? [REFERENCE.lhink17] : ([REFERENCE.lhnorm] &lt;= ([REFERENCE.lhink18]+[REFERENCE.lhink19])/2 ? [REFERENCE.lhink18] : [REFERENCE.lhink19])))) : ([REFERENCE.lhnorm] &lt;= ([REFERENCE.lhink25]+[REFERENCE.lhink26])/2 ? ([REFERENCE.lhnorm] &lt;= ([REFERENCE.lhink22]+[REFERENCE.lhink23])/2 ? ([REFERENCE.lhnorm] &lt;= ([REFERENCE.lhink20]+[REFERENCE.lhink21])/2 ? [REFERENCE.lhink20] : ([REFERENCE.lhnorm] &lt;= ([REFERENCE.lhink21]+[REFERENCE.lhink22])/2 ? [REFERENCE.lhink21] : [REFERENCE.lhink22])) : ([REFERENCE.lhnorm] &lt;= ([REFERENCE.lhink23]+[REFERENCE.lhink24])/2 ? [REFERENCE.lhink23] : ([REFERENCE.lhnorm] &lt;= ([REFERENCE.lhink24]+[REFERENCE.lhink25])/2 ? [REFERENCE.lhink24] : [REFERENCE.lhink25]))) : ([REFERENCE.lhnorm] &lt;= ([REFERENCE.lhink28]+[REFERENCE.lhink29])/2 ? ([REFERENCE.lhnorm] &lt;= ([REFERENCE.lhink26]+[REFERENCE.lhink27])/2 ? [REFERENCE.lhink26] : ([REFERENCE.lhnorm] &lt;= ([REFERENCE.lhink27]+[REFERENCE.lhink28])/2 ? [REFERENCE.lhink27] : [REFERENCE.lhink28])) : ([REFERENCE.lhnorm] &lt;= ([REFERENCE.lhink29]+[REFERENCE.lhink30])/2 ? [REFERENCE.lhink29] : ([REFERENCE.lhnorm] &lt;= ([REFERENCE.lhink30]+[REFERENCE.lhink31])/2 ? [REFERENCE.lhink30] : [REFERENCE.lhink31]))))) : ([REFERENCE.lhnorm] &lt;= ([REFERENCE.lhink43]+[REFERENCE.lhink44])/2 ? ([REFERENCE.lhnorm] &lt;= ([REFERENCE.lhink37]+[REFERENCE.lhink38])/2 ? ([REFERENCE.lhnorm] &lt;= ([REFERENCE.lhink34]+[REFERENCE.lhink35])/2 ? ([REFERENCE.lhnorm] &lt;= ([REFERENCE.lhink32]+[REFERENCE.lhink33])/2 ? [REFERENCE.lhink32] : ([REFERENCE.lhnorm] &lt;= ([REFERENCE.lhink33]+[REFERENCE.lhink34])/2 ? [REFERENCE.lhink33] : [REFERENCE.lhink34])) : ([REFERENCE.lhnorm] &lt;= ([REFERENCE.lhink35]+[REFERENCE.lhink36])/2 ? [REFERENCE.lhink35] : ([REFERENCE.lhnorm] &lt;= ([REFERENCE.lhink36]+[REFERENCE.lhink37])/2 ? [REFERENCE.lhink36] : [REFERENCE.lhink37]))) : ([REFERENCE.lhnorm] &lt;= ([REFERENCE.lhink40]+[REFERENCE.lhink41])/2 ? ([REFERENCE.lhnorm] &lt;= ([REFERENCE.lhink38]+[REFERENCE.lhink39])/2 ? [REFERENCE.lhink38] : ([REFERENCE.lhnorm] &lt;= ([REFERENCE.lhink39]+[REFERENCE.lhink40])/2 ? [REFERENCE.lhink39] : [REFERENCE.lhink40])) : ([REFERENCE.lhnorm] &lt;= ([REFERENCE.lhink41]+[REFERENCE.lhink42])/2 ? [REFERENCE.lhink41] : ([REFERENCE.lhnorm] &lt;= ([REFERENCE.lhink42]+[REFERENCE.lhink43])/2 ? [REFERENCE.lhink42] : [REFERENCE.lhink43])))) : ([REFERENCE.lhnorm] &lt;= ([REFERENCE.lhink49]+[REFERENCE.lhink50])/2 ? ([REFERENCE.lhnorm] &lt;= ([REFERENCE.lhink46]+[REFERENCE.lhink47])/2 ? ([REFERENCE.lhnorm] &lt;= ([REFERENCE.lhink44]+[REFERENCE.lhink45])/2 ? [REFERENCE.lhink44] : ([REFERENCE.lhnorm] &lt;= ([REFERENCE.lhink45]+[REFERENCE.lhink46])/2 ? [REFERENCE.lhink45] : [REFERENCE.lhink46])) : ([REFERENCE.lhnorm] &lt;= ([REFERENCE.lhink47]+[REFERENCE.lhink48])/2 ? [REFERENCE.lhink47] : ([REFERENCE.lhnorm] &lt;= ([REFERENCE.lhink48]+[REFERENCE.lhink49])/2 ? [REFERENCE.lhink48] : [REFERENCE.lhink49]))) : ([REFERENCE.lhnorm] &lt;= ([REFERENCE.lhink52]+[REFERENCE.lhink53])/2 ? ([REFERENCE.lhnorm] &lt;= ([REFERENCE.lhink50]+[REFERENCE.lhink51])/2 ? [REFERENCE.lhink50] : ([REFERENCE.lhnorm] &lt;= ([REFERENCE.lhink51]+[REFERENCE.lhink52])/2 ? [REFERENCE.lhink51] : [REFERENCE.lhink52])) : ([REFERENCE.lhnorm] &lt;= ([REFERENCE.lhink54]+[REFERENCE.lhink55])/2 ? ([REFERENCE.lhnorm] &lt;= ([REFERENCE.lhink53]+[REFERENCE.lhink54])/2 ? [REFERENCE.lhink53] : [REFERENCE.lhink54]) : ([REFERENCE.lhnorm] &lt;= ([REFERENCE.lhink55]+[REFERENCE.lhink56])/2 ? [REFERENCE.lhink55] : [REFERENCE.lhink56]))))))" />
           <Reference name="lhquant" source="startX" defaultValue="0.5" />
         </Line>
       </PartDraw>
@@ -512,17 +512,24 @@
           <Reference name="lhcorrection" source="startX" defaultValue="1" />
         </Line>
       </PartDraw>
+      <PartDraw x="0" y="0" width="1" height="1" name="lhcorrectedWidth">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" cap="BUTT" />
+          <Transform target="startX" value="[REFERENCE.lhtarget]/([REFERENCE.lhh]*[REFERENCE.lhquant])" />
+          <Reference name="lhcorrectedWidth" source="startX" defaultValue="100" />
+        </Line>
+      </PartDraw>
       <PartDraw x="0" y="0" width="1" height="1" name="lhwidth0">
         <Line startX="0" startY="0" endX="0" endY="0">
           <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="[REFERENCE.lhunit]*[REFERENCE.lhcorrection]*([REFERENCE.h0] &lt; 5 ? ([REFERENCE.h0] &lt; 2 ? ([REFERENCE.h0] &lt; 1 ? 1 : 0.61) : ([REFERENCE.h0] &lt; 3 ? 0.955 : ([REFERENCE.h0] &lt; 4 ? 0.98 : 1.036))) : ([REFERENCE.h0] &lt; 7 ? ([REFERENCE.h0] &lt; 6 ? 0.945 : 0.985) : ([REFERENCE.h0] &lt; 8 ? 0.935 : ([REFERENCE.h0] &lt; 9 ? 1 : 0.985))))" />
+          <Transform target="startX" value="[REFERENCE.lhcorrectedWidth]*([REFERENCE.h0] &lt; 5 ? ([REFERENCE.h0] &lt; 2 ? ([REFERENCE.h0] &lt; 1 ? 1 : 0.61) : ([REFERENCE.h0] &lt; 3 ? 0.955 : ([REFERENCE.h0] &lt; 4 ? 0.98 : 1.036))) : ([REFERENCE.h0] &lt; 7 ? ([REFERENCE.h0] &lt; 6 ? 0.945 : 0.985) : ([REFERENCE.h0] &lt; 8 ? 0.935 : ([REFERENCE.h0] &lt; 9 ? 1 : 0.985))))" />
           <Reference name="lhwidth0" source="startX" defaultValue="100" />
         </Line>
       </PartDraw>
       <PartDraw x="0" y="0" width="1" height="1" name="lhwidth1">
         <Line startX="0" startY="0" endX="0" endY="0">
           <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="[REFERENCE.lhunit]*[REFERENCE.lhcorrection]*([REFERENCE.h1] &lt; 5 ? ([REFERENCE.h1] &lt; 2 ? ([REFERENCE.h1] &lt; 1 ? 1 : 0.61) : ([REFERENCE.h1] &lt; 3 ? 0.955 : ([REFERENCE.h1] &lt; 4 ? 0.98 : 1.036))) : ([REFERENCE.h1] &lt; 7 ? ([REFERENCE.h1] &lt; 6 ? 0.945 : 0.985) : ([REFERENCE.h1] &lt; 8 ? 0.935 : ([REFERENCE.h1] &lt; 9 ? 1 : 0.985))))" />
+          <Transform target="startX" value="[REFERENCE.lhcorrectedWidth]*([REFERENCE.h1] &lt; 5 ? ([REFERENCE.h1] &lt; 2 ? ([REFERENCE.h1] &lt; 1 ? 1 : 0.61) : ([REFERENCE.h1] &lt; 3 ? 0.955 : ([REFERENCE.h1] &lt; 4 ? 0.98 : 1.036))) : ([REFERENCE.h1] &lt; 7 ? ([REFERENCE.h1] &lt; 6 ? 0.945 : 0.985) : ([REFERENCE.h1] &lt; 8 ? 0.935 : ([REFERENCE.h1] &lt; 9 ? 1 : 0.985))))" />
           <Reference name="lhwidth1" source="startX" defaultValue="100" />
         </Line>
       </PartDraw>
@@ -536,7 +543,7 @@
       <PartDraw x="0" y="0" width="1" height="1" name="lhx">
         <Line startX="0" startY="0" endX="0" endY="0">
           <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="240-[REFERENCE.lhtotal]/2-(137-[REFERENCE.lhtotal]/2)*.94" />
+          <Transform target="startX" value="111.22-[REFERENCE.lhtotal]*0.03" />
           <Reference name="lhx" source="startX" defaultValue="120" />
         </Line>
       </PartDraw>
@@ -977,7 +984,7 @@
       <PartDraw x="0" y="0" width="1" height="1" name="lmquant">
         <Line startX="0" startY="0" endX="0" endY="0">
           <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="([REFERENCE.lmk] &lt; 32 ? ([REFERENCE.lmk] &lt; 20 ? ([REFERENCE.lmk] &lt; 14 ? ([REFERENCE.lmk] &lt; 11 ? ([REFERENCE.lmk] &lt; 9 ? [REFERENCE.lmink8] : ([REFERENCE.lmk] &lt; 10 ? [REFERENCE.lmink9] : [REFERENCE.lmink10])) : ([REFERENCE.lmk] &lt; 12 ? [REFERENCE.lmink11] : ([REFERENCE.lmk] &lt; 13 ? [REFERENCE.lmink12] : [REFERENCE.lmink13]))) : ([REFERENCE.lmk] &lt; 17 ? ([REFERENCE.lmk] &lt; 15 ? [REFERENCE.lmink14] : ([REFERENCE.lmk] &lt; 16 ? [REFERENCE.lmink15] : [REFERENCE.lmink16])) : ([REFERENCE.lmk] &lt; 18 ? [REFERENCE.lmink17] : ([REFERENCE.lmk] &lt; 19 ? [REFERENCE.lmink18] : [REFERENCE.lmink19])))) : ([REFERENCE.lmk] &lt; 26 ? ([REFERENCE.lmk] &lt; 23 ? ([REFERENCE.lmk] &lt; 21 ? [REFERENCE.lmink20] : ([REFERENCE.lmk] &lt; 22 ? [REFERENCE.lmink21] : [REFERENCE.lmink22])) : ([REFERENCE.lmk] &lt; 24 ? [REFERENCE.lmink23] : ([REFERENCE.lmk] &lt; 25 ? [REFERENCE.lmink24] : [REFERENCE.lmink25]))) : ([REFERENCE.lmk] &lt; 29 ? ([REFERENCE.lmk] &lt; 27 ? [REFERENCE.lmink26] : ([REFERENCE.lmk] &lt; 28 ? [REFERENCE.lmink27] : [REFERENCE.lmink28])) : ([REFERENCE.lmk] &lt; 30 ? [REFERENCE.lmink29] : ([REFERENCE.lmk] &lt; 31 ? [REFERENCE.lmink30] : [REFERENCE.lmink31]))))) : ([REFERENCE.lmk] &lt; 44 ? ([REFERENCE.lmk] &lt; 38 ? ([REFERENCE.lmk] &lt; 35 ? ([REFERENCE.lmk] &lt; 33 ? [REFERENCE.lmink32] : ([REFERENCE.lmk] &lt; 34 ? [REFERENCE.lmink33] : [REFERENCE.lmink34])) : ([REFERENCE.lmk] &lt; 36 ? [REFERENCE.lmink35] : ([REFERENCE.lmk] &lt; 37 ? [REFERENCE.lmink36] : [REFERENCE.lmink37]))) : ([REFERENCE.lmk] &lt; 41 ? ([REFERENCE.lmk] &lt; 39 ? [REFERENCE.lmink38] : ([REFERENCE.lmk] &lt; 40 ? [REFERENCE.lmink39] : [REFERENCE.lmink40])) : ([REFERENCE.lmk] &lt; 42 ? [REFERENCE.lmink41] : ([REFERENCE.lmk] &lt; 43 ? [REFERENCE.lmink42] : [REFERENCE.lmink43])))) : ([REFERENCE.lmk] &lt; 50 ? ([REFERENCE.lmk] &lt; 47 ? ([REFERENCE.lmk] &lt; 45 ? [REFERENCE.lmink44] : ([REFERENCE.lmk] &lt; 46 ? [REFERENCE.lmink45] : [REFERENCE.lmink46])) : ([REFERENCE.lmk] &lt; 48 ? [REFERENCE.lmink47] : ([REFERENCE.lmk] &lt; 49 ? [REFERENCE.lmink48] : [REFERENCE.lmink49]))) : ([REFERENCE.lmk] &lt; 53 ? ([REFERENCE.lmk] &lt; 51 ? [REFERENCE.lmink50] : ([REFERENCE.lmk] &lt; 52 ? [REFERENCE.lmink51] : [REFERENCE.lmink52])) : ([REFERENCE.lmk] &lt; 55 ? ([REFERENCE.lmk] &lt; 54 ? [REFERENCE.lmink53] : [REFERENCE.lmink54]) : ([REFERENCE.lmk] &lt; 56 ? [REFERENCE.lmink55] : [REFERENCE.lmink56]))))))" />
+          <Transform target="startX" value="([REFERENCE.lmnorm] &lt;= ([REFERENCE.lmink31]+[REFERENCE.lmink32])/2 ? ([REFERENCE.lmnorm] &lt;= ([REFERENCE.lmink19]+[REFERENCE.lmink20])/2 ? ([REFERENCE.lmnorm] &lt;= ([REFERENCE.lmink13]+[REFERENCE.lmink14])/2 ? ([REFERENCE.lmnorm] &lt;= ([REFERENCE.lmink10]+[REFERENCE.lmink11])/2 ? ([REFERENCE.lmnorm] &lt;= ([REFERENCE.lmink8]+[REFERENCE.lmink9])/2 ? [REFERENCE.lmink8] : ([REFERENCE.lmnorm] &lt;= ([REFERENCE.lmink9]+[REFERENCE.lmink10])/2 ? [REFERENCE.lmink9] : [REFERENCE.lmink10])) : ([REFERENCE.lmnorm] &lt;= ([REFERENCE.lmink11]+[REFERENCE.lmink12])/2 ? [REFERENCE.lmink11] : ([REFERENCE.lmnorm] &lt;= ([REFERENCE.lmink12]+[REFERENCE.lmink13])/2 ? [REFERENCE.lmink12] : [REFERENCE.lmink13]))) : ([REFERENCE.lmnorm] &lt;= ([REFERENCE.lmink16]+[REFERENCE.lmink17])/2 ? ([REFERENCE.lmnorm] &lt;= ([REFERENCE.lmink14]+[REFERENCE.lmink15])/2 ? [REFERENCE.lmink14] : ([REFERENCE.lmnorm] &lt;= ([REFERENCE.lmink15]+[REFERENCE.lmink16])/2 ? [REFERENCE.lmink15] : [REFERENCE.lmink16])) : ([REFERENCE.lmnorm] &lt;= ([REFERENCE.lmink17]+[REFERENCE.lmink18])/2 ? [REFERENCE.lmink17] : ([REFERENCE.lmnorm] &lt;= ([REFERENCE.lmink18]+[REFERENCE.lmink19])/2 ? [REFERENCE.lmink18] : [REFERENCE.lmink19])))) : ([REFERENCE.lmnorm] &lt;= ([REFERENCE.lmink25]+[REFERENCE.lmink26])/2 ? ([REFERENCE.lmnorm] &lt;= ([REFERENCE.lmink22]+[REFERENCE.lmink23])/2 ? ([REFERENCE.lmnorm] &lt;= ([REFERENCE.lmink20]+[REFERENCE.lmink21])/2 ? [REFERENCE.lmink20] : ([REFERENCE.lmnorm] &lt;= ([REFERENCE.lmink21]+[REFERENCE.lmink22])/2 ? [REFERENCE.lmink21] : [REFERENCE.lmink22])) : ([REFERENCE.lmnorm] &lt;= ([REFERENCE.lmink23]+[REFERENCE.lmink24])/2 ? [REFERENCE.lmink23] : ([REFERENCE.lmnorm] &lt;= ([REFERENCE.lmink24]+[REFERENCE.lmink25])/2 ? [REFERENCE.lmink24] : [REFERENCE.lmink25]))) : ([REFERENCE.lmnorm] &lt;= ([REFERENCE.lmink28]+[REFERENCE.lmink29])/2 ? ([REFERENCE.lmnorm] &lt;= ([REFERENCE.lmink26]+[REFERENCE.lmink27])/2 ? [REFERENCE.lmink26] : ([REFERENCE.lmnorm] &lt;= ([REFERENCE.lmink27]+[REFERENCE.lmink28])/2 ? [REFERENCE.lmink27] : [REFERENCE.lmink28])) : ([REFERENCE.lmnorm] &lt;= ([REFERENCE.lmink29]+[REFERENCE.lmink30])/2 ? [REFERENCE.lmink29] : ([REFERENCE.lmnorm] &lt;= ([REFERENCE.lmink30]+[REFERENCE.lmink31])/2 ? [REFERENCE.lmink30] : [REFERENCE.lmink31]))))) : ([REFERENCE.lmnorm] &lt;= ([REFERENCE.lmink43]+[REFERENCE.lmink44])/2 ? ([REFERENCE.lmnorm] &lt;= ([REFERENCE.lmink37]+[REFERENCE.lmink38])/2 ? ([REFERENCE.lmnorm] &lt;= ([REFERENCE.lmink34]+[REFERENCE.lmink35])/2 ? ([REFERENCE.lmnorm] &lt;= ([REFERENCE.lmink32]+[REFERENCE.lmink33])/2 ? [REFERENCE.lmink32] : ([REFERENCE.lmnorm] &lt;= ([REFERENCE.lmink33]+[REFERENCE.lmink34])/2 ? [REFERENCE.lmink33] : [REFERENCE.lmink34])) : ([REFERENCE.lmnorm] &lt;= ([REFERENCE.lmink35]+[REFERENCE.lmink36])/2 ? [REFERENCE.lmink35] : ([REFERENCE.lmnorm] &lt;= ([REFERENCE.lmink36]+[REFERENCE.lmink37])/2 ? [REFERENCE.lmink36] : [REFERENCE.lmink37]))) : ([REFERENCE.lmnorm] &lt;= ([REFERENCE.lmink40]+[REFERENCE.lmink41])/2 ? ([REFERENCE.lmnorm] &lt;= ([REFERENCE.lmink38]+[REFERENCE.lmink39])/2 ? [REFERENCE.lmink38] : ([REFERENCE.lmnorm] &lt;= ([REFERENCE.lmink39]+[REFERENCE.lmink40])/2 ? [REFERENCE.lmink39] : [REFERENCE.lmink40])) : ([REFERENCE.lmnorm] &lt;= ([REFERENCE.lmink41]+[REFERENCE.lmink42])/2 ? [REFERENCE.lmink41] : ([REFERENCE.lmnorm] &lt;= ([REFERENCE.lmink42]+[REFERENCE.lmink43])/2 ? [REFERENCE.lmink42] : [REFERENCE.lmink43])))) : ([REFERENCE.lmnorm] &lt;= ([REFERENCE.lmink49]+[REFERENCE.lmink50])/2 ? ([REFERENCE.lmnorm] &lt;= ([REFERENCE.lmink46]+[REFERENCE.lmink47])/2 ? ([REFERENCE.lmnorm] &lt;= ([REFERENCE.lmink44]+[REFERENCE.lmink45])/2 ? [REFERENCE.lmink44] : ([REFERENCE.lmnorm] &lt;= ([REFERENCE.lmink45]+[REFERENCE.lmink46])/2 ? [REFERENCE.lmink45] : [REFERENCE.lmink46])) : ([REFERENCE.lmnorm] &lt;= ([REFERENCE.lmink47]+[REFERENCE.lmink48])/2 ? [REFERENCE.lmink47] : ([REFERENCE.lmnorm] &lt;= ([REFERENCE.lmink48]+[REFERENCE.lmink49])/2 ? [REFERENCE.lmink48] : [REFERENCE.lmink49]))) : ([REFERENCE.lmnorm] &lt;= ([REFERENCE.lmink52]+[REFERENCE.lmink53])/2 ? ([REFERENCE.lmnorm] &lt;= ([REFERENCE.lmink50]+[REFERENCE.lmink51])/2 ? [REFERENCE.lmink50] : ([REFERENCE.lmnorm] &lt;= ([REFERENCE.lmink51]+[REFERENCE.lmink52])/2 ? [REFERENCE.lmink51] : [REFERENCE.lmink52])) : ([REFERENCE.lmnorm] &lt;= ([REFERENCE.lmink54]+[REFERENCE.lmink55])/2 ? ([REFERENCE.lmnorm] &lt;= ([REFERENCE.lmink53]+[REFERENCE.lmink54])/2 ? [REFERENCE.lmink53] : [REFERENCE.lmink54]) : ([REFERENCE.lmnorm] &lt;= ([REFERENCE.lmink55]+[REFERENCE.lmink56])/2 ? [REFERENCE.lmink55] : [REFERENCE.lmink56]))))))" />
           <Reference name="lmquant" source="startX" defaultValue="0.5" />
         </Line>
       </PartDraw>
@@ -988,17 +995,24 @@
           <Reference name="lmcorrection" source="startX" defaultValue="1" />
         </Line>
       </PartDraw>
+      <PartDraw x="0" y="0" width="1" height="1" name="lmcorrectedWidth">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" cap="BUTT" />
+          <Transform target="startX" value="[REFERENCE.lmtarget]/([REFERENCE.lmh]*[REFERENCE.lmquant])" />
+          <Reference name="lmcorrectedWidth" source="startX" defaultValue="100" />
+        </Line>
+      </PartDraw>
       <PartDraw x="0" y="0" width="1" height="1" name="lmwidth0">
         <Line startX="0" startY="0" endX="0" endY="0">
           <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="[REFERENCE.lmunit]*[REFERENCE.lmcorrection]*([REFERENCE.m0] &lt; 5 ? ([REFERENCE.m0] &lt; 2 ? ([REFERENCE.m0] &lt; 1 ? 1 : 0.61) : ([REFERENCE.m0] &lt; 3 ? 0.955 : ([REFERENCE.m0] &lt; 4 ? 0.98 : 1.036))) : ([REFERENCE.m0] &lt; 7 ? ([REFERENCE.m0] &lt; 6 ? 0.945 : 0.985) : ([REFERENCE.m0] &lt; 8 ? 0.935 : ([REFERENCE.m0] &lt; 9 ? 1 : 0.985))))" />
+          <Transform target="startX" value="[REFERENCE.lmcorrectedWidth]*([REFERENCE.m0] &lt; 5 ? ([REFERENCE.m0] &lt; 2 ? ([REFERENCE.m0] &lt; 1 ? 1 : 0.61) : ([REFERENCE.m0] &lt; 3 ? 0.955 : ([REFERENCE.m0] &lt; 4 ? 0.98 : 1.036))) : ([REFERENCE.m0] &lt; 7 ? ([REFERENCE.m0] &lt; 6 ? 0.945 : 0.985) : ([REFERENCE.m0] &lt; 8 ? 0.935 : ([REFERENCE.m0] &lt; 9 ? 1 : 0.985))))" />
           <Reference name="lmwidth0" source="startX" defaultValue="100" />
         </Line>
       </PartDraw>
       <PartDraw x="0" y="0" width="1" height="1" name="lmwidth1">
         <Line startX="0" startY="0" endX="0" endY="0">
           <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="[REFERENCE.lmunit]*[REFERENCE.lmcorrection]*([REFERENCE.m1] &lt; 5 ? ([REFERENCE.m1] &lt; 2 ? ([REFERENCE.m1] &lt; 1 ? 1 : 0.61) : ([REFERENCE.m1] &lt; 3 ? 0.955 : ([REFERENCE.m1] &lt; 4 ? 0.98 : 1.036))) : ([REFERENCE.m1] &lt; 7 ? ([REFERENCE.m1] &lt; 6 ? 0.945 : 0.985) : ([REFERENCE.m1] &lt; 8 ? 0.935 : ([REFERENCE.m1] &lt; 9 ? 1 : 0.985))))" />
+          <Transform target="startX" value="[REFERENCE.lmcorrectedWidth]*([REFERENCE.m1] &lt; 5 ? ([REFERENCE.m1] &lt; 2 ? ([REFERENCE.m1] &lt; 1 ? 1 : 0.61) : ([REFERENCE.m1] &lt; 3 ? 0.955 : ([REFERENCE.m1] &lt; 4 ? 0.98 : 1.036))) : ([REFERENCE.m1] &lt; 7 ? ([REFERENCE.m1] &lt; 6 ? 0.945 : 0.985) : ([REFERENCE.m1] &lt; 8 ? 0.935 : ([REFERENCE.m1] &lt; 9 ? 1 : 0.985))))" />
           <Reference name="lmwidth1" source="startX" defaultValue="100" />
         </Line>
       </PartDraw>
@@ -1012,7 +1026,7 @@
       <PartDraw x="0" y="0" width="1" height="1" name="lmx">
         <Line startX="0" startY="0" endX="0" endY="0">
           <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="240-[REFERENCE.lmtotal]/2+(137-[REFERENCE.lmtotal]/2)*.94" />
+          <Transform target="startX" value="368.78-[REFERENCE.lmtotal]*0.97" />
           <Reference name="lmx" source="startX" defaultValue="120" />
         </Line>
       </PartDraw>
@@ -1765,7 +1779,7 @@
       <PartDraw x="0" y="0" width="1" height="1" name="ahquant">
         <Line startX="0" startY="0" endX="0" endY="0">
           <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="([REFERENCE.ahk] &lt; 16 ? ([REFERENCE.ahk] &lt; 12 ? ([REFERENCE.ahk] &lt; 10 ? [REFERENCE.ahink9] : ([REFERENCE.ahk] &lt; 11 ? [REFERENCE.ahink10] : [REFERENCE.ahink11])) : ([REFERENCE.ahk] &lt; 14 ? ([REFERENCE.ahk] &lt; 13 ? [REFERENCE.ahink12] : [REFERENCE.ahink13]) : ([REFERENCE.ahk] &lt; 15 ? [REFERENCE.ahink14] : [REFERENCE.ahink15]))) : ([REFERENCE.ahk] &lt; 19 ? ([REFERENCE.ahk] &lt; 17 ? [REFERENCE.ahink16] : ([REFERENCE.ahk] &lt; 18 ? [REFERENCE.ahink17] : [REFERENCE.ahink18])) : ([REFERENCE.ahk] &lt; 21 ? ([REFERENCE.ahk] &lt; 20 ? [REFERENCE.ahink19] : [REFERENCE.ahink20]) : ([REFERENCE.ahk] &lt; 22 ? [REFERENCE.ahink21] : [REFERENCE.ahink22]))))" />
+          <Transform target="startX" value="([REFERENCE.ahnorm] &lt;= ([REFERENCE.ahink15]+[REFERENCE.ahink16])/2 ? ([REFERENCE.ahnorm] &lt;= ([REFERENCE.ahink11]+[REFERENCE.ahink12])/2 ? ([REFERENCE.ahnorm] &lt;= ([REFERENCE.ahink9]+[REFERENCE.ahink10])/2 ? [REFERENCE.ahink9] : ([REFERENCE.ahnorm] &lt;= ([REFERENCE.ahink10]+[REFERENCE.ahink11])/2 ? [REFERENCE.ahink10] : [REFERENCE.ahink11])) : ([REFERENCE.ahnorm] &lt;= ([REFERENCE.ahink13]+[REFERENCE.ahink14])/2 ? ([REFERENCE.ahnorm] &lt;= ([REFERENCE.ahink12]+[REFERENCE.ahink13])/2 ? [REFERENCE.ahink12] : [REFERENCE.ahink13]) : ([REFERENCE.ahnorm] &lt;= ([REFERENCE.ahink14]+[REFERENCE.ahink15])/2 ? [REFERENCE.ahink14] : [REFERENCE.ahink15]))) : ([REFERENCE.ahnorm] &lt;= ([REFERENCE.ahink18]+[REFERENCE.ahink19])/2 ? ([REFERENCE.ahnorm] &lt;= ([REFERENCE.ahink16]+[REFERENCE.ahink17])/2 ? [REFERENCE.ahink16] : ([REFERENCE.ahnorm] &lt;= ([REFERENCE.ahink17]+[REFERENCE.ahink18])/2 ? [REFERENCE.ahink17] : [REFERENCE.ahink18])) : ([REFERENCE.ahnorm] &lt;= ([REFERENCE.ahink20]+[REFERENCE.ahink21])/2 ? ([REFERENCE.ahnorm] &lt;= ([REFERENCE.ahink19]+[REFERENCE.ahink20])/2 ? [REFERENCE.ahink19] : [REFERENCE.ahink20]) : ([REFERENCE.ahnorm] &lt;= ([REFERENCE.ahink21]+[REFERENCE.ahink22])/2 ? [REFERENCE.ahink21] : [REFERENCE.ahink22]))))" />
           <Reference name="ahquant" source="startX" defaultValue="0.5" />
         </Line>
       </PartDraw>
@@ -1776,17 +1790,24 @@
           <Reference name="ahcorrection" source="startX" defaultValue="1" />
         </Line>
       </PartDraw>
+      <PartDraw x="0" y="0" width="1" height="1" name="ahcorrectedWidth">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" cap="BUTT" />
+          <Transform target="startX" value="[REFERENCE.ahtarget]/([REFERENCE.ahh]*[REFERENCE.ahquant])" />
+          <Reference name="ahcorrectedWidth" source="startX" defaultValue="100" />
+        </Line>
+      </PartDraw>
       <PartDraw x="0" y="0" width="1" height="1" name="ahwidth0">
         <Line startX="0" startY="0" endX="0" endY="0">
           <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="[REFERENCE.ahunit]*[REFERENCE.ahcorrection]*([REFERENCE.h0] &lt; 5 ? ([REFERENCE.h0] &lt; 2 ? ([REFERENCE.h0] &lt; 1 ? 1 : 0.61) : ([REFERENCE.h0] &lt; 3 ? 0.955 : ([REFERENCE.h0] &lt; 4 ? 0.98 : 1.036))) : ([REFERENCE.h0] &lt; 7 ? ([REFERENCE.h0] &lt; 6 ? 0.945 : 0.985) : ([REFERENCE.h0] &lt; 8 ? 0.935 : ([REFERENCE.h0] &lt; 9 ? 1 : 0.985))))" />
+          <Transform target="startX" value="[REFERENCE.ahcorrectedWidth]*([REFERENCE.h0] &lt; 5 ? ([REFERENCE.h0] &lt; 2 ? ([REFERENCE.h0] &lt; 1 ? 1 : 0.61) : ([REFERENCE.h0] &lt; 3 ? 0.955 : ([REFERENCE.h0] &lt; 4 ? 0.98 : 1.036))) : ([REFERENCE.h0] &lt; 7 ? ([REFERENCE.h0] &lt; 6 ? 0.945 : 0.985) : ([REFERENCE.h0] &lt; 8 ? 0.935 : ([REFERENCE.h0] &lt; 9 ? 1 : 0.985))))" />
           <Reference name="ahwidth0" source="startX" defaultValue="100" />
         </Line>
       </PartDraw>
       <PartDraw x="0" y="0" width="1" height="1" name="ahwidth1">
         <Line startX="0" startY="0" endX="0" endY="0">
           <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="[REFERENCE.ahunit]*[REFERENCE.ahcorrection]*([REFERENCE.h1] &lt; 5 ? ([REFERENCE.h1] &lt; 2 ? ([REFERENCE.h1] &lt; 1 ? 1 : 0.61) : ([REFERENCE.h1] &lt; 3 ? 0.955 : ([REFERENCE.h1] &lt; 4 ? 0.98 : 1.036))) : ([REFERENCE.h1] &lt; 7 ? ([REFERENCE.h1] &lt; 6 ? 0.945 : 0.985) : ([REFERENCE.h1] &lt; 8 ? 0.935 : ([REFERENCE.h1] &lt; 9 ? 1 : 0.985))))" />
+          <Transform target="startX" value="[REFERENCE.ahcorrectedWidth]*([REFERENCE.h1] &lt; 5 ? ([REFERENCE.h1] &lt; 2 ? ([REFERENCE.h1] &lt; 1 ? 1 : 0.61) : ([REFERENCE.h1] &lt; 3 ? 0.955 : ([REFERENCE.h1] &lt; 4 ? 0.98 : 1.036))) : ([REFERENCE.h1] &lt; 7 ? ([REFERENCE.h1] &lt; 6 ? 0.945 : 0.985) : ([REFERENCE.h1] &lt; 8 ? 0.935 : ([REFERENCE.h1] &lt; 9 ? 1 : 0.985))))" />
           <Reference name="ahwidth1" source="startX" defaultValue="100" />
         </Line>
       </PartDraw>
@@ -1800,7 +1821,7 @@
       <PartDraw x="0" y="0" width="1" height="1" name="ahx">
         <Line startX="0" startY="0" endX="0" endY="0">
           <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="240-[REFERENCE.ahtotal]/2-(137-[REFERENCE.ahtotal]/2)*.94" />
+          <Transform target="startX" value="111.22-[REFERENCE.ahtotal]*0.03" />
           <Reference name="ahx" source="startX" defaultValue="120" />
         </Line>
       </PartDraw>
@@ -1996,7 +2017,7 @@
       <PartDraw x="0" y="0" width="1" height="1" name="amquant">
         <Line startX="0" startY="0" endX="0" endY="0">
           <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="([REFERENCE.amk] &lt; 16 ? ([REFERENCE.amk] &lt; 12 ? ([REFERENCE.amk] &lt; 10 ? [REFERENCE.amink9] : ([REFERENCE.amk] &lt; 11 ? [REFERENCE.amink10] : [REFERENCE.amink11])) : ([REFERENCE.amk] &lt; 14 ? ([REFERENCE.amk] &lt; 13 ? [REFERENCE.amink12] : [REFERENCE.amink13]) : ([REFERENCE.amk] &lt; 15 ? [REFERENCE.amink14] : [REFERENCE.amink15]))) : ([REFERENCE.amk] &lt; 19 ? ([REFERENCE.amk] &lt; 17 ? [REFERENCE.amink16] : ([REFERENCE.amk] &lt; 18 ? [REFERENCE.amink17] : [REFERENCE.amink18])) : ([REFERENCE.amk] &lt; 21 ? ([REFERENCE.amk] &lt; 20 ? [REFERENCE.amink19] : [REFERENCE.amink20]) : ([REFERENCE.amk] &lt; 22 ? [REFERENCE.amink21] : [REFERENCE.amink22]))))" />
+          <Transform target="startX" value="([REFERENCE.amnorm] &lt;= ([REFERENCE.amink15]+[REFERENCE.amink16])/2 ? ([REFERENCE.amnorm] &lt;= ([REFERENCE.amink11]+[REFERENCE.amink12])/2 ? ([REFERENCE.amnorm] &lt;= ([REFERENCE.amink9]+[REFERENCE.amink10])/2 ? [REFERENCE.amink9] : ([REFERENCE.amnorm] &lt;= ([REFERENCE.amink10]+[REFERENCE.amink11])/2 ? [REFERENCE.amink10] : [REFERENCE.amink11])) : ([REFERENCE.amnorm] &lt;= ([REFERENCE.amink13]+[REFERENCE.amink14])/2 ? ([REFERENCE.amnorm] &lt;= ([REFERENCE.amink12]+[REFERENCE.amink13])/2 ? [REFERENCE.amink12] : [REFERENCE.amink13]) : ([REFERENCE.amnorm] &lt;= ([REFERENCE.amink14]+[REFERENCE.amink15])/2 ? [REFERENCE.amink14] : [REFERENCE.amink15]))) : ([REFERENCE.amnorm] &lt;= ([REFERENCE.amink18]+[REFERENCE.amink19])/2 ? ([REFERENCE.amnorm] &lt;= ([REFERENCE.amink16]+[REFERENCE.amink17])/2 ? [REFERENCE.amink16] : ([REFERENCE.amnorm] &lt;= ([REFERENCE.amink17]+[REFERENCE.amink18])/2 ? [REFERENCE.amink17] : [REFERENCE.amink18])) : ([REFERENCE.amnorm] &lt;= ([REFERENCE.amink20]+[REFERENCE.amink21])/2 ? ([REFERENCE.amnorm] &lt;= ([REFERENCE.amink19]+[REFERENCE.amink20])/2 ? [REFERENCE.amink19] : [REFERENCE.amink20]) : ([REFERENCE.amnorm] &lt;= ([REFERENCE.amink21]+[REFERENCE.amink22])/2 ? [REFERENCE.amink21] : [REFERENCE.amink22]))))" />
           <Reference name="amquant" source="startX" defaultValue="0.5" />
         </Line>
       </PartDraw>
@@ -2007,17 +2028,24 @@
           <Reference name="amcorrection" source="startX" defaultValue="1" />
         </Line>
       </PartDraw>
+      <PartDraw x="0" y="0" width="1" height="1" name="amcorrectedWidth">
+        <Line startX="0" startY="0" endX="0" endY="0">
+          <Stroke color="#00000000" thickness="1" cap="BUTT" />
+          <Transform target="startX" value="[REFERENCE.amtarget]/([REFERENCE.amh]*[REFERENCE.amquant])" />
+          <Reference name="amcorrectedWidth" source="startX" defaultValue="100" />
+        </Line>
+      </PartDraw>
       <PartDraw x="0" y="0" width="1" height="1" name="amwidth0">
         <Line startX="0" startY="0" endX="0" endY="0">
           <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="[REFERENCE.amunit]*[REFERENCE.amcorrection]*([REFERENCE.m0] &lt; 5 ? ([REFERENCE.m0] &lt; 2 ? ([REFERENCE.m0] &lt; 1 ? 1 : 0.61) : ([REFERENCE.m0] &lt; 3 ? 0.955 : ([REFERENCE.m0] &lt; 4 ? 0.98 : 1.036))) : ([REFERENCE.m0] &lt; 7 ? ([REFERENCE.m0] &lt; 6 ? 0.945 : 0.985) : ([REFERENCE.m0] &lt; 8 ? 0.935 : ([REFERENCE.m0] &lt; 9 ? 1 : 0.985))))" />
+          <Transform target="startX" value="[REFERENCE.amcorrectedWidth]*([REFERENCE.m0] &lt; 5 ? ([REFERENCE.m0] &lt; 2 ? ([REFERENCE.m0] &lt; 1 ? 1 : 0.61) : ([REFERENCE.m0] &lt; 3 ? 0.955 : ([REFERENCE.m0] &lt; 4 ? 0.98 : 1.036))) : ([REFERENCE.m0] &lt; 7 ? ([REFERENCE.m0] &lt; 6 ? 0.945 : 0.985) : ([REFERENCE.m0] &lt; 8 ? 0.935 : ([REFERENCE.m0] &lt; 9 ? 1 : 0.985))))" />
           <Reference name="amwidth0" source="startX" defaultValue="100" />
         </Line>
       </PartDraw>
       <PartDraw x="0" y="0" width="1" height="1" name="amwidth1">
         <Line startX="0" startY="0" endX="0" endY="0">
           <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="[REFERENCE.amunit]*[REFERENCE.amcorrection]*([REFERENCE.m1] &lt; 5 ? ([REFERENCE.m1] &lt; 2 ? ([REFERENCE.m1] &lt; 1 ? 1 : 0.61) : ([REFERENCE.m1] &lt; 3 ? 0.955 : ([REFERENCE.m1] &lt; 4 ? 0.98 : 1.036))) : ([REFERENCE.m1] &lt; 7 ? ([REFERENCE.m1] &lt; 6 ? 0.945 : 0.985) : ([REFERENCE.m1] &lt; 8 ? 0.935 : ([REFERENCE.m1] &lt; 9 ? 1 : 0.985))))" />
+          <Transform target="startX" value="[REFERENCE.amcorrectedWidth]*([REFERENCE.m1] &lt; 5 ? ([REFERENCE.m1] &lt; 2 ? ([REFERENCE.m1] &lt; 1 ? 1 : 0.61) : ([REFERENCE.m1] &lt; 3 ? 0.955 : ([REFERENCE.m1] &lt; 4 ? 0.98 : 1.036))) : ([REFERENCE.m1] &lt; 7 ? ([REFERENCE.m1] &lt; 6 ? 0.945 : 0.985) : ([REFERENCE.m1] &lt; 8 ? 0.935 : ([REFERENCE.m1] &lt; 9 ? 1 : 0.985))))" />
           <Reference name="amwidth1" source="startX" defaultValue="100" />
         </Line>
       </PartDraw>
@@ -2031,7 +2059,7 @@
       <PartDraw x="0" y="0" width="1" height="1" name="amx">
         <Line startX="0" startY="0" endX="0" endY="0">
           <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="240-[REFERENCE.amtotal]/2+(137-[REFERENCE.amtotal]/2)*.94" />
+          <Transform target="startX" value="368.78-[REFERENCE.amtotal]*0.97" />
           <Reference name="amx" source="startX" defaultValue="120" />
         </Line>
       </PartDraw>

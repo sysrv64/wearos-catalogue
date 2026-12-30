@@ -2,6 +2,7 @@ from pathlib import Path
 import sys as _wff_sys
 _wff_sys.path.insert(0,str(Path(__file__).resolve().parents[2]/"tools"))
 from normalize_wff import normalize_tree
+from batch_static_draws import batch_static_draws
 from metric_slot import build_metric_slot, group as slot_group
 from PIL import Image,ImageDraw,ImageFont
 import math,json,datetime,shutil,xml.etree.ElementTree as E
@@ -33,7 +34,7 @@ def rect(p,x,y,w,h,c):
 def digits(p,positions,aod):
  for (x,y,w,h),exp in zip(positions,['floor(([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) / 10)','([IS_24_HOUR_MODE] ? [HOUR_0_23] : [HOUR_1_12]) % 10','floor([MINUTE] / 10)','[MINUTE] % 10']):
   for i,q in enumerate(cond(p,[f'({exp}) == {i}' for i in range(10)])):part(q,('night_' if aod else 'digit_')+str(i),x,y,w,h)
-def write(p,r):normalize_tree(r);E.indent(r);(p/'res/raw/watchface.xml').write_text(E.tostring(r,encoding='unicode'))
+def write(p,r):normalize_tree(r);batch_static_draws(r);E.indent(r);(p/'res/raw/watchface.xml').write_text(E.tostring(r,encoding='unicode'))
 dow='[DAY_OF_WEEK] == 1 ? "SUN" : [DAY_OF_WEEK] == 2 ? "MON" : [DAY_OF_WEEK] == 3 ? "TUE" : [DAY_OF_WEEK] == 4 ? "WED" : [DAY_OF_WEEK] == 5 ? "THU" : [DAY_OF_WEEK] == 6 ? "FRI" : "SAT"'
 mon='[MONTH] == 1 ? "JAN" : [MONTH] == 2 ? "FEB" : [MONTH] == 3 ? "MAR" : [MONTH] == 4 ? "APR" : [MONTH] == 5 ? "MAY" : [MONTH] == 6 ? "JUN" : [MONTH] == 7 ? "JUL" : [MONTH] == 8 ? "AUG" : [MONTH] == 9 ? "SEP" : [MONTH] == 10 ? "OCT" : [MONTH] == 11 ? "NOV" : "DEC"'
 def wp(): 

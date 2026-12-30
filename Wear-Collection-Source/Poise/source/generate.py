@@ -89,10 +89,15 @@ def render_digit(row,ident,d,k,sx,sy,x,y,top,ambient,echo,first,last):
         layers(normal,color(role),'Normal')
     else:
         layers(g,color(role),'')
-def choose_step(target,areas,lo=0):
-    if len(areas)==1:return str(lo)
+def choose_step(target,areas,lo=0,*,return_area=False):
+    # The index and its selected area share exactly the same decision boundaries.
+    # Returning the area directly avoids expanding the whole index-selection
+    # tree at every comparison in a second lookup indexed by that result.
+    if len(areas)==1:return areas[0] if return_area else str(lo)
     mid=len(areas)//2
-    return f'({target} <= ({areas[mid-1]}+{areas[mid]})/2 ? {choose_step(target,areas[:mid],lo)} : {choose_step(target,areas[mid:],lo+mid)})'
+    left=choose_step(target,areas[:mid],lo,return_area=return_area)
+    right=choose_step(target,areas[mid:],lo+mid,return_area=return_area)
+    return f'({target} <= ({areas[mid-1]}+{areas[mid]})/2 ? {left} : {right})'
 def row_math(parent,prefix,ds,base,cap,phase,top,ambient):
     f=ref(parent,prefix+'f',phase,.5)
     h=ref(parent,prefix+'h',f'111+98*{f}',160)
@@ -103,11 +108,13 @@ def row_math(parent,prefix,ds,base,cap,phase,top,ambient):
     first,last,step=(9,22,2) if ambient else (8,56,4)
     areas=[ref(parent,f'{prefix}ink{a}',sumink(ds,a/step),.5) for a in range(first,last+1)]
     k=ref(parent,prefix+'k',choose_step(norm,areas,first),first)
-    qa=ref(parent,prefix+'quant',table(k,areas,first),.5)
-    correction=ref(parent,prefix+'correction',f'{norm}/{qa}',1)
-    xwidth=[ref(parent,prefix+f'width{i}',f'{w}*{correction}*{table(d,WIDTH)}',100) for i,d in enumerate(ds)]
+    qa=ref(parent,prefix+'quant',choose_step(norm,areas,first,return_area=True),.5)
+    # correction remains a public semantic-contract reference.
+    ref(parent,prefix+'correction',f'{norm}/{qa}',1)
+    corrected_width=ref(parent,prefix+'correctedWidth',f'{target}/({h}*{qa})',100)
+    xwidth=[ref(parent,prefix+f'width{i}',f'{corrected_width}*{table(d,WIDTH)}',100) for i,d in enumerate(ds)]
     total=ref(parent,prefix+'total',f'{xwidth[0]}+{xwidth[1]}+{gap}',210)
-    x=ref(parent,prefix+'x',f'240-{total}/2{("-" if top else "+")}(137-{total}/2)*.94',120)
+    x=ref(parent,prefix+'x',f'{111.22 if top else 368.78}-{total}*{0.03 if top else 0.97}',120)
     y=ref(parent,prefix+'y','59' if top else f'421-{h}',59 if top else 261)
     sx=[ref(parent,prefix+f'sx{i}',f'{a}/{WG}',1) for i,a in enumerate(xwidth)]
     sy=ref(parent,prefix+'sy',f'{h}/{HG}',1)

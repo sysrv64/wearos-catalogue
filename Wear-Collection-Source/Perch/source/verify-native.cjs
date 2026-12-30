@@ -48,7 +48,11 @@ const child=(el,tag,name=null)=>el.c.find(x=>x.t===tag&&(name===null||x.a.name==
 function branches(c,d){
  const ex=child(c,'Expressions')
  const selected=c.c.filter(x=>x.t==='Compare'&&expr(ex.c.find(e=>e.a.name===x.a.expression).text)(d))
- return selected.flatMap(x=>x.c)
+ // Phase dispatch has a neutral wrapper; the minute-only condition
+ // still selects exactly the original named plan.
+ return selected.flatMap(x=>x.c).flatMap(x=>(
+  x.t==='Group' && /^(OldTwig|CurrentTwig|Rest|Flight)Phase$/.test(x.a.name)
+   ? branches(child(x,'Condition'),d) : [x]))
 }
 function drawableName(p){return child(p,'Image').a.resource}
 function images(n){return n.c.filter(x=>x.t==='PartImage')}

@@ -109,7 +109,7 @@
     },
     {
       "id": "crosslight",
-      "source_sha256": "5e96a2ecdd5c15a5868349a47c53693842c781c0d83c28f44cfeab4f8f8d2423",
+      "source_sha256": "d7baf66ff3fef92b5499600a7c1acb619486d8f33c2c9b96c741b1f389738fe8",
       "versions": [
         {
           "wff_version": 2,
@@ -132,7 +132,7 @@
               "location": null
             }
           ],
-          "output_sha256": "602605c1133e696f384f4f545d37dc3a7f137d43167bed9f11851a7d17f41c2f"
+          "output_sha256": "995b26b291c772b89e67f27880045268365c507ce03d2c85f18cba4266ed84b3"
         },
         {
           "wff_version": 3,
@@ -148,7 +148,7 @@
               "location": null
             }
           ],
-          "output_sha256": "d89777713d28efed542ccdffa4aca8b34a90547362f4e8f2a9b126c4f4e32c99"
+          "output_sha256": "8258cfd8d79985f84ee45940c21b357e205c2ff126582bbfcf12cb969a17b0e4"
         },
         {
           "wff_version": 4,
@@ -156,7 +156,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "5e96a2ecdd5c15a5868349a47c53693842c781c0d83c28f44cfeab4f8f8d2423"
+          "output_sha256": "d7baf66ff3fef92b5499600a7c1acb619486d8f33c2c9b96c741b1f389738fe8"
         },
         {
           "wff_version": 5,
@@ -164,7 +164,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "5e96a2ecdd5c15a5868349a47c53693842c781c0d83c28f44cfeab4f8f8d2423"
+          "output_sha256": "d7baf66ff3fef92b5499600a7c1acb619486d8f33c2c9b96c741b1f389738fe8"
         }
       ]
     },
@@ -446,7 +446,7 @@
     },
     {
       "id": "escapement",
-      "source_sha256": "87a21cd69cfc25a804c5e47929bf5511c5e42ecbe5f652ac5c221b7568335789",
+      "source_sha256": "d5427ccfd9f4af0a514e3423f6d45822fcaa0f3c41b280de2cfa2728979a88c5",
       "versions": [
         {
           "wff_version": 2,
@@ -476,7 +476,7 @@
               "location": null
             }
           ],
-          "output_sha256": "31232808ddebaaed5452a4998d4088ae36c3deecfa3c10ae5f69077fa9b4f102"
+          "output_sha256": "bf10b56e092106a0e89bd451c1557974098ab176989d4ffaeb4f077419a27ac6"
         },
         {
           "wff_version": 3,
@@ -499,7 +499,7 @@
               "location": null
             }
           ],
-          "output_sha256": "e1f2fe6cf2043b67b2440e222731d4efd0f531505b9c3ee13adc0adba85b8d7f"
+          "output_sha256": "e9cdd0163246d0633ce835daa26baa411521e12e2a10e199879979c83334a0ca"
         },
         {
           "wff_version": 4,
@@ -507,7 +507,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "87a21cd69cfc25a804c5e47929bf5511c5e42ecbe5f652ac5c221b7568335789"
+          "output_sha256": "d5427ccfd9f4af0a514e3423f6d45822fcaa0f3c41b280de2cfa2728979a88c5"
         },
         {
           "wff_version": 5,
@@ -515,7 +515,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "87a21cd69cfc25a804c5e47929bf5511c5e42ecbe5f652ac5c221b7568335789"
+          "output_sha256": "d5427ccfd9f4af0a514e3423f6d45822fcaa0f3c41b280de2cfa2728979a88c5"
         }
       ]
     },
@@ -596,20 +596,20 @@
     },
     {
       "id": "floret-bloom",
-      "source_sha256": "0f315b43f9da4be6939a440abc2fcfda2175058216c3fcb136624a9817ec5215",
+      "source_sha256": "aa136a19c2450d9e14ef4566d8523c86fc703773a3df05a508c41ba9c21704fb",
       "versions": [
         {
           "wff_version": 2,
           "api_level": 34,
           "status": "unsupported",
-          "reason": "Inlining 'oldi' would exceed 262144 characters in one expression; a bounded compatibility profile is required.",
+          "reason": "Inlining 'oldprofile1block1' would exceed 262144 characters in one expression; a bounded compatibility profile is required.",
           "diagnostics": [
             {
               "severity": "ERROR",
               "code": "REFERENCE_EXPANSION_LIMIT",
-              "message": "Inlining 'oldi' would exceed 262144 characters in one expression; a bounded compatibility profile is required.",
+              "message": "Inlining 'oldprofile1block1' would exceed 262144 characters in one expression; a bounded compatibility profile is required.",
               "count": 1,
-              "location": "WatchFace/Scene/Group[Active]/Group[MotionMath]/PartDraw[Math_oldr0]/Line"
+              "location": "WatchFace/Scene/Group[Active]/Group[MotionMath]/PartDraw[Math_oldradius]/Line"
             }
           ]
         },
@@ -617,14 +617,14 @@
           "wff_version": 3,
           "api_level": 35,
           "status": "unsupported",
-          "reason": "Inlining 'oldi' would exceed 262144 characters in one expression; a bounded compatibility profile is required.",
+          "reason": "Inlining 'oldprofile1block1' would exceed 262144 characters in one expression; a bounded compatibility profile is required.",
           "diagnostics": [
             {
               "severity": "ERROR",
               "code": "REFERENCE_EXPANSION_LIMIT",
-              "message": "Inlining 'oldi' would exceed 262144 characters in one expression; a bounded compatibility profile is required.",
+              "message": "Inlining 'oldprofile1block1' would exceed 262144 characters in one expression; a bounded compatibility profile is required.",
               "count": 1,
-              "location": "WatchFace/Scene/Group[Active]/Group[MotionMath]/PartDraw[Math_oldr0]/Line"
+              "location": "WatchFace/Scene/Group[Active]/Group[MotionMath]/PartDraw[Math_oldradius]/Line"
             }
           ]
         },
@@ -634,7 +634,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "0f315b43f9da4be6939a440abc2fcfda2175058216c3fcb136624a9817ec5215"
+          "output_sha256": "aa136a19c2450d9e14ef4566d8523c86fc703773a3df05a508c41ba9c21704fb"
         },
         {
           "wff_version": 5,
@@ -642,7 +642,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "0f315b43f9da4be6939a440abc2fcfda2175058216c3fcb136624a9817ec5215"
+          "output_sha256": "aa136a19c2450d9e14ef4566d8523c86fc703773a3df05a508c41ba9c21704fb"
         }
       ]
     },
@@ -812,7 +812,7 @@
     },
     {
       "id": "ghost-lap",
-      "source_sha256": "7bd84a9261404a16f36068c4a216ce2887ccaf4e3c01e73cd67f9bd632d03a16",
+      "source_sha256": "fab78f38f8cfd684bed7ad6a53eafd90d431e7d03b2a9f73d26fba049654077d",
       "versions": [
         {
           "wff_version": 2,
@@ -842,7 +842,7 @@
               "location": null
             }
           ],
-          "output_sha256": "00edd275b225d5b67b2bba4e9d10a589d4ffdac4cfe0a315d5667dd8451afe3e"
+          "output_sha256": "f20ea18368d95f3e21d3c3076dc7a4cabd1c041635836bf51f426e97abe6a17e"
         },
         {
           "wff_version": 3,
@@ -865,7 +865,7 @@
               "location": null
             }
           ],
-          "output_sha256": "d0072d0e98f0bfda314ae52065dc33a9bdcc36d78b92804ed424db54f78d9763"
+          "output_sha256": "a54f50cb837bdc2b8a795c2c92dce62b657d9a529e9c28c63d741f878445cd71"
         },
         {
           "wff_version": 4,
@@ -873,7 +873,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "7bd84a9261404a16f36068c4a216ce2887ccaf4e3c01e73cd67f9bd632d03a16"
+          "output_sha256": "fab78f38f8cfd684bed7ad6a53eafd90d431e7d03b2a9f73d26fba049654077d"
         },
         {
           "wff_version": 5,
@@ -881,7 +881,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "7bd84a9261404a16f36068c4a216ce2887ccaf4e3c01e73cd67f9bd632d03a16"
+          "output_sha256": "fab78f38f8cfd684bed7ad6a53eafd90d431e7d03b2a9f73d26fba049654077d"
         }
       ]
     },
@@ -1143,7 +1143,7 @@
     },
     {
       "id": "loupe",
-      "source_sha256": "5060162616ce7627c38443cb27db0b17711919f533279f436c54834f05459269",
+      "source_sha256": "d76421562c1fef1a71280d9eeb95c0c729909ebc96171576e55c27b62ccc039e",
       "versions": [
         {
           "wff_version": 2,
@@ -1181,7 +1181,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "5060162616ce7627c38443cb27db0b17711919f533279f436c54834f05459269"
+          "output_sha256": "d76421562c1fef1a71280d9eeb95c0c729909ebc96171576e55c27b62ccc039e"
         },
         {
           "wff_version": 5,
@@ -1189,13 +1189,13 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "5060162616ce7627c38443cb27db0b17711919f533279f436c54834f05459269"
+          "output_sha256": "d76421562c1fef1a71280d9eeb95c0c729909ebc96171576e55c27b62ccc039e"
         }
       ]
     },
     {
       "id": "lustre",
-      "source_sha256": "e7c94b44c00454c587b7ccdbc1ba79dc2583cfa3b07726ac37a024428bcafb3c",
+      "source_sha256": "c2926a747983d5d71ca0c776228484ce554165fb32effbe8c669961ed1e2b81d",
       "versions": [
         {
           "wff_version": 2,
@@ -1218,7 +1218,7 @@
               "location": null
             }
           ],
-          "output_sha256": "39af4b7f909748fcad3a41c4c8a32c976ef70226585b7343fd981dfda41cb9fb"
+          "output_sha256": "eaa1b0e748f15ad521232d780f3d1fdf81542bcd21fe0846c0bd3fb34206fc7f"
         },
         {
           "wff_version": 3,
@@ -1234,7 +1234,7 @@
               "location": null
             }
           ],
-          "output_sha256": "2dfe142a194b56eda966fe5f2d8de38e83778e52723b937f456ff079113c5383"
+          "output_sha256": "b6b03e600d659c84a6dfe79e9cbf8568ef66e06e7ba329bf6898a1738385608d"
         },
         {
           "wff_version": 4,
@@ -1242,7 +1242,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "e7c94b44c00454c587b7ccdbc1ba79dc2583cfa3b07726ac37a024428bcafb3c"
+          "output_sha256": "c2926a747983d5d71ca0c776228484ce554165fb32effbe8c669961ed1e2b81d"
         },
         {
           "wff_version": 5,
@@ -1250,7 +1250,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "e7c94b44c00454c587b7ccdbc1ba79dc2583cfa3b07726ac37a024428bcafb3c"
+          "output_sha256": "c2926a747983d5d71ca0c776228484ce554165fb32effbe8c669961ed1e2b81d"
         }
       ]
     },
@@ -1523,7 +1523,7 @@
     },
     {
       "id": "overlap",
-      "source_sha256": "16bb7310f077d2c99ae3171a7f313a3198d7052c7d850b94e0285d6dbe367fd8",
+      "source_sha256": "416fbf9580ea5819a2961c297d8e03f9394ec0f9d07af36191720ba10b98b863",
       "versions": [
         {
           "wff_version": 2,
@@ -1561,7 +1561,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "16bb7310f077d2c99ae3171a7f313a3198d7052c7d850b94e0285d6dbe367fd8"
+          "output_sha256": "416fbf9580ea5819a2961c297d8e03f9394ec0f9d07af36191720ba10b98b863"
         },
         {
           "wff_version": 5,
@@ -1569,13 +1569,13 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "16bb7310f077d2c99ae3171a7f313a3198d7052c7d850b94e0285d6dbe367fd8"
+          "output_sha256": "416fbf9580ea5819a2961c297d8e03f9394ec0f9d07af36191720ba10b98b863"
         }
       ]
     },
     {
       "id": "overtone",
-      "source_sha256": "9b4e762ca898d64a5de13396bc4e1478f4c5c4af8c7cb9640ed33b9a90ce1114",
+      "source_sha256": "1efec29cc6d07d0534076d6102f5f6232a0f7cc29254a03a0b71b12e8e2dd321",
       "versions": [
         {
           "wff_version": 2,
@@ -1634,7 +1634,7 @@
               "location": null
             }
           ],
-          "output_sha256": "6c189004fb536c5e01cc03d73522babe46fadad8c822bd6f27b300ba5571ef2a"
+          "output_sha256": "a71ad5855f6cdfc9d223871bbb1d84ad155273ecd5170de6c9d874109b30c02c"
         },
         {
           "wff_version": 4,
@@ -1642,7 +1642,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "9b4e762ca898d64a5de13396bc4e1478f4c5c4af8c7cb9640ed33b9a90ce1114"
+          "output_sha256": "1efec29cc6d07d0534076d6102f5f6232a0f7cc29254a03a0b71b12e8e2dd321"
         },
         {
           "wff_version": 5,
@@ -1650,7 +1650,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "9b4e762ca898d64a5de13396bc4e1478f4c5c4af8c7cb9640ed33b9a90ce1114"
+          "output_sha256": "1efec29cc6d07d0534076d6102f5f6232a0f7cc29254a03a0b71b12e8e2dd321"
         }
       ]
     },
@@ -1792,7 +1792,7 @@
     },
     {
       "id": "perch",
-      "source_sha256": "2bdc10b32f5324827c0230c8d494798c1902830aa494ec83064cb9afc69238b3",
+      "source_sha256": "7d8076061d913aea0db14efeeb8122c15f56cb170e07dfefba36e62e02327b22",
       "versions": [
         {
           "wff_version": 2,
@@ -1822,7 +1822,7 @@
               "location": null
             }
           ],
-          "output_sha256": "3c6c4409eacdbe3fe7bb5e087b7f321cb10807b55f84f7e9242738a54efdcd9c"
+          "output_sha256": "69feedfe5cd419385c064a0acd27caf61c1f0fd554f88b8fd28ae0b35e3c2a34"
         },
         {
           "wff_version": 3,
@@ -1845,7 +1845,7 @@
               "location": null
             }
           ],
-          "output_sha256": "0e367280cd05a2c86d156644fa684fd6ac13ba3cf4f171aeb32e403f3b146e1d"
+          "output_sha256": "4d8ff1c74faf3d4cc63973706fa43a2b847f6c53d56aed1f34958a7dbf700d8d"
         },
         {
           "wff_version": 4,
@@ -1853,7 +1853,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "2bdc10b32f5324827c0230c8d494798c1902830aa494ec83064cb9afc69238b3"
+          "output_sha256": "7d8076061d913aea0db14efeeb8122c15f56cb170e07dfefba36e62e02327b22"
         },
         {
           "wff_version": 5,
@@ -1861,13 +1861,13 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "2bdc10b32f5324827c0230c8d494798c1902830aa494ec83064cb9afc69238b3"
+          "output_sha256": "7d8076061d913aea0db14efeeb8122c15f56cb170e07dfefba36e62e02327b22"
         }
       ]
     },
     {
       "id": "pleat",
-      "source_sha256": "20f6ec794bee13e5ced4fb42aee6ad43562d8409cf903d8f8e90592120cb8b66",
+      "source_sha256": "e1657d5b41b4ceb4be0cb0975a25278359e2e3dd43b336e65fee93dc0dd8e839",
       "versions": [
         {
           "wff_version": 2,
@@ -1897,7 +1897,7 @@
               "location": null
             }
           ],
-          "output_sha256": "e2fd559891bba70d3165218740155c885c2d719058d6a8320058b4b5fa24eb78"
+          "output_sha256": "9d0353cb95c16b5802a7cf8dccb0c9c1337d00e8273adbbee1f89ab33a8cdec9"
         },
         {
           "wff_version": 3,
@@ -1920,7 +1920,7 @@
               "location": null
             }
           ],
-          "output_sha256": "519359d17330020f540293f78d46f3e520ca5229385430251c817e32282c4b87"
+          "output_sha256": "ed74514cb6a1305844882282f41d74848c7210cb2c5e6d2256f69b748b8b0921"
         },
         {
           "wff_version": 4,
@@ -1928,7 +1928,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "20f6ec794bee13e5ced4fb42aee6ad43562d8409cf903d8f8e90592120cb8b66"
+          "output_sha256": "e1657d5b41b4ceb4be0cb0975a25278359e2e3dd43b336e65fee93dc0dd8e839"
         },
         {
           "wff_version": 5,
@@ -1936,13 +1936,13 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "20f6ec794bee13e5ced4fb42aee6ad43562d8409cf903d8f8e90592120cb8b66"
+          "output_sha256": "e1657d5b41b4ceb4be0cb0975a25278359e2e3dd43b336e65fee93dc0dd8e839"
         }
       ]
     },
     {
       "id": "pli",
-      "source_sha256": "53f9151e4eaf4cf15dd7e75ec78aad0f81753c977ef0ad4fbd46a80c44a4499b",
+      "source_sha256": "042a6268925cc541787a96d1425534a0889ba89907c42ca665b44dfc811af61f",
       "versions": [
         {
           "wff_version": 2,
@@ -1965,7 +1965,7 @@
               "location": null
             }
           ],
-          "output_sha256": "b9ff68158aa3538f6be327aa5d30e8df1adebc75ce5ccec85a55f9a08becb553"
+          "output_sha256": "46165e1f060a71caca900306c98e9e085884d7b4dce6db223af39c42d83c35a0"
         },
         {
           "wff_version": 3,
@@ -1981,7 +1981,7 @@
               "location": null
             }
           ],
-          "output_sha256": "87fdb5207acec8197bb571313b814f64ae45f3820adb1e4706c0276ac25072f1"
+          "output_sha256": "79507d363db214deae479f4ab7a65694a56ddd1aade6b857819533d57693f917"
         },
         {
           "wff_version": 4,
@@ -1989,7 +1989,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "53f9151e4eaf4cf15dd7e75ec78aad0f81753c977ef0ad4fbd46a80c44a4499b"
+          "output_sha256": "042a6268925cc541787a96d1425534a0889ba89907c42ca665b44dfc811af61f"
         },
         {
           "wff_version": 5,
@@ -1997,7 +1997,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "53f9151e4eaf4cf15dd7e75ec78aad0f81753c977ef0ad4fbd46a80c44a4499b"
+          "output_sha256": "042a6268925cc541787a96d1425534a0889ba89907c42ca665b44dfc811af61f"
         }
       ]
     },
@@ -2078,7 +2078,7 @@
     },
     {
       "id": "poise",
-      "source_sha256": "f0532f6d66a545f0b52154918d34e154de30672b9d2658d5230d4deb6c2f7a68",
+      "source_sha256": "358c068130e9ba563a220d0a7de59d871c04d87c1317eebca9f89de43343c3ea",
       "versions": [
         {
           "wff_version": 2,
@@ -2116,7 +2116,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "f0532f6d66a545f0b52154918d34e154de30672b9d2658d5230d4deb6c2f7a68"
+          "output_sha256": "358c068130e9ba563a220d0a7de59d871c04d87c1317eebca9f89de43343c3ea"
         },
         {
           "wff_version": 5,
@@ -2124,7 +2124,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "f0532f6d66a545f0b52154918d34e154de30672b9d2658d5230d4deb6c2f7a68"
+          "output_sha256": "358c068130e9ba563a220d0a7de59d871c04d87c1317eebca9f89de43343c3ea"
         }
       ]
     },
@@ -2184,7 +2184,7 @@
     },
     {
       "id": "shear",
-      "source_sha256": "1601a4c3d9e28503b95da789d0838c018aadecc245d61cd0858a1aa9620124ea",
+      "source_sha256": "8660ca5a43a0232e4c331d6e8b4b468625407ee3bd3c8541e9a23249aa7a4e71",
       "versions": [
         {
           "wff_version": 2,
@@ -2214,7 +2214,7 @@
               "location": null
             }
           ],
-          "output_sha256": "d1bbf090bf7ba386dd07c00bb163fdd4d19bb86fede354ecf6727b43f7d0f509"
+          "output_sha256": "50a63dceced4b7c9489193958b69808dd78d49e5236ff0ec7087541d57af738a"
         },
         {
           "wff_version": 3,
@@ -2237,7 +2237,7 @@
               "location": null
             }
           ],
-          "output_sha256": "f7dbcee4fd7865baeb415e022b8ac126282a656cfd2b1c5622e255abdfac06db"
+          "output_sha256": "9b5712684deb79eda3db55d40f3ef68e32e530fbbf3afe65d98e55da1f63228a"
         },
         {
           "wff_version": 4,
@@ -2245,7 +2245,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "1601a4c3d9e28503b95da789d0838c018aadecc245d61cd0858a1aa9620124ea"
+          "output_sha256": "8660ca5a43a0232e4c331d6e8b4b468625407ee3bd3c8541e9a23249aa7a4e71"
         },
         {
           "wff_version": 5,
@@ -2253,7 +2253,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "1601a4c3d9e28503b95da789d0838c018aadecc245d61cd0858a1aa9620124ea"
+          "output_sha256": "8660ca5a43a0232e4c331d6e8b4b468625407ee3bd3c8541e9a23249aa7a4e71"
         }
       ]
     },
@@ -2423,7 +2423,7 @@
     },
     {
       "id": "sunshift",
-      "source_sha256": "07542a0e83c9c20fcf4122597dcca8d46f54686979b72a09215a6533eb7a6a46",
+      "source_sha256": "f970a55dcf7089f8494dd2b7576ddd0a72c5b3e9b636dcfc73219b6d408a1f10",
       "versions": [
         {
           "wff_version": 2,
@@ -2461,7 +2461,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "07542a0e83c9c20fcf4122597dcca8d46f54686979b72a09215a6533eb7a6a46"
+          "output_sha256": "f970a55dcf7089f8494dd2b7576ddd0a72c5b3e9b636dcfc73219b6d408a1f10"
         },
         {
           "wff_version": 5,
@@ -2469,13 +2469,13 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "07542a0e83c9c20fcf4122597dcca8d46f54686979b72a09215a6533eb7a6a46"
+          "output_sha256": "f970a55dcf7089f8494dd2b7576ddd0a72c5b3e9b636dcfc73219b6d408a1f10"
         }
       ]
     },
     {
       "id": "turnpoint",
-      "source_sha256": "2e3ab3dcabade19ff058d7daca34691f2a7862075b3ee8da8dfbf8fcd48ca9a3",
+      "source_sha256": "7ee1fdabc4f279bd933ff9d51c415397153ea10df5e3dbc3148c060f518273aa",
       "versions": [
         {
           "wff_version": 2,
@@ -2505,7 +2505,7 @@
               "location": null
             }
           ],
-          "output_sha256": "fdc59c01f7c080906f1ef9feb6af48b42d7fab1545f36161d634e716307111f2"
+          "output_sha256": "bb420b52da9ddcc58471644994227f0535c8e6fb2fc823eadf6a7497d3eec0d2"
         },
         {
           "wff_version": 3,
@@ -2528,7 +2528,7 @@
               "location": null
             }
           ],
-          "output_sha256": "8b2c94bca4d4830772efbc58b2d84b89e5c90df9426dfd97929f2e7ca7374eda"
+          "output_sha256": "eb1255d7466d50cf60f5ae7cbe9a90b556a722b8132f29fa391981acf7fe7ec3"
         },
         {
           "wff_version": 4,
@@ -2536,7 +2536,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "2e3ab3dcabade19ff058d7daca34691f2a7862075b3ee8da8dfbf8fcd48ca9a3"
+          "output_sha256": "7ee1fdabc4f279bd933ff9d51c415397153ea10df5e3dbc3148c060f518273aa"
         },
         {
           "wff_version": 5,
@@ -2544,7 +2544,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "2e3ab3dcabade19ff058d7daca34691f2a7862075b3ee8da8dfbf8fcd48ca9a3"
+          "output_sha256": "7ee1fdabc4f279bd933ff9d51c415397153ea10df5e3dbc3148c060f518273aa"
         }
       ]
     },

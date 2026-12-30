@@ -20,5 +20,7 @@ export OVERLAP_INTER="$source/fonts/Inter.ttf"
 for d in "$source" "$source/Downlink" "$source/Pli" "$source/Passage/source" "$source/Crosslight/source/concept" "$source/Skyfold/source/concept" "$source/Detent/source/concept" "$source/Capstan/source/concept" "$source/Hopper/source/concept" "$source/Pluck/source/concept" "$source/Overlap/source/concept" "$source/HighPass/source/concept" "$source/Ink/source/concept" "$source/Poise/source/concept" "$source/Verge/source/concept" "$source/Inlay/source/concept" "$source/Floret-Bloom/source/concept"; do
   npm ci --prefix "$d" --no-audit --no-fund
 done
+node "$source/Floret-Bloom/source/concept/motion-reference-test.cjs"
+node "$source/Poise/source/concept/motion-reference-test.cjs"
 python "$repo/ci/generate.py" "$source" --clean-required --jobs 3
 python "$source/tools/check-catalog.py" --require-generated
