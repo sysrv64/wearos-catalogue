@@ -176,7 +176,7 @@ for idx,(h,m0,sec) in enumerate([(0,0,0),(1,15,.25),(1,15,.5),(1,15,.75),(3,59,5
         pose(rr,cn,cs,117 if is_active else 106)
         resources(rr,f'//Group[@name="{cn}"]//Group[@name="HourPair"]//Image',f'verge_pair_{h}')
         resources(rr,f'//Group[@name="{cn}"]//Group[@name="MinutePair"]//Image',f'verge_pair_{m0}')
-        hour_ang=h%12*30+m0*.5+(sec/120 if is_active else 0)
+        hour_ang=h%12*30+m0*.5+(math.floor(sec)/120 if is_active else 0)
         minute_ang=m0*6+(6*ease(sec,59.84,60) if is_active else 0)
         attr(rr,'HourHand' if is_active else 'AmbientHour','angle',hour_ang)
         attr(rr,'MinuteHand' if is_active else 'AmbientMinute','angle',minute_ang)
@@ -189,9 +189,11 @@ for idx,(h,m0,sec) in enumerate([(0,0,0),(1,15,.25),(1,15,.5),(1,15,.75),(3,59,5
             resources(rr,'//Group[@name="FieldSample"]//Image',f'verge_field_{field_idx}')
             attr(rr,'OpticalRibs','angle',m0*6)
             for n,ang in [('WaveLeft',(m0+sec/60-(60-sec)/2)*6),('WaveRight',(m0+sec/60+(60-sec)/2)*6)]:
-                shown=sec>.85;visible(rr,n,int(shown))
+                shown=sec>.85
+                el(rr,'Visible',select=f'//Group[@name="{n}"]/PartImage[Image[@resource="verge_bead"]]',count=int(shown))
                 if shown:attr(rr,n,'angle',ang)
-            flash=sec<1.24;visible(rr,'HubPulse',int(flash))
+            flash=sec<1.24
+            el(rr,'Visible',select='//Group[@name="HubPulse"]/PartImage[Image[@resource="verge_flash"]]',count=int(flash))
             if flash:attr(rr,'HubPulse','angle',m0*6)
             for n,sign in [('verge_sphere_l',-1),('verge_sphere_r',1)]:
                 el(rr,'Attribute',select=f'//Group[@name="CounterReadout"]/PartImage[Image[@resource="{n}"]]',target='x',equals=227+sign*.4*(60-sec),epsilon=.0001)

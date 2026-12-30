@@ -277,14 +277,14 @@
       <PartDraw x="0" y="0" width="1" height="1">
         <Line startX="0" startY="0" endX="0" endY="0">
           <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="240+cos(([REFERENCE.la]+[REFERENCE.lb])/2)*[REFERENCE.ldist]" />
+          <Transform target="startX" value="240+cos([REFERENCE.la]+[REFERENCE.ldel]/2)*[REFERENCE.ldist]" />
           <Reference name="lx2" source="startX" defaultValue="0" />
         </Line>
       </PartDraw>
       <PartDraw x="0" y="0" width="1" height="1">
         <Line startX="0" startY="0" endX="0" endY="0">
           <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="240+sin(([REFERENCE.la]+[REFERENCE.lb])/2)*[REFERENCE.ldist]" />
+          <Transform target="startX" value="240+sin([REFERENCE.la]+[REFERENCE.ldel]/2)*[REFERENCE.ldist]" />
           <Reference name="ly2" source="startX" defaultValue="0" />
         </Line>
       </PartDraw>
@@ -3545,14 +3545,14 @@
       <PartDraw x="0" y="0" width="1" height="1">
         <Line startX="0" startY="0" endX="0" endY="0">
           <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="240+cos(([REFERENCE.aa]+[REFERENCE.ab])/2)*[REFERENCE.adist]" />
+          <Transform target="startX" value="240+cos([REFERENCE.aa]+[REFERENCE.adel]/2)*[REFERENCE.adist]" />
           <Reference name="ax2" source="startX" defaultValue="0" />
         </Line>
       </PartDraw>
       <PartDraw x="0" y="0" width="1" height="1">
         <Line startX="0" startY="0" endX="0" endY="0">
           <Stroke color="#00000000" thickness="1" cap="BUTT" />
-          <Transform target="startX" value="240+sin(([REFERENCE.aa]+[REFERENCE.ab])/2)*[REFERENCE.adist]" />
+          <Transform target="startX" value="240+sin([REFERENCE.aa]+[REFERENCE.adel]/2)*[REFERENCE.adist]" />
           <Reference name="ay2" source="startX" defaultValue="0" />
         </Line>
       </PartDraw>

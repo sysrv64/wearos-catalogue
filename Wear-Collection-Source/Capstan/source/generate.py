@@ -397,7 +397,7 @@ for ambient in (False, True):
             put(key + 'len', f'sqrt(clamp(pow({length},2)-{(ra - rb) ** 2},0,1000000))')
 
     # World-frame upright reading-wheel centers (for HourWheel, MinuteWheel, CalendarWheel & slot clearance).
-    for i, (theta, r) in enumerate([(q('a'), q('reach')), (q('b'), '146'), (f'({q("a")}+{q("b")})/2', q('dist'))]):
+    for i, (theta, r) in enumerate([(q('a'), q('reach')), (q('b'), '146'), (f'{q("a")}+{q("del")}/2', q('dist'))]):
         put(f'x{i}', f'240+cos({theta})*{r}')
         put(f'y{i}', f'240+sin({theta})*{r}')
 

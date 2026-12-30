@@ -66,7 +66,7 @@ power and end-to-end latency require the paired watch and real traces.
 
 | Face | Decision |
 |---|---|
-| Capstan | Preserve the preceding real-device optimization: scalar route selection, rotational symmetry, batched ticks, bounded-error perforations. Do not reintroduce a large geometric reference DAG. |
+| Capstan | Preserve the preceding real-device optimization: scalar route selection, rotational symmetry, batched ticks and bounded-error perforations. Corrected the raw-angle midpoint used for the upright calendar wheel: use the normalized belt angle instead of the unwrapped average. Independent 172,800 active/ambient center comparisons passed; no extra high-rate expression was introduced. |
 | Carry | Exact-authored brief teeth transition and 1 Hz resting teeth were previously optimized. Target interpolation cannot reproduce the discontinuous mechanical rollover without separately proving it. |
 | Daylight | Sunrise/sunset interval position derives from real local astronomical/day data, not a cyclic animation. Leave native day-dependent geometry intact. |
 | Detent | Gear snap, pawl and oscillating balance have specific fractional timing; true-time hands remain analytical. No blind interpolation of oscillatory or modulo-reset motion. |
@@ -88,7 +88,7 @@ power and end-to-end latency require the paired watch and real traces.
 | Raster | Analytic scan chord endpoints, coupled masks and abrupt minute rollover. Ordinary independent transforms do not preserve the crossing geometry at rollover. |
 | Skyfold | Exact cosine fold timing and weather-related rain conditions; previous shared-rain scene preserved. A single native translation cannot represent clipped weather trajectories and fold visibility. |
 | Sling | Seconds bead follows an adaptive nonlinear bridge or rim; native full-circle sweep cannot represent both coupled paths. |
-| Verge | Preserve exact previous optimization of cropped field assets, quarter-second rollover and time-sensitive clearance. |
+| Phaseclasp | Preserve exact previous optimization of cropped field assets, quarter-second rollover and time-sensitive clearance. |
 | Vernier | Minute-index logical scale and wrap, not a continuous seconds animation; don't change the time semantics. |
 
 ## Verification

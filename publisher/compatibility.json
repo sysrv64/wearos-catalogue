@@ -57,7 +57,7 @@
     },
     {
       "id": "capstan",
-      "source_sha256": "39e7ea663ec474528231416b408d4ca58ced6877d273a208e7618bb96ec043af",
+      "source_sha256": "8052ccd4ee5857717610b63e7a36a6be3cf60f4903eafa09d81088df1d1aa59f",
       "versions": [
         {
           "wff_version": 2,
@@ -95,7 +95,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "39e7ea663ec474528231416b408d4ca58ced6877d273a208e7618bb96ec043af"
+          "output_sha256": "8052ccd4ee5857717610b63e7a36a6be3cf60f4903eafa09d81088df1d1aa59f"
         },
         {
           "wff_version": 5,
@@ -103,7 +103,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "39e7ea663ec474528231416b408d4ca58ced6877d273a208e7618bb96ec043af"
+          "output_sha256": "8052ccd4ee5857717610b63e7a36a6be3cf60f4903eafa09d81088df1d1aa59f"
         }
       ]
     },

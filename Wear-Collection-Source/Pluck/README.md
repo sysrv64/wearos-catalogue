@@ -14,13 +14,16 @@ shown only when the upper-left interior is clear of the hands and calendar.
 The choice is designed to leave the original dial untouched by default.
 
 Sixty angular positions remain fixed while the seven currently loaded,
-oscillating or glowing reeds use live analytic geometry. Each is computed from
-the original 16-segment inextensible cantilever integration, with independent
-length-dependent frequency, exponential damping, release timing and five-second
-glow. The plectrum nose uses 57 exact path samples with at most 0.125 design
-unit quantization; its rotation follows actual seconds and milliseconds. Hour
-and minute transformations, fork aperture and four calendar-sector margins
-derive from real local time. The AOD draws all 60 shorter marks and outlined
+oscillating or glowing reeds use live analytic geometry. Four older glowing
+reeds are straight; the three potentially bent reeds use a six-segment
+closed-form approximation of the original inextensible cantilever, with
+independent length-dependent frequency, exponential damping, release timing
+and five-second glow. The source contract verifies actual visible line
+coordinates and bounds half/tip error against the retained 16-segment source
+model to 0.05 design pixels. The plectrum nose uses 57 exact path samples
+with at most 0.125 design unit quantization; its rotation follows seconds and
+milliseconds. Hour and minute transformations, fork aperture and calendar
+sector margins update from real local time at one-second cadence. The AOD draws all 60 shorter marks and outlined
 hands, retains the calendaring and fork opening, and has no seconds display.
 Its hand state is evaluated at the beginning of each minute.
 

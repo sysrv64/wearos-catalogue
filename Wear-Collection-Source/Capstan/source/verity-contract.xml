@@ -4,46 +4,55 @@
     <Set name="DAY" type="number" value="28" />
     <Visible id="active-mode" select="//Group[@name='Active']" count="1" />
     <Visible id="ambient-mode" select="//Group[@name='Ambient']" count="0" />
-    <Visible id="seconds-bead" select="//Group[@name='SecondsBead']" count="1" />
-    <Visible id="perforations" select="//PartDraw[starts-with(@name,'Mark_')]" count="60" />
+    <Visible id="seconds-bead" select="//PartDraw[starts-with(@name,'SecondsBead_')]" count="1" />
+    <Visible id="perforations" select="//PartDraw[starts-with(@name,'Dot_')]" count="60" />
     <Visible id="white-wheel" select="//Group[@name='HourWheel']" count="1" />
     <Visible id="accent-wheel" select="//Group[@name='MinuteWheel']" count="1" />
     <Visible id="calendar-wheel" select="//Group[@name='CalendarWheel']" count="1" />
     <Reference name="lroute" equals="2" epsilon="0" />
-    <Reference name="lcount" equals="4" epsilon="0" />
-    <Reference name="lx0" equals="240" epsilon="0.01" />
-    <Reference name="ly0" equals="232" epsilon="0.01" />
-    <Reference name="lx1" equals="240" epsilon="0.01" />
-    <Reference name="ly1" equals="94" epsilon="0.01" />
-    <Reference name="lx2" equals="240" epsilon="0.01" />
-    <Reference name="ly2" equals="389" epsilon="0.01" />
-    <Reference name="ltotal" equals="1032.4361176033897" epsilon="0.08" />
-    <Reference name="ldot60x" equals="240.00000000000003" epsilon="0.08" />
-    <Reference name="ldot60y" equals="28" epsilon="0.08" />
+    <Visible id="contour-edge-count" select="//Group[@name='BeltContour']//Line" count="4" />
+    <Reference name="lx0" equals="240.0" epsilon="0.01" />
+    <Reference name="ly0" equals="232.0" epsilon="0.01" />
+    <Reference name="lx1" equals="240.0" epsilon="0.01" />
+    <Reference name="ly1" equals="94.0" epsilon="0.01" />
+    <Reference name="lx2" equals="240.0" epsilon="0.01" />
+    <Reference name="ly2" equals="389.0" epsilon="0.01" />
+    <Value id="contour-length" expression="([REFERENCE.le10len]+(([REFERENCE.le02p]-[REFERENCE.le10p]+12.566370614359172)%6.283185307179586)*94)+([REFERENCE.le02len]+(([REFERENCE.le20p]-[REFERENCE.le02p]+12.566370614359172)%6.283185307179586)*62)+([REFERENCE.le20len]+(([REFERENCE.le01p]-[REFERENCE.le20p]+12.566370614359172)%6.283185307179586)*94)+([REFERENCE.le01len]+(([REFERENCE.le10p]-[REFERENCE.le01p]+12.566370614359172)%6.283185307179586)*76)" equals="1032.4361176033894" epsilon="0.08" />
+    <Attribute id="perforation-zero-x" select="//Group[@name='Mark_0']" target="x" equals="441.0" epsilon="1.1" />
+    <Attribute id="perforation-zero-y" select="//Group[@name='Mark_0']" target="y" equals="228.99999999999991" epsilon="1.1" />
     <Resources select="//Group[@name='HourDigits']//Image" equals="cap_hour_fill_0 cap_hour_fill_0" />
     <Resources select="//Group[@name='MinuteDigits']//Image" equals="cap_minute_fill_0 cap_minute_fill_0" />
     <Resources select="//Group[@name='Weekday']//Image" equals="cap_week_3" />
     <Resources select="//Group[@name='Date']//Image" equals="cap_date_28" />
+    <Visible id="correct-second-bead" select="//PartDraw[@name='SecondsBead_0']" count="1" />
+    <Attribute id="perforation-0-x" select="//Group[@name='Mark_0']" target="x" equals="441.0" epsilon="1.1" />
+    <Attribute id="perforation-0-y" select="//Group[@name='Mark_0']" target="y" equals="228.99999999999991" epsilon="1.1" />
+    <Attribute id="perforation-45-x" select="//Group[@name='Mark_45']" target="x" equals="237.3995144475571" epsilon="1.1" />
+    <Attribute id="perforation-45-y" select="//Group[@name='Mark_45']" target="y" equals="145.0009500755741" epsilon="1.1" />
+    <Attribute id="perforation-30-x" select="//Group[@name='Mark_30']" target="x" equals="28.0" epsilon="1.1" />
+    <Attribute id="perforation-30-y" select="//Group[@name='Mark_30']" target="y" equals="229.00000000000009" epsilon="1.1" />
+    <Attribute id="perforation-15-x" select="//Group[@name='Mark_15']" target="x" equals="237.39951444755704" epsilon="1.1" />
+    <Attribute id="perforation-15-y" select="//Group[@name='Mark_15']" target="y" equals="312.9990499244259" epsilon="1.1" />
   </Scenario>
   <Scenario id="fixture-1" mode="AMBIENT" time="00:00:00">
     <Set name="DAY_OF_WEEK" type="number" value="3" />
     <Set name="DAY" type="number" value="28" />
     <Visible id="active-mode" select="//Group[@name='Active']" count="0" />
     <Visible id="ambient-mode" select="//Group[@name='Ambient']" count="1" />
-    <Visible id="seconds-bead" select="//Group[@name='SecondsBead']" count="0" />
-    <Visible id="perforations" select="//PartDraw[starts-with(@name,'Mark_')]" count="0" />
+    <Visible id="seconds-bead" select="//PartDraw[starts-with(@name,'SecondsBead_')]" count="0" />
+    <Visible id="perforations" select="//PartDraw[starts-with(@name,'Dot_')]" count="0" />
     <Visible id="white-wheel" select="//Group[@name='HourWheel']" count="1" />
     <Visible id="accent-wheel" select="//Group[@name='MinuteWheel']" count="1" />
     <Visible id="calendar-wheel" select="//Group[@name='CalendarWheel']" count="1" />
     <Reference name="aroute" equals="2" epsilon="0" />
-    <Reference name="acount" equals="4" epsilon="0" />
-    <Reference name="ax0" equals="240" epsilon="0.01" />
-    <Reference name="ay0" equals="232" epsilon="0.01" />
-    <Reference name="ax1" equals="240" epsilon="0.01" />
-    <Reference name="ay1" equals="94" epsilon="0.01" />
-    <Reference name="ax2" equals="240" epsilon="0.01" />
-    <Reference name="ay2" equals="389" epsilon="0.01" />
-    <Reference name="atotal" equals="1032.4361176033897" epsilon="0.08" />
+    <Visible id="contour-edge-count" select="//Group[@name='BeltContour']//Line" count="4" />
+    <Reference name="ax0" equals="240.0" epsilon="0.01" />
+    <Reference name="ay0" equals="232.0" epsilon="0.01" />
+    <Reference name="ax1" equals="240.0" epsilon="0.01" />
+    <Reference name="ay1" equals="94.0" epsilon="0.01" />
+    <Reference name="ax2" equals="240.0" epsilon="0.01" />
+    <Reference name="ay2" equals="389.0" epsilon="0.01" />
+    <Value id="contour-length" expression="([REFERENCE.ae10len]+(([REFERENCE.ae02p]-[REFERENCE.ae10p]+12.566370614359172)%6.283185307179586)*94)+([REFERENCE.ae02len]+(([REFERENCE.ae20p]-[REFERENCE.ae02p]+12.566370614359172)%6.283185307179586)*62)+([REFERENCE.ae20len]+(([REFERENCE.ae01p]-[REFERENCE.ae20p]+12.566370614359172)%6.283185307179586)*94)+([REFERENCE.ae01len]+(([REFERENCE.ae10p]-[REFERENCE.ae01p]+12.566370614359172)%6.283185307179586)*76)" equals="1032.4361176033894" epsilon="0.08" />
     <Resources select="//Group[@name='HourDigits']//Image" equals="cap_hour_outline_0 cap_hour_outline_0" />
     <Resources select="//Group[@name='MinuteDigits']//Image" equals="cap_minute_outline_0 cap_minute_outline_0" />
     <Resources select="//Group[@name='Weekday']//Image" equals="cap_week_3" />
@@ -54,46 +63,55 @@
     <Set name="DAY" type="number" value="28" />
     <Visible id="active-mode" select="//Group[@name='Active']" count="1" />
     <Visible id="ambient-mode" select="//Group[@name='Ambient']" count="0" />
-    <Visible id="seconds-bead" select="//Group[@name='SecondsBead']" count="1" />
-    <Visible id="perforations" select="//PartDraw[starts-with(@name,'Mark_')]" count="60" />
+    <Visible id="seconds-bead" select="//PartDraw[starts-with(@name,'SecondsBead_')]" count="1" />
+    <Visible id="perforations" select="//PartDraw[starts-with(@name,'Dot_')]" count="60" />
     <Visible id="white-wheel" select="//Group[@name='HourWheel']" count="1" />
     <Visible id="accent-wheel" select="//Group[@name='MinuteWheel']" count="1" />
     <Visible id="calendar-wheel" select="//Group[@name='CalendarWheel']" count="1" />
     <Reference name="lroute" equals="0" epsilon="0" />
-    <Reference name="lcount" equals="3" epsilon="0" />
+    <Visible id="contour-edge-count" select="//Group[@name='BeltContour']//Line" count="3" />
     <Reference name="lx0" equals="240.42101154864883" epsilon="0.01" />
     <Reference name="ly0" equals="232.01108585126212" epsilon="0.01" />
     <Reference name="lx1" equals="326.2284274725091" epsilon="0.01" />
     <Reference name="ly1" equals="122.18379442700491" epsilon="0.01" />
     <Reference name="lx2" equals="189.99730114728112" epsilon="0.01" />
     <Reference name="ly2" equals="380.35928935216333" epsilon="0.01" />
-    <Reference name="ltotal" equals="1034.5401374287646" epsilon="0.08" />
-    <Reference name="ldot60x" equals="384.6095426469616" epsilon="0.08" />
-    <Reference name="ldot60y" equals="91.39994491159642" epsilon="0.08" />
+    <Value id="contour-length" expression="([REFERENCE.le12len]+(([REFERENCE.le20p]-[REFERENCE.le12p]+12.566370614359172)%6.283185307179586)*62)+([REFERENCE.le20len]+(([REFERENCE.le01p]-[REFERENCE.le20p]+12.566370614359172)%6.283185307179586)*94)+([REFERENCE.le01len]+(([REFERENCE.le12p]-[REFERENCE.le01p]+12.566370614359172)%6.283185307179586)*76)" equals="1034.5401374287649" epsilon="0.08" />
+    <Attribute id="perforation-zero-x" select="//Group[@name='Mark_0']" target="x" equals="406.4277942409064" epsilon="1.1" />
+    <Attribute id="perforation-zero-y" select="//Group[@name='Mark_0']" target="y" equals="345.0317966369848" epsilon="1.1" />
     <Resources select="//Group[@name='HourDigits']//Image" equals="cap_hour_fill_0 cap_hour_fill_0" />
     <Resources select="//Group[@name='MinuteDigits']//Image" equals="cap_minute_fill_0 cap_minute_fill_6" />
     <Resources select="//Group[@name='Weekday']//Image" equals="cap_week_3" />
     <Resources select="//Group[@name='Date']//Image" equals="cap_date_28" />
+    <Visible id="correct-second-bead" select="//PartDraw[@name='SecondsBead_2']" count="1" />
+    <Attribute id="perforation-2-x" select="//Group[@name='Mark_2']" target="x" equals="385.00442126227136" epsilon="1.1" />
+    <Attribute id="perforation-2-y" select="//Group[@name='Mark_2']" target="y" equals="365.58886024659455" epsilon="1.1" />
+    <Attribute id="perforation-45-x" select="//Group[@name='Mark_45']" target="x" equals="284.34831619164925" epsilon="1.1" />
+    <Attribute id="perforation-45-y" select="//Group[@name='Mark_45']" target="y" equals="159.61601803142455" epsilon="1.1" />
+    <Attribute id="perforation-30-x" select="//Group[@name='Mark_30']" target="x" equals="47.98856319229466" epsilon="1.1" />
+    <Attribute id="perforation-30-y" select="//Group[@name='Mark_30']" target="y" equals="151.18849200491243" epsilon="1.1" />
+    <Attribute id="perforation-15-x" select="//Group[@name='Mark_15']" target="x" equals="190.57718754249433" epsilon="1.1" />
+    <Attribute id="perforation-15-y" select="//Group[@name='Mark_15']" target="y" equals="299.5571055590797" epsilon="1.1" />
   </Scenario>
   <Scenario id="fixture-3" mode="AMBIENT" time="00:06:02">
     <Set name="DAY_OF_WEEK" type="number" value="3" />
     <Set name="DAY" type="number" value="28" />
     <Visible id="active-mode" select="//Group[@name='Active']" count="0" />
     <Visible id="ambient-mode" select="//Group[@name='Ambient']" count="1" />
-    <Visible id="seconds-bead" select="//Group[@name='SecondsBead']" count="0" />
-    <Visible id="perforations" select="//PartDraw[starts-with(@name,'Mark_')]" count="0" />
+    <Visible id="seconds-bead" select="//PartDraw[starts-with(@name,'SecondsBead_')]" count="0" />
+    <Visible id="perforations" select="//PartDraw[starts-with(@name,'Dot_')]" count="0" />
     <Visible id="white-wheel" select="//Group[@name='HourWheel']" count="1" />
     <Visible id="accent-wheel" select="//Group[@name='MinuteWheel']" count="1" />
     <Visible id="calendar-wheel" select="//Group[@name='CalendarWheel']" count="1" />
     <Reference name="aroute" equals="2" epsilon="0" />
-    <Reference name="acount" equals="4" epsilon="0" />
+    <Visible id="contour-edge-count" select="//Group[@name='BeltContour']//Line" count="4" />
     <Reference name="ax0" equals="240.41868764994356" epsilon="0.01" />
     <Reference name="ay0" equals="232.0109637219634" epsilon="0.01" />
     <Reference name="ax1" equals="325.8166468347011" epsilon="0.01" />
     <Reference name="ay1" equals="121.88351882125767" epsilon="0.01" />
     <Reference name="ax2" equals="190.2627779741681" epsilon="0.01" />
     <Reference name="ay2" equals="380.45358217273457" epsilon="0.01" />
-    <Reference name="atotal" equals="1034.5178917105773" epsilon="0.08" />
+    <Value id="contour-length" expression="([REFERENCE.ae10len]+(([REFERENCE.ae02p]-[REFERENCE.ae10p]+12.566370614359172)%6.283185307179586)*94)+([REFERENCE.ae02len]+(([REFERENCE.ae20p]-[REFERENCE.ae02p]+12.566370614359172)%6.283185307179586)*62)+([REFERENCE.ae20len]+(([REFERENCE.ae01p]-[REFERENCE.ae20p]+12.566370614359172)%6.283185307179586)*94)+([REFERENCE.ae01len]+(([REFERENCE.ae10p]-[REFERENCE.ae01p]+12.566370614359172)%6.283185307179586)*76)" equals="1034.5178917105773" epsilon="0.08" />
     <Resources select="//Group[@name='HourDigits']//Image" equals="cap_hour_outline_0 cap_hour_outline_0" />
     <Resources select="//Group[@name='MinuteDigits']//Image" equals="cap_minute_outline_0 cap_minute_outline_6" />
     <Resources select="//Group[@name='Weekday']//Image" equals="cap_week_3" />
@@ -104,46 +122,55 @@
     <Set name="DAY" type="number" value="28" />
     <Visible id="active-mode" select="//Group[@name='Active']" count="1" />
     <Visible id="ambient-mode" select="//Group[@name='Ambient']" count="0" />
-    <Visible id="seconds-bead" select="//Group[@name='SecondsBead']" count="1" />
-    <Visible id="perforations" select="//PartDraw[starts-with(@name,'Mark_')]" count="60" />
+    <Visible id="seconds-bead" select="//PartDraw[starts-with(@name,'SecondsBead_')]" count="1" />
+    <Visible id="perforations" select="//PartDraw[starts-with(@name,'Dot_')]" count="60" />
     <Visible id="white-wheel" select="//Group[@name='HourWheel']" count="1" />
     <Visible id="accent-wheel" select="//Group[@name='MinuteWheel']" count="1" />
     <Visible id="calendar-wheel" select="//Group[@name='CalendarWheel']" count="1" />
     <Reference name="lroute" equals="3" epsilon="0" />
-    <Reference name="lcount" equals="2" epsilon="0" />
+    <Visible id="contour-edge-count" select="//Group[@name='BeltContour']//Line" count="2" />
     <Reference name="lx0" equals="273.47893272470753" epsilon="0.01" />
     <Reference name="ly0" equals="124.76475771876683" epsilon="0.01" />
     <Reference name="lx1" equals="203.69127647393123" epsilon="0.01" />
     <Reference name="ly1" equals="381.41314152478014" epsilon="0.01" />
     <Reference name="lx2" equals="219.68303274473195" epsilon="0.01" />
     <Reference name="ly2" equals="234.44190670964318" epsilon="0.01" />
-    <Reference name="ltotal" equals="1067.224406240396" epsilon="0.08" />
-    <Reference name="ldot60x" equals="208.66714043923432" epsilon="0.08" />
-    <Reference name="ldot60y" equals="71.32851925885394" epsilon="0.08" />
+    <Value id="contour-length" expression="([REFERENCE.le10len]+(([REFERENCE.le01p]-[REFERENCE.le10p]+12.566370614359172)%6.283185307179586)*94)+([REFERENCE.le01len]+(([REFERENCE.le10p]-[REFERENCE.le01p]+12.566370614359172)%6.283185307179586)*76)" equals="1067.224406240396" epsilon="0.08" />
+    <Attribute id="perforation-zero-x" select="//Group[@name='Mark_0']" target="x" equals="17.104609202464914" epsilon="1.1" />
+    <Attribute id="perforation-zero-y" select="//Group[@name='Mark_0']" target="y" equals="235.65908092456388" epsilon="1.1" />
     <Resources select="//Group[@name='HourDigits']//Image" equals="cap_hour_fill_0 cap_hour_fill_0" />
     <Resources select="//Group[@name='MinuteDigits']//Image" equals="cap_minute_fill_3 cap_minute_fill_2" />
     <Resources select="//Group[@name='Weekday']//Image" equals="cap_week_3" />
     <Resources select="//Group[@name='Date']//Image" equals="cap_date_28" />
+    <Visible id="correct-second-bead" select="//PartDraw[@name='SecondsBead_24']" count="1" />
+    <Attribute id="perforation-24-x" select="//Group[@name='Mark_24']" target="x" equals="382.23256876527256" epsilon="1.1" />
+    <Attribute id="perforation-24-y" select="//Group[@name='Mark_24']" target="y" equals="151.85340984034724" epsilon="1.1" />
+    <Attribute id="perforation-45-x" select="//Group[@name='Mark_45']" target="x" equals="233.19573517978193" epsilon="1.1" />
+    <Attribute id="perforation-45-y" select="//Group[@name='Mark_45']" target="y" equals="307.25572544199105" epsilon="1.1" />
+    <Attribute id="perforation-30-x" select="//Group[@name='Mark_30']" target="x" equals="432.96540245615574" epsilon="1.1" />
+    <Attribute id="perforation-30-y" select="//Group[@name='Mark_30']" target="y" equals="226.58935892846006" epsilon="1.1" />
+    <Attribute id="perforation-15-x" select="//Group[@name='Mark_15']" target="x" equals="228.41988759810647" epsilon="1.1" />
+    <Attribute id="perforation-15-y" select="//Group[@name='Mark_15']" target="y" equals="154.9665750406229" epsilon="1.1" />
   </Scenario>
   <Scenario id="fixture-5" mode="AMBIENT" time="00:32:24">
     <Set name="DAY_OF_WEEK" type="number" value="3" />
     <Set name="DAY" type="number" value="28" />
     <Visible id="active-mode" select="//Group[@name='Active']" count="0" />
     <Visible id="ambient-mode" select="//Group[@name='Ambient']" count="1" />
-    <Visible id="seconds-bead" select="//Group[@name='SecondsBead']" count="0" />
-    <Visible id="perforations" select="//PartDraw[starts-with(@name,'Mark_')]" count="0" />
+    <Visible id="seconds-bead" select="//PartDraw[starts-with(@name,'SecondsBead_')]" count="0" />
+    <Visible id="perforations" select="//PartDraw[starts-with(@name,'Dot_')]" count="0" />
     <Visible id="white-wheel" select="//Group[@name='HourWheel']" count="1" />
     <Visible id="accent-wheel" select="//Group[@name='MinuteWheel']" count="1" />
     <Visible id="calendar-wheel" select="//Group[@name='CalendarWheel']" count="1" />
     <Reference name="aroute" equals="0" epsilon="0" />
-    <Reference name="acount" equals="3" epsilon="0" />
+    <Visible id="contour-edge-count" select="//Group[@name='BeltContour']//Line" count="3" />
     <Reference name="ax0" equals="273.0764826980399" epsilon="0.01" />
     <Reference name="ay0" equals="124.64859648740173" epsilon="0.01" />
     <Reference name="ax1" equals="209.64489314060717" epsilon="0.01" />
     <Reference name="ay1" equals="382.8095497071356" epsilon="0.01" />
     <Reference name="ax2" equals="194.58994161800953" epsilon="0.01" />
     <Reference name="ay2" equals="228.6780008346261" epsilon="0.01" />
-    <Reference name="atotal" equals="1072.573548772495" epsilon="0.08" />
+    <Value id="contour-length" expression="([REFERENCE.ae12len]+(([REFERENCE.ae20p]-[REFERENCE.ae12p]+12.566370614359172)%6.283185307179586)*62)+([REFERENCE.ae20len]+(([REFERENCE.ae01p]-[REFERENCE.ae20p]+12.566370614359172)%6.283185307179586)*94)+([REFERENCE.ae01len]+(([REFERENCE.ae12p]-[REFERENCE.ae01p]+12.566370614359172)%6.283185307179586)*76)" equals="1072.573548772495" epsilon="0.08" />
     <Resources select="//Group[@name='HourDigits']//Image" equals="cap_hour_outline_0 cap_hour_outline_0" />
     <Resources select="//Group[@name='MinuteDigits']//Image" equals="cap_minute_outline_3 cap_minute_outline_2" />
     <Resources select="//Group[@name='Weekday']//Image" equals="cap_week_3" />
@@ -154,46 +181,55 @@
     <Set name="DAY" type="number" value="28" />
     <Visible id="active-mode" select="//Group[@name='Active']" count="1" />
     <Visible id="ambient-mode" select="//Group[@name='Ambient']" count="0" />
-    <Visible id="seconds-bead" select="//Group[@name='SecondsBead']" count="1" />
-    <Visible id="perforations" select="//PartDraw[starts-with(@name,'Mark_')]" count="60" />
+    <Visible id="seconds-bead" select="//PartDraw[starts-with(@name,'SecondsBead_')]" count="1" />
+    <Visible id="perforations" select="//PartDraw[starts-with(@name,'Dot_')]" count="60" />
     <Visible id="white-wheel" select="//Group[@name='HourWheel']" count="1" />
     <Visible id="accent-wheel" select="//Group[@name='MinuteWheel']" count="1" />
     <Visible id="calendar-wheel" select="//Group[@name='CalendarWheel']" count="1" />
     <Reference name="lroute" equals="1" epsilon="0" />
-    <Reference name="lcount" equals="3" epsilon="0" />
+    <Visible id="contour-edge-count" select="//Group[@name='BeltContour']//Line" count="3" />
     <Reference name="lx0" equals="274.1487738381863" epsilon="0.01" />
     <Reference name="ly0" equals="124.9614792978091" epsilon="0.01" />
     <Reference name="lx1" equals="193.91524060572306" epsilon="0.01" />
     <Reference name="ly1" equals="378.5358977000965" epsilon="0.01" />
     <Reference name="lx2" equals="260.8364054521662" epsilon="0.01" />
     <Reference name="ly2" equals="246.55636861585668" epsilon="0.01" />
-    <Reference name="ltotal" equals="1067.2195339128084" epsilon="0.08" />
-    <Reference name="ldot60x" equals="131.1320429297333" epsilon="0.08" />
-    <Reference name="ldot60y" equals="398.88952365660833" epsilon="0.08" />
+    <Value id="contour-length" expression="([REFERENCE.le10len]+(([REFERENCE.le02p]-[REFERENCE.le10p]+12.566370614359172)%6.283185307179586)*94)+([REFERENCE.le02len]+(([REFERENCE.le21p]-[REFERENCE.le02p]+12.566370614359172)%6.283185307179586)*62)+([REFERENCE.le21len]+(([REFERENCE.le10p]-[REFERENCE.le21p]+12.566370614359172)%6.283185307179586)*76)" equals="1067.2195339128084" epsilon="0.08" />
+    <Attribute id="perforation-zero-x" select="//Group[@name='Mark_0']" target="x" equals="17.11250083102469" epsilon="1.1" />
+    <Attribute id="perforation-zero-y" select="//Group[@name='Mark_0']" target="y" equals="222.09437215616956" epsilon="1.1" />
     <Resources select="//Group[@name='HourDigits']//Image" equals="cap_hour_fill_0 cap_hour_fill_0" />
     <Resources select="//Group[@name='MinuteDigits']//Image" equals="cap_minute_fill_3 cap_minute_fill_3" />
     <Resources select="//Group[@name='Weekday']//Image" equals="cap_week_3" />
     <Resources select="//Group[@name='Date']//Image" equals="cap_date_28" />
+    <Visible id="correct-second-bead" select="//PartDraw[@name='SecondsBead_4']" count="1" />
+    <Attribute id="perforation-4-x" select="//Group[@name='Mark_4']" target="x" equals="45.69897499375105" epsilon="1.1" />
+    <Attribute id="perforation-4-y" select="//Group[@name='Mark_4']" target="y" equals="169.84894729477918" epsilon="1.1" />
+    <Attribute id="perforation-45-x" select="//Group[@name='Mark_45']" target="x" equals="228.32543168688034" epsilon="1.1" />
+    <Attribute id="perforation-45-y" select="//Group[@name='Mark_45']" target="y" equals="303.002642301772" epsilon="1.1" />
+    <Attribute id="perforation-30-x" select="//Group[@name='Mark_30']" target="x" equals="432.9627921299325" epsilon="1.1" />
+    <Attribute id="perforation-30-y" select="//Group[@name='Mark_30']" target="y" equals="231.49990754744053" epsilon="1.1" />
+    <Attribute id="perforation-15-x" select="//Group[@name='Mark_15']" target="x" equals="233.28681648849698" epsilon="1.1" />
+    <Attribute id="perforation-15-y" select="//Group[@name='Mark_15']" target="y" equals="150.66835195686124" epsilon="1.1" />
   </Scenario>
   <Scenario id="fixture-7" mode="AMBIENT" time="00:33:04">
     <Set name="DAY_OF_WEEK" type="number" value="3" />
     <Set name="DAY" type="number" value="28" />
     <Visible id="active-mode" select="//Group[@name='Active']" count="0" />
     <Visible id="ambient-mode" select="//Group[@name='Ambient']" count="1" />
-    <Visible id="seconds-bead" select="//Group[@name='SecondsBead']" count="0" />
-    <Visible id="perforations" select="//PartDraw[starts-with(@name,'Mark_')]" count="0" />
+    <Visible id="seconds-bead" select="//PartDraw[starts-with(@name,'SecondsBead_')]" count="0" />
+    <Visible id="perforations" select="//PartDraw[starts-with(@name,'Dot_')]" count="0" />
     <Visible id="white-wheel" select="//Group[@name='HourWheel']" count="1" />
     <Visible id="accent-wheel" select="//Group[@name='MinuteWheel']" count="1" />
     <Visible id="calendar-wheel" select="//Group[@name='CalendarWheel']" count="1" />
     <Reference name="aroute" equals="3" epsilon="0" />
-    <Reference name="acount" equals="2" epsilon="0" />
+    <Visible id="contour-edge-count" select="//Group[@name='BeltContour']//Line" count="2" />
     <Reference name="ax0" equals="274.08184136447073" epsilon="0.01" />
     <Reference name="ay0" equals="124.94163181581683" epsilon="0.01" />
     <Reference name="ax1" equals="194.8835188212577" epsilon="0.01" />
     <Reference name="ay1" equals="378.85425137909243" epsilon="0.01" />
     <Reference name="ax2" equals="256.76360610442214" epsilon="0.01" />
     <Reference name="ay2" equals="245.20523805322298" epsilon="0.01" />
-    <Reference name="atotal" equals="1067.2442228793545" epsilon="0.08" />
+    <Value id="contour-length" expression="([REFERENCE.ae10len]+(([REFERENCE.ae01p]-[REFERENCE.ae10p]+12.566370614359172)%6.283185307179586)*94)+([REFERENCE.ae01len]+(([REFERENCE.ae10p]-[REFERENCE.ae01p]+12.566370614359172)%6.283185307179586)*76)" equals="1067.2442228793548" epsilon="0.08" />
     <Resources select="//Group[@name='HourDigits']//Image" equals="cap_hour_outline_0 cap_hour_outline_0" />
     <Resources select="//Group[@name='MinuteDigits']//Image" equals="cap_minute_outline_3 cap_minute_outline_3" />
     <Resources select="//Group[@name='Weekday']//Image" equals="cap_week_3" />
@@ -204,46 +240,55 @@
     <Set name="DAY" type="number" value="28" />
     <Visible id="active-mode" select="//Group[@name='Active']" count="1" />
     <Visible id="ambient-mode" select="//Group[@name='Ambient']" count="0" />
-    <Visible id="seconds-bead" select="//Group[@name='SecondsBead']" count="1" />
-    <Visible id="perforations" select="//PartDraw[starts-with(@name,'Mark_')]" count="60" />
+    <Visible id="seconds-bead" select="//PartDraw[starts-with(@name,'SecondsBead_')]" count="1" />
+    <Visible id="perforations" select="//PartDraw[starts-with(@name,'Dot_')]" count="60" />
     <Visible id="white-wheel" select="//Group[@name='HourWheel']" count="1" />
     <Visible id="accent-wheel" select="//Group[@name='MinuteWheel']" count="1" />
     <Visible id="calendar-wheel" select="//Group[@name='CalendarWheel']" count="1" />
     <Reference name="lroute" equals="0" epsilon="0" />
-    <Reference name="lcount" equals="3" epsilon="0" />
+    <Visible id="contour-edge-count" select="//Group[@name='BeltContour']//Line" count="3" />
     <Reference name="lx0" equals="141.48202073429755" epsilon="0.01" />
     <Reference name="ly0" equals="171.4857112610616" epsilon="0.01" />
     <Reference name="lx1" equals="363.54420225462434" epsilon="0.01" />
     <Reference name="ly1" equals="162.20006369367343" epsilon="0.01" />
     <Reference name="lx2" equals="236.5979217398985" epsilon="0.01" />
     <Reference name="ly2" equals="388.96115555241954" epsilon="0.01" />
-    <Reference name="ltotal" equals="1204.166096073332" epsilon="0.08" />
-    <Reference name="ldot60x" equals="57.60222542639425" epsilon="0.08" />
-    <Reference name="ldot60y" equals="166.99350254994366" epsilon="0.08" />
+    <Value id="contour-length" expression="([REFERENCE.le12len]+(([REFERENCE.le20p]-[REFERENCE.le12p]+12.566370614359172)%6.283185307179586)*62)+([REFERENCE.le20len]+(([REFERENCE.le01p]-[REFERENCE.le20p]+12.566370614359172)%6.283185307179586)*94)+([REFERENCE.le01len]+(([REFERENCE.le12p]-[REFERENCE.le01p]+12.566370614359172)%6.283185307179586)*76)" equals="1204.1660960733323" epsilon="0.08" />
+    <Attribute id="perforation-zero-x" select="//Group[@name='Mark_0']" target="x" equals="146.2217702337261" epsilon="1.1" />
+    <Attribute id="perforation-zero-y" select="//Group[@name='Mark_0']" target="y" equals="424.1711163998453" epsilon="1.1" />
     <Resources select="//Group[@name='HourDigits']//Image" equals="cap_hour_fill_1 cap_hour_fill_0" />
     <Resources select="//Group[@name='MinuteDigits']//Image" equals="cap_minute_fill_0 cap_minute_fill_9" />
     <Resources select="//Group[@name='Weekday']//Image" equals="cap_week_3" />
     <Resources select="//Group[@name='Date']//Image" equals="cap_date_28" />
+    <Visible id="correct-second-bead" select="//PartDraw[@name='SecondsBead_38']" count="1" />
+    <Attribute id="perforation-30-x" select="//Group[@name='Mark_30']" target="x" equals="287.71424726677617" epsilon="1.1" />
+    <Attribute id="perforation-30-y" select="//Group[@name='Mark_30']" target="y" equals="110.13722892922695" epsilon="1.1" />
+    <Attribute id="perforation-45-x" select="//Group[@name='Mark_45']" target="x" equals="398.51701580665264" epsilon="1.1" />
+    <Attribute id="perforation-45-y" select="//Group[@name='Mark_45']" target="y" equals="296.8532618641412" epsilon="1.1" />
+    <Attribute id="perforation-38-x" select="//Group[@name='Mark_38']" target="x" equals="420.42873683053773" epsilon="1.1" />
+    <Attribute id="perforation-38-y" select="//Group[@name='Mark_38']" target="y" equals="184.79665674642038" epsilon="1.1" />
+    <Attribute id="perforation-15-x" select="//Group[@name='Mark_15']" target="x" equals="96.70419463309781" epsilon="1.1" />
+    <Attribute id="perforation-15-y" select="//Group[@name='Mark_15']" target="y" equals="151.03100894977914" epsilon="1.1" />
   </Scenario>
   <Scenario id="fixture-9" mode="AMBIENT" time="10:09:38">
     <Set name="DAY_OF_WEEK" type="number" value="3" />
     <Set name="DAY" type="number" value="28" />
     <Visible id="active-mode" select="//Group[@name='Active']" count="0" />
     <Visible id="ambient-mode" select="//Group[@name='Ambient']" count="1" />
-    <Visible id="seconds-bead" select="//Group[@name='SecondsBead']" count="0" />
-    <Visible id="perforations" select="//PartDraw[starts-with(@name,'Mark_')]" count="0" />
+    <Visible id="seconds-bead" select="//PartDraw[starts-with(@name,'SecondsBead_')]" count="0" />
+    <Visible id="perforations" select="//PartDraw[starts-with(@name,'Dot_')]" count="0" />
     <Visible id="white-wheel" select="//Group[@name='HourWheel']" count="1" />
     <Visible id="accent-wheel" select="//Group[@name='MinuteWheel']" count="1" />
     <Visible id="calendar-wheel" select="//Group[@name='CalendarWheel']" count="1" />
     <Reference name="aroute" equals="0" epsilon="0" />
-    <Reference name="acount" equals="3" epsilon="0" />
+    <Visible id="contour-edge-count" select="//Group[@name='BeltContour']//Line" count="3" />
     <Reference name="ax0" equals="141.10485736535816" epsilon="0.01" />
     <Reference name="ay0" equals="172.03125156902001" epsilon="0.01" />
     <Reference name="ax1" equals="358.11648117874233" epsilon="0.01" />
     <Reference name="ay1" equals="154.1833531652989" epsilon="0.01" />
     <Reference name="ax2" equals="241.95034974013026" epsilon="0.01" />
     <Reference name="ay2" equals="388.98723480852703" epsilon="0.01" />
-    <Reference name="atotal" equals="1202.91533168583" epsilon="0.08" />
+    <Value id="contour-length" expression="([REFERENCE.ae12len]+(([REFERENCE.ae20p]-[REFERENCE.ae12p]+12.566370614359172)%6.283185307179586)*62)+([REFERENCE.ae20len]+(([REFERENCE.ae01p]-[REFERENCE.ae20p]+12.566370614359172)%6.283185307179586)*94)+([REFERENCE.ae01len]+(([REFERENCE.ae12p]-[REFERENCE.ae01p]+12.566370614359172)%6.283185307179586)*76)" equals="1202.91533168583" epsilon="0.08" />
     <Resources select="//Group[@name='HourDigits']//Image" equals="cap_hour_outline_1 cap_hour_outline_0" />
     <Resources select="//Group[@name='MinuteDigits']//Image" equals="cap_minute_outline_0 cap_minute_outline_9" />
     <Resources select="//Group[@name='Weekday']//Image" equals="cap_week_3" />
@@ -254,46 +299,55 @@
     <Set name="DAY" type="number" value="28" />
     <Visible id="active-mode" select="//Group[@name='Active']" count="1" />
     <Visible id="ambient-mode" select="//Group[@name='Ambient']" count="0" />
-    <Visible id="seconds-bead" select="//Group[@name='SecondsBead']" count="1" />
-    <Visible id="perforations" select="//PartDraw[starts-with(@name,'Mark_')]" count="60" />
+    <Visible id="seconds-bead" select="//PartDraw[starts-with(@name,'SecondsBead_')]" count="1" />
+    <Visible id="perforations" select="//PartDraw[starts-with(@name,'Dot_')]" count="60" />
     <Visible id="white-wheel" select="//Group[@name='HourWheel']" count="1" />
     <Visible id="accent-wheel" select="//Group[@name='MinuteWheel']" count="1" />
     <Visible id="calendar-wheel" select="//Group[@name='CalendarWheel']" count="1" />
     <Reference name="lroute" equals="3" epsilon="0" />
-    <Reference name="lcount" equals="2" epsilon="0" />
-    <Reference name="lx0" equals="240" epsilon="0.01" />
-    <Reference name="ly0" equals="360" epsilon="0.01" />
-    <Reference name="lx1" equals="240" epsilon="0.01" />
-    <Reference name="ly1" equals="94" epsilon="0.01" />
+    <Visible id="contour-edge-count" select="//Group[@name='BeltContour']//Line" count="2" />
+    <Reference name="lx0" equals="240.0" epsilon="0.01" />
+    <Reference name="ly0" equals="360.0" epsilon="0.01" />
+    <Reference name="lx1" equals="240.0" epsilon="0.01" />
+    <Reference name="ly1" equals="94.0" epsilon="0.01" />
     <Reference name="lx2" equals="239.99999999999991" epsilon="0.01" />
-    <Reference name="ly2" equals="240" epsilon="0.01" />
-    <Reference name="ltotal" equals="1067.2892616604508" epsilon="0.08" />
-    <Reference name="ldot60x" equals="239.99999999999994" epsilon="0.08" />
-    <Reference name="ldot60y" equals="28" epsilon="0.08" />
+    <Reference name="ly2" equals="240.0" epsilon="0.01" />
+    <Value id="contour-length" expression="([REFERENCE.le10len]+(([REFERENCE.le01p]-[REFERENCE.le10p]+12.566370614359172)%6.283185307179586)*94)+([REFERENCE.le01len]+(([REFERENCE.le10p]-[REFERENCE.le01p]+12.566370614359172)%6.283185307179586)*76)" equals="1067.2892616604508" epsilon="0.08" />
+    <Attribute id="perforation-zero-x" select="//Group[@name='Mark_0']" target="x" equals="17.0" epsilon="1.1" />
+    <Attribute id="perforation-zero-y" select="//Group[@name='Mark_0']" target="y" equals="228.99999999999991" epsilon="1.1" />
     <Resources select="//Group[@name='HourDigits']//Image" equals="cap_hour_fill_0 cap_hour_fill_6" />
     <Resources select="//Group[@name='MinuteDigits']//Image" equals="cap_minute_fill_0 cap_minute_fill_0" />
     <Resources select="//Group[@name='Weekday']//Image" equals="cap_week_3" />
     <Resources select="//Group[@name='Date']//Image" equals="cap_date_28" />
+    <Visible id="correct-second-bead" select="//PartDraw[@name='SecondsBead_0']" count="1" />
+    <Attribute id="perforation-0-x" select="//Group[@name='Mark_0']" target="x" equals="17.0" epsilon="1.1" />
+    <Attribute id="perforation-0-y" select="//Group[@name='Mark_0']" target="y" equals="228.99999999999991" epsilon="1.1" />
+    <Attribute id="perforation-45-x" select="//Group[@name='Mark_45']" target="x" equals="230.77265802769963" epsilon="1.1" />
+    <Attribute id="perforation-45-y" select="//Group[@name='Mark_45']" target="y" equals="305.17425908593964" epsilon="1.1" />
+    <Attribute id="perforation-30-x" select="//Group[@name='Mark_30']" target="x" equals="433.0" epsilon="1.1" />
+    <Attribute id="perforation-30-y" select="//Group[@name='Mark_30']" target="y" equals="229.00000000000009" epsilon="1.1" />
+    <Attribute id="perforation-15-x" select="//Group[@name='Mark_15']" target="x" equals="230.77265802769966" epsilon="1.1" />
+    <Attribute id="perforation-15-y" select="//Group[@name='Mark_15']" target="y" equals="152.82574091406045" epsilon="1.1" />
   </Scenario>
   <Scenario id="fixture-11" mode="AMBIENT" time="06:00:00">
     <Set name="DAY_OF_WEEK" type="number" value="3" />
     <Set name="DAY" type="number" value="28" />
     <Visible id="active-mode" select="//Group[@name='Active']" count="0" />
     <Visible id="ambient-mode" select="//Group[@name='Ambient']" count="1" />
-    <Visible id="seconds-bead" select="//Group[@name='SecondsBead']" count="0" />
-    <Visible id="perforations" select="//PartDraw[starts-with(@name,'Mark_')]" count="0" />
+    <Visible id="seconds-bead" select="//PartDraw[starts-with(@name,'SecondsBead_')]" count="0" />
+    <Visible id="perforations" select="//PartDraw[starts-with(@name,'Dot_')]" count="0" />
     <Visible id="white-wheel" select="//Group[@name='HourWheel']" count="1" />
     <Visible id="accent-wheel" select="//Group[@name='MinuteWheel']" count="1" />
     <Visible id="calendar-wheel" select="//Group[@name='CalendarWheel']" count="1" />
     <Reference name="aroute" equals="3" epsilon="0" />
-    <Reference name="acount" equals="2" epsilon="0" />
-    <Reference name="ax0" equals="240" epsilon="0.01" />
-    <Reference name="ay0" equals="360" epsilon="0.01" />
-    <Reference name="ax1" equals="240" epsilon="0.01" />
-    <Reference name="ay1" equals="94" epsilon="0.01" />
+    <Visible id="contour-edge-count" select="//Group[@name='BeltContour']//Line" count="2" />
+    <Reference name="ax0" equals="240.0" epsilon="0.01" />
+    <Reference name="ay0" equals="360.0" epsilon="0.01" />
+    <Reference name="ax1" equals="240.0" epsilon="0.01" />
+    <Reference name="ay1" equals="94.0" epsilon="0.01" />
     <Reference name="ax2" equals="239.99999999999991" epsilon="0.01" />
-    <Reference name="ay2" equals="240" epsilon="0.01" />
-    <Reference name="atotal" equals="1067.2892616604508" epsilon="0.08" />
+    <Reference name="ay2" equals="240.0" epsilon="0.01" />
+    <Value id="contour-length" expression="([REFERENCE.ae10len]+(([REFERENCE.ae01p]-[REFERENCE.ae10p]+12.566370614359172)%6.283185307179586)*94)+([REFERENCE.ae01len]+(([REFERENCE.ae10p]-[REFERENCE.ae01p]+12.566370614359172)%6.283185307179586)*76)" equals="1067.2892616604508" epsilon="0.08" />
     <Resources select="//Group[@name='HourDigits']//Image" equals="cap_hour_outline_0 cap_hour_outline_6" />
     <Resources select="//Group[@name='MinuteDigits']//Image" equals="cap_minute_outline_0 cap_minute_outline_0" />
     <Resources select="//Group[@name='Weekday']//Image" equals="cap_week_3" />
@@ -304,46 +358,55 @@
     <Set name="DAY" type="number" value="28" />
     <Visible id="active-mode" select="//Group[@name='Active']" count="1" />
     <Visible id="ambient-mode" select="//Group[@name='Ambient']" count="0" />
-    <Visible id="seconds-bead" select="//Group[@name='SecondsBead']" count="1" />
-    <Visible id="perforations" select="//PartDraw[starts-with(@name,'Mark_')]" count="60" />
+    <Visible id="seconds-bead" select="//PartDraw[starts-with(@name,'SecondsBead_')]" count="1" />
+    <Visible id="perforations" select="//PartDraw[starts-with(@name,'Dot_')]" count="60" />
     <Visible id="white-wheel" select="//Group[@name='HourWheel']" count="1" />
     <Visible id="accent-wheel" select="//Group[@name='MinuteWheel']" count="1" />
     <Visible id="calendar-wheel" select="//Group[@name='CalendarWheel']" count="1" />
     <Reference name="lroute" equals="2" epsilon="0" />
-    <Reference name="lcount" equals="4" epsilon="0" />
-    <Reference name="lx0" equals="240" epsilon="0.01" />
-    <Reference name="ly0" equals="232" epsilon="0.01" />
-    <Reference name="lx1" equals="240" epsilon="0.01" />
-    <Reference name="ly1" equals="94" epsilon="0.01" />
-    <Reference name="lx2" equals="240" epsilon="0.01" />
-    <Reference name="ly2" equals="389" epsilon="0.01" />
-    <Reference name="ltotal" equals="1032.4361176033897" epsilon="0.08" />
-    <Reference name="ldot60x" equals="240.00000000000003" epsilon="0.08" />
-    <Reference name="ldot60y" equals="28" epsilon="0.08" />
+    <Visible id="contour-edge-count" select="//Group[@name='BeltContour']//Line" count="4" />
+    <Reference name="lx0" equals="240.0" epsilon="0.01" />
+    <Reference name="ly0" equals="232.0" epsilon="0.01" />
+    <Reference name="lx1" equals="240.0" epsilon="0.01" />
+    <Reference name="ly1" equals="94.0" epsilon="0.01" />
+    <Reference name="lx2" equals="240.0" epsilon="0.01" />
+    <Reference name="ly2" equals="389.0" epsilon="0.01" />
+    <Value id="contour-length" expression="([REFERENCE.le10len]+(([REFERENCE.le02p]-[REFERENCE.le10p]+12.566370614359172)%6.283185307179586)*94)+([REFERENCE.le02len]+(([REFERENCE.le20p]-[REFERENCE.le02p]+12.566370614359172)%6.283185307179586)*62)+([REFERENCE.le20len]+(([REFERENCE.le01p]-[REFERENCE.le20p]+12.566370614359172)%6.283185307179586)*94)+([REFERENCE.le01len]+(([REFERENCE.le10p]-[REFERENCE.le01p]+12.566370614359172)%6.283185307179586)*76)" equals="1032.4361176033894" epsilon="0.08" />
+    <Attribute id="perforation-zero-x" select="//Group[@name='Mark_0']" target="x" equals="441.0" epsilon="1.1" />
+    <Attribute id="perforation-zero-y" select="//Group[@name='Mark_0']" target="y" equals="228.99999999999991" epsilon="1.1" />
     <Resources select="//Group[@name='HourDigits']//Image" equals="cap_hour_fill_1 cap_hour_fill_2" />
     <Resources select="//Group[@name='MinuteDigits']//Image" equals="cap_minute_fill_0 cap_minute_fill_0" />
     <Resources select="//Group[@name='Weekday']//Image" equals="cap_week_3" />
     <Resources select="//Group[@name='Date']//Image" equals="cap_date_28" />
+    <Visible id="correct-second-bead" select="//PartDraw[@name='SecondsBead_0']" count="1" />
+    <Attribute id="perforation-0-x" select="//Group[@name='Mark_0']" target="x" equals="441.0" epsilon="1.1" />
+    <Attribute id="perforation-0-y" select="//Group[@name='Mark_0']" target="y" equals="228.99999999999991" epsilon="1.1" />
+    <Attribute id="perforation-45-x" select="//Group[@name='Mark_45']" target="x" equals="237.3995144475571" epsilon="1.1" />
+    <Attribute id="perforation-45-y" select="//Group[@name='Mark_45']" target="y" equals="145.0009500755741" epsilon="1.1" />
+    <Attribute id="perforation-30-x" select="//Group[@name='Mark_30']" target="x" equals="28.0" epsilon="1.1" />
+    <Attribute id="perforation-30-y" select="//Group[@name='Mark_30']" target="y" equals="229.00000000000009" epsilon="1.1" />
+    <Attribute id="perforation-15-x" select="//Group[@name='Mark_15']" target="x" equals="237.39951444755704" epsilon="1.1" />
+    <Attribute id="perforation-15-y" select="//Group[@name='Mark_15']" target="y" equals="312.9990499244259" epsilon="1.1" />
   </Scenario>
   <Scenario id="fixture-13" mode="AMBIENT" time="12:00:00">
     <Set name="DAY_OF_WEEK" type="number" value="3" />
     <Set name="DAY" type="number" value="28" />
     <Visible id="active-mode" select="//Group[@name='Active']" count="0" />
     <Visible id="ambient-mode" select="//Group[@name='Ambient']" count="1" />
-    <Visible id="seconds-bead" select="//Group[@name='SecondsBead']" count="0" />
-    <Visible id="perforations" select="//PartDraw[starts-with(@name,'Mark_')]" count="0" />
+    <Visible id="seconds-bead" select="//PartDraw[starts-with(@name,'SecondsBead_')]" count="0" />
+    <Visible id="perforations" select="//PartDraw[starts-with(@name,'Dot_')]" count="0" />
     <Visible id="white-wheel" select="//Group[@name='HourWheel']" count="1" />
     <Visible id="accent-wheel" select="//Group[@name='MinuteWheel']" count="1" />
     <Visible id="calendar-wheel" select="//Group[@name='CalendarWheel']" count="1" />
     <Reference name="aroute" equals="2" epsilon="0" />
-    <Reference name="acount" equals="4" epsilon="0" />
-    <Reference name="ax0" equals="240" epsilon="0.01" />
-    <Reference name="ay0" equals="232" epsilon="0.01" />
-    <Reference name="ax1" equals="240" epsilon="0.01" />
-    <Reference name="ay1" equals="94" epsilon="0.01" />
-    <Reference name="ax2" equals="240" epsilon="0.01" />
-    <Reference name="ay2" equals="389" epsilon="0.01" />
-    <Reference name="atotal" equals="1032.4361176033897" epsilon="0.08" />
+    <Visible id="contour-edge-count" select="//Group[@name='BeltContour']//Line" count="4" />
+    <Reference name="ax0" equals="240.0" epsilon="0.01" />
+    <Reference name="ay0" equals="232.0" epsilon="0.01" />
+    <Reference name="ax1" equals="240.0" epsilon="0.01" />
+    <Reference name="ay1" equals="94.0" epsilon="0.01" />
+    <Reference name="ax2" equals="240.0" epsilon="0.01" />
+    <Reference name="ay2" equals="389.0" epsilon="0.01" />
+    <Value id="contour-length" expression="([REFERENCE.ae10len]+(([REFERENCE.ae02p]-[REFERENCE.ae10p]+12.566370614359172)%6.283185307179586)*94)+([REFERENCE.ae02len]+(([REFERENCE.ae20p]-[REFERENCE.ae02p]+12.566370614359172)%6.283185307179586)*62)+([REFERENCE.ae20len]+(([REFERENCE.ae01p]-[REFERENCE.ae20p]+12.566370614359172)%6.283185307179586)*94)+([REFERENCE.ae01len]+(([REFERENCE.ae10p]-[REFERENCE.ae01p]+12.566370614359172)%6.283185307179586)*76)" equals="1032.4361176033894" epsilon="0.08" />
     <Resources select="//Group[@name='HourDigits']//Image" equals="cap_hour_outline_1 cap_hour_outline_2" />
     <Resources select="//Group[@name='MinuteDigits']//Image" equals="cap_minute_outline_0 cap_minute_outline_0" />
     <Resources select="//Group[@name='Weekday']//Image" equals="cap_week_3" />
@@ -354,46 +417,55 @@
     <Set name="DAY" type="number" value="28" />
     <Visible id="active-mode" select="//Group[@name='Active']" count="1" />
     <Visible id="ambient-mode" select="//Group[@name='Ambient']" count="0" />
-    <Visible id="seconds-bead" select="//Group[@name='SecondsBead']" count="1" />
-    <Visible id="perforations" select="//PartDraw[starts-with(@name,'Mark_')]" count="60" />
+    <Visible id="seconds-bead" select="//PartDraw[starts-with(@name,'SecondsBead_')]" count="1" />
+    <Visible id="perforations" select="//PartDraw[starts-with(@name,'Dot_')]" count="60" />
     <Visible id="white-wheel" select="//Group[@name='HourWheel']" count="1" />
     <Visible id="accent-wheel" select="//Group[@name='MinuteWheel']" count="1" />
     <Visible id="calendar-wheel" select="//Group[@name='CalendarWheel']" count="1" />
     <Reference name="lroute" equals="2" epsilon="0" />
-    <Reference name="lcount" equals="4" epsilon="0" />
+    <Visible id="contour-edge-count" select="//Group[@name='BeltContour']//Line" count="4" />
     <Reference name="lx0" equals="239.99883644716945" epsilon="0.01" />
     <Reference name="ly0" equals="232.00000008461595" epsilon="0.01" />
     <Reference name="lx1" equals="239.74518205857885" epsilon="0.01" />
     <Reference name="ly1" equals="94.00022237066" epsilon="0.01" />
     <Reference name="lx2" equals="240.14086259406352" epsilon="0.01" />
     <Reference name="ly2" equals="388.99993341518507" epsilon="0.01" />
-    <Reference name="ltotal" equals="1032.436134326018" epsilon="0.08" />
-    <Reference name="ldot60x" equals="224.8171411119218" epsilon="0.08" />
-    <Reference name="ldot60y" equals="29.710615174045927" epsilon="0.08" />
+    <Value id="contour-length" expression="([REFERENCE.le10len]+(([REFERENCE.le02p]-[REFERENCE.le10p]+12.566370614359172)%6.283185307179586)*94)+([REFERENCE.le02len]+(([REFERENCE.le20p]-[REFERENCE.le02p]+12.566370614359172)%6.283185307179586)*62)+([REFERENCE.le20len]+(([REFERENCE.le01p]-[REFERENCE.le20p]+12.566370614359172)%6.283185307179586)*94)+([REFERENCE.le01len]+(([REFERENCE.le10p]-[REFERENCE.le01p]+12.566370614359172)%6.283185307179586)*76)" equals="1032.436134326018" epsilon="0.08" />
+    <Attribute id="perforation-zero-x" select="//Group[@name='Mark_0']" target="x" equals="440.9997286790144" epsilon="1.1" />
+    <Attribute id="perforation-zero-y" select="//Group[@name='Mark_0']" target="y" equals="228.66082449339157" epsilon="1.1" />
     <Resources select="//Group[@name='HourDigits']//Image" equals="cap_hour_fill_2 cap_hour_fill_3" />
     <Resources select="//Group[@name='MinuteDigits']//Image" equals="cap_minute_fill_5 cap_minute_fill_9" />
     <Resources select="//Group[@name='Weekday']//Image" equals="cap_week_3" />
     <Resources select="//Group[@name='Date']//Image" equals="cap_date_28" />
+    <Visible id="correct-second-bead" select="//PartDraw[@name='SecondsBead_59']" count="1" />
+    <Attribute id="perforation-59-x" select="//Group[@name='Mark_59']" target="x" equals="439.29159085902916" epsilon="1.1" />
+    <Attribute id="perforation-59-y" select="//Group[@name='Mark_59']" target="y" equals="213.8477266236316" epsilon="1.1" />
+    <Attribute id="perforation-45-x" select="//Group[@name='Mark_45']" target="x" equals="237.26363918562026" epsilon="1.1" />
+    <Attribute id="perforation-45-y" select="//Group[@name='Mark_45']" target="y" equals="145.0004137249486" epsilon="1.1" />
+    <Attribute id="perforation-30-x" select="//Group[@name='Mark_30']" target="x" equals="28.000158084217823" epsilon="1.1" />
+    <Attribute id="perforation-30-y" select="//Group[@name='Mark_30']" target="y" equals="229.22634897182184" epsilon="1.1" />
+    <Attribute id="perforation-15-x" select="//Group[@name='Mark_15']" target="x" equals="237.53540038613954" epsilon="1.1" />
+    <Attribute id="perforation-15-y" select="//Group[@name='Mark_15']" target="y" equals="312.9982937113994" epsilon="1.1" />
   </Scenario>
   <Scenario id="fixture-15" mode="AMBIENT" time="23:59:59">
     <Set name="DAY_OF_WEEK" type="number" value="3" />
     <Set name="DAY" type="number" value="28" />
     <Visible id="active-mode" select="//Group[@name='Active']" count="0" />
     <Visible id="ambient-mode" select="//Group[@name='Ambient']" count="1" />
-    <Visible id="seconds-bead" select="//Group[@name='SecondsBead']" count="0" />
-    <Visible id="perforations" select="//PartDraw[starts-with(@name,'Mark_')]" count="0" />
+    <Visible id="seconds-bead" select="//PartDraw[starts-with(@name,'SecondsBead_')]" count="0" />
+    <Visible id="perforations" select="//PartDraw[starts-with(@name,'Dot_')]" count="0" />
     <Visible id="white-wheel" select="//Group[@name='HourWheel']" count="1" />
     <Visible id="accent-wheel" select="//Group[@name='MinuteWheel']" count="1" />
     <Visible id="calendar-wheel" select="//Group[@name='CalendarWheel']" count="1" />
     <Reference name="aroute" equals="2" epsilon="0" />
-    <Reference name="acount" equals="4" epsilon="0" />
+    <Visible id="contour-edge-count" select="//Group[@name='BeltContour']//Line" count="4" />
     <Reference name="ax0" equals="239.930187716013" epsilon="0.01" />
     <Reference name="ay0" equals="232.00030461548664" epsilon="0.01" />
     <Reference name="ax1" equals="224.7388443629226" epsilon="0.01" />
     <Reference name="ay1" equals="94.7998032762321" epsilon="0.01" />
     <Reference name="ax2" equals="248.44722534694327" epsilon="0.01" />
     <Reference name="ay2" equals="388.76035891304497" epsilon="0.01" />
-    <Reference name="atotal" equals="1032.4962518403047" epsilon="0.08" />
+    <Value id="contour-length" expression="([REFERENCE.ae10len]+(([REFERENCE.ae02p]-[REFERENCE.ae10p]+12.566370614359172)%6.283185307179586)*94)+([REFERENCE.ae02len]+(([REFERENCE.ae20p]-[REFERENCE.ae02p]+12.566370614359172)%6.283185307179586)*62)+([REFERENCE.ae20len]+(([REFERENCE.ae01p]-[REFERENCE.ae20p]+12.566370614359172)%6.283185307179586)*94)+([REFERENCE.ae01len]+(([REFERENCE.ae10p]-[REFERENCE.ae01p]+12.566370614359172)%6.283185307179586)*76)" equals="1032.496251840305" epsilon="0.08" />
     <Resources select="//Group[@name='HourDigits']//Image" equals="cap_hour_outline_2 cap_hour_outline_3" />
     <Resources select="//Group[@name='MinuteDigits']//Image" equals="cap_minute_outline_5 cap_minute_outline_9" />
     <Resources select="//Group[@name='Weekday']//Image" equals="cap_week_3" />
@@ -404,46 +476,55 @@
     <Set name="DAY" type="number" value="28" />
     <Visible id="active-mode" select="//Group[@name='Active']" count="1" />
     <Visible id="ambient-mode" select="//Group[@name='Ambient']" count="0" />
-    <Visible id="seconds-bead" select="//Group[@name='SecondsBead']" count="1" />
-    <Visible id="perforations" select="//PartDraw[starts-with(@name,'Mark_')]" count="60" />
+    <Visible id="seconds-bead" select="//PartDraw[starts-with(@name,'SecondsBead_')]" count="1" />
+    <Visible id="perforations" select="//PartDraw[starts-with(@name,'Dot_')]" count="60" />
     <Visible id="white-wheel" select="//Group[@name='HourWheel']" count="1" />
     <Visible id="accent-wheel" select="//Group[@name='MinuteWheel']" count="1" />
     <Visible id="calendar-wheel" select="//Group[@name='CalendarWheel']" count="1" />
     <Reference name="lroute" equals="0" epsilon="0" />
-    <Reference name="lcount" equals="3" epsilon="0" />
-    <Reference name="lx0" equals="141.487003494479" epsilon="0.01" />
-    <Reference name="ly0" equals="171.47854701260917" epsilon="0.01" />
-    <Reference name="lx1" equals="363.61204845618425" epsilon="0.01" />
-    <Reference name="ly1" equals="162.307905959062" epsilon="0.01" />
-    <Reference name="lx2" equals="236.52750917658753" epsilon="0.01" />
-    <Reference name="ly2" equals="388.9595307708819" epsilon="0.01" />
-    <Reference name="ltotal" equals="1204.1804464455458" epsilon="0.08" />
-    <Reference name="ldot60x" equals="58.58175413612294" epsilon="0.08" />
-    <Reference name="ldot60y" equals="157.96116454303314" epsilon="0.08" />
+    <Visible id="contour-edge-count" select="//Group[@name='BeltContour']//Line" count="3" />
+    <Reference name="lx0" equals="141.48202073429755" epsilon="0.01" />
+    <Reference name="ly0" equals="171.4857112610616" epsilon="0.01" />
+    <Reference name="lx1" equals="363.54420225462434" epsilon="0.01" />
+    <Reference name="ly1" equals="162.20006369367343" epsilon="0.01" />
+    <Reference name="lx2" equals="236.5979217398985" epsilon="0.01" />
+    <Reference name="ly2" equals="388.96115555241954" epsilon="0.01" />
+    <Value id="contour-length" expression="([REFERENCE.le12len]+(([REFERENCE.le20p]-[REFERENCE.le12p]+12.566370614359172)%6.283185307179586)*62)+([REFERENCE.le20len]+(([REFERENCE.le01p]-[REFERENCE.le20p]+12.566370614359172)%6.283185307179586)*94)+([REFERENCE.le01len]+(([REFERENCE.le12p]-[REFERENCE.le01p]+12.566370614359172)%6.283185307179586)*76)" equals="1204.1660960733323" epsilon="0.08" />
+    <Attribute id="perforation-zero-x" select="//Group[@name='Mark_0']" target="x" equals="146.2217702337261" epsilon="1.1" />
+    <Attribute id="perforation-zero-y" select="//Group[@name='Mark_0']" target="y" equals="424.1711163998453" epsilon="1.1" />
     <Resources select="//Group[@name='HourDigits']//Image" equals="cap_hour_fill_1 cap_hour_fill_0" />
     <Resources select="//Group[@name='MinuteDigits']//Image" equals="cap_minute_fill_0 cap_minute_fill_9" />
     <Resources select="//Group[@name='Weekday']//Image" equals="cap_week_3" />
     <Resources select="//Group[@name='Date']//Image" equals="cap_date_28" />
+    <Visible id="correct-second-bead" select="//PartDraw[@name='SecondsBead_38']" count="1" />
+    <Attribute id="perforation-30-x" select="//Group[@name='Mark_30']" target="x" equals="287.71424726677617" epsilon="1.1" />
+    <Attribute id="perforation-30-y" select="//Group[@name='Mark_30']" target="y" equals="110.13722892922695" epsilon="1.1" />
+    <Attribute id="perforation-45-x" select="//Group[@name='Mark_45']" target="x" equals="398.51701580665264" epsilon="1.1" />
+    <Attribute id="perforation-45-y" select="//Group[@name='Mark_45']" target="y" equals="296.8532618641412" epsilon="1.1" />
+    <Attribute id="perforation-38-x" select="//Group[@name='Mark_38']" target="x" equals="420.42873683053773" epsilon="1.1" />
+    <Attribute id="perforation-38-y" select="//Group[@name='Mark_38']" target="y" equals="184.79665674642038" epsilon="1.1" />
+    <Attribute id="perforation-15-x" select="//Group[@name='Mark_15']" target="x" equals="96.70419463309781" epsilon="1.1" />
+    <Attribute id="perforation-15-y" select="//Group[@name='Mark_15']" target="y" equals="151.03100894977914" epsilon="1.1" />
   </Scenario>
   <Scenario id="fixture-17" mode="AMBIENT" time="10:09:38.500000">
     <Set name="DAY_OF_WEEK" type="number" value="3" />
     <Set name="DAY" type="number" value="28" />
     <Visible id="active-mode" select="//Group[@name='Active']" count="0" />
     <Visible id="ambient-mode" select="//Group[@name='Ambient']" count="1" />
-    <Visible id="seconds-bead" select="//Group[@name='SecondsBead']" count="0" />
-    <Visible id="perforations" select="//PartDraw[starts-with(@name,'Mark_')]" count="0" />
+    <Visible id="seconds-bead" select="//PartDraw[starts-with(@name,'SecondsBead_')]" count="0" />
+    <Visible id="perforations" select="//PartDraw[starts-with(@name,'Dot_')]" count="0" />
     <Visible id="white-wheel" select="//Group[@name='HourWheel']" count="1" />
     <Visible id="accent-wheel" select="//Group[@name='MinuteWheel']" count="1" />
     <Visible id="calendar-wheel" select="//Group[@name='CalendarWheel']" count="1" />
     <Reference name="aroute" equals="0" epsilon="0" />
-    <Reference name="acount" equals="3" epsilon="0" />
+    <Visible id="contour-edge-count" select="//Group[@name='BeltContour']//Line" count="3" />
     <Reference name="ax0" equals="141.10485736535816" epsilon="0.01" />
     <Reference name="ay0" equals="172.03125156902001" epsilon="0.01" />
     <Reference name="ax1" equals="358.11648117874233" epsilon="0.01" />
     <Reference name="ay1" equals="154.1833531652989" epsilon="0.01" />
     <Reference name="ax2" equals="241.95034974013026" epsilon="0.01" />
     <Reference name="ay2" equals="388.98723480852703" epsilon="0.01" />
-    <Reference name="atotal" equals="1202.91533168583" epsilon="0.08" />
+    <Value id="contour-length" expression="([REFERENCE.ae12len]+(([REFERENCE.ae20p]-[REFERENCE.ae12p]+12.566370614359172)%6.283185307179586)*62)+([REFERENCE.ae20len]+(([REFERENCE.ae01p]-[REFERENCE.ae20p]+12.566370614359172)%6.283185307179586)*94)+([REFERENCE.ae01len]+(([REFERENCE.ae12p]-[REFERENCE.ae01p]+12.566370614359172)%6.283185307179586)*76)" equals="1202.91533168583" epsilon="0.08" />
     <Resources select="//Group[@name='HourDigits']//Image" equals="cap_hour_outline_1 cap_hour_outline_0" />
     <Resources select="//Group[@name='MinuteDigits']//Image" equals="cap_minute_outline_0 cap_minute_outline_9" />
     <Resources select="//Group[@name='Weekday']//Image" equals="cap_week_3" />

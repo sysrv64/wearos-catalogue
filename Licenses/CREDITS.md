@@ -45,7 +45,7 @@ All 42 concepts have an auditable provenance document. Actual original authorshi
 - [Lustre](Wear-Collection-Source/Lustre/source/CREDITS-ORIGINAL.md)
 - [HighPass](Wear-Collection-Source/HighPass/source/CREDITS-ORIGINAL.md)
 - [Ink](Wear-Collection-Source/Ink/source/CREDITS-ORIGINAL.md)
-- [Verge](Wear-Collection-Source/Verge/source/CREDITS-ORIGINAL.md)
+- [Phaseclasp](Wear-Collection-Source/Verge/source/CREDITS-ORIGINAL.md)
 - [Poise](Wear-Collection-Source/Poise/source/CREDITS-ORIGINAL.md)
 - [Inlay](Wear-Collection-Source/Inlay/source/CREDITS-ORIGINAL.md)
 
