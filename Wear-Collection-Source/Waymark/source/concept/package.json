@@ -1,0 +1,17 @@
+{
+  "name": "waymark-watch-study",
+  "version": "2.0.0",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "test": "node test.cjs",
+    "stills": "node export.cjs Waymark && node board.cjs",
+    "movie": "node export.cjs Waymark --video",
+    "html": "node preview.cjs",
+    "font": "python3 type.py && node clean.cjs",
+    "build": "npm test && npm run stills && npm run html"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "0.1.100"
+  }
+}

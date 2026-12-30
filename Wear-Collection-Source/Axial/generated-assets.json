@@ -227,10 +227,10 @@
     },
     {
       "path": "res/drawable-nodpi/preview.png",
-      "original_bytes": 55159,
+      "original_bytes": 54402,
       "width": 480,
       "height": 480,
-      "rgba_sha256": "aef7225239507dc9988055b4fdf2d471d66043bdc21f91bb0cade98d7404092d"
+      "rgba_sha256": "bffda87b805a53901788e07f29cd48c6d4b715371710d34e7a5a5df8a678ebf6"
     },
     {
       "path": "res/font/ax_main.ttf",
@@ -251,7 +251,7 @@
   "source_outputs": [
     {
       "path": "res/raw/watchface.xml",
-      "sha256": "e3f4b28cda6cb339e98882180f94dc9984040a7d2ad28750c09fbc087331b26e"
+      "sha256": "cea434896697e24e37f60277763280d161d5a2c4a6a3feadd31fd3b3cc16a4f5"
     },
     {
       "path": "res/values/strings.xml",

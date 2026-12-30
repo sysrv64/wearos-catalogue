@@ -22,11 +22,10 @@ GNU C++ and OpenMP. The render scripts invoke local tools. No dependency
 binaries are included with these concepts.
 https://sharp.pixelplumbing.com/
 
-Galaxy Watch and Samsung are trademarks of Samsung Electronics Co., Ltd.
-These independent designs reference the Galaxy Watch visual style.
-No affiliation or endorsement is implied.
+The independent design study considered external visual references.
+Named product citations are omitted. No affiliation or endorsement is implied.
 
 ## Original concept references (metadata, in source order)
 
-- https://design.samsung.com/global/contents/galaxy-watch-8/
-- https://design.samsung.com/global/contents/view/one-ui-9-watch
+
+Editorial note: optional commercial product names and design-study links were removed from the published excerpt. Actual authorship, code and artwork provenance, copyright and applicable licence notices are retained.

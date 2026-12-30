@@ -23,6 +23,8 @@ The font and reduced vector table are bundled. To regenerate the outlines with P
 
 ## Credits
 
-Independent design inspired by Material 3 Expressive. No affiliation with Google. Google Sans Flex, copyright 2015 The Google Sans Flex Authors, is distributed under SIL OFL 1.1. See source/fonts/OFL.txt and TRADEMARKS.md. The same font terms apply to letters.json and its embedded copy. The original typeface is available at https://github.com/google/fonts/tree/main/ofl/googlesansflex.
+Independent expressive design using external visual references. No endorsement or affiliation. Google Sans Flex, copyright 2015 The Google Sans Flex Authors, is distributed under SIL OFL 1.1. See source/fonts/OFL.txt and TRADEMARKS.md. The same font terms apply to letters.json and its embedded copy. The original typeface is available at https://github.com/google/fonts/tree/main/ofl/googlesansflex.
 
 Code and original artwork are MIT licensed. See LICENSE for contributor notices, including the earlier player and rendering utilities. The source requires @napi-rs/canvas (MIT) for Node rendering. Third-party executable tools are not bundled.
+
+Editorial note: optional commercial product names and design-study links were removed from the published excerpt. Actual authorship, code and artwork provenance, copyright and applicable licence notices are retained.

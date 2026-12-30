@@ -169,7 +169,7 @@ def date(parent,theme,ambient,m):
             image(compare(c,f'd{j}'),f'date_{t}_{j}',(0,0,item['width'],22),pivotX=0,pivotY=0)
 def xml(m,out):
     root=E.Element('WatchFace',{'width':'480','height':'480'})
-    el(root,'Metadata',key='CLOCK_TYPE',value='DIGITAL');el(root,'Metadata',key='PREVIEW_TIME',value='10:35:00')
+    el(root,'Metadata',key='CLOCK_TYPE',value='DIGITAL');el(root,'Metadata',key='PREVIEW_TIME',value='15:39:33')
     uc=el(root,'UserConfigurations');lc=el(uc,'ListConfiguration',id='palette',displayName='palette',defaultValue='violet')
     for p in PALETTES:el(lc,'ListOption',id=p,displayName=p)
     scene=el(root,'Scene',backgroundColor='#000000')

@@ -22,15 +22,15 @@ GNU C++ and OpenMP. The render scripts invoke local tools. No dependency
 binaries are included with these concepts.
 https://sharp.pixelplumbing.com/
 
-Galaxy Watch and Samsung are trademarks of Samsung Electronics Co., Ltd.
-These independent designs reference the Galaxy Watch visual style.
-No affiliation or endorsement is implied.
+The independent design study considered external visual references.
+Named product citations are omitted. No affiliation or endorsement is implied.
 
 ## Original concept references (metadata, in source order)
 
 - https://gml.noaa.gov/grad/solcalc/solareqns.PDF
-- https://www.samsung.com/us/watches/galaxy-watch9/
 
 ## Original concept guide reference text
 
 Change the calendar labels as well as the fractional day in the Sun calculation when adapting the example to a different date. The [NOAA equations](https://gml.noaa.gov/grad/solcalc/solareqns.PDF) use an ideal horizon. Terrain and local obstructions are outside the model.
+
+Editorial note: optional commercial product names and design-study links were removed from the published excerpt. Actual authorship, code and artwork provenance, copyright and applicable licence notices are retained.

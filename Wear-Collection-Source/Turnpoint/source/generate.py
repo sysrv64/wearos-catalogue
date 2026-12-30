@@ -70,7 +70,7 @@ def ref(p,n,e):
 def mix(a,b,t):
  return '#'+''.join(f'{round(int(a[i:i+2],16)*(1-t)+int(b[i:i+2],16)*t):02X}' for i in [1,3,5])
 palettes={'glacier':['#F0F4FF','#B6E7FF','#B6B3FF','#8394CC','#333954'],'ivory':['#FFF6E4','#FFE4AC','#BADEFF','#A69FB9','#383344'],'mono':['#FFFFFF','#F1F5FF','#D3D7E5','#9BA3B4','#343944']}
-W=ET.Element('WatchFace',width='480',height='480');N(W,'Metadata',key='CLOCK_TYPE',value='ANALOG');N(W,'Metadata',key='PREVIEW_TIME',value='09:49:00')
+W=ET.Element('WatchFace',width='480',height='480');N(W,'Metadata',key='CLOCK_TYPE',value='ANALOG');N(W,'Metadata',key='PREVIEW_TIME',value='09:33:44')
 C=N(W,'UserConfigurations')
 names={'palette':'Palette','glacier':'Glacier','ivory':'Ivory','mono':'Mono','seconds':'Seconds drum','sec_on':'Show seconds','sec_off':'Hide seconds','weather':'Weather','battery':'Battery','date':'Date','pulse':'Heart rate','steps':'Steps','none':'None','provider':'Optional provider'}
 names={'palette':'Palette','glacier':'Glacier','ivory':'Ivory','mono':'Mono','provider':'Optional provider','midpoint':'At halfway deadline'}

@@ -1,11 +1,12 @@
 Wear Quartet 1.0 — acknowledgements and third-party terms
 
-Daylight, Sling, Folio and Orbit are independent watch faces inspired by the
-Pixel Watch references supplied for this project and Material 3 Expressive.
-The layouts, vector symbols and implementation were created for this project.
-No Pixel Watch APK resources, Google watch-face code, photos or brand logos
-are included. Google, Google Sans, Google Sans Flex, Wear OS and Pixel Watch
-are trademarks of Google LLC. No endorsement or affiliation is implied.
+Daylight, Sling, Folio and Orbit are independent watch faces. The original
+design study used external visual references; named product citations are
+omitted from this publication. The layouts, vector symbols and implementation
+were created for this project. The original notice states that no reference
+APK resources, vendor watch-face code, photos or brand logos were included.
+Google, Google Sans, Google Sans Flex and Wear OS are trademarks of Google LLC.
+No endorsement or affiliation is implied.
 
 Fonts
 Copyright 2015 The Google Sans Flex Authors (https://github.com/googlefonts/googlesans-flex)
@@ -94,9 +95,8 @@ GNU C++ and OpenMP. The render scripts invoke local tools. No dependency
 binaries are included with these concepts.
 https://sharp.pixelplumbing.com/
 
-Galaxy Watch and Samsung are trademarks of Samsung Electronics Co., Ltd.
-These independent designs reference the Galaxy Watch visual style.
-No affiliation or endorsement is implied.
+The independent design study considered external visual references.
+Named product citations are omitted. No affiliation or endorsement is implied.
 Copyright 2015 The Google Sans Flex Authors (https://github.com/googlefonts/googlesans-flex)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
@@ -394,3 +394,5 @@ Material Symbols (Outlined), copyright Google LLC. Apache License 2.0. Original 
    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
    See the License for the specific language governing permissions and
    limitations under the License.
+
+Editorial note: optional commercial product names and design-study links were removed from the published excerpt. Actual authorship, code and artwork provenance, copyright and applicable licence notices are retained.

@@ -377,13 +377,13 @@
       "path": "res/drawable-nodpi/preview.png",
       "width": 480,
       "height": 480,
-      "rgba_sha256": "44d343733d276879d74ba28f09af0a6b2d5216f81a5ff4e3071783e0ac544719"
+      "rgba_sha256": "281ae9b3030510e8eb7261be19ce80ccfe530e2348a70a9ee8b1ec5cc9c6df0e"
     }
   ],
   "source_outputs": [
     {
       "path": "res/raw/watchface.xml",
-      "sha256": "a411b5f79dfd5c08279067779c161da233b82f099d40fadcc6e2ca40ccf33399"
+      "sha256": "bd08c684dff9505248b438e7064fad230dd1c9daea9dbf6325b20d02ecadaa46"
     },
     {
       "path": "source/verity-contract.xml",

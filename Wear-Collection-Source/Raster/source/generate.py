@@ -53,7 +53,7 @@ def seconds_word(parent):
 
 def gen():
     root=ET.Element('WatchFace',{'width':'480','height':'480'})
-    N(root,'Metadata',key='CLOCK_TYPE',value='DIGITAL');N(root,'Metadata',key='PREVIEW_TIME',value='20:48:30')
+    N(root,'Metadata',key='CLOCK_TYPE',value='DIGITAL');N(root,'Metadata',key='PREVIEW_TIME',value='19:27:12')
     bitmap_seconds(root)
     c=N(root,'UserConfigurations')
     palette=N(c,'ColorConfiguration',id='palette',displayName='palette',defaultValue='original')

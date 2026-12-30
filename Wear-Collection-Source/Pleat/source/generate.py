@@ -528,7 +528,7 @@ def data_previews(name,proof,t):
 
 CONFIG={
     "Floret":(floret_xml,floret_proof,(10,11,8),"ANALOG"),
-    "Pleat":(pleat_xml,pleat_proof,(10,9,36),"DIGITAL"),
+    "Pleat":(pleat_xml,pleat_proof,(17,36,29),"DIGITAL"),
     "Duet":(duet_xml,duet_proof,(10,24,0),"DIGITAL")
 }
 def make(name):

@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <WatchFace width="480" height="480">
   <Metadata key="CLOCK_TYPE" value="DIGITAL" />
-  <Metadata key="PREVIEW_TIME" value="10:20:00" />
+  <Metadata key="PREVIEW_TIME" value="09:02:00" />
   <UserConfigurations>
     <ListConfiguration id="scale" displayName="cfg_scale" defaultValue="full">
       <ListOption id="full" displayName="cfg_scale_full" />

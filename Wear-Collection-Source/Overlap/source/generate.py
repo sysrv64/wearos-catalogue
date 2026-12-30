@@ -46,7 +46,7 @@ def circ(p,x,y,r,c,name):
  q=pd(p,name=name);a=N(q,'Ellipse',x=0,y=0,width=2*r,height=2*r)
  prop(a,'x',f'({x})-{r}' if isinstance(x,str) else x-r);prop(a,'y',f'({y})-{r}' if isinstance(y,str) else y-r);N(a,'Fill',color=c);return a
 root=E.Element('WatchFace',width='480',height='480',clipShape='CIRCLE')
-N(root,'Metadata',key='CLOCK_TYPE',value='DIGITAL');N(root,'Metadata',key='PREVIEW_TIME',value='10:09:16')
+N(root,'Metadata',key='CLOCK_TYPE',value='DIGITAL');N(root,'Metadata',key='PREVIEW_TIME',value='18:36:22')
 cfg=N(root,'UserConfigurations')
 pal=N(cfg,'ColorConfiguration',id='palette',displayName='setting_palette',defaultValue='original')
 palettes={

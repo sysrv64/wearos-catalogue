@@ -106,6 +106,8 @@ def customization_metadata(id,src):
         live_component = {
             'live_journey': 'studio.sysrv.wearhyst/studio.sysrv.wearhyst.runtime.JourneyDataSource',
             'live_deadline': 'studio.sysrv.wearhyst/studio.sysrv.wearhyst.runtime.DeadlineDataSource',
+            'live_calendar_window': 'studio.sysrv.wearhyst/studio.sysrv.wearhyst.runtime.CalendarWindowDataSource',
+            'live_waymark_route': 'studio.sysrv.wearhyst/studio.sysrv.wearhyst.runtime.WaymarkRouteDataSource',
         }.get(name.removeprefix('@string/'))
         if live_component is not None:
             assert types == {'RANGED_VALUE','EMPTY'} and policy is not None

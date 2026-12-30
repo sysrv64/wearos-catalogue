@@ -23,4 +23,6 @@ Use Node.js 20 or newer and npm. Run in source/.
 
 The movie step also requires FFmpeg with libx264. The original drawing code and exports use the MIT licence. Shared export and player utilities are adapted from High Pass, Overlap and Lustre. The external build tools are not bundled.
 
-The visual reference was the [original OnePlus Watch](https://www.oneplus.com/oneplus-watch?from=head), especially its large outlined quarter numerals and contrasting hands. The custom glyphs and two-minute ink cycle are independent work. No vendor artwork, logos or proprietary fonts are used. This is a design prototype for a round display. No device package or on-watch battery measurements are included.
+The original visual study considered large outlined quarter numerals and contrasting hands in external watch-display references. The custom glyphs and two-minute ink cycle are independent work. No vendor artwork, logos or proprietary fonts are used. This is a design prototype for a round display. No device package or on-watch battery measurements are included.
+
+Editorial note: optional commercial product names and design-study links were removed from the published excerpt. Actual authorship, code and artwork provenance, copyright and applicable licence notices are retained.

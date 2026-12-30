@@ -518,7 +518,7 @@ def write_xml(p,e):
 def main():
     root=E.Element('WatchFace',width='480',height='480',clipShape='CIRCLE')
     add(root,'Metadata',key='CLOCK_TYPE',value='DIGITAL')
-    add(root,'Metadata',key='PREVIEW_TIME',value='12:45:14')
+    add(root,'Metadata',key='PREVIEW_TIME',value='12:52:17')
     u=add(root,'UserConfigurations');flavors=options(u)
     scene=add(root,'Scene',backgroundColor='#000000')
     # A separate ambient tree has no fractional or second data dependencies.

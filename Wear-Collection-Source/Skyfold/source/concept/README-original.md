@@ -59,6 +59,6 @@ This is a design concept. A watch port needs real data bindings, local weather u
 
 ## Credits
 
-Independent concept inspired by early HTC Sense. All clock plates, weather artwork and mountains were rendered for this study. No HTC artwork is bundled. The preview and movie utilities build on the earlier Overtone project.
+Independent retro flip-clock concept using external visual references. All clock plates, weather artwork and mountains were rendered for this study. The original author states that no reference artwork is bundled. The preview and movie utilities build on the earlier Overtone project.
 
 Clock numerals and text use Roboto Regular and Bold, copyright 2011 The Roboto Project Authors. See [Roboto](https://github.com/googlefonts/roboto-classic) and the [SIL Open Font License 1.1](source/OFL.txt). FontTools can regenerate the included paths with python3 source/type.py Roboto_400Regular.ttf Roboto_700Bold.ttf. The Node renderer uses @napi-rs/canvas. FFmpeg is external.

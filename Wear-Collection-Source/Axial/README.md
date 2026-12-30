@@ -20,7 +20,7 @@ The source archive excludes generated resources. CI fetches the catalog-pinned f
 
 ## Attribution
 
-Original Axial concept by Axial contributors. Independent implementation by kerneldroid (sysrv64), GPL-3.0-or-later. The rotating-scale idea originates with Google Pixel Watch Concentric; Luka Kilic's Concentric was studied for behavior. No original Concentric XML or assets included. Original concept MIT copyright and Google Sans Flex SIL OFL notices retained in the catalogue's Licenses directory.
+Original Axial concept by Axial contributors. Independent implementation by kerneldroid (sysrv64), GPL-3.0-or-later. The original concept studied an open-source rotating-scale reference by Luka Kilic for behavior; the reference XML and assets were not included. Original concept MIT copyright and Google Sans Flex SIL OFL notices retained in the catalogue's Licenses directory.
 
 ## Device acceptance
 

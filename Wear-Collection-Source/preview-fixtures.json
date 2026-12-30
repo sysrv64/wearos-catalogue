@@ -1,0 +1,266 @@
+{
+  "schema": 1,
+  "description": "Deterministic synthetic input for real source-rendered picker images. Values are not runtime measurements. Optional empty slots remain empty; supplied values may be hidden by the authored default layout.",
+  "faces": {
+    "Axial": {
+      "time": "12:52:17",
+      "demonstration_values": {}
+    },
+    "Capstan": {
+      "time": "21:05:46",
+      "demonstration_values": {
+        "date": "2026-12-25"
+      }
+    },
+    "Carry": {
+      "time": "16:40:18",
+      "demonstration_values": {
+        "date": "2026-11-11",
+        "temperature": 19
+      }
+    },
+    "Crosslight": {
+      "time": "17:43:52",
+      "demonstration_values": {
+        "date": "2026-03-09"
+      }
+    },
+    "Daylight": {
+      "time": "14:00:53",
+      "demonstration_values": {
+        "date": "2026-11-02"
+      }
+    },
+    "Detent": {
+      "time": "13:33:38",
+      "demonstration_values": {}
+    },
+    "Downlink": {
+      "time": "13:14:34",
+      "demonstration_values": {
+        "date": "2026-08-08"
+      }
+    },
+    "Duet": {
+      "time": "10:34:00",
+      "demonstration_values": {
+        "date": "2026-06-14"
+      }
+    },
+    "Escapement": {
+      "time": "08:08:51",
+      "demonstration_values": {
+        "date": "2026-04-10"
+      }
+    },
+    "Floret": {
+      "time": "08:51:45",
+      "demonstration_values": {}
+    },
+    "Floret-Bloom": {
+      "time": "20:19:47",
+      "demonstration_values": {}
+    },
+    "Flux": {
+      "time": "07:09:33",
+      "demonstration_values": {}
+    },
+    "Folio": {
+      "time": "19:30:50",
+      "demonstration_values": {
+        "date": "2026-07-28"
+      }
+    },
+    "Ghost-Lap": {
+      "time": "08:56:48",
+      "demonstration_values": {
+        "steps": 7268,
+        "date": "2026-02-12"
+      }
+    },
+    "Headroom": {
+      "time": "08:17:00",
+      "demonstration_values": {
+        "next_event_start": "08:43",
+        "next_event_end": "09:12",
+        "seconds_remaining": 1560,
+        "event_status": "START",
+        "battery_percent": 57,
+        "steps": 4286,
+        "heart_rate": 71,
+        "temperature": 19,
+        "weather_day": true,
+        "palette": "iris",
+        "event_title": "Lens repair",
+        "event_location": "North annex"
+      }
+    },
+    "HighPass": {
+      "time": "12:19:46",
+      "demonstration_values": {}
+    },
+    "Hopper": {
+      "time": "08:57:46",
+      "demonstration_values": {
+        "date": "2026-04-21"
+      }
+    },
+    "Ink": {
+      "time": "08:40:30",
+      "demonstration_values": {}
+    },
+    "Inlay": {
+      "time": "15:38:08",
+      "demonstration_values": {
+        "date": "2026-12-25"
+      }
+    },
+    "Loupe": {
+      "time": "17:11:30",
+      "demonstration_values": {
+        "heart": 94,
+        "battery": 87,
+        "temperature": -3,
+        "date": "2026-04-23"
+      }
+    },
+    "Lustre": {
+      "time": "19:36:10",
+      "demonstration_values": {}
+    },
+    "Mitosis": {
+      "time": "12:21:29",
+      "demonstration_values": {
+        "date": "2026-08-04",
+        "heart": 70
+      }
+    },
+    "Nodal": {
+      "time": "20:40:10",
+      "demonstration_values": {}
+    },
+    "Orbit": {
+      "time": "09:38:13",
+      "demonstration_values": {
+        "date": "2026-09-15",
+        "heart": 60,
+        "steps": 3121,
+        "battery": 74,
+        "temperature": -1
+      }
+    },
+    "Overlap": {
+      "time": "18:36:22",
+      "demonstration_values": {
+        "date": "2026-08-14"
+      }
+    },
+    "Overtone": {
+      "time": "15:39:33",
+      "demonstration_values": {
+        "date": "2026-02-03",
+        "battery": 82
+      }
+    },
+    "Passage": {
+      "time": "11:01:28",
+      "demonstration_values": {}
+    },
+    "Peek": {
+      "time": "06:56:42",
+      "demonstration_values": {
+        "date": "2026-11-16"
+      }
+    },
+    "Perch": {
+      "time": "06:54:30",
+      "demonstration_values": {}
+    },
+    "Pleat": {
+      "time": "17:36:29",
+      "demonstration_values": {}
+    },
+    "Pli": {
+      "time": "09:48:00",
+      "demonstration_values": {
+        "date": "2026-10-05"
+      }
+    },
+    "Pluck": {
+      "time": "08:52:36",
+      "demonstration_values": {
+        "date": "2026-07-21"
+      }
+    },
+    "Poise": {
+      "time": "21:04:24",
+      "demonstration_values": {}
+    },
+    "Raster": {
+      "time": "19:27:12",
+      "demonstration_values": {
+        "date": "2026-03-25"
+      }
+    },
+    "Shear": {
+      "time": "08:19:46",
+      "demonstration_values": {}
+    },
+    "Skyfold": {
+      "time": "15:34:28",
+      "demonstration_values": {
+        "date": "2026-02-18",
+        "temperature": 13
+      }
+    },
+    "Sling": {
+      "time": "20:02:08",
+      "demonstration_values": {
+        "date": "2026-04-15",
+        "heart": 69,
+        "steps": 7730,
+        "battery": 46,
+        "temperature": 1
+      }
+    },
+    "Sunshift": {
+      "time": "09:52:06",
+      "demonstration_values": {
+        "date": "2026-01-10"
+      }
+    },
+    "Turnpoint": {
+      "time": "09:33:44",
+      "demonstration_values": {
+        "battery": 96
+      }
+    },
+    "Verge": {
+      "time": "11:04:47",
+      "demonstration_values": {
+        "date": "2026-09-13"
+      }
+    },
+    "Vernier": {
+      "time": "09:02:00",
+      "demonstration_values": {
+        "date": "2026-08-16"
+      }
+    },
+    "Waymark": {
+      "time": "16:37:00",
+      "demonstration_values": {
+        "event": "17:12",
+        "walk_minutes": 19,
+        "reserve_minutes": 16,
+        "destination": "Maple Hall",
+        "watch_battery": 63,
+        "phone_battery": 71,
+        "heart_rate": 78,
+        "steps": 6458,
+        "energy_kcal": 1781,
+        "weather_temp_c": 12
+      }
+    }
+  }
+}

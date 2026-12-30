@@ -1,8 +1,8 @@
 # Watch face source catalogue
 
-The catalogue contains 40 independently authored native Watch Face Format
+The catalogue contains 42 independently authored native Watch Face Format
 projects. WFF4 and WFF5 pass the official schema for every face; FastWWF
-admits 142 of 160 WFF2–5 profiles (106 exact and 36 explicitly degraded).
+admits 148 of 168 WFF2–5 profiles (112 exact and 36 explicitly degraded).
 Unsupported profiles are not advertised. See [compatibility.json](../publisher/compatibility.json)
 for the source-bound compatibility result.
 
@@ -46,7 +46,7 @@ slots intentionally preserve the default design; disabled or unavailable
 data remains empty or displays an unavailable state.
 
 Some faces offer true editable native RGB roles; others use authored
-colorways where recoloring would distort the artwork. The 68 optional
+colorways where recoloring would distort the artwork. The 80 optional
 data slots depend on provider availability, permissions and update
 cadence. Ghost Lap uses live steps and goal pace, Pli models a repeating
 deadline rather than an alarm, and Sunshift models a selected
@@ -72,3 +72,14 @@ physical-watch rendering, FPS, battery life, sensor or editor behavior.
 Original authored watch faces and resources are GPL-3.0-or-later.
 Third-party fonts, original imported concept notices and other material
 retain their applicable licenses. See [Licenses](../Licenses/README.md).
+
+## Catalogue picker fixtures
+
+`preview-fixtures.json` records distinct deterministic demo times and supported
+data inputs for the authored picker artwork. These values are synthetic and
+never use an owner's device readings. Each face's existing renderer produces
+its actual PNG; the corresponding WFF `PREVIEW_TIME` and generated preview
+digest are pinned together. Optional empty complications are not populated
+just for a gallery image. Source QA and AOD compatibility proofs retain their
+own explicit scenarios. Run `python3 tools/test_preview_fixtures.py` to verify
+the fixture inventory, time metadata and, if generated, the PNG hashes.

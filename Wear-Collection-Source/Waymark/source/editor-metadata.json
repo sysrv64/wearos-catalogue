@@ -1,0 +1,400 @@
+{
+  "id": "waymark",
+  "name": "Waymark",
+  "settings": [
+    {
+      "id": "palette",
+      "label": "Palette",
+      "type": "ColorConfiguration",
+      "default": "tide",
+      "options": [
+        {
+          "id": "tide",
+          "label": "Tide",
+          "colors": "#75F0DA #8CC7FF #EFF7FB #FFCB99 #143134"
+        },
+        {
+          "id": "solar",
+          "label": "Solar",
+          "colors": "#FFCE83 #75E4CF #FFF8EA #FFC091 #2E2A20"
+        },
+        {
+          "id": "clay",
+          "label": "Clay",
+          "colors": "#FFA990 #BEA7FF #FFF1EE #FFDC99 #361F22"
+        },
+        {
+          "id": "iris",
+          "label": "Iris",
+          "colors": "#CFBAFF #83CEFF #F9F5FF #FFB5BA #27233E"
+        },
+        {
+          "id": "fog",
+          "label": "Fog",
+          "colors": "#F0F3F5 #B2BCC8 #F4F7FF #DDE3ED #262A30"
+        },
+        {
+          "id": "leaf",
+          "label": "Leaf",
+          "colors": "#BCE989 #7FD6CA #F3FFE8 #FFD5A5 #1D3022"
+        }
+      ]
+    },
+    {
+      "id": "track",
+      "label": "Departure track",
+      "type": "ListConfiguration",
+      "default": "arc",
+      "options": [
+        {
+          "id": "arc",
+          "label": "Arc"
+        },
+        {
+          "id": "line",
+          "label": "Line"
+        },
+        {
+          "id": "chevrons",
+          "label": "Chevrons"
+        }
+      ]
+    },
+    {
+      "id": "aod",
+      "label": "Always-on",
+      "type": "ListConfiguration",
+      "default": "overview",
+      "options": [
+        {
+          "id": "overview",
+          "label": "Overview"
+        },
+        {
+          "id": "essential",
+          "label": "Essential"
+        },
+        {
+          "id": "time",
+          "label": "Time only"
+        }
+      ]
+    },
+    {
+      "id": "gradient",
+      "label": "Background glow",
+      "type": "ListConfiguration",
+      "default": "on",
+      "options": [
+        {
+          "id": "on",
+          "label": "On"
+        },
+        {
+          "id": "off",
+          "label": "Off"
+        }
+      ]
+    },
+    {
+      "id": "pulse",
+      "label": "Pulse motion",
+      "type": "ListConfiguration",
+      "default": "on",
+      "options": [
+        {
+          "id": "on",
+          "label": "Decorative pulse"
+        },
+        {
+          "id": "off",
+          "label": "Static"
+        }
+      ]
+    },
+    {
+      "id": "leading",
+      "label": "Leading zero",
+      "type": "ListConfiguration",
+      "default": "yes",
+      "options": [
+        {
+          "id": "yes",
+          "label": "Show"
+        },
+        {
+          "id": "no",
+          "label": "Hide"
+        }
+      ]
+    }
+  ],
+  "complication_slots": [
+    {
+      "slot_id": "0",
+      "label": "Matched appointment walking estimate",
+      "supported_types": [
+        "RANGED_VALUE",
+        "EMPTY"
+      ],
+      "geometry": {
+        "x": "0",
+        "y": "0",
+        "width": "480",
+        "height": "480"
+      },
+      "bounds": {
+        "type": "BoundingBox",
+        "x": "85",
+        "y": "321",
+        "width": "310",
+        "height": "84"
+      },
+      "default_policy": {
+        "defaultSystemProvider": "EMPTY",
+        "defaultSystemProviderType": "EMPTY",
+        "primaryProvider": "studio.sysrv.wearhyst/studio.sysrv.wearhyst.runtime.WaymarkRouteDataSource",
+        "primaryProviderType": "RANGED_VALUE"
+      },
+      "selectable": true
+    },
+    {
+      "slot_id": "1",
+      "label": "Daily calories",
+      "supported_types": [
+        "RANGED_VALUE",
+        "SHORT_TEXT",
+        "EMPTY"
+      ],
+      "geometry": {
+        "x": "0",
+        "y": "0",
+        "width": "480",
+        "height": "480"
+      },
+      "bounds": {
+        "type": "BoundingBox",
+        "x": "263",
+        "y": "25",
+        "width": "94",
+        "height": "55"
+      },
+      "default_policy": {
+        "defaultSystemProvider": "EMPTY",
+        "defaultSystemProviderType": "EMPTY"
+      },
+      "selectable": true
+    },
+    {
+      "slot_id": "2",
+      "label": "Phone battery",
+      "supported_types": [
+        "RANGED_VALUE",
+        "SHORT_TEXT",
+        "EMPTY"
+      ],
+      "geometry": {
+        "x": "0",
+        "y": "0",
+        "width": "480",
+        "height": "480"
+      },
+      "bounds": {
+        "type": "BoundingBox",
+        "x": "306",
+        "y": "86",
+        "width": "90",
+        "height": "72"
+      },
+      "default_policy": {
+        "defaultSystemProvider": "EMPTY",
+        "defaultSystemProviderType": "EMPTY"
+      },
+      "selectable": true
+    },
+    {
+      "slot_id": "3",
+      "label": "Distance or matched-route bearing",
+      "supported_types": [
+        "RANGED_VALUE",
+        "SHORT_TEXT",
+        "EMPTY"
+      ],
+      "geometry": {
+        "x": "0",
+        "y": "0",
+        "width": "480",
+        "height": "480"
+      },
+      "bounds": {
+        "type": "BoundingBox",
+        "x": "35",
+        "y": "171",
+        "width": "124",
+        "height": "130"
+      },
+      "default_policy": {
+        "defaultSystemProvider": "EMPTY",
+        "defaultSystemProviderType": "EMPTY"
+      },
+      "selectable": true
+    },
+    {
+      "slot_id": "4",
+      "label": "Active minutes",
+      "supported_types": [
+        "RANGED_VALUE",
+        "SHORT_TEXT",
+        "EMPTY"
+      ],
+      "geometry": {
+        "x": "0",
+        "y": "0",
+        "width": "480",
+        "height": "480"
+      },
+      "bounds": {
+        "type": "BoundingBox",
+        "x": "59",
+        "y": "321",
+        "width": "86",
+        "height": "49"
+      },
+      "default_policy": {
+        "defaultSystemProvider": "EMPTY",
+        "defaultSystemProviderType": "EMPTY"
+      },
+      "selectable": true
+    },
+    {
+      "slot_id": "5",
+      "label": "Floors climbed",
+      "supported_types": [
+        "SHORT_TEXT",
+        "RANGED_VALUE",
+        "EMPTY"
+      ],
+      "geometry": {
+        "x": "0",
+        "y": "0",
+        "width": "480",
+        "height": "480"
+      },
+      "bounds": {
+        "type": "BoundingBox",
+        "x": "331",
+        "y": "321",
+        "width": "86",
+        "height": "49"
+      },
+      "default_policy": {
+        "defaultSystemProvider": "EMPTY",
+        "defaultSystemProviderType": "EMPTY"
+      },
+      "selectable": true
+    },
+    {
+      "slot_id": "6",
+      "label": "Next event or sunset",
+      "supported_types": [
+        "SHORT_TEXT",
+        "EMPTY"
+      ],
+      "geometry": {
+        "x": "0",
+        "y": "0",
+        "width": "480",
+        "height": "480"
+      },
+      "bounds": {
+        "type": "BoundingBox",
+        "x": "128",
+        "y": "412",
+        "width": "224",
+        "height": "40"
+      },
+      "default_policy": {
+        "defaultSystemProvider": "SUNRISE_SUNSET",
+        "defaultSystemProviderType": "SHORT_TEXT"
+      },
+      "selectable": true
+    }
+  ],
+  "flavors": {
+    "default": "tide",
+    "options": [
+      {
+        "id": "tide",
+        "label": "Tide",
+        "configurations": {
+          "palette": "tide",
+          "track": "arc",
+          "aod": "overview",
+          "gradient": "on",
+          "pulse": "on",
+          "leading": "yes"
+        }
+      },
+      {
+        "id": "solar",
+        "label": "Solar",
+        "configurations": {
+          "palette": "solar",
+          "track": "chevrons",
+          "aod": "overview",
+          "gradient": "on",
+          "pulse": "on",
+          "leading": "yes"
+        }
+      },
+      {
+        "id": "clay",
+        "label": "Clay",
+        "configurations": {
+          "palette": "clay",
+          "track": "line",
+          "aod": "overview",
+          "gradient": "on",
+          "pulse": "on",
+          "leading": "yes"
+        }
+      },
+      {
+        "id": "iris",
+        "label": "Iris",
+        "configurations": {
+          "palette": "iris",
+          "track": "arc",
+          "aod": "overview",
+          "gradient": "on",
+          "pulse": "on",
+          "leading": "yes"
+        }
+      },
+      {
+        "id": "fog",
+        "label": "Fog",
+        "configurations": {
+          "palette": "fog",
+          "track": "chevrons",
+          "aod": "overview",
+          "gradient": "on",
+          "pulse": "on",
+          "leading": "yes"
+        }
+      },
+      {
+        "id": "leaf",
+        "label": "Leaf",
+        "configurations": {
+          "palette": "leaf",
+          "track": "arc",
+          "aod": "overview",
+          "gradient": "on",
+          "pulse": "on",
+          "leading": "yes"
+        }
+      }
+    ]
+  }
+}

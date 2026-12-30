@@ -55,7 +55,7 @@ class ReliefTest(unittest.TestCase):
         actual = ET.parse(source).getroot()
         expected = node("WatchFace", width=480, height=480, clipShape="CIRCLE")
         add(expected, "Metadata", key="CLOCK_TYPE", value="DIGITAL")
-        add(expected, "Metadata", key="PREVIEW_TIME", value="10:09:36")
+        add(expected, "Metadata", key="PREVIEW_TIME", value="17:36:29")
         user_configs(expected, "Pleat")
         scene = add(expected, "Scene", backgroundColor=BLACK)
         pleat_xml(scene)

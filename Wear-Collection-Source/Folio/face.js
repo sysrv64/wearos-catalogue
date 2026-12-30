@@ -11,7 +11,7 @@ const {
   seq,
 } = require("../tools/face");
 function make() {
-  const f = new Face("Folio", "DIGITAL", [10, 9, 36], {
+  const f = new Face("Folio", "DIGITAL", [19, 30, 50], {
     Lilac: ["#F3E8FF", "#D4B9FF", "#FFB5CE", "#282130", "#281341"],
     Lagoon: ["#DEF8FA", "#8EDDDD", "#FFC795", "#182C32", "#062D34"],
     Honey: ["#FFF7E1", "#F6D883", "#FFA991", "#332915", "#322000"],

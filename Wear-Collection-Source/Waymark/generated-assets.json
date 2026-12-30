@@ -1,0 +1,183 @@
+{
+  "schema": 1,
+  "files": [
+    {
+      "path": "res/drawable-nodpi/arrow_main.png",
+      "original_bytes": 1592,
+      "width": 120,
+      "height": 120,
+      "rgba_sha256": "96b110dd9619bff9f1a82d3996753f88dc32308089a6613137fa18f4be62e426"
+    },
+    {
+      "path": "res/drawable-nodpi/arrow_shadow.png",
+      "original_bytes": 1026,
+      "width": 120,
+      "height": 120,
+      "rgba_sha256": "c48ee76bfa94d27badf1043ef27b66eace9d0e0ed5dba52802acf8eede3b8da7"
+    },
+    {
+      "path": "res/drawable-nodpi/chevron.png",
+      "original_bytes": 1192,
+      "width": 120,
+      "height": 120,
+      "rgba_sha256": "0ccaebec24fe63e9764e0e512eff11cc552356c52ba115b66c67c4a3ad895ed4"
+    },
+    {
+      "path": "res/drawable-nodpi/hex_fill.png",
+      "original_bytes": 1441,
+      "width": 120,
+      "height": 120,
+      "rgba_sha256": "18973198da38bd4c5b8869fcd8d130f34f765f95257d2d31134cbec76b578e12"
+    },
+    {
+      "path": "res/drawable-nodpi/hex_outline.png",
+      "original_bytes": 1842,
+      "width": 120,
+      "height": 120,
+      "rgba_sha256": "746c238a617ed9df34815da50390bd62dfb1bf6880cc0852964f246b2ae74e99"
+    },
+    {
+      "path": "res/drawable-nodpi/icon_climb.png",
+      "original_bytes": 1197,
+      "width": 120,
+      "height": 120,
+      "rgba_sha256": "e2948d89d9359f382ed147cde9cfeb253ca543df3a8758051897d6d5266fac44"
+    },
+    {
+      "path": "res/drawable-nodpi/icon_fire.png",
+      "original_bytes": 1833,
+      "width": 120,
+      "height": 120,
+      "rgba_sha256": "91bfab14ea56a57411c7ec3ad9a99dad444ddbbaad464069592f37078af98959"
+    },
+    {
+      "path": "res/drawable-nodpi/icon_heart.png",
+      "original_bytes": 1590,
+      "width": 120,
+      "height": 120,
+      "rgba_sha256": "93d49a899941c87cd8cac3384c9e31387f24af0a8674e6951def940787a73811"
+    },
+    {
+      "path": "res/drawable-nodpi/icon_meet.png",
+      "original_bytes": 1571,
+      "width": 120,
+      "height": 120,
+      "rgba_sha256": "3f3fe58003370ecae6d7aa9b461fe505fe6da3112a03e667632d7d2dca5b8896"
+    },
+    {
+      "path": "res/drawable-nodpi/icon_moon.png",
+      "original_bytes": 2032,
+      "width": 120,
+      "height": 120,
+      "rgba_sha256": "cc5e85c6a1446d991b007ebc6df48e0b1400bced2d1d1abe20c483114d9c20fe"
+    },
+    {
+      "path": "res/drawable-nodpi/icon_phone.png",
+      "original_bytes": 1287,
+      "width": 120,
+      "height": 120,
+      "rgba_sha256": "4512b600af1ac7e2eb45e08a59190f5f7c4cb5f057e8adfaa4790270903d7dc9"
+    },
+    {
+      "path": "res/drawable-nodpi/icon_pin.png",
+      "original_bytes": 1810,
+      "width": 120,
+      "height": 120,
+      "rgba_sha256": "9bb24ebae322f0fe3e151f1a127016477aaf8285bcdb373637c3338d1b95f0bf"
+    },
+    {
+      "path": "res/drawable-nodpi/icon_sky.png",
+      "original_bytes": 2312,
+      "width": 120,
+      "height": 120,
+      "rgba_sha256": "460d310549b656eb82e11acec4b7820e5d7a4a38120e4d588033ca57bdf388a9"
+    },
+    {
+      "path": "res/drawable-nodpi/icon_steps.png",
+      "original_bytes": 2037,
+      "width": 120,
+      "height": 120,
+      "rgba_sha256": "0908da22c1d1a20e4eb4a6957daf7c00e843464e6abfbf8629645ef21276e024"
+    },
+    {
+      "path": "res/drawable-nodpi/icon_sun.png",
+      "original_bytes": 2186,
+      "width": 120,
+      "height": 120,
+      "rgba_sha256": "e83b8988623cc9e4b1ea9a8e9f1a744d5165856c10b7453fca809d2b772350cc"
+    },
+    {
+      "path": "res/drawable-nodpi/icon_sunset.png",
+      "original_bytes": 1255,
+      "width": 120,
+      "height": 120,
+      "rgba_sha256": "db035ecb44869cbabd348d84f55d63aece99fa5c600b2df7ac6480ae6332a7f1"
+    },
+    {
+      "path": "res/drawable-nodpi/icon_therm.png",
+      "original_bytes": 1409,
+      "width": 120,
+      "height": 120,
+      "rgba_sha256": "ddfc4a5d19c6b806e2d212216cd7ba1cad502fe51908b069a97003c19f5409eb"
+    },
+    {
+      "path": "res/drawable-nodpi/icon_time.png",
+      "original_bytes": 2301,
+      "width": 120,
+      "height": 120,
+      "rgba_sha256": "3f062a308e0c709fe4317d128e9e28481a86ba78c74f98276b6f314609cdcac8"
+    },
+    {
+      "path": "res/drawable-nodpi/icon_walk.png",
+      "original_bytes": 2128,
+      "width": 120,
+      "height": 120,
+      "rgba_sha256": "32e310d34fcd3b2c6a35c1e97b0cd9d4577d17096cc4075553f3fdc9ba7d0fd4"
+    },
+    {
+      "path": "res/drawable-nodpi/icon_watch.png",
+      "original_bytes": 1594,
+      "width": 120,
+      "height": 120,
+      "rgba_sha256": "a756d9bc931dfca18871e89b1f9461ebf53892e960d2904f73e49511fd6d1314"
+    },
+    {
+      "path": "res/drawable-nodpi/preview.png",
+      "original_bytes": 83356,
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "30275182702ee8e31c725bfd77789761940894468f410a8fa0f382a643102fcb"
+    },
+    {
+      "path": "res/drawable-nodpi/pulse_line.png",
+      "original_bytes": 995,
+      "width": 120,
+      "height": 120,
+      "rgba_sha256": "cade45a18e37928e1ac1ec46f77ca3b831ecf8917eabb1f6e61c5c86f36cb08a"
+    },
+    {
+      "path": "res/font/waymark_strong.ttf",
+      "original_bytes": 9916,
+      "sha256": "935a76ee6507cdc3d376201165e397b200e5dbece12c525a8a3e4083ce84c45a"
+    },
+    {
+      "path": "res/font/waymark_text.ttf",
+      "original_bytes": 136872,
+      "sha256": "8fa8a34dac4764630bb7e34dafef33b3a22f89fc01219bfb839dec40be520d34"
+    }
+  ],
+  "source_outputs": [
+    {
+      "path": "res/raw/watchface.xml",
+      "sha256": "541dba06fc11abd598c3c5bba7bcc067a2cd074bae8b9580e8f281adb7924ac8"
+    },
+    {
+      "path": "res/values/strings.xml",
+      "sha256": "738671032d45c009d0a056866024a4a7ebc99783f134fe5d624e9bd3f15003aa"
+    },
+    {
+      "path": "source/editor-metadata.json",
+      "sha256": "c741e5a7b3d8400ba3aa6a3dda5a8d0595c98372eb415036e924c369e6dc3207"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Hopper
 
-A reversible hourglass built into a pair of numbers. The empty area between two jaws forms the entire mechanism. Independent watch face study inspired by CMF and Nothing, with original artwork and no vendor assets.
+A reversible hourglass built into a pair of numbers. The empty area between two jaws forms the entire mechanism. Independent watch face study with an independent industrial design, with original artwork and no vendor assets.
 
 ## Start
 

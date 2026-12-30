@@ -54,7 +54,7 @@ aod_minute='([MINUTE]*6.0)'
 
 root=E.Element('WatchFace',width='480',height='480')
 el(root,'Metadata',key='CLOCK_TYPE',value='ANALOG')
-el(root,'Metadata',key='PREVIEW_TIME',value='10:08:38')
+el(root,'Metadata',key='PREVIEW_TIME',value='13:33:38')
 uc=el(root,'UserConfigurations')
 pc=el(uc,'ListConfiguration',id='palette',displayName='palette',defaultValue='carbon')
 for i,k in enumerate(PALETTES):el(pc,'ListOption',id=k,displayName=k,icon='editor_palette_'+k)

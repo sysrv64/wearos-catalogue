@@ -1571,7 +1571,7 @@
     <Resources id="calendar" select="//Group[@name=&quot;CalendarAmbient&quot;]//Image" equals="ras_weekday_3 ras_date_tens_3 ras_date_ones_1" />
     <Resources id="ambient-glyphs" select="//Group[@name=&quot;AmbientOutline&quot;]//Image" equals="ras_outline_0 ras_outline_6 ras_outline_3 ras_outline_0" />
   </Scenario>
-  <Scenario id="approved-preview" mode="PREVIEW" time="metadata">
+  <Scenario id="approved-preview" mode="PREVIEW" time="20:48:30">
     <Set name="DAY" type="number" value="28" />
     <Set name="DAY_OF_WEEK" type="number" value="2" />
     <Set name="SECOND_MILLISECOND" type="number" value="30" />

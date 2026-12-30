@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="app_name">Headroom</string>
+  <string name="palette">Surface palette</string>
+  <string name="palette_ink">Ink palette</string>
+  <string name="middle_display">Middle display</string>
+  <string name="metrics">Three readings</string>
+  <string name="agenda">Calendar detail</string>
+  <string name="metric_steps">Left tile (empty = steps)</string>
+  <string name="metric_heart">Heart tile (empty = heart rate)</string>
+  <string name="metric_weather">Right tile (empty = weather)</string>
+  <string name="aod_style">Always-on clock</string>
+  <string name="aod_outline">Outline (economical)</string>
+  <string name="aod_original">Solid (original concept)</string>
+  <string name="metric_calendar">Calendar countdown (Wearhyst)</string>
+  <string name="metric_event_details">Calendar details (independent provider)</string>
+  <string name="palette_iris">Iris</string>
+  <string name="palette_mint">Mint</string>
+  <string name="palette_peach">Peach</string>
+  <string name="palette_dusk">Dusk</string>
+  <string name="palette_pistachio">Pistachio</string>
+  <string name="palette_graphite">Graphite</string>
+  <string name="palette_glacier">Glacier</string>
+  <string name="palette_lemon">Lemon</string>
+</resources>

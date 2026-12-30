@@ -59,7 +59,7 @@ def complication(scene):
 def compile():
     root=E.Element('WatchFace',width='480',height='480')
     el(root,'Metadata',key='CLOCK_TYPE',value='ANALOG')
-    el(root,'Metadata',key='PREVIEW_TIME',value='10:08:37')
+    el(root,'Metadata',key='PREVIEW_TIME',value='19:36:10')
     u=el(root,'UserConfigurations')
     for id,label,default,options in [('palette','palette','bloom',('bloom','lagoon','ember')),('needle','needle','on',('on','off'))]:
         c=el(u,'ListConfiguration',id=id,displayName=label,defaultValue=default)

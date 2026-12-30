@@ -43,7 +43,7 @@ the concept's example city and weather are illustrative demo inputs only.
 The original credits and notice are preserved verbatim in
 [source/concept/README-original.md](source/concept/README-original.md). Roboto
 outline subset carries the original SIL Open Font License at
-[licenses/Roboto-OFL.txt](../../Licenses/Wear-Collection-Source/Skyfold/licenses/Roboto-OFL.txt). No HTC artwork is bundled.
+[licenses/Roboto-OFL.txt](../../Licenses/Wear-Collection-Source/Skyfold/licenses/Roboto-OFL.txt). The original study states that no reference artwork is bundled.
 Owned source/artwork is GPL-3.0-or-later; third-party licences remain in force.
 
 

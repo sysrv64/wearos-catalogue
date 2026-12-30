@@ -71,7 +71,7 @@ shutil.copyfile(P/'source/icons/data_generic.png',D/'data_generic.png')
 # Dynamic WFF scene, using only static layers plus live time transforms.
 root=ET.Element('WatchFace',width='480',height='480')
 def el(p,tag,**kw):return ET.SubElement(p,tag,{k:str(v) for k,v in kw.items()})
-el(root,'Metadata',key='CLOCK_TYPE',value='ANALOG');el(root,'Metadata',key='PREVIEW_TIME',value='10:08:53')
+el(root,'Metadata',key='CLOCK_TYPE',value='ANALOG');el(root,'Metadata',key='PREVIEW_TIME',value='07:09:33')
 uc=el(root,'UserConfigurations');choice=el(uc,'ListConfiguration',id='palette',displayName='palette',defaultValue='c0')
 for n,name in enumerate(['saffron','vermilion','ivory','lime']):el(choice,'ListOption',id='c'+str(n),displayName=name)
 def choice_list(k,default,opts):
@@ -224,7 +224,7 @@ def render(h,m,s,amb=False,palette=0,trail='full',muted=False,simulate=False):
 for h,m,s in [(10,8,58),(10,9,0),(0,0,0),(8,58,37),(11,11,15),(12,0,0),(23,59,59),(3,15,15),(6,30,30),(12,1,1)]:
  for amb in (False,True):render(h,m,s,amb).save(P/'previews'/f'{h:02d}{m:02d}_{s:02d}_{"aod" if amb else "active"}.png')
 for i in range(4):render(10,8,53,False,i).save(P/'previews'/f'palette_{i}.png')
-render(10,8,53).save(P/'previews/active.png');render(10,9,0,True).save(P/'previews/ambient.png');render(10,8,53).save(D/'preview.png')
+render(10,8,53).save(P/'previews/active.png');render(10,9,0,True).save(P/'previews/ambient.png');render(7,9,33).save(D/'preview.png')
 
 render(10,8,53,palette=1,trail='head').save(P/'previews/custom_vermilion_head.png')
 render(10,8,53,palette=2,trail='none').save(P/'previews/custom_ivory_minimal.png')

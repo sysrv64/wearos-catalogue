@@ -13,7 +13,7 @@ S=P/'res/raw/watchface.xml'
 def node(parent,tag,**attrs):return ET.SubElement(parent,tag,{k:str(v) for k,v in attrs.items()})
 w=ET.Element('WatchFace',width='480',height='480')
 node(w,'Metadata',key='CLOCK_TYPE',value='DIGITAL' if ghost else 'ANALOG')
-node(w,'Metadata',key='PREVIEW_TIME',value='10:08:00' if ghost else '10:10:03')
+node(w,'Metadata',key='PREVIEW_TIME',value='08:56:48' if ghost else '10:10:03')
 config=node(w,'UserConfigurations')
 if not ghost:
  c=node(config,'ColorConfiguration',id='palette',displayName='palette',defaultValue='dark')
@@ -174,7 +174,7 @@ normalize_tree(w);batch_static_draws(w);ET.indent(w);S.write_text(ET.tostring(w,
 from PIL import ImageColor
 import numpy as np
 N=960;K=2
-def render(h,m,s=0,steps=6248,goal=10000,aod=False,race=True,palette='lime'):
+def render(h,m,s=0,steps=6248,goal=10000,aod=False,race=True,palette='lime',calendar_label='MON 28'):
  im=Image.new('RGBA',(N,N),(0,0,0,255))
  if not aod:im.alpha_composite(Image.open(D/'track_surface.png').convert('RGBA'))
  def color(c):return colors.mapped(c,palette)
@@ -229,13 +229,13 @@ def render(h,m,s=0,steps=6248,goal=10000,aod=False,race=True,palette='lime'):
   paste('shoe_ambient',169,124,32,32);tx(257,140,f'{steps:,}',28,'#90AD68')
  for x,n in zip([77,154,247,324],f'{h:02}{m:02}'):paste(f'digit_{"ambient" if aod else "active"}_{n}',x,204,71,72)
  for y in [226.4,253.6]:dot(237,y,6.4,'#717F8A' if aod else '#EBF0F8' if s%2==0 else '#8C959F')
- tx(240,309,'MON 28',24,'#7C8998' if aod else '#D7DADE')
+ tx(240,309,calendar_label,24,'#7C8998' if aod else '#D7DADE')
  if not aod and race:
   d=ImageDraw.Draw(im);d.rounded_rectangle((154*K,341*K,326*K,385*K),22*K,fill=color('#293320' if de>=0 else '#1E2B3C'));tx(240,363,'LEVEL' if de==0 else f'{abs(de):,} '+('AHEAD' if de>0 else 'BEHIND'),21,'#D6FF36' if de>=0 else '#64ADFF')
  return im.convert('RGB')
 for name,h,m,s,steps,aod in [('active',10,8,0,6248,False),('ambient',10,8,0,6248,True),('midnight',0,0,0,0,False),('stress',23,59,59,12500,False),('crossing',3,15,0,1000,False)]:
  im=render(h,m,s,steps=steps,aod=aod);im.save(P/'previews'/f'{name}-960.png');im.resize((480,480),Image.Resampling.LANCZOS).save(P/'previews'/f'{name}.png')
- if name=='active':im.resize((480,480),Image.Resampling.LANCZOS).save(D/'preview.png')
+ if name=='active':render(8,56,48,steps=7268,calendar_label='THU 12').resize((480,480),Image.Resampling.LANCZOS).save(D/'preview.png')
 
 for name,goal,race,aod in [('solo',10000,False,False),('goal-7500',7500,True,False),('solo-aod',10000,False,True)]:
  im=render(10,8,0,goal=goal,race=race,aod=aod);im.save(P/'previews'/f'{name}-960.png');im.resize((480,480),Image.Resampling.LANCZOS).save(P/'previews'/f'{name}.png')

@@ -63,7 +63,7 @@ def layout(p,prefix,m):
  badge=[ref(p,prefix+'bx',f'{at}<0?240:{pick("x")}-sin({a}*0.0174532925199433)*{off}*{h}',240),ref(p,prefix+'by',f'{at}<0?240:{pick("y")}+cos({a}*0.0174532925199433)*{off}*{h}',240),ref(p,prefix+'br',f'{at}<0?46:({d}==0?50:({d}==8?30:36))',46)]
  return boxes,at,badge
 w=E.Element('WatchFace',width='480',height='480',clipShape='CIRCLE')
-N(w,'Metadata',key='CLOCK_TYPE',value='DIGITAL');N(w,'Metadata',key='PREVIEW_TIME',value='10:09:55')
+N(w,'Metadata',key='CLOCK_TYPE',value='DIGITAL');N(w,'Metadata',key='PREVIEW_TIME',value='15:38:08')
 cfg=N(w,'UserConfigurations'); pal=N(cfg,'ColorConfiguration',id='palette',displayName='palette',defaultValue='original')
 pals={'original':'#E6EDFF #A0B2FF #FFDE85 #3D2610','mint':'#E3FBC0 #87DFBD #FFB3A2 #44212B','rose':'#FFE1EC #FF90AB #FFF0A1 #402232','violet':'#D6C5FF #A2E2FF #FFCBBE #392433'}
 pals.update({

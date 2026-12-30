@@ -40,7 +40,8 @@ for e in faces:
  w=safe_parse((d/'res/raw/watchface.xml').read_bytes());verify_tree(w);u=w.find('UserConfigurations')
  record=by[m['id']];r=record['settings'];settings=[x for x in u if x.tag in SETTING_TYPES]
  req(all(x.tag in SETTING_TYPES | {'Flavors'} for x in u),f"{p}: unsupported user configuration type")
- validate_flavors(w,info,record.get('flavors'))
+ labels={x.get("name"):"".join(x.itertext()) for x in E.parse(d/"res/values/strings.xml").getroot().findall("string")}
+ validate_flavors(w,info,record.get('flavors'),labels)
  req(m.get('editor',{}).get('flavors')==record.get('flavors'),f"{p}: face/editor flavor metadata mismatch")
  req(len(settings)==len(r) and len(r)>0,f"{p}: editor mismatch")
  for x,y in zip(settings,r):

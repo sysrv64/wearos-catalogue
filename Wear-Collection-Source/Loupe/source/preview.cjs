@@ -23,6 +23,9 @@ for(const [name,opts] of Object.entries({
  mono:{time:36594,theme:2},'mono-aod':{time:36594,theme:2,ambient:1},
  noon:{time:43200},midnight:{time:0},stress:{time:86399},'11-11':{time:11*3600+11*60},'03-15':{time:3*3600+15*60},'noon-aod':{time:43200,ambient:1}
 }))render(name,opts)
+// Picker-only deterministic demo readings, separate from original QA.
+const picker=src.replace(/'84'/g,"'87'").replace(/0\.84/g,'0.87').replace(/'72'/g,"'94'").replace('0.6, heart','0.7833333333333333, heart').replace(/'4°'/g,"'-3°'").replace(/'MON'/g,"'THU'").replace(/'28'/g,"'23'").replace("label('-2'","label('-8'").replace("label('8'","label('4'");
+render('active',{time:61890},load(picker));
 let missing=src.replace(/'4°'/g,"'--'").replace(/'72'/g,"'--'").replace("0.6, heart","-1, heart").replace("if (dh > 48 && dm > 48 && gap(a, 0) < 12)","if (false)")
 missing=missing.replace("d += circle(...pos(a, 33), 6.8, 'black') + circle(...pos(a, 33), 4.8, accent)","if(progress>=0)d += circle(...pos(a, 33), 6.8, 'black') + circle(...pos(a, 33), 4.8, accent)")
 render('unavailable',{time:36594},load(missing))

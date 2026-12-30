@@ -60,7 +60,7 @@ def path_expr(vals,idx,key):
   out.append((f'{key}<{fmt(t0,2)}',expr))
  return split(out,0,len(out))
 W=E.Element('WatchFace',width='480',height='480')
-elem(W,'Metadata',key='CLOCK_TYPE',value='DIGITAL'); elem(W,'Metadata',key='PREVIEW_TIME',value='10:24:27')
+elem(W,'Metadata',key='CLOCK_TYPE',value='DIGITAL'); elem(W,'Metadata',key='PREVIEW_TIME',value='08:57:46')
 palettes=[('original','#F4F4EE #FF4919 #696969 #A94125 #86878A'),('cyan','#F0F4FF #48BDDB #6E7483 #32778C #8997A9'),('lime','#F2F4E8 #C4D75B #6D756B #79893D #90947E'),('mono','#F4F4EE #B8B8B5 #696969 #777777 #86878A')]
 palettes.extend([
     ('orchid', '#F7EEFB #D7A0FF #77717F #8A599E #9C8FA6'),

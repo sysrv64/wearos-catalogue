@@ -34,6 +34,6 @@ for(const kind of ['fill','outline','halo'])save('inlay_badge_'+kind,124,124,c=>
 for(let day=1;day<=31;day++)for(let long=0;long<2;long++)save('inlay_day_'+day+'_'+long,100,60,c=>lettering(c,String(day),50,30,50*(.78-.1*long),'white',{track:-24,width:50*1.33}));
 for(let d=0;d<7;d++)save('inlay_week_'+d,100,25,c=>lettering(c,weekdays[d],50,12.5,50*.318,'white',{track:22,width:55}));
 for(const [name,m,ambient] of [['active',609,false],['ambient',609,true],['center',671,false],['six',676,false]]){let cv=createCanvas(480,480);draw(cv.getContext('2d'),480,{time:m*60+55,ambient,still:true,date:new Date(2026,11,29)});fs.writeFileSync(path.join(prev,name+'.png'),cv.toBuffer('image/png'))}
-fs.copyFileSync(path.join(prev,'active.png'),path.join(dir,'preview.png'));
+const picker=createCanvas(480,480);draw(picker.getContext('2d'),480,{time:56288,ambient:false,still:true,date:new Date(2026,11,25)});fs.writeFileSync(path.join(dir,'preview.png'),picker.toBuffer('image/png'));
 fs.writeFileSync(path.join(out,'layout.json'),JSON.stringify({table,widths:[...widths].sort(),pairs:[...pairs].sort(),steps}));
 console.log('Inlay source: 1440 layout states,',widths.size,'stroke masters,',pairs.size,'morph pairs');

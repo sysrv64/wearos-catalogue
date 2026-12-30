@@ -110,7 +110,7 @@ def render_assets():
             im=render_native(p,10*3600+8*60+37.2,mode=='ambient',bounds)
             im.save(P/f'{mode}_{p}.png')
     (P/'active_0.png').replace(P/'active.png');(P/'ambient_0.png').replace(P/'ambient.png')
-    Image.open(P/'active.png').save(D/'preview.png')
+    render_native(0,70570,False,bounds).save(D/'preview.png')
     return bounds
 def rotate(im,deg):return im.rotate(-deg,resample=Image.Resampling.BICUBIC)
 def asset(name):return Image.open(D/(name+'.png')).convert('RGBA')

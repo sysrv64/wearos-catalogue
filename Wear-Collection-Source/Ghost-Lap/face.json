@@ -28,10 +28,7 @@
     "next_step": "After changing the source, rebuild Ghost-Lap with the collection build.py and validate on a watch.",
     "test": "Check the pass near 4.2 seconds. Verify the final lead of 762 steps, then try a tie and a count above 10,000."
   },
-  "references": [
-    "https://design.samsung.com/global/contents/galaxy-watch-8/",
-    "https://design.samsung.com/global/contents/view/one-ui-9-watch"
-  ],
+  "references": [],
   "original_concept": "Race your own step count from the same time yesterday.",
   "implementation": {
     "format": "WFF 4 / API 36",
@@ -112,10 +109,7 @@
       "next_step": "Replace the example counts with time-aligned daily samples and define how to display a missing day or a second lap.",
       "test": "Check the pass near 4.2 seconds. Verify the final lead of 762 steps, then try a tie and a count above 10,000."
     },
-    "references": [
-      "https://design.samsung.com/global/contents/galaxy-watch-8/",
-      "https://design.samsung.com/global/contents/view/one-ui-9-watch"
-    ],
+    "references": [],
     "demo": {
       "from": "10:00",
       "to": "10:08",

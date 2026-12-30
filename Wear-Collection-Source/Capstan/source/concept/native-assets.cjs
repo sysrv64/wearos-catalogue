@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-// Reproduce the supplied original paths exactly; no proprietary Ndot or upstream artwork.
+// Reproduce the supplied original paths exactly; no proprietary reference fonts or upstream artwork.
 const fs=require('node:fs'),path=require('node:path'),Module=require('node:module');
 const {createCanvas}=require('@napi-rs/canvas');
 const file=path.join(__dirname,'studio.cjs');
@@ -13,4 +13,4 @@ for(const [id,h,w,sw,cw,ch] of [['hour',62,111,2.2,58,68],['minute',46,83,1.9,44
 for(let d=1;d<=31;d++)png('cap_date_'+d,72,34,c=>lettering(c,String(d).padStart(2,'0'),36,17,27,'#ffffff',{face:'dot'}));
 for(const [i,day] of ['SUN','MON','TUE','WED','THU','FRI','SAT'].entries())png('cap_week_'+(i+1),60,20,c=>lettering(c,day,30,10,14,'#ffffff',{face:'regular',track:45}));
 for(const [id,right] of [['left',false],['right',true]])png('cap_tri_'+id,100,100,c=>{c.beginPath();c.moveTo(0,0);c.lineTo(100,0);c.lineTo(right?100:0,100);c.closePath();c.fillStyle='#ffffff';c.fill()},4);
-for(const ambient of [0,1]){const cv=createCanvas(480,480);m.exports.draw(cv.getContext('2d'),480,{face:'Capstan',ambient});const b=cv.toBuffer('image/png');fs.writeFileSync(path.join(root,'previews',ambient?'ambient.png':'active.png'),b);if(!ambient)fs.writeFileSync(path.join(out,'preview.png'),b);}
+for(const ambient of [0,1]){const cv=createCanvas(480,480);m.exports.draw(cv.getContext('2d'),480,{face:'Capstan',ambient,time:75946,weekday:'FRI',date:25});const b=cv.toBuffer('image/png');fs.writeFileSync(path.join(root,'previews',ambient?'ambient.png':'active.png'),b);if(!ambient)fs.writeFileSync(path.join(out,'preview.png'),b);}

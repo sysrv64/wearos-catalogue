@@ -2196,6 +2196,346 @@
           "selectable": true
         }
       ]
+    },
+    {
+      "id": "headroom",
+      "name": "Headroom",
+      "slots": [
+        {
+          "slot_id": "0",
+          "label": "Left tile (empty = steps)",
+          "supported_types": [
+            "EMPTY",
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE"
+          ],
+          "geometry": {
+            "x": "0",
+            "y": "0",
+            "width": "480",
+            "height": "480"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "35",
+            "y": "260",
+            "width": "143",
+            "height": "103"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "1",
+          "label": "Heart tile (empty = heart rate)",
+          "supported_types": [
+            "EMPTY",
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE"
+          ],
+          "geometry": {
+            "x": "0",
+            "y": "0",
+            "width": "480",
+            "height": "480"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "186",
+            "y": "260",
+            "width": "108",
+            "height": "103"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "2",
+          "label": "Right tile (empty = weather)",
+          "supported_types": [
+            "EMPTY",
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE"
+          ],
+          "geometry": {
+            "x": "0",
+            "y": "0",
+            "width": "480",
+            "height": "480"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "302",
+            "y": "260",
+            "width": "143",
+            "height": "103"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "3",
+          "label": "Calendar countdown (Wearhyst)",
+          "supported_types": [
+            "RANGED_VALUE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "0",
+            "y": "0",
+            "width": "480",
+            "height": "480"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "220",
+            "y": "380",
+            "width": "140",
+            "height": "46"
+          },
+          "default_policy": {
+            "primaryProvider": "studio.sysrv.wearhyst/studio.sysrv.wearhyst.runtime.CalendarWindowDataSource",
+            "primaryProviderType": "RANGED_VALUE",
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "4",
+          "label": "Calendar details (independent provider)",
+          "supported_types": [
+            "LONG_TEXT",
+            "SHORT_TEXT",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "0",
+            "y": "0",
+            "width": "480",
+            "height": "480"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "100",
+            "y": "380",
+            "width": "111",
+            "height": "46"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "NEXT_EVENT",
+            "defaultSystemProviderType": "LONG_TEXT"
+          },
+          "selectable": true
+        }
+      ]
+    },
+    {
+      "id": "waymark",
+      "name": "Waymark",
+      "slots": [
+        {
+          "slot_id": "0",
+          "label": "Matched appointment walking estimate",
+          "supported_types": [
+            "RANGED_VALUE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "0",
+            "y": "0",
+            "width": "480",
+            "height": "480"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "85",
+            "y": "321",
+            "width": "310",
+            "height": "84"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY",
+            "primaryProvider": "studio.sysrv.wearhyst/studio.sysrv.wearhyst.runtime.WaymarkRouteDataSource",
+            "primaryProviderType": "RANGED_VALUE"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "1",
+          "label": "Daily calories",
+          "supported_types": [
+            "RANGED_VALUE",
+            "SHORT_TEXT",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "0",
+            "y": "0",
+            "width": "480",
+            "height": "480"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "263",
+            "y": "25",
+            "width": "94",
+            "height": "55"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "2",
+          "label": "Phone battery",
+          "supported_types": [
+            "RANGED_VALUE",
+            "SHORT_TEXT",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "0",
+            "y": "0",
+            "width": "480",
+            "height": "480"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "306",
+            "y": "86",
+            "width": "90",
+            "height": "72"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "3",
+          "label": "Distance or matched-route bearing",
+          "supported_types": [
+            "RANGED_VALUE",
+            "SHORT_TEXT",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "0",
+            "y": "0",
+            "width": "480",
+            "height": "480"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "35",
+            "y": "171",
+            "width": "124",
+            "height": "130"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "4",
+          "label": "Active minutes",
+          "supported_types": [
+            "RANGED_VALUE",
+            "SHORT_TEXT",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "0",
+            "y": "0",
+            "width": "480",
+            "height": "480"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "59",
+            "y": "321",
+            "width": "86",
+            "height": "49"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "5",
+          "label": "Floors climbed",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "0",
+            "y": "0",
+            "width": "480",
+            "height": "480"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "331",
+            "y": "321",
+            "width": "86",
+            "height": "49"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "6",
+          "label": "Next event or sunset",
+          "supported_types": [
+            "SHORT_TEXT",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "0",
+            "y": "0",
+            "width": "480",
+            "height": "480"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "128",
+            "y": "412",
+            "width": "224",
+            "height": "40"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "SUNRISE_SUNSET",
+            "defaultSystemProviderType": "SHORT_TEXT"
+          },
+          "selectable": true
+        }
+      ]
     }
   ]
 }

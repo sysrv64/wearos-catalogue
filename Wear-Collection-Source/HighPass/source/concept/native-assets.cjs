@@ -75,7 +75,7 @@ function proof(time,ambient,file,accent=red,dark=shadow,arrow='#ff5449'){
  for(let i=0;i<60;i++)image('hp_digit_'+i,c=>lettering(c,String(i).padStart(2,'0'),240,346,26,'#fafdfa',{face:'strong',width:49}));
  image('hp_arrow',c=>{c.translate(240,370);poly(c,[-13,-1.7,4,-1.7,4,-5.3,14,0,4,5.3,4,1.7,-13,1.7],'#fff')});
  const time=10*3600+8*60+47;
- proof(time,false,path.join(assetDir,'preview.png'));
+ proof(44386,false,path.join(assetDir,'preview.png'));
  proof(time,false,path.join(root,'previews/active.png'));
  proof(time,true,path.join(root,'previews/ambient.png'));
  proof(time+13.2,false,path.join(root,'previews/reversal.png'));

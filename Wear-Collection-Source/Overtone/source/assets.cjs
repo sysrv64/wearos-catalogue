@@ -77,7 +77,7 @@ function generate(out){
   }
   for(let row=0;row<2;row++)for(let d=0;d<10;d++)save(digitFrame(0,1,row,d),out,`digit_aod_${row}_${d}`);
   for(const [type,arr] of Object.entries({weekday:week,day,month}))for(let i=0;i<arr.length;i++)save(dateFrame(arr[i]),out,`date_${type}_${i}`);
-  const preview=createCanvas(480,480);draw(preview.getContext('2d'),480,{detail:52});save(preview,out,'preview');
+  const preview=createCanvas(480,480);draw(preview.getContext('2d'),480,{detail:52,time:56373,battery:0.82,date:'TUE 3 FEB'});save(preview,out,'preview');
   console.log('assets done');
 }
 const metadata=()=>({phases,batteryBins,guard,side,pix,space:advance(' '),track:track*k,palettes,

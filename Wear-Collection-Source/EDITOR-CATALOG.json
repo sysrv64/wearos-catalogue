@@ -7103,6 +7103,766 @@
           }
         ]
       }
+    },
+    {
+      "id": "headroom",
+      "name": "Headroom",
+      "settings": [
+        {
+          "id": "palette",
+          "label": "Surface palette",
+          "type": "ColorConfiguration",
+          "default": "iris",
+          "options": [
+            {
+              "id": "iris",
+              "label": "Iris",
+              "colors": "#BDD0FF #D7B9FF #273353 #1C2231 #EDF1FF"
+            },
+            {
+              "id": "mint",
+              "label": "Mint",
+              "colors": "#A9E9D0 #FFE39B #183E37 #172928 #ECFFF6"
+            },
+            {
+              "id": "peach",
+              "label": "Peach",
+              "colors": "#FFD2C1 #FFB4C8 #512E32 #302126 #FFF0E8"
+            },
+            {
+              "id": "dusk",
+              "label": "Dusk",
+              "colors": "#3B5389 #D8BEFE #293247 #232B3C #EEF2FF"
+            },
+            {
+              "id": "pistachio",
+              "label": "Pistachio",
+              "colors": "#D0F0A7 #FFBF96 #32412D #1E2A20 #F4FCE6"
+            },
+            {
+              "id": "graphite",
+              "label": "Graphite",
+              "colors": "#E5E7ED #BEC6D8 #363940 #202226 #FCFCFC"
+            },
+            {
+              "id": "glacier",
+              "label": "Glacier",
+              "colors": "#B1E7F5 #C8D4FF #244352 #1C3039 #EDFAFF"
+            },
+            {
+              "id": "lemon",
+              "label": "Lemon",
+              "colors": "#F6E58D #FFC9A7 #453D25 #2D2A1F #FFF9E7"
+            }
+          ]
+        },
+        {
+          "id": "palette_ink",
+          "label": "Ink palette",
+          "type": "ColorConfiguration",
+          "default": "iris",
+          "options": [
+            {
+              "id": "iris",
+              "label": "Iris",
+              "colors": "#101E40 #301449 #BDD0FF #902D23 #101E40"
+            },
+            {
+              "id": "mint",
+              "label": "Mint",
+              "colors": "#0A3128 #402906 #A9E9D0 #902D23 #0A3128"
+            },
+            {
+              "id": "peach",
+              "label": "Peach",
+              "colors": "#431D15 #44152B #FFD2C1 #902D23 #431D15"
+            },
+            {
+              "id": "dusk",
+              "label": "Dusk",
+              "colors": "#EFF4FF #35144C #B9CFFF #FFB79D #122649"
+            },
+            {
+              "id": "pistachio",
+              "label": "Pistachio",
+              "colors": "#152E14 #4B210D #D0F0A7 #902D23 #152E14"
+            },
+            {
+              "id": "graphite",
+              "label": "Graphite",
+              "colors": "#101316 #121623 #E5E7ED #902D23 #101316"
+            },
+            {
+              "id": "glacier",
+              "label": "Glacier",
+              "colors": "#15333E #26335D #B1E7F5 #902D23 #15333E"
+            },
+            {
+              "id": "lemon",
+              "label": "Lemon",
+              "colors": "#352715 #462318 #F6E58D #902D23 #352715"
+            }
+          ]
+        },
+        {
+          "id": "middle_display",
+          "label": "Middle display",
+          "type": "ListConfiguration",
+          "default": "metrics",
+          "options": [
+            {
+              "id": "metrics",
+              "label": "Three readings"
+            },
+            {
+              "id": "agenda",
+              "label": "Calendar detail"
+            }
+          ]
+        },
+        {
+          "id": "aod_style",
+          "label": "Always-on clock",
+          "type": "ListConfiguration",
+          "default": "outline",
+          "options": [
+            {
+              "id": "outline",
+              "label": "Outline (economical)"
+            },
+            {
+              "id": "original",
+              "label": "Solid (original concept)"
+            }
+          ]
+        }
+      ],
+      "complication_slots": [
+        {
+          "slot_id": "0",
+          "label": "Left tile (empty = steps)",
+          "supported_types": [
+            "EMPTY",
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE"
+          ],
+          "geometry": {
+            "x": "0",
+            "y": "0",
+            "width": "480",
+            "height": "480"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "35",
+            "y": "260",
+            "width": "143",
+            "height": "103"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "1",
+          "label": "Heart tile (empty = heart rate)",
+          "supported_types": [
+            "EMPTY",
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE"
+          ],
+          "geometry": {
+            "x": "0",
+            "y": "0",
+            "width": "480",
+            "height": "480"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "186",
+            "y": "260",
+            "width": "108",
+            "height": "103"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "2",
+          "label": "Right tile (empty = weather)",
+          "supported_types": [
+            "EMPTY",
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "MONOCHROMATIC_IMAGE"
+          ],
+          "geometry": {
+            "x": "0",
+            "y": "0",
+            "width": "480",
+            "height": "480"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "302",
+            "y": "260",
+            "width": "143",
+            "height": "103"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "3",
+          "label": "Calendar countdown (Wearhyst)",
+          "supported_types": [
+            "RANGED_VALUE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "0",
+            "y": "0",
+            "width": "480",
+            "height": "480"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "220",
+            "y": "380",
+            "width": "140",
+            "height": "46"
+          },
+          "default_policy": {
+            "primaryProvider": "studio.sysrv.wearhyst/studio.sysrv.wearhyst.runtime.CalendarWindowDataSource",
+            "primaryProviderType": "RANGED_VALUE",
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "4",
+          "label": "Calendar details (independent provider)",
+          "supported_types": [
+            "LONG_TEXT",
+            "SHORT_TEXT",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "0",
+            "y": "0",
+            "width": "480",
+            "height": "480"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "100",
+            "y": "380",
+            "width": "111",
+            "height": "46"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "NEXT_EVENT",
+            "defaultSystemProviderType": "LONG_TEXT"
+          },
+          "selectable": true
+        }
+      ],
+      "flavors": {
+        "default": "iris",
+        "options": [
+          {
+            "id": "iris",
+            "label": "Iris",
+            "configurations": {
+              "palette": "iris",
+              "palette_ink": "iris",
+              "middle_display": "metrics",
+              "aod_style": "outline"
+            }
+          },
+          {
+            "id": "mint",
+            "label": "Mint",
+            "configurations": {
+              "palette": "mint",
+              "palette_ink": "mint",
+              "middle_display": "metrics",
+              "aod_style": "outline"
+            }
+          },
+          {
+            "id": "peach",
+            "label": "Peach",
+            "configurations": {
+              "palette": "peach",
+              "palette_ink": "peach",
+              "middle_display": "metrics",
+              "aod_style": "outline"
+            }
+          },
+          {
+            "id": "dusk",
+            "label": "Dusk",
+            "configurations": {
+              "palette": "dusk",
+              "palette_ink": "dusk",
+              "middle_display": "metrics",
+              "aod_style": "outline"
+            }
+          },
+          {
+            "id": "pistachio",
+            "label": "Pistachio",
+            "configurations": {
+              "palette": "pistachio",
+              "palette_ink": "pistachio",
+              "middle_display": "metrics",
+              "aod_style": "outline"
+            }
+          },
+          {
+            "id": "graphite",
+            "label": "Graphite",
+            "configurations": {
+              "palette": "graphite",
+              "palette_ink": "graphite",
+              "middle_display": "metrics",
+              "aod_style": "outline"
+            }
+          },
+          {
+            "id": "glacier",
+            "label": "Glacier",
+            "configurations": {
+              "palette": "glacier",
+              "palette_ink": "glacier",
+              "middle_display": "metrics",
+              "aod_style": "outline"
+            }
+          },
+          {
+            "id": "lemon",
+            "label": "Lemon",
+            "configurations": {
+              "palette": "lemon",
+              "palette_ink": "lemon",
+              "middle_display": "metrics",
+              "aod_style": "outline"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "waymark",
+      "name": "Waymark",
+      "settings": [
+        {
+          "id": "palette",
+          "label": "Palette",
+          "type": "ColorConfiguration",
+          "default": "tide",
+          "options": [
+            {
+              "id": "tide",
+              "label": "Tide",
+              "colors": "#75F0DA #8CC7FF #EFF7FB #FFCB99 #143134"
+            },
+            {
+              "id": "solar",
+              "label": "Solar",
+              "colors": "#FFCE83 #75E4CF #FFF8EA #FFC091 #2E2A20"
+            },
+            {
+              "id": "clay",
+              "label": "Clay",
+              "colors": "#FFA990 #BEA7FF #FFF1EE #FFDC99 #361F22"
+            },
+            {
+              "id": "iris",
+              "label": "Iris",
+              "colors": "#CFBAFF #83CEFF #F9F5FF #FFB5BA #27233E"
+            },
+            {
+              "id": "fog",
+              "label": "Fog",
+              "colors": "#F0F3F5 #B2BCC8 #F4F7FF #DDE3ED #262A30"
+            },
+            {
+              "id": "leaf",
+              "label": "Leaf",
+              "colors": "#BCE989 #7FD6CA #F3FFE8 #FFD5A5 #1D3022"
+            }
+          ]
+        },
+        {
+          "id": "track",
+          "label": "Departure track",
+          "type": "ListConfiguration",
+          "default": "arc",
+          "options": [
+            {
+              "id": "arc",
+              "label": "Arc"
+            },
+            {
+              "id": "line",
+              "label": "Line"
+            },
+            {
+              "id": "chevrons",
+              "label": "Chevrons"
+            }
+          ]
+        },
+        {
+          "id": "aod",
+          "label": "Always-on",
+          "type": "ListConfiguration",
+          "default": "overview",
+          "options": [
+            {
+              "id": "overview",
+              "label": "Overview"
+            },
+            {
+              "id": "essential",
+              "label": "Essential"
+            },
+            {
+              "id": "time",
+              "label": "Time only"
+            }
+          ]
+        },
+        {
+          "id": "gradient",
+          "label": "Background glow",
+          "type": "ListConfiguration",
+          "default": "on",
+          "options": [
+            {
+              "id": "on",
+              "label": "On"
+            },
+            {
+              "id": "off",
+              "label": "Off"
+            }
+          ]
+        },
+        {
+          "id": "pulse",
+          "label": "Pulse motion",
+          "type": "ListConfiguration",
+          "default": "on",
+          "options": [
+            {
+              "id": "on",
+              "label": "Decorative pulse"
+            },
+            {
+              "id": "off",
+              "label": "Static"
+            }
+          ]
+        },
+        {
+          "id": "leading",
+          "label": "Leading zero",
+          "type": "ListConfiguration",
+          "default": "yes",
+          "options": [
+            {
+              "id": "yes",
+              "label": "Show"
+            },
+            {
+              "id": "no",
+              "label": "Hide"
+            }
+          ]
+        }
+      ],
+      "complication_slots": [
+        {
+          "slot_id": "0",
+          "label": "Matched appointment walking estimate",
+          "supported_types": [
+            "RANGED_VALUE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "0",
+            "y": "0",
+            "width": "480",
+            "height": "480"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "85",
+            "y": "321",
+            "width": "310",
+            "height": "84"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY",
+            "primaryProvider": "studio.sysrv.wearhyst/studio.sysrv.wearhyst.runtime.WaymarkRouteDataSource",
+            "primaryProviderType": "RANGED_VALUE"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "1",
+          "label": "Daily calories",
+          "supported_types": [
+            "RANGED_VALUE",
+            "SHORT_TEXT",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "0",
+            "y": "0",
+            "width": "480",
+            "height": "480"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "263",
+            "y": "25",
+            "width": "94",
+            "height": "55"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "2",
+          "label": "Phone battery",
+          "supported_types": [
+            "RANGED_VALUE",
+            "SHORT_TEXT",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "0",
+            "y": "0",
+            "width": "480",
+            "height": "480"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "306",
+            "y": "86",
+            "width": "90",
+            "height": "72"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "3",
+          "label": "Distance or matched-route bearing",
+          "supported_types": [
+            "RANGED_VALUE",
+            "SHORT_TEXT",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "0",
+            "y": "0",
+            "width": "480",
+            "height": "480"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "35",
+            "y": "171",
+            "width": "124",
+            "height": "130"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "4",
+          "label": "Active minutes",
+          "supported_types": [
+            "RANGED_VALUE",
+            "SHORT_TEXT",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "0",
+            "y": "0",
+            "width": "480",
+            "height": "480"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "59",
+            "y": "321",
+            "width": "86",
+            "height": "49"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "5",
+          "label": "Floors climbed",
+          "supported_types": [
+            "SHORT_TEXT",
+            "RANGED_VALUE",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "0",
+            "y": "0",
+            "width": "480",
+            "height": "480"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "331",
+            "y": "321",
+            "width": "86",
+            "height": "49"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "EMPTY",
+            "defaultSystemProviderType": "EMPTY"
+          },
+          "selectable": true
+        },
+        {
+          "slot_id": "6",
+          "label": "Next event or sunset",
+          "supported_types": [
+            "SHORT_TEXT",
+            "EMPTY"
+          ],
+          "geometry": {
+            "x": "0",
+            "y": "0",
+            "width": "480",
+            "height": "480"
+          },
+          "bounds": {
+            "type": "BoundingBox",
+            "x": "128",
+            "y": "412",
+            "width": "224",
+            "height": "40"
+          },
+          "default_policy": {
+            "defaultSystemProvider": "SUNRISE_SUNSET",
+            "defaultSystemProviderType": "SHORT_TEXT"
+          },
+          "selectable": true
+        }
+      ],
+      "flavors": {
+        "default": "tide",
+        "options": [
+          {
+            "id": "tide",
+            "label": "Tide",
+            "configurations": {
+              "palette": "tide",
+              "track": "arc",
+              "aod": "overview",
+              "gradient": "on",
+              "pulse": "on",
+              "leading": "yes"
+            }
+          },
+          {
+            "id": "solar",
+            "label": "Solar",
+            "configurations": {
+              "palette": "solar",
+              "track": "chevrons",
+              "aod": "overview",
+              "gradient": "on",
+              "pulse": "on",
+              "leading": "yes"
+            }
+          },
+          {
+            "id": "clay",
+            "label": "Clay",
+            "configurations": {
+              "palette": "clay",
+              "track": "line",
+              "aod": "overview",
+              "gradient": "on",
+              "pulse": "on",
+              "leading": "yes"
+            }
+          },
+          {
+            "id": "iris",
+            "label": "Iris",
+            "configurations": {
+              "palette": "iris",
+              "track": "arc",
+              "aod": "overview",
+              "gradient": "on",
+              "pulse": "on",
+              "leading": "yes"
+            }
+          },
+          {
+            "id": "fog",
+            "label": "Fog",
+            "configurations": {
+              "palette": "fog",
+              "track": "chevrons",
+              "aod": "overview",
+              "gradient": "on",
+              "pulse": "on",
+              "leading": "yes"
+            }
+          },
+          {
+            "id": "leaf",
+            "label": "Leaf",
+            "configurations": {
+              "palette": "leaf",
+              "track": "arc",
+              "aod": "overview",
+              "gradient": "on",
+              "pulse": "on",
+              "leading": "yes"
+            }
+          }
+        ]
+      }
     }
   ]
 }

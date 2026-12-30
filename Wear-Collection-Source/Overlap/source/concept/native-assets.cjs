@@ -79,7 +79,7 @@ for(let ambient of [0,1]){
   if(!ambient) {
     // Keep the source concept fixture ALA; render the actual local label for the picker.
     ctx.clearRect(0,0,480,480);
-    draw(ctx,480,{face:'Overlap',time:times.Overlap,ambient,route:0,weekday:'TUE',date:29,month:'DEC',homeLabel:'LOC'});
+    draw(ctx,480,{face:'Overlap',time:66982,ambient,route:0,weekday:'FRI',date:14,month:'AUG',homeLabel:'LOC'});
     fs.writeFileSync(path.join(dst,'preview.png'),cv.toBuffer('image/png'));
   }
 }

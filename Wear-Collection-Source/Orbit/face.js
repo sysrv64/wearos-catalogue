@@ -10,7 +10,7 @@ const {
 } = require("../tools/face");
 const { angles, scale, dist, reading, freeSlot } = require("../tools/hands");
 function make() {
-  const f = new Face("Orbit", "ANALOG", [10, 22, 37], {
+  const f = new Face("Orbit", "ANALOG", [9, 38, 13], {
     Sprout: ["#D4F793", "#F3FFE2", "#FFAE85", "#485238", "#1C240E"],
     Fjord: ["#93D7FF", "#EBF3FF", "#FFD391", "#344E65", "#11263A"],
     Quartz: ["#DBBCFF", "#FFF0FF", "#9FF5DF", "#514562", "#251834"],

@@ -7,7 +7,7 @@
       "path": "res/drawable-nodpi/preview.png",
       "width": 480,
       "height": 480,
-      "rgba_sha256": "85647319903dd12952b693842395c24922bf8d6e977eea7fd1f3b6f1603c239a"
+      "rgba_sha256": "1505a0897eff6b992c7a6135d1f7cfb96e484e3817461efc56c84f9bf9d988d2"
     },
     {
       "path": "res/font/poise_drawn.ttf",
@@ -17,7 +17,7 @@
   "source_outputs": [
     {
       "path": "res/raw/watchface.xml",
-      "sha256": "358c068130e9ba563a220d0a7de59d871c04d87c1317eebca9f89de43343c3ea"
+      "sha256": "38bb59b4561c36342e96851dcc3f666da4f209a959ad7019d139ede344958b8e"
     },
     {
       "path": "source/verity-contract.xml",

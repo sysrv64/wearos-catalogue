@@ -279,7 +279,9 @@ def begin(title,num,preview_time):
 def finish(h,m,s):
  palette_wrap();add_slots()
  normalize_tree(root);E.indent(root);E.ElementTree(root).write(DEST/'res/raw/watchface.xml',encoding='utf-8',xml_declaration=True)
- im=preview('active',h,m,s,26 if TITLE=='Vernier' else 27,7 if TITLE=='Vernier' else 1);im.resize((480,480),Image.Resampling.LANCZOS).save(DEST/'res/drawable-nodpi/preview.png')
+ im=preview('active',h,m,s,26 if TITLE=='Vernier' else 27,7 if TITLE=='Vernier' else 1)
+ if TITLE=='Peek':im=preview('picker',6,56,42,16,2,pulse=61)
+ im.resize((480,480),Image.Resampling.LANCZOS).save(DEST/'res/drawable-nodpi/preview.png')
  preview('ambient',h,m,s,night=True)
  # WFF ListOption.icon: show the real ambient artwork as a small selectable
  # thumbnail, since the normal interactive preview cannot render a dimmed scene.
@@ -353,7 +355,7 @@ if args.face == 'Vernier':
 if args.face == 'Peek':
   
 # Peek - fixed eyes/paws and changing pupils and elastic tail. The one-second animation frame excludes time.
- begin('Peek',5,'10:09:21')
+ begin('Peek',5,'06:56:42')
  configure([
   ('eyes','Eye movement','tracking',[('tracking','Follow tail'),('still','Look ahead')]),
   ('tail','Tail','swing',[('swing','Animated'),('still','At rest'),('hidden','Hidden')]),

@@ -38,7 +38,7 @@ def write(p,r):normalize_tree(r);batch_static_draws(r);E.indent(r);(p/'res/raw/w
 dow='[DAY_OF_WEEK] == 1 ? "SUN" : [DAY_OF_WEEK] == 2 ? "MON" : [DAY_OF_WEEK] == 3 ? "TUE" : [DAY_OF_WEEK] == 4 ? "WED" : [DAY_OF_WEEK] == 5 ? "THU" : [DAY_OF_WEEK] == 6 ? "FRI" : "SAT"'
 mon='[MONTH] == 1 ? "JAN" : [MONTH] == 2 ? "FEB" : [MONTH] == 3 ? "MAR" : [MONTH] == 4 ? "APR" : [MONTH] == 5 ? "MAY" : [MONTH] == 6 ? "JUN" : [MONTH] == 7 ? "JUL" : [MONTH] == 8 ? "AUG" : [MONTH] == 9 ? "SEP" : [MONTH] == 10 ? "OCT" : [MONTH] == 11 ? "NOV" : "DEC"'
 def wp(): 
- r=E.Element('WatchFace',width='480',height='480');el(r,'Metadata',key='CLOCK_TYPE',value='DIGITAL');el(r,'Metadata',key='PREVIEW_TIME',value='10:09:05');return r
+ r=E.Element('WatchFace',width='480',height='480');el(r,'Metadata',key='CLOCK_TYPE',value='DIGITAL');el(r,'Metadata',key='PREVIEW_TIME',value='09:48:00');return r
 def crop_globe(p):
  for f in (p/'res/drawable-nodpi').glob('globe_*.png'):
   im=Image.open(f)

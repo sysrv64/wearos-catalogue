@@ -1,0 +1,1972 @@
+<?xml version='1.0' encoding='utf-8'?>
+<WatchFace width="480" height="480" clipShape="CIRCLE">
+  <Metadata key="CLOCK_TYPE" value="DIGITAL" />
+  <Metadata key="PREVIEW_TIME" value="08:17:00" />
+  <BitmapFonts>
+    <BitmapFont name="headroom_digit_l">
+      <Character name="0" resource="hr_digit_l0" width="81" height="108" />
+      <Character name="1" resource="hr_digit_l1" width="81" height="108" />
+      <Character name="2" resource="hr_digit_l2" width="81" height="108" />
+      <Character name="3" resource="hr_digit_l3" width="81" height="108" />
+      <Character name="4" resource="hr_digit_l4" width="81" height="108" />
+      <Character name="5" resource="hr_digit_l5" width="81" height="108" />
+      <Character name="6" resource="hr_digit_l6" width="81" height="108" />
+      <Character name="7" resource="hr_digit_l7" width="81" height="108" />
+      <Character name="8" resource="hr_digit_l8" width="81" height="108" />
+      <Character name="9" resource="hr_digit_l9" width="81" height="108" />
+    </BitmapFont>
+    <BitmapFont name="headroom_digit_l_outline">
+      <Character name="0" resource="hr_digit_l0_outline" width="81" height="108" />
+      <Character name="1" resource="hr_digit_l1_outline" width="81" height="108" />
+      <Character name="2" resource="hr_digit_l2_outline" width="81" height="108" />
+      <Character name="3" resource="hr_digit_l3_outline" width="81" height="108" />
+      <Character name="4" resource="hr_digit_l4_outline" width="81" height="108" />
+      <Character name="5" resource="hr_digit_l5_outline" width="81" height="108" />
+      <Character name="6" resource="hr_digit_l6_outline" width="81" height="108" />
+      <Character name="7" resource="hr_digit_l7_outline" width="81" height="108" />
+      <Character name="8" resource="hr_digit_l8_outline" width="81" height="108" />
+      <Character name="9" resource="hr_digit_l9_outline" width="81" height="108" />
+    </BitmapFont>
+    <BitmapFont name="headroom_digit_r">
+      <Character name="0" resource="hr_digit_r0" width="81" height="108" />
+      <Character name="1" resource="hr_digit_r1" width="81" height="108" />
+      <Character name="2" resource="hr_digit_r2" width="81" height="108" />
+      <Character name="3" resource="hr_digit_r3" width="81" height="108" />
+      <Character name="4" resource="hr_digit_r4" width="81" height="108" />
+      <Character name="5" resource="hr_digit_r5" width="81" height="108" />
+      <Character name="6" resource="hr_digit_r6" width="81" height="108" />
+      <Character name="7" resource="hr_digit_r7" width="81" height="108" />
+      <Character name="8" resource="hr_digit_r8" width="81" height="108" />
+      <Character name="9" resource="hr_digit_r9" width="81" height="108" />
+    </BitmapFont>
+    <BitmapFont name="headroom_digit_r_outline">
+      <Character name="0" resource="hr_digit_r0_outline" width="81" height="108" />
+      <Character name="1" resource="hr_digit_r1_outline" width="81" height="108" />
+      <Character name="2" resource="hr_digit_r2_outline" width="81" height="108" />
+      <Character name="3" resource="hr_digit_r3_outline" width="81" height="108" />
+      <Character name="4" resource="hr_digit_r4_outline" width="81" height="108" />
+      <Character name="5" resource="hr_digit_r5_outline" width="81" height="108" />
+      <Character name="6" resource="hr_digit_r6_outline" width="81" height="108" />
+      <Character name="7" resource="hr_digit_r7_outline" width="81" height="108" />
+      <Character name="8" resource="hr_digit_r8_outline" width="81" height="108" />
+      <Character name="9" resource="hr_digit_r9_outline" width="81" height="108" />
+    </BitmapFont>
+  </BitmapFonts>
+  <UserConfigurations>
+    <ColorConfiguration id="palette" displayName="palette" defaultValue="iris">
+      <ColorOption id="iris" displayName="palette_iris" colors="#BDD0FF #D7B9FF #273353 #1C2231 #EDF1FF" />
+      <ColorOption id="mint" displayName="palette_mint" colors="#A9E9D0 #FFE39B #183E37 #172928 #ECFFF6" />
+      <ColorOption id="peach" displayName="palette_peach" colors="#FFD2C1 #FFB4C8 #512E32 #302126 #FFF0E8" />
+      <ColorOption id="dusk" displayName="palette_dusk" colors="#3B5389 #D8BEFE #293247 #232B3C #EEF2FF" />
+      <ColorOption id="pistachio" displayName="palette_pistachio" colors="#D0F0A7 #FFBF96 #32412D #1E2A20 #F4FCE6" />
+      <ColorOption id="graphite" displayName="palette_graphite" colors="#E5E7ED #BEC6D8 #363940 #202226 #FCFCFC" />
+      <ColorOption id="glacier" displayName="palette_glacier" colors="#B1E7F5 #C8D4FF #244352 #1C3039 #EDFAFF" />
+      <ColorOption id="lemon" displayName="palette_lemon" colors="#F6E58D #FFC9A7 #453D25 #2D2A1F #FFF9E7" />
+    </ColorConfiguration>
+    <ColorConfiguration id="palette_ink" displayName="palette_ink" defaultValue="iris">
+      <ColorOption id="iris" displayName="palette_iris" colors="#101E40 #301449 #BDD0FF #902D23 #101E40" />
+      <ColorOption id="mint" displayName="palette_mint" colors="#0A3128 #402906 #A9E9D0 #902D23 #0A3128" />
+      <ColorOption id="peach" displayName="palette_peach" colors="#431D15 #44152B #FFD2C1 #902D23 #431D15" />
+      <ColorOption id="dusk" displayName="palette_dusk" colors="#EFF4FF #35144C #B9CFFF #FFB79D #122649" />
+      <ColorOption id="pistachio" displayName="palette_pistachio" colors="#152E14 #4B210D #D0F0A7 #902D23 #152E14" />
+      <ColorOption id="graphite" displayName="palette_graphite" colors="#101316 #121623 #E5E7ED #902D23 #101316" />
+      <ColorOption id="glacier" displayName="palette_glacier" colors="#15333E #26335D #B1E7F5 #902D23 #15333E" />
+      <ColorOption id="lemon" displayName="palette_lemon" colors="#352715 #462318 #F6E58D #902D23 #352715" />
+    </ColorConfiguration>
+    <ListConfiguration id="middle_display" displayName="middle_display" defaultValue="metrics">
+      <ListOption id="metrics" displayName="metrics" />
+      <ListOption id="agenda" displayName="agenda" />
+    </ListConfiguration>
+    <ListConfiguration id="aod_style" displayName="aod_style" defaultValue="outline">
+      <ListOption id="outline" displayName="aod_outline" />
+      <ListOption id="original" displayName="aod_original" />
+    </ListConfiguration>
+    <Flavors defaultValue="iris">
+      <Flavor id="iris" displayName="palette_iris">
+        <Configuration id="palette" optionId="iris" />
+        <Configuration id="palette_ink" optionId="iris" />
+        <Configuration id="middle_display" optionId="metrics" />
+        <Configuration id="aod_style" optionId="outline" />
+      </Flavor>
+      <Flavor id="mint" displayName="palette_mint">
+        <Configuration id="palette" optionId="mint" />
+        <Configuration id="palette_ink" optionId="mint" />
+        <Configuration id="middle_display" optionId="metrics" />
+        <Configuration id="aod_style" optionId="outline" />
+      </Flavor>
+      <Flavor id="peach" displayName="palette_peach">
+        <Configuration id="palette" optionId="peach" />
+        <Configuration id="palette_ink" optionId="peach" />
+        <Configuration id="middle_display" optionId="metrics" />
+        <Configuration id="aod_style" optionId="outline" />
+      </Flavor>
+      <Flavor id="dusk" displayName="palette_dusk">
+        <Configuration id="palette" optionId="dusk" />
+        <Configuration id="palette_ink" optionId="dusk" />
+        <Configuration id="middle_display" optionId="metrics" />
+        <Configuration id="aod_style" optionId="outline" />
+      </Flavor>
+      <Flavor id="pistachio" displayName="palette_pistachio">
+        <Configuration id="palette" optionId="pistachio" />
+        <Configuration id="palette_ink" optionId="pistachio" />
+        <Configuration id="middle_display" optionId="metrics" />
+        <Configuration id="aod_style" optionId="outline" />
+      </Flavor>
+      <Flavor id="graphite" displayName="palette_graphite">
+        <Configuration id="palette" optionId="graphite" />
+        <Configuration id="palette_ink" optionId="graphite" />
+        <Configuration id="middle_display" optionId="metrics" />
+        <Configuration id="aod_style" optionId="outline" />
+      </Flavor>
+      <Flavor id="glacier" displayName="palette_glacier">
+        <Configuration id="palette" optionId="glacier" />
+        <Configuration id="palette_ink" optionId="glacier" />
+        <Configuration id="middle_display" optionId="metrics" />
+        <Configuration id="aod_style" optionId="outline" />
+      </Flavor>
+      <Flavor id="lemon" displayName="palette_lemon">
+        <Configuration id="palette" optionId="lemon" />
+        <Configuration id="palette_ink" optionId="lemon" />
+        <Configuration id="middle_display" optionId="metrics" />
+        <Configuration id="aod_style" optionId="outline" />
+      </Flavor>
+    </Flavors>
+  </UserConfigurations>
+  <Scene backgroundColor="#000000">
+    <Group name="Active" x="0" y="0" width="480" height="480" alpha="255">
+      <Variant mode="AMBIENT" target="alpha" value="0" />
+      <PartImage name="hr_head" x="0" y="10" width="480" height="244" tintColor="[CONFIGURATION.palette.0]">
+        <Image resource="hr_head" />
+      </PartImage>
+      <PartText name="Date" x="95" y="54" width="160" height="45">
+        <Localization locales="en_US" />
+        <Transform target="x" value="round(123 - clamp((22.5 * (([BATTERY_PERCENT] == 100 ? 0.552999 : 0) + ([BATTERY_PERCENT] &gt;= 10 ? ((floor([BATTERY_PERCENT] / 10) % 10 == 0) ? 0.896095 : (floor([BATTERY_PERCENT] / 10) % 10 == 1) ? 0.552999 : (floor([BATTERY_PERCENT] / 10) % 10 == 2) ? 0.759414 : (floor([BATTERY_PERCENT] / 10) % 10 == 3) ? 0.764296 : (floor([BATTERY_PERCENT] / 10) % 10 == 4) ? 0.829847 : (floor([BATTERY_PERCENT] / 10) % 10 == 5) ? 0.792887 : (floor([BATTERY_PERCENT] / 10) % 10 == 6) ? 0.797071 : (floor([BATTERY_PERCENT] / 10) % 10 == 7) ? 0.701534 : (floor([BATTERY_PERCENT] / 10) % 10 == 8) ? 0.79219 : 0.797071) : 0) + (([BATTERY_PERCENT] % 10 == 0) ? 0.896095 : ([BATTERY_PERCENT] % 10 == 1) ? 0.552999 : ([BATTERY_PERCENT] % 10 == 2) ? 0.759414 : ([BATTERY_PERCENT] % 10 == 3) ? 0.764296 : ([BATTERY_PERCENT] % 10 == 4) ? 0.829847 : ([BATTERY_PERCENT] % 10 == 5) ? 0.792887 : ([BATTERY_PERCENT] % 10 == 6) ? 0.797071 : ([BATTERY_PERCENT] % 10 == 7) ? 0.701534 : ([BATTERY_PERCENT] % 10 == 8) ? 0.79219 : 0.797071) + 1.17364 + 0.017434)), 1, ([BATTERY_PERCENT] == 100 ? 71 : ([BATTERY_PERCENT] &lt; 10 ? 42 : 55)))/2)" />
+        <Transform target="scaleX" value="clamp(clamp((25 * ((([DAY_OF_WEEK] == 1) ? 2.444211 : ([DAY_OF_WEEK] == 2) ? 2.93654 : ([DAY_OF_WEEK] == 3) ? 2.396095 : ([DAY_OF_WEEK] == 4) ? 3.018829 : ([DAY_OF_WEEK] == 5) ? 2.429567 : ([DAY_OF_WEEK] == 6) ? 1.67364 : 2.123431) + 0.2894 + ([DAY] &gt;= 10 ? ((floor([DAY] / 10) == 0) ? 0.896095 : (floor([DAY] / 10) == 1) ? 0.552999 : (floor([DAY] / 10) == 2) ? 0.759414 : (floor([DAY] / 10) == 3) ? 0.764296 : (floor([DAY] / 10) == 4) ? 0.829847 : (floor([DAY] / 10) == 5) ? 0.792887 : (floor([DAY] / 10) == 6) ? 0.797071 : (floor([DAY] / 10) == 7) ? 0.701534 : (floor([DAY] / 10) == 8) ? 0.79219 : 0.797071) : 0) + (([DAY] % 10 == 0) ? 0.896095 : ([DAY] % 10 == 1) ? 0.552999 : ([DAY] % 10 == 2) ? 0.759414 : ([DAY] % 10 == 3) ? 0.764296 : ([DAY] % 10 == 4) ? 0.829847 : ([DAY] % 10 == 5) ? 0.792887 : ([DAY] % 10 == 6) ? 0.797071 : ([DAY] % 10 == 7) ? 0.701534 : ([DAY] % 10 == 8) ? 0.79219 : 0.797071) + 0.017434)), 1, 108)/(25 * ((([DAY_OF_WEEK] == 1) ? 2.444211 : ([DAY_OF_WEEK] == 2) ? 2.93654 : ([DAY_OF_WEEK] == 3) ? 2.396095 : ([DAY_OF_WEEK] == 4) ? 3.018829 : ([DAY_OF_WEEK] == 5) ? 2.429567 : ([DAY_OF_WEEK] == 6) ? 1.67364 : 2.123431) + 0.2894 + ([DAY] &gt;= 10 ? ((floor([DAY] / 10) == 0) ? 0.896095 : (floor([DAY] / 10) == 1) ? 0.552999 : (floor([DAY] / 10) == 2) ? 0.759414 : (floor([DAY] / 10) == 3) ? 0.764296 : (floor([DAY] / 10) == 4) ? 0.829847 : (floor([DAY] / 10) == 5) ? 0.792887 : (floor([DAY] / 10) == 6) ? 0.797071 : (floor([DAY] / 10) == 7) ? 0.701534 : (floor([DAY] / 10) == 8) ? 0.79219 : 0.797071) : 0) + (([DAY] % 10 == 0) ? 0.896095 : ([DAY] % 10 == 1) ? 0.552999 : ([DAY] % 10 == 2) ? 0.759414 : ([DAY] % 10 == 3) ? 0.764296 : ([DAY] % 10 == 4) ? 0.829847 : ([DAY] % 10 == 5) ? 0.792887 : ([DAY] % 10 == 6) ? 0.797071 : ([DAY] % 10 == 7) ? 0.701534 : ([DAY] % 10 == 8) ? 0.79219 : 0.797071) + 0.017434)), 0, 1)" />
+        <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+          <Font family="headroom_text" size="35.99" color="[CONFIGURATION.palette_ink.0]" letterSpacing="-0.0122">
+            <Template>%s %s<Parameter expression="[DAY_OF_WEEK_S]" />
+              <Parameter expression="numberFormat(&quot;0&quot;, [DAY])" />
+            </Template>
+          </Font>
+        </Text>
+      </PartText>
+      <PartDraw name="DateSeparator" x="242" y="72" width="9" height="9">
+        <Transform target="x" value="round((240 + (clamp((25 * ((([DAY_OF_WEEK] == 1) ? 2.444211 : ([DAY_OF_WEEK] == 2) ? 2.93654 : ([DAY_OF_WEEK] == 3) ? 2.396095 : ([DAY_OF_WEEK] == 4) ? 3.018829 : ([DAY_OF_WEEK] == 5) ? 2.429567 : ([DAY_OF_WEEK] == 6) ? 1.67364 : 2.123431) + 0.2894 + ([DAY] &gt;= 10 ? ((floor([DAY] / 10) == 0) ? 0.896095 : (floor([DAY] / 10) == 1) ? 0.552999 : (floor([DAY] / 10) == 2) ? 0.759414 : (floor([DAY] / 10) == 3) ? 0.764296 : (floor([DAY] / 10) == 4) ? 0.829847 : (floor([DAY] / 10) == 5) ? 0.792887 : (floor([DAY] / 10) == 6) ? 0.797071 : (floor([DAY] / 10) == 7) ? 0.701534 : (floor([DAY] / 10) == 8) ? 0.79219 : 0.797071) : 0) + (([DAY] % 10 == 0) ? 0.896095 : ([DAY] % 10 == 1) ? 0.552999 : ([DAY] % 10 == 2) ? 0.759414 : ([DAY] % 10 == 3) ? 0.764296 : ([DAY] % 10 == 4) ? 0.829847 : ([DAY] % 10 == 5) ? 0.792887 : ([DAY] % 10 == 6) ? 0.797071 : ([DAY] % 10 == 7) ? 0.701534 : ([DAY] % 10 == 8) ? 0.79219 : 0.797071) + 0.017434)), 1, 108) - (clamp((22.5 * (([BATTERY_PERCENT] == 100 ? 0.552999 : 0) + ([BATTERY_PERCENT] &gt;= 10 ? ((floor([BATTERY_PERCENT] / 10) % 10 == 0) ? 0.896095 : (floor([BATTERY_PERCENT] / 10) % 10 == 1) ? 0.552999 : (floor([BATTERY_PERCENT] / 10) % 10 == 2) ? 0.759414 : (floor([BATTERY_PERCENT] / 10) % 10 == 3) ? 0.764296 : (floor([BATTERY_PERCENT] / 10) % 10 == 4) ? 0.829847 : (floor([BATTERY_PERCENT] / 10) % 10 == 5) ? 0.792887 : (floor([BATTERY_PERCENT] / 10) % 10 == 6) ? 0.797071 : (floor([BATTERY_PERCENT] / 10) % 10 == 7) ? 0.701534 : (floor([BATTERY_PERCENT] / 10) % 10 == 8) ? 0.79219 : 0.797071) : 0) + (([BATTERY_PERCENT] % 10 == 0) ? 0.896095 : ([BATTERY_PERCENT] % 10 == 1) ? 0.552999 : ([BATTERY_PERCENT] % 10 == 2) ? 0.759414 : ([BATTERY_PERCENT] % 10 == 3) ? 0.764296 : ([BATTERY_PERCENT] % 10 == 4) ? 0.829847 : ([BATTERY_PERCENT] % 10 == 5) ? 0.792887 : ([BATTERY_PERCENT] % 10 == 6) ? 0.797071 : ([BATTERY_PERCENT] % 10 == 7) ? 0.701534 : ([BATTERY_PERCENT] % 10 == 8) ? 0.79219 : 0.797071) + 1.17364 + 0.017434)), 1, ([BATTERY_PERCENT] == 100 ? 71 : ([BATTERY_PERCENT] &lt; 10 ? 42 : 55))) + 38)) / 2)-5)" />
+        <Ellipse x="1.7000000000000002" y="1.7000000000000002" width="6.6" height="6.6">
+          <Fill color="[CONFIGURATION.palette_ink.0]" />
+        </Ellipse>
+      </PartDraw>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[BATTERY_PERCENT] &lt;= 10</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="Branch1" x="0" y="0" width="480" height="480">
+            <PartDraw name="BatteryIcon" x="255" y="61" width="34" height="32">
+              <Transform target="x" value="round((240 + (clamp((25 * ((([DAY_OF_WEEK] == 1) ? 2.444211 : ([DAY_OF_WEEK] == 2) ? 2.93654 : ([DAY_OF_WEEK] == 3) ? 2.396095 : ([DAY_OF_WEEK] == 4) ? 3.018829 : ([DAY_OF_WEEK] == 5) ? 2.429567 : ([DAY_OF_WEEK] == 6) ? 1.67364 : 2.123431) + 0.2894 + ([DAY] &gt;= 10 ? ((floor([DAY] / 10) == 0) ? 0.896095 : (floor([DAY] / 10) == 1) ? 0.552999 : (floor([DAY] / 10) == 2) ? 0.759414 : (floor([DAY] / 10) == 3) ? 0.764296 : (floor([DAY] / 10) == 4) ? 0.829847 : (floor([DAY] / 10) == 5) ? 0.792887 : (floor([DAY] / 10) == 6) ? 0.797071 : (floor([DAY] / 10) == 7) ? 0.701534 : (floor([DAY] / 10) == 8) ? 0.79219 : 0.797071) : 0) + (([DAY] % 10 == 0) ? 0.896095 : ([DAY] % 10 == 1) ? 0.552999 : ([DAY] % 10 == 2) ? 0.759414 : ([DAY] % 10 == 3) ? 0.764296 : ([DAY] % 10 == 4) ? 0.829847 : ([DAY] % 10 == 5) ? 0.792887 : ([DAY] % 10 == 6) ? 0.797071 : ([DAY] % 10 == 7) ? 0.701534 : ([DAY] % 10 == 8) ? 0.79219 : 0.797071) + 0.017434)), 1, 108) - (clamp((22.5 * (([BATTERY_PERCENT] == 100 ? 0.552999 : 0) + ([BATTERY_PERCENT] &gt;= 10 ? ((floor([BATTERY_PERCENT] / 10) % 10 == 0) ? 0.896095 : (floor([BATTERY_PERCENT] / 10) % 10 == 1) ? 0.552999 : (floor([BATTERY_PERCENT] / 10) % 10 == 2) ? 0.759414 : (floor([BATTERY_PERCENT] / 10) % 10 == 3) ? 0.764296 : (floor([BATTERY_PERCENT] / 10) % 10 == 4) ? 0.829847 : (floor([BATTERY_PERCENT] / 10) % 10 == 5) ? 0.792887 : (floor([BATTERY_PERCENT] / 10) % 10 == 6) ? 0.797071 : (floor([BATTERY_PERCENT] / 10) % 10 == 7) ? 0.701534 : (floor([BATTERY_PERCENT] / 10) % 10 == 8) ? 0.79219 : 0.797071) : 0) + (([BATTERY_PERCENT] % 10 == 0) ? 0.896095 : ([BATTERY_PERCENT] % 10 == 1) ? 0.552999 : ([BATTERY_PERCENT] % 10 == 2) ? 0.759414 : ([BATTERY_PERCENT] % 10 == 3) ? 0.764296 : ([BATTERY_PERCENT] % 10 == 4) ? 0.829847 : ([BATTERY_PERCENT] % 10 == 5) ? 0.792887 : ([BATTERY_PERCENT] % 10 == 6) ? 0.797071 : ([BATTERY_PERCENT] % 10 == 7) ? 0.701534 : ([BATTERY_PERCENT] % 10 == 8) ? 0.79219 : 0.797071) + 1.17364 + 0.017434)), 1, ([BATTERY_PERCENT] == 100 ? 71 : ([BATTERY_PERCENT] &lt; 10 ? 42 : 55))) + 38)) / 2) + 14)" />
+              <RoundRectangle x="4.109375" y="8.0078125" width="23.203125" height="15.984375000000002" cornerRadiusX="3.6953125" cornerRadiusY="3.6953125">
+                <Stroke color="[CONFIGURATION.palette_ink.3]" thickness="2.406" cap="ROUND" />
+              </RoundRectangle>
+              <Line startX="30.75" startY="13.765625" endX="30.75" endY="18.234375">
+                <Stroke color="[CONFIGURATION.palette_ink.3]" thickness="2.32" cap="ROUND" />
+              </Line>
+              <RoundRectangle x="6.6875" y="10.671875" width="18.046875" height="10.65625" cornerRadiusX="1.2890625" cornerRadiusY="1.2890625">
+                <Transform target="width" value="18.04688 * clamp([BATTERY_PERCENT] / 100.0, 0, 1)" />
+                <Fill color="[CONFIGURATION.palette_ink.3]" />
+              </RoundRectangle>
+            </PartDraw>
+            <PartText name="BatteryPercent" x="282" y="56" width="95" height="42">
+              <Localization locales="en_US" />
+              <Transform target="x" value="round(228.5 + clamp((25 * ((([DAY_OF_WEEK] == 1) ? 2.444211 : ([DAY_OF_WEEK] == 2) ? 2.93654 : ([DAY_OF_WEEK] == 3) ? 2.396095 : ([DAY_OF_WEEK] == 4) ? 3.018829 : ([DAY_OF_WEEK] == 5) ? 2.429567 : ([DAY_OF_WEEK] == 6) ? 1.67364 : 2.123431) + 0.2894 + ([DAY] &gt;= 10 ? ((floor([DAY] / 10) == 0) ? 0.896095 : (floor([DAY] / 10) == 1) ? 0.552999 : (floor([DAY] / 10) == 2) ? 0.759414 : (floor([DAY] / 10) == 3) ? 0.764296 : (floor([DAY] / 10) == 4) ? 0.829847 : (floor([DAY] / 10) == 5) ? 0.792887 : (floor([DAY] / 10) == 6) ? 0.797071 : (floor([DAY] / 10) == 7) ? 0.701534 : (floor([DAY] / 10) == 8) ? 0.79219 : 0.797071) : 0) + (([DAY] % 10 == 0) ? 0.896095 : ([DAY] % 10 == 1) ? 0.552999 : ([DAY] % 10 == 2) ? 0.759414 : ([DAY] % 10 == 3) ? 0.764296 : ([DAY] % 10 == 4) ? 0.829847 : ([DAY] % 10 == 5) ? 0.792887 : ([DAY] % 10 == 6) ? 0.797071 : ([DAY] % 10 == 7) ? 0.701534 : ([DAY] % 10 == 8) ? 0.79219 : 0.797071) + 0.017434)), 1, 108)/2)" />
+              <Transform target="scaleX" value="clamp(clamp((22.5 * (([BATTERY_PERCENT] == 100 ? 0.552999 : 0) + ([BATTERY_PERCENT] &gt;= 10 ? ((floor([BATTERY_PERCENT] / 10) % 10 == 0) ? 0.896095 : (floor([BATTERY_PERCENT] / 10) % 10 == 1) ? 0.552999 : (floor([BATTERY_PERCENT] / 10) % 10 == 2) ? 0.759414 : (floor([BATTERY_PERCENT] / 10) % 10 == 3) ? 0.764296 : (floor([BATTERY_PERCENT] / 10) % 10 == 4) ? 0.829847 : (floor([BATTERY_PERCENT] / 10) % 10 == 5) ? 0.792887 : (floor([BATTERY_PERCENT] / 10) % 10 == 6) ? 0.797071 : (floor([BATTERY_PERCENT] / 10) % 10 == 7) ? 0.701534 : (floor([BATTERY_PERCENT] / 10) % 10 == 8) ? 0.79219 : 0.797071) : 0) + (([BATTERY_PERCENT] % 10 == 0) ? 0.896095 : ([BATTERY_PERCENT] % 10 == 1) ? 0.552999 : ([BATTERY_PERCENT] % 10 == 2) ? 0.759414 : ([BATTERY_PERCENT] % 10 == 3) ? 0.764296 : ([BATTERY_PERCENT] % 10 == 4) ? 0.829847 : ([BATTERY_PERCENT] % 10 == 5) ? 0.792887 : ([BATTERY_PERCENT] % 10 == 6) ? 0.797071 : ([BATTERY_PERCENT] % 10 == 7) ? 0.701534 : ([BATTERY_PERCENT] % 10 == 8) ? 0.79219 : 0.797071) + 1.17364 + 0.017434)), 1, ([BATTERY_PERCENT] == 100 ? 71 : ([BATTERY_PERCENT] &lt; 10 ? 42 : 55)))/(22.5 * (([BATTERY_PERCENT] == 100 ? 0.552999 : 0) + ([BATTERY_PERCENT] &gt;= 10 ? ((floor([BATTERY_PERCENT] / 10) % 10 == 0) ? 0.896095 : (floor([BATTERY_PERCENT] / 10) % 10 == 1) ? 0.552999 : (floor([BATTERY_PERCENT] / 10) % 10 == 2) ? 0.759414 : (floor([BATTERY_PERCENT] / 10) % 10 == 3) ? 0.764296 : (floor([BATTERY_PERCENT] / 10) % 10 == 4) ? 0.829847 : (floor([BATTERY_PERCENT] / 10) % 10 == 5) ? 0.792887 : (floor([BATTERY_PERCENT] / 10) % 10 == 6) ? 0.797071 : (floor([BATTERY_PERCENT] / 10) % 10 == 7) ? 0.701534 : (floor([BATTERY_PERCENT] / 10) % 10 == 8) ? 0.79219 : 0.797071) : 0) + (([BATTERY_PERCENT] % 10 == 0) ? 0.896095 : ([BATTERY_PERCENT] % 10 == 1) ? 0.552999 : ([BATTERY_PERCENT] % 10 == 2) ? 0.759414 : ([BATTERY_PERCENT] % 10 == 3) ? 0.764296 : ([BATTERY_PERCENT] % 10 == 4) ? 0.829847 : ([BATTERY_PERCENT] % 10 == 5) ? 0.792887 : ([BATTERY_PERCENT] % 10 == 6) ? 0.797071 : ([BATTERY_PERCENT] % 10 == 7) ? 0.701534 : ([BATTERY_PERCENT] % 10 == 8) ? 0.79219 : 0.797071) + 1.17364 + 0.017434)), 0, 1)" />
+              <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                <Font family="headroom_text" size="32.13" color="[CONFIGURATION.palette_ink.3]" letterSpacing="-0.0122">
+                  <Template>%s%%<Parameter expression="numberFormat(&quot;0&quot;, [BATTERY_PERCENT])" />
+                  </Template>
+                </Font>
+              </Text>
+            </PartText>
+          </Group>
+        </Compare>
+        <Default>
+          <Group name="Branch2" x="0" y="0" width="480" height="480">
+            <PartDraw name="BatteryIcon" x="255" y="61" width="34" height="32">
+              <Transform target="x" value="round((240 + (clamp((25 * ((([DAY_OF_WEEK] == 1) ? 2.444211 : ([DAY_OF_WEEK] == 2) ? 2.93654 : ([DAY_OF_WEEK] == 3) ? 2.396095 : ([DAY_OF_WEEK] == 4) ? 3.018829 : ([DAY_OF_WEEK] == 5) ? 2.429567 : ([DAY_OF_WEEK] == 6) ? 1.67364 : 2.123431) + 0.2894 + ([DAY] &gt;= 10 ? ((floor([DAY] / 10) == 0) ? 0.896095 : (floor([DAY] / 10) == 1) ? 0.552999 : (floor([DAY] / 10) == 2) ? 0.759414 : (floor([DAY] / 10) == 3) ? 0.764296 : (floor([DAY] / 10) == 4) ? 0.829847 : (floor([DAY] / 10) == 5) ? 0.792887 : (floor([DAY] / 10) == 6) ? 0.797071 : (floor([DAY] / 10) == 7) ? 0.701534 : (floor([DAY] / 10) == 8) ? 0.79219 : 0.797071) : 0) + (([DAY] % 10 == 0) ? 0.896095 : ([DAY] % 10 == 1) ? 0.552999 : ([DAY] % 10 == 2) ? 0.759414 : ([DAY] % 10 == 3) ? 0.764296 : ([DAY] % 10 == 4) ? 0.829847 : ([DAY] % 10 == 5) ? 0.792887 : ([DAY] % 10 == 6) ? 0.797071 : ([DAY] % 10 == 7) ? 0.701534 : ([DAY] % 10 == 8) ? 0.79219 : 0.797071) + 0.017434)), 1, 108) - (clamp((22.5 * (([BATTERY_PERCENT] == 100 ? 0.552999 : 0) + ([BATTERY_PERCENT] &gt;= 10 ? ((floor([BATTERY_PERCENT] / 10) % 10 == 0) ? 0.896095 : (floor([BATTERY_PERCENT] / 10) % 10 == 1) ? 0.552999 : (floor([BATTERY_PERCENT] / 10) % 10 == 2) ? 0.759414 : (floor([BATTERY_PERCENT] / 10) % 10 == 3) ? 0.764296 : (floor([BATTERY_PERCENT] / 10) % 10 == 4) ? 0.829847 : (floor([BATTERY_PERCENT] / 10) % 10 == 5) ? 0.792887 : (floor([BATTERY_PERCENT] / 10) % 10 == 6) ? 0.797071 : (floor([BATTERY_PERCENT] / 10) % 10 == 7) ? 0.701534 : (floor([BATTERY_PERCENT] / 10) % 10 == 8) ? 0.79219 : 0.797071) : 0) + (([BATTERY_PERCENT] % 10 == 0) ? 0.896095 : ([BATTERY_PERCENT] % 10 == 1) ? 0.552999 : ([BATTERY_PERCENT] % 10 == 2) ? 0.759414 : ([BATTERY_PERCENT] % 10 == 3) ? 0.764296 : ([BATTERY_PERCENT] % 10 == 4) ? 0.829847 : ([BATTERY_PERCENT] % 10 == 5) ? 0.792887 : ([BATTERY_PERCENT] % 10 == 6) ? 0.797071 : ([BATTERY_PERCENT] % 10 == 7) ? 0.701534 : ([BATTERY_PERCENT] % 10 == 8) ? 0.79219 : 0.797071) + 1.17364 + 0.017434)), 1, ([BATTERY_PERCENT] == 100 ? 71 : ([BATTERY_PERCENT] &lt; 10 ? 42 : 55))) + 38)) / 2) + 14)" />
+              <RoundRectangle x="4.109375" y="8.0078125" width="23.203125" height="15.984375000000002" cornerRadiusX="3.6953125" cornerRadiusY="3.6953125">
+                <Stroke color="[CONFIGURATION.palette_ink.0]" thickness="2.406" cap="ROUND" />
+              </RoundRectangle>
+              <Line startX="30.75" startY="13.765625" endX="30.75" endY="18.234375">
+                <Stroke color="[CONFIGURATION.palette_ink.0]" thickness="2.32" cap="ROUND" />
+              </Line>
+              <RoundRectangle x="6.6875" y="10.671875" width="18.046875" height="10.65625" cornerRadiusX="1.2890625" cornerRadiusY="1.2890625">
+                <Transform target="width" value="18.04688 * clamp([BATTERY_PERCENT] / 100.0, 0, 1)" />
+                <Fill color="[CONFIGURATION.palette_ink.0]" />
+              </RoundRectangle>
+            </PartDraw>
+            <PartText name="BatteryPercent" x="282" y="56" width="95" height="42">
+              <Localization locales="en_US" />
+              <Transform target="x" value="round(228.5 + clamp((25 * ((([DAY_OF_WEEK] == 1) ? 2.444211 : ([DAY_OF_WEEK] == 2) ? 2.93654 : ([DAY_OF_WEEK] == 3) ? 2.396095 : ([DAY_OF_WEEK] == 4) ? 3.018829 : ([DAY_OF_WEEK] == 5) ? 2.429567 : ([DAY_OF_WEEK] == 6) ? 1.67364 : 2.123431) + 0.2894 + ([DAY] &gt;= 10 ? ((floor([DAY] / 10) == 0) ? 0.896095 : (floor([DAY] / 10) == 1) ? 0.552999 : (floor([DAY] / 10) == 2) ? 0.759414 : (floor([DAY] / 10) == 3) ? 0.764296 : (floor([DAY] / 10) == 4) ? 0.829847 : (floor([DAY] / 10) == 5) ? 0.792887 : (floor([DAY] / 10) == 6) ? 0.797071 : (floor([DAY] / 10) == 7) ? 0.701534 : (floor([DAY] / 10) == 8) ? 0.79219 : 0.797071) : 0) + (([DAY] % 10 == 0) ? 0.896095 : ([DAY] % 10 == 1) ? 0.552999 : ([DAY] % 10 == 2) ? 0.759414 : ([DAY] % 10 == 3) ? 0.764296 : ([DAY] % 10 == 4) ? 0.829847 : ([DAY] % 10 == 5) ? 0.792887 : ([DAY] % 10 == 6) ? 0.797071 : ([DAY] % 10 == 7) ? 0.701534 : ([DAY] % 10 == 8) ? 0.79219 : 0.797071) + 0.017434)), 1, 108)/2)" />
+              <Transform target="scaleX" value="clamp(clamp((22.5 * (([BATTERY_PERCENT] == 100 ? 0.552999 : 0) + ([BATTERY_PERCENT] &gt;= 10 ? ((floor([BATTERY_PERCENT] / 10) % 10 == 0) ? 0.896095 : (floor([BATTERY_PERCENT] / 10) % 10 == 1) ? 0.552999 : (floor([BATTERY_PERCENT] / 10) % 10 == 2) ? 0.759414 : (floor([BATTERY_PERCENT] / 10) % 10 == 3) ? 0.764296 : (floor([BATTERY_PERCENT] / 10) % 10 == 4) ? 0.829847 : (floor([BATTERY_PERCENT] / 10) % 10 == 5) ? 0.792887 : (floor([BATTERY_PERCENT] / 10) % 10 == 6) ? 0.797071 : (floor([BATTERY_PERCENT] / 10) % 10 == 7) ? 0.701534 : (floor([BATTERY_PERCENT] / 10) % 10 == 8) ? 0.79219 : 0.797071) : 0) + (([BATTERY_PERCENT] % 10 == 0) ? 0.896095 : ([BATTERY_PERCENT] % 10 == 1) ? 0.552999 : ([BATTERY_PERCENT] % 10 == 2) ? 0.759414 : ([BATTERY_PERCENT] % 10 == 3) ? 0.764296 : ([BATTERY_PERCENT] % 10 == 4) ? 0.829847 : ([BATTERY_PERCENT] % 10 == 5) ? 0.792887 : ([BATTERY_PERCENT] % 10 == 6) ? 0.797071 : ([BATTERY_PERCENT] % 10 == 7) ? 0.701534 : ([BATTERY_PERCENT] % 10 == 8) ? 0.79219 : 0.797071) + 1.17364 + 0.017434)), 1, ([BATTERY_PERCENT] == 100 ? 71 : ([BATTERY_PERCENT] &lt; 10 ? 42 : 55)))/(22.5 * (([BATTERY_PERCENT] == 100 ? 0.552999 : 0) + ([BATTERY_PERCENT] &gt;= 10 ? ((floor([BATTERY_PERCENT] / 10) % 10 == 0) ? 0.896095 : (floor([BATTERY_PERCENT] / 10) % 10 == 1) ? 0.552999 : (floor([BATTERY_PERCENT] / 10) % 10 == 2) ? 0.759414 : (floor([BATTERY_PERCENT] / 10) % 10 == 3) ? 0.764296 : (floor([BATTERY_PERCENT] / 10) % 10 == 4) ? 0.829847 : (floor([BATTERY_PERCENT] / 10) % 10 == 5) ? 0.792887 : (floor([BATTERY_PERCENT] / 10) % 10 == 6) ? 0.797071 : (floor([BATTERY_PERCENT] / 10) % 10 == 7) ? 0.701534 : (floor([BATTERY_PERCENT] / 10) % 10 == 8) ? 0.79219 : 0.797071) : 0) + (([BATTERY_PERCENT] % 10 == 0) ? 0.896095 : ([BATTERY_PERCENT] % 10 == 1) ? 0.552999 : ([BATTERY_PERCENT] % 10 == 2) ? 0.759414 : ([BATTERY_PERCENT] % 10 == 3) ? 0.764296 : ([BATTERY_PERCENT] % 10 == 4) ? 0.829847 : ([BATTERY_PERCENT] % 10 == 5) ? 0.792887 : ([BATTERY_PERCENT] % 10 == 6) ? 0.797071 : ([BATTERY_PERCENT] % 10 == 7) ? 0.701534 : ([BATTERY_PERCENT] % 10 == 8) ? 0.79219 : 0.797071) + 1.17364 + 0.017434)), 0, 1)" />
+              <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                <Font family="headroom_text" size="32.13" color="[CONFIGURATION.palette_ink.0]" letterSpacing="-0.0122">
+                  <Template>%s%%<Parameter expression="numberFormat(&quot;0&quot;, [BATTERY_PERCENT])" />
+                  </Template>
+                </Font>
+              </Text>
+            </PartText>
+          </Group>
+        </Default>
+      </Condition>
+      <PartText name="HourTens" x="64" y="125" width="81" height="108">
+        <Localization locales="en_US" />
+        <Text align="CENTER" maxLines="1" ellipsis="FALSE">
+          <BitmapFont family="headroom_digit_l" size="108" color="[CONFIGURATION.palette_ink.0]">
+            <Template>%s<Parameter expression="numberFormat(&quot;0&quot;, floor([HOUR_0_23] / 10))" />
+            </Template>
+          </BitmapFont>
+        </Text>
+      </PartText>
+      <PartText name="HourUnits" x="145" y="125" width="81" height="108">
+        <Localization locales="en_US" />
+        <Text align="CENTER" maxLines="1" ellipsis="FALSE">
+          <BitmapFont family="headroom_digit_r" size="108" color="[CONFIGURATION.palette_ink.0]">
+            <Template>%s<Parameter expression="numberFormat(&quot;0&quot;, [HOUR_0_23] % 10)" />
+            </Template>
+          </BitmapFont>
+        </Text>
+      </PartText>
+      <PartText name="MinuteTens" x="254" y="125" width="81" height="108">
+        <Localization locales="en_US" />
+        <Text align="CENTER" maxLines="1" ellipsis="FALSE">
+          <BitmapFont family="headroom_digit_l" size="108" color="[CONFIGURATION.palette_ink.0]">
+            <Template>%s<Parameter expression="numberFormat(&quot;0&quot;, [MINUTE_TENS_DIGIT])" />
+            </Template>
+          </BitmapFont>
+        </Text>
+      </PartText>
+      <PartText name="MinuteUnits" x="335" y="125" width="81" height="108">
+        <Localization locales="en_US" />
+        <Text align="CENTER" maxLines="1" ellipsis="FALSE">
+          <BitmapFont family="headroom_digit_r" size="108" color="[CONFIGURATION.palette_ink.0]">
+            <Template>%s<Parameter expression="numberFormat(&quot;0&quot;, [MINUTE_UNITS_DIGIT])" />
+            </Template>
+          </BitmapFont>
+        </Text>
+      </PartText>
+      <PartDraw name="ColonTop" x="230" y="150" width="19" height="19">
+        <Ellipse x="1.9809999999999999" y="2.369000000000005" width="16.038" height="16.038">
+          <Fill color="[CONFIGURATION.palette_ink.0]" />
+        </Ellipse>
+      </PartDraw>
+      <PartDraw name="ColonBottom" x="230" y="188" width="19" height="19">
+        <Ellipse x="1.9809999999999999" y="1.5929999999999946" width="16.038" height="16.038">
+          <Fill color="[CONFIGURATION.palette_ink.0]" />
+        </Ellipse>
+      </PartDraw>
+      <PartImage name="hr_agenda" x="0" y="369" width="480" height="111" tintColor="[CONFIGURATION.palette.2]">
+        <Image resource="hr_agenda" />
+      </PartImage>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.middle_display] == "metrics"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="Branch3" x="0" y="0" width="480" height="480">
+            <PartImage name="hr_left" x="0" y="258" width="180" height="107" tintColor="[CONFIGURATION.palette.3]">
+              <Image resource="hr_left" />
+            </PartImage>
+            <PartImage name="hr_right" x="300" y="258" width="180" height="107" tintColor="[CONFIGURATION.palette.3]">
+              <Image resource="hr_right" />
+            </PartImage>
+            <PartDraw name="PulseSquircle" x="186" y="260" width="108" height="103">
+              <RoundRectangle x="0" y="0" width="108" height="103" cornerRadiusX="34" cornerRadiusY="34">
+                <Fill color="[CONFIGURATION.palette.1]" />
+              </RoundRectangle>
+            </PartDraw>
+          </Group>
+        </Compare>
+        <Default>
+          <PartImage name="hr_detail" x="0" y="258" width="480" height="107" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="hr_detail" />
+          </PartImage>
+        </Default>
+      </Condition>
+    </Group>
+    <Group name="Ambient" x="0" y="0" width="480" height="480" alpha="0">
+      <Variant mode="AMBIENT" target="alpha" value="255" />
+      <PartText name="Date" x="95" y="54" width="160" height="45">
+        <Localization locales="en_US" />
+        <Transform target="x" value="round(123 - clamp((22.5 * (([BATTERY_PERCENT] == 100 ? 0.552999 : 0) + ([BATTERY_PERCENT] &gt;= 10 ? ((floor([BATTERY_PERCENT] / 10) % 10 == 0) ? 0.896095 : (floor([BATTERY_PERCENT] / 10) % 10 == 1) ? 0.552999 : (floor([BATTERY_PERCENT] / 10) % 10 == 2) ? 0.759414 : (floor([BATTERY_PERCENT] / 10) % 10 == 3) ? 0.764296 : (floor([BATTERY_PERCENT] / 10) % 10 == 4) ? 0.829847 : (floor([BATTERY_PERCENT] / 10) % 10 == 5) ? 0.792887 : (floor([BATTERY_PERCENT] / 10) % 10 == 6) ? 0.797071 : (floor([BATTERY_PERCENT] / 10) % 10 == 7) ? 0.701534 : (floor([BATTERY_PERCENT] / 10) % 10 == 8) ? 0.79219 : 0.797071) : 0) + (([BATTERY_PERCENT] % 10 == 0) ? 0.896095 : ([BATTERY_PERCENT] % 10 == 1) ? 0.552999 : ([BATTERY_PERCENT] % 10 == 2) ? 0.759414 : ([BATTERY_PERCENT] % 10 == 3) ? 0.764296 : ([BATTERY_PERCENT] % 10 == 4) ? 0.829847 : ([BATTERY_PERCENT] % 10 == 5) ? 0.792887 : ([BATTERY_PERCENT] % 10 == 6) ? 0.797071 : ([BATTERY_PERCENT] % 10 == 7) ? 0.701534 : ([BATTERY_PERCENT] % 10 == 8) ? 0.79219 : 0.797071) + 1.17364 + 0.017434)), 1, ([BATTERY_PERCENT] == 100 ? 71 : ([BATTERY_PERCENT] &lt; 10 ? 42 : 55)))/2)" />
+        <Transform target="scaleX" value="clamp(clamp((25 * ((([DAY_OF_WEEK] == 1) ? 2.444211 : ([DAY_OF_WEEK] == 2) ? 2.93654 : ([DAY_OF_WEEK] == 3) ? 2.396095 : ([DAY_OF_WEEK] == 4) ? 3.018829 : ([DAY_OF_WEEK] == 5) ? 2.429567 : ([DAY_OF_WEEK] == 6) ? 1.67364 : 2.123431) + 0.2894 + ([DAY] &gt;= 10 ? ((floor([DAY] / 10) == 0) ? 0.896095 : (floor([DAY] / 10) == 1) ? 0.552999 : (floor([DAY] / 10) == 2) ? 0.759414 : (floor([DAY] / 10) == 3) ? 0.764296 : (floor([DAY] / 10) == 4) ? 0.829847 : (floor([DAY] / 10) == 5) ? 0.792887 : (floor([DAY] / 10) == 6) ? 0.797071 : (floor([DAY] / 10) == 7) ? 0.701534 : (floor([DAY] / 10) == 8) ? 0.79219 : 0.797071) : 0) + (([DAY] % 10 == 0) ? 0.896095 : ([DAY] % 10 == 1) ? 0.552999 : ([DAY] % 10 == 2) ? 0.759414 : ([DAY] % 10 == 3) ? 0.764296 : ([DAY] % 10 == 4) ? 0.829847 : ([DAY] % 10 == 5) ? 0.792887 : ([DAY] % 10 == 6) ? 0.797071 : ([DAY] % 10 == 7) ? 0.701534 : ([DAY] % 10 == 8) ? 0.79219 : 0.797071) + 0.017434)), 1, 108)/(25 * ((([DAY_OF_WEEK] == 1) ? 2.444211 : ([DAY_OF_WEEK] == 2) ? 2.93654 : ([DAY_OF_WEEK] == 3) ? 2.396095 : ([DAY_OF_WEEK] == 4) ? 3.018829 : ([DAY_OF_WEEK] == 5) ? 2.429567 : ([DAY_OF_WEEK] == 6) ? 1.67364 : 2.123431) + 0.2894 + ([DAY] &gt;= 10 ? ((floor([DAY] / 10) == 0) ? 0.896095 : (floor([DAY] / 10) == 1) ? 0.552999 : (floor([DAY] / 10) == 2) ? 0.759414 : (floor([DAY] / 10) == 3) ? 0.764296 : (floor([DAY] / 10) == 4) ? 0.829847 : (floor([DAY] / 10) == 5) ? 0.792887 : (floor([DAY] / 10) == 6) ? 0.797071 : (floor([DAY] / 10) == 7) ? 0.701534 : (floor([DAY] / 10) == 8) ? 0.79219 : 0.797071) : 0) + (([DAY] % 10 == 0) ? 0.896095 : ([DAY] % 10 == 1) ? 0.552999 : ([DAY] % 10 == 2) ? 0.759414 : ([DAY] % 10 == 3) ? 0.764296 : ([DAY] % 10 == 4) ? 0.829847 : ([DAY] % 10 == 5) ? 0.792887 : ([DAY] % 10 == 6) ? 0.797071 : ([DAY] % 10 == 7) ? 0.701534 : ([DAY] % 10 == 8) ? 0.79219 : 0.797071) + 0.017434)), 0, 1)" />
+        <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+          <Font family="headroom_text" size="35.99" color="[CONFIGURATION.palette_ink.2]" letterSpacing="-0.0122">
+            <Template>%s %s<Parameter expression="[DAY_OF_WEEK_S]" />
+              <Parameter expression="numberFormat(&quot;0&quot;, [DAY])" />
+            </Template>
+          </Font>
+        </Text>
+      </PartText>
+      <PartDraw name="DateSeparator" x="242" y="72" width="9" height="9">
+        <Transform target="x" value="round((240 + (clamp((25 * ((([DAY_OF_WEEK] == 1) ? 2.444211 : ([DAY_OF_WEEK] == 2) ? 2.93654 : ([DAY_OF_WEEK] == 3) ? 2.396095 : ([DAY_OF_WEEK] == 4) ? 3.018829 : ([DAY_OF_WEEK] == 5) ? 2.429567 : ([DAY_OF_WEEK] == 6) ? 1.67364 : 2.123431) + 0.2894 + ([DAY] &gt;= 10 ? ((floor([DAY] / 10) == 0) ? 0.896095 : (floor([DAY] / 10) == 1) ? 0.552999 : (floor([DAY] / 10) == 2) ? 0.759414 : (floor([DAY] / 10) == 3) ? 0.764296 : (floor([DAY] / 10) == 4) ? 0.829847 : (floor([DAY] / 10) == 5) ? 0.792887 : (floor([DAY] / 10) == 6) ? 0.797071 : (floor([DAY] / 10) == 7) ? 0.701534 : (floor([DAY] / 10) == 8) ? 0.79219 : 0.797071) : 0) + (([DAY] % 10 == 0) ? 0.896095 : ([DAY] % 10 == 1) ? 0.552999 : ([DAY] % 10 == 2) ? 0.759414 : ([DAY] % 10 == 3) ? 0.764296 : ([DAY] % 10 == 4) ? 0.829847 : ([DAY] % 10 == 5) ? 0.792887 : ([DAY] % 10 == 6) ? 0.797071 : ([DAY] % 10 == 7) ? 0.701534 : ([DAY] % 10 == 8) ? 0.79219 : 0.797071) + 0.017434)), 1, 108) - (clamp((22.5 * (([BATTERY_PERCENT] == 100 ? 0.552999 : 0) + ([BATTERY_PERCENT] &gt;= 10 ? ((floor([BATTERY_PERCENT] / 10) % 10 == 0) ? 0.896095 : (floor([BATTERY_PERCENT] / 10) % 10 == 1) ? 0.552999 : (floor([BATTERY_PERCENT] / 10) % 10 == 2) ? 0.759414 : (floor([BATTERY_PERCENT] / 10) % 10 == 3) ? 0.764296 : (floor([BATTERY_PERCENT] / 10) % 10 == 4) ? 0.829847 : (floor([BATTERY_PERCENT] / 10) % 10 == 5) ? 0.792887 : (floor([BATTERY_PERCENT] / 10) % 10 == 6) ? 0.797071 : (floor([BATTERY_PERCENT] / 10) % 10 == 7) ? 0.701534 : (floor([BATTERY_PERCENT] / 10) % 10 == 8) ? 0.79219 : 0.797071) : 0) + (([BATTERY_PERCENT] % 10 == 0) ? 0.896095 : ([BATTERY_PERCENT] % 10 == 1) ? 0.552999 : ([BATTERY_PERCENT] % 10 == 2) ? 0.759414 : ([BATTERY_PERCENT] % 10 == 3) ? 0.764296 : ([BATTERY_PERCENT] % 10 == 4) ? 0.829847 : ([BATTERY_PERCENT] % 10 == 5) ? 0.792887 : ([BATTERY_PERCENT] % 10 == 6) ? 0.797071 : ([BATTERY_PERCENT] % 10 == 7) ? 0.701534 : ([BATTERY_PERCENT] % 10 == 8) ? 0.79219 : 0.797071) + 1.17364 + 0.017434)), 1, ([BATTERY_PERCENT] == 100 ? 71 : ([BATTERY_PERCENT] &lt; 10 ? 42 : 55))) + 38)) / 2)-5)" />
+        <Ellipse x="1.7000000000000002" y="1.7000000000000002" width="6.6" height="6.6">
+          <Fill color="[CONFIGURATION.palette_ink.2]" />
+        </Ellipse>
+      </PartDraw>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[BATTERY_PERCENT] &lt;= 10</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="Branch4" x="0" y="0" width="480" height="480">
+            <PartDraw name="BatteryIcon" x="255" y="61" width="34" height="32">
+              <Transform target="x" value="round((240 + (clamp((25 * ((([DAY_OF_WEEK] == 1) ? 2.444211 : ([DAY_OF_WEEK] == 2) ? 2.93654 : ([DAY_OF_WEEK] == 3) ? 2.396095 : ([DAY_OF_WEEK] == 4) ? 3.018829 : ([DAY_OF_WEEK] == 5) ? 2.429567 : ([DAY_OF_WEEK] == 6) ? 1.67364 : 2.123431) + 0.2894 + ([DAY] &gt;= 10 ? ((floor([DAY] / 10) == 0) ? 0.896095 : (floor([DAY] / 10) == 1) ? 0.552999 : (floor([DAY] / 10) == 2) ? 0.759414 : (floor([DAY] / 10) == 3) ? 0.764296 : (floor([DAY] / 10) == 4) ? 0.829847 : (floor([DAY] / 10) == 5) ? 0.792887 : (floor([DAY] / 10) == 6) ? 0.797071 : (floor([DAY] / 10) == 7) ? 0.701534 : (floor([DAY] / 10) == 8) ? 0.79219 : 0.797071) : 0) + (([DAY] % 10 == 0) ? 0.896095 : ([DAY] % 10 == 1) ? 0.552999 : ([DAY] % 10 == 2) ? 0.759414 : ([DAY] % 10 == 3) ? 0.764296 : ([DAY] % 10 == 4) ? 0.829847 : ([DAY] % 10 == 5) ? 0.792887 : ([DAY] % 10 == 6) ? 0.797071 : ([DAY] % 10 == 7) ? 0.701534 : ([DAY] % 10 == 8) ? 0.79219 : 0.797071) + 0.017434)), 1, 108) - (clamp((22.5 * (([BATTERY_PERCENT] == 100 ? 0.552999 : 0) + ([BATTERY_PERCENT] &gt;= 10 ? ((floor([BATTERY_PERCENT] / 10) % 10 == 0) ? 0.896095 : (floor([BATTERY_PERCENT] / 10) % 10 == 1) ? 0.552999 : (floor([BATTERY_PERCENT] / 10) % 10 == 2) ? 0.759414 : (floor([BATTERY_PERCENT] / 10) % 10 == 3) ? 0.764296 : (floor([BATTERY_PERCENT] / 10) % 10 == 4) ? 0.829847 : (floor([BATTERY_PERCENT] / 10) % 10 == 5) ? 0.792887 : (floor([BATTERY_PERCENT] / 10) % 10 == 6) ? 0.797071 : (floor([BATTERY_PERCENT] / 10) % 10 == 7) ? 0.701534 : (floor([BATTERY_PERCENT] / 10) % 10 == 8) ? 0.79219 : 0.797071) : 0) + (([BATTERY_PERCENT] % 10 == 0) ? 0.896095 : ([BATTERY_PERCENT] % 10 == 1) ? 0.552999 : ([BATTERY_PERCENT] % 10 == 2) ? 0.759414 : ([BATTERY_PERCENT] % 10 == 3) ? 0.764296 : ([BATTERY_PERCENT] % 10 == 4) ? 0.829847 : ([BATTERY_PERCENT] % 10 == 5) ? 0.792887 : ([BATTERY_PERCENT] % 10 == 6) ? 0.797071 : ([BATTERY_PERCENT] % 10 == 7) ? 0.701534 : ([BATTERY_PERCENT] % 10 == 8) ? 0.79219 : 0.797071) + 1.17364 + 0.017434)), 1, ([BATTERY_PERCENT] == 100 ? 71 : ([BATTERY_PERCENT] &lt; 10 ? 42 : 55))) + 38)) / 2) + 14)" />
+              <RoundRectangle x="4.109375" y="8.0078125" width="23.203125" height="15.984375000000002" cornerRadiusX="3.6953125" cornerRadiusY="3.6953125">
+                <Stroke color="#ffb79d" thickness="2.406" cap="ROUND" />
+              </RoundRectangle>
+              <Line startX="30.75" startY="13.765625" endX="30.75" endY="18.234375">
+                <Stroke color="#ffb79d" thickness="2.32" cap="ROUND" />
+              </Line>
+              <RoundRectangle x="6.6875" y="10.671875" width="18.046875" height="10.65625" cornerRadiusX="1.2890625" cornerRadiusY="1.2890625">
+                <Transform target="width" value="18.04688 * clamp([BATTERY_PERCENT] / 100.0, 0, 1)" />
+                <Fill color="#ffb79d" />
+              </RoundRectangle>
+            </PartDraw>
+            <PartText name="BatteryPercent" x="282" y="56" width="95" height="42">
+              <Localization locales="en_US" />
+              <Transform target="x" value="round(228.5 + clamp((25 * ((([DAY_OF_WEEK] == 1) ? 2.444211 : ([DAY_OF_WEEK] == 2) ? 2.93654 : ([DAY_OF_WEEK] == 3) ? 2.396095 : ([DAY_OF_WEEK] == 4) ? 3.018829 : ([DAY_OF_WEEK] == 5) ? 2.429567 : ([DAY_OF_WEEK] == 6) ? 1.67364 : 2.123431) + 0.2894 + ([DAY] &gt;= 10 ? ((floor([DAY] / 10) == 0) ? 0.896095 : (floor([DAY] / 10) == 1) ? 0.552999 : (floor([DAY] / 10) == 2) ? 0.759414 : (floor([DAY] / 10) == 3) ? 0.764296 : (floor([DAY] / 10) == 4) ? 0.829847 : (floor([DAY] / 10) == 5) ? 0.792887 : (floor([DAY] / 10) == 6) ? 0.797071 : (floor([DAY] / 10) == 7) ? 0.701534 : (floor([DAY] / 10) == 8) ? 0.79219 : 0.797071) : 0) + (([DAY] % 10 == 0) ? 0.896095 : ([DAY] % 10 == 1) ? 0.552999 : ([DAY] % 10 == 2) ? 0.759414 : ([DAY] % 10 == 3) ? 0.764296 : ([DAY] % 10 == 4) ? 0.829847 : ([DAY] % 10 == 5) ? 0.792887 : ([DAY] % 10 == 6) ? 0.797071 : ([DAY] % 10 == 7) ? 0.701534 : ([DAY] % 10 == 8) ? 0.79219 : 0.797071) + 0.017434)), 1, 108)/2)" />
+              <Transform target="scaleX" value="clamp(clamp((22.5 * (([BATTERY_PERCENT] == 100 ? 0.552999 : 0) + ([BATTERY_PERCENT] &gt;= 10 ? ((floor([BATTERY_PERCENT] / 10) % 10 == 0) ? 0.896095 : (floor([BATTERY_PERCENT] / 10) % 10 == 1) ? 0.552999 : (floor([BATTERY_PERCENT] / 10) % 10 == 2) ? 0.759414 : (floor([BATTERY_PERCENT] / 10) % 10 == 3) ? 0.764296 : (floor([BATTERY_PERCENT] / 10) % 10 == 4) ? 0.829847 : (floor([BATTERY_PERCENT] / 10) % 10 == 5) ? 0.792887 : (floor([BATTERY_PERCENT] / 10) % 10 == 6) ? 0.797071 : (floor([BATTERY_PERCENT] / 10) % 10 == 7) ? 0.701534 : (floor([BATTERY_PERCENT] / 10) % 10 == 8) ? 0.79219 : 0.797071) : 0) + (([BATTERY_PERCENT] % 10 == 0) ? 0.896095 : ([BATTERY_PERCENT] % 10 == 1) ? 0.552999 : ([BATTERY_PERCENT] % 10 == 2) ? 0.759414 : ([BATTERY_PERCENT] % 10 == 3) ? 0.764296 : ([BATTERY_PERCENT] % 10 == 4) ? 0.829847 : ([BATTERY_PERCENT] % 10 == 5) ? 0.792887 : ([BATTERY_PERCENT] % 10 == 6) ? 0.797071 : ([BATTERY_PERCENT] % 10 == 7) ? 0.701534 : ([BATTERY_PERCENT] % 10 == 8) ? 0.79219 : 0.797071) + 1.17364 + 0.017434)), 1, ([BATTERY_PERCENT] == 100 ? 71 : ([BATTERY_PERCENT] &lt; 10 ? 42 : 55)))/(22.5 * (([BATTERY_PERCENT] == 100 ? 0.552999 : 0) + ([BATTERY_PERCENT] &gt;= 10 ? ((floor([BATTERY_PERCENT] / 10) % 10 == 0) ? 0.896095 : (floor([BATTERY_PERCENT] / 10) % 10 == 1) ? 0.552999 : (floor([BATTERY_PERCENT] / 10) % 10 == 2) ? 0.759414 : (floor([BATTERY_PERCENT] / 10) % 10 == 3) ? 0.764296 : (floor([BATTERY_PERCENT] / 10) % 10 == 4) ? 0.829847 : (floor([BATTERY_PERCENT] / 10) % 10 == 5) ? 0.792887 : (floor([BATTERY_PERCENT] / 10) % 10 == 6) ? 0.797071 : (floor([BATTERY_PERCENT] / 10) % 10 == 7) ? 0.701534 : (floor([BATTERY_PERCENT] / 10) % 10 == 8) ? 0.79219 : 0.797071) : 0) + (([BATTERY_PERCENT] % 10 == 0) ? 0.896095 : ([BATTERY_PERCENT] % 10 == 1) ? 0.552999 : ([BATTERY_PERCENT] % 10 == 2) ? 0.759414 : ([BATTERY_PERCENT] % 10 == 3) ? 0.764296 : ([BATTERY_PERCENT] % 10 == 4) ? 0.829847 : ([BATTERY_PERCENT] % 10 == 5) ? 0.792887 : ([BATTERY_PERCENT] % 10 == 6) ? 0.797071 : ([BATTERY_PERCENT] % 10 == 7) ? 0.701534 : ([BATTERY_PERCENT] % 10 == 8) ? 0.79219 : 0.797071) + 1.17364 + 0.017434)), 0, 1)" />
+              <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                <Font family="headroom_text" size="32.13" color="#ffb79d" letterSpacing="-0.0122">
+                  <Template>%s%%<Parameter expression="numberFormat(&quot;0&quot;, [BATTERY_PERCENT])" />
+                  </Template>
+                </Font>
+              </Text>
+            </PartText>
+          </Group>
+        </Compare>
+        <Default>
+          <Group name="Branch5" x="0" y="0" width="480" height="480">
+            <PartDraw name="BatteryIcon" x="255" y="61" width="34" height="32">
+              <Transform target="x" value="round((240 + (clamp((25 * ((([DAY_OF_WEEK] == 1) ? 2.444211 : ([DAY_OF_WEEK] == 2) ? 2.93654 : ([DAY_OF_WEEK] == 3) ? 2.396095 : ([DAY_OF_WEEK] == 4) ? 3.018829 : ([DAY_OF_WEEK] == 5) ? 2.429567 : ([DAY_OF_WEEK] == 6) ? 1.67364 : 2.123431) + 0.2894 + ([DAY] &gt;= 10 ? ((floor([DAY] / 10) == 0) ? 0.896095 : (floor([DAY] / 10) == 1) ? 0.552999 : (floor([DAY] / 10) == 2) ? 0.759414 : (floor([DAY] / 10) == 3) ? 0.764296 : (floor([DAY] / 10) == 4) ? 0.829847 : (floor([DAY] / 10) == 5) ? 0.792887 : (floor([DAY] / 10) == 6) ? 0.797071 : (floor([DAY] / 10) == 7) ? 0.701534 : (floor([DAY] / 10) == 8) ? 0.79219 : 0.797071) : 0) + (([DAY] % 10 == 0) ? 0.896095 : ([DAY] % 10 == 1) ? 0.552999 : ([DAY] % 10 == 2) ? 0.759414 : ([DAY] % 10 == 3) ? 0.764296 : ([DAY] % 10 == 4) ? 0.829847 : ([DAY] % 10 == 5) ? 0.792887 : ([DAY] % 10 == 6) ? 0.797071 : ([DAY] % 10 == 7) ? 0.701534 : ([DAY] % 10 == 8) ? 0.79219 : 0.797071) + 0.017434)), 1, 108) - (clamp((22.5 * (([BATTERY_PERCENT] == 100 ? 0.552999 : 0) + ([BATTERY_PERCENT] &gt;= 10 ? ((floor([BATTERY_PERCENT] / 10) % 10 == 0) ? 0.896095 : (floor([BATTERY_PERCENT] / 10) % 10 == 1) ? 0.552999 : (floor([BATTERY_PERCENT] / 10) % 10 == 2) ? 0.759414 : (floor([BATTERY_PERCENT] / 10) % 10 == 3) ? 0.764296 : (floor([BATTERY_PERCENT] / 10) % 10 == 4) ? 0.829847 : (floor([BATTERY_PERCENT] / 10) % 10 == 5) ? 0.792887 : (floor([BATTERY_PERCENT] / 10) % 10 == 6) ? 0.797071 : (floor([BATTERY_PERCENT] / 10) % 10 == 7) ? 0.701534 : (floor([BATTERY_PERCENT] / 10) % 10 == 8) ? 0.79219 : 0.797071) : 0) + (([BATTERY_PERCENT] % 10 == 0) ? 0.896095 : ([BATTERY_PERCENT] % 10 == 1) ? 0.552999 : ([BATTERY_PERCENT] % 10 == 2) ? 0.759414 : ([BATTERY_PERCENT] % 10 == 3) ? 0.764296 : ([BATTERY_PERCENT] % 10 == 4) ? 0.829847 : ([BATTERY_PERCENT] % 10 == 5) ? 0.792887 : ([BATTERY_PERCENT] % 10 == 6) ? 0.797071 : ([BATTERY_PERCENT] % 10 == 7) ? 0.701534 : ([BATTERY_PERCENT] % 10 == 8) ? 0.79219 : 0.797071) + 1.17364 + 0.017434)), 1, ([BATTERY_PERCENT] == 100 ? 71 : ([BATTERY_PERCENT] &lt; 10 ? 42 : 55))) + 38)) / 2) + 14)" />
+              <RoundRectangle x="4.109375" y="8.0078125" width="23.203125" height="15.984375000000002" cornerRadiusX="3.6953125" cornerRadiusY="3.6953125">
+                <Stroke color="[CONFIGURATION.palette_ink.2]" thickness="2.406" cap="ROUND" />
+              </RoundRectangle>
+              <Line startX="30.75" startY="13.765625" endX="30.75" endY="18.234375">
+                <Stroke color="[CONFIGURATION.palette_ink.2]" thickness="2.32" cap="ROUND" />
+              </Line>
+              <RoundRectangle x="6.6875" y="10.671875" width="18.046875" height="10.65625" cornerRadiusX="1.2890625" cornerRadiusY="1.2890625">
+                <Transform target="width" value="18.04688 * clamp([BATTERY_PERCENT] / 100.0, 0, 1)" />
+                <Fill color="[CONFIGURATION.palette_ink.2]" />
+              </RoundRectangle>
+            </PartDraw>
+            <PartText name="BatteryPercent" x="282" y="56" width="95" height="42">
+              <Localization locales="en_US" />
+              <Transform target="x" value="round(228.5 + clamp((25 * ((([DAY_OF_WEEK] == 1) ? 2.444211 : ([DAY_OF_WEEK] == 2) ? 2.93654 : ([DAY_OF_WEEK] == 3) ? 2.396095 : ([DAY_OF_WEEK] == 4) ? 3.018829 : ([DAY_OF_WEEK] == 5) ? 2.429567 : ([DAY_OF_WEEK] == 6) ? 1.67364 : 2.123431) + 0.2894 + ([DAY] &gt;= 10 ? ((floor([DAY] / 10) == 0) ? 0.896095 : (floor([DAY] / 10) == 1) ? 0.552999 : (floor([DAY] / 10) == 2) ? 0.759414 : (floor([DAY] / 10) == 3) ? 0.764296 : (floor([DAY] / 10) == 4) ? 0.829847 : (floor([DAY] / 10) == 5) ? 0.792887 : (floor([DAY] / 10) == 6) ? 0.797071 : (floor([DAY] / 10) == 7) ? 0.701534 : (floor([DAY] / 10) == 8) ? 0.79219 : 0.797071) : 0) + (([DAY] % 10 == 0) ? 0.896095 : ([DAY] % 10 == 1) ? 0.552999 : ([DAY] % 10 == 2) ? 0.759414 : ([DAY] % 10 == 3) ? 0.764296 : ([DAY] % 10 == 4) ? 0.829847 : ([DAY] % 10 == 5) ? 0.792887 : ([DAY] % 10 == 6) ? 0.797071 : ([DAY] % 10 == 7) ? 0.701534 : ([DAY] % 10 == 8) ? 0.79219 : 0.797071) + 0.017434)), 1, 108)/2)" />
+              <Transform target="scaleX" value="clamp(clamp((22.5 * (([BATTERY_PERCENT] == 100 ? 0.552999 : 0) + ([BATTERY_PERCENT] &gt;= 10 ? ((floor([BATTERY_PERCENT] / 10) % 10 == 0) ? 0.896095 : (floor([BATTERY_PERCENT] / 10) % 10 == 1) ? 0.552999 : (floor([BATTERY_PERCENT] / 10) % 10 == 2) ? 0.759414 : (floor([BATTERY_PERCENT] / 10) % 10 == 3) ? 0.764296 : (floor([BATTERY_PERCENT] / 10) % 10 == 4) ? 0.829847 : (floor([BATTERY_PERCENT] / 10) % 10 == 5) ? 0.792887 : (floor([BATTERY_PERCENT] / 10) % 10 == 6) ? 0.797071 : (floor([BATTERY_PERCENT] / 10) % 10 == 7) ? 0.701534 : (floor([BATTERY_PERCENT] / 10) % 10 == 8) ? 0.79219 : 0.797071) : 0) + (([BATTERY_PERCENT] % 10 == 0) ? 0.896095 : ([BATTERY_PERCENT] % 10 == 1) ? 0.552999 : ([BATTERY_PERCENT] % 10 == 2) ? 0.759414 : ([BATTERY_PERCENT] % 10 == 3) ? 0.764296 : ([BATTERY_PERCENT] % 10 == 4) ? 0.829847 : ([BATTERY_PERCENT] % 10 == 5) ? 0.792887 : ([BATTERY_PERCENT] % 10 == 6) ? 0.797071 : ([BATTERY_PERCENT] % 10 == 7) ? 0.701534 : ([BATTERY_PERCENT] % 10 == 8) ? 0.79219 : 0.797071) + 1.17364 + 0.017434)), 1, ([BATTERY_PERCENT] == 100 ? 71 : ([BATTERY_PERCENT] &lt; 10 ? 42 : 55)))/(22.5 * (([BATTERY_PERCENT] == 100 ? 0.552999 : 0) + ([BATTERY_PERCENT] &gt;= 10 ? ((floor([BATTERY_PERCENT] / 10) % 10 == 0) ? 0.896095 : (floor([BATTERY_PERCENT] / 10) % 10 == 1) ? 0.552999 : (floor([BATTERY_PERCENT] / 10) % 10 == 2) ? 0.759414 : (floor([BATTERY_PERCENT] / 10) % 10 == 3) ? 0.764296 : (floor([BATTERY_PERCENT] / 10) % 10 == 4) ? 0.829847 : (floor([BATTERY_PERCENT] / 10) % 10 == 5) ? 0.792887 : (floor([BATTERY_PERCENT] / 10) % 10 == 6) ? 0.797071 : (floor([BATTERY_PERCENT] / 10) % 10 == 7) ? 0.701534 : (floor([BATTERY_PERCENT] / 10) % 10 == 8) ? 0.79219 : 0.797071) : 0) + (([BATTERY_PERCENT] % 10 == 0) ? 0.896095 : ([BATTERY_PERCENT] % 10 == 1) ? 0.552999 : ([BATTERY_PERCENT] % 10 == 2) ? 0.759414 : ([BATTERY_PERCENT] % 10 == 3) ? 0.764296 : ([BATTERY_PERCENT] % 10 == 4) ? 0.829847 : ([BATTERY_PERCENT] % 10 == 5) ? 0.792887 : ([BATTERY_PERCENT] % 10 == 6) ? 0.797071 : ([BATTERY_PERCENT] % 10 == 7) ? 0.701534 : ([BATTERY_PERCENT] % 10 == 8) ? 0.79219 : 0.797071) + 1.17364 + 0.017434)), 0, 1)" />
+              <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                <Font family="headroom_text" size="32.13" color="[CONFIGURATION.palette_ink.2]" letterSpacing="-0.0122">
+                  <Template>%s%%<Parameter expression="numberFormat(&quot;0&quot;, [BATTERY_PERCENT])" />
+                  </Template>
+                </Font>
+              </Text>
+            </PartText>
+          </Group>
+        </Default>
+      </Condition>
+      <Condition>
+        <Expressions>
+          <Expression name="show">[CONFIGURATION.aod_style] == "original"</Expression>
+        </Expressions>
+        <Compare expression="show">
+          <Group name="Branch6" x="0" y="0" width="480" height="480">
+            <PartText name="HourTens" x="64" y="125" width="81" height="108">
+              <Localization locales="en_US" />
+              <Text align="CENTER" maxLines="1" ellipsis="FALSE">
+                <BitmapFont family="headroom_digit_l" size="108" color="[CONFIGURATION.palette_ink.2]">
+                  <Template>%s<Parameter expression="numberFormat(&quot;0&quot;, floor([HOUR_0_23] / 10))" />
+                  </Template>
+                </BitmapFont>
+              </Text>
+            </PartText>
+            <PartText name="HourUnits" x="145" y="125" width="81" height="108">
+              <Localization locales="en_US" />
+              <Text align="CENTER" maxLines="1" ellipsis="FALSE">
+                <BitmapFont family="headroom_digit_r" size="108" color="[CONFIGURATION.palette_ink.2]">
+                  <Template>%s<Parameter expression="numberFormat(&quot;0&quot;, [HOUR_0_23] % 10)" />
+                  </Template>
+                </BitmapFont>
+              </Text>
+            </PartText>
+            <PartText name="MinuteTens" x="254" y="125" width="81" height="108">
+              <Localization locales="en_US" />
+              <Text align="CENTER" maxLines="1" ellipsis="FALSE">
+                <BitmapFont family="headroom_digit_l" size="108" color="[CONFIGURATION.palette_ink.2]">
+                  <Template>%s<Parameter expression="numberFormat(&quot;0&quot;, [MINUTE_TENS_DIGIT])" />
+                  </Template>
+                </BitmapFont>
+              </Text>
+            </PartText>
+            <PartText name="MinuteUnits" x="335" y="125" width="81" height="108">
+              <Localization locales="en_US" />
+              <Text align="CENTER" maxLines="1" ellipsis="FALSE">
+                <BitmapFont family="headroom_digit_r" size="108" color="[CONFIGURATION.palette_ink.2]">
+                  <Template>%s<Parameter expression="numberFormat(&quot;0&quot;, [MINUTE_UNITS_DIGIT])" />
+                  </Template>
+                </BitmapFont>
+              </Text>
+            </PartText>
+            <PartDraw name="ColonTop" x="230" y="150" width="19" height="19">
+              <Ellipse x="1.9809999999999999" y="2.369000000000005" width="16.038" height="16.038">
+                <Fill color="[CONFIGURATION.palette_ink.2]" />
+              </Ellipse>
+            </PartDraw>
+            <PartDraw name="ColonBottom" x="230" y="188" width="19" height="19">
+              <Ellipse x="1.9809999999999999" y="1.5929999999999946" width="16.038" height="16.038">
+                <Fill color="[CONFIGURATION.palette_ink.2]" />
+              </Ellipse>
+            </PartDraw>
+          </Group>
+        </Compare>
+        <Default>
+          <Group name="Branch7" x="0" y="0" width="480" height="480">
+            <PartText name="HourTens" x="64" y="125" width="81" height="108">
+              <Localization locales="en_US" />
+              <Text align="CENTER" maxLines="1" ellipsis="FALSE">
+                <BitmapFont family="headroom_digit_l_outline" size="108" color="[CONFIGURATION.palette_ink.2]">
+                  <Template>%s<Parameter expression="numberFormat(&quot;0&quot;, floor([HOUR_0_23] / 10))" />
+                  </Template>
+                </BitmapFont>
+              </Text>
+            </PartText>
+            <PartText name="HourUnits" x="145" y="125" width="81" height="108">
+              <Localization locales="en_US" />
+              <Text align="CENTER" maxLines="1" ellipsis="FALSE">
+                <BitmapFont family="headroom_digit_r_outline" size="108" color="[CONFIGURATION.palette_ink.2]">
+                  <Template>%s<Parameter expression="numberFormat(&quot;0&quot;, [HOUR_0_23] % 10)" />
+                  </Template>
+                </BitmapFont>
+              </Text>
+            </PartText>
+            <PartText name="MinuteTens" x="254" y="125" width="81" height="108">
+              <Localization locales="en_US" />
+              <Text align="CENTER" maxLines="1" ellipsis="FALSE">
+                <BitmapFont family="headroom_digit_l_outline" size="108" color="[CONFIGURATION.palette_ink.2]">
+                  <Template>%s<Parameter expression="numberFormat(&quot;0&quot;, [MINUTE_TENS_DIGIT])" />
+                  </Template>
+                </BitmapFont>
+              </Text>
+            </PartText>
+            <PartText name="MinuteUnits" x="335" y="125" width="81" height="108">
+              <Localization locales="en_US" />
+              <Text align="CENTER" maxLines="1" ellipsis="FALSE">
+                <BitmapFont family="headroom_digit_r_outline" size="108" color="[CONFIGURATION.palette_ink.2]">
+                  <Template>%s<Parameter expression="numberFormat(&quot;0&quot;, [MINUTE_UNITS_DIGIT])" />
+                  </Template>
+                </BitmapFont>
+              </Text>
+            </PartText>
+            <PartDraw name="ColonTop" x="230" y="150" width="19" height="19">
+              <Ellipse x="1.9809999999999999" y="2.369000000000005" width="16.038" height="16.038">
+                <Fill color="[CONFIGURATION.palette_ink.2]" />
+              </Ellipse>
+            </PartDraw>
+            <PartDraw name="ColonBottom" x="230" y="188" width="19" height="19">
+              <Ellipse x="1.9809999999999999" y="1.5929999999999946" width="16.038" height="16.038">
+                <Fill color="[CONFIGURATION.palette_ink.2]" />
+              </Ellipse>
+            </PartDraw>
+          </Group>
+        </Default>
+      </Condition>
+      <PartImage name="hr_agenda_outline" x="0" y="369" width="480" height="111" tintColor="#484959">
+        <Image resource="hr_agenda_outline" />
+      </PartImage>
+      <PartImage name="hr_left_outline" x="0" y="258" width="180" height="107" tintColor="#484959">
+        <Image resource="hr_left_outline" />
+      </PartImage>
+      <PartImage name="hr_right_outline" x="300" y="258" width="180" height="107" tintColor="#484959">
+        <Image resource="hr_right_outline" />
+      </PartImage>
+      <PartDraw name="PulseSquircle" x="186" y="260" width="108" height="103">
+        <RoundRectangle x="1.2" y="1.2" width="105.6" height="100.6" cornerRadiusX="32.8" cornerRadiusY="32.8">
+          <Stroke color="[CONFIGURATION.palette.1]" thickness="2.4" cap="ROUND" />
+        </RoundRectangle>
+      </PartDraw>
+    </Group>
+    <ComplicationSlot slotId="0" displayName="metric_steps" x="0" y="0" width="480" height="480" supportedTypes="EMPTY SHORT_TEXT RANGED_VALUE MONOCHROMATIC_IMAGE" isCustomizable="TRUE">
+      <DefaultProviderPolicy defaultSystemProvider="EMPTY" defaultSystemProviderType="EMPTY" />
+      <BoundingBox x="35" y="260" width="143" height="103" />
+      <Complication type="EMPTY">
+        <Group name="stepsEMPTYActive" x="0" y="0" width="480" height="480" alpha="255">
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <Condition>
+            <Expressions>
+              <Expression name="show">[CONFIGURATION.middle_display] == "metrics"</Expression>
+            </Expressions>
+            <Compare expression="show">
+              <Group name="Branch8" x="0" y="0" width="480" height="480">
+                <PartImage name="steps" x="92" y="270" width="39" height="39" tintColor="[CONFIGURATION.palette_ink.2]">
+                  <Image resource="hr_icon_steps" />
+                </PartImage>
+                <PartText name="StepsValue" x="38" y="309" width="146" height="44">
+                  <Transform target="scaleX" value="[STEP_COUNT] &gt; 99999 ? 0.76 : ([STEP_COUNT] &gt;= 10000 ? 0.90 : 1.0)" />
+                  <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                    <Font family="headroom_text" size="44.27" color="[CONFIGURATION.palette.4]" letterSpacing="-0.0122">
+                      <Template>%s<Parameter expression="[STEP_COUNT] &lt; 0 ? &quot;–&quot; : ([STEP_COUNT] &gt; 99999 ? &quot;99999+&quot; : numberFormat(&quot;0&quot;, [STEP_COUNT]))" />
+                      </Template>
+                    </Font>
+                  </Text>
+                </PartText>
+              </Group>
+            </Compare>
+          </Condition>
+        </Group>
+        <Group name="stepsEMPTYAmbient" x="0" y="0" width="480" height="480" alpha="0">
+          <Variant mode="AMBIENT" target="alpha" value="255" />
+          <PartImage name="steps" x="92" y="270" width="39" height="39" tintColor="[CONFIGURATION.palette_ink.2]">
+            <Image resource="hr_icon_steps" />
+          </PartImage>
+          <PartText name="StepsValue" x="38" y="309" width="146" height="44">
+            <Transform target="scaleX" value="[STEP_COUNT] &gt; 99999 ? 0.76 : ([STEP_COUNT] &gt;= 10000 ? 0.90 : 1.0)" />
+            <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+              <Font family="headroom_text" size="44.27" color="[CONFIGURATION.palette_ink.2]" letterSpacing="-0.0122">
+                <Template>%s<Parameter expression="[STEP_COUNT] &lt; 0 ? &quot;–&quot; : ([STEP_COUNT] &gt; 99999 ? &quot;99999+&quot; : numberFormat(&quot;0&quot;, [STEP_COUNT]))" />
+                </Template>
+              </Font>
+            </Text>
+          </PartText>
+        </Group>
+      </Complication>
+      <Complication type="SHORT_TEXT">
+        <Group name="stepsSHORT_TEXTActive" x="0" y="0" width="480" height="480" alpha="255">
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <Condition>
+            <Expressions>
+              <Expression name="show">[CONFIGURATION.middle_display] == "metrics"</Expression>
+            </Expressions>
+            <Compare expression="show">
+              <Group name="Branch9" x="0" y="0" width="480" height="480">
+                <PartText name="ProviderTitle" x="56" y="274" width="111" height="32">
+                  <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                    <Font family="headroom_text" size="28.56" color="[CONFIGURATION.palette.4]" letterSpacing="-0.0122">
+                      <Template>%s<Parameter expression="[COMPLICATION.TITLE]" />
+                      </Template>
+                    </Font>
+                  </Text>
+                </PartText>
+                <PartText name="ProviderValue" x="56" y="310" width="111" height="42">
+                  <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                    <Font family="headroom_text" size="35.7" color="[CONFIGURATION.palette.4]" letterSpacing="-0.0122">
+                      <Template>%s<Parameter expression="[COMPLICATION.TEXT] != &quot;&quot; ? [COMPLICATION.TEXT] : &quot;–&quot;" />
+                      </Template>
+                    </Font>
+                  </Text>
+                </PartText>
+              </Group>
+            </Compare>
+          </Condition>
+        </Group>
+        <Group name="stepsSHORT_TEXTAmbient" x="0" y="0" width="480" height="480" alpha="0">
+          <Variant mode="AMBIENT" target="alpha" value="255" />
+          <PartText name="ProviderTitle" x="56" y="274" width="111" height="32">
+            <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+              <Font family="headroom_text" size="28.56" color="[CONFIGURATION.palette_ink.2]" letterSpacing="-0.0122">
+                <Template>%s<Parameter expression="[COMPLICATION.TITLE]" />
+                </Template>
+              </Font>
+            </Text>
+          </PartText>
+          <PartText name="ProviderValue" x="56" y="310" width="111" height="42">
+            <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+              <Font family="headroom_text" size="35.7" color="[CONFIGURATION.palette_ink.2]" letterSpacing="-0.0122">
+                <Template>%s<Parameter expression="[COMPLICATION.TEXT] != &quot;&quot; ? [COMPLICATION.TEXT] : &quot;–&quot;" />
+                </Template>
+              </Font>
+            </Text>
+          </PartText>
+        </Group>
+      </Complication>
+      <Complication type="RANGED_VALUE">
+        <Group name="stepsRANGED_VALUEActive" x="0" y="0" width="480" height="480" alpha="255">
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <Condition>
+            <Expressions>
+              <Expression name="show">[CONFIGURATION.middle_display] == "metrics"</Expression>
+            </Expressions>
+            <Compare expression="show">
+              <Group name="Branch10" x="0" y="0" width="480" height="480">
+                <PartText name="ProviderTitle" x="56" y="274" width="111" height="32">
+                  <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                    <Font family="headroom_text" size="28.56" color="[CONFIGURATION.palette.4]" letterSpacing="-0.0122">
+                      <Template>%s<Parameter expression="[COMPLICATION.TITLE]" />
+                      </Template>
+                    </Font>
+                  </Text>
+                </PartText>
+                <PartText name="ProviderValue" x="56" y="310" width="111" height="42">
+                  <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                    <Font family="headroom_text" size="35.7" color="[CONFIGURATION.palette.4]" letterSpacing="-0.0122">
+                      <Template>%s<Parameter expression="[COMPLICATION.TEXT] != &quot;&quot; ? [COMPLICATION.TEXT] : numberFormat(&quot;0&quot;, [COMPLICATION.RANGED_VALUE_VALUE])" />
+                      </Template>
+                    </Font>
+                  </Text>
+                </PartText>
+              </Group>
+            </Compare>
+          </Condition>
+        </Group>
+        <Group name="stepsRANGED_VALUEAmbient" x="0" y="0" width="480" height="480" alpha="0">
+          <Variant mode="AMBIENT" target="alpha" value="255" />
+          <PartText name="ProviderTitle" x="56" y="274" width="111" height="32">
+            <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+              <Font family="headroom_text" size="28.56" color="[CONFIGURATION.palette_ink.2]" letterSpacing="-0.0122">
+                <Template>%s<Parameter expression="[COMPLICATION.TITLE]" />
+                </Template>
+              </Font>
+            </Text>
+          </PartText>
+          <PartText name="ProviderValue" x="56" y="310" width="111" height="42">
+            <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+              <Font family="headroom_text" size="35.7" color="[CONFIGURATION.palette_ink.2]" letterSpacing="-0.0122">
+                <Template>%s<Parameter expression="[COMPLICATION.TEXT] != &quot;&quot; ? [COMPLICATION.TEXT] : numberFormat(&quot;0&quot;, [COMPLICATION.RANGED_VALUE_VALUE])" />
+                </Template>
+              </Font>
+            </Text>
+          </PartText>
+        </Group>
+      </Complication>
+      <Complication type="MONOCHROMATIC_IMAGE">
+        <Group name="stepsMONOCHROMATIC_IMAGEActive" x="0" y="0" width="480" height="480" alpha="255">
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <Condition>
+            <Expressions>
+              <Expression name="show">[CONFIGURATION.middle_display] == "metrics"</Expression>
+            </Expressions>
+            <Compare expression="show">
+              <PartImage name="ProviderIcon" x="90" y="310" width="42" height="42" tintColor="[CONFIGURATION.palette.4]">
+                <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+              </PartImage>
+            </Compare>
+          </Condition>
+        </Group>
+        <Group name="stepsMONOCHROMATIC_IMAGEAmbient" x="0" y="0" width="480" height="480" alpha="0">
+          <Variant mode="AMBIENT" target="alpha" value="255" />
+          <PartImage name="ProviderIcon" x="90" y="310" width="42" height="42" tintColor="[CONFIGURATION.palette_ink.2]">
+            <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+          </PartImage>
+        </Group>
+      </Complication>
+    </ComplicationSlot>
+    <ComplicationSlot slotId="1" displayName="metric_heart" x="0" y="0" width="480" height="480" supportedTypes="EMPTY SHORT_TEXT RANGED_VALUE MONOCHROMATIC_IMAGE" isCustomizable="TRUE">
+      <DefaultProviderPolicy defaultSystemProvider="EMPTY" defaultSystemProviderType="EMPTY" />
+      <BoundingBox x="186" y="260" width="108" height="103" />
+      <Complication type="EMPTY">
+        <Group name="heartEMPTYActive" x="0" y="0" width="480" height="480" alpha="255">
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <Condition>
+            <Expressions>
+              <Expression name="show">[CONFIGURATION.middle_display] == "metrics"</Expression>
+            </Expressions>
+            <Compare expression="show">
+              <Group name="Branch11" x="0" y="0" width="480" height="480">
+                <PartImage name="heart" x="223" y="274" width="34" height="34" tintColor="[CONFIGURATION.palette_ink.1]">
+                  <Image resource="hr_icon_heart" />
+                </PartImage>
+                <PartText name="PulseValue" x="202" y="309" width="76" height="42">
+                  <Transform target="scaleY" value="[HEART_RATE] &gt;= 100 ? 0.933333 : 1.0" />
+                  <Transform target="scaleX" value="[HEART_RATE] &gt;= 100 ? 0.933333 : 1.0" />
+                  <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                    <Font family="headroom_text" size="42.85" color="[CONFIGURATION.palette_ink.1]" letterSpacing="-0.0122">
+                      <Template>%s<Parameter expression="[HEART_RATE] &gt; 0 &amp;&amp; [HEART_RATE] &lt;= 240 ? numberFormat(&quot;0&quot;, round([HEART_RATE])) : &quot;–&quot;" />
+                      </Template>
+                    </Font>
+                  </Text>
+                </PartText>
+              </Group>
+            </Compare>
+          </Condition>
+        </Group>
+        <Group name="heartEMPTYAmbient" x="0" y="0" width="480" height="480" alpha="0">
+          <Variant mode="AMBIENT" target="alpha" value="255" />
+          <PartImage name="heart" x="223" y="274" width="34" height="34" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="hr_icon_heart" />
+          </PartImage>
+          <PartText name="PulseValue" x="202" y="309" width="76" height="42">
+            <Transform target="scaleY" value="[HEART_RATE] &gt;= 100 ? 0.933333 : 1.0" />
+            <Transform target="scaleX" value="[HEART_RATE] &gt;= 100 ? 0.933333 : 1.0" />
+            <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+              <Font family="headroom_text" size="42.85" color="[CONFIGURATION.palette.1]" letterSpacing="-0.0122">
+                <Template>%s<Parameter expression="[HEART_RATE] &gt; 0 &amp;&amp; [HEART_RATE] &lt;= 240 ? numberFormat(&quot;0&quot;, round([HEART_RATE])) : &quot;–&quot;" />
+                </Template>
+              </Font>
+            </Text>
+          </PartText>
+        </Group>
+      </Complication>
+      <Complication type="SHORT_TEXT">
+        <Group name="heartSHORT_TEXTActive" x="0" y="0" width="480" height="480" alpha="255">
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <Condition>
+            <Expressions>
+              <Expression name="show">[CONFIGURATION.middle_display] == "metrics"</Expression>
+            </Expressions>
+            <Compare expression="show">
+              <Group name="Branch12" x="0" y="0" width="480" height="480">
+                <PartText name="ProviderTitle" x="200" y="274" width="80" height="32">
+                  <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                    <Font family="headroom_text" size="28.56" color="[CONFIGURATION.palette_ink.1]" letterSpacing="-0.0122">
+                      <Template>%s<Parameter expression="[COMPLICATION.TITLE]" />
+                      </Template>
+                    </Font>
+                  </Text>
+                </PartText>
+                <PartText name="ProviderValue" x="200" y="309" width="80" height="42">
+                  <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                    <Font family="headroom_text" size="35.7" color="[CONFIGURATION.palette_ink.1]" letterSpacing="-0.0122">
+                      <Template>%s<Parameter expression="[COMPLICATION.TEXT] != &quot;&quot; ? [COMPLICATION.TEXT] : &quot;–&quot;" />
+                      </Template>
+                    </Font>
+                  </Text>
+                </PartText>
+              </Group>
+            </Compare>
+          </Condition>
+        </Group>
+        <Group name="heartSHORT_TEXTAmbient" x="0" y="0" width="480" height="480" alpha="0">
+          <Variant mode="AMBIENT" target="alpha" value="255" />
+          <PartText name="ProviderTitle" x="200" y="274" width="80" height="32">
+            <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+              <Font family="headroom_text" size="28.56" color="[CONFIGURATION.palette.1]" letterSpacing="-0.0122">
+                <Template>%s<Parameter expression="[COMPLICATION.TITLE]" />
+                </Template>
+              </Font>
+            </Text>
+          </PartText>
+          <PartText name="ProviderValue" x="200" y="309" width="80" height="42">
+            <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+              <Font family="headroom_text" size="35.7" color="[CONFIGURATION.palette.1]" letterSpacing="-0.0122">
+                <Template>%s<Parameter expression="[COMPLICATION.TEXT] != &quot;&quot; ? [COMPLICATION.TEXT] : &quot;–&quot;" />
+                </Template>
+              </Font>
+            </Text>
+          </PartText>
+        </Group>
+      </Complication>
+      <Complication type="RANGED_VALUE">
+        <Group name="heartRANGED_VALUEActive" x="0" y="0" width="480" height="480" alpha="255">
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <Condition>
+            <Expressions>
+              <Expression name="show">[CONFIGURATION.middle_display] == "metrics"</Expression>
+            </Expressions>
+            <Compare expression="show">
+              <Group name="Branch13" x="0" y="0" width="480" height="480">
+                <PartText name="ProviderTitle" x="200" y="274" width="80" height="32">
+                  <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                    <Font family="headroom_text" size="28.56" color="[CONFIGURATION.palette_ink.1]" letterSpacing="-0.0122">
+                      <Template>%s<Parameter expression="[COMPLICATION.TITLE]" />
+                      </Template>
+                    </Font>
+                  </Text>
+                </PartText>
+                <PartText name="ProviderValue" x="200" y="309" width="80" height="42">
+                  <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                    <Font family="headroom_text" size="35.7" color="[CONFIGURATION.palette_ink.1]" letterSpacing="-0.0122">
+                      <Template>%s<Parameter expression="[COMPLICATION.TEXT] != &quot;&quot; ? [COMPLICATION.TEXT] : numberFormat(&quot;0&quot;, [COMPLICATION.RANGED_VALUE_VALUE])" />
+                      </Template>
+                    </Font>
+                  </Text>
+                </PartText>
+              </Group>
+            </Compare>
+          </Condition>
+        </Group>
+        <Group name="heartRANGED_VALUEAmbient" x="0" y="0" width="480" height="480" alpha="0">
+          <Variant mode="AMBIENT" target="alpha" value="255" />
+          <PartText name="ProviderTitle" x="200" y="274" width="80" height="32">
+            <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+              <Font family="headroom_text" size="28.56" color="[CONFIGURATION.palette.1]" letterSpacing="-0.0122">
+                <Template>%s<Parameter expression="[COMPLICATION.TITLE]" />
+                </Template>
+              </Font>
+            </Text>
+          </PartText>
+          <PartText name="ProviderValue" x="200" y="309" width="80" height="42">
+            <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+              <Font family="headroom_text" size="35.7" color="[CONFIGURATION.palette.1]" letterSpacing="-0.0122">
+                <Template>%s<Parameter expression="[COMPLICATION.TEXT] != &quot;&quot; ? [COMPLICATION.TEXT] : numberFormat(&quot;0&quot;, [COMPLICATION.RANGED_VALUE_VALUE])" />
+                </Template>
+              </Font>
+            </Text>
+          </PartText>
+        </Group>
+      </Complication>
+      <Complication type="MONOCHROMATIC_IMAGE">
+        <Group name="heartMONOCHROMATIC_IMAGEActive" x="0" y="0" width="480" height="480" alpha="255">
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <Condition>
+            <Expressions>
+              <Expression name="show">[CONFIGURATION.middle_display] == "metrics"</Expression>
+            </Expressions>
+            <Compare expression="show">
+              <PartImage name="ProviderIcon" x="219" y="309" width="42" height="42" tintColor="[CONFIGURATION.palette_ink.1]">
+                <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+              </PartImage>
+            </Compare>
+          </Condition>
+        </Group>
+        <Group name="heartMONOCHROMATIC_IMAGEAmbient" x="0" y="0" width="480" height="480" alpha="0">
+          <Variant mode="AMBIENT" target="alpha" value="255" />
+          <PartImage name="ProviderIcon" x="219" y="309" width="42" height="42" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+          </PartImage>
+        </Group>
+      </Complication>
+    </ComplicationSlot>
+    <ComplicationSlot slotId="2" displayName="metric_weather" x="0" y="0" width="480" height="480" supportedTypes="EMPTY SHORT_TEXT RANGED_VALUE MONOCHROMATIC_IMAGE" isCustomizable="TRUE">
+      <DefaultProviderPolicy defaultSystemProvider="EMPTY" defaultSystemProviderType="EMPTY" />
+      <BoundingBox x="302" y="260" width="143" height="103" />
+      <Complication type="EMPTY">
+        <Group name="weatherEMPTYActive" x="0" y="0" width="480" height="480" alpha="255">
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <Condition>
+            <Expressions>
+              <Expression name="show">[CONFIGURATION.middle_display] == "metrics"</Expression>
+            </Expressions>
+            <Compare expression="show">
+              <Condition>
+                <Expressions>
+                  <Expression name="show">[WEATHER.IS_AVAILABLE]</Expression>
+                </Expressions>
+                <Compare expression="show">
+                  <Group name="Branch14" x="0" y="0" width="480" height="480">
+                    <Condition>
+                      <Expressions>
+                        <Expression name="show">[WEATHER.IS_DAY]</Expression>
+                      </Expressions>
+                      <Compare expression="show">
+                        <PartImage name="sky" x="346" y="270" width="43" height="43" tintColor="[CONFIGURATION.palette_ink.2]">
+                          <Image resource="hr_icon_sky" />
+                        </PartImage>
+                      </Compare>
+                      <Default>
+                        <PartImage name="moon" x="346" y="270" width="43" height="43" tintColor="[CONFIGURATION.palette_ink.2]">
+                          <Image resource="hr_icon_moon" />
+                        </PartImage>
+                      </Default>
+                    </Condition>
+                    <PartText name="Temperature" x="318" y="309" width="100" height="44">
+                      <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                        <Font family="headroom_text" size="45.7" color="[CONFIGURATION.palette.4]" letterSpacing="-0.0122">
+                          <Template>%s°<Parameter expression="numberFormat(&quot;0;−0&quot;, [WEATHER.TEMPERATURE])" />
+                          </Template>
+                        </Font>
+                      </Text>
+                    </PartText>
+                    <Condition>
+                      <Expressions>
+                        <Expression name="show">[WEATHER.IS_ERROR]</Expression>
+                      </Expressions>
+                      <Compare expression="show">
+                        <PartDraw name="WeatherError" x="406" y="279" width="8" height="8">
+                          <Ellipse x="1" y="1" width="6" height="6">
+                            <Fill color="#ffb59d" />
+                          </Ellipse>
+                        </PartDraw>
+                      </Compare>
+                    </Condition>
+                  </Group>
+                </Compare>
+                <Default>
+                  <Group name="Branch15" x="0" y="0" width="480" height="480">
+                    <PartImage name="therm" x="347" y="271" width="42" height="42" tintColor="#898991">
+                      <Image resource="hr_icon_therm" />
+                    </PartImage>
+                    <PartText name="TemperatureUnavailable" x="318" y="310" width="100" height="42">
+                      <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                        <Font family="headroom_text" size="44.27" color="[CONFIGURATION.palette.4]" letterSpacing="-0.0122">–</Font>
+                      </Text>
+                    </PartText>
+                  </Group>
+                </Default>
+              </Condition>
+            </Compare>
+          </Condition>
+        </Group>
+        <Group name="weatherEMPTYAmbient" x="0" y="0" width="480" height="480" alpha="0">
+          <Variant mode="AMBIENT" target="alpha" value="255" />
+          <Condition>
+            <Expressions>
+              <Expression name="show">[WEATHER.IS_AVAILABLE]</Expression>
+            </Expressions>
+            <Compare expression="show">
+              <Group name="Branch16" x="0" y="0" width="480" height="480">
+                <Condition>
+                  <Expressions>
+                    <Expression name="show">[WEATHER.IS_DAY]</Expression>
+                  </Expressions>
+                  <Compare expression="show">
+                    <PartImage name="sky" x="346" y="270" width="43" height="43" tintColor="[CONFIGURATION.palette_ink.2]">
+                      <Image resource="hr_icon_sky" />
+                    </PartImage>
+                  </Compare>
+                  <Default>
+                    <PartImage name="moon" x="346" y="270" width="43" height="43" tintColor="[CONFIGURATION.palette_ink.2]">
+                      <Image resource="hr_icon_moon" />
+                    </PartImage>
+                  </Default>
+                </Condition>
+                <PartText name="Temperature" x="318" y="309" width="100" height="44">
+                  <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                    <Font family="headroom_text" size="45.7" color="[CONFIGURATION.palette_ink.2]" letterSpacing="-0.0122">
+                      <Template>%s°<Parameter expression="numberFormat(&quot;0;−0&quot;, [WEATHER.TEMPERATURE])" />
+                      </Template>
+                    </Font>
+                  </Text>
+                </PartText>
+                <Condition>
+                  <Expressions>
+                    <Expression name="show">[WEATHER.IS_ERROR]</Expression>
+                  </Expressions>
+                  <Compare expression="show">
+                    <PartDraw name="WeatherError" x="406" y="279" width="8" height="8">
+                      <Ellipse x="1" y="1" width="6" height="6">
+                        <Fill color="#ffb59d" />
+                      </Ellipse>
+                    </PartDraw>
+                  </Compare>
+                </Condition>
+              </Group>
+            </Compare>
+            <Default>
+              <Group name="Branch17" x="0" y="0" width="480" height="480">
+                <PartImage name="therm" x="347" y="271" width="42" height="42" tintColor="#898991">
+                  <Image resource="hr_icon_therm" />
+                </PartImage>
+                <PartText name="TemperatureUnavailable" x="318" y="310" width="100" height="42">
+                  <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                    <Font family="headroom_text" size="44.27" color="[CONFIGURATION.palette_ink.2]" letterSpacing="-0.0122">–</Font>
+                  </Text>
+                </PartText>
+              </Group>
+            </Default>
+          </Condition>
+        </Group>
+      </Complication>
+      <Complication type="SHORT_TEXT">
+        <Group name="weatherSHORT_TEXTActive" x="0" y="0" width="480" height="480" alpha="255">
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <Condition>
+            <Expressions>
+              <Expression name="show">[CONFIGURATION.middle_display] == "metrics"</Expression>
+            </Expressions>
+            <Compare expression="show">
+              <Group name="Branch18" x="0" y="0" width="480" height="480">
+                <PartText name="ProviderTitle" x="315" y="274" width="106" height="32">
+                  <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                    <Font family="headroom_text" size="28.56" color="[CONFIGURATION.palette.4]" letterSpacing="-0.0122">
+                      <Template>%s<Parameter expression="[COMPLICATION.TITLE]" />
+                      </Template>
+                    </Font>
+                  </Text>
+                </PartText>
+                <PartText name="ProviderValue" x="315" y="310" width="106" height="42">
+                  <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                    <Font family="headroom_text" size="35.7" color="[CONFIGURATION.palette.4]" letterSpacing="-0.0122">
+                      <Template>%s<Parameter expression="[COMPLICATION.TEXT] != &quot;&quot; ? [COMPLICATION.TEXT] : &quot;–&quot;" />
+                      </Template>
+                    </Font>
+                  </Text>
+                </PartText>
+              </Group>
+            </Compare>
+          </Condition>
+        </Group>
+        <Group name="weatherSHORT_TEXTAmbient" x="0" y="0" width="480" height="480" alpha="0">
+          <Variant mode="AMBIENT" target="alpha" value="255" />
+          <PartText name="ProviderTitle" x="315" y="274" width="106" height="32">
+            <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+              <Font family="headroom_text" size="28.56" color="[CONFIGURATION.palette_ink.2]" letterSpacing="-0.0122">
+                <Template>%s<Parameter expression="[COMPLICATION.TITLE]" />
+                </Template>
+              </Font>
+            </Text>
+          </PartText>
+          <PartText name="ProviderValue" x="315" y="310" width="106" height="42">
+            <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+              <Font family="headroom_text" size="35.7" color="[CONFIGURATION.palette_ink.2]" letterSpacing="-0.0122">
+                <Template>%s<Parameter expression="[COMPLICATION.TEXT] != &quot;&quot; ? [COMPLICATION.TEXT] : &quot;–&quot;" />
+                </Template>
+              </Font>
+            </Text>
+          </PartText>
+        </Group>
+      </Complication>
+      <Complication type="RANGED_VALUE">
+        <Group name="weatherRANGED_VALUEActive" x="0" y="0" width="480" height="480" alpha="255">
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <Condition>
+            <Expressions>
+              <Expression name="show">[CONFIGURATION.middle_display] == "metrics"</Expression>
+            </Expressions>
+            <Compare expression="show">
+              <Group name="Branch19" x="0" y="0" width="480" height="480">
+                <PartText name="ProviderTitle" x="315" y="274" width="106" height="32">
+                  <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                    <Font family="headroom_text" size="28.56" color="[CONFIGURATION.palette.4]" letterSpacing="-0.0122">
+                      <Template>%s<Parameter expression="[COMPLICATION.TITLE]" />
+                      </Template>
+                    </Font>
+                  </Text>
+                </PartText>
+                <PartText name="ProviderValue" x="315" y="310" width="106" height="42">
+                  <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                    <Font family="headroom_text" size="35.7" color="[CONFIGURATION.palette.4]" letterSpacing="-0.0122">
+                      <Template>%s<Parameter expression="[COMPLICATION.TEXT] != &quot;&quot; ? [COMPLICATION.TEXT] : numberFormat(&quot;0&quot;, [COMPLICATION.RANGED_VALUE_VALUE])" />
+                      </Template>
+                    </Font>
+                  </Text>
+                </PartText>
+              </Group>
+            </Compare>
+          </Condition>
+        </Group>
+        <Group name="weatherRANGED_VALUEAmbient" x="0" y="0" width="480" height="480" alpha="0">
+          <Variant mode="AMBIENT" target="alpha" value="255" />
+          <PartText name="ProviderTitle" x="315" y="274" width="106" height="32">
+            <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+              <Font family="headroom_text" size="28.56" color="[CONFIGURATION.palette_ink.2]" letterSpacing="-0.0122">
+                <Template>%s<Parameter expression="[COMPLICATION.TITLE]" />
+                </Template>
+              </Font>
+            </Text>
+          </PartText>
+          <PartText name="ProviderValue" x="315" y="310" width="106" height="42">
+            <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+              <Font family="headroom_text" size="35.7" color="[CONFIGURATION.palette_ink.2]" letterSpacing="-0.0122">
+                <Template>%s<Parameter expression="[COMPLICATION.TEXT] != &quot;&quot; ? [COMPLICATION.TEXT] : numberFormat(&quot;0&quot;, [COMPLICATION.RANGED_VALUE_VALUE])" />
+                </Template>
+              </Font>
+            </Text>
+          </PartText>
+        </Group>
+      </Complication>
+      <Complication type="MONOCHROMATIC_IMAGE">
+        <Group name="weatherMONOCHROMATIC_IMAGEActive" x="0" y="0" width="480" height="480" alpha="255">
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <Condition>
+            <Expressions>
+              <Expression name="show">[CONFIGURATION.middle_display] == "metrics"</Expression>
+            </Expressions>
+            <Compare expression="show">
+              <PartImage name="ProviderIcon" x="347" y="310" width="42" height="42" tintColor="[CONFIGURATION.palette.4]">
+                <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+              </PartImage>
+            </Compare>
+          </Condition>
+        </Group>
+        <Group name="weatherMONOCHROMATIC_IMAGEAmbient" x="0" y="0" width="480" height="480" alpha="0">
+          <Variant mode="AMBIENT" target="alpha" value="255" />
+          <PartImage name="ProviderIcon" x="347" y="310" width="42" height="42" tintColor="[CONFIGURATION.palette_ink.2]">
+            <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+          </PartImage>
+        </Group>
+      </Complication>
+    </ComplicationSlot>
+    <ComplicationSlot slotId="3" displayName="metric_calendar" x="0" y="0" width="480" height="480" supportedTypes="RANGED_VALUE EMPTY" isCustomizable="TRUE">
+      <DefaultProviderPolicy primaryProvider="studio.sysrv.wearhyst/studio.sysrv.wearhyst.runtime.CalendarWindowDataSource" primaryProviderType="RANGED_VALUE" defaultSystemProvider="EMPTY" defaultSystemProviderType="EMPTY" />
+      <BoundingBox x="220" y="380" width="140" height="46" />
+      <Complication type="EMPTY">
+        <Group name="CalendarWindowEMPTYActive" x="0" y="0" width="480" height="480" alpha="255">
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <PartImage name="cal" x="125" y="393" width="32" height="32" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="hr_icon_cal" />
+          </PartImage>
+          <PartText name="CalendarUnavailable" x="140" y="386" width="245" height="39">
+            <Transform target="scaleX" value="0.84" />
+            <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+              <Font family="headroom_text" size="28.56" color="[CONFIGURATION.palette.4]" letterSpacing="-0.0122">No calendar data</Font>
+            </Text>
+          </PartText>
+        </Group>
+        <Group name="CalendarWindowEMPTYAmbient" x="0" y="0" width="480" height="480" alpha="0">
+          <Variant mode="AMBIENT" target="alpha" value="255" />
+          <PartImage name="cal" x="125" y="393" width="32" height="32" tintColor="[CONFIGURATION.palette.1]">
+            <Image resource="hr_icon_cal" />
+          </PartImage>
+          <PartText name="CalendarUnavailable" x="140" y="386" width="245" height="39">
+            <Transform target="scaleX" value="0.84" />
+            <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+              <Font family="headroom_text" size="28.56" color="[CONFIGURATION.palette_ink.2]" letterSpacing="-0.0122">No calendar data</Font>
+            </Text>
+          </PartText>
+        </Group>
+      </Complication>
+      <Complication type="RANGED_VALUE">
+        <Group name="CalendarWindowRANGED_VALUEActive" x="0" y="0" width="480" height="480" alpha="255">
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <Condition>
+            <Expressions>
+              <Expression name="show">[COMPLICATION.RANGED_VALUE_MIN] == 0 &amp;&amp; [COMPLICATION.RANGED_VALUE_MAX] == 86400 &amp;&amp; [COMPLICATION.RANGED_VALUE_VALUE] &gt; 0 &amp;&amp; [COMPLICATION.RANGED_VALUE_VALUE] &lt;= 86400 &amp;&amp; ([COMPLICATION.TITLE] == "START" || [COMPLICATION.TITLE] == "END") &amp;&amp; textLength([COMPLICATION.TEXT]) == 5 &amp;&amp; subText([COMPLICATION.TEXT], 2, 3) == ":"</Expression>
+            </Expressions>
+            <Compare expression="show">
+              <Condition>
+                <Expressions>
+                  <Expression name="show">[COMPLICATION.TITLE] == "START"</Expression>
+                </Expressions>
+                <Compare expression="show">
+                  <Condition>
+                    <Expressions>
+                      <Expression name="show">clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400) &lt;= 3600</Expression>
+                    </Expressions>
+                    <Compare expression="show">
+                      <Group name="Branch21" x="0" y="0" width="480" height="480">
+                        <PartImage name="cal" x="125" y="387" width="32" height="32" tintColor="[CONFIGURATION.palette.1]">
+                          <Image resource="hr_icon_cal" />
+                        </PartImage>
+                        <PartText name="CalendarTarget" x="142" y="382" width="128" height="39">
+                          <Localization locales="en_US" />
+                          <Transform target="scaleX" value="0.79" />
+                          <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                            <Font family="headroom_text" size="35.7" color="[CONFIGURATION.palette.4]" letterSpacing="-0.0122">
+                              <Template>%s<Parameter expression="[COMPLICATION.TEXT]" />
+                              </Template>
+                            </Font>
+                          </Text>
+                        </PartText>
+                        <PartDraw name="CalendarPill" x="262" y="382" width="90" height="41">
+                          <RoundRectangle x="0" y="0" width="90" height="41" cornerRadiusX="20.5" cornerRadiusY="20.5">
+                            <Fill color="[CONFIGURATION.palette.1]" />
+                          </RoundRectangle>
+                        </PartDraw>
+                        <Condition>
+                          <Expressions>
+                            <Expression name="show">clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400) &lt; 60</Expression>
+                          </Expressions>
+                          <Compare expression="show">
+                            <PartText name="CalendarCountdownSeconds" x="267" y="382" width="80" height="39">
+                              <Localization locales="en_US" />
+                              <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                                <Font family="headroom_text" size="32.85" color="[CONFIGURATION.palette_ink.1]" letterSpacing="-0.0122">
+                                  <Template>%ss<Parameter expression="numberFormat(&quot;0&quot;, clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400))" />
+                                  </Template>
+                                </Font>
+                              </Text>
+                            </PartText>
+                          </Compare>
+                          <Default>
+                            <PartText name="CalendarCountdownMinutes" x="267" y="382" width="80" height="39">
+                              <Localization locales="en_US" />
+                              <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                                <Font family="headroom_text" size="32.85" color="[CONFIGURATION.palette_ink.1]" letterSpacing="-0.0122">
+                                  <Template>%sm<Parameter expression="numberFormat(&quot;0&quot;, ceil(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/60))" />
+                                  </Template>
+                                </Font>
+                              </Text>
+                            </PartText>
+                          </Default>
+                        </Condition>
+                        <PartDraw name="QuarterTrack0" x="152" y="426" width="176" height="30">
+                          <Arc centerX="88" centerY="-186" width="416" height="416" startAngle="193.10813" endAngle="202.12878" direction="CLOCKWISE">
+                            <Stroke color="#42ffffff" thickness="6.7" cap="ROUND" />
+                          </Arc>
+                        </PartDraw>
+                        <Condition>
+                          <Expressions>
+                            <Expression name="show">clamp(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/3600, 0, 1) &gt; 0.029</Expression>
+                          </Expressions>
+                          <Compare expression="show">
+                            <PartDraw name="QuarterFill0" x="152" y="426" width="176" height="30">
+                              <Arc centerX="88" centerY="-186" width="416" height="416" startAngle="202.12878" endAngle="202.12878" direction="COUNTER_CLOCKWISE">
+                                <Transform target="endAngle" value="180 + (0.41 - 0.82 * clamp(clamp(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/3600, 0, 1), 0, 0.221)) * 57.295779513">
+                                  <Animation duration="0.18" fps="15" interpolation="LINEAR" />
+                                </Transform>
+                                <Stroke color="[CONFIGURATION.palette.1]" thickness="6.7" cap="ROUND" />
+                              </Arc>
+                            </PartDraw>
+                          </Compare>
+                        </Condition>
+                        <PartDraw name="QuarterTrack1" x="152" y="426" width="176" height="30">
+                          <Arc centerX="88" centerY="-186" width="416" height="416" startAngle="181.36249" endAngle="190.38314" direction="CLOCKWISE">
+                            <Stroke color="#42ffffff" thickness="6.7" cap="ROUND" />
+                          </Arc>
+                        </PartDraw>
+                        <Condition>
+                          <Expressions>
+                            <Expression name="show">clamp(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/3600, 0, 1) &gt; 0.279</Expression>
+                          </Expressions>
+                          <Compare expression="show">
+                            <PartDraw name="QuarterFill1" x="152" y="426" width="176" height="30">
+                              <Arc centerX="88" centerY="-186" width="416" height="416" startAngle="190.38314" endAngle="190.38314" direction="COUNTER_CLOCKWISE">
+                                <Transform target="endAngle" value="180 + (0.41 - 0.82 * clamp(clamp(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/3600, 0, 1), 0, 0.471)) * 57.295779513">
+                                  <Animation duration="0.18" fps="15" interpolation="LINEAR" />
+                                </Transform>
+                                <Stroke color="[CONFIGURATION.palette.1]" thickness="6.7" cap="ROUND" />
+                              </Arc>
+                            </PartDraw>
+                          </Compare>
+                        </Condition>
+                        <PartDraw name="QuarterTrack2" x="152" y="426" width="176" height="30">
+                          <Arc centerX="88" centerY="-186" width="416" height="416" startAngle="169.61686" endAngle="178.63751" direction="CLOCKWISE">
+                            <Stroke color="#42ffffff" thickness="6.7" cap="ROUND" />
+                          </Arc>
+                        </PartDraw>
+                        <Condition>
+                          <Expressions>
+                            <Expression name="show">clamp(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/3600, 0, 1) &gt; 0.529</Expression>
+                          </Expressions>
+                          <Compare expression="show">
+                            <PartDraw name="QuarterFill2" x="152" y="426" width="176" height="30">
+                              <Arc centerX="88" centerY="-186" width="416" height="416" startAngle="178.63751" endAngle="178.63751" direction="COUNTER_CLOCKWISE">
+                                <Transform target="endAngle" value="180 + (0.41 - 0.82 * clamp(clamp(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/3600, 0, 1), 0, 0.721)) * 57.295779513">
+                                  <Animation duration="0.18" fps="15" interpolation="LINEAR" />
+                                </Transform>
+                                <Stroke color="[CONFIGURATION.palette.1]" thickness="6.7" cap="ROUND" />
+                              </Arc>
+                            </PartDraw>
+                          </Compare>
+                        </Condition>
+                        <PartDraw name="QuarterTrack3" x="152" y="426" width="176" height="30">
+                          <Arc centerX="88" centerY="-186" width="416" height="416" startAngle="157.87122" endAngle="166.89187" direction="CLOCKWISE">
+                            <Stroke color="#42ffffff" thickness="6.7" cap="ROUND" />
+                          </Arc>
+                        </PartDraw>
+                        <Condition>
+                          <Expressions>
+                            <Expression name="show">clamp(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/3600, 0, 1) &gt; 0.779</Expression>
+                          </Expressions>
+                          <Compare expression="show">
+                            <PartDraw name="QuarterFill3" x="152" y="426" width="176" height="30">
+                              <Arc centerX="88" centerY="-186" width="416" height="416" startAngle="166.89187" endAngle="166.89187" direction="COUNTER_CLOCKWISE">
+                                <Transform target="endAngle" value="180 + (0.41 - 0.82 * clamp(clamp(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/3600, 0, 1), 0, 0.971)) * 57.295779513">
+                                  <Animation duration="0.18" fps="15" interpolation="LINEAR" />
+                                </Transform>
+                                <Stroke color="[CONFIGURATION.palette.1]" thickness="6.7" cap="ROUND" />
+                              </Arc>
+                            </PartDraw>
+                          </Compare>
+                        </Condition>
+                        <PartDraw name="RangeCursor" x="233" y="441" width="14" height="14">
+                          <Transform target="x" value="round(240 + 208 * cos(1.980796327 - 0.82 * clamp(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/3600, 0, 1)) - 7)">
+                            <Animation duration="0.18" fps="15" interpolation="LINEAR" />
+                          </Transform>
+                          <Transform target="y" value="round(240 + 208 * sin(1.980796327 - 0.82 * clamp(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/3600, 0, 1)) - 7)">
+                            <Animation duration="0.18" fps="15" interpolation="LINEAR" />
+                          </Transform>
+                          <Ellipse x="0.9" y="0.9" width="12.2" height="12.2">
+                            <Fill color="[CONFIGURATION.palette.1]" />
+                          </Ellipse>
+                        </PartDraw>
+                      </Group>
+                    </Compare>
+                    <Default>
+                      <Group name="Branch22" x="0" y="0" width="480" height="480">
+                        <PartImage name="cal" x="123" y="392" width="32" height="32" tintColor="[CONFIGURATION.palette.1]">
+                          <Image resource="hr_icon_cal" />
+                        </PartImage>
+                        <PartText name="CalendarTarget" x="135" y="388" width="128" height="39">
+                          <Localization locales="en_US" />
+                          <Transform target="scaleX" value="0.74" />
+                          <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                            <Font family="headroom_text" size="35.7" color="[CONFIGURATION.palette.4]" letterSpacing="-0.0122">
+                              <Template>%s<Parameter expression="[COMPLICATION.TEXT]" />
+                              </Template>
+                            </Font>
+                          </Text>
+                        </PartText>
+                        <PartDraw name="CalendarPill" x="246" y="387" width="107" height="41">
+                          <RoundRectangle x="0" y="0" width="107" height="41" cornerRadiusX="20.5" cornerRadiusY="20.5">
+                            <Fill color="[CONFIGURATION.palette.1]" />
+                          </RoundRectangle>
+                        </PartDraw>
+                        <Condition>
+                          <Expressions>
+                            <Expression name="show">ceil(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/60) % 60 &gt; 0</Expression>
+                          </Expressions>
+                          <Compare expression="show">
+                            <PartText name="CalendarCountdownLong" x="250" y="388" width="97" height="39">
+                              <Localization locales="en_US" />
+                              <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                                <Font family="headroom_text" size="29.99" color="[CONFIGURATION.palette_ink.1]" letterSpacing="-0.0122">
+                                  <Template>%sh%sm<Parameter expression="numberFormat(&quot;0&quot;, floor(ceil(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/60)/60))" />
+                                    <Parameter expression="numberFormat(&quot;0&quot;, ceil(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/60) % 60)" />
+                                  </Template>
+                                </Font>
+                              </Text>
+                            </PartText>
+                          </Compare>
+                          <Default>
+                            <PartText name="CalendarCountdownHours" x="250" y="388" width="97" height="39">
+                              <Localization locales="en_US" />
+                              <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                                <Font family="headroom_text" size="29.99" color="[CONFIGURATION.palette_ink.1]" letterSpacing="-0.0122">
+                                  <Template>%sh<Parameter expression="numberFormat(&quot;0&quot;, floor(ceil(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/60)/60))" />
+                                  </Template>
+                                </Font>
+                              </Text>
+                            </PartText>
+                          </Default>
+                        </Condition>
+                      </Group>
+                    </Default>
+                  </Condition>
+                </Compare>
+                <Default>
+                  <Condition>
+                    <Expressions>
+                      <Expression name="show">clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400) &lt;= 3600</Expression>
+                    </Expressions>
+                    <Compare expression="show">
+                      <Group name="Branch23" x="0" y="0" width="480" height="480">
+                        <PartText name="EndsLabel" x="106" y="382" width="80" height="39">
+                          <Transform target="scaleX" value="0.75" />
+                          <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                            <Font family="headroom_text" size="27.14" color="[CONFIGURATION.palette_ink.2]" letterSpacing="-0.0122">Ends</Font>
+                          </Text>
+                        </PartText>
+                        <PartText name="CalendarTarget" x="153" y="383" width="128" height="38">
+                          <Localization locales="en_US" />
+                          <Transform target="scaleX" value="0.64" />
+                          <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                            <Font family="headroom_text" size="32.85" color="[CONFIGURATION.palette.4]" letterSpacing="-0.0122">
+                              <Template>%s<Parameter expression="[COMPLICATION.TEXT]" />
+                              </Template>
+                            </Font>
+                          </Text>
+                        </PartText>
+                        <PartDraw name="CalendarPill" x="262" y="382" width="90" height="41">
+                          <RoundRectangle x="0" y="0" width="90" height="41" cornerRadiusX="20.5" cornerRadiusY="20.5">
+                            <Fill color="[CONFIGURATION.palette_ink.2]" />
+                          </RoundRectangle>
+                        </PartDraw>
+                        <Condition>
+                          <Expressions>
+                            <Expression name="show">clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400) &lt; 60</Expression>
+                          </Expressions>
+                          <Compare expression="show">
+                            <PartText name="CalendarCountdownSeconds" x="267" y="382" width="80" height="39">
+                              <Localization locales="en_US" />
+                              <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                                <Font family="headroom_text" size="32.85" color="[CONFIGURATION.palette_ink.4]" letterSpacing="-0.0122">
+                                  <Template>%ss<Parameter expression="numberFormat(&quot;0&quot;, clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400))" />
+                                  </Template>
+                                </Font>
+                              </Text>
+                            </PartText>
+                          </Compare>
+                          <Default>
+                            <PartText name="CalendarCountdownMinutes" x="267" y="382" width="80" height="39">
+                              <Localization locales="en_US" />
+                              <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                                <Font family="headroom_text" size="32.85" color="[CONFIGURATION.palette_ink.4]" letterSpacing="-0.0122">
+                                  <Template>%sm<Parameter expression="numberFormat(&quot;0&quot;, ceil(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/60))" />
+                                  </Template>
+                                </Font>
+                              </Text>
+                            </PartText>
+                          </Default>
+                        </Condition>
+                        <PartDraw name="QuarterTrack0" x="152" y="426" width="176" height="30">
+                          <Arc centerX="88" centerY="-186" width="416" height="416" startAngle="193.10813" endAngle="202.12878" direction="CLOCKWISE">
+                            <Stroke color="#42ffffff" thickness="6.7" cap="ROUND" />
+                          </Arc>
+                        </PartDraw>
+                        <Condition>
+                          <Expressions>
+                            <Expression name="show">clamp(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/3600, 0, 1) &gt; 0.029</Expression>
+                          </Expressions>
+                          <Compare expression="show">
+                            <PartDraw name="QuarterFill0" x="152" y="426" width="176" height="30">
+                              <Arc centerX="88" centerY="-186" width="416" height="416" startAngle="202.12878" endAngle="202.12878" direction="COUNTER_CLOCKWISE">
+                                <Transform target="endAngle" value="180 + (0.41 - 0.82 * clamp(clamp(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/3600, 0, 1), 0, 0.221)) * 57.295779513">
+                                  <Animation duration="0.18" fps="15" interpolation="LINEAR" />
+                                </Transform>
+                                <Stroke color="[CONFIGURATION.palette_ink.2]" thickness="6.7" cap="ROUND" />
+                              </Arc>
+                            </PartDraw>
+                          </Compare>
+                        </Condition>
+                        <PartDraw name="QuarterTrack1" x="152" y="426" width="176" height="30">
+                          <Arc centerX="88" centerY="-186" width="416" height="416" startAngle="181.36249" endAngle="190.38314" direction="CLOCKWISE">
+                            <Stroke color="#42ffffff" thickness="6.7" cap="ROUND" />
+                          </Arc>
+                        </PartDraw>
+                        <Condition>
+                          <Expressions>
+                            <Expression name="show">clamp(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/3600, 0, 1) &gt; 0.279</Expression>
+                          </Expressions>
+                          <Compare expression="show">
+                            <PartDraw name="QuarterFill1" x="152" y="426" width="176" height="30">
+                              <Arc centerX="88" centerY="-186" width="416" height="416" startAngle="190.38314" endAngle="190.38314" direction="COUNTER_CLOCKWISE">
+                                <Transform target="endAngle" value="180 + (0.41 - 0.82 * clamp(clamp(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/3600, 0, 1), 0, 0.471)) * 57.295779513">
+                                  <Animation duration="0.18" fps="15" interpolation="LINEAR" />
+                                </Transform>
+                                <Stroke color="[CONFIGURATION.palette_ink.2]" thickness="6.7" cap="ROUND" />
+                              </Arc>
+                            </PartDraw>
+                          </Compare>
+                        </Condition>
+                        <PartDraw name="QuarterTrack2" x="152" y="426" width="176" height="30">
+                          <Arc centerX="88" centerY="-186" width="416" height="416" startAngle="169.61686" endAngle="178.63751" direction="CLOCKWISE">
+                            <Stroke color="#42ffffff" thickness="6.7" cap="ROUND" />
+                          </Arc>
+                        </PartDraw>
+                        <Condition>
+                          <Expressions>
+                            <Expression name="show">clamp(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/3600, 0, 1) &gt; 0.529</Expression>
+                          </Expressions>
+                          <Compare expression="show">
+                            <PartDraw name="QuarterFill2" x="152" y="426" width="176" height="30">
+                              <Arc centerX="88" centerY="-186" width="416" height="416" startAngle="178.63751" endAngle="178.63751" direction="COUNTER_CLOCKWISE">
+                                <Transform target="endAngle" value="180 + (0.41 - 0.82 * clamp(clamp(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/3600, 0, 1), 0, 0.721)) * 57.295779513">
+                                  <Animation duration="0.18" fps="15" interpolation="LINEAR" />
+                                </Transform>
+                                <Stroke color="[CONFIGURATION.palette_ink.2]" thickness="6.7" cap="ROUND" />
+                              </Arc>
+                            </PartDraw>
+                          </Compare>
+                        </Condition>
+                        <PartDraw name="QuarterTrack3" x="152" y="426" width="176" height="30">
+                          <Arc centerX="88" centerY="-186" width="416" height="416" startAngle="157.87122" endAngle="166.89187" direction="CLOCKWISE">
+                            <Stroke color="#42ffffff" thickness="6.7" cap="ROUND" />
+                          </Arc>
+                        </PartDraw>
+                        <Condition>
+                          <Expressions>
+                            <Expression name="show">clamp(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/3600, 0, 1) &gt; 0.779</Expression>
+                          </Expressions>
+                          <Compare expression="show">
+                            <PartDraw name="QuarterFill3" x="152" y="426" width="176" height="30">
+                              <Arc centerX="88" centerY="-186" width="416" height="416" startAngle="166.89187" endAngle="166.89187" direction="COUNTER_CLOCKWISE">
+                                <Transform target="endAngle" value="180 + (0.41 - 0.82 * clamp(clamp(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/3600, 0, 1), 0, 0.971)) * 57.295779513">
+                                  <Animation duration="0.18" fps="15" interpolation="LINEAR" />
+                                </Transform>
+                                <Stroke color="[CONFIGURATION.palette_ink.2]" thickness="6.7" cap="ROUND" />
+                              </Arc>
+                            </PartDraw>
+                          </Compare>
+                        </Condition>
+                        <PartDraw name="RangeCursor" x="233" y="441" width="14" height="14">
+                          <Transform target="x" value="round(240 + 208 * cos(1.980796327 - 0.82 * clamp(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/3600, 0, 1)) - 7)">
+                            <Animation duration="0.18" fps="15" interpolation="LINEAR" />
+                          </Transform>
+                          <Transform target="y" value="round(240 + 208 * sin(1.980796327 - 0.82 * clamp(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/3600, 0, 1)) - 7)">
+                            <Animation duration="0.18" fps="15" interpolation="LINEAR" />
+                          </Transform>
+                          <Ellipse x="0.9" y="0.9" width="12.2" height="12.2">
+                            <Fill color="[CONFIGURATION.palette_ink.2]" />
+                          </Ellipse>
+                        </PartDraw>
+                      </Group>
+                    </Compare>
+                    <Default>
+                      <Group name="Branch24" x="0" y="0" width="480" height="480">
+                        <PartText name="EndsLabel" x="99" y="388" width="80" height="39">
+                          <Transform target="scaleX" value="0.65" />
+                          <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                            <Font family="headroom_text" size="27.14" color="[CONFIGURATION.palette_ink.2]" letterSpacing="-0.0122">Ends</Font>
+                          </Text>
+                        </PartText>
+                        <PartText name="CalendarTarget" x="139" y="388" width="128" height="38">
+                          <Localization locales="en_US" />
+                          <Transform target="scaleX" value="0.59" />
+                          <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                            <Font family="headroom_text" size="32.85" color="[CONFIGURATION.palette.4]" letterSpacing="-0.0122">
+                              <Template>%s<Parameter expression="[COMPLICATION.TEXT]" />
+                              </Template>
+                            </Font>
+                          </Text>
+                        </PartText>
+                        <PartDraw name="CalendarPill" x="246" y="387" width="107" height="41">
+                          <RoundRectangle x="0" y="0" width="107" height="41" cornerRadiusX="20.5" cornerRadiusY="20.5">
+                            <Fill color="[CONFIGURATION.palette_ink.2]" />
+                          </RoundRectangle>
+                        </PartDraw>
+                        <Condition>
+                          <Expressions>
+                            <Expression name="show">ceil(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/60) % 60 &gt; 0</Expression>
+                          </Expressions>
+                          <Compare expression="show">
+                            <PartText name="CalendarCountdownLong" x="250" y="388" width="97" height="39">
+                              <Localization locales="en_US" />
+                              <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                                <Font family="headroom_text" size="29.99" color="[CONFIGURATION.palette_ink.4]" letterSpacing="-0.0122">
+                                  <Template>%sh%sm<Parameter expression="numberFormat(&quot;0&quot;, floor(ceil(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/60)/60))" />
+                                    <Parameter expression="numberFormat(&quot;0&quot;, ceil(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/60) % 60)" />
+                                  </Template>
+                                </Font>
+                              </Text>
+                            </PartText>
+                          </Compare>
+                          <Default>
+                            <PartText name="CalendarCountdownHours" x="250" y="388" width="97" height="39">
+                              <Localization locales="en_US" />
+                              <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                                <Font family="headroom_text" size="29.99" color="[CONFIGURATION.palette_ink.4]" letterSpacing="-0.0122">
+                                  <Template>%sh<Parameter expression="numberFormat(&quot;0&quot;, floor(ceil(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/60)/60))" />
+                                  </Template>
+                                </Font>
+                              </Text>
+                            </PartText>
+                          </Default>
+                        </Condition>
+                      </Group>
+                    </Default>
+                  </Condition>
+                </Default>
+              </Condition>
+            </Compare>
+            <Default>
+              <Group name="Branch20" x="0" y="0" width="480" height="480">
+                <PartImage name="cal" x="125" y="393" width="32" height="32" tintColor="[CONFIGURATION.palette.1]">
+                  <Image resource="hr_icon_cal" />
+                </PartImage>
+                <PartText name="CalendarUnavailable" x="140" y="386" width="245" height="39">
+                  <Transform target="scaleX" value="0.84" />
+                  <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                    <Font family="headroom_text" size="28.56" color="[CONFIGURATION.palette.4]" letterSpacing="-0.0122">No calendar data</Font>
+                  </Text>
+                </PartText>
+              </Group>
+            </Default>
+          </Condition>
+        </Group>
+        <Group name="CalendarWindowRANGED_VALUEAmbient" x="0" y="0" width="480" height="480" alpha="0">
+          <Variant mode="AMBIENT" target="alpha" value="255" />
+          <Condition>
+            <Expressions>
+              <Expression name="show">[COMPLICATION.RANGED_VALUE_MIN] == 0 &amp;&amp; [COMPLICATION.RANGED_VALUE_MAX] == 86400 &amp;&amp; [COMPLICATION.RANGED_VALUE_VALUE] &gt; 0 &amp;&amp; [COMPLICATION.RANGED_VALUE_VALUE] &lt;= 86400 &amp;&amp; ([COMPLICATION.TITLE] == "START" || [COMPLICATION.TITLE] == "END") &amp;&amp; textLength([COMPLICATION.TEXT]) == 5 &amp;&amp; subText([COMPLICATION.TEXT], 2, 3) == ":"</Expression>
+            </Expressions>
+            <Compare expression="show">
+              <Condition>
+                <Expressions>
+                  <Expression name="show">[COMPLICATION.TITLE] == "START"</Expression>
+                </Expressions>
+                <Compare expression="show">
+                  <Condition>
+                    <Expressions>
+                      <Expression name="show">clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400) &lt;= 3600</Expression>
+                    </Expressions>
+                    <Compare expression="show">
+                      <Group name="Branch26" x="0" y="0" width="480" height="480">
+                        <PartImage name="cal" x="125" y="387" width="32" height="32" tintColor="[CONFIGURATION.palette.1]">
+                          <Image resource="hr_icon_cal" />
+                        </PartImage>
+                        <PartText name="CalendarTarget" x="142" y="382" width="128" height="39">
+                          <Localization locales="en_US" />
+                          <Transform target="scaleX" value="0.79" />
+                          <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                            <Font family="headroom_text" size="35.7" color="[CONFIGURATION.palette_ink.2]" letterSpacing="-0.0122">
+                              <Template>%s<Parameter expression="[COMPLICATION.TEXT]" />
+                              </Template>
+                            </Font>
+                          </Text>
+                        </PartText>
+                        <PartText name="CalendarCountdown" x="267" y="382" width="80" height="39">
+                          <Localization locales="en_US" />
+                          <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                            <Font family="headroom_text" size="32.85" color="[CONFIGURATION.palette.1]" letterSpacing="-0.0122">
+                              <Template>%sm<Parameter expression="numberFormat(&quot;0&quot;, ceil(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/60))" />
+                              </Template>
+                            </Font>
+                          </Text>
+                        </PartText>
+                        <PartDraw name="QuarterTrack0" x="152" y="426" width="176" height="30">
+                          <Arc centerX="88" centerY="-186" width="416" height="416" startAngle="193.10813" endAngle="202.12878" direction="CLOCKWISE">
+                            <Stroke color="#393846" thickness="6.7" cap="ROUND" />
+                          </Arc>
+                        </PartDraw>
+                        <Condition>
+                          <Expressions>
+                            <Expression name="show">clamp((ceil(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/60)*60)/3600, 0, 1) &gt; 0.029</Expression>
+                          </Expressions>
+                          <Compare expression="show">
+                            <PartDraw name="QuarterFill0" x="152" y="426" width="176" height="30">
+                              <Arc centerX="88" centerY="-186" width="416" height="416" startAngle="202.12878" endAngle="202.12878" direction="COUNTER_CLOCKWISE">
+                                <Transform target="endAngle" value="180 + (0.41 - 0.82 * clamp(clamp((ceil(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/60)*60)/3600, 0, 1), 0, 0.221)) * 57.295779513" />
+                                <Stroke color="[CONFIGURATION.palette.1]" thickness="6.7" cap="ROUND" />
+                              </Arc>
+                            </PartDraw>
+                          </Compare>
+                        </Condition>
+                        <PartDraw name="QuarterTrack1" x="152" y="426" width="176" height="30">
+                          <Arc centerX="88" centerY="-186" width="416" height="416" startAngle="181.36249" endAngle="190.38314" direction="CLOCKWISE">
+                            <Stroke color="#393846" thickness="6.7" cap="ROUND" />
+                          </Arc>
+                        </PartDraw>
+                        <Condition>
+                          <Expressions>
+                            <Expression name="show">clamp((ceil(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/60)*60)/3600, 0, 1) &gt; 0.279</Expression>
+                          </Expressions>
+                          <Compare expression="show">
+                            <PartDraw name="QuarterFill1" x="152" y="426" width="176" height="30">
+                              <Arc centerX="88" centerY="-186" width="416" height="416" startAngle="190.38314" endAngle="190.38314" direction="COUNTER_CLOCKWISE">
+                                <Transform target="endAngle" value="180 + (0.41 - 0.82 * clamp(clamp((ceil(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/60)*60)/3600, 0, 1), 0, 0.471)) * 57.295779513" />
+                                <Stroke color="[CONFIGURATION.palette.1]" thickness="6.7" cap="ROUND" />
+                              </Arc>
+                            </PartDraw>
+                          </Compare>
+                        </Condition>
+                        <PartDraw name="QuarterTrack2" x="152" y="426" width="176" height="30">
+                          <Arc centerX="88" centerY="-186" width="416" height="416" startAngle="169.61686" endAngle="178.63751" direction="CLOCKWISE">
+                            <Stroke color="#393846" thickness="6.7" cap="ROUND" />
+                          </Arc>
+                        </PartDraw>
+                        <Condition>
+                          <Expressions>
+                            <Expression name="show">clamp((ceil(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/60)*60)/3600, 0, 1) &gt; 0.529</Expression>
+                          </Expressions>
+                          <Compare expression="show">
+                            <PartDraw name="QuarterFill2" x="152" y="426" width="176" height="30">
+                              <Arc centerX="88" centerY="-186" width="416" height="416" startAngle="178.63751" endAngle="178.63751" direction="COUNTER_CLOCKWISE">
+                                <Transform target="endAngle" value="180 + (0.41 - 0.82 * clamp(clamp((ceil(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/60)*60)/3600, 0, 1), 0, 0.721)) * 57.295779513" />
+                                <Stroke color="[CONFIGURATION.palette.1]" thickness="6.7" cap="ROUND" />
+                              </Arc>
+                            </PartDraw>
+                          </Compare>
+                        </Condition>
+                        <PartDraw name="QuarterTrack3" x="152" y="426" width="176" height="30">
+                          <Arc centerX="88" centerY="-186" width="416" height="416" startAngle="157.87122" endAngle="166.89187" direction="CLOCKWISE">
+                            <Stroke color="#393846" thickness="6.7" cap="ROUND" />
+                          </Arc>
+                        </PartDraw>
+                        <Condition>
+                          <Expressions>
+                            <Expression name="show">clamp((ceil(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/60)*60)/3600, 0, 1) &gt; 0.779</Expression>
+                          </Expressions>
+                          <Compare expression="show">
+                            <PartDraw name="QuarterFill3" x="152" y="426" width="176" height="30">
+                              <Arc centerX="88" centerY="-186" width="416" height="416" startAngle="166.89187" endAngle="166.89187" direction="COUNTER_CLOCKWISE">
+                                <Transform target="endAngle" value="180 + (0.41 - 0.82 * clamp(clamp((ceil(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/60)*60)/3600, 0, 1), 0, 0.971)) * 57.295779513" />
+                                <Stroke color="[CONFIGURATION.palette.1]" thickness="6.7" cap="ROUND" />
+                              </Arc>
+                            </PartDraw>
+                          </Compare>
+                        </Condition>
+                        <PartDraw name="RangeCursor" x="233" y="441" width="14" height="14">
+                          <Transform target="x" value="round(240 + 208 * cos(1.980796327 - 0.82 * clamp((ceil(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/60)*60)/3600, 0, 1)) - 7)" />
+                          <Transform target="y" value="round(240 + 208 * sin(1.980796327 - 0.82 * clamp((ceil(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/60)*60)/3600, 0, 1)) - 7)" />
+                          <Ellipse x="0.9" y="0.9" width="12.2" height="12.2">
+                            <Fill color="[CONFIGURATION.palette.1]" />
+                          </Ellipse>
+                        </PartDraw>
+                      </Group>
+                    </Compare>
+                    <Default>
+                      <Group name="Branch27" x="0" y="0" width="480" height="480">
+                        <PartImage name="cal" x="123" y="392" width="32" height="32" tintColor="[CONFIGURATION.palette.1]">
+                          <Image resource="hr_icon_cal" />
+                        </PartImage>
+                        <PartText name="CalendarTarget" x="135" y="388" width="128" height="39">
+                          <Localization locales="en_US" />
+                          <Transform target="scaleX" value="0.74" />
+                          <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                            <Font family="headroom_text" size="35.7" color="[CONFIGURATION.palette_ink.2]" letterSpacing="-0.0122">
+                              <Template>%s<Parameter expression="[COMPLICATION.TEXT]" />
+                              </Template>
+                            </Font>
+                          </Text>
+                        </PartText>
+                        <Condition>
+                          <Expressions>
+                            <Expression name="show">ceil(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/60) % 60 &gt; 0</Expression>
+                          </Expressions>
+                          <Compare expression="show">
+                            <PartText name="CalendarCountdownLong" x="250" y="388" width="97" height="39">
+                              <Localization locales="en_US" />
+                              <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                                <Font family="headroom_text" size="29.99" color="[CONFIGURATION.palette.1]" letterSpacing="-0.0122">
+                                  <Template>%sh%sm<Parameter expression="numberFormat(&quot;0&quot;, floor(ceil(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/60)/60))" />
+                                    <Parameter expression="numberFormat(&quot;0&quot;, ceil(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/60) % 60)" />
+                                  </Template>
+                                </Font>
+                              </Text>
+                            </PartText>
+                          </Compare>
+                          <Default>
+                            <PartText name="CalendarCountdownHours" x="250" y="388" width="97" height="39">
+                              <Localization locales="en_US" />
+                              <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                                <Font family="headroom_text" size="29.99" color="[CONFIGURATION.palette.1]" letterSpacing="-0.0122">
+                                  <Template>%sh<Parameter expression="numberFormat(&quot;0&quot;, floor(ceil(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/60)/60))" />
+                                  </Template>
+                                </Font>
+                              </Text>
+                            </PartText>
+                          </Default>
+                        </Condition>
+                      </Group>
+                    </Default>
+                  </Condition>
+                </Compare>
+                <Default>
+                  <Condition>
+                    <Expressions>
+                      <Expression name="show">clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400) &lt;= 3600</Expression>
+                    </Expressions>
+                    <Compare expression="show">
+                      <Group name="Branch28" x="0" y="0" width="480" height="480">
+                        <PartText name="EndsLabel" x="106" y="382" width="80" height="39">
+                          <Transform target="scaleX" value="0.75" />
+                          <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                            <Font family="headroom_text" size="27.14" color="[CONFIGURATION.palette_ink.2]" letterSpacing="-0.0122">Ends</Font>
+                          </Text>
+                        </PartText>
+                        <PartText name="CalendarTarget" x="153" y="383" width="128" height="38">
+                          <Localization locales="en_US" />
+                          <Transform target="scaleX" value="0.64" />
+                          <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                            <Font family="headroom_text" size="32.85" color="[CONFIGURATION.palette_ink.2]" letterSpacing="-0.0122">
+                              <Template>%s<Parameter expression="[COMPLICATION.TEXT]" />
+                              </Template>
+                            </Font>
+                          </Text>
+                        </PartText>
+                        <PartText name="CalendarCountdown" x="267" y="382" width="80" height="39">
+                          <Localization locales="en_US" />
+                          <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                            <Font family="headroom_text" size="32.85" color="[CONFIGURATION.palette_ink.2]" letterSpacing="-0.0122">
+                              <Template>%sm<Parameter expression="numberFormat(&quot;0&quot;, ceil(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/60))" />
+                              </Template>
+                            </Font>
+                          </Text>
+                        </PartText>
+                        <PartDraw name="QuarterTrack0" x="152" y="426" width="176" height="30">
+                          <Arc centerX="88" centerY="-186" width="416" height="416" startAngle="193.10813" endAngle="202.12878" direction="CLOCKWISE">
+                            <Stroke color="#393846" thickness="6.7" cap="ROUND" />
+                          </Arc>
+                        </PartDraw>
+                        <Condition>
+                          <Expressions>
+                            <Expression name="show">clamp((ceil(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/60)*60)/3600, 0, 1) &gt; 0.029</Expression>
+                          </Expressions>
+                          <Compare expression="show">
+                            <PartDraw name="QuarterFill0" x="152" y="426" width="176" height="30">
+                              <Arc centerX="88" centerY="-186" width="416" height="416" startAngle="202.12878" endAngle="202.12878" direction="COUNTER_CLOCKWISE">
+                                <Transform target="endAngle" value="180 + (0.41 - 0.82 * clamp(clamp((ceil(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/60)*60)/3600, 0, 1), 0, 0.221)) * 57.295779513" />
+                                <Stroke color="[CONFIGURATION.palette_ink.2]" thickness="6.7" cap="ROUND" />
+                              </Arc>
+                            </PartDraw>
+                          </Compare>
+                        </Condition>
+                        <PartDraw name="QuarterTrack1" x="152" y="426" width="176" height="30">
+                          <Arc centerX="88" centerY="-186" width="416" height="416" startAngle="181.36249" endAngle="190.38314" direction="CLOCKWISE">
+                            <Stroke color="#393846" thickness="6.7" cap="ROUND" />
+                          </Arc>
+                        </PartDraw>
+                        <Condition>
+                          <Expressions>
+                            <Expression name="show">clamp((ceil(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/60)*60)/3600, 0, 1) &gt; 0.279</Expression>
+                          </Expressions>
+                          <Compare expression="show">
+                            <PartDraw name="QuarterFill1" x="152" y="426" width="176" height="30">
+                              <Arc centerX="88" centerY="-186" width="416" height="416" startAngle="190.38314" endAngle="190.38314" direction="COUNTER_CLOCKWISE">
+                                <Transform target="endAngle" value="180 + (0.41 - 0.82 * clamp(clamp((ceil(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/60)*60)/3600, 0, 1), 0, 0.471)) * 57.295779513" />
+                                <Stroke color="[CONFIGURATION.palette_ink.2]" thickness="6.7" cap="ROUND" />
+                              </Arc>
+                            </PartDraw>
+                          </Compare>
+                        </Condition>
+                        <PartDraw name="QuarterTrack2" x="152" y="426" width="176" height="30">
+                          <Arc centerX="88" centerY="-186" width="416" height="416" startAngle="169.61686" endAngle="178.63751" direction="CLOCKWISE">
+                            <Stroke color="#393846" thickness="6.7" cap="ROUND" />
+                          </Arc>
+                        </PartDraw>
+                        <Condition>
+                          <Expressions>
+                            <Expression name="show">clamp((ceil(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/60)*60)/3600, 0, 1) &gt; 0.529</Expression>
+                          </Expressions>
+                          <Compare expression="show">
+                            <PartDraw name="QuarterFill2" x="152" y="426" width="176" height="30">
+                              <Arc centerX="88" centerY="-186" width="416" height="416" startAngle="178.63751" endAngle="178.63751" direction="COUNTER_CLOCKWISE">
+                                <Transform target="endAngle" value="180 + (0.41 - 0.82 * clamp(clamp((ceil(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/60)*60)/3600, 0, 1), 0, 0.721)) * 57.295779513" />
+                                <Stroke color="[CONFIGURATION.palette_ink.2]" thickness="6.7" cap="ROUND" />
+                              </Arc>
+                            </PartDraw>
+                          </Compare>
+                        </Condition>
+                        <PartDraw name="QuarterTrack3" x="152" y="426" width="176" height="30">
+                          <Arc centerX="88" centerY="-186" width="416" height="416" startAngle="157.87122" endAngle="166.89187" direction="CLOCKWISE">
+                            <Stroke color="#393846" thickness="6.7" cap="ROUND" />
+                          </Arc>
+                        </PartDraw>
+                        <Condition>
+                          <Expressions>
+                            <Expression name="show">clamp((ceil(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/60)*60)/3600, 0, 1) &gt; 0.779</Expression>
+                          </Expressions>
+                          <Compare expression="show">
+                            <PartDraw name="QuarterFill3" x="152" y="426" width="176" height="30">
+                              <Arc centerX="88" centerY="-186" width="416" height="416" startAngle="166.89187" endAngle="166.89187" direction="COUNTER_CLOCKWISE">
+                                <Transform target="endAngle" value="180 + (0.41 - 0.82 * clamp(clamp((ceil(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/60)*60)/3600, 0, 1), 0, 0.971)) * 57.295779513" />
+                                <Stroke color="[CONFIGURATION.palette_ink.2]" thickness="6.7" cap="ROUND" />
+                              </Arc>
+                            </PartDraw>
+                          </Compare>
+                        </Condition>
+                        <PartDraw name="RangeCursor" x="233" y="441" width="14" height="14">
+                          <Transform target="x" value="round(240 + 208 * cos(1.980796327 - 0.82 * clamp((ceil(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/60)*60)/3600, 0, 1)) - 7)" />
+                          <Transform target="y" value="round(240 + 208 * sin(1.980796327 - 0.82 * clamp((ceil(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/60)*60)/3600, 0, 1)) - 7)" />
+                          <Ellipse x="0.9" y="0.9" width="12.2" height="12.2">
+                            <Fill color="[CONFIGURATION.palette_ink.2]" />
+                          </Ellipse>
+                        </PartDraw>
+                      </Group>
+                    </Compare>
+                    <Default>
+                      <Group name="Branch29" x="0" y="0" width="480" height="480">
+                        <PartText name="EndsLabel" x="99" y="388" width="80" height="39">
+                          <Transform target="scaleX" value="0.65" />
+                          <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                            <Font family="headroom_text" size="27.14" color="[CONFIGURATION.palette_ink.2]" letterSpacing="-0.0122">Ends</Font>
+                          </Text>
+                        </PartText>
+                        <PartText name="CalendarTarget" x="139" y="388" width="128" height="38">
+                          <Localization locales="en_US" />
+                          <Transform target="scaleX" value="0.59" />
+                          <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                            <Font family="headroom_text" size="32.85" color="[CONFIGURATION.palette_ink.2]" letterSpacing="-0.0122">
+                              <Template>%s<Parameter expression="[COMPLICATION.TEXT]" />
+                              </Template>
+                            </Font>
+                          </Text>
+                        </PartText>
+                        <Condition>
+                          <Expressions>
+                            <Expression name="show">ceil(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/60) % 60 &gt; 0</Expression>
+                          </Expressions>
+                          <Compare expression="show">
+                            <PartText name="CalendarCountdownLong" x="250" y="388" width="97" height="39">
+                              <Localization locales="en_US" />
+                              <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                                <Font family="headroom_text" size="29.99" color="[CONFIGURATION.palette_ink.2]" letterSpacing="-0.0122">
+                                  <Template>%sh%sm<Parameter expression="numberFormat(&quot;0&quot;, floor(ceil(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/60)/60))" />
+                                    <Parameter expression="numberFormat(&quot;0&quot;, ceil(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/60) % 60)" />
+                                  </Template>
+                                </Font>
+                              </Text>
+                            </PartText>
+                          </Compare>
+                          <Default>
+                            <PartText name="CalendarCountdownHours" x="250" y="388" width="97" height="39">
+                              <Localization locales="en_US" />
+                              <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                                <Font family="headroom_text" size="29.99" color="[CONFIGURATION.palette_ink.2]" letterSpacing="-0.0122">
+                                  <Template>%sh<Parameter expression="numberFormat(&quot;0&quot;, floor(ceil(clamp(ceil([COMPLICATION.RANGED_VALUE_VALUE]), 0, 86400)/60)/60))" />
+                                  </Template>
+                                </Font>
+                              </Text>
+                            </PartText>
+                          </Default>
+                        </Condition>
+                      </Group>
+                    </Default>
+                  </Condition>
+                </Default>
+              </Condition>
+            </Compare>
+            <Default>
+              <Group name="Branch25" x="0" y="0" width="480" height="480">
+                <PartImage name="cal" x="125" y="393" width="32" height="32" tintColor="[CONFIGURATION.palette.1]">
+                  <Image resource="hr_icon_cal" />
+                </PartImage>
+                <PartText name="CalendarUnavailable" x="140" y="386" width="245" height="39">
+                  <Transform target="scaleX" value="0.84" />
+                  <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                    <Font family="headroom_text" size="28.56" color="[CONFIGURATION.palette_ink.2]" letterSpacing="-0.0122">No calendar data</Font>
+                  </Text>
+                </PartText>
+              </Group>
+            </Default>
+          </Condition>
+        </Group>
+      </Complication>
+    </ComplicationSlot>
+    <ComplicationSlot slotId="4" displayName="metric_event_details" x="0" y="0" width="480" height="480" supportedTypes="LONG_TEXT SHORT_TEXT EMPTY" isCustomizable="TRUE">
+      <DefaultProviderPolicy defaultSystemProvider="NEXT_EVENT" defaultSystemProviderType="LONG_TEXT" />
+      <BoundingBox x="100" y="380" width="111" height="46" />
+      <Complication type="EMPTY">
+        <Group name="CalendarDetailsEMPTY" x="0" y="0" width="480" height="480" alpha="255">
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <Condition>
+            <Expressions>
+              <Expression name="show">[CONFIGURATION.middle_display] == "agenda"</Expression>
+            </Expressions>
+            <Compare expression="show">
+              <PartText name="NoDetails" x="78" y="285" width="325" height="52">
+                <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                  <Font family="headroom_text" size="35.7" color="[CONFIGURATION.palette_ink.1]" letterSpacing="-0.0122">No calendar data</Font>
+                </Text>
+              </PartText>
+            </Compare>
+          </Condition>
+        </Group>
+      </Complication>
+      <Complication type="LONG_TEXT">
+        <Group name="CalendarDetailsLONG_TEXT" x="0" y="0" width="480" height="480" alpha="255">
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <Condition>
+            <Expressions>
+              <Expression name="show">[CONFIGURATION.middle_display] == "agenda"</Expression>
+            </Expressions>
+            <Compare expression="show">
+              <Group name="Branch30" x="0" y="0" width="480" height="480">
+                <PartText name="DetailTitle" x="77" y="264" width="326" height="60">
+                  <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                    <Font family="headroom_text" size="41.42" color="[CONFIGURATION.palette_ink.1]" letterSpacing="-0.0122">
+                      <Template>%s<Parameter expression="[COMPLICATION.TITLE] != &quot;&quot; ? [COMPLICATION.TITLE] : &quot;Calendar&quot;" />
+                      </Template>
+                    </Font>
+                  </Text>
+                </PartText>
+                <PartImage name="cal" x="138" y="322" width="25" height="25" tintColor="[CONFIGURATION.palette_ink.1]">
+                  <Image resource="hr_icon_cal" />
+                </PartImage>
+                <PartText name="DetailContent" x="145" y="311" width="220" height="44">
+                  <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                    <Font family="headroom_text" size="28.56" color="[CONFIGURATION.palette_ink.1]" letterSpacing="-0.0122">
+                      <Template>%s<Parameter expression="[COMPLICATION.TEXT] != &quot;&quot; ? [COMPLICATION.TEXT] : &quot;–&quot;" />
+                      </Template>
+                    </Font>
+                  </Text>
+                </PartText>
+              </Group>
+            </Compare>
+          </Condition>
+        </Group>
+      </Complication>
+      <Complication type="SHORT_TEXT">
+        <Group name="CalendarDetailsSHORT_TEXT" x="0" y="0" width="480" height="480" alpha="255">
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <Condition>
+            <Expressions>
+              <Expression name="show">[CONFIGURATION.middle_display] == "agenda"</Expression>
+            </Expressions>
+            <Compare expression="show">
+              <Group name="Branch31" x="0" y="0" width="480" height="480">
+                <PartText name="DetailTitle" x="77" y="264" width="326" height="60">
+                  <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                    <Font family="headroom_text" size="41.42" color="[CONFIGURATION.palette_ink.1]" letterSpacing="-0.0122">
+                      <Template>%s<Parameter expression="[COMPLICATION.TITLE] != &quot;&quot; ? [COMPLICATION.TITLE] : &quot;Calendar&quot;" />
+                      </Template>
+                    </Font>
+                  </Text>
+                </PartText>
+                <PartImage name="cal" x="138" y="322" width="25" height="25" tintColor="[CONFIGURATION.palette_ink.1]">
+                  <Image resource="hr_icon_cal" />
+                </PartImage>
+                <PartText name="DetailContent" x="145" y="311" width="220" height="44">
+                  <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                    <Font family="headroom_text" size="28.56" color="[CONFIGURATION.palette_ink.1]" letterSpacing="-0.0122">
+                      <Template>%s<Parameter expression="[COMPLICATION.TEXT] != &quot;&quot; ? [COMPLICATION.TEXT] : &quot;–&quot;" />
+                      </Template>
+                    </Font>
+                  </Text>
+                </PartText>
+              </Group>
+            </Compare>
+          </Condition>
+        </Group>
+      </Complication>
+    </ComplicationSlot>
+  </Scene>
+</WatchFace>

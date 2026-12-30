@@ -1,6 +1,6 @@
 # Capstan / Raster
 
-Two independent display studies inspired by CMF Watch 3 Pro. Each runs locally in a browser. These are design and motion references for a future port. No watch firmware, app or installable face is included.
+Two independent display studies using external visual references. Each runs locally in a browser. These are design and motion references for a future port. No watch firmware, app or installable face is included.
 
 Open **Capstan/Capstan.html** or **Raster/Raster.html** directly. Every drawing routine and glyph is embedded. Live reads the device clock in 24-hour time. Pause freezes the display. Drag the time slider to set a precise second. Tap the face for AOD. Demo plays an accelerated sequence with an ambient transition. Reduced motion starts paused.
 
@@ -48,7 +48,7 @@ Run `npm test` from source. The test samples the belt and wheel clearance once p
 
 ## Credits
 
-The original dial code, heavy display figures and dot patterns are provided under the included MIT licence. See REFERENCES.md for the visual study. No company logos, product screenshots, Ndot files or vendor watch artwork are included. Names of other products belong to their respective owners. This is an independent project.
+The original dial code, heavy display figures and dot patterns are provided under the included MIT licence. See REFERENCES.md for the visual study. The original study states that no company logos, product screenshots, proprietary reference fonts or vendor watch artwork are included. Names of other products belong to their respective owners. This is an independent project.
 
 - [Doto](https://github.com/oliverlalan/Doto) by the Doto Project Authors, 2024. SIL OFL 1.1. The caption uses ROND 100 and weight 850. See source/fonts/doto-OFL.txt.
 - [Space Mono](https://github.com/googlefonts/spacemono) by the Space Mono Project Authors, 2016. SIL OFL 1.1. Regular is used for compact readouts. See source/fonts/spacemono-OFL.txt.

@@ -78,4 +78,4 @@ for(let d=0;d<7;d++){
 }
 for(let day=1;day<=31;day++)
  png('pluck_day_'+day,80,30,c=>letter(c,String(day).padStart(2,'0'),40,15,22))
-png('preview',480,480,c=>draw(c,480,{time:10*3600+9*60+19.99,weekday:'TUE',date:29}))
+png('preview',480,480,c=>draw(c,480,{time:31956,weekday:'TUE',date:21}))

@@ -65,7 +65,7 @@ def render(h=10,m=9,s=0,aod=False,theme=0,train=623,walk=8,lead=12,buffer=0,scal
  return im
 for aod,mode in [(False,'active'),(True,'ambient')]:
  im=render(aod=aod,enabled=False);im.save(pr/(mode+'.png'));render(aod=aod,scale=2,enabled=False).save(pr/(mode+'-960.png'));im.resize((160,160),Image.Resampling.LANCZOS).save(pr/(mode+'-160.png'))
- if not aod:im.save(d/'preview.png')
+ if not aod:render(11,1,28,enabled=False).save(d/'preview.png')
  for title,opts in [('iris',dict(theme=1)),('leave',dict(m=15)),('walk',dict(m=19,s=36)),('departure',dict(m=23)),('midnight',dict(h=23,m=58,train=5,walk=6,lead=10,buffer=0)),('platform',dict(m=20,buffer=2)),('metric',dict(metric={'type':'short','text':'18 °C','icon':'cloud'}))]:
   render(aod=aod,**opts).save(pr/f'{title}-{mode}.png')
 # Deterministic current-time schedule model tests (no fake route data or location).

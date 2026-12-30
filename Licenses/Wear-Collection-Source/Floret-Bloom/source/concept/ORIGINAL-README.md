@@ -26,4 +26,6 @@ Google Sans Flex, its OFL and the vector outlines are bundled. To rebuild the ou
 
 ## Credits
 
-Independent concept inspired by Material 3 Expressive. No affiliation with Google. Source and original artwork are under the MIT licence. See LICENSE for the shared player and earlier export utilities. Google Sans Flex, copyright 2015 The Google Sans Flex Authors, is distributed under SIL OFL 1.1. See source/fonts/OFL.txt and TRADEMARKS.md. Font terms also apply to letters.json and its embedded copy. Upstream is https://github.com/google/fonts/tree/main/ofl/googlesansflex. Node rendering uses @napi-rs/canvas (MIT). No external executable tools are included.
+Independent expressive design concept using external visual references. No endorsement or affiliation. Source and original artwork are under the MIT licence. See LICENSE for the shared player and earlier export utilities. Google Sans Flex, copyright 2015 The Google Sans Flex Authors, is distributed under SIL OFL 1.1. See source/fonts/OFL.txt and TRADEMARKS.md. Font terms also apply to letters.json and its embedded copy. Upstream is https://github.com/google/fonts/tree/main/ofl/googlesansflex. Node rendering uses @napi-rs/canvas (MIT). No external executable tools are included.
+
+Editorial note: optional commercial product names and design-study links were removed from the published excerpt. Actual authorship, code and artwork provenance, copyright and applicable licence notices are retained.

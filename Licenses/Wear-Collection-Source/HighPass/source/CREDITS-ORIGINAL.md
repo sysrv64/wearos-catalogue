@@ -32,7 +32,7 @@ The build runs the tests and regenerates both 2400 px PNGs and the standalone pr
 
 Original dial, terrain, custom numeral 12 and code under MIT. Shared Canvas and export helpers adapted from Overlap and Lustre under MIT. Inter is copyright 2020 The Inter Project Authors and distributed under SIL OFL 1.1 in source/fonts. The same licence covers the embedded Inter glyph paths. Build dependencies include @napi-rs/canvas, FFmpeg and optionally fontTools. Their binaries are not bundled.
 
-Visual references include the [Watch 3](https://www.01smartlife.it/oneplus-watch-3-migliora-lautonomia-e-il-monitoraggio-del-benessere/) and [Watch 4](https://www.oneplus.com/ru/oneplus-watch-4). The product names belong to their respective owners. No brand marks, stock watch-face artwork or proprietary fonts are included. This independent project has no affiliation with OnePlus.
+The original design study considered external watch-display references. The original author states that no brand marks, stock watch-face artwork or proprietary fonts are included. This independent project has no third-party endorsement or affiliation.
 
 
 ## Native port attribution
@@ -46,4 +46,6 @@ Source: HighPass-Concept.zip. Historical authoring attribution retained verbatim
 
 Original dial, terrain, custom numeral 12 and code under MIT. Shared Canvas and export helpers adapted from Overlap and Lustre under MIT. Inter is copyright 2020 The Inter Project Authors and distributed under SIL OFL 1.1 in source/fonts. The same licence covers the embedded Inter glyph paths. Build dependencies include @napi-rs/canvas, FFmpeg and optionally fontTools. Their binaries are not bundled.
 
-Visual references include the [Watch 3](https://www.01smartlife.it/oneplus-watch-3-migliora-lautonomia-e-il-monitoraggio-del-benessere/) and [Watch 4](https://www.oneplus.com/ru/oneplus-watch-4). The product names belong to their respective owners. No brand marks, stock watch-face artwork or proprietary fonts are included. This independent project has no affiliation with OnePlus.
+The original design study considered external watch-display references. The original author states that no brand marks, stock watch-face artwork or proprietary fonts are included. This independent project has no third-party endorsement or affiliation.
+
+Editorial note: optional commercial product names and design-study links were removed from the published excerpt. Actual authorship, code and artwork provenance, copyright and applicable licence notices are retained.

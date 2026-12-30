@@ -10,6 +10,15 @@
   "aod": "A black field, 12 indices, a bicolour twelve, two outlined hands and a fine engraved ridge. Minutes only.",
   "demo": "15 seconds of accelerated time with a short real-time interval around the summit and the reversal. Hold the active dial in the offline preview to see through the hands.",
   "data": "Time only. The mountain is fictional and does not use elevation, GPS or fitness data.",
-  "assets": {"active":"HighPass-Active.png","ambient":"HighPass-AOD.png","animation":"HighPass.mp4","interactive":"HighPass.html"},
-  "credits": {"code_and_art":"High Pass contributors, MIT. Shared rendering helpers from Overlap and Lustre, MIT.","type":"Inter, The Inter Project Authors, SIL OFL 1.1. Custom vector 12.","inspiration":"OnePlus Watch 3 and 4. Independent concept."}
+  "assets": {
+    "active": "HighPass-Active.png",
+    "ambient": "HighPass-AOD.png",
+    "animation": "HighPass.mp4",
+    "interactive": "HighPass.html"
+  },
+  "credits": {
+    "code_and_art": "High Pass contributors, MIT. Shared rendering helpers from Overlap and Lustre, MIT.",
+    "type": "Inter, The Inter Project Authors, SIL OFL 1.1. Custom vector 12.",
+    "inspiration": "Independent concept using external visual references."
+  }
 }

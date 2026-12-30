@@ -41,6 +41,8 @@ The tests sample each second of a day plus additional points during the return. 
 
 ## Credits
 
-The [original OnePlus Watch digital display](https://www.tomsguide.com/reviews/oneplus-watch) informed the asymmetric typography and fine contour echoes. This independent study uses no OnePlus branding, stock graphics or proprietary font files.
+An external digital-display reference informed the asymmetric typography and fine contour echoes. The original study states that no reference branding, stock graphics or proprietary font files were used.
 
 Original layout and code under MIT. The offline shell and export tools build on Ink and earlier studies under MIT. Inter is copyright 2020 The Inter Project Authors and licensed under SIL OFL 1.1. The font and derived outline data are covered by source/fonts/Inter-OFL.txt. Third-party build tools are not bundled.
+
+Editorial note: optional commercial product names and design-study links were removed from the published excerpt. Actual authorship, code and artwork provenance, copyright and applicable licence notices are retained.

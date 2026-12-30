@@ -31,7 +31,7 @@ def render(h,m,aod=False,target=30,mode24=True,day=datetime.date(2026,12,27),sca
 pr=root/'previews';pr.mkdir(exist_ok=True)
 for aod,f in [(False,'active'),(True,'ambient')]:
  im=render(10,8,aod,timer="off");im.save(pr/(f+'.png'));render(10,8,aod,scale=2,timer="off").save(pr/(f+'-960.png'));im.resize((160,160),Image.Resampling.LANCZOS).save(pr/(f+'-160.png'))
- if not aod:im.save(root/'res/drawable-nodpi/preview.png')
+ if not aod:render(9,48,day=datetime.date(2026,10,5),timer='off').save(root/'res/drawable-nodpi/preview.png')
 stress=[(0,0),(8,58),(11,11),(12,0),(23,59),(10,9),(10,30),(13,59)];sheet=Image.new('RGB',(4*240,2*270),'#171717')
 for i,(h,m) in enumerate(stress):
  im=render(h,m,False,30,True,datetime.date(2026,12,31));sheet.paste(im.resize((240,240),Image.Resampling.LANCZOS).convert('RGB'),(i%4*240,i//4*270));ImageDraw.Draw(sheet).text((i%4*240+12,i//4*270+245),f'{h:02d}:{m:02d} 24h',fill='white')

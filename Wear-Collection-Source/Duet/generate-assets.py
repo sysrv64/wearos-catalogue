@@ -95,7 +95,7 @@ def generate(stage: Path, name: str) -> set[str]:
         for key, (w, h, body) in g.assets.items():
             g.render(g.wrap(body, w, h), drawdir / (key + ".png"), w, h)
         _, proof, demo_time, _ = g.CONFIG[name]
-        picker = g.wrap(proof(*demo_time, **({"home_label": "LOC"} if name == "Duet" else {})), round_mask=True)
+        picker = g.wrap(proof(*demo_time, **({"home_label": "LOC", "when": g.datetime(2026,6,14,10,34,0,tzinfo=g.ZoneInfo("Asia/Almaty"))} if name == "Duet" else {})), round_mask=True)
         g.render(picker, drawdir / "preview.png", 480, 480)
     return {p.relative_to(stage).as_posix() for p in drawdir.glob("*.png")}
 

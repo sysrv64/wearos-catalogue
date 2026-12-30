@@ -1,6 +1,6 @@
 # Pluck
 
-An independent analogue dial study inspired by the graphic restraint of Nothing and CMF. A flexible scale, a moving pick and a split hand replace a conventional seconds hand. All motion is silent. All artwork is drawn in code.
+An independent analogue dial study with an industrial minimal design. A flexible scale, a moving pick and a split hand replace a conventional seconds hand. All motion is silent. All artwork is drawn in code.
 
 ## Try it
 
@@ -60,6 +60,6 @@ The included tests check the calendar against padded hand strips at every whole 
 
 ## Credits
 
-Original hand geometry, marker animation and interaction are distributed under the included MIT licence. The player and drawing helpers build on the earlier Capstan, Raster and Hopper studies. No branded artwork or proprietary type files are included. This independent study is unaffiliated with Nothing.
+Original hand geometry, marker animation and interaction are distributed under the included MIT licence. The player and drawing helpers build on the earlier Capstan, Raster and Hopper studies. No branded artwork or proprietary type files are included. This independent study has no vendor affiliation.
 
 The calendar uses [Doto](https://github.com/oliverlalan/Doto), copyright 2024 The Doto Project Authors, under SIL OFL 1.1. ROND is 100 and wght is 850. Keep source/fonts/doto-OFL.txt with the font and its extracted outlines. The standalone HTML includes both licence texts. External build tools include [Canvas for Node](https://github.com/Brooooooklyn/canvas), [fontTools](https://github.com/fonttools/fonttools) and [FFmpeg](https://ffmpeg.org/).

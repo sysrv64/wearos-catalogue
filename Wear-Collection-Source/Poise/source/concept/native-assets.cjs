@@ -45,5 +45,5 @@ const ref=10*3600+48*60
 for(const [name,t,a,b] of [['active',ref+5.35,false,false],['ambient',ref+5.35,true,false],['balance',ref+30,false,false],['late',ref+55,false,false],['rollover',ref+60.23,false,false],['still',ref+5.35,false,true]]){
   const img=render(t,a,b);fs.writeFileSync(path.join(prevDir,name+'.png'),img.toBuffer('image/png'))
 }
-fs.writeFileSync(path.join(drawDir,'preview.png'),render(ref+5.35,false,false,original,480).toBuffer('image/png'))
+fs.writeFileSync(path.join(drawDir,'preview.png'),render(75864,false,false,original,480).toBuffer('image/png'))
 console.log('Poise independent vector-font previews:',6)

@@ -7,7 +7,7 @@
       "kind": "watchface",
       "metadata": "Daylight/face.json",
       "styles": [
-        "pixel",
+        "modern",
         "nature"
       ]
     },
@@ -17,7 +17,7 @@
       "kind": "watchface",
       "metadata": "Sling/face.json",
       "styles": [
-        "pixel",
+        "modern",
         "expressive"
       ]
     },
@@ -27,7 +27,7 @@
       "kind": "watchface",
       "metadata": "Folio/face.json",
       "styles": [
-        "pixel",
+        "modern",
         "utility"
       ]
     },
@@ -37,7 +37,7 @@
       "kind": "watchface",
       "metadata": "Orbit/face.json",
       "styles": [
-        "pixel",
+        "modern",
         "expressive"
       ]
     },
@@ -162,7 +162,7 @@
       "kind": "watchface",
       "metadata": "Passage/face.json",
       "styles": [
-        "pixel",
+        "modern",
         "utility"
       ]
     },
@@ -182,7 +182,7 @@
       "kind": "watchface",
       "metadata": "Shear/face.json",
       "styles": [
-        "pixel",
+        "modern",
         "expressive"
       ]
     },
@@ -211,7 +211,7 @@
       "kind": "watchface",
       "metadata": "Perch/face.json",
       "styles": [
-        "pixel",
+        "modern",
         "nature"
       ]
     },
@@ -221,7 +221,7 @@
       "kind": "watchface",
       "metadata": "Carry/face.json",
       "styles": [
-        "pixel",
+        "modern",
         "expressive"
       ]
     },
@@ -268,7 +268,7 @@
       "kind": "watchface",
       "metadata": "Capstan/face.json",
       "styles": [
-        "nothing"
+        "industrial"
       ]
     },
     {
@@ -277,7 +277,7 @@
       "kind": "watchface",
       "metadata": "Raster/face.json",
       "styles": [
-        "nothing",
+        "industrial",
         "retro"
       ]
     },
@@ -287,7 +287,7 @@
       "kind": "watchface",
       "metadata": "Hopper/face.json",
       "styles": [
-        "nothing",
+        "industrial",
         "scientific"
       ]
     },
@@ -297,7 +297,7 @@
       "kind": "watchface",
       "metadata": "Pluck/face.json",
       "styles": [
-        "nothing"
+        "industrial"
       ]
     },
     {
@@ -363,7 +363,7 @@
       "kind": "watchface",
       "metadata": "Inlay/face.json",
       "styles": [
-        "pixel",
+        "modern",
         "expressive"
       ]
     },
@@ -373,7 +373,7 @@
       "kind": "watchface",
       "metadata": "Floret-Bloom/face.json",
       "styles": [
-        "pixel",
+        "modern",
         "expressive",
         "nature"
       ]
@@ -384,7 +384,26 @@
       "kind": "watchface",
       "metadata": "Axial/face.json",
       "styles": [
-        "pixel",
+        "modern",
+        "utility"
+      ]
+    },
+    {
+      "id": "headroom",
+      "name": "Headroom",
+      "kind": "watchface",
+      "metadata": "Headroom/face.json",
+      "styles": [
+        "utility",
+        "expressive"
+      ]
+    },
+    {
+      "id": "waymark",
+      "name": "Waymark",
+      "kind": "watchface",
+      "metadata": "Waymark/face.json",
+      "styles": [
         "utility"
       ]
     }
@@ -393,19 +412,19 @@
   "third_party_licenses": "See ../Licenses/README.md",
   "style_groups": [
     {
-      "id": "pixel",
+      "id": "modern",
       "labels": {
-        "en": "Pixel",
-        "ru": "Pixel",
-        "zh": "Pixel"
+        "en": "Modern",
+        "ru": "Современные",
+        "zh": "现代"
       }
     },
     {
-      "id": "nothing",
+      "id": "industrial",
       "labels": {
-        "en": "Nothing",
-        "ru": "Nothing",
-        "zh": "Nothing"
+        "en": "Industrial",
+        "ru": "Индустриальные",
+        "zh": "工业风"
       }
     },
     {

@@ -1,6 +1,6 @@
 # Overtone — native Wear OS face
 
-A luminous silk ribbon inspired by the original Xperia Z/X-era study. Two rows of
+A luminous silk ribbon derived from the original mobile-display study. Two rows of
 original outlined digits show the real 24-hour clock; the uppercase English date
 uses the exact original Lato outline cache. The bright warm loop rises with the
 watch's actual battery percentage, not a demo value. Violet, Azure and Crimson
@@ -56,10 +56,9 @@ pinned canvas dependency. It also requires NumPy/Pillow.
 ## License and attribution
 
 Original work and WFF port: GPL-3.0-or-later. This is an independent concept:
-Sony Xperia Z/X-era inspiration, no Sony assets. The original author explicitly
+The original study considered external visual references and reports no reference assets. The original author explicitly
 credits Crosslight for player/export scaffolding. The date outlines use Lato
-Regular, copyright 2010–2014 tyPoland Łukasz Dziedzic, SIL OFL 1.1. The exact
-original README and credit wording are retained in source/concept/README.md;
+Regular, copyright 2010–2014 tyPoland Łukasz Dziedzic, SIL OFL 1.1. Original author and licence notices are retained; optional reference prose is editorially neutralized in source/concept/README.md;
 full OFL and notices are preserved in the collection's central Licenses
 directory and restored to their original resource paths by CI. The independent
 Node generator uses @napi-rs/canvas under MIT; its original license text is

@@ -1,5 +1,5 @@
 <WffContract version="1">
-  <Scenario id="preview" mode="PREVIEW" time="metadata">
+  <Scenario id="preview" mode="PREVIEW" time="10:08:37">
     <Visible select="//Group[@name='activeDial']" count="1"/>
     <Visible select="//Group[@name='ambientDial']" count="0"/>
     <Visible select="//Group[@name='activeFan0_1']" count="1"/>

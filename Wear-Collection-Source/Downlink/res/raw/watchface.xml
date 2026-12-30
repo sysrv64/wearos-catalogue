@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <WatchFace width="480" height="480">
   <Metadata key="CLOCK_TYPE" value="DIGITAL" />
-  <Metadata key="PREVIEW_TIME" value="10:09:05" />
+  <Metadata key="PREVIEW_TIME" value="13:14:34" />
   <UserConfigurations>
     <ListConfiguration id="phosphor" displayName="setting_phosphor" defaultValue="original">
       <ListOption id="original" displayName="phosphor_original" />

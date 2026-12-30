@@ -10,7 +10,7 @@ The map shows scheduled progress. The animation compresses fourteen minutes into
 
 ## Design
 
-The reference points were the two-line [Big Time on Pixel Watch](https://9to5google.com/2022/11/27/google-pixel-watch-faces/) and the curved information slots of [Analog Arcs on Pixel Watch 2](https://9to5google.com/2023/10/31/pixel-watch-2-face-ranking/). The route crosses the dial so the endpoints occupy the gaps to the left and right of the time. Left and right lengths represent different durations. Neither is a distance scale.
+The original design study considered two-line time typography and curved information slots from external visual references. The route crosses the dial so the endpoints occupy the gaps to the left and right of the time. Left and right lengths represent different durations. Neither is a distance scale.
 
 The dial uses 480 logical units. The active PNGs have transparent corners and a black disc. Both SVGs contain editable paths. Ambient mode removes the badge fills, animation and moving point, and traces the numbers with a 2.6-unit line. The two modes use the same layout. Iris is an alternative blue and lilac palette.
 
@@ -41,7 +41,7 @@ Use minutes on a continuous timeline across midnight. Set `ambient: 1` and suppl
 
 ## Credits
 
-Original dial geometry, icons and animation for Passage. Independent concept, unaffiliated with Google. Pixel Watch and Google Sans are names of Google products.
+Original dial geometry, icons and animation for Passage. Independent concept with no endorsement or affiliation. Google Sans is a Google font name.
 
 [Google Sans](https://fonts.google.com/specimen/Google+Sans) Regular 400 and Medium 500, version 14.000, from Google Fonts. Copyright 2025 The Google Sans Project Authors. The included outlines in `source/letters.json` carry the [SIL Open Font License 1.1](../../../Licenses/Wear-Collection-Source/Passage/source/OFL.txt). No font installation is required. To rebuild the cache, install FontTools and run `python3 source/type.py Regular.ttf Medium.ttf` with the two original files linked in [font sources](font-sources.txt).
 

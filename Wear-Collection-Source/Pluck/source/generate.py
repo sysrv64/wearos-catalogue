@@ -43,7 +43,7 @@ def length(i):return 30+62*(.5+.5*math.cos(TAU*i/10))
 def modulo(e,n):return f'((({e})+{n*2})%{n})'
 root=E.Element('WatchFace',width='480',height='480')
 N(root,'Metadata',key='CLOCK_TYPE',value='ANALOG')
-N(root,'Metadata',key='PREVIEW_TIME',value='10:09:19')
+N(root,'Metadata',key='PREVIEW_TIME',value='08:52:36')
 config=N(N(root,'UserConfigurations'),'ColorConfiguration',id='palette',displayName='palette',defaultValue='original')
 palettes={'original':'#F4F4EE #626368 #FF4919 #FF6235 #BABABA',
           'frost':'#F4F4EE #596971 #39C5F3 #63C6EA #BABABA',

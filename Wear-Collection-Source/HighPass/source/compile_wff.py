@@ -76,7 +76,7 @@ def complication(s):
 def compile():
  root=E.Element('WatchFace',width='480',height='480')
  el(root,'Metadata',key='CLOCK_TYPE',value='ANALOG')
- el(root,'Metadata',key='PREVIEW_TIME',value='10:08:47')
+ el(root,'Metadata',key='PREVIEW_TIME',value='12:19:46')
  conf=el(root,'UserConfigurations');c=el(conf,'ColorConfiguration',id='route_accent',displayName='route_accent',defaultValue='original')
  for i,col in [
      ('original', '#FF342E #550A0A #FF5449'),

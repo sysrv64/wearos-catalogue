@@ -8,8 +8,8 @@ from flavor_metadata import validate_flavors
 XML = """<WatchFace><UserConfigurations>
 <ColorConfiguration id="ring" defaultValue="a"><ColorOption id="a" colors="#ffffff"/><ColorOption id="b" colors="#000000"/></ColorConfiguration>
 <ListConfiguration id="mode" defaultValue="classic"><ListOption id="classic"/><ListOption id="split"/></ListConfiguration>
-<Flavors defaultValue="classic"><Flavor id="classic" displayName="classic"><Configuration id="ring" optionId="a"/><Configuration id="mode" optionId="classic"/></Flavor>
-<Flavor id="split" displayName="split"><Configuration id="ring" optionId="b"/><Configuration id="mode" optionId="split"/></Flavor></Flavors>
+<Flavors defaultValue="classic"><Flavor id="classic" displayName="Classic"><Configuration id="ring" optionId="a"/><Configuration id="mode" optionId="classic"/></Flavor>
+<Flavor id="split" displayName="Split"><Configuration id="ring" optionId="b"/><Configuration id="mode" optionId="split"/></Flavor></Flavors>
 </UserConfigurations><Scene/></WatchFace>"""
 INFO = """<WatchFaceInfo><MultipleInstancesAllowed value="true"/><FlavorsSupported value="true"/></WatchFaceInfo>"""
 META = {"default":"classic","options":[{"id":"classic","label":"Classic","configurations":{"ring":"a","mode":"classic"}},{"id":"split","label":"Split","configurations":{"ring":"b","mode":"split"}}]}
@@ -18,6 +18,13 @@ META = {"default":"classic","options":[{"id":"classic","label":"Classic","config
 class FlavorMetadataTest(unittest.TestCase):
     def test_native_presets(self):
         validate_flavors(E.fromstring(XML), E.fromstring(INFO), META)
+
+    def test_native_resource_label(self):
+        root=E.fromstring(XML.replace('displayName="Classic"', 'displayName="preset_classic"'))
+        mixed=copy.deepcopy(META)
+        validate_flavors(root,E.fromstring(INFO),mixed,{"preset_classic":"Classic"})
+        with self.assertRaisesRegex(ValueError,"label"):
+            validate_flavors(root,E.fromstring(INFO),mixed,{"preset_classic":"Wrong"})
 
     def test_invalid_reference(self):
         with self.assertRaisesRegex(ValueError,"binding"):

@@ -4,7 +4,7 @@
   "name": "Inlay",
   "kind": "watchface",
   "idea": "The calendar is nested in the counters of the changing clock numerals.",
-  "description": "A Material 3 Expressive-inspired digital dial with live date inside the counter of the rightmost zero, then six or nine, then eight. Open glyphs leave a central calendar.",
+  "description": "An expressive digital dial with live date inside the counter of the rightmost zero, then six or nine, then eight. Open glyphs leave a central calendar.",
   "summary": "Four expressive digits exchange a scalloped live calendar as the minute changes.",
   "how_to_read": "Read the top row as hours and the lower row as minutes. The scalloped badge contains the local date and, when space permits, the weekday.",
   "motion": "Native continuous geometry and badge travel match the original 660 ms transition. Sampled contour morphs use 12 steps. The optional still setting removes motion.",

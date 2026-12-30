@@ -47,7 +47,7 @@ def slot_expr(col,minute):
         out=f'(({case}) ? {k} : {out})'
     return out
 r=E.Element('WatchFace',width='480',height='480',clipShape='CIRCLE')
-el(r,'Metadata',key='CLOCK_TYPE',value='ANALOG');el(r,'Metadata',key='PREVIEW_TIME',value='10:08:31')
+el(r,'Metadata',key='CLOCK_TYPE',value='ANALOG');el(r,'Metadata',key='PREVIEW_TIME',value='11:04:47')
 u=el(r,'UserConfigurations')
 c=el(u,'ColorConfiguration',id='palette',displayName='palette',defaultValue='original')
 for name,colors in [

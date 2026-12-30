@@ -200,15 +200,6 @@
     "preview": "Source-derived host composition; not a device screenshot."
   },
   "references": [
-    "https://intl.nothing.tech/collections/watches",
-    "https://us.nothing.tech/products/cmf-watch-3-pro",
-    "https://nothing.community/d/37556",
-    "https://www.purepc.pl/cmf-watch-3-pro-test-recenzja-opinia?page=0,1",
-    "https://www.purepc.pl/image/minirecenzje/2025/09/03_test_smartwatcha_cmf_watch_3_pro_solidny_zegarek_z_mocna_bateria_nie_zabraklo_jednak_kilku_drobnych_mankamentow_5_b.jpg",
-    "https://nothing.community/d/47268-community-review-cmf-watch-3-pro-3rd-time-lucky",
-    "https://nothing.community/d/44881-review-cmf-watch-3-pro-plastic-outside-consistent-inside",
-    "https://nothing.community/en/d/57714-cmf-watch-3-pro-review",
-    "https://checkout.nothing.tech/pages/brand-assets",
     "https://github.com/oliverlalan/Doto",
     "https://github.com/googlefonts/spacemono"
   ],
@@ -216,7 +207,7 @@
     "edit": "Modify source/generate.py and source/render.py; source/glyphs.json and source/letters.json retain the original exact contours and bitmaps. Run python3 source/generate.py then python3 generate-assets.py.",
     "test": "python3 source/runtime_test.py; semantic fixture: compatibility/raster-contract.xml"
   },
-  "preview_time": "20:48:30",
+  "preview_time": "19:27:12",
   "time_format": "24h",
   "author": "kerneldroid (sysrv64)"
 }

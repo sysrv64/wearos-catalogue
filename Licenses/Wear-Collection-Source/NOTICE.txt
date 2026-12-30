@@ -1,11 +1,12 @@
 Wear Collection 16 — acknowledgements and third-party terms
 
-Daylight, Sling, Folio and Orbit are independent watch faces inspired by the
-Pixel Watch references supplied for this project and Material 3 Expressive.
-The layouts, vector symbols and implementation were created for this project.
-No Pixel Watch APK resources, Google watch-face code, photos or brand logos
-are included. Google, Google Sans, Google Sans Flex, Wear OS and Pixel Watch
-are trademarks of Google LLC. No endorsement or affiliation is implied.
+Daylight, Sling, Folio and Orbit are independent watch faces. The original
+design study used external visual references; named product citations are
+omitted from this publication. The layouts, vector symbols and implementation
+were created for this project. The original notice states that no reference
+APK resources, vendor watch-face code, photos or brand logos were included.
+Google, Google Sans, Google Sans Flex and Wear OS are trademarks of Google LLC.
+No endorsement or affiliation is implied.
 
 Fonts
 Copyright 2015 The Google Sans Flex Authors (https://github.com/googlefonts/googlesans-flex)
@@ -94,10 +95,11 @@ GNU C++ and OpenMP. The render scripts invoke local tools. No dependency
 binaries are included with these face projects.
 https://sharp.pixelplumbing.com/
 
-Galaxy Watch and Samsung are trademarks of Samsung Electronics Co., Ltd.
-These independent designs reference the Galaxy Watch visual style.
-No affiliation or endorsement is implied.
+The independent design study considered external visual references.
+Named product citations are omitted. No affiliation or endorsement is implied.
 
 The twelve former design studies are now WFF 4 resource-only implementations.
 Each folder retains its original design brief and applicable source/asset notices;
 see its README for actual implementation and fallback behavior.
+
+Editorial note: optional commercial product names and design-study links were removed from the published excerpt. Actual authorship, code and artwork provenance, copyright and applicable licence notices are retained.

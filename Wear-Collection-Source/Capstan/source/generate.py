@@ -271,7 +271,7 @@ assert max_err <= 0.90, f'DP perforation error exceeded bound: {max_err}'
 # Build WFF4 XML
 root = ET.Element('WatchFace', width='480', height='480')
 N(root, 'Metadata', key='CLOCK_TYPE', value='DIGITAL')
-N(root, 'Metadata', key='PREVIEW_TIME', value='10:09:38')
+N(root, 'Metadata', key='PREVIEW_TIME', value='21:05:46')
 configs = N(root, 'UserConfigurations')
 palette = N(configs, 'ColorConfiguration', id='palette', displayName='palette', defaultValue='original')
 colors = {

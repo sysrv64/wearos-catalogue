@@ -27,7 +27,7 @@ write('ax_sky',40,32,c=>{c.translate(20,16);c.save();c.translate(6,-6);c.beginPa
 write('ax_cal',32,32,c=>{c.translate(16,16);c.beginPath();c.roundRect(-13,-11,26,25,5);c.fill();c.lineWidth=3.4;for(const x of [-6,6]){c.beginPath();c.moveTo(x,-10);c.lineTo(x,-14);c.stroke()}c.globalCompositeOperation='destination-out';c.lineWidth=2.5;c.beginPath();c.moveTo(-9,-4);c.lineTo(9,-4);c.stroke();for(const x of [-6,0,6]){c.beginPath();c.arc(x,3,1.8,0,tau);c.fill()}})
 mask('ax_check',32,32,'M-11 1L-4 8L11 -8',4)
 // Exact original model fixture. All sample data is excluded from deployed runtime.
-const proof=(name,n,profile)=>{const c=createCanvas(n,n);draw(c.getContext('2d'),n,{...defaults,...profile,time:12*3600+45*60+14,date:new Date(2026,11,30)});fs.writeFileSync(path.join(dest,name+'.png'),c.toBuffer('image/png'))}
+const proof=(name,n,profile)=>{const c=createCanvas(n,n);draw(c.getContext('2d'),n,{...defaults,...profile,time:46337,date:new Date(2026,8,19)});fs.writeFileSync(path.join(dest,name+'.png'),c.toBuffer('image/png'))}
 proof('preview',480,profiles[0])
 // Flavor previews are rendered by the native editor; deprecated icon assets omitted.
 // These are reusable uncolored geometric masks, not motion frames. Native WFF

@@ -76,6 +76,6 @@ for(const h of [false,true])for(const base of [true,false]){
 make('ink_ticks_minor',c=>{for(let i=1;i<60;i++){if(i%5===0)continue;const a=i*Math.PI/30,dx=Math.sin(a),dy=-Math.cos(a);segment(c,240+226*dx,240+226*dy,240+233*dx,240+233*dy,2,W)}});
 make('ink_ticks_major',c=>{for(let i=0;i<60;i+=5){const a=i*Math.PI/30,dx=Math.sin(a),dy=-Math.cos(a);segment(c,240+220*dx,240+220*dy,240+233*dx,240+233*dy,3,W)}});
 // Picker reference is the same authored geometry/time and exactly sample-aligned.
-make('preview',c=>draw(c,480,{time:10*3600+8*60+37}),true);
+make('preview',c=>draw(c,480,{time:31230}),true);
 fs.writeFileSync(path.join(output,'layout.json'),JSON.stringify(manifest,null,2)+'\n');
 console.log('Ink:',Object.keys(manifest).length,'assets',Object.values(manifest).reduce((s,[x,y,w,h])=>s+4*w*h,0),'RGBA bytes');

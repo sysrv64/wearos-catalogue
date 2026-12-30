@@ -36,6 +36,8 @@ To rebuild the embedded glyph paths, install Python 3 and fonttools, then run np
 
 ## Credits
 
-* The rotating-scale idea originates with Google Pixel Watch Concentric. The supplied [Concentric by Luka Kilic](https://github.com/lukakilic/concentric-watch-face) was studied for dial behaviour and customization. Its XML, assets and screenshots are excluded from this package. Axial uses original Canvas code, hand-drawn icons and shared utilities from the earlier studies credited in LICENSE. This is an independent project.
+* The supplied open-source rotating-scale reference by Luka Kilic was studied for dial behaviour and customization. Its XML, assets and screenshots are excluded from this package. Axial uses original Canvas code, hand-drawn icons and shared utilities from the earlier studies credited in LICENSE. This is an independent project.
 * Axial source and original artwork are released under MIT. See LICENSE.
 * [Google Sans Flex](https://github.com/google/fonts/tree/main/ofl/googlesansflex) by The Google Sans Flex Authors is provided under SIL OFL 1.1. The typeface and extracted glyph data remain under that licence. See source/fonts/OFL.txt and source/fonts/TRADEMARKS.md.
+
+Editorial note: optional commercial product names and design-study links were removed from the published excerpt. Actual authorship, code and artwork provenance, copyright and applicable licence notices are retained.

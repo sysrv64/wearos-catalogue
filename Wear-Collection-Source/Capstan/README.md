@@ -1,7 +1,7 @@
 # Capstan
 
-An independently designed three-wheel time display inspired by the visual
-study of CMF Watch 3 Pro in `source/concept/REFERENCES.md`. The larger pale
+An independently designed three-wheel time display. The original visual
+study is summarized in `source/concept/REFERENCES.md`. The larger pale
 wheel is the hour in 24-hour format; the smaller colored wheel is the minute.
 The third wheel carries the actual local weekday and date. A traveling bead
 marks seconds along the elastic belt, passing sixty equally spaced marks.
@@ -36,7 +36,7 @@ The native port and resource generators are GPL-3.0-or-later. Retained original
 concept code and artwork are MIT, as specified in its original licence; GPL
 redistribution of this combined derivative retains that notice. Doto and
 Space Mono outline sources are SIL OFL 1.1, notices retained in `licenses/`.
-No proprietary Ndot or vendor graphics are redistributed.
+The original study reports no proprietary reference fonts or vendor graphics redistributed.
 
 Run the catalogue verification pipeline for current host results and limits. Original concept
 previews are not Galaxy Watch screenshots, and physical retesting is required.

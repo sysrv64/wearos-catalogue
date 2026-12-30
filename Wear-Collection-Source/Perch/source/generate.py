@@ -268,7 +268,7 @@ def optional_slot(scene):
  N(p,'Complication',type='EMPTY')
 
 def write_xml(out):
- r=E.Element('WatchFace',width='480',height='480');N(r,'Metadata',key='CLOCK_TYPE',value='ANALOG');N(r,'Metadata',key='PREVIEW_TIME',value='10:09:42')
+ r=E.Element('WatchFace',width='480',height='480');N(r,'Metadata',key='CLOCK_TYPE',value='ANALOG');N(r,'Metadata',key='PREVIEW_TIME',value='06:54:30')
  p=N(N(r,'UserConfigurations'),'ListConfiguration',id='palette',displayName='palette',defaultValue='sage')
  for name in NAMES:N(p,'ListOption',id=name,displayName=name)
  scene=N(r,'Scene',backgroundColor='#000000');dial(scene,False);dial(scene,True);optional_slot(scene)

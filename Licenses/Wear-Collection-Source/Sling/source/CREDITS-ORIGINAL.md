@@ -13,12 +13,13 @@ The following original attribution/reference text is retained from the source co
 
 Wear Quartet 1.0 — acknowledgements and third-party terms
 
-Daylight, Sling, Folio and Orbit are independent watch faces inspired by the
-Pixel Watch references supplied for this project and Material 3 Expressive.
-The layouts, vector symbols and implementation were created for this project.
-No Pixel Watch APK resources, Google watch-face code, photos or brand logos
-are included. Google, Google Sans, Google Sans Flex, Wear OS and Pixel Watch
-are trademarks of Google LLC. No endorsement or affiliation is implied.
+Daylight, Sling, Folio and Orbit are independent watch faces. The original
+design study used external visual references; named product citations are
+omitted from this publication. The layouts, vector symbols and implementation
+were created for this project. The original notice states that no reference
+APK resources, vendor watch-face code, photos or brand logos were included.
+Google, Google Sans, Google Sans Flex and Wear OS are trademarks of Google LLC.
+No endorsement or affiliation is implied.
 
 Fonts
 Copyright 2015 The Google Sans Flex Authors (https://github.com/googlefonts/googlesans-flex)
@@ -51,3 +52,5 @@ in the watch apps
   Prettier https://prettier.io (MIT)
 No public license is selected here for the original project code and artwork.
 The third-party licenses apply to their respective materials.
+
+Editorial note: optional commercial product names and design-study links were removed from the published excerpt. Actual authorship, code and artwork provenance, copyright and applicable licence notices are retained.

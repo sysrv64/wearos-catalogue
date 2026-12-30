@@ -45,7 +45,7 @@ const f=require("./"+requested+"/face").make();
 if(f.name!==requested) throw Error("Face name mismatch");
 const {xml}=require("./tools/xml"),{paint,png}=require("./tools/proof");
 xml(f);
-png(requested+"/res/drawable-nodpi/preview",paint(f),480);
+png(requested+"/res/drawable-nodpi/preview",paint(f,{"date": [2026, 9, 15], "data": {"HEART_RATE": 60, "STEP_COUNT": 3121, "BATTERY_PERCENT": 74, "WEATHER.TEMPERATURE": -1}}),480);
 """
 
 

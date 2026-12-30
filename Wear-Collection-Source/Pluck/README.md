@@ -59,4 +59,4 @@ and credits are retained under `source/concept/` (or the catalogue's consolidate
 license directory if notices are archived). The cached Doto outlines remain
 SIL OFL 1.1, copyright 2024 The Doto Project Authors. Original lettering
 coordinates are retained. The independent original study is inspired by
-Nothing and CMF, not affiliated; no branded or proprietary artwork is used.
+Independent design study; no branded or proprietary reference artwork is used.

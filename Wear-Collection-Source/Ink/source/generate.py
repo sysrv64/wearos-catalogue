@@ -37,7 +37,7 @@ sec='([SECOND]+[MILLISECOND]/1000)'
 phase='([MINUTE]%2)'
 w=E.Element('WatchFace',width='480',height='480')
 elem(w,'Metadata',key='CLOCK_TYPE',value='ANALOG')
-elem(w,'Metadata',key='PREVIEW_TIME',value='10:08:37')
+elem(w,'Metadata',key='PREVIEW_TIME',value='08:40:30')
 cs=elem(w,'UserConfigurations')
 p=elem(cs,'ColorConfiguration',id='palette',displayName='palette',defaultValue='original')
 for pid,label,colors in palette:elem(p,'ColorOption',id=pid,displayName=pid,colors=colors)

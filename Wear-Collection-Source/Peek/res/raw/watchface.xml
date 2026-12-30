@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <WatchFace width="480" height="480">
   <Metadata key="CLOCK_TYPE" value="DIGITAL" />
-  <Metadata key="PREVIEW_TIME" value="10:09:21" />
+  <Metadata key="PREVIEW_TIME" value="06:56:42" />
   <UserConfigurations>
     <ListConfiguration id="eyes" displayName="cfg_eyes" defaultValue="tracking">
       <ListOption id="tracking" displayName="cfg_eyes_tracking" />

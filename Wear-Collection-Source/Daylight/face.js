@@ -57,7 +57,7 @@ const sites = [
   ["Johannesburg", "Africa/Johannesburg", -26.2, 28.05],
 ];
 function make() {
-  const f = new Face("Daylight", "DIGITAL", [10, 9, 30], {
+  const f = new Face("Daylight", "DIGITAL", [14, 0, 53], {
     Apricot: ["#FFF2DC", "#FFAD7B", "#FFE6A1", "#F59A8C", "#30151B"],
     Ice: ["#E1F6FF", "#83C9FF", "#BCFFED", "#BAADFF", "#112432"],
     Blossom: ["#FFF1FB", "#FC9FC9", "#FFD1DE", "#CAA7FF", "#321529"],

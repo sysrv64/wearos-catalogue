@@ -146,5 +146,5 @@ if __name__=='__main__':
     parser=argparse.ArgumentParser();parser.add_argument('output',type=Path);a=parser.parse_args()
     a.output.mkdir(parents=True,exist_ok=True)
     images=build_images()
-    images['preview']=render_fixture(images,20,48,30).resize((480,480),Image.Resampling.LANCZOS)
+    images['preview']=render_fixture(images,19,27,12,weekday=4,date=25).resize((480,480),Image.Resampling.LANCZOS)
     for key,image in images.items():image.save(a.output/(key+'.png'),optimize=True)

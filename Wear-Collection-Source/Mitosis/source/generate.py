@@ -279,7 +279,9 @@ def begin(title,num,preview_time):
 def finish(h,m,s):
  palette_wrap();add_slots()
  normalize_tree(root);E.indent(root);E.ElementTree(root).write(DEST/'res/raw/watchface.xml',encoding='utf-8',xml_declaration=True)
- im=preview('active',h,m,s,26 if TITLE=='Vernier' else 27,7 if TITLE=='Vernier' else 1);im.resize((480,480),Image.Resampling.LANCZOS).save(DEST/'res/drawable-nodpi/preview.png')
+ im=preview('active',h,m,s,26 if TITLE=='Vernier' else 27,7 if TITLE=='Vernier' else 1)
+ if TITLE=='Mitosis':im=preview('picker',12,21,29,4,3,pulse=70)
+ im.resize((480,480),Image.Resampling.LANCZOS).save(DEST/'res/drawable-nodpi/preview.png')
  preview('ambient',h,m,s,night=True)
  # WFF ListOption.icon: show the real ambient artwork as a small selectable
  # thumbnail, since the normal interactive preview cannot render a dimmed scene.
@@ -405,7 +407,7 @@ if args.face == 'Peek':
 if args.face == 'Mitosis':
   
 # Mitosis - continuous sequence of membrane contours at one-second resolution; ambient separates cells.
- begin('Mitosis',6,'10:09:42')
+ begin('Mitosis',6,'12:21:29')
  configure([
   ('membrane','Membrane motion','living',[('living','Living membrane'),('steady','Steady membrane')]),
   ('readings','Readings','both',[('both','Date and heart rate'),('date','Date only'),('pulse','Heart rate only'),('none','No readings')]),

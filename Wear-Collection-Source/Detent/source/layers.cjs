@@ -159,7 +159,7 @@ for(let i=0;i<3;i++){
  // Keep the full-size catalogue picker preview separately. Native option
  // icons are actual small, palette-specific source renders instead of
  // decoding/exporting two redundant full-size previews.
- if(i===0)fs.writeFileSync(path.join(out,'preview.png'),cv.toBuffer('image/png'))
+ if(i===0)fs.writeFileSync(path.join(out,'preview.png'),render(48818,0,false).toBuffer('image/png'))
  const icon=createCanvas(192,192),ic=icon.getContext('2d')
  ic.imageSmoothingEnabled=true;ic.imageSmoothingQuality='high'
  ic.drawImage(cv,0,0,192,192)

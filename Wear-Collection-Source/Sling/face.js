@@ -11,7 +11,7 @@ const {
 } = require("../tools/face");
 const { angles, scale, dist, reading, freeSlot } = require("../tools/hands");
 function make() {
-  const f = new Face("Sling", "ANALOG", [10, 20, 31], {
+  const f = new Face("Sling", "ANALOG", [20, 2, 8], {
     Mint: ["#A2F5D9", "#A4C9FF", "#E0FCF5", "#233A54", "#142F28"],
     Orchid: ["#DBB7FF", "#FFC2E4", "#FBEDFF", "#522C42", "#291D38"],
     Marigold: ["#FFDF91", "#FFA18C", "#FFF0DA", "#522A1D", "#382C17"],

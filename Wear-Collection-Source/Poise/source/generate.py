@@ -179,7 +179,7 @@ def optional_provider(scene, slot_id, label, y):
 def generate():
     root=E.Element('WatchFace',width='480',height='480',clipShape='CIRCLE')
     node(root,'Metadata',key='CLOCK_TYPE',value='DIGITAL')
-    node(root,'Metadata',key='PREVIEW_TIME',value='10:48:05')
+    node(root,'Metadata',key='PREVIEW_TIME',value='21:04:24')
     cfg=node(root,'UserConfigurations')
     pal=node(cfg,'ColorConfiguration',id='palette',displayName='palette',defaultValue='original')
     pals={'original':'#F6F7F9 #FF1931 #606266 #BABEC2 #DF2638',

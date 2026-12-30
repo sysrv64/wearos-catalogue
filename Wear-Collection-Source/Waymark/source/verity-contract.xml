@@ -1,0 +1,11 @@
+<WffContract version="1">
+  <Scenario id="active" mode="ACTIVE" time="16:37:00">
+    <DeviceRender id="paired-route" reason="Native explicit companion provider binding and actual device interpolation require a confirmed device run"/>
+  </Scenario>
+  <Scenario id="midnight" mode="ACTIVE" time="23:59:00">
+    <DeviceRender id="route-midnight" reason="Validate provider validity and watch-local midnight rollover physically"/>
+  </Scenario>
+  <Scenario id="overview" mode="AMBIENT" time="16:37:00">
+    <DeviceRender id="ambient-overview" reason="Native ambient switch, foreground-only decorative pulse and OEM rendering require device verification"/>
+  </Scenario>
+</WffContract>

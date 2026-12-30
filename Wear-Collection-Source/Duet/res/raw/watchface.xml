@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <WatchFace width="480" height="480" clipShape="CIRCLE">
   <Metadata key="CLOCK_TYPE" value="DIGITAL" />
-  <Metadata key="PREVIEW_TIME" value="10:24:00" />
+  <Metadata key="PREVIEW_TIME" value="10:34:00" />
   <UserConfigurations>
     <ListConfiguration id="palette" displayName="setting_palette" defaultValue="original">
       <ListOption id="original" displayName="palette_original" />

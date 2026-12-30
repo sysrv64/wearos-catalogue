@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="aod">Always-on</string>
+  <string name="aod_essential">Essential</string>
+  <string name="aod_overview">Overview</string>
+  <string name="aod_time">Time only</string>
+  <string name="app_name">Waymark</string>
+  <string name="gradient">Background glow</string>
+  <string name="gradient_off">Off</string>
+  <string name="gradient_on">On</string>
+  <string name="leading">Leading zero</string>
+  <string name="leading_no">Hide</string>
+  <string name="leading_yes">Show</string>
+  <string name="live_waymark_route">Matched appointment walking estimate</string>
+  <string name="palette">Palette</string>
+  <string name="palette_clay">Clay</string>
+  <string name="palette_fog">Fog</string>
+  <string name="palette_iris">Iris</string>
+  <string name="palette_leaf">Leaf</string>
+  <string name="palette_solar">Solar</string>
+  <string name="palette_tide">Tide</string>
+  <string name="preset_clay">Clay</string>
+  <string name="preset_fog">Fog</string>
+  <string name="preset_iris">Iris</string>
+  <string name="preset_leaf">Leaf</string>
+  <string name="preset_solar">Solar</string>
+  <string name="preset_tide">Tide</string>
+  <string name="pulse">Pulse motion</string>
+  <string name="pulse_off">Static</string>
+  <string name="pulse_on">Decorative pulse</string>
+  <string name="slot_1">Daily calories</string>
+  <string name="slot_2">Phone battery</string>
+  <string name="slot_3">Distance or matched-route bearing</string>
+  <string name="slot_4">Active minutes</string>
+  <string name="slot_5">Floors climbed</string>
+  <string name="slot_6">Next event or sunset</string>
+  <string name="track">Departure track</string>
+  <string name="track_arc">Arc</string>
+  <string name="track_chevrons">Chevrons</string>
+  <string name="track_line">Line</string>
+</resources>

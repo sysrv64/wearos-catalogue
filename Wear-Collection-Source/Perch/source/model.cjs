@@ -18,7 +18,7 @@ const model=mod.exports
 module.exports=model
 if(require.main===module){
   const white=Array(5).fill('#ffffff')
-  const opts={time:36582,theme:0,animate:true,ambient:0}
+  const opts={time:24870,theme:0,animate:true,ambient:0}
   if(process.argv[2]==='--frame'){
     process.stdout.write(model.svg({time:+process.argv[3],theme:+process.argv[4],animate:true,ambient:+process.argv[5]},+process.argv[6]||480))
   } else {

@@ -145,7 +145,7 @@ def radius(p,prefix,n,angle):
 
 w=ET.Element('WatchFace',width='480',height='480',clipShape='CIRCLE')
 N(w,'Metadata',key='CLOCK_TYPE',value='ANALOG')
-N(w,'Metadata',key='PREVIEW_TIME',value='10:09:22')
+N(w,'Metadata',key='PREVIEW_TIME',value='20:19:47')
 cfg=N(w,'UserConfigurations')
 pal=N(cfg,'ColorConfiguration',id='palette',displayName='palette',defaultValue='original')
 for k,(_,colors) in PALETTES.items():

@@ -69,6 +69,6 @@ remain under the original MIT notice. Original native Wearhyst port code,
 layout, configuration and authored resources are GPL-3.0-or-later. The
 derived Poise Drawn font and its supplied master glyph data retain the
 original Inter Project Authors' SIL OFL 1.1 license. It is renamed and is
-not redistributed as Inter. No OnePlus stock asset or branding is included.
+not redistributed as Inter. The original study reports no reference stock asset or branding included.
 
 Run the catalogue verification pipeline for current host results and limits.

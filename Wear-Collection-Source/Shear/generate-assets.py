@@ -81,7 +81,7 @@ def generate(stage: Path, name: str) -> set[str]:
         original_root = g.ROOT
         try:
             g.ROOT = stage
-            picker = g.wrap(g.reference(asset_proof=True))
+            picker = g.wrap(g.reference(time=29986,asset_proof=True))
             g.render(picker, drawdir / "preview.png", 480, 480)
         finally:
             g.ROOT = original_root

@@ -29,7 +29,7 @@ Use Node.js 20 or newer and npm. Run in source/.
 
 The movie step also requires FFmpeg with libx264. The original drawing code and exports use the MIT licence. Shared export and player utilities are adapted from High Pass, Overlap and Lustre. The external build tools are not bundled.
 
-The visual reference was the [original OnePlus Watch](https://www.oneplus.com/oneplus-watch?from=head), especially its large outlined quarter numerals and contrasting hands. The custom glyphs and two-minute ink cycle are independent work. No vendor artwork, logos or proprietary fonts are used. This is a design prototype for a round display. No device package or on-watch battery measurements are included.
+The original visual study considered large outlined quarter numerals and contrasting hands in external watch-display references. The custom glyphs and two-minute ink cycle are independent work. No vendor artwork, logos or proprietary fonts are used. This is a design prototype for a round display. No device package or on-watch battery measurements are included.
 
 
 ## Native port attribution
@@ -40,6 +40,8 @@ Original concept archive: Ink-Concept.zip. The original MIT study and its notice
 
 ## Original credits
 
-Ink contributors. Shared player and export scaffolding from High Pass, Overlap and Lustre. Independent study inspired by the original OnePlus Watch. No fonts, brand assets or third-party artwork embedded.
+Ink contributors. Shared player and export scaffolding from High Pass, Overlap and Lustre. Independent study using external visual references. No fonts, brand assets or third-party artwork embedded.
 
-The original visual reference was [the original OnePlus Watch](https://www.oneplus.com/oneplus-watch?from=head), especially its large outlined quarter numerals and contrasting hands. The custom glyphs and two-minute ink cycle are independent work. No vendor artwork, logos or proprietary fonts are used. External build tools include [Canvas for Node](https://github.com/Brooooooklyn/canvas).
+The original visual study considered large outlined quarter numerals and contrasting hands in external watch-display references. The custom glyphs and two-minute ink cycle are independent work. No vendor artwork, logos or proprietary fonts are used. External build tools include [Canvas for Node](https://github.com/Brooooooklyn/canvas).
+
+Editorial note: optional commercial product names and design-study links were removed from the published excerpt. Actual authorship, code and artwork provenance, copyright and applicable licence notices are retained.

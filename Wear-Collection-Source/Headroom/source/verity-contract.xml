@@ -1,0 +1,80 @@
+<WffContract version="1">
+  <Scenario id="preview" mode="PREVIEW" time="metadata" date="2026-10-17" zone="UTC">
+    <Set name="BATTERY_PERCENT" type="number" value="57" />
+    <Set name="CONFIGURATION.aod_style" type="string" value="outline" />
+    <Visible id="active" select="//Group[@name='Active']" count="1" />
+    <Visible id="ambient" select="//Group[@name='Ambient']" count="0" />
+    <TextValue id="HourTens" select="//PartText[@name='HourTens']//Template" equals="0" />
+    <TextValue id="HourUnits" select="//PartText[@name='HourUnits']//Template" equals="8" />
+    <TextValue id="MinuteTens" select="//PartText[@name='MinuteTens']//Template" equals="1" />
+    <TextValue id="MinuteUnits" select="//PartText[@name='MinuteUnits']//Template" equals="7" />
+    <Visible id="outline-font" select="//PartText/Text/BitmapFont[@family='headroom_digit_l_outline']" count="0" />
+    <DeviceRender id="calendar-provider-motion" reason="Native calendar complication data, animation history and picker behavior require real Wear OS evidence" />
+  </Scenario>
+  <Scenario id="active-midnight" mode="ACTIVE" time="00:00:00" date="2026-10-17" zone="UTC">
+    <Set name="BATTERY_PERCENT" type="number" value="57" />
+    <Set name="CONFIGURATION.aod_style" type="string" value="outline" />
+    <Visible id="active" select="//Group[@name='Active']" count="1" />
+    <Visible id="ambient" select="//Group[@name='Ambient']" count="0" />
+    <TextValue id="HourTens" select="//PartText[@name='HourTens']//Template" equals="0" />
+    <TextValue id="HourUnits" select="//PartText[@name='HourUnits']//Template" equals="0" />
+    <TextValue id="MinuteTens" select="//PartText[@name='MinuteTens']//Template" equals="0" />
+    <TextValue id="MinuteUnits" select="//PartText[@name='MinuteUnits']//Template" equals="0" />
+    <Visible id="outline-font" select="//PartText/Text/BitmapFont[@family='headroom_digit_l_outline']" count="0" />
+  </Scenario>
+  <Scenario id="active-noon" mode="ACTIVE" time="12:59:59" date="2026-10-17" zone="UTC">
+    <Set name="BATTERY_PERCENT" type="number" value="57" />
+    <Set name="CONFIGURATION.aod_style" type="string" value="outline" />
+    <Visible id="active" select="//Group[@name='Active']" count="1" />
+    <Visible id="ambient" select="//Group[@name='Ambient']" count="0" />
+    <TextValue id="HourTens" select="//PartText[@name='HourTens']//Template" equals="1" />
+    <TextValue id="HourUnits" select="//PartText[@name='HourUnits']//Template" equals="2" />
+    <TextValue id="MinuteTens" select="//PartText[@name='MinuteTens']//Template" equals="5" />
+    <TextValue id="MinuteUnits" select="//PartText[@name='MinuteUnits']//Template" equals="9" />
+    <Visible id="outline-font" select="//PartText/Text/BitmapFont[@family='headroom_digit_l_outline']" count="0" />
+  </Scenario>
+  <Scenario id="active-midnight-boundary" mode="ACTIVE" time="23:59:59" date="2026-10-17" zone="UTC">
+    <Set name="BATTERY_PERCENT" type="number" value="57" />
+    <Set name="CONFIGURATION.aod_style" type="string" value="outline" />
+    <Visible id="active" select="//Group[@name='Active']" count="1" />
+    <Visible id="ambient" select="//Group[@name='Ambient']" count="0" />
+    <TextValue id="HourTens" select="//PartText[@name='HourTens']//Template" equals="2" />
+    <TextValue id="HourUnits" select="//PartText[@name='HourUnits']//Template" equals="3" />
+    <TextValue id="MinuteTens" select="//PartText[@name='MinuteTens']//Template" equals="5" />
+    <TextValue id="MinuteUnits" select="//PartText[@name='MinuteUnits']//Template" equals="9" />
+    <Visible id="outline-font" select="//PartText/Text/BitmapFont[@family='headroom_digit_l_outline']" count="0" />
+  </Scenario>
+  <Scenario id="ambient-outline" mode="AMBIENT" time="08:17:00" date="2026-10-17" zone="UTC">
+    <Set name="BATTERY_PERCENT" type="number" value="57" />
+    <Set name="CONFIGURATION.aod_style" type="string" value="outline" />
+    <Visible id="active" select="//Group[@name='Active']" count="0" />
+    <Visible id="ambient" select="//Group[@name='Ambient']" count="1" />
+    <TextValue id="HourTens" select="//PartText[@name='HourTens']//Template" equals="0" />
+    <TextValue id="HourUnits" select="//PartText[@name='HourUnits']//Template" equals="8" />
+    <TextValue id="MinuteTens" select="//PartText[@name='MinuteTens']//Template" equals="1" />
+    <TextValue id="MinuteUnits" select="//PartText[@name='MinuteUnits']//Template" equals="7" />
+    <Visible id="outline-font" select="//PartText/Text/BitmapFont[@family='headroom_digit_l_outline']" count="2" />
+  </Scenario>
+  <Scenario id="ambient-original" mode="AMBIENT" time="08:17:00" date="2026-10-17" zone="UTC">
+    <Set name="BATTERY_PERCENT" type="number" value="57" />
+    <Set name="CONFIGURATION.aod_style" type="string" value="original" />
+    <Visible id="active" select="//Group[@name='Active']" count="0" />
+    <Visible id="ambient" select="//Group[@name='Ambient']" count="1" />
+    <TextValue id="HourTens" select="//PartText[@name='HourTens']//Template" equals="0" />
+    <TextValue id="HourUnits" select="//PartText[@name='HourUnits']//Template" equals="8" />
+    <TextValue id="MinuteTens" select="//PartText[@name='MinuteTens']//Template" equals="1" />
+    <TextValue id="MinuteUnits" select="//PartText[@name='MinuteUnits']//Template" equals="7" />
+    <Visible id="outline-font" select="//PartText/Text/BitmapFont[@family='headroom_digit_l_outline']" count="0" />
+  </Scenario>
+  <Scenario id="ambient-dense" mode="AMBIENT" time="08:58:00" date="2026-10-17" zone="UTC">
+    <Set name="BATTERY_PERCENT" type="number" value="57" />
+    <Set name="CONFIGURATION.aod_style" type="string" value="outline" />
+    <Visible id="active" select="//Group[@name='Active']" count="0" />
+    <Visible id="ambient" select="//Group[@name='Ambient']" count="1" />
+    <TextValue id="HourTens" select="//PartText[@name='HourTens']//Template" equals="0" />
+    <TextValue id="HourUnits" select="//PartText[@name='HourUnits']//Template" equals="8" />
+    <TextValue id="MinuteTens" select="//PartText[@name='MinuteTens']//Template" equals="5" />
+    <TextValue id="MinuteUnits" select="//PartText[@name='MinuteUnits']//Template" equals="8" />
+    <Visible id="outline-font" select="//PartText/Text/BitmapFont[@family='headroom_digit_l_outline']" count="2" />
+  </Scenario>
+</WffContract>

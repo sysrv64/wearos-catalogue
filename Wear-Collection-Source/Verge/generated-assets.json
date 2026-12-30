@@ -5,8 +5,8 @@
       "path": "res/drawable-nodpi/preview.png",
       "width": 480,
       "height": 480,
-      "rgba_sha256": "bcdcb7ebc86b548a80f82cb6dd73db7fa513f846cf83d6a48ba8119fb0f3ad5f",
-      "original_bytes": 181085
+      "rgba_sha256": "6d11aae2c83dd4e85f07b103d43d9c8151810b551dc5172ccc69444312710ad4",
+      "original_bytes": 181007
     },
     {
       "path": "res/drawable-nodpi/verge_ambient_ring.png",
@@ -1685,7 +1685,7 @@
   "source_outputs": [
     {
       "path": "res/raw/watchface.xml",
-      "sha256": "5c0d1e00ba18bf1fb1884c59ef11455364110d59d173faa01fc199b5149aea2b"
+      "sha256": "def8c24c233977d97e7b293372629a4e1562686043c17589d3cee21698eda067"
     },
     {
       "path": "source/verity-contract.xml",

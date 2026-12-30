@@ -99,6 +99,13 @@
       "scene_nodes": 6948,
       "max_expression_bytes": 574
     },
+    "headroom": {
+      "hot_expressions": 0,
+      "hot_source_reads": 0,
+      "worst_expanded_hot_reads": 0,
+      "scene_nodes": 1153,
+      "max_expression_bytes": 2116
+    },
     "high-pass": {
       "hot_expressions": 246,
       "hot_source_reads": 7,
@@ -280,6 +287,13 @@
       "worst_expanded_hot_reads": 0,
       "scene_nodes": 20080,
       "max_expression_bytes": 139
+    },
+    "waymark": {
+      "hot_expressions": 0,
+      "hot_source_reads": 0,
+      "worst_expanded_hot_reads": 0,
+      "scene_nodes": 3218,
+      "max_expression_bytes": 2561
     }
   }
 }

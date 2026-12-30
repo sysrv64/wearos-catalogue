@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <WatchFace width="480" height="480">
   <Metadata key="CLOCK_TYPE" value="DIGITAL" />
-  <Metadata key="PREVIEW_TIME" value="10:09:42" />
+  <Metadata key="PREVIEW_TIME" value="12:21:29" />
   <UserConfigurations>
     <ListConfiguration id="membrane" displayName="cfg_membrane" defaultValue="living">
       <ListOption id="living" displayName="cfg_membrane_living" />

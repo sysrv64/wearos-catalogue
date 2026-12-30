@@ -279,7 +279,9 @@ def begin(title,num,preview_time):
 def finish(h,m,s):
  palette_wrap();add_slots()
  normalize_tree(root);E.indent(root);E.ElementTree(root).write(DEST/'res/raw/watchface.xml',encoding='utf-8',xml_declaration=True)
- im=preview('active',h,m,s,26 if TITLE=='Vernier' else 27,7 if TITLE=='Vernier' else 1);im.resize((480,480),Image.Resampling.LANCZOS).save(DEST/'res/drawable-nodpi/preview.png')
+ im=preview('active',h,m,s,26 if TITLE=='Vernier' else 27,7 if TITLE=='Vernier' else 1)
+ if TITLE=='Vernier':im=preview('picker',9,2,0,16,1,pulse=61)
+ im.resize((480,480),Image.Resampling.LANCZOS).save(DEST/'res/drawable-nodpi/preview.png')
  preview('ambient',h,m,s,night=True)
  # WFF ListOption.icon: show the real ambient artwork as a small selectable
  # thumbnail, since the normal interactive preview cannot render a dimmed scene.
@@ -297,7 +299,7 @@ def finish(h,m,s):
  print(TITLE,'ready',flush=True)
 if args.face == 'Vernier':
  # Vernier - original relative major tick phases and original minute labels.
- begin('Vernier',4,'10:20:00')
+ begin('Vernier',4,'09:02:00')
  configure([
   ('scale','Minute scale','full',[('full','Numbered'),('ticks','Ticks only')]),
   ('calendar','Calendar','show',[('show','Show weekday and date'),('hide','Hide calendar')]),

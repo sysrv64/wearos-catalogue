@@ -8,7 +8,7 @@ from xml.etree import ElementTree as E
 SETTING_TYPES = {"ColorConfiguration", "ListConfiguration", "BooleanConfiguration"}
 
 
-def validate_flavors(root: E.Element, info: E.Element, metadata: dict | None) -> None:
+def validate_flavors(root: E.Element, info: E.Element, metadata: dict | None, labels: dict[str, str] | None = None) -> None:
     user = root.find("UserConfigurations")
     if user is None:
         raise ValueError("Missing UserConfigurations")
@@ -44,8 +44,11 @@ def validate_flavors(root: E.Element, info: E.Element, metadata: dict | None) ->
         if flavor.tag != "Flavor" or not ident or ident in ids or entry.get("id") != ident:
             raise ValueError("Invalid, duplicate or mismatched Flavor ID")
         ids.add(ident)
-        if not flavor.get("displayName") or not entry.get("label"):
-            raise ValueError("Flavor label missing")
+        native_label = flavor.get("displayName")
+        published_label = entry.get("label")
+        resolved_label = (labels or {}).get((native_label or "").removeprefix("@string/"))
+        if not native_label or not published_label or published_label not in (native_label, resolved_label):
+            raise ValueError("Flavor label missing or inconsistent")
         configurations = {}
         for binding in flavor:
             # This catalogue currently supports preset setting bindings. Provider

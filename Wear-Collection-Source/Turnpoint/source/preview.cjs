@@ -29,7 +29,7 @@ const neutralSource=src
  .replace("i / 30 <= progress ? accent : muted","n !== '--' && i / 30 <= progress ? accent : muted")
  .replace("d += circle(...pos(a, 32), 6.8, 'black') + circle(...pos(a, 32), 4.8, accent)","if (n !== '--') d += circle(...pos(a, 32), 6.8, 'black') + circle(...pos(a, 32), 4.8, accent)")
 if(process.argv.includes('--picker-only')){
- render('active',{time:36570,charge:84},model(neutralSource));process.exit(0)
+ render('active',{time:34424,charge:96},model(neutralSource));process.exit(0)
 }
 for(const [n,o] of Object.entries(fixtures))render(n,o)
 // Missing HR represented honestly; no progress gauge is fabricated.

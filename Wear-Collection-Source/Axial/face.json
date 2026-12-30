@@ -1556,7 +1556,6 @@
     "validation": "WFF structure and source tests; watch renderer and frame rate require hardware verification."
   },
   "references": [
-    "https://github.com/lukakilic/concentric-watch-face",
     "https://github.com/google/fonts/tree/main/ofl/googlesansflex",
     "https://developer.android.com/reference/wear-os/wff/user-configuration/flavor"
   ]

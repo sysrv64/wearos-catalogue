@@ -53,7 +53,7 @@ shutil.copyfile(P/'source/icons/data_generic.png',D/'data_generic.png')
 # XML
 root=ET.Element('WatchFace',width='480',height='480')
 def el(p,tag,**kw): return ET.SubElement(p,tag,{k:str(v) for k,v in kw.items()})
-el(root,'Metadata',key='CLOCK_TYPE',value='DIGITAL');el(root,'Metadata',key='PREVIEW_TIME',value='09:59:58')
+el(root,'Metadata',key='CLOCK_TYPE',value='DIGITAL');el(root,'Metadata',key='PREVIEW_TIME',value='20:40:10')
 uc=el(root,'UserConfigurations')
 def choice(k,default,options):
  c=el(uc,'ListConfiguration',id=k,displayName=k,defaultValue=default)
@@ -210,7 +210,7 @@ def preview(h,m,s,amb=False,mode24=True,color='original',density='full',tracer=T
  return im
 for h,m,s in [(9,59,58),(10,0,1),(0,0,0),(8,58,37),(11,11,15),(12,0,0),(23,59,59),(10,9,37)]:
  for amb in (False,True):preview(h,m,s,amb).save(P/'previews'/f'{h:02d}{m:02d}_{s:02d}_{"aod" if amb else "active"}.png')
-preview(9,59,58).save(P/'previews/active.png');preview(10,0,6,True).save(P/'previews/ambient.png');preview(9,59,58).save(D/'preview.png')
+preview(9,59,58).save(P/'previews/active.png');preview(10,0,6,True).save(P/'previews/ambient.png');preview(20,40,10).save(D/'preview.png')
 preview(23,59,59,False,False).save(P/'previews/1159_12h.png')
 
 preview(9,59,58,color='ice',density='quiet',tracer=False,motion=False).save(P/'previews/custom_ice_quiet.png')

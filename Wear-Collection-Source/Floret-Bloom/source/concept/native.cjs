@@ -73,7 +73,7 @@ for(let n=1;n<=12;n++){
 fs.writeFileSync(path.join(stage,'model.json'),JSON.stringify({steps:STEPS,samples:SAMPLES,profiles}))
 // These are original-concept proofs, not a fake watch runtime screenshot.
 for(const [name,time,ambient,palette] of [
- ['active',10*3600+9*60+22.5,false,0],['ambient',10*3600+9*60+22.5,true,0],
+ ['active',73187,false,0],['ambient',10*3600+9*60+22.5,true,0],
  ['five',5*3600+34*60+21,false,1],['seven',7*3600+45*60+12,false,2],
  ['hour_edge',6*3600+.5,false,0],['noon_reset',12*3600+1.0,false,0],
  ['one_reset',1*3600+.5,false,0]

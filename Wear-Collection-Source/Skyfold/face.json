@@ -5,7 +5,7 @@
   "kind": "watchface",
   "summary": "A physical split-flap clock suspended above live weather and a layered mountain panorama.",
   "idea": "Give the landscape its own split flap. Switch to a three-hour outlook without losing time.",
-  "description": "Native WFF4 flip clock derived from the approved HTC Sense-inspired Skyfold concept. Original C++ volume art and mountains, real Wear OS weather and optional native complication; no HTC artwork.",
+  "description": "Native WFF4 flip clock derived from the approved Skyfold concept. Original C++ volume art and mountains, real Wear OS weather and optional native complication.",
   "how_to_read": "Hours left, minutes right; date above. The lower panel displays the real temperature, weather condition, and CURRENT or IN 3 HRS.",
   "motion": "Original 640 ms cosine flip, 85 ms delayed hour, cloud drift, rain streaks and a reduced-motion option. Forecast is selected through the native editor, not simulated tap state.",
   "aod": "Original outlined cards, pale digits, single ridge and outlined weather symbols; static current weather with no forecast or provider slot.",

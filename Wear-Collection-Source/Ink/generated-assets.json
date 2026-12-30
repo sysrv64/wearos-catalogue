@@ -8705,13 +8705,13 @@
       "path": "res/drawable-nodpi/preview.png",
       "width": 480,
       "height": 480,
-      "rgba_sha256": "87ea731b7dec4a769c2948bc05964b94b36010e8ad502935067771fb961327e1"
+      "rgba_sha256": "d20a85bd8946afd8678a728029506a2174a795a82d6c9ad7569d4e7fbdf5ef7a"
     }
   ],
   "source_outputs": [
     {
       "path": "res/raw/watchface.xml",
-      "sha256": "1e128aa91e007b4d7bac75e5932fddc933ccb3b21082a2fe0b4b57cce9a0e755"
+      "sha256": "f9a981532b353534dbefb8171c293fe3132929d154712a1b79fd555407122d4a"
     },
     {
       "path": "source/verity-contract.xml",

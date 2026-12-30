@@ -1,6 +1,6 @@
 # Wear OS Catalogue
 
-An independent, open-source collection of 40 original Wear OS watch faces,
+An independent, open-source collection of 42 original Wear OS watch faces,
 designed by **kerneldroid (sysrv64)** and contributors. Explore expressive,
 minimal, scientific, nature-inspired and classic dials with AOD, palettes,
 native motion and customizable data where the design allows.
@@ -14,10 +14,10 @@ option to download a preview artifact only.
 
 ## Compatibility
 
-- Resource-only Watch Face Format (WFF); all 40 faces validate for WFF4 and WFF5. Axial is authored in WFF2.
+- Resource-only Watch Face Format (WFF); all 42 faces validate for WFF4 and WFF5. Axial is authored in WFF2.
 - Target-specific WFF2/3 variants where verified. Incompatible faces are not
   silently forced onto older watches.
-- 445 palette choices, 31 native RGB-configurable faces and 68 optional data
+- 467 palette choices, 33 native RGB-configurable faces and 80 optional data
   slots. Some authored artwork palettes cannot be arbitrarily recolored.
 
 Use **Wearhyst**, the separate Android manager and toolkit, to browse, customize,

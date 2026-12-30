@@ -449,7 +449,7 @@ def emit_xml(out):
  global GROUP_COUNT
  GROUP_COUNT=0
  w=ET.Element('WatchFace',width='480',height='480')
- N(w,'Metadata',key='CLOCK_TYPE',value='ANALOG');N(w,'Metadata',key='PREVIEW_TIME',value='10:09:34')
+ N(w,'Metadata',key='CLOCK_TYPE',value='ANALOG');N(w,'Metadata',key='PREVIEW_TIME',value='16:40:18')
  c=N(w,'UserConfigurations');c=N(c,'ColorConfiguration',id='palette',displayName='palette',defaultValue='glacier')
  for palette in PALS:N(c,'ColorOption',id=palette[0],displayName=palette[0],colors=' '.join(colors(palette)[:5]))
  scene=N(w,'Scene',backgroundColor='#000000');chapter(mode(scene,'Active',False),False);chapter(mode(scene,'Ambient',True),True);provider(scene)
@@ -493,7 +493,7 @@ def gen_assets(out):
     if body:raster('<g transform="translate(20 24) scale(1.34)">'+body+'</g>',40,48,d/f'wx_{name}_{i}.png',tmp)
   # Picker matches the approved original concept fixture. It is not live data
   # and is not part of the runtime dial.
-  svg=tmp/'picker.svg';svg.write_text(original_svg({},480))
+  svg=tmp/'picker.svg';svg.write_text(original_svg(dict(time=60018,day=11,weekday=2,temperature=19,low=14,high=25),480))
   subprocess.run(['inkscape',str(svg),f'--export-filename={d/"preview.png"}'],check=True,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
 def main():
  a=argparse.ArgumentParser();a.add_argument('--out',type=Path,default=ROOT);a.add_argument('--assets',action='store_true');a.add_argument('--xml',action='store_true');args=a.parse_args()

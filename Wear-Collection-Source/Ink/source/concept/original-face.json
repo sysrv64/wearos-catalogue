@@ -10,7 +10,12 @@
   "preview_time": "10:08:36.95",
   "demonstration": "120 seconds compressed to 15 seconds, 1080 square, 60 fps.",
   "source": "../source/studio.cjs",
-  "files": ["Ink-Active.png", "Ink-AOD.png", "Ink.mp4", "Ink.html"],
+  "files": [
+    "Ink-Active.png",
+    "Ink-AOD.png",
+    "Ink.mp4",
+    "Ink.html"
+  ],
   "license": "MIT",
-  "credits": "Ink contributors. Shared player and export scaffolding from High Pass, Overlap and Lustre. Independent study inspired by the original OnePlus Watch. No fonts, brand assets or third-party artwork embedded."
+  "credits": "Ink contributors. Shared player and export scaffolding from High Pass, Overlap and Lustre. Independent study using external visual references. No fonts, brand assets or third-party artwork embedded."
 }

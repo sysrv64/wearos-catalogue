@@ -10,7 +10,7 @@
     "London"
   ],
   "assumptions": "Local and remote 08:00–20:00 wall-clock windows. Offsets are refreshed while running; future daylight-saving transitions cannot be predicted by resource-only WFF. The countdown is an estimate until the offset changes.",
-  "preview_time": "2026-12-29T10:09:16+05:00",
+  "preview_time": "2026-08-14T18:36:22+05:00",
   "source": "../source/studio.cjs",
   "player": "Overlap.html",
   "schema_version": 1,

@@ -41,7 +41,7 @@ const slotRows=Array.from({length:720},(_,m)=>arrange(m*60))
 fs.writeFileSync(path.join(out,'slots.json'),JSON.stringify(slotRows))
 const clamp=x=>Math.min(1,Math.max(0,x)), ramp=(s,a,b)=>{let x=clamp((s-a)/(b-a));return x*x*(3-2*x)}
 function tint(name,col){let b=C(tiles[name].width,tiles[name].height),c=b.getContext('2d');c.drawImage(tiles[name],0,0);c.globalCompositeOperation='source-in';c.fillStyle=col;c.fillRect(0,0,b.width,b.height);return b}
-function render(time,aod,filename){
+function render(time,aod,filename,weekday=3,date=29){
  if(aod)time=60*Math.floor(time/60)
  let s=sweep(time);s.time=time
  const im=C(480,480),c=im.getContext('2d')
@@ -67,7 +67,7 @@ function render(time,aod,filename){
  if(!aod)img('verge_label_haze',140,12)
  const hh=Math.floor(time/3600)%24, mm=s.base,col=aod?'#a3b0c9':'#f7fbff'
  img('verge_pair_'+hh,177,86,64,40,col);img('verge_colon',232,86,16,40,col);img('verge_pair_'+mm,239,86,64,40,col)
- if(!aod){img('verge_week_3',192,131,54,22,'#acccff');img('verge_day_29',246,131,42,22,'#acccff')}
+ if(!aod){img('verge_week_'+weekday,192,131,54,22,'#acccff');img('verge_day_'+date,246,131,42,22,'#acccff')}
  }else{
  let delta=24*(60-s.sec)/60
  img('verge_counter_haze',155,250)
@@ -86,4 +86,4 @@ function render(time,aod,filename){
 render(10*3600+8*60+31.6,false,'active')
 render(10*3600+8*60,true,'ambient')
 render(10*3600+8*60+59.95,false,'meeting')
-fs.copyFileSync(path.join(P,'active.png'),path.join(D,'preview.png'))
+render(39887,false,'picker',1,13);fs.copyFileSync(path.join(P,'picker.png'),path.join(D,'preview.png'))

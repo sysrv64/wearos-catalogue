@@ -13,7 +13,7 @@ S=P/'res/raw/watchface.xml'
 def node(parent,tag,**attrs):return ET.SubElement(parent,tag,{k:str(v) for k,v in attrs.items()})
 w=ET.Element('WatchFace',width='480',height='480')
 node(w,'Metadata',key='CLOCK_TYPE',value='DIGITAL' if ghost else 'ANALOG')
-node(w,'Metadata',key='PREVIEW_TIME',value='10:08:00' if ghost else '10:10:03')
+node(w,'Metadata',key='PREVIEW_TIME',value='10:08:00' if ghost else '09:52:06')
 config=node(w,'UserConfigurations')
 if not ghost:
  c=node(config,'ListConfiguration',id='palette',displayName='palette',defaultValue='dark')
@@ -214,7 +214,7 @@ if '--reuse-materials' not in sys.argv:
  materials.icons(D)
 from PIL import ImageOps
 N=960; K=N/480
-def render(h,m,s=0,day=362,aod=False,palette='dark',solar_h=None,solar_m=None,orientation='south',seconds=True,readouts=True,solar_city=None):
+def render(h,m,s=0,day=362,aod=False,palette='dark',solar_h=None,solar_m=None,orientation='south',seconds=True,readouts=True,solar_city=None,calendar_label=('MON','28')):
  el,az,sunset=materials.solar(h if solar_h is None else solar_h,m if solar_m is None else solar_m,day)
  az=(az+(180 if orientation=='south' else 0))%360
  im=Image.new('RGBA',(N,N),(0,0,0,255))
@@ -245,7 +245,7 @@ def render(h,m,s=0,day=362,aod=False,palette='dark',solar_h=None,solar_m=None,or
   if not aod and el>0:
    sh=min(32,height/math.tan(math.radians(max(3,min(89,el)))))
    layer(name+'_shadow_'+variant,ang,-sh*math.sin(math.radians(az)),sh*math.cos(math.radians(az)))
- for center,x,label,value in [(270,148,'SUN',f'{round(el)}°'),(90,334,'MON','28')]:
+ for center,x,label,value in [(270,148,'SUN',f'{round(el)}°'),(90,334,*calendar_label)]:
   if center==270 and not readouts:continue
   shift=64 if abs(ha-center)<22 or abs(ma-center)<22 else 0
   if center==270:icon('sun_elevation',124,199-shift,42,36,ac)
@@ -270,7 +270,7 @@ for name,h,m,s,aod,pal,sh in [('active',10,10,3,False,'dark',None),('ambient',10
  if name=='active':
   # The picker models automatic location in the original reference city;
   # the runtime labels whichever city is actually selected.
-  render(h,m,s,aod=aod,palette=pal,solar_h=sh,solar_city='ALA').resize((480,480),Image.Resampling.LANCZOS).save(D/'preview.png')
+  render(9,52,6,day=10,aod=aod,palette=pal,solar_city='ALA',calendar_label=('SAT','10')).resize((480,480),Image.Resampling.LANCZOS).save(D/'preview.png')
 
 for name,opts in [('north-top',{'orientation':'north'}),('no-seconds',{'seconds':False}),('minimal-readouts',{'readouts':False}),('minimal-aod',{'readouts':False,'aod':True})]:
  im=render(10,10,3,**opts);im.save(P/'previews'/f'{name}-960.png');im.resize((480,480),Image.Resampling.LANCZOS).save(P/'previews'/f'{name}.png')

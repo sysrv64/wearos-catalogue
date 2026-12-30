@@ -1,0 +1,413 @@
+{
+  "schema": 1,
+  "files": [
+    {
+      "path": "res/drawable-nodpi/hr_agenda.png",
+      "original_bytes": 2571,
+      "width": 480,
+      "height": 111,
+      "rgba_sha256": "e5d8e80d122daea96fb15015314ccd478cc16896e8e3b7ba61748f8717df4a1d"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_agenda_outline.png",
+      "original_bytes": 3205,
+      "width": 480,
+      "height": 111,
+      "rgba_sha256": "8ecf86f2b3dc2fa022d4d7db583340da9bcea3f6175dd0c7716f9c41cb1279e3"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_detail.png",
+      "original_bytes": 2183,
+      "width": 480,
+      "height": 107,
+      "rgba_sha256": "e5d5b8f8cb955d4ef59fc92bea2dd7c5786556114c0e37a9bfa888a8575ad422"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_digit_l0.png",
+      "original_bytes": 2097,
+      "width": 81,
+      "height": 108,
+      "rgba_sha256": "e239775cd7fb7c0cc6ac407e8c6cb230cf1a2894940ed710d54ada268b77d6a0"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_digit_l0_outline.png",
+      "original_bytes": 2921,
+      "width": 81,
+      "height": 108,
+      "rgba_sha256": "909ddcb3f5d8a9cf3675e61d93af204c7f6493cb1aa0eeb9ea41b6b2640f635b"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_digit_l1.png",
+      "original_bytes": 934,
+      "width": 81,
+      "height": 108,
+      "rgba_sha256": "359da7a217a1dd03d3a0eaa45d89eb6cd301e0123b3df88246a3b43658667572"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_digit_l1_outline.png",
+      "original_bytes": 1180,
+      "width": 81,
+      "height": 108,
+      "rgba_sha256": "3376e4bea2be918d4352a502c798d3d91f542da09ed73032bc0890e5f7ba951e"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_digit_l2.png",
+      "original_bytes": 1675,
+      "width": 81,
+      "height": 108,
+      "rgba_sha256": "b64045043688543f58d43a4e570cae3847af80322b6d55aaa3b5472b9e094cab"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_digit_l2_outline.png",
+      "original_bytes": 2446,
+      "width": 81,
+      "height": 108,
+      "rgba_sha256": "399064a87e3354d385acf97ae07ac4a24f8d45a23942c31effa1959bf0cf9e61"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_digit_l3.png",
+      "original_bytes": 2064,
+      "width": 81,
+      "height": 108,
+      "rgba_sha256": "da3346f6f3f8ef6339bd5dfc9c7003b38e8bbb278fc3e5a1089f62bce35c3512"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_digit_l3_outline.png",
+      "original_bytes": 3056,
+      "width": 81,
+      "height": 108,
+      "rgba_sha256": "94bdd6378375c539294f4448a1ae046ac9d2b29207dabc208b21fab5ba437f81"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_digit_l4.png",
+      "original_bytes": 977,
+      "width": 81,
+      "height": 108,
+      "rgba_sha256": "4ff1054b4c1c25f08ea963ae93621d5e4a3a719c66fde52fb4fc2a4b0f20ce81"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_digit_l4_outline.png",
+      "original_bytes": 1734,
+      "width": 81,
+      "height": 108,
+      "rgba_sha256": "f363c711387f1aae2c0679a72118ae29ff716c328626d976794078ddb2fcd154"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_digit_l5.png",
+      "original_bytes": 1860,
+      "width": 81,
+      "height": 108,
+      "rgba_sha256": "6bee7059241ea5e8893ef5be71600f839aeb83f56902e2b528ae5822aaca92b7"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_digit_l5_outline.png",
+      "original_bytes": 2723,
+      "width": 81,
+      "height": 108,
+      "rgba_sha256": "804aab7fad6f1d59cdb2679b55c9d2bc0331ebbea2c32552cb2ea8fdf0014069"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_digit_l6.png",
+      "original_bytes": 2015,
+      "width": 81,
+      "height": 108,
+      "rgba_sha256": "3d435b2be64fb1394de5bc0b07683f5693c583c037935a47dfb32c12250474df"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_digit_l6_outline.png",
+      "original_bytes": 2805,
+      "width": 81,
+      "height": 108,
+      "rgba_sha256": "0f48f5434702714fc4068e5976b82df2a94af69ef16a18b0561db519e329a9b2"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_digit_l7.png",
+      "original_bytes": 1293,
+      "width": 81,
+      "height": 108,
+      "rgba_sha256": "bd97241484f2add5c33d88d54e09a7d1f6d5b16acb83a0151ce97717945b0f27"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_digit_l7_outline.png",
+      "original_bytes": 1785,
+      "width": 81,
+      "height": 108,
+      "rgba_sha256": "81c0c3c6defed99a5850e21981b1bb8cc28c740761240067ca0ca9d613640336"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_digit_l8.png",
+      "original_bytes": 2337,
+      "width": 81,
+      "height": 108,
+      "rgba_sha256": "accdcca031811d166ad3eed350f3b29712f3dace8f51ad1771955c173de6cb68"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_digit_l8_outline.png",
+      "original_bytes": 3473,
+      "width": 81,
+      "height": 108,
+      "rgba_sha256": "8a6490d0053b2d97026743137faee7c86679285febad909325ff0e31d8493b4b"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_digit_l9.png",
+      "original_bytes": 2046,
+      "width": 81,
+      "height": 108,
+      "rgba_sha256": "6b80341729e2ce7b8458d486cc29a179153891f47eab19e140cfbb939e0fcf93"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_digit_l9_outline.png",
+      "original_bytes": 2819,
+      "width": 81,
+      "height": 108,
+      "rgba_sha256": "483a9dcf9697e9caa10abefa289af726a543ca5555311da92e8fa3afde904c3f"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_digit_r0.png",
+      "original_bytes": 2097,
+      "width": 81,
+      "height": 108,
+      "rgba_sha256": "e239775cd7fb7c0cc6ac407e8c6cb230cf1a2894940ed710d54ada268b77d6a0"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_digit_r0_outline.png",
+      "original_bytes": 2921,
+      "width": 81,
+      "height": 108,
+      "rgba_sha256": "909ddcb3f5d8a9cf3675e61d93af204c7f6493cb1aa0eeb9ea41b6b2640f635b"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_digit_r1.png",
+      "original_bytes": 941,
+      "width": 81,
+      "height": 108,
+      "rgba_sha256": "c025999111584e3e4e3d5727b5cb2a70a2ce711470f5726872b6d8c1a3178198"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_digit_r1_outline.png",
+      "original_bytes": 1179,
+      "width": 81,
+      "height": 108,
+      "rgba_sha256": "377bfeb3183fb70fa297afa0b7b125e0df6e0825efff0cd1caacf328e844c155"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_digit_r2.png",
+      "original_bytes": 1675,
+      "width": 81,
+      "height": 108,
+      "rgba_sha256": "b64045043688543f58d43a4e570cae3847af80322b6d55aaa3b5472b9e094cab"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_digit_r2_outline.png",
+      "original_bytes": 2446,
+      "width": 81,
+      "height": 108,
+      "rgba_sha256": "399064a87e3354d385acf97ae07ac4a24f8d45a23942c31effa1959bf0cf9e61"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_digit_r3.png",
+      "original_bytes": 2064,
+      "width": 81,
+      "height": 108,
+      "rgba_sha256": "da3346f6f3f8ef6339bd5dfc9c7003b38e8bbb278fc3e5a1089f62bce35c3512"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_digit_r3_outline.png",
+      "original_bytes": 3056,
+      "width": 81,
+      "height": 108,
+      "rgba_sha256": "94bdd6378375c539294f4448a1ae046ac9d2b29207dabc208b21fab5ba437f81"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_digit_r4.png",
+      "original_bytes": 977,
+      "width": 81,
+      "height": 108,
+      "rgba_sha256": "4ff1054b4c1c25f08ea963ae93621d5e4a3a719c66fde52fb4fc2a4b0f20ce81"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_digit_r4_outline.png",
+      "original_bytes": 1734,
+      "width": 81,
+      "height": 108,
+      "rgba_sha256": "f363c711387f1aae2c0679a72118ae29ff716c328626d976794078ddb2fcd154"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_digit_r5.png",
+      "original_bytes": 1860,
+      "width": 81,
+      "height": 108,
+      "rgba_sha256": "6bee7059241ea5e8893ef5be71600f839aeb83f56902e2b528ae5822aaca92b7"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_digit_r5_outline.png",
+      "original_bytes": 2723,
+      "width": 81,
+      "height": 108,
+      "rgba_sha256": "804aab7fad6f1d59cdb2679b55c9d2bc0331ebbea2c32552cb2ea8fdf0014069"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_digit_r6.png",
+      "original_bytes": 2015,
+      "width": 81,
+      "height": 108,
+      "rgba_sha256": "3d435b2be64fb1394de5bc0b07683f5693c583c037935a47dfb32c12250474df"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_digit_r6_outline.png",
+      "original_bytes": 2805,
+      "width": 81,
+      "height": 108,
+      "rgba_sha256": "0f48f5434702714fc4068e5976b82df2a94af69ef16a18b0561db519e329a9b2"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_digit_r7.png",
+      "original_bytes": 1293,
+      "width": 81,
+      "height": 108,
+      "rgba_sha256": "bd97241484f2add5c33d88d54e09a7d1f6d5b16acb83a0151ce97717945b0f27"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_digit_r7_outline.png",
+      "original_bytes": 1785,
+      "width": 81,
+      "height": 108,
+      "rgba_sha256": "81c0c3c6defed99a5850e21981b1bb8cc28c740761240067ca0ca9d613640336"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_digit_r8.png",
+      "original_bytes": 2337,
+      "width": 81,
+      "height": 108,
+      "rgba_sha256": "accdcca031811d166ad3eed350f3b29712f3dace8f51ad1771955c173de6cb68"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_digit_r8_outline.png",
+      "original_bytes": 3473,
+      "width": 81,
+      "height": 108,
+      "rgba_sha256": "8a6490d0053b2d97026743137faee7c86679285febad909325ff0e31d8493b4b"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_digit_r9.png",
+      "original_bytes": 2046,
+      "width": 81,
+      "height": 108,
+      "rgba_sha256": "6b80341729e2ce7b8458d486cc29a179153891f47eab19e140cfbb939e0fcf93"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_digit_r9_outline.png",
+      "original_bytes": 2819,
+      "width": 81,
+      "height": 108,
+      "rgba_sha256": "483a9dcf9697e9caa10abefa289af726a543ca5555311da92e8fa3afde904c3f"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_head.png",
+      "original_bytes": 5100,
+      "width": 480,
+      "height": 244,
+      "rgba_sha256": "9ed4d70e6c267f0d6fcf1fe7300014d3aceeb3a70609baa72e658594850465f2"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_icon_cal.png",
+      "original_bytes": 388,
+      "width": 38,
+      "height": 38,
+      "rgba_sha256": "f9640dea694c9bb1cc6caef1df1bf2cb388941b433b9caa7cb325c1f7af53d96"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_icon_heart.png",
+      "original_bytes": 547,
+      "width": 38,
+      "height": 38,
+      "rgba_sha256": "b94881890a77c17298ef63dc9b559f68f92ff81be39176ed01f574cf9a7ff62f"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_icon_moon.png",
+      "original_bytes": 616,
+      "width": 38,
+      "height": 38,
+      "rgba_sha256": "e1681807fc6d7b65e06956f590325a0fe2115137008e120f67a2732dc480143d"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_icon_sky.png",
+      "original_bytes": 687,
+      "width": 38,
+      "height": 38,
+      "rgba_sha256": "e364a0964d523fd3d5164f77efd1ce17c10828aa6eaffefd9b2e0561002ab542"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_icon_steps.png",
+      "original_bytes": 635,
+      "width": 38,
+      "height": 38,
+      "rgba_sha256": "cd9bd7ee7de4b5525318226522990b95108b1ffd3fbadd783067efcb809d5c67"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_icon_therm.png",
+      "original_bytes": 450,
+      "width": 38,
+      "height": 38,
+      "rgba_sha256": "7782a262907e109e5bf35e9c3ed44d45843bdf69ac21f8e3e7e9b7634889ab89"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_left.png",
+      "original_bytes": 1704,
+      "width": 180,
+      "height": 107,
+      "rgba_sha256": "12c93653cceac2bbd39d505a4cabe6eadda363b6f6149974b95f7cd82a6de416"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_left_outline.png",
+      "original_bytes": 2099,
+      "width": 180,
+      "height": 107,
+      "rgba_sha256": "e097a634b5b19918ab328ffdea08d41292915bc858667a8ba33fea2ded18367b"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_right.png",
+      "original_bytes": 1545,
+      "width": 180,
+      "height": 107,
+      "rgba_sha256": "81d9474328bdfc3612b2270ef3d8632522263658d458ebea867781e687a9ebb6"
+    },
+    {
+      "path": "res/drawable-nodpi/hr_right_outline.png",
+      "original_bytes": 2031,
+      "width": 180,
+      "height": 107,
+      "rgba_sha256": "bec10076abe7bbf716c79962b1f558576b09e90ce9f8daccf979db0e2fff8ff1"
+    },
+    {
+      "path": "res/drawable-nodpi/preview.png",
+      "original_bytes": 51117,
+      "width": 480,
+      "height": 480,
+      "rgba_sha256": "80b513a838b2c90ad838770c15cfd4c9bb21cb26c50e0a2ad74dc89a4471c90f"
+    },
+    {
+      "path": "res/font/headroom_text.ttf",
+      "original_bytes": 85976,
+      "sha256": "693cefff3a77a555fa6c097020f09a8c1322e8d877d6bf58fc1ce869dc99ed33"
+    }
+  ],
+  "source_outputs": [
+    {
+      "path": "res/raw/watchface.xml",
+      "sha256": "3dd7dd917126b315347faf74f56ba6f1ee5631a6a5ce1d790fb7440591a1da9c"
+    },
+    {
+      "path": "res/values/strings.xml",
+      "sha256": "4aecd3187432e5b19dc3ecee7e83a0c599250c97b833d54ec0d63caba6396079"
+    },
+    {
+      "path": "source/editor-metadata.json",
+      "sha256": "233840458613677416abed8b24c07f1287f9d778e54766e200a0962f041fbbf0"
+    },
+    {
+      "path": "source/asset-geometry.json",
+      "sha256": "3de62a13070d8d06963233481c5d12cb9e179ebd746e1302b972b5f238ab11f3"
+    }
+  ]
+}

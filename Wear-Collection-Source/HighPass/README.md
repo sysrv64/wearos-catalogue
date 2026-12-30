@@ -15,4 +15,4 @@ python3 source/runtime_test.py
 The generator compiles the preserved C++ original in a disposable directory and checks the regenerated skyline against the concept route. The original Inter outlines are already source data; no font binary is needed for native generation. The C++ raw RGB terrain is converted with Pillow before the source-derived Canvas layers are extracted. All generated RGBA hashes and canonical WFF geometry are verified. Preview PNGs are generated from native layers; they are not watch screenshots. The pinned font descriptor and original concept tooling remain for independent rebuilding of the historical design study.
 
 ## Licensing
-Native definitions, port code and authored resources: GPL-3.0-or-later. Historical supplied concept MIT and Inter SIL OFL-1.1 remain intact. See separate licenses and original references. No official OnePlus stock assets or brand marks are included.
+Native definitions, port code and authored resources: GPL-3.0-or-later. Historical supplied concept MIT and Inter SIL OFL-1.1 remain intact. See separate licenses and original references. The original study reports no reference stock assets or brand marks included.

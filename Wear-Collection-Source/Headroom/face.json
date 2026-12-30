@@ -1,0 +1,473 @@
+{
+  "schema_version": 1,
+  "id": "headroom",
+  "name": "Headroom",
+  "kind": "watchface",
+  "idea": "Four marks count down the final hour until the next real appointment begins or the ongoing appointment ends.",
+  "description": "A single curved top panel holds the date, battery and fixed-cell clock. Three compact sensor tiles or a native calendar detail panel fill the centre.",
+  "summary": "A curved digital dashboard with real calendar start/end countdown, three selectable metric tiles, and six original tonal palettes.",
+  "how_to_read": "The four lower segments represent fifteen minutes each. The right badge shows minutes, then exact seconds in the final minute, and switches from START to END when the calendar provider reports the active event. Longer waits omit the scale.",
+  "motion": "Native WFF BitmapFont renders exact fixed-cell digits. Native Arc, RoundRectangle and 15 fps short transforms interpolate calendar provider updates only in active mode. No millisecond or rapid wall-clock expression drives the scene.",
+  "aod": "Default economical outlines retain the original digit geometry, contour tiles and minute-only countdown. Original solid R2 digit AOD is explicitly selectable and may exceed the 15% host lit-area policy.",
+  "package_id": "studio.sysrv.quartet.headroom",
+  "author": "kerneldroid (sysrv64)",
+  "original_work_license": "GPL-3.0-or-later",
+  "third_party_licenses": "Approved original Headroom R2 and shared geometry remain MIT. Google Sans Flex glyph outlines and derivative font remain SIL OFL-1.1. Full notices and credits in Licenses.",
+  "platform": {
+    "watch_face_format": 2,
+    "min_sdk": 34,
+    "target_sdk": 36,
+    "version_code": 1,
+    "version_name": "1.0.0"
+  },
+  "files": {
+    "source": "source/compile_wff.py",
+    "concept_source": "source/studio.cjs",
+    "watchface": "res/raw/watchface.xml",
+    "manifest": "AndroidManifest.xml",
+    "readme": "README.md",
+    "picker_preview": "res/drawable-nodpi/preview.png",
+    "asset_generator": "generate-assets.py",
+    "generated_asset_manifest": "generated-assets.json",
+    "editor_metadata": "source/editor-metadata.json",
+    "semantic_contract": "source/verity-contract.xml",
+    "preview_fixture": "source/preview-fixture.json",
+    "source_test": "source/test-port.py"
+  },
+  "editor": {
+    "native_watch_face_editor": true,
+    "settings": [
+      {
+        "id": "palette",
+        "label": "Surface palette",
+        "type": "ColorConfiguration",
+        "default": "iris",
+        "options": [
+          {
+            "id": "iris",
+            "label": "Iris",
+            "colors": "#BDD0FF #D7B9FF #273353 #1C2231 #EDF1FF"
+          },
+          {
+            "id": "mint",
+            "label": "Mint",
+            "colors": "#A9E9D0 #FFE39B #183E37 #172928 #ECFFF6"
+          },
+          {
+            "id": "peach",
+            "label": "Peach",
+            "colors": "#FFD2C1 #FFB4C8 #512E32 #302126 #FFF0E8"
+          },
+          {
+            "id": "dusk",
+            "label": "Dusk",
+            "colors": "#3B5389 #D8BEFE #293247 #232B3C #EEF2FF"
+          },
+          {
+            "id": "pistachio",
+            "label": "Pistachio",
+            "colors": "#D0F0A7 #FFBF96 #32412D #1E2A20 #F4FCE6"
+          },
+          {
+            "id": "graphite",
+            "label": "Graphite",
+            "colors": "#E5E7ED #BEC6D8 #363940 #202226 #FCFCFC"
+          },
+          {
+            "id": "glacier",
+            "label": "Glacier",
+            "colors": "#B1E7F5 #C8D4FF #244352 #1C3039 #EDFAFF"
+          },
+          {
+            "id": "lemon",
+            "label": "Lemon",
+            "colors": "#F6E58D #FFC9A7 #453D25 #2D2A1F #FFF9E7"
+          }
+        ]
+      },
+      {
+        "id": "palette_ink",
+        "label": "Ink palette",
+        "type": "ColorConfiguration",
+        "default": "iris",
+        "options": [
+          {
+            "id": "iris",
+            "label": "Iris",
+            "colors": "#101E40 #301449 #BDD0FF #902D23 #101E40"
+          },
+          {
+            "id": "mint",
+            "label": "Mint",
+            "colors": "#0A3128 #402906 #A9E9D0 #902D23 #0A3128"
+          },
+          {
+            "id": "peach",
+            "label": "Peach",
+            "colors": "#431D15 #44152B #FFD2C1 #902D23 #431D15"
+          },
+          {
+            "id": "dusk",
+            "label": "Dusk",
+            "colors": "#EFF4FF #35144C #B9CFFF #FFB79D #122649"
+          },
+          {
+            "id": "pistachio",
+            "label": "Pistachio",
+            "colors": "#152E14 #4B210D #D0F0A7 #902D23 #152E14"
+          },
+          {
+            "id": "graphite",
+            "label": "Graphite",
+            "colors": "#101316 #121623 #E5E7ED #902D23 #101316"
+          },
+          {
+            "id": "glacier",
+            "label": "Glacier",
+            "colors": "#15333E #26335D #B1E7F5 #902D23 #15333E"
+          },
+          {
+            "id": "lemon",
+            "label": "Lemon",
+            "colors": "#352715 #462318 #F6E58D #902D23 #352715"
+          }
+        ]
+      },
+      {
+        "id": "middle_display",
+        "label": "Middle display",
+        "type": "ListConfiguration",
+        "default": "metrics",
+        "options": [
+          {
+            "id": "metrics",
+            "label": "Three readings"
+          },
+          {
+            "id": "agenda",
+            "label": "Calendar detail"
+          }
+        ]
+      },
+      {
+        "id": "aod_style",
+        "label": "Always-on clock",
+        "type": "ListConfiguration",
+        "default": "outline",
+        "options": [
+          {
+            "id": "outline",
+            "label": "Outline (economical)"
+          },
+          {
+            "id": "original",
+            "label": "Solid (original concept)"
+          }
+        ]
+      }
+    ],
+    "complication_slots": [
+      {
+        "slot_id": "0",
+        "label": "Left tile (empty = steps)",
+        "supported_types": [
+          "EMPTY",
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "MONOCHROMATIC_IMAGE"
+        ],
+        "geometry": {
+          "x": "0",
+          "y": "0",
+          "width": "480",
+          "height": "480"
+        },
+        "bounds": {
+          "type": "BoundingBox",
+          "x": "35",
+          "y": "260",
+          "width": "143",
+          "height": "103"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      },
+      {
+        "slot_id": "1",
+        "label": "Heart tile (empty = heart rate)",
+        "supported_types": [
+          "EMPTY",
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "MONOCHROMATIC_IMAGE"
+        ],
+        "geometry": {
+          "x": "0",
+          "y": "0",
+          "width": "480",
+          "height": "480"
+        },
+        "bounds": {
+          "type": "BoundingBox",
+          "x": "186",
+          "y": "260",
+          "width": "108",
+          "height": "103"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      },
+      {
+        "slot_id": "2",
+        "label": "Right tile (empty = weather)",
+        "supported_types": [
+          "EMPTY",
+          "SHORT_TEXT",
+          "RANGED_VALUE",
+          "MONOCHROMATIC_IMAGE"
+        ],
+        "geometry": {
+          "x": "0",
+          "y": "0",
+          "width": "480",
+          "height": "480"
+        },
+        "bounds": {
+          "type": "BoundingBox",
+          "x": "302",
+          "y": "260",
+          "width": "143",
+          "height": "103"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      },
+      {
+        "slot_id": "3",
+        "label": "Calendar countdown (Wearhyst)",
+        "supported_types": [
+          "RANGED_VALUE",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "0",
+          "y": "0",
+          "width": "480",
+          "height": "480"
+        },
+        "bounds": {
+          "type": "BoundingBox",
+          "x": "220",
+          "y": "380",
+          "width": "140",
+          "height": "46"
+        },
+        "default_policy": {
+          "primaryProvider": "studio.sysrv.wearhyst/studio.sysrv.wearhyst.runtime.CalendarWindowDataSource",
+          "primaryProviderType": "RANGED_VALUE",
+          "defaultSystemProvider": "EMPTY",
+          "defaultSystemProviderType": "EMPTY"
+        },
+        "selectable": true
+      },
+      {
+        "slot_id": "4",
+        "label": "Calendar details (independent provider)",
+        "supported_types": [
+          "LONG_TEXT",
+          "SHORT_TEXT",
+          "EMPTY"
+        ],
+        "geometry": {
+          "x": "0",
+          "y": "0",
+          "width": "480",
+          "height": "480"
+        },
+        "bounds": {
+          "type": "BoundingBox",
+          "x": "100",
+          "y": "380",
+          "width": "111",
+          "height": "46"
+        },
+        "default_policy": {
+          "defaultSystemProvider": "NEXT_EVENT",
+          "defaultSystemProviderType": "LONG_TEXT"
+        },
+        "selectable": true
+      }
+    ],
+    "flavors": {
+      "default": "iris",
+      "options": [
+        {
+          "id": "iris",
+          "label": "Iris",
+          "configurations": {
+            "palette": "iris",
+            "palette_ink": "iris",
+            "middle_display": "metrics",
+            "aod_style": "outline"
+          }
+        },
+        {
+          "id": "mint",
+          "label": "Mint",
+          "configurations": {
+            "palette": "mint",
+            "palette_ink": "mint",
+            "middle_display": "metrics",
+            "aod_style": "outline"
+          }
+        },
+        {
+          "id": "peach",
+          "label": "Peach",
+          "configurations": {
+            "palette": "peach",
+            "palette_ink": "peach",
+            "middle_display": "metrics",
+            "aod_style": "outline"
+          }
+        },
+        {
+          "id": "dusk",
+          "label": "Dusk",
+          "configurations": {
+            "palette": "dusk",
+            "palette_ink": "dusk",
+            "middle_display": "metrics",
+            "aod_style": "outline"
+          }
+        },
+        {
+          "id": "pistachio",
+          "label": "Pistachio",
+          "configurations": {
+            "palette": "pistachio",
+            "palette_ink": "pistachio",
+            "middle_display": "metrics",
+            "aod_style": "outline"
+          }
+        },
+        {
+          "id": "graphite",
+          "label": "Graphite",
+          "configurations": {
+            "palette": "graphite",
+            "palette_ink": "graphite",
+            "middle_display": "metrics",
+            "aod_style": "outline"
+          }
+        },
+        {
+          "id": "glacier",
+          "label": "Glacier",
+          "configurations": {
+            "palette": "glacier",
+            "palette_ink": "glacier",
+            "middle_display": "metrics",
+            "aod_style": "outline"
+          }
+        },
+        {
+          "id": "lemon",
+          "label": "Lemon",
+          "configurations": {
+            "palette": "lemon",
+            "palette_ink": "lemon",
+            "middle_display": "metrics",
+            "aod_style": "outline"
+          }
+        }
+      ]
+    }
+  },
+  "complications": [
+    {
+      "slot_id": 0,
+      "default": "EMPTY",
+      "native_editor": true,
+      "supported_types": [
+        "EMPTY",
+        "SHORT_TEXT",
+        "RANGED_VALUE",
+        "MONOCHROMATIC_IMAGE"
+      ],
+      "appearance": "Left tile (empty = steps)"
+    },
+    {
+      "slot_id": 1,
+      "default": "EMPTY",
+      "native_editor": true,
+      "supported_types": [
+        "EMPTY",
+        "SHORT_TEXT",
+        "RANGED_VALUE",
+        "MONOCHROMATIC_IMAGE"
+      ],
+      "appearance": "Heart tile (empty = heart rate)"
+    },
+    {
+      "slot_id": 2,
+      "default": "EMPTY",
+      "native_editor": true,
+      "supported_types": [
+        "EMPTY",
+        "SHORT_TEXT",
+        "RANGED_VALUE",
+        "MONOCHROMATIC_IMAGE"
+      ],
+      "appearance": "Right tile (empty = weather)"
+    },
+    {
+      "slot_id": 3,
+      "default": "studio.sysrv.wearhyst/studio.sysrv.wearhyst.runtime.CalendarWindowDataSource",
+      "native_editor": true,
+      "supported_types": [
+        "RANGED_VALUE",
+        "EMPTY"
+      ],
+      "appearance": "Calendar countdown (Wearhyst)"
+    },
+    {
+      "slot_id": 4,
+      "default": "NEXT_EVENT",
+      "native_editor": true,
+      "supported_types": [
+        "LONG_TEXT",
+        "SHORT_TEXT",
+        "EMPTY"
+      ],
+      "appearance": "Calendar details (independent provider)"
+    }
+  ],
+  "runtime": {
+    "clock": "Native local 24-hour clock as R2 concept; English weekday abbreviation, no hard-coded timezone.",
+    "metrics": "Watch battery, native step count, native heart rate and platform weather. Each metric can be replaced by a chosen complication provider. Missing heart rate/weather shows a dash.",
+    "calendar": "Dedicated calendar-only Wearhyst companion provider: typed START/END status, local target stamp and remaining seconds (min 0, max 86400). No data if permission, provider or freshness is missing. Never reads ETA or invents calendar data.",
+    "details": "Native NEXT_EVENT details are independent of the countdown; middle display selected in the native editor. WFF has no local tap toggle; tapping invokes the selected provider. No event name/address sent by the countdown sync.",
+    "validation": "Canonical WFF2 XML validates against WFF2–5. Host render verifies static endpoints; native interpolation, provider lifecycle and physical GW7 require actual device validation."
+  },
+  "preview_note": "Independent synthetic preview: 08:17 on Saturday, 17 October 2026; next 08:43, Lens repair at North annex, 57% battery, 4286 steps, pulse 71, 19 degrees. Fixture only, not live data.",
+  "references": [
+    "https://github.com/google/fonts/tree/main/ofl/googlesansflex",
+    "https://developer.android.com/reference/wear-os/wff/user-configuration/flavor",
+    "https://developer.android.com/reference/wear-os/wff/complication/default-provider-policy"
+  ],
+  "original_concept_revision": {
+    "archive": "Headroom-R2-GitHub.zip",
+    "sha256": "aebf839bac18d2532d453da0459237e7bc6f5dc1f3d380b20cca78246008b2ef",
+    "version": "2.0.0"
+  }
+}

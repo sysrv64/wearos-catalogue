@@ -28,7 +28,7 @@ def line(p,x1,y1,x2,y2,col,thick,w=480,h=480):
  q=N(p,'PartDraw',x=0,y=0,width=w,height=h);l=N(q,'Line',startX=x1,startY=y1,endX=x2,endY=y2);N(l,'Stroke',color=col,thickness=thick,cap='BUTT');return q
 def rect(p,x,y,w,h,r,color):
  q=N(p,'PartDraw',x=x,y=y,width=w,height=h);N(N(q,'RoundRectangle',x=0,y=0,width=w,height=h,cornerRadiusX=r,cornerRadiusY=r),'Fill',color=color);return q
-W=E.Element('WatchFace',width='480',height='480');N(W,'Metadata',key='CLOCK_TYPE',value='DIGITAL');N(W,'Metadata',key='PREVIEW_TIME',value='10:08:10')
+W=E.Element('WatchFace',width='480',height='480');N(W,'Metadata',key='CLOCK_TYPE',value='DIGITAL');N(W,'Metadata',key='PREVIEW_TIME',value='15:34:28')
 U=N(W,'UserConfigurations');labels={'app_name':'Skyfold'}
 pal=N(U,'ColorConfiguration',id='palette',displayName='palette',defaultValue='original');labels['palette']='Palette'
 for k,title,colors in [

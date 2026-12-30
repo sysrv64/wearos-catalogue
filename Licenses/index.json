@@ -35,13 +35,13 @@
       "project": "Wear-Collection-Source",
       "path": "Axial/source/CREDITS-ORIGINAL.md",
       "archive": "Wear-Collection-Source/Axial/source/CREDITS-ORIGINAL.md",
-      "sha256": "bcd4e94cf2936a5d5481575bdc6d305925534b2ff634705f2cce435f85ce5057"
+      "sha256": "5ab27a286da96b4e627fa650a5d56a14b0177354a3b6fa40c15d2a5f614df760"
     },
     {
       "project": "Wear-Collection-Source",
       "path": "Axial/source/ORIGINAL-README.md",
       "archive": "Wear-Collection-Source/Axial/source/ORIGINAL-README.md",
-      "sha256": "493ce3dfe9ac573d5b6acb05cf615609105e40f34877e7b833dcce70bab760c6"
+      "sha256": "b992d6005d5208858912d110bf02ba8b224cb93f1ecdf456c7d76065a412574a"
     },
     {
       "project": "Wear-Collection-Source",
@@ -77,13 +77,13 @@
       "project": "Wear-Collection-Source",
       "path": "Capstan/source/CREDITS-ORIGINAL.md",
       "archive": "Wear-Collection-Source/Capstan/source/CREDITS-ORIGINAL.md",
-      "sha256": "edf913a9d7b70045ce1c1f4d6c79d0d0a66b68b496524eea4c1a0484e431a86b"
+      "sha256": "aa20e923a00306321a82ded4afcb438ab41d69744e54bd6759d11ba3dc88b7e9"
     },
     {
       "project": "Wear-Collection-Source",
       "path": "Capstan/source/concept/REFERENCES.md",
       "archive": "Wear-Collection-Source/Capstan/source/concept/REFERENCES.md",
-      "sha256": "1d9f2f019fb87e64f4126615f3d65dcd8302268f922cd69a44d78205008199f3"
+      "sha256": "592853a7d45f3c4a7d2d71f7a0b6ec12c290f07343f9133967444f9ca07dccbe"
     },
     {
       "project": "Wear-Collection-Source",
@@ -173,7 +173,7 @@
       "project": "Wear-Collection-Source",
       "path": "Daylight/assets/NOTICE.txt",
       "archive": "Wear-Collection-Source/Daylight/assets/NOTICE.txt",
-      "sha256": "1b04902578bde43fb4569bf96c7e8487556ff8e635aa83664c96c01b2022b5b1"
+      "sha256": "50f07d17781fb9c4c72befe06f0f2e6e6e2de8e0ad74029c64dd0b2db055cd21"
     },
     {
       "project": "Wear-Collection-Source",
@@ -191,7 +191,7 @@
       "project": "Wear-Collection-Source",
       "path": "Daylight/source/CREDITS-ORIGINAL.md",
       "archive": "Wear-Collection-Source/Daylight/source/CREDITS-ORIGINAL.md",
-      "sha256": "5c1770d3a6ea3352ff6ea3a8cae7f38407971fe0117f9d2dae624ab93610484c"
+      "sha256": "ae49d03e3ef5d668e40da05002e197df04337eb2cff85f7d725cc617082326dc"
     },
     {
       "project": "Wear-Collection-Source",
@@ -281,7 +281,7 @@
       "project": "Wear-Collection-Source",
       "path": "Duet/source/CREDITS-ORIGINAL.md",
       "archive": "Wear-Collection-Source/Duet/source/CREDITS-ORIGINAL.md",
-      "sha256": "fab6c036bf1d7d1fed542d2df05b8397a9b10ad265611d2eab14ed531f2992bb"
+      "sha256": "3ed98b90b3ec70217a60de03f56f019eb58b136e6f6bcaab6a2140e865fe6b30"
     },
     {
       "project": "Wear-Collection-Source",
@@ -359,7 +359,7 @@
       "project": "Wear-Collection-Source",
       "path": "Floret-Bloom/source/concept/ORIGINAL-README.md",
       "archive": "Wear-Collection-Source/Floret-Bloom/source/concept/ORIGINAL-README.md",
-      "sha256": "03249c8468c7950cbb605c4422039904dec15aefe72c9756f25248593d123515"
+      "sha256": "52e71e24efdcb4c5b7963269c6356262bc91cce3927b868e140330eef7e082af"
     },
     {
       "project": "Wear-Collection-Source",
@@ -395,7 +395,7 @@
       "project": "Wear-Collection-Source",
       "path": "Floret/source/CREDITS-ORIGINAL.md",
       "archive": "Wear-Collection-Source/Floret/source/CREDITS-ORIGINAL.md",
-      "sha256": "721e2a32ebfe5c118f35497796ab4233ede3e500489dbf4b80ef4eeb9e6dc63b"
+      "sha256": "e3876b130ee09aaa1fe9399c32e813ecf49531788dc1a14ad87c849546a93a29"
     },
     {
       "project": "Wear-Collection-Source",
@@ -473,7 +473,7 @@
       "project": "Wear-Collection-Source",
       "path": "Folio/assets/NOTICE.txt",
       "archive": "Wear-Collection-Source/Folio/assets/NOTICE.txt",
-      "sha256": "1b04902578bde43fb4569bf96c7e8487556ff8e635aa83664c96c01b2022b5b1"
+      "sha256": "50f07d17781fb9c4c72befe06f0f2e6e6e2de8e0ad74029c64dd0b2db055cd21"
     },
     {
       "project": "Wear-Collection-Source",
@@ -491,7 +491,7 @@
       "project": "Wear-Collection-Source",
       "path": "Folio/source/CREDITS-ORIGINAL.md",
       "archive": "Wear-Collection-Source/Folio/source/CREDITS-ORIGINAL.md",
-      "sha256": "ceb814454e913aee58c8d33333e40bd7e19fde716618e1cdcf4e4707827db6e5"
+      "sha256": "a6cfe325430e09c5ab775df487399ac4397970dbbc9514e4f509f3c0fb531175"
     },
     {
       "project": "Wear-Collection-Source",
@@ -527,7 +527,49 @@
       "project": "Wear-Collection-Source",
       "path": "Ghost-Lap/source/CREDITS-ORIGINAL.md",
       "archive": "Wear-Collection-Source/Ghost-Lap/source/CREDITS-ORIGINAL.md",
-      "sha256": "0465a8aa3e40338cca7289eb6a282bb2ec062dd101303ab0dcbf135ca327b01a"
+      "sha256": "d547214efe9035fede311dac59712a499e37fb75a894a12699c3a96d0fe527ec"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Headroom/licenses/CONCEPT-MIT.txt",
+      "archive": "Wear-Collection-Source/Headroom/licenses/CONCEPT-MIT.txt",
+      "sha256": "c20bb3194da610cb0ca9bbae952dc8facbd6b9bd6c33c3b2888272aa91ef9197"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Headroom/licenses/GPL-3.0.txt",
+      "archive": "Wear-Collection-Source/Headroom/licenses/GPL-3.0.txt",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Headroom/licenses/OFL.txt",
+      "archive": "Wear-Collection-Source/Headroom/licenses/OFL.txt",
+      "sha256": "fc13d69f63e36d284b6e383d4d1463d8ad404f0aa065e57cf961252d51063137"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Headroom/licenses/TRADEMARKS.md",
+      "archive": "Wear-Collection-Source/Headroom/licenses/TRADEMARKS.md",
+      "sha256": "5cad381c0828db656f32a787a1eff76db3303c74ec4f94668ae9fc2873ffe42f"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Headroom/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "archive": "Wear-Collection-Source/Headroom/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "sha256": "956c3b1f05bc930bbb45180bb1069db12a738a03e3fdc813f408837fe5f7fdbf"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Headroom/source/CREDITS-ORIGINAL.md",
+      "archive": "Wear-Collection-Source/Headroom/source/CREDITS-ORIGINAL.md",
+      "sha256": "a0920a725c3eb7285981e8648c289d5ef9c1496919b9f4cf07824473450835a6"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Headroom/source/ORIGINAL-README.md",
+      "archive": "Wear-Collection-Source/Headroom/source/ORIGINAL-README.md",
+      "sha256": "c7da526b18dd048cfa28123d842203d5dec0249685f503c58d1ba30dc44b825f"
     },
     {
       "project": "Wear-Collection-Source",
@@ -551,7 +593,7 @@
       "project": "Wear-Collection-Source",
       "path": "HighPass/licenses/ORIGINAL-README.md",
       "archive": "Wear-Collection-Source/HighPass/licenses/ORIGINAL-README.md",
-      "sha256": "9f82d6087f265141a30fb16b1a3b788f25439c7da7534c2eccb30bf4c396be36"
+      "sha256": "a32cf9aba9aecba56b6dd88006e4efe8a5d7e82bf39ce536b096cef606b4bd29"
     },
     {
       "project": "Wear-Collection-Source",
@@ -563,7 +605,7 @@
       "project": "Wear-Collection-Source",
       "path": "HighPass/source/CREDITS-ORIGINAL.md",
       "archive": "Wear-Collection-Source/HighPass/source/CREDITS-ORIGINAL.md",
-      "sha256": "a471b4fdc2f455d310b55247f206edcd9daa2d6773071d75052fbaea6d992b57"
+      "sha256": "e7e776b87a9d4523cd31ec70fda7f247538b237097e8d280e54434ac0a7bb8d7"
     },
     {
       "project": "Wear-Collection-Source",
@@ -575,7 +617,7 @@
       "project": "Wear-Collection-Source",
       "path": "Hopper/licenses/ORIGINAL-README.md",
       "archive": "Wear-Collection-Source/Hopper/licenses/ORIGINAL-README.md",
-      "sha256": "84a0ffbfded0f5c3d87fa63ead1bc8a009826c4e7902718f67a6500746064951"
+      "sha256": "79d10eb3c1d501077dcea20b40868ca1ed55aff453577db69de946e06a23d3d1"
     },
     {
       "project": "Wear-Collection-Source",
@@ -617,7 +659,7 @@
       "project": "Wear-Collection-Source",
       "path": "Ink/licenses/ORIGINAL-README.md",
       "archive": "Wear-Collection-Source/Ink/licenses/ORIGINAL-README.md",
-      "sha256": "8120717952ff843a30ffb8935f98a840975627f5934b440e956ec0c4389bbb0a"
+      "sha256": "559d3bfc863e490493dab887d7822739a28b80874d412a2459065387b5ca84d7"
     },
     {
       "project": "Wear-Collection-Source",
@@ -629,7 +671,7 @@
       "project": "Wear-Collection-Source",
       "path": "Ink/source/CREDITS-ORIGINAL.md",
       "archive": "Wear-Collection-Source/Ink/source/CREDITS-ORIGINAL.md",
-      "sha256": "2ee5b468e39a2f96e51cf60ecfa9dd962ca2905577e328cc3c2d5c582c595e24"
+      "sha256": "592d6e8d6047ce127fe0f16ea632ac5c6d2391ada893de7ef2e13281f9141b39"
     },
     {
       "project": "Wear-Collection-Source",
@@ -647,7 +689,7 @@
       "project": "Wear-Collection-Source",
       "path": "Inlay/licenses/ORIGINAL-README.md",
       "archive": "Wear-Collection-Source/Inlay/licenses/ORIGINAL-README.md",
-      "sha256": "39cef7c0c782d4e2e4481e905fc4afef21c66f3d7a304d4b6f0c959fa47b9ce7"
+      "sha256": "823137af138a6d168cb4a6bac1ef511b389e7029302632859cad1de6677ce8dc"
     },
     {
       "project": "Wear-Collection-Source",
@@ -659,7 +701,7 @@
       "project": "Wear-Collection-Source",
       "path": "Inlay/source/CREDITS-ORIGINAL.md",
       "archive": "Wear-Collection-Source/Inlay/source/CREDITS-ORIGINAL.md",
-      "sha256": "06225127c8d47383507a5825580b6cd2db3ee02f11779b8f8ee1514a3848439c"
+      "sha256": "dcb9103e0472b544bb592821d95651361bec744dc919c5eab526afdb40cfe919"
     },
     {
       "project": "Wear-Collection-Source",
@@ -767,7 +809,7 @@
       "project": "Wear-Collection-Source",
       "path": "Lustre/source/concept/REFERENCES.md",
       "archive": "Wear-Collection-Source/Lustre/source/concept/REFERENCES.md",
-      "sha256": "816466ce878b03b68e042efe04f5af410e110599249de703c5252c9552ec74df"
+      "sha256": "26c3ca990a30b40dcf71d9aebcabc5f120f72798a407a9f49e0b9216cb9f76b1"
     },
     {
       "project": "Wear-Collection-Source",
@@ -797,7 +839,7 @@
       "project": "Wear-Collection-Source",
       "path": "Mitosis/res/raw/notice.txt",
       "archive": "Wear-Collection-Source/Mitosis/res/raw/notice.txt",
-      "sha256": "8964154a6d7c90825ce0a47f77f393c3aa50c9ab7f024192056a7af9bbc53c30"
+      "sha256": "cfd829140e68fec5c3e95a94327ef0b1d3867ec59c923668ba84c79540364629"
     },
     {
       "project": "Wear-Collection-Source",
@@ -809,7 +851,7 @@
       "project": "Wear-Collection-Source",
       "path": "Mitosis/source/reference/NOTICE.txt",
       "archive": "Wear-Collection-Source/Mitosis/source/reference/NOTICE.txt",
-      "sha256": "a15f734e0cd618c69e4c59c3ddc01f33b0c000b8025fe5931f70ea16baaa5b6a"
+      "sha256": "d6a7584900b01fc25e69bdcb0ed51c02905103a68ecc34a4c6229b778be00bf3"
     },
     {
       "project": "Wear-Collection-Source",
@@ -839,7 +881,7 @@
       "project": "Wear-Collection-Source",
       "path": "NOTICE.txt",
       "archive": "Wear-Collection-Source/NOTICE.txt",
-      "sha256": "c4c97de61ce0605dba9e25edbb744d0d4c509d67a66601c321141719674f93d9"
+      "sha256": "316765c2c4abffc3519ad4c68d3c3a252517ce5dabd50973b9f6ef247744d050"
     },
     {
       "project": "Wear-Collection-Source",
@@ -893,7 +935,7 @@
       "project": "Wear-Collection-Source",
       "path": "Orbit/assets/NOTICE.txt",
       "archive": "Wear-Collection-Source/Orbit/assets/NOTICE.txt",
-      "sha256": "1b04902578bde43fb4569bf96c7e8487556ff8e635aa83664c96c01b2022b5b1"
+      "sha256": "50f07d17781fb9c4c72befe06f0f2e6e6e2de8e0ad74029c64dd0b2db055cd21"
     },
     {
       "project": "Wear-Collection-Source",
@@ -911,7 +953,7 @@
       "project": "Wear-Collection-Source",
       "path": "Orbit/source/CREDITS-ORIGINAL.md",
       "archive": "Wear-Collection-Source/Orbit/source/CREDITS-ORIGINAL.md",
-      "sha256": "f1c8b72eec83e99a37eef8e0423701082c921c84887293830416736f6ae2bedb"
+      "sha256": "5e17b773cb8e372dc3ff452bd2338554dea2d41b8bfa8b53eb637568f052becc"
     },
     {
       "project": "Wear-Collection-Source",
@@ -965,7 +1007,7 @@
       "project": "Wear-Collection-Source",
       "path": "Overlap/source/concept/REFERENCES.md",
       "archive": "Wear-Collection-Source/Overlap/source/concept/REFERENCES.md",
-      "sha256": "816466ce878b03b68e042efe04f5af410e110599249de703c5252c9552ec74df"
+      "sha256": "26c3ca990a30b40dcf71d9aebcabc5f120f72798a407a9f49e0b9216cb9f76b1"
     },
     {
       "project": "Wear-Collection-Source",
@@ -983,13 +1025,13 @@
       "project": "Wear-Collection-Source",
       "path": "Overtone/res/raw/notice.txt",
       "archive": "Wear-Collection-Source/Overtone/res/raw/notice.txt",
-      "sha256": "b0f3b2dec22a95f5bdb39935b499ad8b8ac492d8ded7ab6c143bf0e1fc0566b4"
+      "sha256": "1a5fd41fda74f5d3da80b836bdaa1928cc51347900e7345ce4c8b901e7de00d7"
     },
     {
       "project": "Wear-Collection-Source",
       "path": "Overtone/source/CREDITS-ORIGINAL.md",
       "archive": "Wear-Collection-Source/Overtone/source/CREDITS-ORIGINAL.md",
-      "sha256": "d1cec6b6d3346bf580ff4a3a88081faadeb862fdbfa7927f5e53e9a686d8d969"
+      "sha256": "412ef327005acff983a827bdc6aee6774c05f894e39471ca75c6d0fbd4495dde"
     },
     {
       "project": "Wear-Collection-Source",
@@ -1001,7 +1043,7 @@
       "project": "Wear-Collection-Source",
       "path": "Overtone/source/concept/NOTICE.txt",
       "archive": "Wear-Collection-Source/Overtone/source/concept/NOTICE.txt",
-      "sha256": "0d00f62e95932ddbb0dfd6382695446770c6becfd5941833fc367a59ff61c95c"
+      "sha256": "9e9ba814bd909f4ae1d983e8a2428914ba97bf4aaff15364383cf4f2efea877b"
     },
     {
       "project": "Wear-Collection-Source",
@@ -1025,7 +1067,7 @@
       "project": "Wear-Collection-Source",
       "path": "Passage/source/CREDITS-ORIGINAL.md",
       "archive": "Wear-Collection-Source/Passage/source/CREDITS-ORIGINAL.md",
-      "sha256": "ceaeb742d758c890b3b384330427a63b5cbf0042f4b303509b32700025839461"
+      "sha256": "b1cd51b847699595f5c1f45d9c0c6f91c915a82f506b2f524c4250a890345133"
     },
     {
       "project": "Wear-Collection-Source",
@@ -1067,19 +1109,19 @@
       "project": "Wear-Collection-Source",
       "path": "Peek/res/raw/notice.txt",
       "archive": "Wear-Collection-Source/Peek/res/raw/notice.txt",
-      "sha256": "8964154a6d7c90825ce0a47f77f393c3aa50c9ab7f024192056a7af9bbc53c30"
+      "sha256": "cfd829140e68fec5c3e95a94327ef0b1d3867ec59c923668ba84c79540364629"
     },
     {
       "project": "Wear-Collection-Source",
       "path": "Peek/source/CREDITS-ORIGINAL.md",
       "archive": "Wear-Collection-Source/Peek/source/CREDITS-ORIGINAL.md",
-      "sha256": "ff20ac7b62b78beee2a6b82a3016bd1daafabaa253c00b017d68a8a9eb610d66"
+      "sha256": "2777dd8c72819156b6a7c9a27471f98a072d5b30b80549048ed01955b49be732"
     },
     {
       "project": "Wear-Collection-Source",
       "path": "Peek/source/reference/NOTICE.txt",
       "archive": "Wear-Collection-Source/Peek/source/reference/NOTICE.txt",
-      "sha256": "a15f734e0cd618c69e4c59c3ddc01f33b0c000b8025fe5931f70ea16baaa5b6a"
+      "sha256": "d6a7584900b01fc25e69bdcb0ed51c02905103a68ecc34a4c6229b778be00bf3"
     },
     {
       "project": "Wear-Collection-Source",
@@ -1115,19 +1157,19 @@
       "project": "Wear-Collection-Source",
       "path": "Perch/res/raw/notice.txt",
       "archive": "Wear-Collection-Source/Perch/res/raw/notice.txt",
-      "sha256": "b7adcfab1027a76ff35b77992b46dbf735bbcec03e403ed7358ff56bc8ba0e8b"
+      "sha256": "14ef5ae7d3554b5635433b5e169206088e9150f531871310ff3060e0cfe72ff5"
     },
     {
       "project": "Wear-Collection-Source",
       "path": "Perch/source/CREDITS-ORIGINAL.md",
       "archive": "Wear-Collection-Source/Perch/source/CREDITS-ORIGINAL.md",
-      "sha256": "47b9a2da7236f3ad95d7574ede2a394f1f6f8b7806f7ccd78ec73d5d0177175a"
+      "sha256": "032f5b40dcdc2241bbd26b8c8ffbd450d5f6a54e572745a14ed134a123efd4cb"
     },
     {
       "project": "Wear-Collection-Source",
       "path": "Perch/source/concept/NOTICE.txt",
       "archive": "Wear-Collection-Source/Perch/source/concept/NOTICE.txt",
-      "sha256": "ca68a386348656399a82dec76dd71e73acd894946e01056ec95a7b6001d45a53"
+      "sha256": "4929a524e334578293480f58cfb983c3fedda05eef04fd0a84c203bc2be3d416"
     },
     {
       "project": "Wear-Collection-Source",
@@ -1157,7 +1199,7 @@
       "project": "Wear-Collection-Source",
       "path": "Pleat/source/CREDITS-ORIGINAL.md",
       "archive": "Wear-Collection-Source/Pleat/source/CREDITS-ORIGINAL.md",
-      "sha256": "bb2e0e2b6b595e7b81e6571694a38b4bdff4cc8da45c9e081150dbee1b58577b"
+      "sha256": "117e9723439067a921f8507124618b6ba775b996b0ceb476b217750c5520d194"
     },
     {
       "project": "Wear-Collection-Source",
@@ -1235,7 +1277,7 @@
       "project": "Wear-Collection-Source",
       "path": "Pluck/licenses/ORIGINAL-README.md",
       "archive": "Wear-Collection-Source/Pluck/licenses/ORIGINAL-README.md",
-      "sha256": "2922726e29abb4d9f6908a01cd45ca8e578f9f0e5da1634cdbe1331521f6981b"
+      "sha256": "6a424d216925d956b1596d203ceeb6a75fce49120b32ead279f7238c2d1b0f1a"
     },
     {
       "project": "Wear-Collection-Source",
@@ -1247,7 +1289,7 @@
       "project": "Wear-Collection-Source",
       "path": "Pluck/source/CREDITS-ORIGINAL.md",
       "archive": "Wear-Collection-Source/Pluck/source/CREDITS-ORIGINAL.md",
-      "sha256": "e3f6b9ffb2ec6421cf8c8837ff2d6965c923343303a0fa4b9c678b619cb14abc"
+      "sha256": "afeef54fb33025f6384ee32c3f7a2f70bda632e76be8a2b1a0d156ba163b6f95"
     },
     {
       "project": "Wear-Collection-Source",
@@ -1283,7 +1325,7 @@
       "project": "Wear-Collection-Source",
       "path": "Poise/licenses/ORIGINAL-README.md",
       "archive": "Wear-Collection-Source/Poise/licenses/ORIGINAL-README.md",
-      "sha256": "275c5b8447dfbe00533a286a4dbf5fcfb6c3919b2f9fb4949ae1d5c76e736122"
+      "sha256": "de9f63b8733bb31ce094ac8faf4b1b431e0cdc8ed0bd3c65547b73f645c63820"
     },
     {
       "project": "Wear-Collection-Source",
@@ -1295,7 +1337,7 @@
       "project": "Wear-Collection-Source",
       "path": "Poise/source/CREDITS-ORIGINAL.md",
       "archive": "Wear-Collection-Source/Poise/source/CREDITS-ORIGINAL.md",
-      "sha256": "b1f2baf3121437720eb46e44179713c982484919f7a6ef1a7d9260fd7ba629fb"
+      "sha256": "44d19c5889ce3b1a5e0291fcc22450d19434cfdf936ddf13eda1c0560dd6a8ed"
     },
     {
       "project": "Wear-Collection-Source",
@@ -1319,7 +1361,7 @@
       "project": "Wear-Collection-Source",
       "path": "Raster/licenses/NOTICE.txt",
       "archive": "Wear-Collection-Source/Raster/licenses/NOTICE.txt",
-      "sha256": "cee63027f3be7fa824a564098b78971774b1080bcab3f71b7838694308065aac"
+      "sha256": "7c8836583c674cf8637f70e2d17b5932c6cc30da77ef7a2b33beb75b6978d34f"
     },
     {
       "project": "Wear-Collection-Source",
@@ -1331,13 +1373,13 @@
       "project": "Wear-Collection-Source",
       "path": "Raster/licenses/ORIGINAL-README.md",
       "archive": "Wear-Collection-Source/Raster/licenses/ORIGINAL-README.md",
-      "sha256": "4122863241893b21013c5fc92e1e09434404fd1cb7fc76ff6b82362b86cced64"
+      "sha256": "0cb27652c7d403e1b7f1d805fb7b039ff5cd72c6e6f588b80161b49bf1c76c7f"
     },
     {
       "project": "Wear-Collection-Source",
       "path": "Raster/licenses/REFERENCES.md",
       "archive": "Wear-Collection-Source/Raster/licenses/REFERENCES.md",
-      "sha256": "1d9f2f019fb87e64f4126615f3d65dcd8302268f922cd69a44d78205008199f3"
+      "sha256": "592853a7d45f3c4a7d2d71f7a0b6ec12c290f07343f9133967444f9ca07dccbe"
     },
     {
       "project": "Wear-Collection-Source",
@@ -1355,7 +1397,7 @@
       "project": "Wear-Collection-Source",
       "path": "Raster/source/CREDITS-ORIGINAL.md",
       "archive": "Wear-Collection-Source/Raster/source/CREDITS-ORIGINAL.md",
-      "sha256": "293ab53b522d9f025729e1db8b515221c9ca05fc53ea28f36ef14416df9e6682"
+      "sha256": "aeb6487dac5815b00ec79ce2add8c67c44dbffdbd927ce3517e6e17251f92c53"
     },
     {
       "project": "Wear-Collection-Source",
@@ -1415,7 +1457,7 @@
       "project": "Wear-Collection-Source",
       "path": "Skyfold/source/CREDITS-ORIGINAL.md",
       "archive": "Wear-Collection-Source/Skyfold/source/CREDITS-ORIGINAL.md",
-      "sha256": "f61be54d99e904ece906a467f682929fb2f439ce1f5a650e0eedfcf7d1ec247a"
+      "sha256": "aa7e0dbd27daebbcd92c825daa82c350a5d425081071b447f13d1b967a1ef182"
     },
     {
       "project": "Wear-Collection-Source",
@@ -1427,7 +1469,7 @@
       "project": "Wear-Collection-Source",
       "path": "Sling/assets/NOTICE.txt",
       "archive": "Wear-Collection-Source/Sling/assets/NOTICE.txt",
-      "sha256": "1b04902578bde43fb4569bf96c7e8487556ff8e635aa83664c96c01b2022b5b1"
+      "sha256": "50f07d17781fb9c4c72befe06f0f2e6e6e2de8e0ad74029c64dd0b2db055cd21"
     },
     {
       "project": "Wear-Collection-Source",
@@ -1445,7 +1487,7 @@
       "project": "Wear-Collection-Source",
       "path": "Sling/source/CREDITS-ORIGINAL.md",
       "archive": "Wear-Collection-Source/Sling/source/CREDITS-ORIGINAL.md",
-      "sha256": "b3eac1e0f1a03bb8c567ed69f264320ea92a6736e5378a044bafc38c4ddb26ed"
+      "sha256": "8425a7be3b65f7b814bed32dabf3a1b7ed2a467e861798e75b7ffd5cc2c47ea3"
     },
     {
       "project": "Wear-Collection-Source",
@@ -1481,7 +1523,7 @@
       "project": "Wear-Collection-Source",
       "path": "Sunshift/source/CREDITS-ORIGINAL.md",
       "archive": "Wear-Collection-Source/Sunshift/source/CREDITS-ORIGINAL.md",
-      "sha256": "d9855abec31c5ea8bad5321c4e53765418c9d4c42c6e4e03825184cc1c2c4729"
+      "sha256": "765de2d438010ac5e8ddbe389b60269033320952ec5c0b651007383916d25ee8"
     },
     {
       "project": "Wear-Collection-Source",
@@ -1547,7 +1589,7 @@
       "project": "Wear-Collection-Source",
       "path": "Verge/licenses/ORIGINAL-README.md",
       "archive": "Wear-Collection-Source/Verge/licenses/ORIGINAL-README.md",
-      "sha256": "542c99b1516160c535070611c66b288d6a615167956e2fca8033abc9403168d6"
+      "sha256": "d82162958461592ad4f9a12c1a1fe683750e1fa2bc6075d5512cb2bb9823fd97"
     },
     {
       "project": "Wear-Collection-Source",
@@ -1559,7 +1601,7 @@
       "project": "Wear-Collection-Source",
       "path": "Verge/source/CREDITS-ORIGINAL.md",
       "archive": "Wear-Collection-Source/Verge/source/CREDITS-ORIGINAL.md",
-      "sha256": "7bdfc38efc243c46f77fd25645cdcc2af2fee278e1a30ec8d17cb40f0e51bfab"
+      "sha256": "7e81ce2b4b9fa50024b47abb3c3c690c00eec9cdff6da981a77c442fa1e1ff44"
     },
     {
       "project": "Wear-Collection-Source",
@@ -1589,19 +1631,19 @@
       "project": "Wear-Collection-Source",
       "path": "Vernier/res/raw/notice.txt",
       "archive": "Wear-Collection-Source/Vernier/res/raw/notice.txt",
-      "sha256": "8964154a6d7c90825ce0a47f77f393c3aa50c9ab7f024192056a7af9bbc53c30"
+      "sha256": "cfd829140e68fec5c3e95a94327ef0b1d3867ec59c923668ba84c79540364629"
     },
     {
       "project": "Wear-Collection-Source",
       "path": "Vernier/source/CREDITS-ORIGINAL.md",
       "archive": "Wear-Collection-Source/Vernier/source/CREDITS-ORIGINAL.md",
-      "sha256": "b9ed11fb1f1469f747472e5eb7d86e7577a1fc2353df77c213fe1725a645ce5f"
+      "sha256": "7d4494115f4976c3ea8f8e32dde74b1120375f8f1cd1355d90f9d82caa741a7e"
     },
     {
       "project": "Wear-Collection-Source",
       "path": "Vernier/source/reference/NOTICE.txt",
       "archive": "Wear-Collection-Source/Vernier/source/reference/NOTICE.txt",
-      "sha256": "a15f734e0cd618c69e4c59c3ddc01f33b0c000b8025fe5931f70ea16baaa5b6a"
+      "sha256": "d6a7584900b01fc25e69bdcb0ed51c02905103a68ecc34a4c6229b778be00bf3"
     },
     {
       "project": "Wear-Collection-Source",
@@ -1626,6 +1668,54 @@
       "path": "Vernier/source/reference/symbols/NOTICE.txt",
       "archive": "Wear-Collection-Source/Vernier/source/reference/symbols/NOTICE.txt",
       "sha256": "7a31a39c7c54843ffa5b01db8b457f5d2ceaa9a1b29d8f4d63a3669006d7452e"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Waymark/licenses/CONCEPT-MIT.txt",
+      "archive": "Wear-Collection-Source/Waymark/licenses/CONCEPT-MIT.txt",
+      "sha256": "e2a18a6a20e87f229a2e07c2d3794a0834ed3a0baf23f2bc3832a1cd94bbc1b1"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Waymark/licenses/GPL-3.0.txt",
+      "archive": "Wear-Collection-Source/Waymark/licenses/GPL-3.0.txt",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Waymark/licenses/OFL.txt",
+      "archive": "Wear-Collection-Source/Waymark/licenses/OFL.txt",
+      "sha256": "fc13d69f63e36d284b6e383d4d1463d8ad404f0aa065e57cf961252d51063137"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Waymark/licenses/TRADEMARKS.md",
+      "archive": "Wear-Collection-Source/Waymark/licenses/TRADEMARKS.md",
+      "sha256": "5cad381c0828db656f32a787a1eff76db3303c74ec4f94668ae9fc2873ffe42f"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Waymark/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "archive": "Wear-Collection-Source/Waymark/licenses/WATCH-FACE-LICENSE-NOTICE.txt",
+      "sha256": "95f055882f571fd29e6c6a4c73424cd7b0d0fcd89ccdc0a694f297ba08aafd81"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Waymark/source/CREDITS-ORIGINAL.md",
+      "archive": "Wear-Collection-Source/Waymark/source/CREDITS-ORIGINAL.md",
+      "sha256": "a5f5bb369a8483eeb0ec7505310d66bfa0ad03319d3bc65a4323438f64edbe92"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Waymark/source/ORIGINAL-README.md",
+      "archive": "Wear-Collection-Source/Waymark/source/ORIGINAL-README.md",
+      "sha256": "d453b9aed147bc2685e529a9d13acd7ca7bb1c5ed8e280029a716870d80f771d"
+    },
+    {
+      "project": "Wear-Collection-Source",
+      "path": "Waymark/source/concept/NAPI-CANVAS-LICENSE.txt",
+      "archive": "Wear-Collection-Source/Waymark/source/concept/NAPI-CANVAS-LICENSE.txt",
+      "sha256": "8802fecf9da4367bc23bcf20b21cc143785fc6c92b152f3fa7fbe6ce08d344d6"
     },
     {
       "project": "Wear-Collection-Source",

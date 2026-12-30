@@ -180,7 +180,7 @@ def top_provider(scene):
  N(s,'Complication',type='EMPTY')
 def emit_xml(out):
  w=ET.Element('WatchFace',width='480',height='480')
- N(w,'Metadata',key='CLOCK_TYPE',value='DIGITAL');N(w,'Metadata',key='PREVIEW_TIME',value='10:08:30')
+ N(w,'Metadata',key='CLOCK_TYPE',value='DIGITAL');N(w,'Metadata',key='PREVIEW_TIME',value='17:43:52')
  u=N(w,'UserConfigurations');c=N(u,'ListConfiguration',id='palette',displayName='palette',defaultValue='prism')
  for p in PALETTES:N(c,'ListOption',id=p[0],displayName=p[0])
  scene=N(w,'Scene',backgroundColor='#000000')
@@ -232,7 +232,7 @@ def gen_assets(out):
     jobs.append((svg(body,90,125,180,250),d/f'{"aod_digit" if aod else "digit"}_{j}.png',True,False))
   for typ,seq in [('weekday',WEEK),('month',MONTH),('day',DAYS)]:
    for i,label in enumerate(seq,1):jobs.append((svg(label_mask(label),100,32,200,64),d/f'{typ}_{i}.png',True,False))
-  jobs.append((original({},'full'),d/'preview.png',False,False))
+  jobs.append((original(dict(time=63832,date='MON, MAR 9'),'full'),d/'preview.png',False,False))
   batch=[]
   for data,dest,mask,webp in jobs:
    src=tmp/(dest.stem+'.svg');src.write_text(data);png=tmp/(dest.stem+'.png');batch.append([str(src),str(png)])

@@ -52,7 +52,8 @@ async function main(){
  png('rain_still',draw(480,140,c=>{c.translate(0,-235);for(let i=0;i<172;i++){const a=L.rand(i+87),x=L.rand(i+12)*515,y=(L.rand(i)*480+10*(94+a*150))%480;if(y<235||y>362)continue;const clamp=v=>Math.min(1,Math.max(0,v));const k=clamp((y-244)/40)*clamp((358-y)/27);L.line(c,x-y*.08,y,x-y*.08-2,y+8*a+5,'rgba(199,233,255,'+k*(a*.6)+')',.7+a*.6)}}))
  // Picker artwork is a source fixture; no installed device data is implied.
  // The original sample is retained visually except the non-existent city source.
- const prev=draw(480,480,c=>m.exports.draw(c,480,{city:'CURRENT'}))
+ const oldTemp=L.weather[0].temp;L.weather[0].temp=13
+ let prev;try{prev=draw(480,480,c=>m.exports.draw(c,480,{city:'CURRENT',time:56068,date:'WED 18 FEB'}))}finally{L.weather[0].temp=oldTemp}
  png('preview',prev)
  for(const [name,opts] of Object.entries({active:{},ambient:{ambient:1},rain:{kind:1},night:{kind:2,time:77110},forecast:{forecast:1},flip:{time:39600.32,motion:true},rain_ambient:{kind:1,ambient:1},night_ambient:{kind:2,time:77110,ambient:1}})){
   const b=draw(960,960,c=>m.exports.draw(c,960,{city:'CURRENT',...opts}));fs.writeFileSync(path.join(root,'previews',name+'.png'),b.toBuffer('image/png'))

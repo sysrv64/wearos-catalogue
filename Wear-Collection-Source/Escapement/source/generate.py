@@ -75,7 +75,7 @@ def gen_assets(out):
   executable=tmp/'concept'
   subprocess.run(['c++','-std=c++17','-O2','-Wall','-Wextra','-Werror',str(ROOT/'source/concept/Escapement.cpp'),'-o',str(executable)],check=True)
   preview=tmp/'preview.svg'
-  with preview.open('wb') as f:subprocess.run([str(executable),'--size','480'],check=True,stdout=f)
+  with preview.open('wb') as f:subprocess.run([str(executable),'--size','480','--time','08:08:51','--date','10'],check=True,stdout=f)
   subprocess.run(['inkscape',str(preview),f'--export-filename={out/"preview.png"}'],check=True,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
 
 # WFF authoring, only native Draw/Image/UserConfiguration/ComplicationSlot.
@@ -226,7 +226,7 @@ def provider(scene):
   ct(condition(c,'noicon','textLength([COMPLICATION.MONOCHROMATIC_IMAGE])==0'),0,96)
 def build_xml(path):
  w=ET.Element('WatchFace',width='480',height='480')
- N(w,'Metadata',key='CLOCK_TYPE',value='ANALOG');N(w,'Metadata',key='PREVIEW_TIME',value='10:09:34')
+ N(w,'Metadata',key='CLOCK_TYPE',value='ANALOG');N(w,'Metadata',key='PREVIEW_TIME',value='08:08:51')
  u=N(w,'UserConfigurations')
  for id,default,options in [('palette','sage',list(PALETTES)),('clock_format','h24',['h24','device','h12'])]:
   conf=N(u,'ListConfiguration',id=id,displayName=id,defaultValue=default)

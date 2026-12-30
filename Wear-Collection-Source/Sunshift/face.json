@@ -31,8 +31,7 @@
     "test": "Compare the two active palettes at 9.65 seconds. Verify that shadows point away from the sun and that the display stays still after 11.5 seconds."
   },
   "references": [
-    "https://gml.noaa.gov/grad/solcalc/solareqns.PDF",
-    "https://www.samsung.com/us/watches/galaxy-watch9/"
+    "https://gml.noaa.gov/grad/solcalc/solareqns.PDF"
   ],
   "original_concept": "Reverse the sundial. The hands tell the time and their shadows reveal the direction of the sun.",
   "implementation": {
@@ -122,8 +121,7 @@
       "test": "Compare the two active palettes at 9.65 seconds. Verify that shadows point away from the sun and that the display stays still after 11.5 seconds."
     },
     "references": [
-      "https://gml.noaa.gov/grad/solcalc/solareqns.PDF",
-      "https://www.samsung.com/us/watches/galaxy-watch9/"
+      "https://gml.noaa.gov/grad/solcalc/solareqns.PDF"
     ],
     "demo": {
       "from": "10:09:53",

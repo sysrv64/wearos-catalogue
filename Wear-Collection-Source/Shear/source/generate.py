@@ -258,7 +258,7 @@ def watchface_xml():
     source_assets()
     wf=node("WatchFace",width=480,height=480,clipShape="CIRCLE")
     add(wf,"Metadata",key="CLOCK_TYPE",value="DIGITAL")
-    add(wf,"Metadata",key="PREVIEW_TIME",value="10:09:49")
+    add(wf,"Metadata",key="PREVIEW_TIME",value="08:19:46")
     cfg=add(wf,"UserConfigurations")
     pal=add(cfg,"ListConfiguration",id="palette",displayName="setting_palette",defaultValue="signal")
     for p in PALETTE_IDS:add(pal,"ListOption",id=p,displayName=f"palette_{p}")

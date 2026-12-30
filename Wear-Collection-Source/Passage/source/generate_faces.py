@@ -35,7 +35,7 @@ def text(p,x,y,w,h,color,fmt,args):
  return a
 def mix(a,b,t):
  return '#'+''.join(f'{math.floor(int(a[i:i+2],16)+(int(b[i:i+2],16)-int(a[i:i+2],16))*t+.5):02X}' for i in (1,3,5))
-r=E.Element('WatchFace',width='480',height='480');el(r,'Metadata',key='CLOCK_TYPE',value='DIGITAL');el(r,'Metadata',key='PREVIEW_TIME',value='10:09:00')
+r=E.Element('WatchFace',width='480',height='480');el(r,'Metadata',key='CLOCK_TYPE',value='DIGITAL');el(r,'Metadata',key='PREVIEW_TIME',value='11:01:28')
 cfg=el(r,'UserConfigurations');st=E.Element('resources');el(st,'string',name='app_name').text='Passage';el(st,'string',name='palette').text='Palette'
 palette=el(cfg,'ColorConfiguration',id='palette',displayName='palette',defaultValue='lemongrass')
 for ident,title,colors in [
