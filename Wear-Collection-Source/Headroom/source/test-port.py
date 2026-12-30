@@ -41,7 +41,7 @@ class Port(unittest.TestCase):
         u=self.xml.find('UserConfigurations')
         palette=u.findall('ColorConfiguration')
         self.assertEqual([5,5],[len(x.find('ColorOption').get('colors').split()) for x in palette])
-        names=['iris','mint','peach','dusk','pistachio','graphite','glacier','lemon']
+        names=['ember','iris','mint','peach','dusk','pistachio','graphite','glacier','lemon']
         for p in palette:self.assertEqual(names,[o.get('id')for o in p])
         self.assertEqual(names,[x.get('id')for x in u.find('Flavors')])
         for f in u.find('Flavors'):

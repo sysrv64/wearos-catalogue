@@ -4,7 +4,7 @@
     <Visible id="ambient-mode" select="//Group[@name='Ambient']" count="0" />
     <TextValue id="HourReading" select="//PartText[@name='HourReading']//Template" equals="12" />
     <TextValue id="MinuteReading" select="//PartText[@name='MinuteReading']//Template" equals="45" />
-    <Visible id="sweep-hands" select="//SecondHand" count="2" />
+    <Visible id="sweep-hands" select="//SecondHand" count="0" />
     <TextValue id="seconds-reading" select="//PartText[@name='SecondReading']//Template" equals="14" />
     <Visible id="transfer-path" select="//Group[@name='Transfer']" count="0" />
     <DeviceRender id="native-motion" reason="Native Sweep frame cadence and angle interpolation require the physical renderer" />
@@ -14,7 +14,7 @@
     <Visible id="ambient-mode" select="//Group[@name='Ambient']" count="0" />
     <TextValue id="HourReading" select="//PartText[@name='HourReading']//Template" equals="12" />
     <TextValue id="MinuteReading" select="//PartText[@name='MinuteReading']//Template" equals="45" />
-    <Visible id="sweep-hands" select="//SecondHand" count="2" />
+    <Visible id="sweep-hands" select="//SecondHand" count="0" />
     <TextValue id="seconds-reading" select="//PartText[@name='SecondReading']//Template" equals="00" />
     <Visible id="transfer-path" select="//Group[@name='Transfer']" count="1" />
     <DeviceRender id="native-motion" reason="Native Sweep frame cadence and angle interpolation require the physical renderer" />
@@ -24,7 +24,7 @@
     <Visible id="ambient-mode" select="//Group[@name='Ambient']" count="0" />
     <TextValue id="HourReading" select="//PartText[@name='HourReading']//Template" equals="12" />
     <TextValue id="MinuteReading" select="//PartText[@name='MinuteReading']//Template" equals="44" />
-    <Visible id="sweep-hands" select="//SecondHand" count="2" />
+    <Visible id="sweep-hands" select="//SecondHand" count="0" />
     <TextValue id="seconds-reading" select="//PartText[@name='SecondReading']//Template" equals="59" />
     <Visible id="transfer-path" select="//Group[@name='Transfer']" count="1" />
     <DeviceRender id="native-motion" reason="Native Sweep frame cadence and angle interpolation require the physical renderer" />
@@ -34,7 +34,7 @@
     <Visible id="ambient-mode" select="//Group[@name='Ambient']" count="0" />
     <TextValue id="HourReading" select="//PartText[@name='HourReading']//Template" equals="23" />
     <TextValue id="MinuteReading" select="//PartText[@name='MinuteReading']//Template" equals="59" />
-    <Visible id="sweep-hands" select="//SecondHand" count="2" />
+    <Visible id="sweep-hands" select="//SecondHand" count="0" />
     <TextValue id="seconds-reading" select="//PartText[@name='SecondReading']//Template" equals="59" />
     <Visible id="transfer-path" select="//Group[@name='Transfer']" count="1" />
     <DeviceRender id="native-motion" reason="Native Sweep frame cadence and angle interpolation require the physical renderer" />
@@ -44,7 +44,7 @@
     <Visible id="ambient-mode" select="//Group[@name='Ambient']" count="0" />
     <TextValue id="HourReading" select="//PartText[@name='HourReading']//Template" equals="00" />
     <TextValue id="MinuteReading" select="//PartText[@name='MinuteReading']//Template" equals="00" />
-    <Visible id="sweep-hands" select="//SecondHand" count="2" />
+    <Visible id="sweep-hands" select="//SecondHand" count="0" />
     <TextValue id="seconds-reading" select="//PartText[@name='SecondReading']//Template" equals="00" />
     <Visible id="transfer-path" select="//Group[@name='Transfer']" count="1" />
     <DeviceRender id="native-motion" reason="Native Sweep frame cadence and angle interpolation require the physical renderer" />

@@ -1260,7 +1260,7 @@
             },
             {
               "id": "sao_paulo",
-              "label": "São Paulo"
+              "label": "S\u00e3o Paulo"
             },
             {
               "id": "reykjavik",
@@ -2737,7 +2737,7 @@
             },
             {
               "id": "sao_paulo",
-              "label": "São Paulo"
+              "label": "S\u00e3o Paulo"
             },
             {
               "id": "reykjavik",
@@ -7112,8 +7112,13 @@
           "id": "palette",
           "label": "Surface palette",
           "type": "ColorConfiguration",
-          "default": "iris",
+          "default": "ember",
           "options": [
+            {
+              "id": "ember",
+              "label": "Ember",
+              "colors": "#8C3B19 #FFB596 #3D251C #291B15 #FFEDE5"
+            },
             {
               "id": "iris",
               "label": "Iris",
@@ -7160,8 +7165,13 @@
           "id": "palette_ink",
           "label": "Ink palette",
           "type": "ColorConfiguration",
-          "default": "iris",
+          "default": "ember",
           "options": [
+            {
+              "id": "ember",
+              "label": "Ember",
+              "colors": "#FFEDE5 #4E1D07 #FFB596 #FFB4AB #3A1606"
+            },
             {
               "id": "iris",
               "label": "Iris",
@@ -7379,8 +7389,18 @@
         }
       ],
       "flavors": {
-        "default": "iris",
+        "default": "ember",
         "options": [
+          {
+            "id": "ember",
+            "label": "Ember",
+            "configurations": {
+              "palette": "ember",
+              "palette_ink": "ember",
+              "middle_display": "metrics",
+              "aod_style": "outline"
+            }
+          },
           {
             "id": "iris",
             "label": "Iris",

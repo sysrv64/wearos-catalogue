@@ -381,10 +381,10 @@
     },
     {
       "path": "res/drawable-nodpi/preview.png",
-      "original_bytes": 51117,
+      "original_bytes": 49903,
       "width": 480,
       "height": 480,
-      "rgba_sha256": "80b513a838b2c90ad838770c15cfd4c9bb21cb26c50e0a2ad74dc89a4471c90f"
+      "rgba_sha256": "aa6663fc76562fb5890f8bf5b28aeed122c4070f6ce78b873a5654a71e1dd0fb"
     },
     {
       "path": "res/font/headroom_text.ttf",
@@ -395,15 +395,15 @@
   "source_outputs": [
     {
       "path": "res/raw/watchface.xml",
-      "sha256": "3dd7dd917126b315347faf74f56ba6f1ee5631a6a5ce1d790fb7440591a1da9c"
+      "sha256": "6a346c158ca5c717e45a2c9aad3861f5ca625aaebdb43cd0abe9f69eedaad0cb"
     },
     {
       "path": "res/values/strings.xml",
-      "sha256": "4aecd3187432e5b19dc3ecee7e83a0c599250c97b833d54ec0d63caba6396079"
+      "sha256": "ff67247d066d08b271ab433a3bdf7ed5ca95823c347699fedf0d13cd4c4ac2d1"
     },
     {
       "path": "source/editor-metadata.json",
-      "sha256": "233840458613677416abed8b24c07f1287f9d778e54766e200a0962f041fbbf0"
+      "sha256": "f62bf88085ff48c4cdef4bf30c7f141025be52ce29d4ba13ffa494c91c39c3d8"
     },
     {
       "path": "source/asset-geometry.json",

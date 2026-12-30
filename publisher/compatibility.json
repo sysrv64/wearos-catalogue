@@ -3,7 +3,7 @@
   "faces": [
     {
       "id": "axial",
-      "source_sha256": "cea434896697e24e37f60277763280d161d5a2c4a6a3feadd31fd3b3cc16a4f5",
+      "source_sha256": "7b17b88d19a93ee93419034c0ae4bfa8f475b312f1446571d812377ad9550319",
       "versions": [
         {
           "wff_version": 2,
@@ -19,7 +19,7 @@
               "location": null
             }
           ],
-          "output_sha256": "704d889e5aad397f715e06f7ad7ab4d5983e5d7d34e4db51f8c91f0daf38df56"
+          "output_sha256": "9988daf24f9baef57d71efab3c3661812c8d620255b30e9a85e434b17a554075"
         },
         {
           "wff_version": 3,
@@ -35,7 +35,7 @@
               "location": null
             }
           ],
-          "output_sha256": "704d889e5aad397f715e06f7ad7ab4d5983e5d7d34e4db51f8c91f0daf38df56"
+          "output_sha256": "9988daf24f9baef57d71efab3c3661812c8d620255b30e9a85e434b17a554075"
         },
         {
           "wff_version": 4,
@@ -43,7 +43,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "cea434896697e24e37f60277763280d161d5a2c4a6a3feadd31fd3b3cc16a4f5"
+          "output_sha256": "7b17b88d19a93ee93419034c0ae4bfa8f475b312f1446571d812377ad9550319"
         },
         {
           "wff_version": 5,
@@ -51,7 +51,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "cea434896697e24e37f60277763280d161d5a2c4a6a3feadd31fd3b3cc16a4f5"
+          "output_sha256": "7b17b88d19a93ee93419034c0ae4bfa8f475b312f1446571d812377ad9550319"
         }
       ]
     },
@@ -387,7 +387,7 @@
     },
     {
       "id": "downlink",
-      "source_sha256": "2fe14968534428ed73316bdfe788eee61eedbcd7ca8e5ac9d9d0469e02c2fb11",
+      "source_sha256": "265ca722f0af8490c3e8b91e93a515690619a07a304de61fd5dd7ab5cab06bf6",
       "versions": [
         {
           "wff_version": 2,
@@ -410,7 +410,7 @@
               "location": null
             }
           ],
-          "output_sha256": "2ab6488d0597a197f3227feb3520ce782e9cb6e7b029be940374847c376bc64c"
+          "output_sha256": "61955ae7d940ac50609b6746333894444ba4e44b2b0a3248b47813630af6e69b"
         },
         {
           "wff_version": 3,
@@ -426,7 +426,7 @@
               "location": null
             }
           ],
-          "output_sha256": "2ef8db223b4e21ae9bf3a61e9acf77e9d5b619fd882b04c92872910cccfe8cf4"
+          "output_sha256": "edd130cc92142e623d61ed3d99d078dea9ee2db98685f17e7d392aff604d3d0d"
         },
         {
           "wff_version": 4,
@@ -434,7 +434,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "2fe14968534428ed73316bdfe788eee61eedbcd7ca8e5ac9d9d0469e02c2fb11"
+          "output_sha256": "265ca722f0af8490c3e8b91e93a515690619a07a304de61fd5dd7ab5cab06bf6"
         },
         {
           "wff_version": 5,
@@ -442,7 +442,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "2fe14968534428ed73316bdfe788eee61eedbcd7ca8e5ac9d9d0469e02c2fb11"
+          "output_sha256": "265ca722f0af8490c3e8b91e93a515690619a07a304de61fd5dd7ab5cab06bf6"
         }
       ]
     },
@@ -941,7 +941,7 @@
     },
     {
       "id": "headroom",
-      "source_sha256": "3dd7dd917126b315347faf74f56ba6f1ee5631a6a5ce1d790fb7440591a1da9c",
+      "source_sha256": "6a346c158ca5c717e45a2c9aad3861f5ca625aaebdb43cd0abe9f69eedaad0cb",
       "versions": [
         {
           "wff_version": 2,
@@ -953,11 +953,11 @@
               "severity": "INFO",
               "code": "AMBIENT_ENDPOINTS",
               "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
-              "count": 33,
+              "count": 24,
               "location": null
             }
           ],
-          "output_sha256": "ed59b7df79a8c0ca7b3aae7205a6f21dc8b6047f56ea038cff269ebd03692870"
+          "output_sha256": "3342821888b912259808c5e97935e8b76ca38eebed917d34dffd31171d6b53fa"
         },
         {
           "wff_version": 3,
@@ -969,11 +969,11 @@
               "severity": "INFO",
               "code": "AMBIENT_ENDPOINTS",
               "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
-              "count": 33,
+              "count": 24,
               "location": null
             }
           ],
-          "output_sha256": "ed59b7df79a8c0ca7b3aae7205a6f21dc8b6047f56ea038cff269ebd03692870"
+          "output_sha256": "3342821888b912259808c5e97935e8b76ca38eebed917d34dffd31171d6b53fa"
         },
         {
           "wff_version": 4,
@@ -981,7 +981,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "3dd7dd917126b315347faf74f56ba6f1ee5631a6a5ce1d790fb7440591a1da9c"
+          "output_sha256": "6a346c158ca5c717e45a2c9aad3861f5ca625aaebdb43cd0abe9f69eedaad0cb"
         },
         {
           "wff_version": 5,
@@ -989,7 +989,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "3dd7dd917126b315347faf74f56ba6f1ee5631a6a5ce1d790fb7440591a1da9c"
+          "output_sha256": "6a346c158ca5c717e45a2c9aad3861f5ca625aaebdb43cd0abe9f69eedaad0cb"
         }
       ]
     },
@@ -2050,7 +2050,7 @@
     },
     {
       "id": "pli",
-      "source_sha256": "81d212195ab4785b8f51f728cd92e45a5f05fa0b7d2cd48d99d859172eede894",
+      "source_sha256": "a6a21695ec983375be124e3b19cde3842f66d628949f335fc152f34f3b387f14",
       "versions": [
         {
           "wff_version": 2,
@@ -2062,7 +2062,7 @@
               "severity": "INFO",
               "code": "AMBIENT_ENDPOINTS",
               "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
-              "count": 18,
+              "count": 16,
               "location": null
             },
             {
@@ -2073,7 +2073,7 @@
               "location": null
             }
           ],
-          "output_sha256": "0dc67b50263141049730b15d89c58379c36e25465c118cc66b7cfb8eb37fe1d5"
+          "output_sha256": "4c3341b44c3f7c3c8feb16f80a498ebb195278a034553ce89cfb6d86c930847c"
         },
         {
           "wff_version": 3,
@@ -2085,11 +2085,11 @@
               "severity": "INFO",
               "code": "AMBIENT_ENDPOINTS",
               "message": "Untuned ambient Variants preserve declared visual endpoints. Native OS ambient transition timing may differ.",
-              "count": 18,
+              "count": 16,
               "location": null
             }
           ],
-          "output_sha256": "ea66a2d3dcc5ed9724925f86a1752000e7b2d893aed317cc72044cf54db4d3a2"
+          "output_sha256": "89963eccd35586dce45055244b74818627e1636d37d9fc67a01217bade43a34a"
         },
         {
           "wff_version": 4,
@@ -2097,7 +2097,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "81d212195ab4785b8f51f728cd92e45a5f05fa0b7d2cd48d99d859172eede894"
+          "output_sha256": "a6a21695ec983375be124e3b19cde3842f66d628949f335fc152f34f3b387f14"
         },
         {
           "wff_version": 5,
@@ -2105,7 +2105,7 @@
           "status": "verified_exact",
           "reason": "Exact authored endpoint/logic profile; native device rendering not tested.",
           "diagnostics": [],
-          "output_sha256": "81d212195ab4785b8f51f728cd92e45a5f05fa0b7d2cd48d99d859172eede894"
+          "output_sha256": "a6a21695ec983375be124e3b19cde3842f66d628949f335fc152f34f3b387f14"
         }
       ]
     },

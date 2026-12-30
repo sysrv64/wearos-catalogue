@@ -2,10 +2,10 @@
   "schema": 1,
   "faces": {
     "axial": {
-      "hot_expressions": 283,
-      "hot_source_reads": 2909,
-      "worst_expanded_hot_reads": 2909,
-      "scene_nodes": 4440,
+      "hot_expressions": 199,
+      "hot_source_reads": 2747,
+      "worst_expanded_hot_reads": 2747,
+      "scene_nodes": 4515,
       "max_expression_bytes": 6149
     },
     "capstan": {
@@ -47,7 +47,7 @@
       "hot_expressions": 0,
       "hot_source_reads": 0,
       "worst_expanded_hot_reads": 0,
-      "scene_nodes": 2532,
+      "scene_nodes": 2542,
       "max_expression_bytes": 248
     },
     "duet": {
@@ -103,7 +103,7 @@
       "hot_expressions": 0,
       "hot_source_reads": 0,
       "worst_expanded_hot_reads": 0,
-      "scene_nodes": 1153,
+      "scene_nodes": 1177,
       "max_expression_bytes": 2116
     },
     "high-pass": {
@@ -215,7 +215,7 @@
       "hot_expressions": 0,
       "hot_source_reads": 0,
       "worst_expanded_hot_reads": 0,
-      "scene_nodes": 3710,
+      "scene_nodes": 3798,
       "max_expression_bytes": 248
     },
     "pluck": {

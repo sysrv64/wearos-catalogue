@@ -1,4 +1,3 @@
-<?xml version='1.0' encoding='utf-8'?>
 <WatchFace width="480" height="480">
   <Metadata key="CLOCK_TYPE" value="DIGITAL" />
   <Metadata key="PREVIEW_TIME" value="13:14:34" />
@@ -1881,6 +1880,290 @@
           </Group>
         </Compare>
       </Condition>
+      <Group name="DefaultTerminalStatus" x="90" y="270" width="300" height="54">
+        <Condition>
+          <Expressions>
+            <Expression name="v0">[CONFIGURATION.status] == "calendar"</Expression>
+            <Expression name="v1">[CONFIGURATION.status] == "battery"</Expression>
+          </Expressions>
+          <Compare expression="v0">
+            <Group name="NormalizedBranch_0007" x="0" y="0" width="300" height="54">
+              <PartImage x="10" y="4" width="44" height="44">
+                <Image resource="prompt" />
+              </PartImage>
+              <Condition>
+                <Expressions>
+                  <Expression name="v0">[DAY_OF_WEEK] == 1</Expression>
+                  <Expression name="v1">[DAY_OF_WEEK] == 2</Expression>
+                  <Expression name="v2">[DAY_OF_WEEK] == 3</Expression>
+                  <Expression name="v3">[DAY_OF_WEEK] == 4</Expression>
+                  <Expression name="v4">[DAY_OF_WEEK] == 5</Expression>
+                  <Expression name="v5">[DAY_OF_WEEK] == 6</Expression>
+                  <Expression name="v6">[DAY_OF_WEEK] == 7</Expression>
+                </Expressions>
+                <Compare expression="v0">
+                  <PartImage x="45" y="6" width="76" height="40">
+                    <Image resource="weekday_0" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v1">
+                  <PartImage x="45" y="6" width="76" height="40">
+                    <Image resource="weekday_1" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v2">
+                  <PartImage x="45" y="6" width="76" height="40">
+                    <Image resource="weekday_2" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v3">
+                  <PartImage x="45" y="6" width="76" height="40">
+                    <Image resource="weekday_3" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v4">
+                  <PartImage x="45" y="6" width="76" height="40">
+                    <Image resource="weekday_4" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v5">
+                  <PartImage x="45" y="6" width="76" height="40">
+                    <Image resource="weekday_5" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v6">
+                  <PartImage x="45" y="6" width="76" height="40">
+                    <Image resource="weekday_6" />
+                  </PartImage>
+                </Compare>
+              </Condition>
+              <Condition>
+                <Expressions>
+                  <Expression name="v0">floor([DAY] / 10) == 0</Expression>
+                  <Expression name="v1">floor([DAY] / 10) == 1</Expression>
+                  <Expression name="v2">floor([DAY] / 10) == 2</Expression>
+                  <Expression name="v3">floor([DAY] / 10) == 3</Expression>
+                  <Expression name="v4">floor([DAY] / 10) == 4</Expression>
+                  <Expression name="v5">floor([DAY] / 10) == 5</Expression>
+                  <Expression name="v6">floor([DAY] / 10) == 6</Expression>
+                  <Expression name="v7">floor([DAY] / 10) == 7</Expression>
+                  <Expression name="v8">floor([DAY] / 10) == 8</Expression>
+                  <Expression name="v9">floor([DAY] / 10) == 9</Expression>
+                </Expressions>
+                <Compare expression="v0">
+                  <PartImage x="119" y="6" width="40" height="40">
+                    <Image resource="date_0" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v1">
+                  <PartImage x="119" y="6" width="40" height="40">
+                    <Image resource="date_1" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v2">
+                  <PartImage x="119" y="6" width="40" height="40">
+                    <Image resource="date_2" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v3">
+                  <PartImage x="119" y="6" width="40" height="40">
+                    <Image resource="date_3" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v4">
+                  <PartImage x="119" y="6" width="40" height="40">
+                    <Image resource="date_4" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v5">
+                  <PartImage x="119" y="6" width="40" height="40">
+                    <Image resource="date_5" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v6">
+                  <PartImage x="119" y="6" width="40" height="40">
+                    <Image resource="date_6" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v7">
+                  <PartImage x="119" y="6" width="40" height="40">
+                    <Image resource="date_7" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v8">
+                  <PartImage x="119" y="6" width="40" height="40">
+                    <Image resource="date_8" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v9">
+                  <PartImage x="119" y="6" width="40" height="40">
+                    <Image resource="date_9" />
+                  </PartImage>
+                </Compare>
+              </Condition>
+              <Condition>
+                <Expressions>
+                  <Expression name="v0">[DAY] % 10 == 0</Expression>
+                  <Expression name="v1">[DAY] % 10 == 1</Expression>
+                  <Expression name="v2">[DAY] % 10 == 2</Expression>
+                  <Expression name="v3">[DAY] % 10 == 3</Expression>
+                  <Expression name="v4">[DAY] % 10 == 4</Expression>
+                  <Expression name="v5">[DAY] % 10 == 5</Expression>
+                  <Expression name="v6">[DAY] % 10 == 6</Expression>
+                  <Expression name="v7">[DAY] % 10 == 7</Expression>
+                  <Expression name="v8">[DAY] % 10 == 8</Expression>
+                  <Expression name="v9">[DAY] % 10 == 9</Expression>
+                </Expressions>
+                <Compare expression="v0">
+                  <PartImage x="137" y="6" width="40" height="40">
+                    <Image resource="date_0" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v1">
+                  <PartImage x="137" y="6" width="40" height="40">
+                    <Image resource="date_1" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v2">
+                  <PartImage x="137" y="6" width="40" height="40">
+                    <Image resource="date_2" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v3">
+                  <PartImage x="137" y="6" width="40" height="40">
+                    <Image resource="date_3" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v4">
+                  <PartImage x="137" y="6" width="40" height="40">
+                    <Image resource="date_4" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v5">
+                  <PartImage x="137" y="6" width="40" height="40">
+                    <Image resource="date_5" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v6">
+                  <PartImage x="137" y="6" width="40" height="40">
+                    <Image resource="date_6" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v7">
+                  <PartImage x="137" y="6" width="40" height="40">
+                    <Image resource="date_7" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v8">
+                  <PartImage x="137" y="6" width="40" height="40">
+                    <Image resource="date_8" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v9">
+                  <PartImage x="137" y="6" width="40" height="40">
+                    <Image resource="date_9" />
+                  </PartImage>
+                </Compare>
+              </Condition>
+              <Condition>
+                <Expressions>
+                  <Expression name="v0">[MONTH] == 1</Expression>
+                  <Expression name="v1">[MONTH] == 2</Expression>
+                  <Expression name="v2">[MONTH] == 3</Expression>
+                  <Expression name="v3">[MONTH] == 4</Expression>
+                  <Expression name="v4">[MONTH] == 5</Expression>
+                  <Expression name="v5">[MONTH] == 6</Expression>
+                  <Expression name="v6">[MONTH] == 7</Expression>
+                  <Expression name="v7">[MONTH] == 8</Expression>
+                  <Expression name="v8">[MONTH] == 9</Expression>
+                  <Expression name="v9">[MONTH] == 10</Expression>
+                  <Expression name="v10">[MONTH] == 11</Expression>
+                  <Expression name="v11">[MONTH] == 12</Expression>
+                </Expressions>
+                <Compare expression="v0">
+                  <PartImage x="175" y="6" width="76" height="40">
+                    <Image resource="month_0" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v1">
+                  <PartImage x="175" y="6" width="76" height="40">
+                    <Image resource="month_1" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v2">
+                  <PartImage x="175" y="6" width="76" height="40">
+                    <Image resource="month_2" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v3">
+                  <PartImage x="175" y="6" width="76" height="40">
+                    <Image resource="month_3" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v4">
+                  <PartImage x="175" y="6" width="76" height="40">
+                    <Image resource="month_4" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v5">
+                  <PartImage x="175" y="6" width="76" height="40">
+                    <Image resource="month_5" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v6">
+                  <PartImage x="175" y="6" width="76" height="40">
+                    <Image resource="month_6" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v7">
+                  <PartImage x="175" y="6" width="76" height="40">
+                    <Image resource="month_7" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v8">
+                  <PartImage x="175" y="6" width="76" height="40">
+                    <Image resource="month_8" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v9">
+                  <PartImage x="175" y="6" width="76" height="40">
+                    <Image resource="month_9" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v10">
+                  <PartImage x="175" y="6" width="76" height="40">
+                    <Image resource="month_10" />
+                  </PartImage>
+                </Compare>
+                <Compare expression="v11">
+                  <PartImage x="175" y="6" width="76" height="40">
+                    <Image resource="month_11" />
+                  </PartImage>
+                </Compare>
+              </Condition>
+              <PartImage x="229" y="4" width="44" height="44">
+                <Image resource="cursor" />
+                <Transform target="alpha" value="[SECOND] % 2 == 0 ? 255 : 0" />
+              </PartImage>
+            </Group>
+          </Compare>
+          <Compare expression="v1">
+            <Group name="NormalizedBranch_0008" x="0" y="0" width="300" height="54">
+              <PartImage x="10" y="4" width="44" height="44">
+                <Image resource="prompt" />
+              </PartImage>
+              <PartText x="52" y="4" width="200" height="44">
+                <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
+                  <Font family="terminal" size="29" color="#63FFA7">
+                    <Template>BATTERY %s%%<Parameter expression="[BATTERY_PERCENT]" />
+                    </Template>
+                  </Font>
+                </Text>
+              </PartText>
+            </Group>
+          </Compare>
+        </Condition>
+      </Group>
     </Group>
     <Group name="Ambient" x="0" y="0" width="480" height="480" alpha="0">
       <Variant mode="AMBIENT" target="alpha" value="255" />
@@ -3476,6 +3759,11 @@
       <DefaultProviderPolicy defaultSystemProvider="EMPTY" defaultSystemProviderType="EMPTY" />
       <Variant mode="AMBIENT" target="alpha" value="0" />
       <Complication type="SHORT_TEXT">
+        <PartDraw x="0" y="0" width="300" height="54">
+          <Rectangle x="0" y="0" width="300" height="54">
+            <Fill color="#010D07" />
+          </Rectangle>
+        </PartDraw>
         <Condition>
           <Expressions>
             <Expression name="c0">[CONFIGURATION.metric_icon] == "provider"</Expression>
@@ -3510,6 +3798,11 @@
         </PartText>
       </Complication>
       <Complication type="RANGED_VALUE">
+        <PartDraw x="0" y="0" width="300" height="54">
+          <Rectangle x="0" y="0" width="300" height="54">
+            <Fill color="#010D07" />
+          </Rectangle>
+        </PartDraw>
         <Condition>
           <Expressions>
             <Expression name="c0">[CONFIGURATION.metric_icon] == "provider"</Expression>
@@ -3553,294 +3846,17 @@
         </PartDraw>
       </Complication>
       <Complication type="MONOCHROMATIC_IMAGE">
+        <PartDraw x="0" y="0" width="300" height="54">
+          <Rectangle x="0" y="0" width="300" height="54">
+            <Fill color="#010D07" />
+          </Rectangle>
+        </PartDraw>
         <PartImage x="125" y="2" width="50" height="50" tintColor="#63FFA7">
           <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
         </PartImage>
       </Complication>
       <Complication type="EMPTY">
-        <Condition>
-          <Expressions>
-            <Expression name="v0">[CONFIGURATION.status] == "calendar"</Expression>
-            <Expression name="v1">[CONFIGURATION.status] == "battery"</Expression>
-          </Expressions>
-          <Compare expression="v0">
-            <Group name="NormalizedBranch_0007" x="0" y="0" width="300" height="54">
-              <PartImage x="10" y="4" width="44" height="44">
-                <Image resource="prompt" />
-              </PartImage>
-              <Condition>
-                <Expressions>
-                  <Expression name="v0">[DAY_OF_WEEK] == 1</Expression>
-                  <Expression name="v1">[DAY_OF_WEEK] == 2</Expression>
-                  <Expression name="v2">[DAY_OF_WEEK] == 3</Expression>
-                  <Expression name="v3">[DAY_OF_WEEK] == 4</Expression>
-                  <Expression name="v4">[DAY_OF_WEEK] == 5</Expression>
-                  <Expression name="v5">[DAY_OF_WEEK] == 6</Expression>
-                  <Expression name="v6">[DAY_OF_WEEK] == 7</Expression>
-                </Expressions>
-                <Compare expression="v0">
-                  <PartImage x="45" y="6" width="76" height="40">
-                    <Image resource="weekday_0" />
-                  </PartImage>
-                </Compare>
-                <Compare expression="v1">
-                  <PartImage x="45" y="6" width="76" height="40">
-                    <Image resource="weekday_1" />
-                  </PartImage>
-                </Compare>
-                <Compare expression="v2">
-                  <PartImage x="45" y="6" width="76" height="40">
-                    <Image resource="weekday_2" />
-                  </PartImage>
-                </Compare>
-                <Compare expression="v3">
-                  <PartImage x="45" y="6" width="76" height="40">
-                    <Image resource="weekday_3" />
-                  </PartImage>
-                </Compare>
-                <Compare expression="v4">
-                  <PartImage x="45" y="6" width="76" height="40">
-                    <Image resource="weekday_4" />
-                  </PartImage>
-                </Compare>
-                <Compare expression="v5">
-                  <PartImage x="45" y="6" width="76" height="40">
-                    <Image resource="weekday_5" />
-                  </PartImage>
-                </Compare>
-                <Compare expression="v6">
-                  <PartImage x="45" y="6" width="76" height="40">
-                    <Image resource="weekday_6" />
-                  </PartImage>
-                </Compare>
-              </Condition>
-              <Condition>
-                <Expressions>
-                  <Expression name="v0">floor([DAY] / 10) == 0</Expression>
-                  <Expression name="v1">floor([DAY] / 10) == 1</Expression>
-                  <Expression name="v2">floor([DAY] / 10) == 2</Expression>
-                  <Expression name="v3">floor([DAY] / 10) == 3</Expression>
-                  <Expression name="v4">floor([DAY] / 10) == 4</Expression>
-                  <Expression name="v5">floor([DAY] / 10) == 5</Expression>
-                  <Expression name="v6">floor([DAY] / 10) == 6</Expression>
-                  <Expression name="v7">floor([DAY] / 10) == 7</Expression>
-                  <Expression name="v8">floor([DAY] / 10) == 8</Expression>
-                  <Expression name="v9">floor([DAY] / 10) == 9</Expression>
-                </Expressions>
-                <Compare expression="v0">
-                  <PartImage x="119" y="6" width="40" height="40">
-                    <Image resource="date_0" />
-                  </PartImage>
-                </Compare>
-                <Compare expression="v1">
-                  <PartImage x="119" y="6" width="40" height="40">
-                    <Image resource="date_1" />
-                  </PartImage>
-                </Compare>
-                <Compare expression="v2">
-                  <PartImage x="119" y="6" width="40" height="40">
-                    <Image resource="date_2" />
-                  </PartImage>
-                </Compare>
-                <Compare expression="v3">
-                  <PartImage x="119" y="6" width="40" height="40">
-                    <Image resource="date_3" />
-                  </PartImage>
-                </Compare>
-                <Compare expression="v4">
-                  <PartImage x="119" y="6" width="40" height="40">
-                    <Image resource="date_4" />
-                  </PartImage>
-                </Compare>
-                <Compare expression="v5">
-                  <PartImage x="119" y="6" width="40" height="40">
-                    <Image resource="date_5" />
-                  </PartImage>
-                </Compare>
-                <Compare expression="v6">
-                  <PartImage x="119" y="6" width="40" height="40">
-                    <Image resource="date_6" />
-                  </PartImage>
-                </Compare>
-                <Compare expression="v7">
-                  <PartImage x="119" y="6" width="40" height="40">
-                    <Image resource="date_7" />
-                  </PartImage>
-                </Compare>
-                <Compare expression="v8">
-                  <PartImage x="119" y="6" width="40" height="40">
-                    <Image resource="date_8" />
-                  </PartImage>
-                </Compare>
-                <Compare expression="v9">
-                  <PartImage x="119" y="6" width="40" height="40">
-                    <Image resource="date_9" />
-                  </PartImage>
-                </Compare>
-              </Condition>
-              <Condition>
-                <Expressions>
-                  <Expression name="v0">[DAY] % 10 == 0</Expression>
-                  <Expression name="v1">[DAY] % 10 == 1</Expression>
-                  <Expression name="v2">[DAY] % 10 == 2</Expression>
-                  <Expression name="v3">[DAY] % 10 == 3</Expression>
-                  <Expression name="v4">[DAY] % 10 == 4</Expression>
-                  <Expression name="v5">[DAY] % 10 == 5</Expression>
-                  <Expression name="v6">[DAY] % 10 == 6</Expression>
-                  <Expression name="v7">[DAY] % 10 == 7</Expression>
-                  <Expression name="v8">[DAY] % 10 == 8</Expression>
-                  <Expression name="v9">[DAY] % 10 == 9</Expression>
-                </Expressions>
-                <Compare expression="v0">
-                  <PartImage x="137" y="6" width="40" height="40">
-                    <Image resource="date_0" />
-                  </PartImage>
-                </Compare>
-                <Compare expression="v1">
-                  <PartImage x="137" y="6" width="40" height="40">
-                    <Image resource="date_1" />
-                  </PartImage>
-                </Compare>
-                <Compare expression="v2">
-                  <PartImage x="137" y="6" width="40" height="40">
-                    <Image resource="date_2" />
-                  </PartImage>
-                </Compare>
-                <Compare expression="v3">
-                  <PartImage x="137" y="6" width="40" height="40">
-                    <Image resource="date_3" />
-                  </PartImage>
-                </Compare>
-                <Compare expression="v4">
-                  <PartImage x="137" y="6" width="40" height="40">
-                    <Image resource="date_4" />
-                  </PartImage>
-                </Compare>
-                <Compare expression="v5">
-                  <PartImage x="137" y="6" width="40" height="40">
-                    <Image resource="date_5" />
-                  </PartImage>
-                </Compare>
-                <Compare expression="v6">
-                  <PartImage x="137" y="6" width="40" height="40">
-                    <Image resource="date_6" />
-                  </PartImage>
-                </Compare>
-                <Compare expression="v7">
-                  <PartImage x="137" y="6" width="40" height="40">
-                    <Image resource="date_7" />
-                  </PartImage>
-                </Compare>
-                <Compare expression="v8">
-                  <PartImage x="137" y="6" width="40" height="40">
-                    <Image resource="date_8" />
-                  </PartImage>
-                </Compare>
-                <Compare expression="v9">
-                  <PartImage x="137" y="6" width="40" height="40">
-                    <Image resource="date_9" />
-                  </PartImage>
-                </Compare>
-              </Condition>
-              <Condition>
-                <Expressions>
-                  <Expression name="v0">[MONTH] == 1</Expression>
-                  <Expression name="v1">[MONTH] == 2</Expression>
-                  <Expression name="v2">[MONTH] == 3</Expression>
-                  <Expression name="v3">[MONTH] == 4</Expression>
-                  <Expression name="v4">[MONTH] == 5</Expression>
-                  <Expression name="v5">[MONTH] == 6</Expression>
-                  <Expression name="v6">[MONTH] == 7</Expression>
-                  <Expression name="v7">[MONTH] == 8</Expression>
-                  <Expression name="v8">[MONTH] == 9</Expression>
-                  <Expression name="v9">[MONTH] == 10</Expression>
-                  <Expression name="v10">[MONTH] == 11</Expression>
-                  <Expression name="v11">[MONTH] == 12</Expression>
-                </Expressions>
-                <Compare expression="v0">
-                  <PartImage x="175" y="6" width="76" height="40">
-                    <Image resource="month_0" />
-                  </PartImage>
-                </Compare>
-                <Compare expression="v1">
-                  <PartImage x="175" y="6" width="76" height="40">
-                    <Image resource="month_1" />
-                  </PartImage>
-                </Compare>
-                <Compare expression="v2">
-                  <PartImage x="175" y="6" width="76" height="40">
-                    <Image resource="month_2" />
-                  </PartImage>
-                </Compare>
-                <Compare expression="v3">
-                  <PartImage x="175" y="6" width="76" height="40">
-                    <Image resource="month_3" />
-                  </PartImage>
-                </Compare>
-                <Compare expression="v4">
-                  <PartImage x="175" y="6" width="76" height="40">
-                    <Image resource="month_4" />
-                  </PartImage>
-                </Compare>
-                <Compare expression="v5">
-                  <PartImage x="175" y="6" width="76" height="40">
-                    <Image resource="month_5" />
-                  </PartImage>
-                </Compare>
-                <Compare expression="v6">
-                  <PartImage x="175" y="6" width="76" height="40">
-                    <Image resource="month_6" />
-                  </PartImage>
-                </Compare>
-                <Compare expression="v7">
-                  <PartImage x="175" y="6" width="76" height="40">
-                    <Image resource="month_7" />
-                  </PartImage>
-                </Compare>
-                <Compare expression="v8">
-                  <PartImage x="175" y="6" width="76" height="40">
-                    <Image resource="month_8" />
-                  </PartImage>
-                </Compare>
-                <Compare expression="v9">
-                  <PartImage x="175" y="6" width="76" height="40">
-                    <Image resource="month_9" />
-                  </PartImage>
-                </Compare>
-                <Compare expression="v10">
-                  <PartImage x="175" y="6" width="76" height="40">
-                    <Image resource="month_10" />
-                  </PartImage>
-                </Compare>
-                <Compare expression="v11">
-                  <PartImage x="175" y="6" width="76" height="40">
-                    <Image resource="month_11" />
-                  </PartImage>
-                </Compare>
-              </Condition>
-              <PartImage x="229" y="4" width="44" height="44">
-                <Image resource="cursor" />
-                <Transform target="alpha" value="[SECOND] % 2 == 0 ? 255 : 0" />
-              </PartImage>
-            </Group>
-          </Compare>
-          <Compare expression="v1">
-            <Group name="NormalizedBranch_0008" x="0" y="0" width="300" height="54">
-              <PartImage x="10" y="4" width="44" height="44">
-                <Image resource="prompt" />
-              </PartImage>
-              <PartText x="52" y="4" width="200" height="44">
-                <Text align="CENTER" maxLines="1" isAutoSize="TRUE">
-                  <Font family="terminal" size="29" color="#63FFA7">
-                    <Template>BATTERY %s%%<Parameter expression="[BATTERY_PERCENT]" />
-                    </Template>
-                  </Font>
-                </Text>
-              </PartText>
-            </Group>
-          </Compare>
-        </Condition>
-      </Complication>
+        </Complication>
     </ComplicationSlot>
   </Scene>
 </WatchFace>

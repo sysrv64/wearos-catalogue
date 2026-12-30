@@ -67,6 +67,7 @@ const tau = 2 * PI,
   mod = (x, n) => ((x % n) + n) % n
 const { abs, exp, sqrt, atan2 } = Math
 const palettes = [
+  ['#8c3b19', '#ffb596', '#3d251c', '#291b15', '#ffede5', '#ffede5', '#4e1d07', '#ffb596', '#ffb4ab', '#3a1606'],
   ['#bdd0ff', '#d7b9ff', '#273353', '#1c2231', '#edf1ff', '#101e40', '#301449'],
   ['#a9e9d0', '#ffe39b', '#183e37', '#172928', '#ecfff6', '#0a3128', '#402906'],
   ['#ffd2c1', '#ffb4c8', '#512e32', '#302126', '#fff0e8', '#431d15', '#44152b'],
@@ -334,7 +335,7 @@ function agendaCap(c, item, p, aod, sec) {
     x,
     y,
     hasArc ? 23 : 21,
-    aod ? accent : active ? (p[7] ? '#122649' : ink) : purple,
+    aod ? accent : active ? (p[9] || (p[7] ? '#122649' : ink)) : purple,
     width - 19,
   )
   if (hasArc) smallArc(c, seconds / 3600, accent, aod ? '#393846' : '#ffffff42')

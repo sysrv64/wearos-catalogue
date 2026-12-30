@@ -53,7 +53,10 @@ def transform(p,target,value,animation=None):
     t=add(p,'Transform',target=target,value=value)
     if animation:
         duration,direction,interp=animation
-        add(t,'Animation',duration=duration,fps=15,angleDirection=direction,interpolation=interp)
+        if direction:
+            add(t,'Animation',duration=duration,angleDirection=direction,interpolation=interp)
+        else:
+            add(t,'Animation',duration=duration,interpolation=interp)
     return t
 def variant(p,target,value):return add(p,'Variant',mode='AMBIENT',target=target,value=value)
 def hide_unless(p, test):
@@ -184,25 +187,23 @@ MOVE_MINUTE=(.36,'CLOCKWISE','EASE_IN_OUT')
 def phase_expr(outer, ambient, smooth):
     if outer:
         if ambient:return '0','0',None
-        if smooth:return OUTER_PHASE,OUTER_PHASE,None
+        if smooth:return '[SECOND]','[SECOND]',MOVE_SECOND
         return '[SECOND]','[SECOND]',None
     if ambient or not smooth:return '[MINUTE]','[MINUTE]',None
     return INNER_TARGET,INNER_PHASE,MOVE_MINUTE
 
 def ring(parent,outer,layout,ambient,smooth):
     """One native rotor + two batched mark layers + 12 upright labels.
-    Stationary aperture fades are small static alpha masks. There is no
-    millisecond expression on any of the sixty tick marks or labels.
+    Stationary aperture fades are small static alpha masks. Outer ticks,
+    zero marker, and upright labels share one synchronized [SECOND] target
+    with native linear interpolation so text never drifts from the scale.
     """
     small=layout=='compact'; rich=layout!='plain'; extra=layout=='rich'
     r=(213 if small else 198 if extra else 194) if outer else (108 if rich else 120)
     edge=229 if outer else 142 if rich else 159
     color=SEC if outer else MIN
     phase,actual,anim=phase_expr(outer,ambient,smooth)
-    # Native sweep keeps the outer chapter ring phase coherent on resume.
-    # Upright labels use the same absolute phase, not target+1 interpolation
-    # that could appear advanced on the first rendered frame.
-    use_sweep=outer and smooth and not ambient
+    use_sweep=False
     tick_parent=group(parent,'SweepTickLayer') if use_sweep else None
     g=group(parent,f'Rotor{int(outer)}_{layout}_{int(ambient)}_{int(smooth)}')
     if not (outer and ambient):transform(g,'angle',f'({phase})*6',anim)
@@ -251,7 +252,8 @@ def ring(parent,outer,layout,ambient,smooth):
                     transform(node,'angle',f'-({phase})*6',inverse)
                 fx=fade(actual,j,r,52 if outer else 51,67 if outer else 63)
                 lx='1' if outer else select(allof(LEFT,eq('ambient_fields','on')) if ambient else LEFT,fade(actual,j,r,45,56,True),1)
-                transform(node,'alpha',f'round({base}*({fx})*({lx}))')
+                alpha_anim=(anim[0],None,anim[2]) if (outer and smooth and not ambient) else None
+                transform(node,'alpha',f'round({base}*({fx})*({lx}))',alpha_anim)
             if j==0:
                 conditional(p,[(TRANSFER,lambda q:letter(q,color,255))],lambda q:letter(q,SEC if outer else '#C4C8D3',230 if outer else 237))
             else:letter(p,SEC if outer else '#C4C8D3',230 if outer else 237)

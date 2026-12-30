@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 GEOMETRY = json.loads((ROOT / 'source/asset-geometry.json').read_text())
 LETTERS = json.loads((ROOT / 'source/letters.json').read_text())['text']
 PALETTES = {
+    'Ember': ['8c3b19','ffb596','3d251c','291b15','ffede5','ffede5','4e1d07','ffb596','ffb4ab','3a1606'],
     'Iris': ['bdd0ff','d7b9ff','273353','1c2231','edf1ff','101e40','301449','bdd0ff','902d23','101e40'],
     'Mint': ['a9e9d0','ffe39b','183e37','172928','ecfff6','0a3128','402906','a9e9d0','902d23','0a3128'],
     'Peach': ['ffd2c1','ffb4c8','512e32','302126','fff0e8','431d15','44152b','ffd2c1','902d23','431d15'],
@@ -131,6 +132,7 @@ def core(p,ambient):
         dot(digit_group,'ColonTop',240,179-99*.188,99*.081,tint)
         dot(digit_group,'ColonBottom',240,179+99*.188,99*.081,tint)
     panel(p,'agenda','#484959' if ambient else color(2),ambient)
+    agenda_empty(p,ambient)
 
 def picker_layout(p,ambient):
     if not ambient:
@@ -145,7 +147,12 @@ def picker_layout(p,ambient):
     else:
         rr=node(pd,'RoundRectangle',x=0,y=0,width=108,height=103,cornerRadiusX=34,cornerRadiusY=34)
         node(rr,'Fill',color=color(1))
-    if not ambient: panel(detail,'detail',color(1))
+    native_metric(metrics,'steps',ambient)
+    native_metric(metrics,'heart',ambient)
+    native_metric(metrics,'weather',ambient)
+    if not ambient:
+        panel(detail,'detail',color(1))
+        text(detail,'NoDetails',240,311,325,52,color(6),25,literal='No calendar data')
 
 def native_metric(p,metric,ambient):
     fg=color(7) if ambient else color(4)
@@ -168,6 +175,23 @@ def native_metric(p,metric,ambient):
         icon(miss,'therm',368,292,35,'#898991')
         text(miss,'TemperatureUnavailable',368,331,100,42,fg,31,literal='–')
 
+def metric_backdrop(g,metric,ambient):
+    """Opaque tile fill covering the default built-in readout when a real provider is bound."""
+    if metric=='heart':
+        pd=part(g,'PartDraw','ProviderPulseBg',186,260,108,103)
+        rr_fill=node(pd,'RoundRectangle',x=0,y=0,width=108,height=103,cornerRadiusX=34,cornerRadiusY=34)
+        node(rr_fill,'Fill',color='#000000' if ambient else color(1))
+        if ambient:
+            rr_edge=node(pd,'RoundRectangle',x=1.2,y=1.2,width=105.6,height=100.6,cornerRadiusX=32.8,cornerRadiusY=32.8)
+            node(rr_edge,'Stroke',color=color(1),thickness=2.4,cap='ROUND')
+    else:
+        name='left' if metric=='steps' else 'right'
+        if ambient:
+            panel(g,name,'#000000')
+            panel(g,name,'#484959',True)
+        else:
+            panel(g,name,color(3))
+
 def metric_slot(scene,ident,metric,box):
     x,y,w,h,tx,ty,tw=box
     s=node(scene,'ComplicationSlot',slotId=ident,displayName='metric_'+metric,x=0,y=0,width=480,height=480,supportedTypes='EMPTY SHORT_TEXT RANGED_VALUE MONOCHROMATIC_IMAGE',isCustomizable='TRUE')
@@ -175,12 +199,15 @@ def metric_slot(scene,ident,metric,box):
     node(s,'BoundingBox',x=x,y=y,width=w,height=h)
     for kind in ('EMPTY','SHORT_TEXT','RANGED_VALUE','MONOCHROMATIC_IMAGE'):
         comp=node(s,'Complication',type=kind)
+        # Default built-in readouts live in Active/Ambient beneath this slot so
+        # Wear OS NO_DATA complications never erase them.
+        if kind=='EMPTY':continue
         for ambient in (False, True):
             g=group(comp,metric+kind+('Ambient' if ambient else 'Active'),ambient)
             if not ambient: g,_=condition(g,'[CONFIGURATION.middle_display] == "metrics"')
             tint=(color(1) if ambient else color(6)) if metric=='heart' else color(7) if ambient else color(4)
-            if kind=='EMPTY': native_metric(g,metric,ambient)
-            elif kind=='MONOCHROMATIC_IMAGE':
+            metric_backdrop(g,metric,ambient)
+            if kind=='MONOCHROMATIC_IMAGE':
                 draw=part(g,'PartImage','ProviderIcon',tx-21,ty-21,42,42,tintColor=tint)
                 node(draw,'Image',resource='[COMPLICATION.MONOCHROMATIC_IMAGE]')
             else:
@@ -280,11 +307,15 @@ def agenda_slot(scene):
     node(s,'BoundingBox',x=220,y=380,width=140,height=46)
     for kind in ('EMPTY','RANGED_VALUE'):
         comp=node(s,'Complication',type=kind)
+        if kind=='EMPTY':continue
         for ambient in (False,True):
             g=group(comp,'CalendarWindow'+kind+('Ambient' if ambient else 'Active'),ambient)
-            if kind=='EMPTY':agenda_empty(g,ambient);continue
-            valid,invalid=condition(g,VALID_WINDOW)
-            agenda_empty(invalid,ambient)
+            valid,_=condition(g,VALID_WINDOW)
+            if ambient:
+                panel(valid,'agenda','#000000')
+                panel(valid,'agenda','#484959',True)
+            else:
+                panel(valid,'agenda',color(2))
             starts,ends=condition(valid,'[COMPLICATION.TITLE] == "START"')
             for branch,end in ((starts,False),(ends,True)):
                 short,long=condition(branch,f'{LEFT} <= 3600')
@@ -299,16 +330,15 @@ def detail_slot(scene):
     node(s,'BoundingBox',x=100,y=380,width=111,height=46)
     for kind in ('EMPTY','LONG_TEXT','SHORT_TEXT'):
         comp=node(s,'Complication',type=kind)
+        if kind=='EMPTY':continue
         g=group(comp,'CalendarDetails'+kind,False)
         detail,_=condition(g,'[CONFIGURATION.middle_display] == "agenda"')
-        if kind=='EMPTY':
-            text(detail,'NoDetails',240,311,325,52,color(6),25,literal='No calendar data')
-        else:
-            # Only the system provider's actual text/title. The separate
-            # provider does not prove it describes the same event as Wearhyst.
-            title=text(detail,'DetailTitle',240,294,326,60,color(6),29,expr='[COMPLICATION.TITLE] != "" ? [COMPLICATION.TITLE] : "Calendar"')
-            icon(detail,'cal',151,334,21,color(6))
-            text(detail,'DetailContent',255,333,220,44,color(6),20,expr='[COMPLICATION.TEXT] != "" ? [COMPLICATION.TEXT] : "–"')
+        panel(detail,'detail',color(1))
+        # Only the system provider's actual text/title. The separate
+        # provider does not prove it describes the same event as Wearhyst.
+        title=text(detail,'DetailTitle',240,294,326,60,color(6),29,expr='[COMPLICATION.TITLE] != "" ? [COMPLICATION.TITLE] : "Calendar"')
+        icon(detail,'cal',151,334,21,color(6))
+        text(detail,'DetailContent',255,333,220,44,color(6),20,expr='[COMPLICATION.TEXT] != "" ? [COMPLICATION.TEXT] : "–"')
 
 def emit(output=ROOT):
     (output/'res/raw').mkdir(parents=True,exist_ok=True)
@@ -323,10 +353,10 @@ def emit(output=ROOT):
             f=node(fs,'BitmapFont',name='headroom_digit_'+side+suffix)
             for digit in range(10):node(f,'Character',name=digit,resource='hr_digit_'+side+str(digit)+suffix,width=81,height=108)
     u=node(root,'UserConfigurations')
-    p=node(u,'ColorConfiguration',id='palette',displayName='palette',defaultValue='iris')
+    p=node(u,'ColorConfiguration',id='palette',displayName='palette',defaultValue='ember')
     strings={'app_name':'Headroom','palette':'Surface palette','palette_ink':'Ink palette','middle_display':'Middle display','metrics':'Three readings','agenda':'Calendar detail',
         'metric_steps':'Left tile (empty = steps)','metric_heart':'Heart tile (empty = heart rate)','metric_weather':'Right tile (empty = weather)','aod_style':'Always-on clock', 'aod_outline':'Outline (economical)', 'aod_original':'Solid (original concept)', 'metric_calendar':'Calendar countdown (Wearhyst)', 'metric_event_details':'Calendar details (independent provider)'}
-    ink=node(u,'ColorConfiguration',id='palette_ink',displayName='palette_ink',defaultValue='iris')
+    ink=node(u,'ColorConfiguration',id='palette_ink',displayName='palette_ink',defaultValue='ember')
     for name, colors in PALETTES.items():
         key=name.lower()
         node(p,'ColorOption',id=key,displayName='palette_'+key,colors=' '.join('#'+v.upper() for v in colors[:5]))
@@ -336,7 +366,7 @@ def emit(output=ROOT):
     for name in ('metrics','agenda'):node(cfg,'ListOption',id=name,displayName=name)
     cfg=node(u,'ListConfiguration',id='aod_style',displayName='aod_style',defaultValue='outline')
     for name in ('outline','original'):node(cfg,'ListOption',id=name,displayName='aod_'+name)
-    flavors=node(u,'Flavors',defaultValue='iris')
+    flavors=node(u,'Flavors',defaultValue='ember')
     for name in PALETTES:
         key=name.lower()
         flavor=node(flavors,'Flavor',id=key,displayName='palette_'+key)

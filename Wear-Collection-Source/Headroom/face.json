@@ -41,8 +41,13 @@
         "id": "palette",
         "label": "Surface palette",
         "type": "ColorConfiguration",
-        "default": "iris",
+        "default": "ember",
         "options": [
+          {
+            "id": "ember",
+            "label": "Ember",
+            "colors": "#8C3B19 #FFB596 #3D251C #291B15 #FFEDE5"
+          },
           {
             "id": "iris",
             "label": "Iris",
@@ -89,8 +94,13 @@
         "id": "palette_ink",
         "label": "Ink palette",
         "type": "ColorConfiguration",
-        "default": "iris",
+        "default": "ember",
         "options": [
+          {
+            "id": "ember",
+            "label": "Ember",
+            "colors": "#FFEDE5 #4E1D07 #FFB596 #FFB4AB #3A1606"
+          },
           {
             "id": "iris",
             "label": "Iris",
@@ -308,8 +318,18 @@
       }
     ],
     "flavors": {
-      "default": "iris",
+      "default": "ember",
       "options": [
+        {
+          "id": "ember",
+          "label": "Ember",
+          "configurations": {
+            "palette": "ember",
+            "palette_ink": "ember",
+            "middle_display": "metrics",
+            "aod_style": "outline"
+          }
+        },
         {
           "id": "iris",
           "label": "Iris",
@@ -457,7 +477,7 @@
     "metrics": "Watch battery, native step count, native heart rate and platform weather. Each metric can be replaced by a chosen complication provider. Missing heart rate/weather shows a dash.",
     "calendar": "Dedicated calendar-only Wearhyst companion provider: typed START/END status, local target stamp and remaining seconds (min 0, max 86400). No data if permission, provider or freshness is missing. Never reads ETA or invents calendar data.",
     "details": "Native NEXT_EVENT details are independent of the countdown; middle display selected in the native editor. WFF has no local tap toggle; tapping invokes the selected provider. No event name/address sent by the countdown sync.",
-    "validation": "Canonical WFF2 XML validates against WFF2–5. Host render verifies static endpoints; native interpolation, provider lifecycle and physical GW7 require actual device validation."
+    "validation": "Canonical WFF2 XML validates against WFF2\u20135. Host render verifies static endpoints; native interpolation, provider lifecycle and physical GW7 require actual device validation."
   },
   "preview_note": "Independent synthetic preview: 08:17 on Saturday, 17 October 2026; next 08:43, Lens repair at North annex, 57% battery, 4286 steps, pulse 71, 19 degrees. Fixture only, not live data.",
   "references": [
