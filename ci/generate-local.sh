@@ -17,7 +17,7 @@ cp -a "$repo/Wear-Collection-Source/." "$source/"
 python "$repo/ci/restore-licenses.py" "$source" --clean-required
 python "$repo/ci/fetch-fonts.py" "$source" --cache "$out/.cache/font-cache" --clean-required
 export OVERLAP_INTER="$source/fonts/Inter.ttf"
-for d in "$source" "$source/Downlink" "$source/Pli" "$source/Passage/source" "$source/Crosslight/source/concept" "$source/Skyfold/source/concept" "$source/Detent/source/concept" "$source/Capstan/source/concept" "$source/Hopper/source/concept" "$source/Pluck/source/concept" "$source/Overlap/source/concept" "$source/HighPass/source/concept" "$source/Ink/source/concept" "$source/Poise/source/concept" "$source/Verge/source/concept" "$source/Pip/source/concept" "$source/Runway/source/concept" "$source/Inlay/source/concept" "$source/Floret-Bloom/source/concept"; do
+for d in "$source" "$source/Downlink" "$source/Pli" "$source/Passage/source" "$source/Crosslight/source/concept" "$source/Skyfold/source/concept" "$source/Detent/source/concept" "$source/Capstan/source/concept" "$source/Hopper/source/concept" "$source/Pluck/source/concept" "$source/Overlap/source/concept" "$source/HighPass/source/concept" "$source/Ink/source/concept" "$source/Poise/source/concept" "$source/Verge/source/concept" "$source/Inlay/source/concept" "$source/Floret-Bloom/source/concept"; do
   npm ci --prefix "$d" --no-audit --no-fund
 done
 python "$repo/ci/generate.py" "$source" --clean-required --jobs 3

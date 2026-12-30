@@ -1,8 +1,8 @@
 # Watch face source catalogue
 
-Revision 13 contains 41 independently authored native Watch Face Format
+The catalogue contains 39 independently authored native Watch Face Format
 projects. WFF4 and WFF5 pass the official schema for every face; FastWWF
-admits 140 of 164 WFF2–5 profiles (106 exact and 34 explicitly degraded).
+admits 138 of 156 WFF2–5 profiles (102 exact and 36 explicitly degraded).
 Unsupported profiles are not advertised. See [compatibility.json](../publisher/compatibility.json)
 for the source-bound compatibility result.
 
@@ -46,7 +46,7 @@ slots intentionally preserve the default design; disabled or unavailable
 data remains empty or displays an unavailable state.
 
 Some faces offer true editable native RGB roles; others use authored
-colorways where recoloring would distort the artwork. The 62 optional
+colorways where recoloring would distort the artwork. The 63 optional
 data slots depend on provider availability, permissions and update
 cadence. Ghost Lap uses live steps and goal pace, Pli models a repeating
 deadline rather than an alarm, and Sunshift models a selected

@@ -349,25 +349,6 @@
       ]
     },
     {
-      "id": "pip",
-      "name": "Pip",
-      "kind": "watchface",
-      "metadata": "Pip/face.json",
-      "styles": [
-        "expressive",
-        "nature"
-      ]
-    },
-    {
-      "id": "runway",
-      "name": "Runway",
-      "kind": "watchface",
-      "metadata": "Runway/face.json",
-      "styles": [
-        "utility"
-      ]
-    },
-    {
       "id": "poise",
       "name": "Poise",
       "kind": "watchface",

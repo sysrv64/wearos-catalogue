@@ -2,7 +2,7 @@
 
 Original project and native face author: **kerneldroid (sysrv64)**.
 
-All 41 concepts have an auditable provenance document. The original concept prose and historical source-relative links are retained without inventing attribution. The full license texts and original notices remain in the indexed paths, not replaced by these credits. CI restores and packages these credited sections through the same license channel used by the original notices.
+All 39 concepts have an auditable provenance document. The original concept prose and historical source-relative links are retained without inventing attribution. The full license texts and original notices remain in the indexed paths, not replaced by these credits. CI restores and packages these credited sections through the same license channel used by the original notices.
 
 - [Carry](Wear-Collection-Source/Carry/source/CREDITS-ORIGINAL.md)
 - [Daylight](Wear-Collection-Source/Daylight/source/CREDITS-ORIGINAL.md)
@@ -46,8 +46,6 @@ All 41 concepts have an auditable provenance document. The original concept pros
 - [HighPass](Wear-Collection-Source/HighPass/source/CREDITS-ORIGINAL.md)
 - [Ink](Wear-Collection-Source/Ink/source/CREDITS-ORIGINAL.md)
 - [Verge](Wear-Collection-Source/Verge/source/CREDITS-ORIGINAL.md)
-- [Pip](Wear-Collection-Source/Pip/source/CREDITS-ORIGINAL.md)
-- [Runway](Wear-Collection-Source/Runway/source/CREDITS-ORIGINAL.md)
 - [Poise](Wear-Collection-Source/Poise/source/CREDITS-ORIGINAL.md)
 - [Inlay](Wear-Collection-Source/Inlay/source/CREDITS-ORIGINAL.md)
 
